@@ -1,0 +1,546 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+    <meta http-equiv="X-UA-Compatible" content="IE=EmulateIE11" />
+
+    <title>School Locator - Co-Ops</title>
+    <link href="/LEA/favicon.ico" rel="shortcut icon" type="image/x-icon" />
+    <link rel="apple-touch-icon" type="image/x-icon" href="/LEA/favicon.ico" />
+
+    <meta name="description" content="School Locator displays Local Education Agency (LEA) address information for all LEA’s across the state and has four major segments namely, Co-operatives; Districts; Schools and Counties." />
+    <meta name="keywords" content="arkansas, education, county, district, school, cooperative, location, directory" />
+    <meta name="author" content="Arkansas Department of Education" />
+    <meta name="Copyright" content="Copyright Arkansas Department of Education 2016. All Rights Reserved." />
+    <meta name="DC.title" content="ADE Data Center" />
+    <meta name="DC.subject" content="K-12 educational data" />
+    <meta name="DC.creator" content="ADE Data Center" />
+
+    <link href='https://fonts.googleapis.com/css?family=Open+Sans:400,300' rel='stylesheet' type='text/css'>
+    <link rel="stylesheet" href="//code.jquery.com/ui/1.11.4/themes/smoothness/jquery-ui.css">
+
+    
+    
+
+    <!-- Google tag (gtag.js) -->
+    
+    
+
+    <link href="/LEA/Content/css?v=HhYffqCO4H6f1xT2xMGQnHwQwJpXBHybTis4GbT0s541" rel="stylesheet"/>
+
+    <link href="/LEA/Content/css/bootstrap?v=63sXf7Aqu93fRlgruCRb0c-5HsEcvFuwTuIJBHVc6aw1" rel="stylesheet"/>
+
+
+    
+
+    
+
+    
+
+
+    <link href="https://adedata.arkansas.gov/Content/adc-main-navbar.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+    <div id="MainNavbar">
+        <nav class="navbar navbar-expand-xl navbar-light bg-light">
+            <a class="navbar-brand" href="https://adedata.arkansas.gov">
+                <img src="https://adedata.arkansas.gov/Content/img/adc-logo-color.jpg" alt="" />
+            </a>
+            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#MainNavbarLinks" aria-controls="MainNavbarLinks" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+<div id="MainNavbarLinks" class="collapse navbar-collapse">
+    <ul class="navbar-nav ml-auto">
+                <li class="nav-item"><a class="nav-link icon-navbar icon-hdr-home" href="https://adedata.arkansas.gov/">Home</a></li>
+                <li class="nav-item"><a class="nav-link icon-navbar icon-hdr-calendar" href="https://adedata.arkansas.gov/calendar">Calendar</a></li>
+                <li class="nav-item"><a class="nav-link icon-navbar icon-hdr-newsroom" href="https://adedata.arkansas.gov/newsroom">Newsroom</a></li>
+                <li class="nav-item"><a class="nav-link icon-navbar icon-hdr-profile" href="https://adedata.arkansas.gov/ark12">Arkansas K-12 Profile</a></li>
+                <li class="nav-item"><a class="nav-link icon-navbar icon-hdr-aboutus" href="https://adedata.arkansas.gov/findus">Find Us</a></li>
+                <li class="nav-item"><a id="NavBarSearch" class="nav-link icon-navbar icon-hdr-search" href="https://adedata.arkansas.gov/home/searchMainPage">App Search</a></li>
+                <li class="nav-item"><a class="nav-link icon-navbar icon-hdr-stats" href="https://adedata.arkansas.gov/appstats">App Stats</a></li>
+                <li class="nav-item"><a class="nav-link icon-navbar icon-hdr-app-dashboard" href="https://apps.ade.arkansas.gov/">App Dashboard</a></li>
+                <li class="nav-item dropdown">
+                    <a href="#" class="nav-link dropdown-toggle icon-navbar icon-hdr-directory" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false">Directory <span class="caret"></span></a>
+                    <div class="dropdown-menu">
+                            <a class="dropdown-item" href="https://adedata.arkansas.gov/aed">ADE Employees Directory</a>
+                            <a class="dropdown-item" href="https://adedata.arkansas.gov/spd">School Personnel Directory</a>
+                            <a class="dropdown-item" href="https://adedata.arkansas.gov/nid">NCES ID Directory</a>
+                            <a class="dropdown-item" href="https://scr.ade.arkansas.gov/">Statewide Community Resources Portal</a>
+                    </div>
+                </li>
+    </ul>
+</div>
+
+        </nav>
+    </div>
+    <nav id="divSecondNavBar" class="navbar navbar-expand-xxl navbar-dark">
+        <a class="navbar-brand" href="/LEA/">
+            School Locator
+        </a>
+        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#divMenu" aria-controls="divMenu" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="divMenu">
+            <ul class="nav navbar-nav ml-auto">
+                <li class="nav-item ">
+                    <a href="/LEA/" class="nav-link"><span class="nav-icon icon-home">Home</span></a>
+                </li>
+                <li class="nav-item ">
+                    <a href="/LEA/Home/all" class="nav-link"><span class="nav-icon icon-all">All</span></a>
+                </li>
+                <li class="nav-item active">
+                    <a href="/LEA/Home/coops" class="nav-link"><span class="nav-icon icon-coop">Co-ops</span></a>
+                </li>
+                <li class="nav-item ">
+                    <a href="/LEA/Home/districts" class="nav-link"><span class="nav-icon icon-district">Districts</span></a>
+                </li>
+                <li class="nav-item ">
+                    <a href="/LEA/Home/schools" class="nav-link"><span class="nav-icon icon-school">Schools</span></a>
+                </li>
+                <li class="nav-item ">
+                    <a href="/LEA/Home/county" class="nav-link"><span class="nav-icon icon-county">Counties</span></a>
+                </li>
+                <li class="nav-item ">
+                    <a href="/LEA/Home/privateschools" class="nav-link"><span class="nav-icon icon-private-schools">Private Schools</span></a>
+                </li>
+                <li class="nav-item ">
+                    <a href="/LEA/Home/oec" class="nav-link"><span class="nav-icon icon-oec-schools">Charter Schools</span></a>
+                </li>
+                <li class="nav-item ">
+                    <a href="/LEA/Home/stem" class="nav-link"><span class="nav-icon icon-stem">STEM Centers</span></a>
+                </li>
+                <li class="nav-item ">
+                    <a href="/LEA/Home/erz" class="nav-link"><span class="nav-icon icon-erz">ERZ</span></a>
+                </li>
+                <li class="nav-item ">
+                    <a href="/LEA/Home/summary" class="nav-link"><span class="nav-icon icon-summary">Summary</span></a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+    <div id="divMainContent">
+        
+
+    <div class="pnl-tools bgc-tools-coops">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 col-lg-8 offset-lg-2">
+                    <h1 class="tools-hdr-icon icon-coop">Co-ops
+                         
+                        <a id="aToggleBtn" class="right toggle-icon icon-toggle-hide">&nbsp;</a>
+                        
+                        
+                    </h1>
+                    <div class="toggle-content-pnl">
+                        <div class="tool-items">
+                            <div class="tool-search">
+                                
+                                <button type="submit" class="btn btn-sm btn-primary">View / Search</button>
+                            </div>
+                            <div class="tool-index">
+                                <span>Index Search:<br />
+                                        <a href="#A">A</a> 
+                                        <a href="#C">C</a> 
+                                        <a href="#D">D</a> 
+                                        <a href="#G">G</a> 
+                                        <a href="#N">N</a> 
+                                        <a href="#O">O</a> 
+                                        <a href="#S">S</a> 
+                                        <a href="#W">W</a> 
+                                </span>
+                            </div>
+                            <div class="tool-sort-export">
+                                <span class="tool-left">Sort by:
+                                    <span class="sort-item"> Co-op</span>
+                                    <span class="sort-item"> LEA #</span>
+                                </span>
+                                <span class="tool-right"><a class="btn btn-primary btn-xs" href="/LEA/Home/ExceliseCoops?sortDescending=False&amp;sortField=DirectoryName">Export Excel</a></span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <section class="pnl-data data-single-fltr-adjust">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 col-lg-8 offset-lg-2">
+                    <div class="data-borders">
+                            <a id="A" class="anchor ap-single-filter"></a>  
+                            <div class="data-tbl">
+                                <div class="data-row">
+                                    <div class="data-cell cell-tab bgc-coops"></div>
+                                    <div class="data-cell cell-hdr">
+                                            <h2>ARCH FORD EDUCATION SERVICE COOPERATIVE</h2>
+                                            <h3>1520000</h3>
+                                        <h4>Districts: 28</h4>
+                                        <h5>Education Co-operative Director: Mark Taylor</h5>
+                                    </div>
+                                    <div class="data-cell cell-address">
+                                        <h2>Address</h2>
+                                        <div class="val-address">
+                                            <a target="_blank" href="http://maps.google.com/?q=101 Bulldog Dr , Plumerville, AR 72127">
+                                                <span>101 Bulldog Dr</span>
+                                                <span>Plumerville, AR 72127</span>
+                                                <span class="view-map">(view on Google Maps)</span>
+                                            </a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="data-tbl">
+                                <div class="data-row">
+                                    <div class="data-cell cell-tab bgc-coops"></div>
+                                    <div class="data-cell cell-hdr">
+                                            <h2>ARKANSAS RIVER EDUCATION SERVICE COOPERATIVE</h2>
+                                            <h3>3520000</h3>
+                                        <h4>Districts: 9</h4>
+                                        <h5>Education Co-operative Director: Carla Swan</h5>
+                                    </div>
+                                    <div class="data-cell cell-address">
+                                        <h2>Address</h2>
+                                        <div class="val-address">
+                                            <a target="_blank" href="http://maps.google.com/?q=912 W. Sixth Ave. , Pine Bluff, AR 71601">
+                                                <span>912 W. Sixth Ave.</span>
+                                                <span>Pine Bluff, AR 71601</span>
+                                                <span class="view-map">(view on Google Maps)</span>
+                                            </a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <a id="C" class="anchor ap-single-filter"></a>  
+                            <div class="data-tbl">
+                                <div class="data-row">
+                                    <div class="data-cell cell-tab bgc-coops"></div>
+                                    <div class="data-cell cell-hdr">
+                                            <h2>CROWLEY&#39;S RIDGE EDUCATIONAL SERVICE COOPERATIVE</h2>
+                                            <h3>5620000</h3>
+                                        <h4>Districts: 22</h4>
+                                        <h5>Education Co-operative Director: Pamela Castor</h5>
+                                    </div>
+                                    <div class="data-cell cell-address">
+                                        <h2>Address</h2>
+                                        <div class="val-address">
+                                            <a target="_blank" href="http://maps.google.com/?q=1606 Pine Grove Lane , Harrisburg, AR 72432">
+                                                <span>1606 Pine Grove Lane</span>
+                                                <span>Harrisburg, AR 72432</span>
+                                                <span class="view-map">(view on Google Maps)</span>
+                                            </a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <a id="D" class="anchor ap-single-filter"></a>  
+                            <div class="data-tbl">
+                                <div class="data-row">
+                                    <div class="data-cell cell-tab bgc-coops"></div>
+                                    <div class="data-cell cell-hdr">
+                                            <h2>DAWSON EDUCATION SERVICE COOPERATIVE</h2>
+                                            <h3>1020000</h3>
+                                        <h4>Districts: 22</h4>
+                                        <h5>Education Co-operative Director: Darin Beckwith</h5>
+                                    </div>
+                                    <div class="data-cell cell-address">
+                                        <h2>Address</h2>
+                                        <div class="val-address">
+                                            <a target="_blank" href="http://maps.google.com/?q=711 Clinton , Arkadelphia, AR 71923">
+                                                <span>711 Clinton</span>
+                                                <span>Arkadelphia, AR 71923</span>
+                                                <span class="view-map">(view on Google Maps)</span>
+                                            </a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="data-tbl">
+                                <div class="data-row">
+                                    <div class="data-cell cell-tab bgc-coops"></div>
+                                    <div class="data-cell cell-hdr">
+                                            <h2>DEQUEEN MENA EDUCATION SERVICE COOPERATIVE</h2>
+                                            <h3>6720000</h3>
+                                        <h4>Districts: 13</h4>
+                                        <h5>Education Co-operative Director: Benny Weston</h5>
+                                    </div>
+                                    <div class="data-cell cell-address">
+                                        <h2>Address</h2>
+                                        <div class="val-address">
+                                            <a target="_blank" href="http://maps.google.com/?q=P.O. Box 110 , Gillham, AR 71841-110">
+                                                <span>P.O. Box 110</span>
+                                                <span>Gillham, AR 71841-110</span>
+                                                <span class="view-map">(view on Google Maps)</span>
+                                            </a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <a id="G" class="anchor ap-single-filter"></a>  
+                            <div class="data-tbl">
+                                <div class="data-row">
+                                    <div class="data-cell cell-tab bgc-coops"></div>
+                                    <div class="data-cell cell-hdr">
+                                            <h2>GREAT RIVERS EDUCATION SERVICE COOPERATIVE</h2>
+                                            <h3>5420000</h3>
+                                        <h4>Districts: 10</h4>
+                                        <h5>Education Co-operative Director: Willie Murdock</h5>
+                                    </div>
+                                    <div class="data-cell cell-address">
+                                        <h2>Address</h2>
+                                        <div class="val-address">
+                                            <a target="_blank" href="http://maps.google.com/?q=P.O. B0x 2837 , West Helena, AR 72390">
+                                                <span>P.O. B0x 2837</span>
+                                                <span>West Helena, AR 72390</span>
+                                                <span class="view-map">(view on Google Maps)</span>
+                                            </a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="data-tbl">
+                                <div class="data-row">
+                                    <div class="data-cell cell-tab bgc-coops"></div>
+                                    <div class="data-cell cell-hdr">
+                                            <h2>GUY FENTER EDUCATION SERVICE COOPERATIVE</h2>
+                                            <h3>2420000</h3>
+                                        <h4>Districts: 23</h4>
+                                        <h5>Education Co-operative Director: James Ford</h5>
+                                    </div>
+                                    <div class="data-cell cell-address">
+                                        <h2>Address</h2>
+                                        <div class="val-address">
+                                            <a target="_blank" href="http://maps.google.com/?q=3010 E. Hwy. 22 , Branch, AR 72928">
+                                                <span>3010 E. Hwy. 22</span>
+                                                <span>Branch, AR 72928</span>
+                                                <span class="view-map">(view on Google Maps)</span>
+                                            </a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <a id="N" class="anchor ap-single-filter"></a>  
+                            <div class="data-tbl">
+                                <div class="data-row">
+                                    <div class="data-cell cell-tab bgc-coops"></div>
+                                    <div class="data-cell cell-hdr">
+                                            <h2>NORTHCENTRAL ARKANSAS EDUCATION SERVICE COOPERATIVE</h2>
+                                            <h3>3320000</h3>
+                                        <h4>Districts: 18</h4>
+                                        <h5>Education Co-operative Director: Mark Gipson</h5>
+                                    </div>
+                                    <div class="data-cell cell-address">
+                                        <h2>Address</h2>
+                                        <div class="val-address">
+                                            <a target="_blank" href="http://maps.google.com/?q=P.O. Box 739 , Melbourne, AR 72556-739">
+                                                <span>P.O. Box 739</span>
+                                                <span>Melbourne, AR 72556-739</span>
+                                                <span class="view-map">(view on Google Maps)</span>
+                                            </a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="data-tbl">
+                                <div class="data-row">
+                                    <div class="data-cell cell-tab bgc-coops"></div>
+                                    <div class="data-cell cell-hdr">
+                                            <h2>NORTHEAST ARKANSAS EDUCATION COOPERATIVE</h2>
+                                            <h3>3820000</h3>
+                                        <h4>Districts: 15</h4>
+                                        <h5>Education Co-operative Director: Scott Gauntt</h5>
+                                    </div>
+                                    <div class="data-cell cell-address">
+                                        <h2>Address</h2>
+                                        <div class="val-address">
+                                            <a target="_blank" href="http://maps.google.com/?q=211 West Hickory , Walnut Ridge, AR 72476-2648">
+                                                <span>211 West Hickory</span>
+                                                <span>Walnut Ridge, AR 72476-2648</span>
+                                                <span class="view-map">(view on Google Maps)</span>
+                                            </a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="data-tbl">
+                                <div class="data-row">
+                                    <div class="data-cell cell-tab bgc-coops"></div>
+                                    <div class="data-cell cell-hdr">
+                                            <h2>NORTHWEST ARKANSAS EDUCATION SERVICE COOPERATIVE</h2>
+                                            <h3>7221000</h3>
+                                        <h4>Districts: 23</h4>
+                                        <h5>Education Co-operative Director: Jody Wiggins</h5>
+                                    </div>
+                                    <div class="data-cell cell-address">
+                                        <h2>Address</h2>
+                                        <div class="val-address">
+                                            <a target="_blank" href="http://maps.google.com/?q=4 N Double Springs Rd , Farmington, AR 72730">
+                                                <span>4 N Double Springs Rd</span>
+                                                <span>Farmington, AR 72730</span>
+                                                <span class="view-map">(view on Google Maps)</span>
+                                            </a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <a id="O" class="anchor ap-single-filter"></a>  
+                            <div class="data-tbl">
+                                <div class="data-row">
+                                    <div class="data-cell cell-tab bgc-coops"></div>
+                                    <div class="data-cell cell-hdr">
+                                            <h2>OZARKS UNLIMITED RESOURCES EDUCATION SERVICE COOPERATIVE</h2>
+                                            <h3>0520000</h3>
+                                        <h4>Districts: 18</h4>
+                                        <h5>Education Co-operative Director: Jeffrey Cantrell</h5>
+                                    </div>
+                                    <div class="data-cell cell-address">
+                                        <h2>Address</h2>
+                                        <div class="val-address">
+                                            <a target="_blank" href="http://maps.google.com/?q=P O Box 610 , Harrison, AR 72601">
+                                                <span>P O Box 610</span>
+                                                <span>Harrison, AR 72601</span>
+                                                <span class="view-map">(view on Google Maps)</span>
+                                            </a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <a id="S" class="anchor ap-single-filter"></a>  
+                            <div class="data-tbl">
+                                <div class="data-row">
+                                    <div class="data-cell cell-tab bgc-coops"></div>
+                                    <div class="data-cell cell-hdr">
+                                            <h2>SOUTH CENTRAL SERVICE COOPERATIVE</h2>
+                                            <h3>5220000</h3>
+                                        <h4>Districts: 11</h4>
+                                        <h5>Education Co-operative Director: Karen Mcmahen</h5>
+                                    </div>
+                                    <div class="data-cell cell-address">
+                                        <h2>Address</h2>
+                                        <div class="val-address">
+                                            <a target="_blank" href="http://maps.google.com/?q=400 Maul Road , Camden, AR 71701">
+                                                <span>400 Maul Road</span>
+                                                <span>Camden, AR 71701</span>
+                                                <span class="view-map">(view on Google Maps)</span>
+                                            </a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="data-tbl">
+                                <div class="data-row">
+                                    <div class="data-cell cell-tab bgc-coops"></div>
+                                    <div class="data-cell cell-hdr">
+                                            <h2>SOUTHEAST ARKANSAS EDUCATION SERVICE COOPERATIVE</h2>
+                                            <h3>2220000</h3>
+                                        <h4>Districts: 15</h4>
+                                        <h5>Education Co-operative Director: Nathan White</h5>
+                                    </div>
+                                    <div class="data-cell cell-address">
+                                        <h2>Address</h2>
+                                        <div class="val-address">
+                                            <a target="_blank" href="http://maps.google.com/?q=1022 Scogin Dr , Monticello, AR 71655">
+                                                <span>1022 Scogin Dr</span>
+                                                <span>Monticello, AR 71655</span>
+                                                <span class="view-map">(view on Google Maps)</span>
+                                            </a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="data-tbl">
+                                <div class="data-row">
+                                    <div class="data-cell cell-tab bgc-coops"></div>
+                                    <div class="data-cell cell-hdr">
+                                            <h2>SOUTHWEST ARKANSAS EDUCATION COOPERATIVE</h2>
+                                            <h3>2920000</h3>
+                                        <h4>Districts: 9</h4>
+                                        <h5>Education Co-operative Director: Phoebe Bailey</h5>
+                                    </div>
+                                    <div class="data-cell cell-address">
+                                        <h2>Address</h2>
+                                        <div class="val-address">
+                                            <a target="_blank" href="http://maps.google.com/?q=2502 S Main St , Hope, AR 71801">
+                                                <span>2502 S Main St</span>
+                                                <span>Hope, AR 71801</span>
+                                                <span class="view-map">(view on Google Maps)</span>
+                                            </a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <a id="W" class="anchor ap-single-filter"></a>  
+                            <div class="data-tbl">
+                                <div class="data-row">
+                                    <div class="data-cell cell-tab bgc-coops"></div>
+                                    <div class="data-cell cell-hdr">
+                                            <h2>WILBUR D MILLS EDUCATION SERVICE COOPERATIVE</h2>
+                                            <h3>7320000</h3>
+                                        <h4>Districts: 17</h4>
+                                        <h5>Education Co-operative Director: Brad Horn</h5>
+                                    </div>
+                                    <div class="data-cell cell-address">
+                                        <h2>Address</h2>
+                                        <div class="val-address">
+                                            <a target="_blank" href="http://maps.google.com/?q=P.O. Box 850 , Beebe, AR 72012">
+                                                <span>P.O. Box 850</span>
+                                                <span>Beebe, AR 72012</span>
+                                                <span class="view-map">(view on Google Maps)</span>
+                                            </a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+</form>
+    </div>
+    <footer>
+        <div class="container">
+            <div class="row">
+                <div class="col-12">
+                    <p>
+                        <a href="http://arkansased.gov/" target="_blank">
+                            <img src="/LEA/Content/img/DESE-Logo-Seal.png" alt="" class="ft-ade-logo" />
+                        </a>
+                    </p>
+                    <address>
+                        Arkansas Department of Education
+                        <br />
+                        Division of Elementary & Secondary Education
+                        <br />
+                        Four Capitol Mall, Little Rock, AR 72201
+                        <br />
+                    </address>
+                    <p class="social-media-list">
+                        <a href="https://www.facebook.com/arkansased" class="social-media-link">
+                            <img src="/LEA/Content/img/social-media-facebook.png" alt="Arkansas Department of Education Facebook page" title="ADE facebook page" class="social-media-img" />
+                        </a>
+                        <a href="https://x.com/ArkansasEd" class="social-media-link">
+                            <img src="/LEA/Content/img/logo-black.png" alt="Arkansas Department of Education Twitter page" title="ADE X Page" class="social-media-img" />
+                        </a>
+                        <a href="https://www.youtube.com/channel/UCO_a5SM0kwrHZPrzXBa_ZKQ" class="social-media-link">
+                            <img src="/LEA/Content/img/social-media-youtube.png" alt="Arkansas Department of Education Youtube channel" title="ADE Youtube Page" class="social-media-img" />
+                        </a>
+                        <a href="https://www.instagram.com/ArkansasEd/" class="social-media-link">
+                            <img src="/LEA/Content/img/social-media-instagram.png" alt="Arkansas Department of Education Instagram page" title="ADE Instagram Page"   class="social-media-img" />
+                        </a>
+                    </p>
+                    <p> Copyright © 2026. All rights reserved. Version: 3.0</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    
+
+    
+    
+
+
+</body>
+</html>

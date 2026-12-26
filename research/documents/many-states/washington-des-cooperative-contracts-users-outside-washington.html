@@ -1,0 +1,1423 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en">
+<head id="Head1" runat="server">
+    <link rel="SHORTCUT ICON" href="/DESContracts/favicon.ico" />
+    <link rel="manifest" href="/DESContracts/manifest.json">
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="theme-color" content="#d6dbde" />
+    <title>Cooperative CUA Listing</title>
+    <link rel="stylesheet" href="//code.jquery.com/ui/1.13.2/themes/base/jquery-ui.css">
+
+    <link href="/DESContracts/Content/bootstrap.css" rel="stylesheet"/>
+<link href="/DESContracts/Content/font-awesome.css" rel="stylesheet"/>
+<link href="/DESContracts/Content/DataTables/media/css/dataTables.bootstrap4.min.css" rel="stylesheet"/>
+<link href="/DESContracts/Content/Site.css" rel="stylesheet"/>
+<link href="/DESContracts/Scripts/EasyAutocomplete-1.3.5/easy-autocomplete.css" rel="stylesheet"/>
+<link href="/DESContracts/Scripts/EasyAutocomplete-1.3.5/easy-autocomplete.themes.css" rel="stylesheet"/>
+<link href="/DESContracts/Content/css/select2.css" rel="stylesheet"/>
+
+    <style>
+        .eac-square input, .eac-round input {
+            background-image: url("/DESContracts/Images/icon_search.png");
+            background-repeat: no-repeat;
+            background-position: right 10px center;
+        }
+        .green {
+            color: #00A249;
+            font-weight:bold;
+        }
+        .greenlist {
+            font-style: italic;
+        }
+        .tooltip-p {
+            font-size: 80%;
+        }
+        .tooltip-list{
+            font-size:70%;
+            font-style: italic;
+        }
+    </style>
+    
+
+
+
+    
+
+    
+
+
+    
+</head>
+<body>
+    <!-- DES Styled Responsive Navigation -->
+    <nav class="navbar navbar-light navbar-expand-lg fixed-top  shrinkNav">
+        <div>
+            <a href="https://des.wa.gov">
+                <img src="https://apps.des.wa.gov/Images/DES-Logo-White-Horiz.svg" id="DESLogo" />
+            </a>
+        </div>
+        <button type="button" style="margin-right:10px;" class="navbar-toggler collapsed" data-toggle="collapse" data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <ul class="navbar-nav ml-auto">
+    <li class="nav-item">
+        <a class="nav-link" href="https://des.wa.gov/contact-us"><i class="fa fa-address-card"></i> Contact</a>
+    </li>
+    <li class="nav-item">
+        <a class="nav-link" href="/DESContracts/">
+            <i class="fa fa-search"></i> Contract Search
+        </a>
+    </li>
+</ul>
+
+        </div>
+    </nav>
+    <div class="gradientBar fixed-top"></div>
+    <!-- End DES Styled Responsive Navigation -->
+    <!-- Content Container -->
+    <div class="container-fluid body-content" id="container">
+        <!-- Main Content -->
+        
+
+
+<h1>Organizations with current Washington Cooperative contract usage agreements</h1>
+
+<hr />
+<div class="row">
+    <div class="col-md-12">
+        <p>
+            This is a list of organizations located OUTSIDE of Washington State that signed a Washington Contract Usage Agreement to use Washington-led cooperative contracts.
+        </p>
+        <p>
+            <a href="/DESContracts/Home/MCUAListing">View</a> a list of organizations located INSIDE Washington State that signed a Contract Usage Agreement.
+        </p>
+        <p>If an organization is not on this list, find out how to <a href="https://des.wa.gov/purchase/how-use-statewide-contracts/contract-usage-agreements/entities-outside-washington-state"> sign up and use cooperative contracts.</a> </p>
+        <p>For questions, contact <a href="mailto:contractingandpurchasing@des.wa.gov">contractingandpurchasing@des.wa.gov</a> or call: 360.407.2210</p>
+    </div>
+</div>
+<div class="row">
+    <div class="col-md-12">
+        <table id="coopcuaTable" class="table table-striped table-condensed">
+            <thead>
+                <tr>
+                    <th>Org Name</th>
+                    <th>Org#</th>
+                    <th>Cooperative CUA</th>
+                    <th>Signed Date</th>
+                    <th>Org Type</th>
+                </tr>
+            </thead>
+            <tbody>
+                    <tr>
+                        <td>
+                            ALASKA DEPARTMENT OF TRANSPORTATION &amp; PUBLIC FACILITIES
+                        </td>
+                        <td>91428</td>
+                        <td>
+                                    <a href="/DESContracts/Ecms/GetFileByContractNumber?contractNumber=2026COOPCUA229">2026COOPCUA229 </a>
+                        </td>
+                        <td>
+07/06/2026                        </td>
+                        <td>OSA - Other State Agencies               </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            ALLEGHENY COUNTY AIRPORT AUTHORITY
+                        </td>
+                        <td>91443</td>
+                        <td>
+                                    <a href="/DESContracts/Ecms/GetFileByContractNumber?contractNumber=2026COOPCUA237">2026COOPCUA237 </a>
+                        </td>
+                        <td>
+08/14/2026                        </td>
+                        <td>OCO - Other State Counties               </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            BROWARD COUNTY
+                        </td>
+                        <td>91448</td>
+                        <td>
+                                    <a href="/DESContracts/Ecms/GetFileByContractNumber?contractNumber=2026COOPCUA80">2026COOPCUA80 </a>
+                        </td>
+                        <td>
+08/31/2026                        </td>
+                        <td>OCO - Other State Counties               </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            CACHE VALLEY TRANSIT DISTRICT
+                        </td>
+                        <td>91393</td>
+                        <td>
+                                    <a href="/DESContracts/Ecms/GetFileByContractNumber?contractNumber=2026COOPCUA216">2026COOPCUA216 </a>
+                        </td>
+                        <td>
+05/07/2026                        </td>
+                        <td>ODI - Other State Districts              </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            CAPITAL AREA TRANSPORTATION AUTHORITY 
+                        </td>
+                        <td>91379</td>
+                        <td>
+                                    <a href="/DESContracts/Ecms/GetFileByContractNumber?contractNumber=2026COOPCUA127">2026COOPCUA127 </a>
+                        </td>
+                        <td>
+04/22/2026                        </td>
+                        <td>OCI - Other State Cities                 </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            CENTRAL NEW YORK REGIONAL TRANSPORTATION AUTHORITY
+                        </td>
+                        <td>91471</td>
+                        <td>
+                                    <a href="/DESContracts/Ecms/GetFileByContractNumber?contractNumber=2026COOPCUA159">2026COOPCUA159 </a>
+                        </td>
+                        <td>
+12/09/2026                        </td>
+                        <td>OCO - Other State Counties               </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            CHAMPAIGN URBANA MASS TRANSIT DISTRICT
+                        </td>
+                        <td>91365</td>
+                        <td>
+                                    <a href="/DESContracts/Ecms/GetFileByContractNumber?contractNumber=2026COOPCUA100">2026COOPCUA100 </a>
+                        </td>
+                        <td>
+04/10/2026                        </td>
+                        <td>ODI - Other State Districts              </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            CHARLESTON AREA REGIONAL TRANSPORTATION AUTHORITY
+                        </td>
+                        <td>91476</td>
+                        <td>
+                                    <a href="/DESContracts/Ecms/GetFileByContractNumber?contractNumber=2026COOPCUA254">2026COOPCUA254 </a>
+                        </td>
+                        <td>
+12/16/2026                        </td>
+                        <td>OCO - Other State Counties               </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            CHARLOTTE DOUGLAS INTERNATIONAL AIRPORT
+                        </td>
+                        <td>91391</td>
+                        <td>
+                                    <a href="/DESContracts/Ecms/GetFileByContractNumber?contractNumber=2026COOPCUA215">2026COOPCUA215 </a>
+                        </td>
+                        <td>
+05/04/2026                        </td>
+                        <td>OCI - Other State Cities                 </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            CHICAGO TRANSIT AUTHORITY
+                        </td>
+                        <td>91415</td>
+                        <td>
+                                    <a href="/DESContracts/Ecms/GetFileByContractNumber?contractNumber=2026COOPCUA224">2026COOPCUA224 </a>
+                        </td>
+                        <td>
+06/04/2026                        </td>
+                        <td>OCI - Other State Cities                 </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            CITIES AREA TRANSIT
+                        </td>
+                        <td>91405</td>
+                        <td>
+                                    <a href="/DESContracts/Ecms/GetFileByContractNumber?contractNumber=2026COOPCUA219">2026COOPCUA219 </a>
+                        </td>
+                        <td>
+05/19/2026                        </td>
+                        <td>OCI - Other State Cities                 </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            CITY AND COUNTY OF HONOLULU
+                        </td>
+                        <td>91438</td>
+                        <td>
+                                    <a href="/DESContracts/Ecms/GetFileByContractNumber?contractNumber=2026COOPCUA235">2026COOPCUA235 </a>
+                        </td>
+                        <td>
+08/06/2026                        </td>
+                        <td>OCO - Other State Counties               </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            CITY OF BURLINGTON
+                        </td>
+                        <td>91397</td>
+                        <td>
+                                    <a href="/DESContracts/Ecms/GetFileByContractNumber?contractNumber=2026COOPCUA137">2026COOPCUA137 </a>
+                        </td>
+                        <td>
+05/11/2026                        </td>
+                        <td>OCI - Other State Cities                 </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            CITY OF CEDAR RAPIDS
+                        </td>
+                        <td>91434</td>
+                        <td>
+                                    <a href="/DESContracts/Ecms/GetFileByContractNumber?contractNumber=2026COOPCUA232">2026COOPCUA232 </a>
+                        </td>
+                        <td>
+07/21/2026                        </td>
+                        <td>OCI - Other State Cities                 </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            CITY OF CHARLOTTE
+                        </td>
+                        <td>91424</td>
+                        <td>
+                                    <a href="/DESContracts/Ecms/GetFileByContractNumber?contractNumber=2026COOPCUA136">2026COOPCUA136 </a>
+                        </td>
+                        <td>
+06/25/2026                        </td>
+                        <td>OCI - Other State Cities                 </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            CITY OF CLINTON IOWA MUNICIPAL TRANSIT ADMINISTRATION
+                        </td>
+                        <td>91458</td>
+                        <td>
+                                    <a href="/DESContracts/Ecms/GetFileByContractNumber?contractNumber=2026COOPCUA246">2026COOPCUA246 </a>
+                        </td>
+                        <td>
+10/12/2026                        </td>
+                        <td>OCI - Other State Cities                 </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            CITY OF COMMERCE TRANSIT
+                        </td>
+                        <td>91369</td>
+                        <td>
+                                    <a href="/DESContracts/Ecms/GetFileByContractNumber?contractNumber=2026COOPCUA36">2026COOPCUA36 </a>
+                        </td>
+                        <td>
+04/10/2026                        </td>
+                        <td>OCI - Other State Cities                 </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            CITY OF CORVALLIS
+                        </td>
+                        <td>91404</td>
+                        <td>
+                                    <a href="/DESContracts/Ecms/GetFileByContractNumber?contractNumber=2026COOPCUA174">2026COOPCUA174 </a>
+                        </td>
+                        <td>
+05/18/2026                        </td>
+                        <td>OCI - Other State Cities                 </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            CITY OF DEKALB
+                        </td>
+                        <td>91363</td>
+                        <td>
+                                    <a href="/DESContracts/Ecms/GetFileByContractNumber?contractNumber=2026COOPCUA98">2026COOPCUA98 </a>
+                        </td>
+                        <td>
+04/10/2026                        </td>
+                        <td>OCI - Other State Cities                 </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            CITY OF DURANGO - DURANGO TRANSIT
+                        </td>
+                        <td>91354</td>
+                        <td>
+                                    <a href="/DESContracts/Ecms/GetFileByContractNumber?contractNumber=2026COOPCUA211">2026COOPCUA211 </a>
+                        </td>
+                        <td>
+04/01/2026                        </td>
+                        <td>OCI - Other State Cities                 </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            CITY OF GREENSBORO
+                        </td>
+                        <td>91364</td>
+                        <td>
+                                    <a href="/DESContracts/Ecms/GetFileByContractNumber?contractNumber=2026COOPCUA138">2026COOPCUA138 </a>
+                        </td>
+                        <td>
+11/20/2026                        </td>
+                        <td>OCI - Other State Cities                 </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            CITY OF IOWA CITY
+                        </td>
+                        <td>91425</td>
+                        <td>
+                                    <a href="/DESContracts/Ecms/GetFileByContractNumber?contractNumber=2026COOPCUA88">2026COOPCUA88 </a>
+                        </td>
+                        <td>
+06/25/2026                        </td>
+                        <td>OCI - Other State Cities                 </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            CITY OF LAWRENCE
+                        </td>
+                        <td>91461</td>
+                        <td>
+                                    <a href="/DESContracts/Ecms/GetFileByContractNumber?contractNumber=2026COOPCUA249">2026COOPCUA249 </a>
+                        </td>
+                        <td>
+10/19/2026                        </td>
+                        <td>OCI - Other State Cities                 </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            CITY OF LINCOLN STAR-TRAN
+                        </td>
+                        <td>91381</td>
+                        <td>
+                                    <a href="/DESContracts/Ecms/GetFileByContractNumber?contractNumber=2026COOPCUA147">2026COOPCUA147 </a>
+                        </td>
+                        <td>
+04/22/2026                        </td>
+                        <td>OCI - Other State Cities                 </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            CITY OF MANKATO
+                        </td>
+                        <td>91413</td>
+                        <td>
+                                    <a href="/DESContracts/Ecms/GetFileByContractNumber?contractNumber=2026COOPCUA127">2026COOPCUA127 </a>
+                        </td>
+                        <td>
+06/03/2026                        </td>
+                        <td>OCI - Other State Cities                 </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            CITY OF PETALUMA TRANSIT
+                        </td>
+                        <td>91450</td>
+                        <td>
+                                    <a href="/DESContracts/Ecms/GetFileByContractNumber?contractNumber=2026COOPCUA241">2026COOPCUA241 </a>
+                        </td>
+                        <td>
+09/01/2026                        </td>
+                        <td>OCI - Other State Cities                 </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            CITY OF PHOENIX
+                        </td>
+                        <td>91459</td>
+                        <td>
+                                    <a href="/DESContracts/Ecms/GetFileByContractNumber?contractNumber=2026COOPCUA247">2026COOPCUA247 </a>
+                        </td>
+                        <td>
+10/13/2026                        </td>
+                        <td>OCI - Other State Cities                 </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            CITY OF RAPID CITY TRANSIT SYSTEM
+                        </td>
+                        <td>91431</td>
+                        <td>
+                                    <a href="/DESContracts/Ecms/GetFileByContractNumber?contractNumber=2026COOPCUA177">2026COOPCUA177 </a>
+                        </td>
+                        <td>
+07/15/2026                        </td>
+                        <td>OCI - Other State Cities                 </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            CITY OF REDMOND
+                        </td>
+                        <td>91449</td>
+                        <td>
+                                    <a href="/DESContracts/Ecms/GetFileByContractNumber?contractNumber=2026COOPCUA240">2026COOPCUA240 </a>
+                        </td>
+                        <td>
+09/01/2026                        </td>
+                        <td>OCI - Other State Cities                 </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            CITY OF ROCHESTER 
+                        </td>
+                        <td>91382</td>
+                        <td>
+                                    <a href="/DESContracts/Ecms/GetFileByContractNumber?contractNumber=2026COOPCUA131">2026COOPCUA131 </a>
+                        </td>
+                        <td>
+04/22/2026                        </td>
+                        <td>OCI - Other State Cities                 </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            CITY OF SANTA MONICA - DEPARTMENT OF TRANSPORTATION
+                        </td>
+                        <td>91419</td>
+                        <td>
+                                    <a href="/DESContracts/Ecms/GetFileByContractNumber?contractNumber=2026COOPCUA42">2026COOPCUA42 </a>
+                        </td>
+                        <td>
+06/10/2026                        </td>
+                        <td>OCI - Other State Cities                 </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            CITY OF SCOTTSDALE
+                        </td>
+                        <td>91469</td>
+                        <td>
+                                    <a href="/DESContracts/Ecms/GetFileByContractNumber?contractNumber=2026COOPCUA12">2026COOPCUA12 </a>
+                        </td>
+                        <td>
+11/23/2026                        </td>
+                        <td>OCI - Other State Cities                 </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            CITY OF WACO
+                        </td>
+                        <td>91401</td>
+                        <td>
+                                    <a href="/DESContracts/Ecms/GetFileByContractNumber?contractNumber=2026COOPCUA218">2026COOPCUA218 </a>
+                        </td>
+                        <td>
+05/14/2026                        </td>
+                        <td>OCI - Other State Cities                 </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            CITY OF WILSONVILLE
+                        </td>
+                        <td>91462</td>
+                        <td>
+                                    <a href="/DESContracts/Ecms/GetFileByContractNumber?contractNumber=2026COOPCUA250">2026COOPCUA250 </a>
+                        </td>
+                        <td>
+10/28/2026                        </td>
+                        <td>OCI - Other State Cities                 </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            CITY OF WINSTON-SALEM
+                        </td>
+                        <td>91460</td>
+                        <td>
+                                    <a href="/DESContracts/Ecms/GetFileByContractNumber?contractNumber=2026COOPCUA248">2026COOPCUA248 </a>
+                        </td>
+                        <td>
+10/15/2026                        </td>
+                        <td>OCI - Other State Cities                 </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            CITY OF WOODBURN
+                        </td>
+                        <td>91453</td>
+                        <td>
+                                    <a href="/DESContracts/Ecms/GetFileByContractNumber?contractNumber=2026COOPCUA243">2026COOPCUA243 </a>
+                        </td>
+                        <td>
+09/23/2026                        </td>
+                        <td>OCI - Other State Cities                 </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            CORPUS CHRISTI REGIONAL TRANSPORTATION AUTHORITY
+                        </td>
+                        <td>91377</td>
+                        <td>
+                                    <a href="/DESContracts/Ecms/GetFileByContractNumber?contractNumber=2026COOPCUA184">2026COOPCUA184 </a>
+                        </td>
+                        <td>
+04/21/2026                        </td>
+                        <td>OCO - Other State Counties               </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            COUNTY OF MARROW
+                        </td>
+                        <td>91467</td>
+                        <td>
+                                    <a href="/DESContracts/Ecms/GetFileByContractNumber?contractNumber=2026COOPCUA252">2026COOPCUA252 </a>
+                        </td>
+                        <td>
+11/17/2026                        </td>
+                        <td>OCO - Other State Counties               </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            COUNTY OF MAUI
+                        </td>
+                        <td>91452</td>
+                        <td>
+                                    <a href="/DESContracts/Ecms/GetFileByContractNumber?contractNumber=2026COOPCUA242">2026COOPCUA242 </a>
+                        </td>
+                        <td>
+09/10/2026                        </td>
+                        <td>OCO - Other State Counties               </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            COUNTY OF SACRAMENTO
+                        </td>
+                        <td>91355</td>
+                        <td>
+                                    <a href="/DESContracts/Ecms/GetFileByContractNumber?contractNumber=2026COOPCUA49">2026COOPCUA49 </a>
+                        </td>
+                        <td>
+04/03/2026                        </td>
+                        <td>OCO - Other State Counties               </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            DULUTH TRANSIT AUTHORITY
+                        </td>
+                        <td>91446</td>
+                        <td>
+                                    <a href="/DESContracts/Ecms/GetFileByContractNumber?contractNumber=2026COOPCUA238">2026COOPCUA238 </a>
+                        </td>
+                        <td>
+08/24/2026                        </td>
+                        <td>OCI - Other State Cities                 </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            EAGLE VALLEY TRANSPORTATION AUTHORITY
+                        </td>
+                        <td>91373</td>
+                        <td>
+                                    <a href="/DESContracts/Ecms/GetFileByContractNumber?contractNumber=2026COOPCUA63">2026COOPCUA63 </a>
+                        </td>
+                        <td>
+04/14/2026                        </td>
+                        <td>OCO - Other State Counties               </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            EASTERN SIERRA TRANSIT AUTHORITY
+                        </td>
+                        <td>91356</td>
+                        <td>
+                                    <a href="/DESContracts/Ecms/GetFileByContractNumber?contractNumber=2026COOPCUA46">2026COOPCUA46 </a>
+                        </td>
+                        <td>
+04/07/2026                        </td>
+                        <td>OAS - Other State Associations           </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            EASTERN SIERRA TRANSIT AUTHORITY 
+                        </td>
+                        <td>91385</td>
+                        <td>
+                                    <a href="/DESContracts/Ecms/GetFileByContractNumber?contractNumber=2026COOPCUA46">2026COOPCUA46 </a>
+                        </td>
+                        <td>
+04/24/2026                        </td>
+                        <td>OCI - Other State Cities                 </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            EL PASO COUNTY
+                        </td>
+                        <td>91423</td>
+                        <td>
+                                    <a href="/DESContracts/Ecms/GetFileByContractNumber?contractNumber=2026COOPCUA228">2026COOPCUA228 </a>
+                        </td>
+                        <td>
+06/25/2025                        </td>
+                        <td>OCO - Other State Counties               </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            ENTERPRISE SERVICES DEPARTMENT OF
+                        </td>
+                        <td>179  </td>
+                        <td>
+                        </td>
+                        <td>
+                        </td>
+                        <td>AGY - State Agency                       </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            GREAT FALLS TRANSIT DISTRICT
+                        </td>
+                        <td>91380</td>
+                        <td>
+                                    <a href="/DESContracts/Ecms/GetFileByContractNumber?contractNumber=2026COOPCUA134">2026COOPCUA134 </a>
+                        </td>
+                        <td>
+04/21/2026                        </td>
+                        <td>ODI - Other State Districts              </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            GUNNISON VALLEY RURAL TRANSPORTATION AUTHORITY
+                        </td>
+                        <td>91366</td>
+                        <td>
+                                    <a href="/DESContracts/Ecms/GetFileByContractNumber?contractNumber=2026COOPCUA59">2026COOPCUA59 </a>
+                        </td>
+                        <td>
+04/10/2026                        </td>
+                        <td>OCO - Other State Counties               </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            INDIANA UNIVERSITY
+                        </td>
+                        <td>91399</td>
+                        <td>
+                                    <a href="/DESContracts/Ecms/GetFileByContractNumber?contractNumber=2026COOPCUA109">2026COOPCUA109 </a>
+                        </td>
+                        <td>
+05/13/2026                        </td>
+                        <td>OSC - Other State School District        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            INDIANAPOLIS PUBLIC TRANSPORTATION CORPORATION
+                        </td>
+                        <td>91473</td>
+                        <td>
+                                    <a href="/DESContracts/Ecms/GetFileByContractNumber?contractNumber=2026COOPCUA105">2026COOPCUA105 </a>
+                        </td>
+                        <td>
+12/10/2026                        </td>
+                        <td>OCI - Other State Cities                 </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            JACKSON AREA TRANSPORTATION AUTHORITY
+                        </td>
+                        <td>91464</td>
+                        <td>
+                                    <a href="/DESContracts/Ecms/GetFileByContractNumber?contractNumber=2026COOPCUA121">2026COOPCUA121 </a>
+                        </td>
+                        <td>
+11/03/2026                        </td>
+                        <td>OCO - Other State Counties               </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            LANE TRANSIT DISTRICT
+                        </td>
+                        <td>91390</td>
+                        <td>
+                                    <a href="/DESContracts/Ecms/GetFileByContractNumber?contractNumber=2026COOPCUA173">2026COOPCUA173 </a>
+                        </td>
+                        <td>
+05/04/2026                        </td>
+                        <td>ODI - Other State Districts              </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            LIVERMORE AMADOR VALLEY TRANSIT AUTHORITY
+                        </td>
+                        <td>91371</td>
+                        <td>
+                                    <a href="/DESContracts/Ecms/GetFileByContractNumber?contractNumber=2026COOPCUA52">2026COOPCUA52 </a>
+                        </td>
+                        <td>
+04/10/2026                        </td>
+                        <td>OCI - Other State Cities                 </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            LOS ANGELES COUNTY METROPOLITAN TRANSPORTATION AUTHORITY
+                        </td>
+                        <td>91416</td>
+                        <td>
+                                    <a href="/DESContracts/Ecms/GetFileByContractNumber?contractNumber=2026COOPCUA225">2026COOPCUA225 </a>
+                        </td>
+                        <td>
+06/08/2026                        </td>
+                        <td>OCO - Other State Counties               </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            LOWER RIO GRANDE VALLEY DEVELOPMENT COUNCIL
+                        </td>
+                        <td>91456</td>
+                        <td>
+                                    <a href="/DESContracts/Ecms/GetFileByContractNumber?contractNumber=2026COOPCUA191">2026COOPCUA191 </a>
+                        </td>
+                        <td>
+10/07/2026                        </td>
+                        <td>OAS - Other State Associations           </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            MADISON COUNTY MASS TRANSIT DISTRICT
+                        </td>
+                        <td>91455</td>
+                        <td>
+                                    <a href="/DESContracts/Ecms/GetFileByContractNumber?contractNumber=2026COOPCUA245">2026COOPCUA245 </a>
+                        </td>
+                        <td>
+09/30/2026                        </td>
+                        <td>OCO - Other State Counties               </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            MEMPHIS AREA TRANSIT AUTHORITY
+                        </td>
+                        <td>91433</td>
+                        <td>
+                                    <a href="/DESContracts/Ecms/GetFileByContractNumber?contractNumber=2026COOPCUA178">2026COOPCUA178 </a>
+                        </td>
+                        <td>
+07/20/2026                        </td>
+                        <td>OCI - Other State Cities                 </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            MESA COUNTY
+                        </td>
+                        <td>91422</td>
+                        <td>
+                                    <a href="/DESContracts/Ecms/GetFileByContractNumber?contractNumber=2026COOPCUA60">2026COOPCUA60 </a>
+                        </td>
+                        <td>
+06/23/2026                        </td>
+                        <td>OCO - Other State Counties               </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            METRO
+                        </td>
+                        <td>91439</td>
+                        <td>
+                                    <a href="/DESContracts/Ecms/GetFileByContractNumber?contractNumber=2026COOPCUA234">2026COOPCUA234 </a>
+                        </td>
+                        <td>
+08/06/2026                        </td>
+                        <td>OCO - Other State Counties               </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            METROPOLITAN COUNCIL
+                        </td>
+                        <td>91451</td>
+                        <td>
+                                    <a href="/DESContracts/Ecms/GetFileByContractNumber?contractNumber=2026COOPCUA128">2026COOPCUA128 </a>
+                        </td>
+                        <td>
+09/02/2026                        </td>
+                        <td>OCI - Other State Cities                 </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            METROPOLITAN EVANSVILLE TRANSIT SYSTEM
+                        </td>
+                        <td>91409</td>
+                        <td>
+                                    <a href="/DESContracts/Ecms/GetFileByContractNumber?contractNumber=2026COOPCUA221">2026COOPCUA221 </a>
+                        </td>
+                        <td>
+05/29/2026                        </td>
+                        <td>OCI - Other State Cities                 </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            MINOT CITY TRANSIT
+                        </td>
+                        <td>91378</td>
+                        <td>
+                                    <a href="/DESContracts/Ecms/GetFileByContractNumber?contractNumber=2026COOPCUA143">2026COOPCUA143 </a>
+                        </td>
+                        <td>
+04/21/2026                        </td>
+                        <td>OCI - Other State Cities                 </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            MONTACHUSETT REGIONAL TRANSIT AUTHORITY
+                        </td>
+                        <td>91421</td>
+                        <td>
+                                    <a href="/DESContracts/Ecms/GetFileByContractNumber?contractNumber=2026COOPCUA227">2026COOPCUA227 </a>
+                        </td>
+                        <td>
+06/23/2026                        </td>
+                        <td>OCO - Other State Counties               </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            MOUNTAIN LINE
+                        </td>
+                        <td>91441</td>
+                        <td>
+                                    <a href="/DESContracts/Ecms/GetFileByContractNumber?contractNumber=2026COOPCUA9">2026COOPCUA9 </a>
+                        </td>
+                        <td>
+08/12/2026                        </td>
+                        <td>OAS - Other State Associations           </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            MUNCIE INDIANA TRANSIT SYSTEM
+                        </td>
+                        <td>91376</td>
+                        <td>
+                                    <a href="/DESContracts/Ecms/GetFileByContractNumber?contractNumber=2026COOPCUA213">2026COOPCUA213 </a>
+                        </td>
+                        <td>
+04/21/2026                        </td>
+                        <td>OCI - Other State Cities                 </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            MUNICIPALITY OF ANCHORAGE
+                        </td>
+                        <td>91396</td>
+                        <td>
+                                    <a href="/DESContracts/Ecms/GetFileByContractNumber?contractNumber=2026COOPCUA217">2026COOPCUA217 </a>
+                        </td>
+                        <td>
+05/11/2026                        </td>
+                        <td>OCI - Other State Cities                 </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            NANTUCKET REGIONAL TRANSIT AUTHORITY
+                        </td>
+                        <td>91447</td>
+                        <td>
+                                    <a href="/DESContracts/Ecms/GetFileByContractNumber?contractNumber=2026COOPCUA239">2026COOPCUA239 </a>
+                        </td>
+                        <td>
+08/25/2026                        </td>
+                        <td>OCO - Other State Counties               </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            NAPA VALLEY TRANSPORTATION AUTHORITY
+                        </td>
+                        <td>91466</td>
+                        <td>
+                                    <a href="/DESContracts/Ecms/GetFileByContractNumber?contractNumber=2026COOPCUA251">2026COOPCUA251 </a>
+                        </td>
+                        <td>
+11/17/2026                        </td>
+                        <td>OCO - Other State Counties               </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            NORTH CENTRAL REGIONAL TRANSIT DISTRICT
+                        </td>
+                        <td>91408</td>
+                        <td>
+                                    <a href="/DESContracts/Ecms/GetFileByContractNumber?contractNumber=2026COOPCUA149">2026COOPCUA149 </a>
+                        </td>
+                        <td>
+05/28/2026                        </td>
+                        <td>OCO - Other State Counties               </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            PACE NORTHERN ILLINOIS TRANSIT AUTHORITY
+                        </td>
+                        <td>91435</td>
+                        <td>
+                                    <a href="/DESContracts/Ecms/GetFileByContractNumber?contractNumber=2026COOPCUA93">2026COOPCUA93 </a>
+                        </td>
+                        <td>
+07/24/2026                        </td>
+                        <td>OCO - Other State Counties               </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            PARK CITY MUNICIPAL CORPORATION
+                        </td>
+                        <td>91420</td>
+                        <td>
+                                    <a href="/DESContracts/Ecms/GetFileByContractNumber?contractNumber=2026COOPCUA226">2026COOPCUA226 </a>
+                        </td>
+                        <td>
+06/14/2026                        </td>
+                        <td>OCI - Other State Cities                 </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            POCATELLO REGIONAL TRANSIT
+                        </td>
+                        <td>91400</td>
+                        <td>
+                                    <a href="/DESContracts/Ecms/GetFileByContractNumber?contractNumber=2026COOPCUA217">2026COOPCUA217 </a>
+                        </td>
+                        <td>
+05/13/2026                        </td>
+                        <td>OCI - Other State Cities                 </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            REDDING AREA BUS AUTHORITY 
+                        </td>
+                        <td>91384</td>
+                        <td>
+                                    <a href="/DESContracts/Ecms/GetFileByContractNumber?contractNumber=2026COOPCUA45">2026COOPCUA45 </a>
+                        </td>
+                        <td>
+04/24/2026                        </td>
+                        <td>OCI - Other State Cities                 </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            REGENTS OF THE UNIVERSITY OF COLORADO
+                        </td>
+                        <td>91436</td>
+                        <td>
+                                    <a href="/DESContracts/Ecms/GetFileByContractNumber?contractNumber=2026COOPCUA233">2026COOPCUA233 </a>
+                        </td>
+                        <td>
+07/31/2026                        </td>
+                        <td>OSU - Other State University             </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            REGIONAL METROPOLITAN TRANSIT AUTHORITY OF OMAHA
+                        </td>
+                        <td>91426</td>
+                        <td>
+                                    <a href="/DESContracts/Ecms/GetFileByContractNumber?contractNumber=2026COOPCUA145">2026COOPCUA145 </a>
+                        </td>
+                        <td>
+07/06/2026                        </td>
+                        <td>OCI - Other State Cities                 </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            REGIONAL PUBLIC TRANSIT AUTHORITY - VALLEY METRO
+                        </td>
+                        <td>91440</td>
+                        <td>
+                                    <a href="/DESContracts/Ecms/GetFileByContractNumber?contractNumber=2026COOPCUA10">2026COOPCUA10 </a>
+                        </td>
+                        <td>
+08/10/2026                        </td>
+                        <td>OCI - Other State Cities                 </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            REGIONAL TRANSPORTATION COMMISSION OF WASHOE COUNTY
+                        </td>
+                        <td>91386</td>
+                        <td>
+                                    <a href="/DESContracts/Ecms/GetFileByContractNumber?contractNumber=2026COOPCUA153">2026COOPCUA153 </a>
+                        </td>
+                        <td>
+04/24/2026                        </td>
+                        <td>OCO - Other State Counties               </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            ROCHESTER GENESEE REGIONAL TRANSPORTATION AUTHORITY
+                        </td>
+                        <td>91477</td>
+                        <td>
+                                    <a href="/DESContracts/Ecms/GetFileByContractNumber?contractNumber=2026COOPCUA155">2026COOPCUA155 </a>
+                        </td>
+                        <td>
+12/16/2026                        </td>
+                        <td>OCO - Other State Counties               </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            ROGUE VALLEY TRANSPORTATION DISTRICT
+                        </td>
+                        <td>91374</td>
+                        <td>
+                                    <a href="/DESContracts/Ecms/GetFileByContractNumber?contractNumber=2026COOPCUA172">2026COOPCUA172 </a>
+                        </td>
+                        <td>
+04/14/2026                        </td>
+                        <td>ODI - Other State Districts              </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            ROUTT COUNTY
+                        </td>
+                        <td>91414</td>
+                        <td>
+                                    <a href="/DESContracts/Ecms/GetFileByContractNumber?contractNumber=2026COOPCUA67">2026COOPCUA67 </a>
+                        </td>
+                        <td>
+06/04/2026                        </td>
+                        <td>OCO - Other State Counties               </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            SAN FRANCISCO MUNICIPAL TRANSPORTATION AGENCY
+                        </td>
+                        <td>91367</td>
+                        <td>
+                                    <a href="/DESContracts/Ecms/GetFileByContractNumber?contractNumber=2026COOPCUA35">2026COOPCUA35 </a>
+                        </td>
+                        <td>
+04/10/2026                        </td>
+                        <td>OCO - Other State Counties               </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            SAN JOAQUIN REGIONAL TRANSIT DISRICT 
+                        </td>
+                        <td>91387</td>
+                        <td>
+                                    <a href="/DESContracts/Ecms/GetFileByContractNumber?contractNumber=2026COOPCUA214">2026COOPCUA214 </a>
+                        </td>
+                        <td>
+04/24/2026                        </td>
+                        <td>ODI - Other State Districts              </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            SAN LUIS OBISPO REGIONAL TRANSIT AUTHORITY
+                        </td>
+                        <td>91395</td>
+                        <td>
+                                    <a href="/DESContracts/Ecms/GetFileByContractNumber?contractNumber=2026COOPCUA20">2026COOPCUA20 </a>
+                        </td>
+                        <td>
+05/11/2026                        </td>
+                        <td>OCO - Other State Counties               </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            SANTA CRUZ METROPOLITAN TRANSIT DISTRICT 
+                        </td>
+                        <td>91383</td>
+                        <td>
+                                    <a href="/DESContracts/Ecms/GetFileByContractNumber?contractNumber=2026COOPCUA29">2026COOPCUA29 </a>
+                        </td>
+                        <td>
+04/22/2026                        </td>
+                        <td>ODI - Other State Districts              </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            SOLANO COUNTY TRANSIT
+                        </td>
+                        <td>91407</td>
+                        <td>
+                                    <a href="/DESContracts/Ecms/GetFileByContractNumber?contractNumber=2026COOPCUA22">2026COOPCUA22 </a>
+                        </td>
+                        <td>
+05/27/2026                        </td>
+                        <td>OCO - Other State Counties               </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            SONOMA COUNTY TRANSIT
+                        </td>
+                        <td>91372</td>
+                        <td>
+                                    <a href="/DESContracts/Ecms/GetFileByContractNumber?contractNumber=2026COOPCUA39">2026COOPCUA39 </a>
+                        </td>
+                        <td>
+04/10/2026                        </td>
+                        <td>OCO - Other State Counties               </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            SOUTH CENTRAL REGIONAL TRANSIT DISTRICT
+                        </td>
+                        <td>91360</td>
+                        <td>
+                                    <a href="/DESContracts/Ecms/GetFileByContractNumber?contractNumber=2026COOPCUA212">2026COOPCUA212 </a>
+                        </td>
+                        <td>
+04/10/2026                        </td>
+                        <td>ODI - Other State Districts              </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            SOUTHERN TETON AREA RAPID TRANSIT 
+                        </td>
+                        <td>91388</td>
+                        <td>
+                                    <a href="/DESContracts/Ecms/GetFileByContractNumber?contractNumber=2026COOPCUA209">2026COOPCUA209 </a>
+                        </td>
+                        <td>
+04/24/2026                        </td>
+                        <td>OCI - Other State Cities                 </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            STATE OF HAWAII PROCUREMENT OFFICE
+                        </td>
+                        <td>91412</td>
+                        <td>
+                                    <a href="/DESContracts/Ecms/GetFileByContractNumber?contractNumber=2026COOPCUA223">2026COOPCUA223 </a>
+                        </td>
+                        <td>
+12/11/2026                        </td>
+                        <td>OSA - Other State Agencies               </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            TAHOE TRANSPORTATION DISTRICT
+                        </td>
+                        <td>91398</td>
+                        <td>
+                                    <a href="/DESContracts/Ecms/GetFileByContractNumber?contractNumber=2026COOPCUA152">2026COOPCUA152 </a>
+                        </td>
+                        <td>
+05/13/2026                        </td>
+                        <td>ODI - Other State Districts              </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            TETON VILLAGE ASSOCIATION
+                        </td>
+                        <td>91410</td>
+                        <td>
+                                    <a href="/DESContracts/Ecms/GetFileByContractNumber?contractNumber=2026COOPCUA222">2026COOPCUA222 </a>
+                        </td>
+                        <td>
+05/02/2026                        </td>
+                        <td>OAS - Other State Associations           </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            TOLEDO AREA REGIONAL TRANSIT AUTHORITY
+                        </td>
+                        <td>91427</td>
+                        <td>
+                                    <a href="/DESContracts/Ecms/GetFileByContractNumber?contractNumber=2026COOPCUA230">2026COOPCUA230 </a>
+                        </td>
+                        <td>
+07/06/2026                        </td>
+                        <td>OCI - Other State Cities                 </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            TOWN OF BRECKENRIDGE
+                        </td>
+                        <td>91417</td>
+                        <td>
+                                    <a href="/DESContracts/Ecms/GetFileByContractNumber?contractNumber=2026COOPCUA64">2026COOPCUA64 </a>
+                        </td>
+                        <td>
+06/10/2026                        </td>
+                        <td>OCI - Other State Cities                 </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            TOWN OF VAIL
+                        </td>
+                        <td>91470</td>
+                        <td>
+                                    <a href="/DESContracts/Ecms/GetFileByContractNumber?contractNumber=2026COOPCUA253">2026COOPCUA253 </a>
+                        </td>
+                        <td>
+12/01/2026                        </td>
+                        <td>OCI - Other State Cities                 </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            TRI-COUNTY METROPOLITAN TRANSPORTATION DISTRICT OF OREGON
+                        </td>
+                        <td>91418</td>
+                        <td>
+                                    <a href="/DESContracts/Ecms/GetFileByContractNumber?contractNumber=2026COOPCUA170">2026COOPCUA170 </a>
+                        </td>
+                        <td>
+06/10/2026                        </td>
+                        <td>OCO - Other State Counties               </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            TULARE COUNTY REGIONAL TRANSIT AGENCY
+                        </td>
+                        <td>91432</td>
+                        <td>
+                                    <a href="/DESContracts/Ecms/GetFileByContractNumber?contractNumber=2026COOPCUA231">2026COOPCUA231 </a>
+                        </td>
+                        <td>
+07/15/2026                        </td>
+                        <td>OCO - Other State Counties               </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            UTAH DEPARTMENT OF TRANSPORTATION
+                        </td>
+                        <td>91406</td>
+                        <td>
+                                    <a href="/DESContracts/Ecms/GetFileByContractNumber?contractNumber=2026COOPCUA220">2026COOPCUA220 </a>
+                        </td>
+                        <td>
+05/19/2026                        </td>
+                        <td>OAS - Other State Associations           </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            VALLEY REGIONAL TRANSIT
+                        </td>
+                        <td>91359</td>
+                        <td>
+                                    <a href="/DESContracts/Ecms/GetFileByContractNumber?contractNumber=2026COOPCUA92">2026COOPCUA92 </a>
+                        </td>
+                        <td>
+04/10/2026                        </td>
+                        <td>OCO - Other State Counties               </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            VIA METROPOLITAN TRANSIT
+                        </td>
+                        <td>91444</td>
+                        <td>
+                                    <a href="/DESContracts/Ecms/GetFileByContractNumber?contractNumber=2026COOPCUA181">2026COOPCUA181 </a>
+                        </td>
+                        <td>
+08/17/2026                        </td>
+                        <td>OCI - Other State Cities                 </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            WESTERN CONTRA COSTA TRANSIT AUTHORITY
+                        </td>
+                        <td>91468</td>
+                        <td>
+                                    <a href="/DESContracts/Ecms/GetFileByContractNumber?contractNumber=2026COOPCUA28">2026COOPCUA28 </a>
+                        </td>
+                        <td>
+11/19/2026                        </td>
+                        <td>OCO - Other State Counties               </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            WESTERN RESERVE TRANSIT AUTHORITY
+                        </td>
+                        <td>91368</td>
+                        <td>
+                                    <a href="/DESContracts/Ecms/GetFileByContractNumber?contractNumber=2026COOPCUA163">2026COOPCUA163 </a>
+                        </td>
+                        <td>
+04/10/2026                        </td>
+                        <td>OCO - Other State Counties               </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            WOODS HOLE STEAMSHIP AUTHORITY
+                        </td>
+                        <td>91454</td>
+                        <td>
+                                    <a href="/DESContracts/Ecms/GetFileByContractNumber?contractNumber=2026COOPCUA244">2026COOPCUA244 </a>
+                        </td>
+                        <td>
+09/24/2026                        </td>
+                        <td>OAS - Other State Associations           </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            WORCESTER REGIONAL TRANSIT AUTHORITY
+                        </td>
+                        <td>91402</td>
+                        <td>
+                                    <a href="/DESContracts/Ecms/GetFileByContractNumber?contractNumber=2026COOPCUA111">2026COOPCUA111 </a>
+                        </td>
+                        <td>
+05/13/2026                        </td>
+                        <td>OCI - Other State Cities                 </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            YOLO COUNTY TRANSPORATION DISTRICT
+                        </td>
+                        <td>91392</td>
+                        <td>
+                                    <a href="/DESContracts/Ecms/GetFileByContractNumber?contractNumber=2026COOPCUA34">2026COOPCUA34 </a>
+                        </td>
+                        <td>
+05/04/2026                        </td>
+                        <td>ODI - Other State Districts              </td>
+                    </tr>
+            </tbody>
+        </table>
+    </div>
+</div>
+
+
+        <hr />
+        <div class="alert alert-warning" role="alert">
+            <hr />
+            <div class="row">
+                <div class="col-md-4">
+                    <a href="/DESContracts/Home/Contact" class="alert-link"><i class="fa fa-eye"></i> Find a Contracts Specialist</a>
+                </div>
+            </div>
+        </div>
+        <hr />
+    </div>
+    <div id="loadingComplete" aria-live="assertive">
+    </div>
+    <!-- DES Standard Footer -->
+    <footer>
+        <div class="gradientBar"></div>
+        <div class="row footerContent">
+            <div class="col-md-6 footerLeft">
+                <a href="https://des.wa.gov/" target="_blank" aria-label="Link to DES home page">DES Home</a>
+                | <a href="https://des.wa.gov/about/contact-us" target="_blank" aria-label="Link to DES contact us page">Contact Us</a>
+                | <a href="https://des-tech-support.des.wa.gov/hc/en-us/requests/new?ticket_form_id=4442819837335" target="_blank" aria-label="Link to send email to DES Help Desk">Help</a>
+                | <a href="https://des.wa.gov/about/contact-us/privacy-policy" target="_blank" aria-label="Link to DES privacy policy page">Privacy Policy</a>
+
+            </div>
+            <div class="col-md-6 footerRight">
+                © Copyright 2026 - Department of Enterprise Services
+            </div>
+        </div>
+    </footer>
+    <div id="offlineBanner" class="fade" style="position:fixed;bottom:0;left:0;right:0;text-align:center;vertical-align:middle;height:20px;background:red;color:white;font-weight:bold;z-index:9999;">
+
+        <i class="fa fa-ban"></i> Network Connection
+
+    </div>
+    
+
+    <!-- End Content Container -->
+    <!-- Load Scripts Here -->
+
+    
+
+
+    
+
+
+
+    
+    
+
+    
+    
+    
+    
+    <!-- Layout Specific Script -->
+    
+</body>
+</html>

@@ -2,7 +2,7 @@
 
 These sites bar automated reading, ask for a sign-in or show a person check, so Agora never downloads them. Open each one, save the page or file, and attach it in the project. Written by `npm run index:links`.
 
-## The short list: 34 documents that would help most
+## The short list: 27 documents that would help most
 
 If there is time for only a few, save these, from the top.
 
@@ -27,21 +27,14 @@ If there is time for only a few, save these, from the top.
 - [ ] [Montgomery County: COMCOR 11B, section](https://codelibrary.amlegal.com/codes/montgomerycounty/latest/montgomeryco_md_comcor/0-0-0-4495), Washington DC. Montgomery County, Maryland: its procurement regulations
 - [ ] [City of Johns Creek: City of Johns Creek Purchasing Policy](https://johnscreekga.gov/app/uploads/2024/03/purchasing-policy.pdf), Atlanta. Johns Creek, Georgia: no rules on file
 - [ ] [Texas SmartBuy Membership Program (formerly State of Texas CO-OP)](https://www.txsmartbuy.gov/member_search), TX. Member list, Texas SmartBuy (state co-op). Press the button Active List (CSV).
-- [ ] [BuyBoard, National Purchasing Cooperative](https://app.buyboard.com/Reports/CurrentCustomers_All.pdf), All states outside Texas. Texas agencies join the separate Local Government Purchasing Cooperative. Member list, BuyBoard. Open the PDF. One name a line, no types.
 - [ ] [Cooperative Purchasing Venture (CPV)](https://mn.gov/admin-stat/osp/download/cpvusers.csv), Minnesota; entities another state authorizes to use its contracts may also join. Member list, Minnesota Cooperative Purchasing Venture. The link is the file.
 - [ ] [State of Ohio Cooperative Purchasing Program](https://apps.das.ohio.gov/CoopMap/districtMap.aspx), Ohio. Member list, Ohio state co-op program. Use County Report or District Report.
-- [ ] [HGACBuy](https://hgacbuy.org/about/end-users), Texas and other states. No list of states is given. Member list, HGACBuy end users. Pick a state; the table shows name, county, city, state and type.
-- [ ] [Sourcewell: Member lookup, ten agencies a page](https://www.sourcewell-mn.gov/lookup). Member list, Sourcewell. A lookup, 10 agencies a page. Ask Sourcewell for a file.
 - [ ] [Massachusetts Higher Education Consortium (MHEC)](https://private.mhec.net/ListMembersConsortium.aspx), MA, CT, ME, NH, RI, VT. Member list, Massachusetts Higher Education Consortium. Open and save the page.
 - [ ] [Indiana road salt program (state quantity purchase agreements)](https://secure.in.gov/dA/86689a408e/Local-Entities-and-Other-State-Agencies-OSA-Tonnage-Commitments-and-Delivery-Information-8.5.xlsx?language_id=1), Indiana. Member list, Indiana road salt 2025-26. The link is the file.
-- [ ] [North Carolina Procurement Alliance (school nutrition)](https://www.dpi.nc.gov/3-directory-member-districts092025xlsx/download?attachment), North Carolina. Member list, North Carolina Procurement Alliance (school food). The link is the file.
 - [ ] [Texas 20 child nutrition purchasing cooperative](https://4.files.edl.io/5c11/08/13/26/192825-a5b4aede-2492-4027-93b9-3acb7c2578d9.xlsx), TX. Member list, Texas 20 food co-op. The link is the file.
-- [ ] [Louisiana Cooperative Purchasing Commission (LACPC), run by LaMATS](https://www.lamats.net/lacpcmembers), Louisiana. Member list, LaMATS co-op (LACPC). Scroll the whole page.
-- [ ] [Wisconsin School Nutrition Purchasing Cooperative (WiSNP)](https://dpi.state.wi.us/media/27147), Wisconsin. Member list, Wisconsin school buying groups. Open the page and press download.
 - [ ] [Wisconsin School Nutrition Purchasing Cooperative (WiSNP)](https://drive.google.com/file/d/15l_cadyTdkTKExg0iapEMzm99iNiM6jp/view?usp=sharing), Wisconsin. Member list, Wisconsin School Nutrition Purchasing Cooperative. Open the PDF.
-- [ ] [MRSC Rosters (shared small works, consultant and vendor rosters)](https://www.mrscrosters.org/participating-agencies), Washington. Member list, MRSC Rosters (vendor lists, not a contract co-op). Open and save the page.
 
-## Next: 159 that a rule or an agency's page in Agora already names
+## Next: 166 that a rule or an agency's page in Agora already names
 
 - [ ] [City of Peoria: Peoria Code of Ordinances, §26-118 — Cooperative purchasing](https://codelibrary.amlegal.com/codes/peoriaaz/latest/peoria_az/0-0-0-46694). Not downloaded yet
 - [ ] [City of Peoria: Peoria Code of Ordinances, Chapter 26, §26-114 — Small dollar purchase procedures](https://codelibrary.amlegal.com/codes/peoriaaz/latest/peoria_az/0-0-0-46675). Not downloaded yet
@@ -152,6 +145,7 @@ If there is time for only a few, save these, from the top.
 - [ ] [Bexar County: Administrative Policy No. 8.1, Procurement of Goods/Commodities, Equipment, Information Technology, Professional and Personal Services, Maintenance and Construction](https://www.bexar.org/DocumentCenter/View/13194/Bexar-County-Administrative-Policy-81-Purchase-of-Goods-and-Services-and-Procurement-of-Professional), San Antonio. The site refused (429)
 - [ ] [St. Charles County: County code, purchasing sections (Ord. No. 16-030)](https://ecode360.com/27751441), St. Louis. The site isn't open to this session
 - [ ] [Virginia Beach City Public Schools: Policy 3-32: Emergency/Small/Sole Source Purchases](https://schoolboard.vbschools.com/policies/section-3/3-32), Virginia Beach-Norfolk. The site refused (403)
+- [ ] [Ala. Code 16-13B-2 (LegalFix copy, undated)](https://www.legalfix.com/statutes/state-codes/alabama/title-16/chapter-13b/section-16-13b-2), Alabama. The site's robots.txt bars this page
 - [ ] [Ala. Code 41-16-51 (Justia copy, 2024 code)](https://law.justia.com/codes/alabama/title-41/chapter-16/article-3/section-41-16-51), Alabama. Not downloaded yet
 - [ ] [City of Maricopa: Maricopa City Code, chapter 3.65](https://maricopa.municipal.codes/MCC/3.65.050), Phoenix. A web page. Not saved yet
 - [ ] [City of Maricopa: Maricopa City Code, chapter 3.65](https://maricopa.municipal.codes/MCC/3.65.030), Phoenix. A web page. Not saved yet
@@ -165,7 +159,10 @@ If there is time for only a few, save these, from the top.
 - [ ] [Ark. Code 22-9-203 (FindLaw copy, current to March 28, 2024)](https://codes.findlaw.com/ar/title-22-public-property/ar-code-sect-22-9-203/), Arkansas. Not downloaded yet
 - [ ] [Ark. Code 6-21-305 (FindLaw copy, current to March 28, 2024)](https://codes.findlaw.com/ar/title-6-education/ar-code-sect-6-21-305/), Arkansas. Not downloaded yet
 - [ ] [PCC 20162, Clearlake municipal code host](https://clearlake.municipal.codes/CA/PCC/20162), California. Not downloaded yet
+- [ ] [PCC Article 3.5 Counties, Sierra County code host](https://sierra.county.codes/CA/PCC/D2-P3-C1-A3.5), California. The site's robots.txt bars this page
 - [ ] [D.C. Code 2-354.07 (FindLaw copy, current as of 2024-01-01)](https://codes.findlaw.com/dc/division-i-government-of-district/dc-code-sect-2-354-07/), District of Columbia. Not downloaded yet
+- [ ] [D.C. Code 2-354.10](https://code.dccouncil.gov/us/dc/council/code/sections/2-354.10), District of Columbia. The site's robots.txt bars this page
+- [ ] [D.C. Code 2-354.11](https://code.dccouncil.gov/us/dc/council/code/sections/2-354.11), District of Columbia. The site's robots.txt bars this page
 - [ ] [D.C. Code 38-1802.04 (FindLaw copy, current as of 2024-01-01)](https://codes.findlaw.com/dc/division-vi-education-libraries-and-public-institutions/dc-code-sect-38-1802-04/), District of Columbia. Not downloaded yet
 - [ ] [District of Columbia (Office of Contracting and Procurement): D.C. Code title 2, chapter 3A, Procurement Practices Reform](https://code.dccouncil.gov/us/dc/council/code/titles/2/chapters/3A/index.full.html), Washington DC. Site bars Claude's reader; save by hand
 - [ ] [O.C.G.A. 36-35-3 (Justia copy, 2022 code)](https://law.justia.com/codes/georgia/2022/title-36/chapter-35/section-36-35-3/), Georgia. Not downloaded yet
@@ -174,8 +171,10 @@ If there is time for only a few, save these, from the top.
 - [ ] [Indiana Code 5-22-17-9 (FindLaw copy, current as of January 1, 2026)](https://codes.findlaw.com/in/title-5-state-and-local-administration/in-code-sect-5-22-17-9/), Indiana. Not downloaded yet
 - [ ] [Indiana Code 5-22-4-7 (Justia copy)](https://law.justia.com/codes/indiana/title-5/article-22/chapter-4/section-5-22-4-7), Indiana. Not downloaded yet
 - [ ] [Indiana Code 5-22-8-3 (FindLaw copy, current as of January 1, 2026)](https://codes.findlaw.com/in/title-5-state-and-local-administration/in-code-sect-5-22-8-3/), Indiana. Not downloaded yet
+- [ ] [12 Miss. Admin. Code Part 6, Rule 2.104, Certified Purchasing Office (Justia copy, current through June 12, 2025)](https://regulations.justia.com/states/mississippi/title-12/part-6/chapter-2/section-12-6-2-104), Mississippi. The site refused (403)
 - [ ] [Miss. Code 21-17-5 (Justia copy, 2019 code; newer versions exist)](https://law.justia.com/codes/mississippi/2019/title-21/chapter-17/section-21-17-5), Mississippi. Not downloaded yet
 - [ ] [Miss. Code 31-7-1 (FindLaw copy, current to January 1, 2025)](https://codes.findlaw.com/ms/title-31-public-business-bonds-and-obligations/ms-code-sect-31-7-1/), Mississippi. Not downloaded yet
+- [ ] [1.4.1 NMAC, state Procurement Code regulations](https://www.srca.nm.gov/parts/title01/01.004.0001.html), New Mexico. The site refused (403)
 - [ ] [City of New York: Rules in the online code](https://codelibrary.amlegal.com/codes/newyorkcity/latest/NYCrules/0-0-0-21971), New York. This code site is not read by our tools
 - [ ] [Ohio Revised Code 153.71](https://codes.ohio.gov/ohio-revised-code/section-153.71), Ohio. Not downloaded yet
 - [ ] [Ohio Revised Code 713.23](https://codes.ohio.gov/ohio-revised-code/section-713.23), Ohio. Not downloaded yet
@@ -202,8 +201,9 @@ If there is time for only a few, save these, from the top.
 - [ ] [Arizona Fire and Medical Authority: Not found](https://www.afma.az.gov/), Phoenix. the site's robots file bars Claude; a person can look for the procurement policy, for example in the August 10, 2023 Governance and Legislative Committee packet
 - [ ] [Deer Valley Unified School District: portal.dvusd.org](https://portal.dvusd.org/cms/browser/file/secure/44279), Phoenix. Finance and Accounting Handbook; the site's robots file bars Claude, so it was skipped
 - [ ] [Town of Gilbert: gilbert.granicus.com](https://gilbert.granicus.com/GeneratedAgendaViewer.php?view_id=6&clip_id=559), Phoenix. The agenda host bars automated readers; on this host save the December 15, 2026 council item amending the purchasing code, with its ordinance and staff report
+- [ ] [Montana Municipal Officials Handbook, chapter 6 (2026), Montana State University Extension](https://www.montana.edu/extension/localgov/resourcesandhandouts/referencedocuments/municipalofficialshandbook/Part%20I%20Ch%206%20MOH%202026.pdf), Montana. The site's robots.txt bars this page
 
-## The other 625, most useful first
+## The other 721, most useful first
 
 - [ ] [City of Sandy Springs: Procurement portal](https://sandysprings.bonfirehub.com/portal), Atlanta. The site's robots.txt bars this page
 - [ ] [Cobb County: Procurement Services page](https://cobbcounty.org/procurement-services), Atlanta. County robots file names ClaudeBot, Claude-Web and anthropic-ai as barred
@@ -343,7 +343,10 @@ If there is time for only a few, save these, from the top.
 - [ ] [Greater Cleveland Regional Transit Authority: Ohio R.C. 306.43](https://codes.ohio.gov/assets/laws/revised-code/authenticated/3/306/306.43/9-23-2026/306.43-9-23-2026.pdf), Cleveland. Found by search, not read. Site rules could not be read or bar it (barred)
 - [ ] [Northeast Ohio Regional Sewer District: Ohio R.C. 6119.10](https://codes.ohio.gov/ohio-revised-code/section-6119.10), Cleveland. Found by search, not read. Site rules could not be read or bar it (barred)
 - [ ] [74 O.S. 85.12 (2023 publisher copy)](https://law.justia.com/codes/oklahoma/title-74/section-74-85-12/), Oklahoma. Not downloaded yet
+- [ ] [Bill summary, Oklahoma HB 2743 (2025)](https://policyrisk.com/state-bill/OK-HB2743-2026), Oklahoma. The site refused (403)
 - [ ] [Pennsylvania Bulletin: Notice 26-1830 likely 2027 bid thresholds (unconfirmed, page not opened)](https://www.pacodeandbulletin.gov/secure/pabulletin/data/vol56/56-50/1830.html), Pennsylvania. A web page, with no file to download
+- [ ] [Rhode Island Division of Purchases, MPA FAQs](https://ridop.ri.gov/master-price-agreements/mpa-faqs), Rhode Island. The site refused (403)
+- [ ] [CTAS Purchasing in County Education Departments](https://ctas.tennessee.edu/node/917/printable/pdf), Tennessee. The site's robots.txt bars this page
 - [ ] [Equalis Group: Equalis agreement (City of Schertz packet)](https://public.destinyhosted.com/scherdocs/2023/CC/20230815_530/2523_Agreement-Equalis-Group-Master-Intergovernmental-Cooperative-Purchasing-2023.05.22.pdf), Texas. The site's robots.txt bars this page
 - [ ] [Texas DIR Cooperative Contracts (technology): DIR contract page DIR-CPO-5647](https://dir.texas.gov/contracts/dir-cpo-5647), Texas. The site's robots.txt bars this page
 - [ ] [Texas DIR Cooperative Contracts (technology): DIR Procurement Professional's Guide](https://dir.texas.gov/it-solutions-and-services/buying-through-dir/procurement-professionals-guide-dir), Texas. The site's robots.txt bars this page
@@ -366,7 +369,9 @@ If there is time for only a few, save these, from the top.
 - [ ] [North Central Texas Council of Governments (NCTCOG): TXShare Master Interlocal Purchasing Agreement (copy in another Texas government's July 2, 2026 agenda; participant name illegible)](https://public.destinyhosted.com/burnemindocs/2026/Spec/20260702_4586/minutes/1574_TXShare_Master_Agreement.pdf), Dallas-Fort Worth. The site's robots.txt bars this page
 - [ ] [Plano ISD: 1GPA evidence for Plano ISD](https://www.pisd.edu/departments-66/purchasing-services/purchasing-cooperatives), Dallas-Fort Worth. The site refused (403)
 - [ ] [Richardson ISD: 'Bid Awarded Vendors' spreadsheets for 2021-22 and 2022-23](https://web.risd.org/purchasing/wp-content/uploads/2023/06/ABVR-2022-23-webpage.xlsx), Dallas-Fort Worth. The site refused (403)
+- [ ] [Vermont Buildings and General Services, statewide contracts for municipalities](https://bgs.vermont.gov/node/4790), Vermont. The site's robots.txt bars this page
 - [ ] [State Auditor: Vermont State Auditor, VT Contracting Updates](https://auditor.vermont.gov/sites/auditor/files/documents/2.VT%20Contracting%20Updates.pdf), Vermont. The site's robots.txt bars this page
+- [ ] [Wisconsin Public Radio, 12-14-2023](https://www.wpr.org/education/wisconsin-school-districts-comply-competitive-bidding-requirements), Wisconsin. The site's robots.txt bars this page
 - [ ] [Wyoming Statutes 9-2-3204 (2025 publisher copy)](https://law.justia.com/codes/wyoming/title-9/chapter-2/article-32/section-9-2-3204), Wyoming. Not downloaded yet
 - [ ] [Rockdale County: Equal Business Opportunity presentation](https://rockdalecountyga.gov/wp-content/uploads/2024/07/EBO-Power-Point-Presentation.pdf), Atlanta. Its robots file bars Claude
 - [ ] [Massachusetts Bay Transportation Authority (MBTA): Bids and Solicitations page](https://www.mbta.com/business/bids-solicitations), Boston. The site's robots.txt bars this page
@@ -418,20 +423,24 @@ If there is time for only a few, save these, from the top.
 - [ ] [Maricopa County: Second source: County FAQ](https://www.maricopa.gov/2365/FAQs), Phoenix. The site's robots.txt bars this page
 - [ ] [Arizona law: A.R.S. 41-4401](https://www.azleg.gov/ars/41/04401.htm), Phoenix. The site shows a person check
 - [ ] [City of Glendale: Sourcewell evidence for City of Glendale](https://public.destinyhosted.com/glenddocs/2026/AACC/20260414_5946/12815_Unmanned_Vehicle_Technologies_LLC.pdf), Phoenix. The site's robots.txt bars this page
+- [ ] [CUCCAC Frequently Asked Questions, revised Aug 22, 2025](https://www.sco.ca.gov/Files-ARD-Local/item_8a_cuccac_faqs.pdf), California. The site's robots.txt bars this page
 - [ ] [City of Aurora: Colorado state price agreements evidence for City of Aurora](https://www.goaurora.org/common/pages/GetFile.ashx?key=6XBBAVeO), Denver. The site's robots.txt bars this page
 - [ ] [Accela, Inc. v. Sarasota County (Fla. 2d DCA 2008)](https://law.justia.com/cases/florida/second-district-court-of-appeal/2008/2d06-2289-and-06-2195.html), Florida. Not downloaded yet
 - [ ] [Georgia Constitution, Article IX (Justia copy)](https://law.justia.com/constitution/georgia/conart9.html), Georgia. Not downloaded yet
+- [ ] [House Bill 137 as passed House and Senate, 2025 (Legiplex copy)](https://app.legiplex.com/ga/legislature/2025/2025-r/bills/hb137/drafts-latest), Georgia. The site's robots.txt bars this page
 - [ ] [Michigan Compiled Laws 18.1261](https://www.legislature.mi.gov/documents/mcl/pdf/mcl-18-1261.pdf), Michigan. Not downloaded yet
 - [ ] [Michigan Compiled Laws 224.19c](https://legislature.mi.gov/documents/mcl/pdf/MCL-224-19C.pdf), Michigan. Not downloaded yet
 - [ ] [Michigan Compiled Laws 280.221](https://ombudsman.legislature.mi.gov/documents/mcl/pdf/MCL-280-221.pdf), Michigan. Not downloaded yet
 - [ ] [Michigan Compiled Laws 380.1267; 2026-27 amount from Clark Hill notice, November 6, 2026](https://www.legislature.mi.gov/documents/mcl/pdf/mcl-380-1267.pdf), Michigan. Not downloaded yet
 - [ ] [Michigan Compiled Laws 380.1274; 2026-27 amount from Clark Hill notice, November 6, 2026](https://ombudsman.legislature.mi.gov/documents/mcl/pdf/MCL-380-1274.pdf), Michigan. Not downloaded yet
 - [ ] [Michigan Compiled Laws 45.85](https://www.legislature.mi.gov/documents/mcl/pdf/mcl-45-85.pdf), Michigan. Not downloaded yet
+- [ ] [NASPO state survey, Montana](https://www.naspo.org/research-and-innovation/rosp/montana), Montana. The site refused (403)
 - [ ] [OMNIA Partners, Public Sector: OMNIA federal and grant funding page](https://www.omniapartners.com/resources/public-sector-resources/federal-grant-funding), National. A web page. Not saved yet
 - [ ] [General Municipal Law section 104-b, NY Senate site](https://www.nysenate.gov/legislation/laws/GMU/104-B), New York. Not downloaded yet
 - [ ] [General Municipal Law section 104, NY Senate site](https://nysenate.gov/legislation/laws/GMU/104), New York. Not downloaded yet
 - [ ] [General Municipal Law section 119-o, NY Senate site](https://www.nysenate.gov/legislation/laws/GMU/119-O), New York. Not downloaded yet
 - [ ] [U.S. Elevator Corp. v. City of Tulsa, Oklahoma Supreme Court, 1980](https://law.justia.com/cases/oklahoma/supreme-court/1980/4758-1.html), Oklahoma. Not downloaded yet
+- [ ] [CTAS dollar threshold chart (University of Tennessee), dated 2024-08-24](https://ctas.tennessee.edu/node/918/printable/pdf), Tennessee. The site's robots.txt bars this page
 - [ ] [1GPA (1 Government Procurement Alliance): 1GPA membership agreement, Galveston ISD](https://meetings.boardbook.org/Documents/DownloadPDF/ba97636a-de30-4830-be81-95716eb758f3?org=1941), Texas. Not downloaded yet
 - [ ] [BuyBoard (The Local Government Purchasing Cooperative): Collin County court order 2025-598-06-23](https://eagenda.collincountytx.gov/docs/2025/CC/20250623_3102/58226%5F598%20%2D%2058226%2Epdf), Texas. A web page. Not saved yet
 - [ ] [Equalis Group: Equalis agreement, Denton ISD](https://meetings.boardbook.org/Documents/DownloadPDF/8e92b022-c363-432f-98e1-2ef6a9c63f1a?org=949), Texas. Not downloaded yet
@@ -472,6 +481,7 @@ If there is time for only a few, save these, from the top.
 - [ ] [Education Service Center Region 10: Frisco ISD agenda item on R10MRPC](https://meetings.boardbook.org/Documents/DownloadPDF/c43664b4-6d18-470f-b5cc-d7b46dd7533f?org=2014), Dallas-Fort Worth. Not downloaded yet
 - [ ] [Education Service Center Region 10: R10MRPC SY 2025-26 packet, Celina ISD](https://meetings.boardbook.org/Documents/DownloadPDF/9ce6d5b0-f71f-466a-a791-34fc2ca09210?org=758), Dallas-Fort Worth. Not downloaded yet
 - [ ] [No administrator; ESC Region 11 is fiscal agent: EPCNT Master Agreement and Exhibits A, B](https://meetings.boardbook.org/Documents/DownloadPDF/cd245170-05d5-48f4-862d-2fe639c4cf22?org=1294), Dallas-Fort Worth. Not downloaded yet
+- [ ] [NASPO state practices survey, Vermont (shows the older $100,000 limit)](https://www.naspo.org/research-and-innovation/rosp/vermont), Vermont. The site refused (403)
 - [ ] [Arlington ISD: Arlington ISD Update 117, Board Meeting Policy Addendum Packet — CH(LOCAL), CH(LEGAL)](https://www.aisd.net/wp-content/files/August-5-2021-Board-Meeting-Policy-Addendum-Packet.pdf). The site refused (403)
 - [ ] [Castle Rock: Castle Rock Municipal Code Chapter 3.02 — Procurement Code](https://library.municode.com/co/castle_rock/codes/municipal_code?nodeId=TIT3REFI_CH3.02PRCO_3.02.080PUAPCOEX). Not downloaded yet
 - [ ] [City of Irving: City of Irving Code of Ordinances, Chapter 16, Article II — Purchasing](https://ecode360.com/45691503). Not downloaded yet
@@ -727,20 +737,40 @@ If there is time for only a few, save these, from the top.
 - [ ] [Fairfax County Public Schools: FCPS procurement services page](https://www.fcps.edu/get-involved/procurement-services), Washington DC. The site's robots.txt bars this page
 - [ ] [Fairfax County Public Schools: FCPS purchasing and contracts page](https://FCPS.EDU/get-involved/doing-business-fcps/purchasing-and-contracts), Washington DC. The site's robots.txt bars this page
 - [ ] [Montgomery County: Procurement terminology](https://montgomerycountymd.gov/PRO/vendor-resources/terminology.html), Washington DC. Site bars Claude's reader; save by hand
+- [ ] [Allied States Cooperative](https://www.esc19.net/allied-states-cooperative), All 50 states and the District of Columbia. The site refused (403)
 - [ ] [TIPS, The Interlocal Purchasing System](https://tips-usa.com/about.cfm), All states. Separate interlocal agreement forms exist for many states. Not downloaded yet
 - [ ] [TIPS, The Interlocal Purchasing System](https://www.tips-usa.com/membership/interlocal-agreement), All states. Separate interlocal agreement forms exist for many states. Not downloaded yet
 - [ ] [TIPS, The Interlocal Purchasing System](https://tips-usa.com/assets/documents/docs/Georgia_Interlocal_Agreement.pdf), All states. Separate interlocal agreement forms exist for many states. Not downloaded yet
 - [ ] [TIPS, The Interlocal Purchasing System](https://tips-usa.com/assets/documents/docs/Ohio_Interlocal_Agreement.pdf), All states. Separate interlocal agreement forms exist for many states. Not downloaded yet
 - [ ] [TIPS, The Interlocal Purchasing System](https://tips-usa.com/assets/documents/docs/Washington_Interlocal_Agreement.pdf), All states. Separate interlocal agreement forms exist for many states. Not downloaded yet
+- [ ] [National Cooperative Purchasing Alliance (NCPA)](https://public.destinyhosted.com/hidaldocs/2015/CC/20150519_2530/49563_NCPA%20DOCUMENTATION.pdf), All states. The site's robots.txt bars this page
+- [ ] [NPPGov (National Purchasing Partners)](https://buildings.honeywell.com/content/dam/hbtbt/en/documents/downloads/NPPGov_General_FAQ_Flyer_Update-October-22.pdf), All states. The site's robots.txt bars this page
 - [ ] [OMNIA Partners, Public Sector](https://www.omniapartners.com/resources/public-sector-resources/contracting-process), All states. Not downloaded yet
+- [ ] [OMNIA Partners, Public Sector](https://public.destinyhosted.com/hidaldocs/2025/CC/20250819_5225/100436_CO-OP_-_OMNIA_PARTNERS.pdf), All states. The site's robots.txt bars this page
+- [ ] [Texas DIR Cooperative Contracts, out-of-state buyers](https://dir.texas.gov/it-solutions-and-services/organization-outside-texas/icc), Any state. Technology goods and services. The site's robots.txt bars this page
+- [ ] [Texas DIR Cooperative Contracts, out-of-state buyers](https://dir.texas.gov/it-solutions-and-services/organization-outside-texas), Any state. Technology goods and services. The site's robots.txt bars this page
+- [ ] [ASPIN (food buying program of Mohave Educational Services Cooperative)](https://mesc.org/aspin-member-list/), Arizona. The site refused (403)
 - [ ] [City of Avondale: City of Peoria contract evidence for City of Avondale](https://avondalelibrary.org/Home/ShowDocument?id=9838), Phoenix. The site refused (403)
 - [ ] [Maricopa County: County procurement FAQ](https://www.maricopa.gov/FAQ.aspx?QID=767), Phoenix. The site's robots.txt bars this page
 - [ ] [Mesa Unified School District: 1GPA member guidance for contract 23-09P, citing state school rule R7-2-1004(A)](https://procurement.maricopa.edu/sites/default/files/purchasing/vendor_documents/3-Member%20Guidance%2023-09P.pdf), Phoenix. The site refused (403)
+- [ ] [Mohave Educational Services Cooperative (MESC)](https://mesc.org/faqs-members/), AZ. The site refused (403)
+- [ ] [Mohave Educational Services Cooperative (MESC)](https://mesc.org/wp-content/docs/member-handbook.pdf), AZ. The site refused (403)
+- [ ] [Mohave Educational Services Cooperative (MESC)](https://mesc.org/becomeamember/), AZ. The site refused (403)
 - [ ] [Super Co-Op Joint Powers Authority](https://docs.google.com/spreadsheets/d/1K9V-KKJ36JSxve8J2l6vNZFn_SmdzPJ6um1zcLBP89U/edit?usp=sharing), CA. Not downloaded yet
 - [ ] [Aurora Public Schools: Aurora Public Schools Purchasing Guidelines](https://docs.google.com/document/d/1I08ex4fE7ZiWKRUG7VisDLdQWjFqNiRo2YhxdnabPD4/preview), Denver. A web page. Not saved yet
 - [ ] [City of Englewood: City of Englewood purchasing threshold table](https://englewoodco.gov/home/showpublisheddocument/24585/637055222896730000), Denver. The site's robots.txt bars this page
 - [ ] [Colorado law: C.R.S. 24-30-1401, 24-30-1403](https://codes.findlaw.com/co/title-24-government-state/co-rev-st-sect-24-30-1403/), Denver. A web page. Not saved yet
 - [ ] [Department of Administrative Services: Purchasing 101 guidance](https://portal.ct.gov/-/media/das/procurement-services/contracting/purchasing-101/purchasing-101-guidance.pdf), Connecticut. Tried: the site sent an error or a sign-in page
+- [ ] [Capitol Region Purchasing Council (CRPC)](https://crcogct.gov/wp-content/uploads/2023/03/FINAL_22-23-Membership-List_website_withCRCOG.pdf), CT. The site's robots.txt bars this page
+- [ ] [Capitol Region Purchasing Council (CRPC)](https://crcog.org/?p=149), CT. The site's robots.txt bars this page
+- [ ] [Capitol Region Purchasing Council (CRPC)](https://crcogct.gov/?p=149), CT. The site's robots.txt bars this page
+- [ ] [Capitol Region Purchasing Council (CRPC)](https://crcogct.gov/wp-content/uploads/2022/10/CRPC-Vendor-Instructions-Packet.pdf), CT. The site's robots.txt bars this page
+- [ ] [Capitol Region Purchasing Council (CRPC)](https://scrcog.org/purchasing/other-purchasing-consortia/), CT. The site's robots.txt bars this page
+- [ ] [EASTCONN Cooperative Purchasing](https://eastconn.org/cooperative-purchasing), CT. The site refused (403)
+- [ ] [SCRCOG Purchasing Consortium](https://scrcogct.gov/wp-content/uploads/2026/07/SCRCOG-Purchasing-Consortium-Guidelines-Rules-of-Procedure.pdf), CT. The site's robots.txt bars this page
+- [ ] [SCRCOG Purchasing Consortium](https://scrcog.org/purchasing/), CT. The site's robots.txt bars this page
+- [ ] [SCRCOG Purchasing Consortium](https://scrcogct.gov/purchasing/), CT. The site's robots.txt bars this page
+- [ ] [Tampa Bay Area joint bid cooperative purchasing agreement](https://www.nigp.org/library/downloads/members/document-library/_0306124018_001.pdf), Florida. The site's robots.txt bars this page
 - [ ] [Ada County: Purchasing Thresholds](https://adacounty.id.gov/procurement/?p=11), Boise. The site's robots.txt bars this page
 - [ ] [Illinois Together Purchasing Cooperative](https://meetings.boardbook.org/Documents/DownloadPDF/13e4944a-d60c-429c-a02c-60a27739b51e?org=1790), Illinois. Not downloaded yet
 - [ ] [Illinois Together Purchasing Cooperative](https://meetings.boardbook.org/Documents/DownloadPDF/50510a19-6f48-47e9-8e09-3016d5174145?org=1790), Illinois. Not downloaded yet
@@ -751,16 +781,56 @@ If there is time for only a few, save these, from the top.
 - [ ] [Northern Illinois Independent Purchasing Cooperative (NIIPC)](https://meetings.boardbook.org/Documents/DownloadPDF/914612db-9fca-4d94-b073-fb89c75a1f1a?org=1270), Illinois. Not downloaded yet
 - [ ] [Northern Illinois Independent Purchasing Cooperative (NIIPC)](https://meetings.boardbook.org/Documents/DownloadPDF/c6ea55d0-b90b-4478-b7b2-6757285177da?org=1270), Illinois. Not downloaded yet
 - [ ] [AEA Purchasing](https://meetings.boardbook.org/Documents/DownloadPDF/d38981e1-8dc8-4add-a053-d9283c956d04?org=1344), Iowa. Not downloaded yet
+- [ ] [MAPC Public Works Services collective purchasing (South Shore and MetroWest Regional Services Consortiums and others)](https://bidbanana.thebidlab.com/bid/owS2zZ5nEkTcKHeh8gPx), MA. The site's robots.txt bars this page
+- [ ] [MAPC Public Works Services collective purchasing (South Shore and MetroWest Regional Services Consortiums and others)](https://natickma.gov/bids.aspx?bidID=95), MA. The site's robots.txt bars this page
+- [ ] [Baltimore Regional Cooperative Purchasing Committee (BRCPC)](https://baltometro.org/?p=570), MD. The site's robots.txt bars this page
+- [ ] [Baltimore Regional Cooperative Purchasing Committee (BRCPC)](https://baltometro.org/member-portal/regional-purchasing-database?page=0), MD. The site's robots.txt bars this page
+- [ ] [Baltimore Regional Cooperative Purchasing Committee (BRCPC)](https://www.baltometro.org/sites/default/files/bmc_documents/publications/purchasing/2021%20Users%20Guide%20For%20Cooperative%20September%202021.pdf), MD. The site's robots.txt bars this page
+- [ ] [Baltimore Regional Cooperative Purchasing Committee (BRCPC)](https://baltometro.org/sites/default/files/bmc_documents/purchasing%28private%29/admin/sop-cooperative-purchasing.pdf), MD. The site's robots.txt bars this page
+- [ ] [Southern Maryland Cooperative Purchasing Committee](https://civiciq.com/public-rfp/13292c48-7c76-452e-82d0-fd2558129a5f), MD. The site refused (403)
+- [ ] [Southern Maryland Cooperative Purchasing Committee](https://somd.com/news/headlines/2009/10928.php), MD. The site's robots.txt bars this page
+- [ ] [SMPDC Cooperative Purchasing](https://smpdc.org/purchasing), ME. The site's robots.txt bars this page
+- [ ] [Cooperative Purchasing Venture (CPV)](https://mn.gov/admin/osp/other-purchasers/cpv/cpv-list.jsp), Minnesota; entities another state authorizes to use its contracts may also join. The site shows a person check
+- [ ] [Cooperative Purchasing Venture (CPV)](https://mn.gov/admin/osp/other-purchasers/cpv/cpv-eligibility.jsp), Minnesota; entities another state authorizes to use its contracts may also join. The site shows a person check
+- [ ] [Cooperative Purchasing Venture (CPV)](https://mn.gov/admin/osp/other-purchasers/cpv/cpv-faq.jsp), Minnesota; entities another state authorizes to use its contracts may also join. The site shows a person check
+- [ ] [Cooperative Purchasing Venture (CPV)](https://mn.gov/admin/osp/search/cpvmembers.jsp), Minnesota; entities another state authorizes to use its contracts may also join. The site shows a person check
+- [ ] [Cooperative Purchasing Connection (CPC)](https://www.lcsc.org/about-us/lcsc-members/governmental-agencies), Minnesota. It is also the Minnesota agency in AEPA. The site refused (403)
+- [ ] [Cooperative Purchasing Connection (CPC)](https://www.lcsc.org/about-us/lcsc-members/non-profits), Minnesota. It is also the Minnesota agency in AEPA. The site refused (403)
+- [ ] [Big 8 Buying Group](https://manuals.boardbook.org/Documents/DownloadPDF/98bb9f47-6e9f-45ac-aea1-01cd9583f025?org=931), Minnesota. The site's robots.txt bars this page
+- [ ] [Mississippi statewide food purchasing system for schools](https://www.ms.gov/dfa/contract_bid_search/Bid/Details/22456), Mississippi. The site refused (403)
+- [ ] [MMCAP Infuse](https://doa.nc.gov/documents/statetermcontracts/stc271a/mmcapapplication/open), Multi-state. States are not listed on the pages read. The site refused (403)
+- [ ] [ESCNJ Co-op (New Jersey State Approved Co-op 65MCESCCPS)](https://www.escnj.us/co-op-pricing/member-list), New Jersey. The site refused (403)
 - [ ] [HCESC Cooperative Purchasing (34HUNCCP)](https://docs.google.com/spreadsheets/d/1Kc3VyB0jHmB-SK9SPpi1G1mlv4xAkxkJSOsNGmvh4Os/edit?gid=0#gid=0), New Jersey. Not downloaded yet
 - [ ] [HCESC Cooperative Purchasing (34HUNCCP)](https://docs.google.com/spreadsheets/d/1Nde0YfinTpboz33pL7SDbJ-g1K-dpH8XslCITVauMI0/edit?gid=884526220#gid=884526220), New Jersey. Not downloaded yet
+- [ ] [MOESC Co-op Purchasing](https://www.moesc.org/co-op-purchasing/members), New Jersey. The site refused (403)
+- [ ] [MOESC Co-op Purchasing](https://www.moesc.org/co-op-purchasing/awards), New Jersey. The site refused (403)
+- [ ] [Eastern Suffolk BOCES Cooperative Bidding Program](https://www.esboces.org/programs-services/admin-business/cooperative-bidding/participating-school-districts), New York. The site refused (403)
+- [ ] [Eastern Suffolk BOCES Cooperative Bidding Program](https://www.esboces.org/programs-services/admin-business/cooperative-bidding/cb), New York. The site refused (403)
+- [ ] [Eastern Suffolk BOCES Cooperative Bidding Program](https://www.esboces.org/programs-services/admin-business/cooperative-bidding/bid-calendar), New York. The site refused (403)
+- [ ] [Empire State Purchasing Group](https://www.bidnetdirect.com/new-york), New York. The site's robots.txt bars this page
+- [ ] [Erie 1 BOCES cooperative purchasing](https://e1b.org/en/administrative-services/purchasing.aspx), New York. The site refused (403)
 - [ ] [Erie 1 BOCES cooperative purchasing](https://wnyric.sharepoint.com/:f:/s/Purchasing-Bid-RFP/ErGhar9EzVVHjFB_GAQXFCwB4I1p8_R0Nrm1hOtihyGZPg), New York. Not downloaded yet
+- [ ] [Genesee Valley BOCES cooperative bidding](https://genesseevalleybny.sites.thrillshare.com/o/gvb/page/cooperative-bidding), New York. The site's robots.txt bars this page
+- [ ] [Nassau County Directors of School Facilities Purchasing Consortium](https://www.fpbsd.org/ourpages/auto/2025/8/12/57003446/081225-elevator_MAINtenance_bid_north_2025-2026_new.pdf?rnd=1755012750632), New York. The site's robots.txt bars this page
+- [ ] [OCM BOCES Cooperative Purchasing](https://www.ocmboces.org/teacherpage.cfm?teacher=1127), New York. The site's robots.txt bars this page
+- [ ] [OCM BOCES Cooperative Purchasing](https://www.ocmboces.org/tfiles/folder672/AGREEMENT%20AND%20RESOLUTION%20%28REVISED%202009%29%2EDOC), New York. The site's robots.txt bars this page
 - [ ] [General Municipal Law Article 5-G: Municipal cooperation law](https://nysenate.gov/legislation/laws/GMU/A5-G), New York. A web page, with no file to download
+- [ ] [State contracts open to local bodies](https://www.naspo.org/research-and-innovation/rosp/new-hampshire), NH. The site refused (403)
+- [ ] [Franklin County cooperative contracts](https://purchasing.franklincountyohio.gov/Services/Cooperative-Contracts), Ohio. The site's robots.txt bars this page
+- [ ] [Ohio Department of Transportation Cooperative Purchasing Program (road salt and others)](https://www.dot.state.oh.us/Divisions/ContractAdmin/Contracts/Pages/Salt-winter.aspx), Ohio. The site's robots.txt bars this page
 - [ ] [Chapter 125: State purchasing law full chapter](https://codes.ohio.gov/ohio-revised-code/chapter-125), Ohio. A web page, with no file to download
+- [ ] [Oklahoma Purchasing Group](https://www.bidnetdirect.com/resources/press-releases/oklahoma-county-joins-oklahoma-purchasing-group), Oklahoma. The site's robots.txt bars this page
+- [ ] [Oklahoma Purchasing Group](https://bidnetdirect.com/resources/press-releases/oklahoma-purchasing-group-launches), Oklahoma. The site's robots.txt bars this page
 - [ ] [Berks County Cooperative Purchasing Council](https://www.ecode360.com/13912162), Pennsylvania. Not downloaded yet
+- [ ] [Capital Region COG joint purchasing](https://www.capitalregioncog.org/sites/g/files/vyhlif2901/f/uploads/2024-25_capcog_salt_vendor_package.pdf), Pennsylvania. The site refused (403)
+- [ ] [IU12 joint purchasing](https://www.iu12.org/programs-services/business-services/joint-purchasing), Pennsylvania. The site refused (403)
 - [ ] [MCIU cooperative purchasing](https://go.boarddocs.com/pa/npenn/Board.nsf/files/BS65F60FFB40/$file/2020-08-11_2020%20MCIU%20Joint%20Purchasing%20Agreement%20Final.pdf), Pennsylvania. Not downloaded yet
+- [ ] [MIU IV joint purchasing](https://www.miu4.org/programs/programs/joint-purchasing), Pennsylvania. The site refused (403)
+- [ ] [Washington County Joint Municipal Purchasing Program](https://cms.washingtoncopa.gov/uploads/2025_SUMMER_SPECIAL_INSTRUCTIONS_dd9a31c5e1.doc), Pennsylvania. The site's robots.txt bars this page
 - [ ] [Pennsylvania Bulletin: Bid threshold notice for 2026 (unconfirmed, page not opened)](https://www.pacodeandbulletin.gov/Display/pabull?file=/secure/pabulletin/data/vol55/55-48/1617.html), Pennsylvania. A web page, with no file to download
 - [ ] [Division of Purchases: Agency delegated procurement authority reference guide](https://ridop.ri.gov/media/1266/download), Rhode Island. The site refused (403)
 - [ ] [Division of Purchases: Quick start guide to procurement](https://ridop.ri.gov/media/236/download?language=en), Rhode Island. The site refused (403)
+- [ ] [South Carolina School Food Service Purchasing Alliance](https://causeiq.com/organizations/south-carolina-school-food-service-purchasing-alliance,263501527), South Carolina. The site refused (403)
 - [ ] [Comptroller: Procurement Guide v4.0 Supplement No 1](https://comptroller.texas.gov/purchasing/docs/96-1809-4.0-supplement.pdf), Texas. A download was tried and failed: off limits
 - [ ] [Comptroller: State Procurement and Contract Management Guide v4.0](https://comptroller.texas.gov/purchasing/docs/96-1809-4.0.pdf), Texas. Not downloaded yet
 - [ ] [Arlington ISD: Interlocal: City of Arlington evidence for Arlington ISD](https://www.aisd.net/district/departments/chief-financial-officer/financial-services/purchasing), Dallas-Fort Worth. The site refused (403)
@@ -769,9 +839,17 @@ If there is time for only a few, save these, from the top.
 - [ ] [Keller ISD: No contract list seen; a purchasing co-ops page exists](https://www.kellerisd.net/departments/purchasing/purchasing-cooperatives), Dallas-Fort Worth. The site refused (403)
 - [ ] [791 Purchasing Cooperative](https://meetings.boardbook.org/Documents/DownloadPDF/d0b16666-2c18-49ec-ab2a-da83461d8c17?org=858), TX. Not downloaded yet
 - [ ] [Central Texas Purchasing Alliance (CTPA)](https://docs.google.com/spreadsheets/d/1DkDiolsfcEdhHcMs62Lop8twp8CPb4GUBf_sETiJpzA/edit?usp=sharing), TX. Not downloaded yet
+- [ ] [Central Texas Purchasing Alliance (CTPA)](https://bidnetdirect.com/texas/huttoindependentschooldistrict/solicitations/Electrical-Services/0000187145), TX. The site's robots.txt bars this page
+- [ ] [Texas 20 child nutrition purchasing cooperative](https://4.files.edl.io/5c11/08/13/26/192825-a5b4aede-2492-4027-93b9-3acb7c2578d9.xlsx), TX. The site's robots.txt bars this page
+- [ ] [Texas SmartBuy Membership Program (formerly State of Texas CO-OP)](https://www.txsmartbuy.gov/member_search), TX. The site's robots.txt bars this page
 - [ ] [Texas SmartBuy Membership Program (formerly State of Texas CO-OP)](https://comptroller.texas.gov/purchasing/docs/members/resolution.pdf), TX. Not downloaded yet
 - [ ] [TexBuy Purchasing Cooperative](https://meetings.boardbook.org/Documents/DownloadPDF/40ce48e7-146f-4cec-9f35-82ac7069d6df?org=1600), TX. Not downloaded yet
 - [ ] [West Texas Food Service Cooperative](https://meetings.boardbook.org/Documents/DownloadPDF/8f173a74-aaa8-4c5f-a161-7c8097d6cef6?org=864), TX. Not downloaded yet
+- [ ] [State contracts open to local users, including road salt](https://bgs.vermont.gov/purchasing-contracting/contract-info/current), VT. The site's robots.txt bars this page
+- [ ] [State contracts open to local users, including road salt](https://bgs.vermont.gov/curator/sites/bgs/files/files/purchasing-contracting/Publications/2021%20Salt%20FAQ%20for%20local%20users%2010.13.2021.pdf), VT. The site's robots.txt bars this page
+- [ ] [Vermont Learning Collaborative (first BOCES)](https://www.wcax.com/2026/01/27/vermont-schools-launch-new-cooperative-education-model/?outputType=amp), VT. The site's robots.txt bars this page
+- [ ] [ESD 113 Child Nutrition Cooperative](https://www.esd113.org/p/~board/news/post/child-nutrition-cooperative-member-districts-receive-farm-to-school-grants), Washington. The site refused (403)
+- [ ] [Wisconsin School Nutrition Purchasing Cooperative (WiSNP)](https://quorum.sparqdata.com/Documents/DownloadPDF/77b5ef57-ed34-42e9-8601-83d4044487df?org=1315), Wisconsin. The site's robots.txt bars this page
 - [ ] [City of Birmingham: Vendor application](https://www.birminghamal.gov/wp-content/uploads/2014/08/Vendor-Application-in-Buyer-Folder-PDF.pdf), Birmingham. Site's robots.txt bars Claude; open it in your own browser
 - [ ] [City of Birmingham: Vendor registration forms](https://www.birminghamal.gov/wp-content/uploads/2014/08/Updated-Vendor-Registration-Forms-pdf.pdf), Birmingham. Site's robots.txt bars Claude; open it in your own browser
 - [ ] [Chicago Housing Authority: Doing Business With Sister Agencies](https://www.chicago.gov/content/dam/city/depts/dps/Outreach/2020VF_110520_Doing%20Business%20With%20Sister%20Agencies_Final.pdf), Chicago. The site refused (403)
@@ -815,10 +893,26 @@ If there is time for only a few, save these, from the top.
 - [ ] [Agency of Administration: Bulletin 3.5 page](https://aoa.vermont.gov/bulletins/3point5), Vermont. The site's robots.txt bars this page
 - [ ] [Virginia Beach City Public Schools: Supplier Guide](https://www.vbschools.com/fs/resource-manager/view/496279b0-087b-42d0-89a5-c072ef6f517f), Virginia Beach-Norfolk. The site refused (403)
 - [ ] [Montgomery County: Informal solicitation procedure](https://montgomerycountymd.gov/exec/Resources/Files/audit/Informal-solicitation_proc_8-29-2025.pdf), Washington DC. Site bars Claude's reader; save by hand
+- [ ] [Savvik Buying Group](https://www.savvik.com/?p=49645), All 50 states. The site's robots.txt bars this page
+- [ ] [Savvik Buying Group](https://www.savvik.com/?p=2665), All 50 states. The site's robots.txt bars this page
 - [ ] [OMNIA Partners, Public Sector](https://www.omniapartners.com/resources/public-sector-resources/state-specific-resources), All states. Not downloaded yet
+- [ ] [PEPPM](https://www.epylon.com/s1cartn0c/PEPPM_2026_Catalog_Bid_Terms_and_Conditions.pdf), Built for Pennsylvania. Open in all 50 states, D.C. and the territories 'to the fullest extent permitted by law' where the vendor agrees. Editions named for California also exist. The site's robots.txt bars this page
+- [ ] [PEPPM](https://epylon.com/s1cartn0c/PEPPM_PA_2025_Product_Line_Bid_Terms_and_Conditions.pdf), Built for Pennsylvania. Open in all 50 states, D.C. and the territories 'to the fullest extent permitted by law' where the vendor agrees. Editions named for California also exist. The site's robots.txt bars this page
+- [ ] [Education Technology Joint Powers Authority (Ed Tech JPA)](https://edtechjpa.org/about/our-ed-tech-jpa-members), CA. The site's robots.txt bars this page
+- [ ] [Education Technology Joint Powers Authority (Ed Tech JPA)](https://edtechjpa.org/department/about), CA. The site's robots.txt bars this page
+- [ ] [Education Technology Joint Powers Authority (Ed Tech JPA)](https://edtechjpa.org/members/becoming-member), CA. The site's robots.txt bars this page
 - [ ] [State Controller CUCCAC: Uniform Construction Cost Accounting Frequently Asked Questions](https://sco.ca.gov/Files-ARD-Local/8a_cuccac_faqs.pdf), California. The site's robots.txt bars this page
+- [ ] [North Florida Buying Group (school food)](https://floridaschoolnutritionassociation.growthzoneapp.com/jobopenings/Details/north-florida-buying-group-food-service-consultant-alachua-schools-315392), Florida. The site refused (403)
 - [ ] [Education Service Centers of Indiana](https://docs.google.com/spreadsheets/d/1GAT8tTnqa7ZO9arzDomyfMP2cDje_QaO/edit), Indiana. Not downloaded yet
 - [ ] [Education Service Centers of Indiana](https://docs.google.com/spreadsheets/d/1gnpON2BTwDPA_D4c5oPRdaaertv7EEmy/edit), Indiana. Not downloaded yet
+- [ ] [Collaborative for Educational Services school food and supplies bids](https://www.bidnetdirect.com/massachusetts/solicitations/closed-bids/statewide/FSMIBSY25CES-Food-Milk-Bread-Ice-Cream-Supplies/443123905178), MA. The site's robots.txt bars this page
+- [ ] [FRCOG Collective Highway Bid Program](https://crcog.org/?p=4175), MA. The site's robots.txt bars this page
+- [ ] [Southeastern Regional Services Group (SERSG)](https://www.bidnetdirect.com/massachusetts/sersg/solicitations/2026-SERSG-DPW-Services-IFB/0000402344), MA. The site's robots.txt bars this page
+- [ ] [Minnesota School Food Buying Group (MSFBG)](https://www.ahschools.us/domain/12300), Minnesota. The site refused (403)
+- [ ] [PowerOptions](https://poweroptions.org/who-we-are/), New England. The site's robots.txt bars this page
+- [ ] [PowerOptions](https://poweroptions.org/become-a-member), New England. The site's robots.txt bars this page
+- [ ] [Ohio Schools Council](https://www.ohioauditor.gov/local/cog/COGDetail.aspx?id=49), Ohio. The site's robots.txt bars this page
+- [ ] [Ohio Schools Council](https://ohioschoolboards.org/node/3349), Ohio. The site's robots.txt bars this page
 - [ ] [Oregon Child Nutrition Coalition](https://meetings.boardbook.org/Documents/DownloadPDF/bd85ea42-7923-4349-a3f9-d7e3349c4642?org=1566), Oregon. Not downloaded yet
 - [ ] [City of Austin (outside DFW): City of Austin v. Utility Associates, Inc., Nos. 03-16-00565-CV and 03-16-00586-CV (Tex. App.-Austin)](https://law.justia.com/cases/texas/third-court-of-appeals/2017/03-16-00586-cv.html), Texas. A web page. Not saved yet
 - [ ] [City of Waco (outside DFW; binding interest statewide): City of Waco and Texas Document Solutions, Inc. v. CTWP, No. 07-21-00280-CV (Tex. App.-Amarillo)](https://law.justia.com/cases/texas/seventh-court-of-appeals/2021/07-21-00280-cv.html), Texas. A web page. Not saved yet
@@ -829,6 +923,8 @@ If there is time for only a few, save these, from the top.
 - [ ] [Texas school districts (statewide): Tex. Att'y Gen. Op. JC-0492 (UNT Portal to Texas History copy)](https://texashistory.unt.edu/ark:/67531/metapth274802/m2/1/high_res_d/JC0492.pdf), Texas. The site's robots.txt bars this page
 - [ ] [Denton ISD: Equalis Group evidence for Denton ISD](https://meetings.boardbook.org/Documents/DownloadPDF/4c646b38-fcb6-48bf-a603-03049202a8c2?org=949), Dallas-Fort Worth. Not downloaded yet
 - [ ] [Texas local governments: BillTrack50 page for S.B. 1225](https://www.billtrack50.com/billdetail/1827968), Dallas-Fort Worth. The site's robots.txt bars this page
+- [ ] [Public Power Pool (P3)](https://public.destinyhosted.com/hidaldocs/2019/WKSP/20190813_3368/71744_New_Testimonials_for_P3_20190806.pdf), TX. The site's robots.txt bars this page
+- [ ] [Texas Coalition for Affordable Power (TCAP)](https://tcaptx.com/?p=80), TX. The site's robots.txt bars this page
 - [ ] [Buildings and General Services: Buyers Resource Guide program administrators guide](https://bgs.vermont.gov/sites/bgs/files/documents/Buyers%20Resource%20Guide%20-%20020926.pdf), Vermont. The site's robots.txt bars this page
 
 ## TXShare

@@ -16,7 +16,7 @@
     "status": "not_found",
     "read_on": null,
     "looked_on": "2026-12-26",
-    "found": "The county's purchasing page was found and not opened yet."
+    "found": "The county's purchasing page gives no limits and links no policy."
    },
    "limits": [
     {
@@ -103,7 +103,7 @@
    "waiting": null,
    "notes": [],
    "missing": [
-    "Bowie County's purchasing page. The county's purchasing page was found and not opened yet.",
+    "Bowie County's purchasing page. The county's purchasing page gives no limits and links no policy.",
     "Purchasing policy or manual",
     "Court or board orders on purchasing",
     "Who can sign and approve, by amount",
@@ -137,32 +137,130 @@
     "people": 35971
    },
    "local": {
-    "status": "not_found",
-    "read_on": null,
-    "looked_on": "2026-12-26",
-    "found": "A document called Purchasing Policy Manual, Updated 2025 (2025-114 EXH A) was found and not opened yet."
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
    },
    "limits": [
     {
-     "amount": "Up to $100,000",
+     "amount": "Under $3,000",
      "from": 0,
-     "needs": "No state bid",
+     "needs": "No quotes needed",
      "set_by": [
-      "state"
+      "local"
      ],
-     "approver": null
+     "approver": "Purchasing administrator"
+    },
+    {
+     "amount": "From $3,000, under $100,000",
+     "from": 3000,
+     "needs": "Three quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": "Purchasing administrator"
+    },
+    {
+     "amount": "Exactly $100,000",
+     "from": 100000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": "City council"
     },
     {
      "amount": "Over $100,000",
      "from": 100000,
      "needs": "A formal bid",
      "set_by": [
-      "state"
+      "state",
+      "local"
      ],
-     "approver": null
+     "approver": "City council"
     }
    ],
-   "local_rules": [],
+   "local_rules": [
+    {
+     "id": "policy:txk-small",
+     "topic": "amount",
+     "text": "Under $3,000, the department director decides. Quotes are encouraged.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Department Directors have discretion regarding the purchase of goods or services within this range.",
+     "cite": null,
+     "url": "https://texarkanatexas.gov/DocumentCenter/View/11504/Purchasing-Policy-Manual-Updated-2025",
+     "read": "checked"
+    },
+    {
+     "id": "policy:txk-admin",
+     "topic": "approve",
+     "text": "The purchasing administrator signs purchase orders up to $99,999.99. The city manager signs all contracts.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "Purchasing administrator",
+     "quote": "The Purchasing Administrator shall have signature authority for all purchase orders from $0.01 to $99,999.99.",
+     "cite": null,
+     "url": "https://texarkanatexas.gov/DocumentCenter/View/11504/Purchasing-Policy-Manual-Updated-2025",
+     "read": "checked"
+    },
+    {
+     "id": "policy:txk-three",
+     "topic": "amount",
+     "text": "From $3,000 to $99,999.99, the department gets three written quotes. Two of them are asked of historically underutilized businesses, if there are any.",
+     "from": 3000,
+     "above": false,
+     "quotes": 3,
+     "approver": null,
+     "quote": "Must obtain three written quotes.",
+     "cite": null,
+     "url": "https://texarkanatexas.gov/DocumentCenter/View/11504/Purchasing-Policy-Manual-Updated-2025",
+     "read": "checked"
+    },
+    {
+     "id": "policy:txk-coop",
+     "topic": "contract",
+     "text": "A co-op purchase takes a purchasing exemption form in place of three quotes, with the co-op and contract number for a state contract.",
+     "from": 3000,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "the Coop, Contract Number, and (if applicable) expiration date of Contract will need to be provided in your documentation to the Purchasing Administrator",
+     "cite": null,
+     "url": "https://texarkanatexas.gov/DocumentCenter/View/11504/Purchasing-Policy-Manual-Updated-2025",
+     "read": "checked"
+    },
+    {
+     "id": "policy:txk-formal",
+     "topic": "amount",
+     "text": "At $100,000 or more, the city advertises for bids for two weeks in a row. An existing city or co-op contract may be used instead.",
+     "from": 100000,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Advertisement for requested Bid for two (2) consecutive weeks prior to Bid closing.",
+     "cite": null,
+     "url": "https://texarkanatexas.gov/DocumentCenter/View/11504/Purchasing-Policy-Manual-Updated-2025",
+     "read": "checked"
+    },
+    {
+     "id": "policy:txk-council",
+     "topic": "approve",
+     "text": "The city council approves spending of $100,000 or more ahead of time.",
+     "from": 100000,
+     "above": false,
+     "quotes": null,
+     "approver": "City council",
+     "quote": "the general purchasing policy requiring the pre-approval of the City Council for expenditures equaling or exceeding $100,000.00",
+     "cite": null,
+     "url": "https://texarkanatexas.gov/DocumentCenter/View/11504/Purchasing-Policy-Manual-Updated-2025",
+     "read": "checked"
+    }
+   ],
    "disagreements": [],
    "coops": [
     {
@@ -250,24 +348,18 @@
    },
    "documents": [
     {
-     "label": "Its purchasing page",
+     "label": "City of Texarkana Purchasing Policy Manual (2025-114, exhibit A)",
      "url": "https://texarkanatexas.gov/DocumentCenter/View/11504/Purchasing-Policy-Manual-Updated-2025",
-     "dated": null,
+     "dated": "2025",
      "saved_as": "research/documents/texarkana/city-of-texarkana-purchasing-policy-manual-updated-2025-2025-114-exh-a.docx",
-     "read": "not_opened"
+     "read": "checked"
     }
    ],
    "waiting": null,
-   "notes": [],
-   "missing": [
-    "City of Texarkana's purchasing page. A document called Purchasing Policy Manual, Updated 2025 (2025-114 EXH A) was found and not opened yet.",
-    "Purchasing policy or manual",
-    "City code and charter on purchasing",
-    "Who can sign and approve, by amount",
-    "The vote or agreement to use each co-op",
-    "Rules for spending federal grants",
-    "Purchasing card policy"
+   "notes": [
+    "The city awards on the lowest quote, with a 3% preference for local businesses."
    ],
+   "missing": [],
    "law": {
     "as": "TX municipality",
     "state": {

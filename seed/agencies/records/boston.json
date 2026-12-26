@@ -71,10 +71,10 @@
      "above": false,
      "quotes": 3,
      "approver": null,
-     "quote": "From $10,000 to $50,000 the city asks at least three suppliers for written quotes, including one certified as diverse",
+     "quote": "For work between $10,000 and $50,000 ($100,000 for Boston Public Schools), the City asks for quotes from at least three suppliers, including one certified by the City of Boston’s Supplier Diversity Department or the State of Massachusetts’ Supplier Diversity Office",
      "cite": null,
      "url": "https://www.boston.gov/departments/procurement/how-bostons-bidding-process-works",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:bos-formal",
@@ -627,10 +627,10 @@
      "above": false,
      "quotes": 3,
      "approver": null,
-     "quote": "From $10,000 to $100,000 at least three suppliers are asked for written quotes, including one certified as diverse.",
+     "quote": "For work between $10,000 and $50,000 ($100,000 for Boston Public Schools), the City asks for quotes from at least three suppliers, including one certified by the City of Boston’s Supplier Diversity Department or the State of Massachusetts’ Supplier Diversity Office",
      "cite": null,
      "url": "https://www.boston.gov/departments/procurement/how-bostons-bidding-process-works",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:bps-formal",

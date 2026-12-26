@@ -558,7 +558,7 @@
      "quote": "without soliciting multiple quotes or informal bids",
      "cite": null,
      "url": "https://www.unioncountync.gov/home/showpublisheddocument/11606/639142734278070000",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:unc-coop",
@@ -571,7 +571,7 @@
      "quote": "at a regular meeting upon 10 days' public notice",
      "cite": null,
      "url": "https://www.unioncountync.gov/home/showpublisheddocument/11606/639142734278070000",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:unc-federal",
@@ -584,7 +584,7 @@
      "quote": "the most restrictive purchasing requirement applies.",
      "cite": null,
      "url": "https://www.unioncountync.gov/home/showpublisheddocument/11606/639142734278070000",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:unc-informal",
@@ -597,7 +597,7 @@
      "quote": "Greater than or equal to $30,000, but less than $90,000",
      "cite": null,
      "url": "https://www.unioncountync.gov/home/showpublisheddocument/11606/639142734278070000",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:unc-formal",
@@ -610,7 +610,7 @@
      "quote": "$90,000+",
      "cite": null,
      "url": "https://www.unioncountync.gov/home/showpublisheddocument/11606/639142734278070000",
-     "read": "once"
+     "read": "checked"
     }
    ],
    "disagreements": [],
@@ -660,7 +660,7 @@
      "url": "https://www.unioncountync.gov/home/showpublisheddocument/11606/639142734278070000",
      "dated": "December 8, 2025",
      "saved_as": "research/documents/charlotte/union-county-union-county-procurement-policy.pdf",
-     "read": "once"
+     "read": "checked"
     }
    ],
    "waiting": null,

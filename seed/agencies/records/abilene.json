@@ -13,32 +13,130 @@
     "people": 148813
    },
    "local": {
-    "status": "not_found",
-    "read_on": null,
-    "looked_on": "2026-12-26",
-    "found": "A search for its purchasing policy led to this document, which nobody has opened yet."
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
    },
    "limits": [
     {
-     "amount": "Up to $100,000",
+     "amount": "Under $5,000",
      "from": 0,
-     "needs": "No state bid",
+     "needs": "No quotes needed",
      "set_by": [
-      "state"
+      "local"
      ],
-     "approver": null
+     "approver": "Commissioners Court"
+    },
+    {
+     "amount": "From $5,000, up to $25,000",
+     "from": 5000,
+     "needs": "Two quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": "Commissioners Court"
+    },
+    {
+     "amount": "Over $25,000, up to $100,000",
+     "from": 25000,
+     "needs": "Two quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": "Commissioners Court"
     },
     {
      "amount": "Over $100,000",
      "from": 100000,
      "needs": "A formal bid",
      "set_by": [
-      "state"
+      "state",
+      "local"
      ],
-     "approver": null
+     "approver": "Commissioners Court"
     }
    ],
-   "local_rules": [],
+   "local_rules": [
+    {
+     "id": "policy:tay-small",
+     "topic": "amount",
+     "text": "Under $5,000, no quote is needed if the purchasing agent finds the price reasonable.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Any purchase under $5,000.00 requires no quotation if the Purchasing Agent considers the price to be reasonable based on research, experience, and purchase history.",
+     "cite": null,
+     "url": "https://www.taylorcounty.texas.gov/DocumentCenter/View/1604",
+     "read": "checked"
+    },
+    {
+     "id": "policy:tay-court",
+     "topic": "approve",
+     "text": "The Commissioners Court approves every contract.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "Commissioners Court",
+     "quote": "All Contracts are to be approved by the Commissioners’ Court.",
+     "cite": null,
+     "url": "https://www.taylorcounty.texas.gov/DocumentCenter/View/1604",
+     "read": "checked"
+    },
+    {
+     "id": "policy:tay-phone",
+     "topic": "amount",
+     "text": "From $5,000 to $25,000, the county gets at least two quotes by phone.",
+     "from": 5000,
+     "above": false,
+     "quotes": 2,
+     "approver": null,
+     "quote": "Any purchase of $5,000.00 to $25,000.00 requires a minimum of two (2) telephone quotations.",
+     "cite": null,
+     "url": "https://www.taylorcounty.texas.gov/DocumentCenter/View/1604",
+     "read": "checked"
+    },
+    {
+     "id": "policy:tay-written",
+     "topic": "amount",
+     "text": "From $25,000.01 to $99,999.99, the county gets at least two written quotes, or uses a co-op contract or bids.",
+     "from": 25000,
+     "above": true,
+     "quotes": 2,
+     "approver": null,
+     "quote": "require either a minimum of two (2) written quotations, or purchased from a cooperative contract, or competitive bidding",
+     "cite": null,
+     "url": "https://www.taylorcounty.texas.gov/DocumentCenter/View/1604",
+     "read": "checked"
+    },
+    {
+     "id": "policy:tay-formal",
+     "topic": "amount",
+     "text": "Over $100,000, the county takes bids or proposals, or buys on a co-op contract through the purchasing department.",
+     "from": 100000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "All items exceeding $100,000.00 must be bid or purchased from a Cooperative purchasing contract generated from the Purchasing Department.",
+     "cite": null,
+     "url": "https://www.taylorcounty.texas.gov/DocumentCenter/View/1604",
+     "read": "checked"
+    },
+    {
+     "id": "policy:tay-coop",
+     "topic": "contract",
+     "text": "Over $100,000, a co-op contract set up by the purchasing department can take the place of bids.",
+     "from": 100000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "All items exceeding $100,000.00 must be bid or purchased from a Cooperative purchasing contract generated from the Purchasing Department.",
+     "cite": null,
+     "url": "https://www.taylorcounty.texas.gov/DocumentCenter/View/1604",
+     "read": "checked"
+    }
+   ],
    "disagreements": [],
    "coops": [
     {
@@ -126,23 +224,17 @@
    },
    "documents": [
     {
-     "label": "Its purchasing page",
+     "label": "Taylor County Policy and Procedures Manual",
      "url": "https://www.taylorcounty.texas.gov/DocumentCenter/View/1604",
-     "dated": null,
+     "dated": "December 1, 2026",
      "saved_as": "research/documents/abilene/taylor-county-taylor-county-document-1604-title-not-shown-from-purchasing-policy-sea.docx",
-     "read": "not_opened"
+     "read": "checked"
     }
    ],
    "waiting": null,
    "notes": [],
    "missing": [
-    "Taylor County's purchasing page. A search for its purchasing policy led to this document, which nobody has opened yet.",
-    "Purchasing policy or manual",
-    "Court or board orders on purchasing",
-    "Who can sign and approve, by amount",
-    "The vote or agreement to use each co-op",
-    "Rules for spending federal grants",
-    "Purchasing card policy"
+    "Which co-ops the county uses."
    ],
    "law": {
     "as": "TX county",

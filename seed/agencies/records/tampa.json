@@ -816,10 +816,10 @@
      "above": false,
      "quotes": null,
      "approver": null,
-     "quote": "Up to $5,000: the department buys on a county purchasing card.",
+     "quote": "Originating Department $1 - $5,000 Purchasing Card",
      "cite": null,
      "url": "https://pinellas.gov/wp-content/uploads/2025/04/Purchasing-Manual_03-2025-1.pdf",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:pinc-coop",
@@ -842,10 +842,10 @@
      "above": true,
      "quotes": 1,
      "approver": null,
-     "quote": "$5,000 to $25,000: compare prices, then order on a single quote.",
+     "quote": "$5,000 to $25,000 Small purchase threshold: purchase order issued with single quote attached to requisition request.",
      "cite": null,
      "url": "https://pinellas.gov/wp-content/uploads/2025/04/Purchasing-Manual_03-2025-1.pdf",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:pinc-two",
@@ -868,10 +868,10 @@
      "above": true,
      "quotes": null,
      "approver": null,
-     "quote": "Over $100,000 to $150,000: formal quotes or a formal solicitation, as the Purchasing Director decides.",
+     "quote": "Purchasing Director Up to $150,000 (in a fiscal or calendar year) Competitive written quotes",
      "cite": null,
      "url": "https://pinellas.gov/wp-content/uploads/2025/04/Purchasing-Manual_03-2025-1.pdf",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:pinc-formal",
@@ -907,10 +907,10 @@
      "above": true,
      "quotes": null,
      "approver": "Board of County Commissioners",
-     "quote": "Board of County Commissioners above $250,000.",
+     "quote": "all contracts exceeding $250,000.00 in a fiscal or calendar year shall only be awarded by the Board.",
      "cite": null,
      "url": "https://pinellas.gov/wp-content/uploads/2025/04/Purchasing-Manual_03-2025-1.pdf",
-     "read": "once"
+     "read": "checked"
     }
    ],
    "disagreements": [],
@@ -938,7 +938,7 @@
      "url": "https://pinellas.gov/wp-content/uploads/2025/04/Purchasing-Manual_03-2025-1.pdf",
      "dated": "March 2025",
      "saved_as": "research/documents/tampa/pinellas-county-purchasing-procedure-manual.pdf",
-     "read": "once"
+     "read": "checked"
     }
    ],
    "waiting": null,

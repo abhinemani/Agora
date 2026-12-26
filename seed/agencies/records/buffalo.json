@@ -631,10 +631,10 @@
      "above": false,
      "quotes": null,
      "approver": null,
-     "quote": "Contracts of $50,000 or more use formal bidding and must be published in the New York State Contract Reporter.",
+     "quote": "All procurements of goods or services having an actual or estimated value of Fifty Thousand Dollars ($50,000.00) or more shall be published in THE NEW YORK STATE CONTRACT REPORTER (NYSCR).",
      "cite": null,
      "url": "https://elements.nfta.com/media/stpatulz/procurement-guidelines-of-nfta-and-nftm-effective-4-24-24.pdf",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:nft-director",
@@ -644,10 +644,10 @@
      "above": false,
      "quotes": null,
      "approver": "Executive director",
-     "quote": "The Executive Director or a designee may award from $50,000 to $150,000.",
+     "quote": "Contracts for goods or services equal to or in excess of Fifty Thousand Dollars ($50,000.00), but equal to or less than One Hundred Fifty Thousand Dollars ($150,000.00) may be awarded by the Executive Director or their designee",
      "cite": null,
      "url": "https://elements.nfta.com/media/stpatulz/procurement-guidelines-of-nfta-and-nftm-effective-4-24-24.pdf",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:nft-board",

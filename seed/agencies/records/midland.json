@@ -151,32 +151,165 @@
     "people": 143687
    },
    "local": {
-    "status": "not_found",
-    "read_on": null,
-    "looked_on": "2026-12-26",
-    "found": "A document called Purchasing Policy Rev 081225 was found and not opened yet."
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
    },
    "limits": [
     {
-     "amount": "Up to $100,000",
+     "amount": "Under $3,000",
      "from": 0,
-     "needs": "No state bid",
+     "needs": "No quotes needed",
      "set_by": [
-      "state"
+      "local"
      ],
-     "approver": null
+     "approver": "General services director"
+    },
+    {
+     "amount": "From $3,000, under $30,000",
+     "from": 3000,
+     "needs": "Three quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": "General services director"
+    },
+    {
+     "amount": "From $30,000, under $100,000",
+     "from": 30000,
+     "needs": "Three quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": "City manager"
+    },
+    {
+     "amount": "Exactly $100,000",
+     "from": 100000,
+     "needs": "Three quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": "City council"
     },
     {
      "amount": "Over $100,000",
      "from": 100000,
      "needs": "A formal bid",
      "set_by": [
-      "state"
+      "state",
+      "local"
      ],
-     "approver": null
+     "approver": "City council"
     }
    ],
-   "local_rules": [],
+   "local_rules": [
+    {
+     "id": "policy:mid-small",
+     "topic": "amount",
+     "text": "Under $3,000, the department buys with one quote. More than one is encouraged.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "One quote from a potential vendor is required; they may be obtained by the User Department if desired.",
+     "cite": null,
+     "url": "https://midlandtexas.gov/DocumentCenter/View/10772/Purchasing-Policy-Rev-081225",
+     "read": "checked"
+    },
+    {
+     "id": "policy:mid-director",
+     "topic": "approve",
+     "text": "The general services director gives final approval up to $30,000.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "General services director",
+     "quote": "The final approval for purchase for this range up to $30,000.00 is made by the General Services Director.",
+     "cite": null,
+     "url": "https://midlandtexas.gov/DocumentCenter/View/10772/Purchasing-Policy-Rev-081225",
+     "read": "checked"
+    },
+    {
+     "id": "policy:mid-coop",
+     "topic": "contract",
+     "text": "Only co-ops on the purchasing division's list may be used.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "The Purchasing Division has a list of authorized purchasing cooperatives. Staff is not allowed to use non-approved purchasing cooperatives.",
+     "cite": null,
+     "url": "https://midlandtexas.gov/DocumentCenter/View/10772/Purchasing-Policy-Rev-081225",
+     "read": "checked"
+    },
+    {
+     "id": "policy:mid-three",
+     "topic": "amount",
+     "text": "From $3,000 to $100,000, the department gets at least three quotes.",
+     "from": 3000,
+     "above": false,
+     "quotes": 3,
+     "approver": null,
+     "quote": "A minimum of three quotes shall be obtained by the User Department.",
+     "cite": null,
+     "url": "https://midlandtexas.gov/DocumentCenter/View/10772/Purchasing-Policy-Rev-081225",
+     "read": "checked"
+    },
+    {
+     "id": "policy:mid-hub",
+     "topic": "paper",
+     "text": "Between $3,000 and $100,000, at least two historically underutilized businesses in the county are contacted, if there are any.",
+     "from": 3000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "at least two Historically Underutilized Businesses (HUBs) be contacted",
+     "cite": null,
+     "url": "https://midlandtexas.gov/DocumentCenter/View/10772/Purchasing-Policy-Rev-081225",
+     "read": "checked"
+    },
+    {
+     "id": "policy:mid-manager",
+     "topic": "approve",
+     "text": "From $30,000 to $100,000, the city manager gives final approval.",
+     "from": 30000,
+     "above": false,
+     "quotes": null,
+     "approver": "City manager",
+     "quote": "For amounts of $30,000.00 up to $100,000.00**, final approval for the purchase is made by the City Manager.",
+     "cite": null,
+     "url": "https://midlandtexas.gov/DocumentCenter/View/10772/Purchasing-Policy-Rev-081225",
+     "read": "checked"
+    },
+    {
+     "id": "policy:mid-formal",
+     "topic": "amount",
+     "text": "Over $100,000, the city takes formal bids or proposals, advertised for at least 15 days, unless an exception applies.",
+     "from": 100000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "Purchases for goods and services over $100,000.00** are required by state law to be competitively solicited through a formal bid process unless there is an exception.",
+     "cite": null,
+     "url": "https://midlandtexas.gov/DocumentCenter/View/10772/Purchasing-Policy-Rev-081225",
+     "read": "checked"
+    },
+    {
+     "id": "policy:mid-council",
+     "topic": "approve",
+     "text": "The city council awards purchases of $100,000 or more by resolution.",
+     "from": 100000,
+     "above": false,
+     "quotes": null,
+     "approver": "City council",
+     "quote": "award a contract by resolution for purchases of $100,000.00 or more",
+     "cite": null,
+     "url": "https://midlandtexas.gov/DocumentCenter/View/10772/Purchasing-Policy-Rev-081225",
+     "read": "checked"
+    }
+   ],
    "disagreements": [],
    "coops": [
     {
@@ -242,167 +375,17 @@
    },
    "documents": [
     {
-     "label": "Its purchasing page",
+     "label": "City of Midland Purchasing Policy P-100",
      "url": "https://midlandtexas.gov/DocumentCenter/View/10772/Purchasing-Policy-Rev-081225",
-     "dated": null,
+     "dated": "September 1, 2025",
      "saved_as": "research/documents/midland/city-of-midland-purchasing-policy-rev-081225.pdf",
-     "read": "not_opened"
+     "read": "checked"
     }
    ],
    "waiting": null,
    "notes": [],
    "missing": [
-    "City of Midland's purchasing page. A document called Purchasing Policy Rev 081225 was found and not opened yet.",
-    "Purchasing policy or manual",
-    "City code and charter on purchasing",
-    "Who can sign and approve, by amount",
-    "The vote or agreement to use each co-op",
-    "Rules for spending federal grants",
-    "Purchasing card policy"
-   ],
-   "law": {
-    "as": "TX municipality",
-    "state": {
-     "more": [],
-     "not": []
-    },
-    "federal": {
-     "more": [],
-     "not": []
-    }
-   }
-  },
-  {
-   "id": "gov_tx_odessa",
-   "name": "City of Odessa",
-   "also_called": [],
-   "jurisdiction": {
-    "state": "TX",
-    "kind": "municipality",
-    "county": "Ector/Midland",
-    "metro": "Midland",
-    "people": 119748
-   },
-   "local": {
-    "status": "not_found",
-    "read_on": null,
-    "looked_on": "2026-12-26",
-    "found": "The city's purchasing page was found and not opened yet."
-   },
-   "limits": [
-    {
-     "amount": "Up to $100,000",
-     "from": 0,
-     "needs": "No state bid",
-     "set_by": [
-      "state"
-     ],
-     "approver": null
-    },
-    {
-     "amount": "Over $100,000",
-     "from": 100000,
-     "needs": "A formal bid",
-     "set_by": [
-      "state"
-     ],
-     "approver": null
-    }
-   ],
-   "local_rules": [],
-   "disagreements": [],
-   "coops": [
-    {
-     "name": "Sourcewell",
-     "facts": {
-      "listed": {
-       "status": "yes",
-       "proof": "Named on the Sourcewell participating agency list, member 27953",
-       "url": "https://www.sourcewell-mn.gov/become-member/search",
-       "as_of": "2026-11-13"
-      }
-     }
-    },
-    {
-     "name": "BuyBoard",
-     "facts": {
-      "listed": {
-       "status": "yes",
-       "proof": "Named on the BuyBoard Texas member list",
-       "url": "https://app.buyboard.com/Reports/CurrentCustomers_TX.pdf",
-       "as_of": "2026-11-13"
-      }
-     }
-    },
-    {
-     "name": "HGACBuy",
-     "facts": {
-      "listed": {
-       "status": "yes",
-       "proof": "Named on the HGACBuy member list",
-       "url": "https://www.hgacbuy.org",
-       "as_of": "2026-11-13"
-      }
-     }
-    },
-    {
-     "name": "Tarrant County Cooperative Purchasing Program",
-     "facts": {
-      "listed": {
-       "status": "yes",
-       "proof": "Named on the Tarrant County list of participating entities as \"City of Odessa\"",
-       "url": "https://www.tarrantcountytx.gov/content/dam/main/purchasing/Cooperative_Purchasing/ParticipatingEntities.pdf",
-       "as_of": "2026-11"
-      }
-     }
-    },
-    {
-     "name": "Texas DIR contracts",
-     "facts": {
-      "bought": {
-       "status": "yes",
-       "proof": "Suppliers reported $2,584,854 of sales to it, September 2025 to September 2026",
-       "url": "https://data.texas.gov/resource/a743-wj72.json",
-       "as_of": "2026-09"
-      }
-     }
-    },
-    {
-     "name": "Texas Coalition for Affordable Power (TCAP)",
-     "facts": {
-      "listed": {
-       "status": "lead",
-       "proof": "Named on the member list Texas Coalition for Affordable Power (TCAP) publishes",
-       "url": "https://interchange.puc.texas.gov/Documents/26280_1671_1415864.PDF",
-       "as_of": "2024-08-01"
-      }
-     }
-    }
-   ],
-   "contracts": {
-    "on_file": [],
-    "past_end_date": 0,
-    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
-   },
-   "documents": [
-    {
-     "label": "Its purchasing page",
-     "url": "https://www.odessa-tx.gov/263/Purchasing",
-     "dated": null,
-     "saved_as": "research/documents/odessa/city-of-odessa-purchasing-web-page.html",
-     "read": "not_opened"
-    }
-   ],
-   "waiting": null,
-   "notes": [],
-   "missing": [
-    "City of Odessa's purchasing page. The city's purchasing page was found and not opened yet.",
-    "Purchasing policy or manual",
-    "City code and charter on purchasing",
-    "Who can sign and approve, by amount",
-    "The vote or agreement to use each co-op",
-    "Rules for spending federal grants",
-    "Purchasing card policy"
+    "Which co-ops are on the city's approved list."
    ],
    "law": {
     "as": "TX municipality",

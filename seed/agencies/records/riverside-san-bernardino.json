@@ -274,10 +274,10 @@
      "above": true,
      "quotes": null,
      "approver": "Board of Supervisors",
-     "quote": "The Board approves services above $200,000 a year and goods bought without competition above $200,000.",
+     "quote": "(currently set at $200,000) may be approved by the Purchasing Agent. Any contract that exceeds this amount during a single annual period must be approved by the Board.",
      "cite": null,
      "url": "https://wp.sbcounty.gov/purchasing/wp-content/uploads/sites/3/2017/04/11-04-Remediated_01142026.pdf",
-     "read": "once"
+     "read": "checked"
     }
    ],
    "disagreements": [],
@@ -422,7 +422,7 @@
      "quote": "Contracts and purchase orders for Goods, Services, and Professional Services, of $100,000 or less.",
      "cite": null,
      "url": "https://www.RiversideCa.gov/finance/investor/pdf/otherreports/Purchasing%20Resolution%2024101%20Searchable%20(1).pdf",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:rvs-coop",
@@ -448,7 +448,7 @@
      "quote": "shall obtain Informal Bids from at least three different Persons, if possible.",
      "cite": null,
      "url": "https://www.RiversideCa.gov/finance/investor/pdf/otherreports/Purchasing%20Resolution%2024101%20Searchable%20(1).pdf",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:rvs-formal",
@@ -461,7 +461,7 @@
      "quote": "is estimated to be more than Fifty Thousand Dollars ($50,000.00).",
      "cite": null,
      "url": "https://www.RiversideCa.gov/finance/investor/pdf/otherreports/Purchasing%20Resolution%2024101%20Searchable%20(1).pdf",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:rvs-council",
@@ -471,10 +471,10 @@
      "above": true,
      "quotes": null,
      "approver": "City council",
-     "quote": "City Manager for goods, services and professional services of $100,000 or less, and construction of $50,000 or less. City Council or a board approves the rest.",
+     "quote": "The City Manager is authorized to approve, execute, and bind the City to: (a) Contracts and purchase orders for Goods, Services, and Professional Services, of $100,000 or less",
      "cite": null,
      "url": "https://www.RiversideCa.gov/finance/investor/pdf/otherreports/Purchasing%20Resolution%2024101%20Searchable%20(1).pdf",
-     "read": "once"
+     "read": "checked"
     }
    ],
    "disagreements": [],
@@ -789,10 +789,10 @@
      "above": true,
      "quotes": null,
      "approver": null,
-     "quote": "Above $150,000 a formal competitive process is used.",
+     "quote": "Procurements for goods/services exceeding $150,000 per award require the use of a Formal Procurement process",
      "cite": null,
      "url": "https://intranet.omnitrans.org/sites/default/files/policies-procedures/2000%20Purchasing%20Thresholds.pdf",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:omn-board",
@@ -802,10 +802,10 @@
      "above": true,
      "quotes": null,
      "approver": "Board of Directors",
-     "quote": "Board of Directors above $150,000. Small and micro purchases do not need the Board.",
+     "quote": "Formal – procurements for goods and services in excess of $150,000. These procurements are approved by the Omnitrans Board of Directors (BOD).",
      "cite": null,
      "url": "https://intranet.omnitrans.org/sites/default/files/policies-procedures/2000%20Purchasing%20Thresholds.pdf",
-     "read": "once"
+     "read": "checked"
     }
    ],
    "disagreements": [],

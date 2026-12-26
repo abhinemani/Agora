@@ -281,10 +281,10 @@
      "above": true,
      "quotes": 3,
      "approver": null,
-     "quote": "$15,001 to $100,000: ask at least three contractors, unless the buyer documents that the goods are not reasonably available from that many.",
+     "quote": "The Buyer shall be responsible for soliciting bids from at least three prospective contractors, unless the Buyer documents that the goods are not reasonably available from at least three contractors.",
      "cite": null,
      "url": "https://www.cityofsacramento.gov/content/dam/portal/city-government/policies-procedures/ProcurementOfGoodsPolicy.pdf",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:sac-formal",

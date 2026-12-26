@@ -318,7 +318,7 @@
      "quote": "more than $3,000 up to and including $50,000",
      "cite": null,
      "url": "https://www.sa.gov/Directory/Departments/Finance/About/Divisions/Procurement/Resources/Doing-Business",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:sat-formal",
@@ -331,7 +331,7 @@
      "quote": "valued at more than $50,000",
      "cite": null,
      "url": "https://www.sa.gov/Directory/Departments/Finance/About/Divisions/Procurement/Resources/Doing-Business",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:sat-council",
@@ -344,7 +344,7 @@
      "quote": "All contracts in an amount of more than $50,000 must be approved by the City Council.",
      "cite": null,
      "url": "https://www.sa.gov/Directory/Departments/Finance/About/Divisions/Procurement/Resources/Doing-Business",
-     "read": "once"
+     "read": "checked"
     }
    ],
    "disagreements": [],
@@ -416,7 +416,7 @@
      "url": "https://www.sa.gov/Directory/Departments/Finance/About/Divisions/Procurement/Resources/Doing-Business",
      "dated": null,
      "saved_as": "research/documents/san-antonio/city-of-san-antonio-vendor-handbook-doing-business-with-the-city-web-page.html",
-     "read": "once"
+     "read": "checked"
     }
    ],
    "waiting": null,

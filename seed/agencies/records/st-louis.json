@@ -397,10 +397,10 @@
      "above": false,
      "quotes": null,
      "approver": "President and chief executive",
-     "quote": "The President and CEO may approve competitive bid purchases and smaller negotiated and non-competitive ones, if the term is five years or less and the money is in the budget.",
+     "quote": "The President & CEO shall approve the following procurements, without further authorization by the Board of Commissioners, provided that (i) the term of such contract, including options does not exceed five (5) years",
      "cite": null,
      "url": "https://www.bistatedev.org/wp-content/uploads/Chapter-50-Purchasing-REVISED-CLEAN-06-24-22.pdf",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:bsd-board",
@@ -441,7 +441,7 @@
      "url": "https://www.bistatedev.org/wp-content/uploads/Chapter-50-Purchasing-REVISED-CLEAN-06-24-22.pdf",
      "dated": "June 24, 2022",
      "saved_as": "research/documents/st-louis/bi-state-development-agency-metro-transit-collected-board-policies-chapter-50-purchasing.pdf",
-     "read": "once"
+     "read": "checked"
     }
    ],
    "waiting": null,

@@ -226,7 +226,7 @@
      "quote": "Purchases of $2,000 to less than $100,000 are made based on requests for quotes, with a three quote minimum requirement",
      "cite": null,
      "url": "https://mcallen.net/departments/purchasing/city-s-bidding-portal",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:mca-formal",
@@ -239,7 +239,7 @@
      "quote": "Purchases of $100,000 or more require formal solicitations",
      "cite": null,
      "url": "https://mcallen.net/departments/purchasing/city-s-bidding-portal",
-     "read": "once"
+     "read": "checked"
     }
    ],
    "disagreements": [],
@@ -344,7 +344,7 @@
      "url": "https://mcallen.net/departments/purchasing/city-s-bidding-portal",
      "dated": null,
      "saved_as": "research/documents/mcallen/city-of-mcallen-conducting-business-with-the-city-of-mcallen-web-page.html",
-     "read": "once"
+     "read": "checked"
     }
    ],
    "waiting": null,

@@ -74,7 +74,7 @@
      "quote": "contracts over $25,000 - up from $15,000",
      "cite": null,
      "url": "https://content.govdelivery.com/accounts/ILCOOK/bulletins/3db8dfd",
-     "read": "once"
+     "read": "checked"
     }
    ],
    "disagreements": [],
@@ -120,7 +120,7 @@
      "url": "https://content.govdelivery.com/accounts/ILCOOK/bulletins/3db8dfd",
      "dated": "April 15, 2025",
      "saved_as": "research/documents/chicago/cook-county-direct-pay-limit-notice.html",
-     "read": "once"
+     "read": "checked"
     },
     {
      "label": "Doing Business With Cook County",
@@ -599,7 +599,7 @@
      "quote": "less than ten thousand dollars ($10,000.00).",
      "cite": null,
      "url": "https://kanecountyil.gov/Documents/Purchasing/Purchasing%20Ordinance.pdf",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:kan-coop",
@@ -612,7 +612,7 @@
      "quote": "through any governmental agency without complying with the requirements of subsection 2-214A",
      "cite": null,
      "url": "https://kanecountyil.gov/Documents/Purchasing/Purchasing%20Ordinance.pdf",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:kan-quotes",
@@ -625,7 +625,7 @@
      "quote": "at least three (3) quotations have been obtained prior to selection.",
      "cite": null,
      "url": "https://kanecountyil.gov/Documents/Purchasing/Purchasing%20Ordinance.pdf",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:kan-formal",
@@ -638,7 +638,7 @@
      "quote": "is established at the level of thirty thousand dollars ($30,000.00)",
      "cite": null,
      "url": "https://kanecountyil.gov/Documents/Purchasing/Purchasing%20Ordinance.pdf",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:kan-board",
@@ -701,7 +701,7 @@
      "url": "https://kanecountyil.gov/Documents/Purchasing/Purchasing%20Ordinance.pdf",
      "dated": "August 8, 2023",
      "saved_as": "research/documents/chicago/kane-county-kane-county-procurement-ordinance.pdf",
-     "read": "once"
+     "read": "checked"
     },
     {
      "label": "Kane County Departmental Purchasing Policies",
@@ -1145,7 +1145,7 @@
      "quote": "can be made at Department Head discretion",
      "cite": null,
      "url": "https://mchenrycountyil.gov/departments/purchasing/purchasing-ordinance",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:mch-coop",
@@ -1158,7 +1158,7 @@
      "quote": "Subject to 30 ILCS 525, commonly known as the Illinois Governmental Joint Purchasing Act",
      "cite": null,
      "url": "https://mchenrycountyil.gov/departments/purchasing/purchasing-ordinance",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:mch-quotes",
@@ -1171,7 +1171,7 @@
      "quote": "require that three (3) Quotations be obtained",
      "cite": null,
      "url": "https://mchenrycountyil.gov/departments/purchasing/purchasing-ordinance",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:mch-formal",
@@ -1184,7 +1184,7 @@
      "quote": "where the total cost exceeds $30,000 shall be subject to competitive sealed bidding",
      "cite": null,
      "url": "https://mchenrycountyil.gov/departments/purchasing/purchasing-ordinance",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:mch-board",
@@ -1194,10 +1194,10 @@
      "above": true,
      "quotes": null,
      "approver": "County board",
-     "quote": "Purchases over $30,000 must be authorized by the County Board.",
+     "quote": "Such purchases require a Resolution brought forth by the Liaison Committee and the Finance & Audit Committee for Board approval.",
      "cite": null,
      "url": "https://mchenrycountyil.gov/departments/purchasing/purchasing-ordinance",
-     "read": "once"
+     "read": "checked"
     }
    ],
    "disagreements": [],
@@ -1236,7 +1236,7 @@
      "url": "https://mchenrycountyil.gov/departments/purchasing/purchasing-ordinance",
      "dated": "November 1, 2023",
      "saved_as": "research/documents/chicago/mchenry-county-mchenry-county-purchasing-ordinance.pdf",
-     "read": "once"
+     "read": "checked"
     },
     {
      "label": "Another page to save by hand",
@@ -1348,7 +1348,7 @@
      "quote": "Goods and Services less than $500 can be awarded based upon a written quote.",
      "cite": null,
      "url": "https://www.aurora.il.us/Property-Business/City-Purchasing/Frequently-Asked-Questions",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:aui-quotes",
@@ -1361,7 +1361,7 @@
      "quote": "Goods and Services exceeding $5,000 but less than $24,999",
      "cite": null,
      "url": "https://www.aurora.il.us/Property-Business/City-Purchasing/Frequently-Asked-Questions",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:aui-formal",
@@ -1374,7 +1374,7 @@
      "quote": "Goods and Services exceeding $25,000",
      "cite": null,
      "url": "https://www.aurora.il.us/Property-Business/City-Purchasing/Frequently-Asked-Questions",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:aui-council",
@@ -1387,7 +1387,7 @@
      "quote": "The award must be confirmed through City Council.",
      "cite": null,
      "url": "https://www.aurora.il.us/Property-Business/City-Purchasing/Frequently-Asked-Questions",
-     "read": "once"
+     "read": "checked"
     }
    ],
    "disagreements": [],
@@ -1448,7 +1448,7 @@
      "url": "https://www.aurora.il.us/Property-Business/City-Purchasing/Frequently-Asked-Questions",
      "dated": null,
      "saved_as": "research/documents/chicago/city-of-aurora-city-purchasing-frequently-asked-questions.html",
-     "read": "once"
+     "read": "checked"
     }
    ],
    "waiting": {
@@ -1683,7 +1683,7 @@
      "quote": "Purchases exceeding $25,000 are completed through a formal bidding process.",
      "cite": null,
      "url": "https://joliet.gov/government/departments/finance/purchasing",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:jol-council",
@@ -1696,7 +1696,7 @@
      "quote": "Bid awards are made by the Joliet City Council.",
      "cite": null,
      "url": "https://joliet.gov/government/departments/finance/purchasing",
-     "read": "once"
+     "read": "checked"
     }
    ],
    "disagreements": [],
@@ -1735,7 +1735,7 @@
      "url": "https://joliet.gov/government/departments/finance/purchasing",
      "dated": null,
      "saved_as": "research/documents/chicago/city-of-joliet-purchasing-division-page.html",
-     "read": "once"
+     "read": "checked"
     },
     {
      "label": "Local bidder prequalification",
@@ -2020,7 +2020,7 @@
      "quote": "For purchases of less than $20,000 using a fast track competitive process",
      "cite": null,
      "url": "https://www.villageofschaumburg.com/government/finance/bids-and-proposals/procurement-processes",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:sch-coop",
@@ -2033,7 +2033,7 @@
      "quote": "Includes the State of Illinois Joint Purchasing Agreement and Municipal Cooperatives",
      "cite": null,
      "url": "https://www.villageofschaumburg.com/government/finance/bids-and-proposals/procurement-processes",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:sch-formal",
@@ -2046,7 +2046,7 @@
      "quote": "Includes expenditures in excess of $20,000",
      "cite": null,
      "url": "https://www.villageofschaumburg.com/government/finance/bids-and-proposals/procurement-processes",
-     "read": "once"
+     "read": "checked"
     }
    ],
    "disagreements": [],
@@ -2096,7 +2096,7 @@
      "url": "https://www.villageofschaumburg.com/government/finance/bids-and-proposals/procurement-processes",
      "dated": null,
      "saved_as": "research/documents/chicago/village-of-schaumburg-procurement-processes.html",
-     "read": "once"
+     "read": "checked"
     }
    ],
    "waiting": {
@@ -2537,7 +2537,7 @@
     {
      "id": "policy:cpd-quotes",
      "topic": "amount",
-     "text": "From $15,000 to $20,000, the park district gets three written quotes.",
+     "text": "From $15,000 to $20,000, the park district gets three written quotes. A change introduced on September 9, 2026 would make that $20,000 to $50,000.",
      "from": 15000,
      "above": false,
      "quotes": 3,
@@ -2545,12 +2545,12 @@
      "quote": "All purchases or contract values involving an expenditure between $15,000 and $20,000 shall be awarded pursuant to a procurement process whereby three competitive written quotations are obtained.",
      "cite": null,
      "url": "https://www.chicagoparkdistrict.com/media/49521/download?inline",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:cpd-formal",
      "topic": "amount",
-     "text": "Over $20,000, the park district takes sealed bids.",
+     "text": "Over $20,000, the park district takes sealed bids. A change introduced on September 9, 2026 would raise that to $50,000.",
      "from": 20000,
      "above": true,
      "quotes": null,
@@ -2558,7 +2558,7 @@
      "quote": "All contracts for labor, services, work, property, materials and supplies for the use of the Park District, the expense of which will exceed $20,000, except as otherwise provided by this Section, shall be awarded, upon advertisement for sealed bids",
      "cite": null,
      "url": "https://www.chicagoparkdistrict.com/media/49521/download?inline",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:cpd-board",
@@ -3312,7 +3312,7 @@
      "quote": "Quotes at department discretion",
      "cite": null,
      "url": "https://www.lakecountyil.gov/DocumentCenter/View/4447",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:lch-coop",
@@ -3338,7 +3338,7 @@
      "quote": "Purchases between $5,000 - $30,000",
      "cite": null,
      "url": "https://www.lakecountyil.gov/DocumentCenter/View/4447",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:lch-formal",
@@ -3403,7 +3403,7 @@
      "url": "https://www.lakecountyil.gov/DocumentCenter/View/4447",
      "dated": "October 28, 2026",
      "saved_as": "seed/rules/source/il-lake-county-health-department-purchasing-ordinance.pdf",
-     "read": "once"
+     "read": "checked"
     }
    ],
    "waiting": {

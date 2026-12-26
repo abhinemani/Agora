@@ -213,6 +213,7 @@ function federalLane(rules: RuleSet, item: string, total: number, grant: boolean
 
 function stateLane(asker: Asker, item: string, total: number, state: string, mine: ItemLimits | null): Lane {
   const base = { id: "state" as const, name: `${state} law` };
+  if (heldPolicy({ name: asker.name, state: asker.state })?.apart) return { ...base, status: "silent", spans: [], need: null, asks: "Doesn't set this authority's limits", why: "Several governments made this authority by compact, and the compact covers how it buys. No one state's limits are laid over its own.", doubt: null, source: null };
   // What the state's law says by itself, even where this government's own rules are read. For an unread one `mine` is
   // that already, and null means the law on file leaves it out.
   const law = mine?.whose === "law" ? mine : !asker.read ? null : limitsFor({ state: asker.state, name: aGov(state, "government"), entity: asker.entity }, item);
@@ -228,7 +229,7 @@ function stateLane(asker: Asker, item: string, total: number, state: string, min
     const spans: Span[] = [{ from: 0, above: false, need: "none", label: "No state bid" }, { from: formal.from!, above: formal.above, need: "formal", label: "Formal bid" }];
     return { ...base, status: "applies", spans, need: at(spans, total).need, asks: at(spans, total).label, why: formal.text, doubt: null, source: { label: formal.source.label, url: formal.source.url, quote: formal.quote } };
   }
-  return { ...base, status: "silent", spans: [], need: null, asks: "No amount found", why: `Agora found no ${state} dollar limit for this. That leaves it to the local rules.`, doubt: null, source: null };
+  return { ...base, status: "silent", spans: [], need: null, asks: "No amount found in the law", why: `Agora found no ${state} dollar limit for this. That leaves it to the local rules.`, doubt: null, source: null };
 }
 
 function localLane(asker: Asker, rules: RuleSet, total: number): Lane {
@@ -367,7 +368,8 @@ function gridOf(seen: { rung: Rung; lanes: Lane[] }[], coop: boolean, unread: { 
     if (lane.status === "off") return blank("Counts only when a federal grant pays");
     if (lane.status === "unread") return blank("Not read yet. Ask purchasing");
     if (id === "local" && (lane.need === "formal" ? unread.bid : unread.quotes)) return blank("Not read here. Ask purchasing");
-    if (lane.status === "silent" || lane.need === null) return blank("No amount found in the law");
+    if (lane.status === "silent") return blank(lane.asks);
+    if (lane.need === null) return blank("No amount found in the law");
     const label = lane.spans.filter((s) => s.from < rung.from || (s.from === rung.from && (!s.above || rung.above))).at(-1)?.label ?? lane.asks;
     const met = coop && id !== "federal" && lane.need !== "none";
     return { text: label, need: lane.need, met };

@@ -63,7 +63,7 @@
      "quote": "may make non-contract purchases of goods and services not to exceed $7,500 from the supplier of choice",
      "cite": null,
      "url": "https://louisvilleky.gov/sites/default/files/2026-06/Procurement%20Policy%20Manual%20202606.pdf",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:lou-coop",
@@ -76,7 +76,7 @@
      "quote": "It is a best practice to consider the use of cooperative procurement contracts, on a case-by-case basis.",
      "cite": null,
      "url": "https://louisvilleky.gov/sites/default/files/2026-06/Procurement%20Policy%20Manual%20202606.pdf",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:lou-federal",
@@ -89,7 +89,7 @@
      "quote": "does not exceed the micro-purchase threshold (currently $15,000)",
      "cite": null,
      "url": "https://louisvilleky.gov/sites/default/files/2026-06/Procurement%20Policy%20Manual%20202606.pdf",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:lou-three",
@@ -102,7 +102,7 @@
      "quote": "A minimum of three (3) quotes are required for goods and services between $7,501 and $50,000.",
      "cite": null,
      "url": "https://louisvilleky.gov/sites/default/files/2026-06/Procurement%20Policy%20Manual%20202606.pdf",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:lou-formal",
@@ -115,7 +115,7 @@
      "quote": "All purchases exceeding $50,000 in a fiscal year shall be made using one of the following four methods",
      "cite": null,
      "url": "https://louisvilleky.gov/sites/default/files/2026-06/Procurement%20Policy%20Manual%20202606.pdf",
-     "read": "once"
+     "read": "checked"
     }
    ],
    "disagreements": [],
@@ -187,7 +187,7 @@
      "url": "https://louisvilleky.gov/sites/default/files/2026-06/Procurement%20Policy%20Manual%20202606.pdf",
      "dated": "July 2026",
      "saved_as": "research/documents/louisville/louisville-metro-government-louisville-jefferson-county-metro-government-procurement-policy-and-ma.pdf",
-     "read": "once"
+     "read": "checked"
     }
    ],
    "waiting": null,
@@ -343,7 +343,9 @@
   {
    "id": "gov_ky_transit-authority-of-river-city",
    "name": "Transit Authority of River City",
-   "also_called": [],
+   "also_called": [
+    "TARC"
+   ],
    "jurisdiction": {
     "state": "KY",
     "kind": "special_district",
@@ -352,13 +354,108 @@
     "people": null
    },
    "local": {
-    "status": "not_found",
-    "read_on": null,
-    "looked_on": "2026-12-26",
-    "found": "A resolution of April 23, 2025 changed who approves at each amount, without printing the amounts. The policy itself wasn't found."
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
    },
-   "limits": null,
-   "local_rules": [],
+   "limits": [
+    {
+     "amount": "Up to $3,500",
+     "from": 0,
+     "needs": "No quotes needed",
+     "set_by": [
+      "local"
+     ],
+     "approver": "Executive director, or staff at smaller amounts"
+    },
+    {
+     "amount": "Over $3,500, up to $100,000",
+     "from": 3500,
+     "needs": "Three quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": "Executive director, or staff at smaller amounts"
+    },
+    {
+     "amount": "Over $100,000",
+     "from": 100000,
+     "needs": "A formal bid",
+     "set_by": [
+      "state",
+      "local"
+     ],
+     "approver": "Board of directors"
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:tarc-micro",
+     "topic": "amount",
+     "text": "Up to $3,500 of local or state money, no quotes are needed. With federal money the line is $10,000.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "TARC utilizes micro purchase procedures for federally funded procurements up to $10,000; and for state and/or locally funded purchases up to $3,500.",
+     "cite": null,
+     "url": "https://www.ridetarc.org/wp-content/uploads/2025/04/April-Finance-Committee-Meeting-Packet-4.15.2025.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:tarc-director",
+     "topic": "approve",
+     "text": "The executive director approves up to $100,000. Department directors approve up to $15,000, and the chief operating or financial officer up to $65,000.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "Executive director, or staff at smaller amounts",
+     "quote": "All Binding Documents with a value of $100,000 or less and not requiring approval by the Board of Directors",
+     "cite": null,
+     "url": "https://www.ridetarc.org/wp-content/uploads/2025/04/April-Finance-Committee-Meeting-Packet-4.15.2025.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:tarc-three",
+     "topic": "amount",
+     "text": "Up to $100,000 of local or state money, the authority gets three quotes. With federal money it gets two, up to $250,000.",
+     "from": 3500,
+     "above": true,
+     "quotes": 3,
+     "approver": null,
+     "quote": "for state and/or locally funded purchases up to $100,000 with obtaining three (3) quotes",
+     "cite": null,
+     "url": "https://www.ridetarc.org/wp-content/uploads/2025/04/April-Finance-Committee-Meeting-Packet-4.15.2025.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:tarc-formal",
+     "topic": "amount",
+     "text": "Over $100,000 of local or state money, the authority takes competitive sealed bids. With federal money that starts over $250,000.",
+     "from": 100000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "Greater than $100,000 Formal - Competitively Bid",
+     "cite": null,
+     "url": "https://www.ridetarc.org/wp-content/uploads/2025/04/April-Finance-Committee-Meeting-Packet-4.15.2025.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:tarc-board",
+     "topic": "approve",
+     "text": "The board approves contracts over $100,000.",
+     "from": 100000,
+     "above": true,
+     "quotes": null,
+     "approver": "Board of directors",
+     "quote": "All Contracts for goods, non-professional services and professional services in excess of $100,000 must be approved by the Board of Directors",
+     "cite": null,
+     "url": "https://www.ridetarc.org/wp-content/uploads/2025/04/April-Finance-Committee-Meeting-Packet-4.15.2025.pdf",
+     "read": "checked"
+    }
+   ],
    "disagreements": [],
    "coops": [
     {
@@ -391,24 +488,18 @@
    },
    "documents": [
     {
-     "label": "Its purchasing page",
-     "url": "https://www.ridetarc.org/wp-content/uploads/2025/06/Resolution-2025-9-Procurement-Policy-2025.pdf",
-     "dated": null,
-     "saved_as": "research/documents/louisville/transit-authority-of-river-city-tarc-resolution-2025-9-amendment-3-to-tarc-procurement-policy.pdf",
-     "read": "not_opened"
+     "label": "TARC Procurement Policy, in the board's April 2025 packet",
+     "url": "https://www.ridetarc.org/wp-content/uploads/2025/04/April-Finance-Committee-Meeting-Packet-4.15.2025.pdf",
+     "dated": "April 23, 2025",
+     "saved_as": "research/documents/louisville/transit-authority-of-river-city-tarc-april-2025-finance-committee-packet-came-up-in-searches-for-the-policy.pdf",
+     "read": "checked"
     }
    ],
    "waiting": null,
-   "notes": [],
-   "missing": [
-    "Transit Authority of River City's purchasing page. A resolution of April 23, 2025 changed who approves at each amount, without printing the amounts. The policy itself wasn't found.",
-    "Purchasing policy or manual",
-    "The law that set it up, and its board's rules",
-    "Who can sign and approve, by amount",
-    "The vote or agreement to use each co-op",
-    "Rules for spending federal grants",
-    "Purchasing card policy"
+   "notes": [
+    "This is the copy that went to the board, which was asked to adopt it on April 23, 2025."
    ],
+   "missing": [],
    "law": {
     "as": "KY special_district",
     "state": {

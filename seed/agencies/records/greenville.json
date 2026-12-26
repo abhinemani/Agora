@@ -475,7 +475,7 @@
      "quote": "the cost for same are objectively reasonable",
      "cite": null,
      "url": "https://www.greenvillesc.gov/asset/84af6046-9877-4092-8cfe-96a6b508055b",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:grvc-purchasing",
@@ -485,10 +485,10 @@
      "above": false,
      "quotes": null,
      "approver": "Purchasing Division",
-     "quote": "The Purchasing Division approves awards up to $50,000.",
+     "quote": "The Purchasing Division shall approve awards up to $50,000",
      "cite": null,
      "url": "https://www.greenvillesc.gov/asset/84af6046-9877-4092-8cfe-96a6b508055b",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:grvc-coop",
@@ -498,10 +498,10 @@
      "above": false,
      "quotes": null,
      "approver": null,
-     "quote": "Using state, federal, GSA or cooperative contracts needs Purchasing Division approval.",
+     "quote": "Requesting departments are authorized to request purchases through available Federal/GSA, State and cooperative purchasing agreements. These requests must be approved by the Purchasing Division",
      "cite": null,
      "url": "https://www.greenvillesc.gov/asset/84af6046-9877-4092-8cfe-96a6b508055b",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:grvc-three",
@@ -511,10 +511,10 @@
      "above": true,
      "quotes": 3,
      "approver": null,
-     "quote": "$5,001 to $50,000: three written quotes from qualified vendors.",
+     "quote": "Goods and services costing more than $5,001, but less than or equal to $50,000 can be procured with three (3) written quotes, approved by the Purchasing Division.",
      "cite": null,
      "url": "https://www.greenvillesc.gov/asset/84af6046-9877-4092-8cfe-96a6b508055b",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:grvc-formal",
@@ -527,7 +527,7 @@
      "quote": "shall be used, when applicable, for the procurement of goods and services in excess of $50,000",
      "cite": null,
      "url": "https://www.greenvillesc.gov/asset/84af6046-9877-4092-8cfe-96a6b508055b",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:grvc-cfo",
@@ -537,10 +537,10 @@
      "above": true,
      "quotes": null,
      "approver": "Chief financial officer",
-     "quote": "The CFO also approves awards over $50,000, and the City Manager also approves awards over $250,000.",
+     "quote": "the CFO shall additionally approve awards over $50,000; and the City Manager shall additionally approve all awards over $250,000.",
      "cite": null,
      "url": "https://www.greenvillesc.gov/asset/84af6046-9877-4092-8cfe-96a6b508055b",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:grvc-manager",
@@ -550,10 +550,10 @@
      "above": true,
      "quotes": null,
      "approver": "City manager",
-     "quote": "The CFO also approves awards over $50,000, and the City Manager also approves awards over $250,000.",
+     "quote": "the CFO shall additionally approve awards over $50,000; and the City Manager shall additionally approve all awards over $250,000.",
      "cite": null,
      "url": "https://www.greenvillesc.gov/asset/84af6046-9877-4092-8cfe-96a6b508055b",
-     "read": "once"
+     "read": "checked"
     }
    ],
    "disagreements": [],
@@ -625,7 +625,7 @@
      "url": "https://www.greenvillesc.gov/asset/84af6046-9877-4092-8cfe-96a6b508055b",
      "dated": "June 8, 2026",
      "saved_as": "research/documents/greenville/city-of-greenville-administrative-procedures-manual-finance-4-procurement.pdf",
-     "read": "once"
+     "read": "checked"
     }
    ],
    "waiting": null,

@@ -206,7 +206,7 @@
      "quote": "must use Sound business practices",
      "cite": null,
      "url": "https://fallriverma.gov/departments/city_administration/purchasing/resources/policies_and_procedures.php",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:flr-coop",
@@ -216,10 +216,10 @@
      "above": false,
      "quotes": null,
      "approver": null,
-     "quote": "Massachusetts statewide contracts, with the contract number and category on the purchase order.",
+     "quote": "Purchases made from an OSD statewide contract will be processed using a purchase order.",
      "cite": null,
      "url": "https://fallriverma.gov/departments/city_administration/purchasing/resources/policies_and_procedures.php",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:flr-three",
@@ -232,7 +232,7 @@
      "quote": "no fewer than 3 persons",
      "cite": null,
      "url": "https://fallriverma.gov/departments/city_administration/purchasing/resources/policies_and_procedures.php",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:flr-formal",
@@ -245,7 +245,7 @@
      "quote": "Purchases $50,000 or more require a sealed bid or sealed proposal process",
      "cite": null,
      "url": "https://fallriverma.gov/departments/city_administration/purchasing/resources/policies_and_procedures.php",
-     "read": "once"
+     "read": "checked"
     }
    ],
    "disagreements": [],
@@ -295,7 +295,7 @@
      "url": "https://fallriverma.gov/departments/city_administration/purchasing/resources/policies_and_procedures.php",
      "dated": null,
      "saved_as": "research/documents/providence/city-of-fall-river-purchasing-policies-and-procedures-web-page.html",
-     "read": "once"
+     "read": "checked"
     }
    ],
    "waiting": null,

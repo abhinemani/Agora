@@ -444,7 +444,7 @@
      "quote": "Quotes not required",
      "cite": null,
      "url": "https://desotocountyms.gov/216/Procurement",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:dso-one",
@@ -454,10 +454,10 @@
      "above": true,
      "quotes": 1,
      "approver": null,
-     "quote": "$2,001 to $5,000 needs at least one quote.",
+     "quote": "$2,001 to 5,000: At least one quote is required",
      "cite": null,
      "url": "https://desotocountyms.gov/216/Procurement",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:dso-two",
@@ -470,7 +470,7 @@
      "quote": "At least two quotes are required",
      "cite": null,
      "url": "https://desotocountyms.gov/216/Procurement",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:dso-formal",
@@ -483,7 +483,7 @@
      "quote": "Bid process including public advertising",
      "cite": null,
      "url": "https://desotocountyms.gov/216/Procurement",
-     "read": "once"
+     "read": "checked"
     }
    ],
    "disagreements": [],
@@ -511,7 +511,7 @@
      "url": "https://desotocountyms.gov/216/Procurement",
      "dated": null,
      "saved_as": "research/documents/memphis/desoto-county-procurement-page-purchasing-guidelines.html",
-     "read": "once"
+     "read": "checked"
     }
    ],
    "waiting": null,
@@ -593,7 +593,7 @@
      "quote": "A minimum of three (3) competitive quotes in the open market is required",
      "cite": null,
      "url": "https://www.scsk12.org/procurement/uploads/resources/2015/Procurement%20Threshold%20Amounts%20for%20Purchases.pdf",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:msc-coop",
@@ -606,7 +606,7 @@
      "quote": "Approved Piggyback or Cooperative Agreement",
      "cite": null,
      "url": "https://www.scsk12.org/procurement/uploads/resources/2015/Procurement%20Threshold%20Amounts%20for%20Purchases.pdf",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:msc-formal",
@@ -619,7 +619,7 @@
      "quote": "A purchase of goods and services in excess of $10,000 must be competitively bid.",
      "cite": null,
      "url": "https://www.scsk12.org/procurement/uploads/resources/2015/Procurement%20Threshold%20Amounts%20for%20Purchases.pdf",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:msc-board",
@@ -632,7 +632,7 @@
      "quote": "For Board approval of $100,000 or more",
      "cite": null,
      "url": "https://www.scsk12.org/procurement/uploads/resources/2015/Procurement%20Threshold%20Amounts%20for%20Purchases.pdf",
-     "read": "once"
+     "read": "checked"
     }
    ],
    "disagreements": [],
@@ -704,7 +704,7 @@
      "url": "https://www.scsk12.org/procurement/uploads/resources/2015/Procurement%20Threshold%20Amounts%20for%20Purchases.pdf",
      "dated": "March 19, 2021",
      "saved_as": "research/documents/memphis/memphis-shelby-county-schools-procurement-threshold-amounts-for-purchases.pdf",
-     "read": "once"
+     "read": "checked"
     }
    ],
    "waiting": null,
@@ -795,7 +795,7 @@
      "quote": "Obtain a quote from one or more reputable sources.",
      "cite": null,
      "url": "https://www.matatransit.com/assets/2/6/MATA_Procurement_Manual-Policy-Final_4.2.26.pdf",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:mat-three",
@@ -808,7 +808,7 @@
      "quote": "Three or more quotations must be obtained from a price book, by written quote",
      "cite": null,
      "url": "https://www.matatransit.com/assets/2/6/MATA_Procurement_Manual-Policy-Final_4.2.26.pdf",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:mat-formal",
@@ -821,7 +821,7 @@
      "quote": "For purchases $50,000.00 or more, a formal request for bids or proposals must be issued.",
      "cite": null,
      "url": "https://www.matatransit.com/assets/2/6/MATA_Procurement_Manual-Policy-Final_4.2.26.pdf",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:mat-board",
@@ -834,7 +834,7 @@
      "quote": "Approve all purchases of $100,000.00 or greater by awarding contracts and contract amendments",
      "cite": null,
      "url": "https://www.matatransit.com/assets/2/6/MATA_Procurement_Manual-Policy-Final_4.2.26.pdf",
-     "read": "once"
+     "read": "checked"
     }
    ],
    "disagreements": [],
@@ -873,7 +873,7 @@
      "url": "https://www.matatransit.com/assets/2/6/MATA_Procurement_Manual-Policy-Final_4.2.26.pdf",
      "dated": "April 2, 2026",
      "saved_as": "research/documents/memphis/memphis-area-transit-authority-procurement-manual-policy.pdf",
-     "read": "once"
+     "read": "checked"
     }
    ],
    "waiting": null,

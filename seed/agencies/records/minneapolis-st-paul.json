@@ -212,10 +212,10 @@
      "above": false,
      "quotes": null,
      "approver": null,
-     "quote": "Purchases under $5,000 need no quotes. Departments have discretion.",
+     "quote": "Departments have discretion for making small purchases under $5,000.",
      "cite": null,
      "url": "https://www.minneapolismn.gov/media/-www-content-assets/documents/Doing-Business-with-the-City-Guide_July-2024_Final.pdf",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:mpl-quotes",
@@ -302,7 +302,7 @@
      "url": "https://www.minneapolismn.gov/media/-www-content-assets/documents/Doing-Business-with-the-City-Guide_July-2024_Final.pdf",
      "dated": "July 2024",
      "saved_as": "research/documents/minneapolis-st-paul/city-of-minneapolis-a-guide-to-doing-business-with-the-city-of-minneapolis.pdf",
-     "read": "once"
+     "read": "checked"
     }
    ],
    "waiting": null,
@@ -741,10 +741,10 @@
      "above": false,
      "quotes": null,
      "approver": null,
-     "quote": "$10,000 or below is a micro purchase; staff pick a vendor using good business judgment.",
+     "quote": "Requests at $10,000 or below, the Requestor or Procurement selects a vendor using good business judgment",
      "cite": null,
      "url": "https://content.govdelivery.com/attachments/MNORGMETC/2024/01/09/file_attachments/2740417/How_to_Purchase_Matrix_2024.pdf",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:mcn-coop",
@@ -783,7 +783,7 @@
      "quote": "at least three documented quotes",
      "cite": null,
      "url": "https://content.govdelivery.com/attachments/MNORGMETC/2024/01/09/file_attachments/2740417/How_to_Purchase_Matrix_2024.pdf",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:mcn-formal",
@@ -796,7 +796,7 @@
      "quote": "Greater than $175,000",
      "cite": null,
      "url": "https://content.govdelivery.com/attachments/MNORGMETC/2024/01/09/file_attachments/2740417/How_to_Purchase_Matrix_2024.pdf",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:mcn-board",
@@ -806,10 +806,10 @@
      "above": true,
      "quotes": null,
      "approver": "Metropolitan Council",
-     "quote": "Council approval above $500,000 for goods, general services and professional services, and above $10,000,000 for construction.",
+     "quote": "Greater than $500,000 as described above but requires Council approval.",
      "cite": null,
      "url": "https://content.govdelivery.com/attachments/MNORGMETC/2024/01/09/file_attachments/2740417/How_to_Purchase_Matrix_2024.pdf",
-     "read": "once"
+     "read": "checked"
     }
    ],
    "disagreements": [],
@@ -870,7 +870,7 @@
      "url": "https://content.govdelivery.com/attachments/MNORGMETC/2024/01/09/file_attachments/2740417/How_to_Purchase_Matrix_2024.pdf",
      "dated": "January 2024",
      "saved_as": "research/documents/minneapolis-st-paul/metropolitan-council-metro-transit-metropolitan-council-procurement-matrix.pdf",
-     "read": "once"
+     "read": "checked"
     }
    ],
    "waiting": null,

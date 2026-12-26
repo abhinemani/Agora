@@ -13,32 +13,126 @@
     "people": 126679
    },
    "local": {
-    "status": "not_found",
-    "read_on": null,
-    "looked_on": "2026-12-26",
-    "found": "A document called Purchasing Manual, adopted 2021 was found and not opened yet."
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
    },
    "limits": [
     {
-     "amount": "Up to $100,000",
+     "amount": "Under $3,000",
      "from": 0,
-     "needs": "No state bid",
+     "needs": "No quotes needed",
      "set_by": [
-      "state"
+      "local"
      ],
      "approver": null
+    },
+    {
+     "amount": "From $3,000, under $10,000",
+     "from": 3000,
+     "needs": "Three quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "From $10,000, up to $50,000",
+     "from": 10000,
+     "needs": "Quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $50,000, up to $100,000",
+     "from": 50000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": "Commissioners Court"
     },
     {
      "amount": "Over $100,000",
      "from": 100000,
      "needs": "A formal bid",
      "set_by": [
-      "state"
+      "state",
+      "local"
      ],
-     "approver": null
+     "approver": "Commissioners Court"
     }
    ],
-   "local_rules": [],
+   "local_rules": [
+    {
+     "id": "policy:greg-small",
+     "topic": "amount",
+     "text": "Under $3,000 over twelve months, the county buys from an approved vendor.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "the county must solicit from approved vendors and purchase from that vendor",
+     "cite": null,
+     "url": "https://greggcounty.texas.gov/departments/purchasing/how-to-do-business",
+     "read": "checked"
+    },
+    {
+     "id": "policy:greg-phone",
+     "topic": "amount",
+     "text": "From $3,000 to $10,000 over twelve months, the county records prices from at least three vendors by phone.",
+     "from": 3000,
+     "above": false,
+     "quotes": 3,
+     "approver": null,
+     "quote": "the county must document price quoted from at least three (3) vendors",
+     "cite": null,
+     "url": "https://greggcounty.texas.gov/departments/purchasing/how-to-do-business",
+     "read": "checked"
+    },
+    {
+     "id": "policy:greg-written",
+     "topic": "amount",
+     "text": "From $10,000 to $49,999 over twelve months, the county gets written quotes.",
+     "from": 10000,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "the county must solicit vendors through written quotations, to supply the particular",
+     "cite": null,
+     "url": "https://greggcounty.texas.gov/assets/main/purchasing/purchasing-manual-adopted-2021.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:greg-formal",
+     "topic": "amount",
+     "text": "Over $50,000, the county takes competitive bids. Purchases of one kind across the whole county in a year count together.",
+     "from": 50000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "If cumulative purchases for a single commodity code are anticipated to exceed $50,000 in a fiscal year, then formal competitive bidding is required.",
+     "cite": null,
+     "url": "https://greggcounty.texas.gov/assets/main/purchasing/purchasing-manual-adopted-2021.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:greg-court",
+     "topic": "approve",
+     "text": "The Commissioners Court approves purchases over $50,000.",
+     "from": 50000,
+     "above": true,
+     "quotes": null,
+     "approver": "Commissioners Court",
+     "quote": "Formal competitive bidding calls for formal approval by the commissioners court due to a required expenditure in excess of $50,000.",
+     "cite": null,
+     "url": "https://greggcounty.texas.gov/assets/main/purchasing/purchasing-manual-adopted-2021.pdf",
+     "read": "checked"
+    }
+   ],
    "disagreements": [],
    "coops": [
     {
@@ -126,23 +220,27 @@
    },
    "documents": [
     {
-     "label": "Its purchasing page",
-     "url": "https://greggcounty.texas.gov/assets/main/purchasing/purchasing-manual-adopted-2021.pdf",
+     "label": "Gregg County, How to do business",
+     "url": "https://greggcounty.texas.gov/departments/purchasing/how-to-do-business",
      "dated": null,
+     "saved_as": "research/documents/longview/gregg-county-how-to-do-business-web-page.html",
+     "read": "checked"
+    },
+    {
+     "label": "Gregg County Purchasing Policies and Procedures Manual",
+     "url": "https://greggcounty.texas.gov/assets/main/purchasing/purchasing-manual-adopted-2021.pdf",
+     "dated": "September 29, 2021",
      "saved_as": "research/documents/longview/gregg-county-purchasing-manual-adopted-2021.pdf",
-     "read": "not_opened"
+     "read": "checked"
     }
    ],
    "waiting": null,
-   "notes": [],
+   "notes": [
+    "The 2021 manual starts phone quotes at $1,001. The county's web page starts them at $3,000, and Agora uses the page.",
+    "The state's own bidding line rose to $100,000 on September 1, 2025. Ask whether this one has."
+   ],
    "missing": [
-    "Gregg County's purchasing page. A document called Purchasing Manual, adopted 2021 was found and not opened yet.",
-    "Purchasing policy or manual",
-    "Court or board orders on purchasing",
-    "Who can sign and approve, by amount",
-    "The vote or agreement to use each co-op",
-    "Rules for spending federal grants",
-    "Purchasing card policy"
+    "Which co-ops the county has signed agreements with."
    ],
    "law": {
     "as": "TX county",

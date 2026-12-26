@@ -319,21 +319,138 @@
     "people": 131010
    },
    "local": {
-    "status": "not_found",
-    "read_on": null,
-    "looked_on": "2026-12-25",
-    "found": "The city's bids page lists open bids only. No purchasing policy was found."
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
    },
    "limits": [
     {
-     "amount": "Any amount",
+     "amount": "Up to $2,000",
      "from": 0,
-     "needs": "Not on file: ask purchasing",
-     "set_by": [],
+     "needs": "No quotes needed",
+     "set_by": [
+      "local"
+     ],
      "approver": null
+    },
+    {
+     "amount": "Over $2,000, up to $5,000",
+     "from": 2000,
+     "needs": "Three quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $5,000, up to $25,000",
+     "from": 5000,
+     "needs": "Three quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $25,000, under $50,000",
+     "from": 25000,
+     "needs": "Three quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": "City council"
+    },
+    {
+     "amount": "$50,000 or more",
+     "from": 50000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": "City council"
     }
    ],
-   "local_rules": [],
+   "local_rules": [
+    {
+     "id": "policy:nrm-small",
+     "topic": "amount",
+     "text": "Up to $2,000, the city needs no quotes.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "$0 - $2,000 No verbal quote required",
+     "cite": null,
+     "url": "https://www.normanok.gov/sites/default/files/documents/2026-02/PURCHASING%20POLICIES%20AND%20PRODEDURES.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:nrm-coop",
+     "topic": "contract",
+     "text": "The city can use state contracts and other governments' contracts. The council authorizes them from an amount it sets, $25,000 in this policy.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "The City may adopt state contracts or other governmental agency contracts in accordance with the City of Norman Municipal Code",
+     "cite": null,
+     "url": "https://www.normanok.gov/sites/default/files/documents/2026-02/PURCHASING%20POLICIES%20AND%20PRODEDURES.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:nrm-verbal",
+     "topic": "amount",
+     "text": "Over $2,000 and up to $5,000, the city gets three quotes by phone.",
+     "from": 2000,
+     "above": true,
+     "quotes": 3,
+     "approver": null,
+     "quote": "$2,001 - $5,000 Three verbal (telephone) quotes required",
+     "cite": null,
+     "url": "https://www.normanok.gov/sites/default/files/documents/2026-02/PURCHASING%20POLICIES%20AND%20PRODEDURES.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:nrm-written",
+     "topic": "amount",
+     "text": "Over $5,000 and under $50,000, the city gets three written quotes.",
+     "from": 5000,
+     "above": true,
+     "quotes": 3,
+     "approver": null,
+     "quote": "$5,001 – $49,999 Three written quotes required",
+     "cite": null,
+     "url": "https://www.normanok.gov/sites/default/files/documents/2026-02/PURCHASING%20POLICIES%20AND%20PRODEDURES.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:nrm-council",
+     "topic": "approve",
+     "text": "The city council approves over $25,000.",
+     "from": 25000,
+     "above": true,
+     "quotes": null,
+     "approver": "City council",
+     "quote": "For amounts over $25,000 the staff must forward their recommendation to the City Council for award and approval.",
+     "cite": null,
+     "url": "https://www.normanok.gov/sites/default/files/documents/2026-02/PURCHASING%20POLICIES%20AND%20PRODEDURES.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:nrm-formal",
+     "topic": "amount",
+     "text": "At $50,000 or more, the city takes formal bids.",
+     "from": 50000,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Supplies and/or contractual services that cost less than $50,000 in City funds may be purchased on the open market without a formal bid.",
+     "cite": null,
+     "url": "https://www.normanok.gov/sites/default/files/documents/2026-02/PURCHASING%20POLICIES%20AND%20PRODEDURES.pdf",
+     "read": "checked"
+    }
+   ],
    "disagreements": [],
    "coops": [
     {
@@ -388,23 +505,20 @@
    },
    "documents": [
     {
-     "label": "Its purchasing page",
-     "url": "https://www.normanok.gov/businesses/bids-rfps-rfqs",
-     "dated": null,
-     "saved_as": "research/documents/oklahoma-city/city-of-norman-bids-rfps-and-rfqs-page.html",
-     "read": "not_opened"
+     "label": "City of Norman Purchasing Policies and Procedures",
+     "url": "https://www.normanok.gov/sites/default/files/documents/2026-02/PURCHASING%20POLICIES%20AND%20PRODEDURES.pdf",
+     "dated": "April 4, 2019",
+     "saved_as": "research/documents/oklahoma-city/city-of-norman-purchasing-policies-and-procedures-february-2026.pdf",
+     "read": "checked"
     }
    ],
    "waiting": null,
-   "notes": [],
+   "notes": [
+    "The policy was adopted on April 4, 2019, and the city posted this copy in February 2026.",
+    "Section 4.1 also asks for formal contracts, advertised for bids, over $25,000. Section 5 lets staff buy without a formal bid under $50,000. Ask purchasing about a purchase between the two."
+   ],
    "missing": [
-    "City of Norman's purchasing page. The city's bids page lists open bids only. No purchasing policy was found.",
-    "Purchasing policy or manual",
-    "City code and charter on purchasing",
-    "Who can sign and approve, by amount",
-    "The vote or agreement to use each co-op",
-    "Rules for spending federal grants",
-    "Purchasing card policy"
+    "Who approves at $25,000 or less."
    ],
    "law": {
     "as": "OK municipality",

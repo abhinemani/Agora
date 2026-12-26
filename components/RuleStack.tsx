@@ -126,7 +126,7 @@ function LaneRow({ lane, total, decides }: { lane: Lane; total: number; decides:
 function Bar({ lane, total }: { lane: Lane; total: number | null }) {
   const { spans } = lane;
   if (!spans.length) {
-    const text = lane.status === "off" ? "Only when a federal grant pays" : lane.status === "unread" ? "Not read yet. Ask purchasing." : lane.status === "silent" ? "No amount found in the law" : lane.asks;
+    const text = lane.status === "off" ? "Only when a federal grant pays" : lane.status === "unread" ? "Not read yet. Ask purchasing." : lane.asks;
     return <p className={`my-3 flex min-h-[36px] items-center px-3 text-ui-2xs font-bold text-ink ${lane.status === "applies" ? "bg-primary-light" : "border border-dashed border-base-dark"}`}>{text}</p>;
   }
   const parts = spans.map((s, i) => ({ ...s, left: i ? x(s.from) : 0, right: spans[i + 1] ? x(spans[i + 1].from) : 100 })).filter((s) => s.right > s.left);

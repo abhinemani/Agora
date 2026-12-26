@@ -454,10 +454,10 @@
      "above": true,
      "quotes": null,
      "approver": null,
-     "quote": "Materials and supplies over $30,000 must be advertised and let by contract.",
+     "quote": "All purchases of materials or supplies exceeding the sum of $30,000 shall be advertised and let by contract to the lowest responsible bidder who has bid according to the specifications as advertised.",
      "cite": null,
      "url": "https://www.nolapublicschools.com/CAPS/Policies/DJED_-_Bids_and_Quotations_(Amended_12_17_20).htm",
-     "read": "once"
+     "read": "checked"
     }
    ],
    "disagreements": [],
@@ -606,10 +606,10 @@
      "above": false,
      "quotes": null,
      "approver": null,
-     "quote": "Allows joint buying with other political subdivisions, or using another Louisiana public entity's contract when the vendor agrees.",
+     "quote": "Purchasing done jointly with other political subdivisions or purchase made under a contract entered by another Louisiana public entity of the vendor consents.",
      "cite": null,
      "url": "https://council.nola.gov/getattachment/Committees/Public-Works-Sanitation-and-Environment-Committee/Procurement-Procedures-Manual.pdf/?lang=en-US",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:swb-quotes",
@@ -632,10 +632,10 @@
      "above": true,
      "quotes": null,
      "approver": null,
-     "quote": "Sealed bids are required for goods over $30,000, non-professional services over $50,000 and construction over $250,000.",
+     "quote": "Goods and Materials o aggregate dollar amount valued over $30,000  Non-professional services o Aggregate dollar amount valued over $50,000",
      "cite": null,
      "url": "https://council.nola.gov/getattachment/Committees/Public-Works-Sanitation-and-Environment-Committee/Procurement-Procedures-Manual.pdf/?lang=en-US",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:swb-board",

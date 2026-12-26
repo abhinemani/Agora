@@ -13,41 +13,122 @@
     "people": 2340211
    },
    "local": {
-    "status": "not_found",
-    "read_on": null,
-    "looked_on": "2026-12-25",
-    "found": "The county's own purchasing limits didn't turn up. Its procedure for federal money is here, and names no dollar limit."
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
    },
    "limits": [
     {
      "amount": "Under $10,000",
      "from": 0,
-     "needs": "No state bid",
+     "needs": "No quotes needed",
      "set_by": [
-      "state"
+      "local"
      ],
      "approver": null
     },
     {
      "amount": "From $10,000, up to $50,000",
      "from": 10000,
-     "needs": "3 quotes",
+     "needs": "Three quotes",
      "set_by": [
-      "state"
+      "state",
+      "local"
      ],
-     "approver": null
+     "approver": "County executive"
     },
     {
      "amount": "Over $50,000",
      "from": 50000,
      "needs": "A formal bid",
      "set_by": [
-      "state"
+      "state",
+      "local"
      ],
-     "approver": null
+     "approver": "County executive"
     }
    ],
-   "local_rules": [],
+   "local_rules": [
+    {
+     "id": "policy:kng-small",
+     "topic": "amount",
+     "text": "Under $10,000, a county office can buy directly. The amount counts everything alike bought from one supplier in a calendar year.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "\"Direct Buy\" means a total purchase of less than $10,000 per cost center/org of like goods and/or services with the same supplier within a calendar year.",
+     "cite": null,
+     "url": "https://kingcounty.gov/-/media/king-county/depts/executive-services/policies/documents/con-7-24-1-ep.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:kng-coop",
+     "topic": "contract",
+     "text": "The county can use other governments' contracts and co-ops. Its procurement office approves each request.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "P&P will approve or reject all requests to piggyback upon contracts awarded by other government entities as part of or through any cooperative purchasing agreements",
+     "cite": null,
+     "url": "https://kingcounty.gov/-/media/king-county/depts/executive-services/policies/documents/con-7-24-1-ep.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:kng-federal",
+     "topic": "amount",
+     "text": "The county's exemptions from competition don't cover federal money, except where the federal rules allow it.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "These exemptions do not apply to federally funded procurements, unless one of the noncompetitive procurement circumstances apply per 2 CFR 200.320(c).",
+     "cite": null,
+     "url": "https://kingcounty.gov/-/media/king-county/depts/executive-services/policies/documents/con-7-24-1-ep.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:kng-three",
+     "topic": "amount",
+     "text": "From $10,000 to $50,000, the county asks at least three suppliers for quotes or proposals.",
+     "from": 10000,
+     "above": false,
+     "quotes": 3,
+     "approver": null,
+     "quote": "“Informal Solicitation” means a procurement method of directly soliciting competitive quotes or proposals from at least three suppliers from a list maintained by P&P",
+     "cite": null,
+     "url": "https://kingcounty.gov/-/media/king-county/depts/executive-services/policies/documents/con-7-24-1-ep.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:kng-executive",
+     "topic": "approve",
+     "text": "The county executive awards contracts from $10,000 to $50,000 without advertising.",
+     "from": 10000,
+     "above": false,
+     "quotes": null,
+     "approver": "County executive",
+     "quote": "services, except professional services and public works, valued between ten thousand […] dollars and fifty thousand dollars",
+     "cite": null,
+     "url": "https://aqua.kingcounty.gov/Council/Clerk/OldOrdsMotions/Ordinance 18594.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:kng-formal",
+     "topic": "amount",
+     "text": "Over $50,000, the county runs a formal solicitation.",
+     "from": 50000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "Purchases greater than $50,000 a. The Formal Solicitation procedure is required.",
+     "cite": null,
+     "url": "https://kingcounty.gov/-/media/king-county/depts/executive-services/policies/documents/con-7-24-1-ep.pdf",
+     "read": "checked"
+    }
+   ],
    "disagreements": [],
    "coops": [
     {
@@ -201,23 +282,26 @@
    },
    "documents": [
     {
-     "label": "Its purchasing page",
-     "url": "https://kingcounty.gov/about/policies/aep/contractingaep/CON782EP.aspx",
-     "dated": null,
-     "saved_as": "research/documents/seattle/king-county-procurement-procedures-using-federal-funds-con-7-8-2-ep.html",
-     "read": "not_opened"
+     "label": "King County Procurement of Goods and Services, policy CON 7-24-1-EP",
+     "url": "https://kingcounty.gov/-/media/king-county/depts/executive-services/policies/documents/con-7-24-1-ep.pdf",
+     "dated": "May 6, 2026",
+     "saved_as": null,
+     "read": "checked"
+    },
+    {
+     "label": "King County Ordinance 18594, on Code section 2.93.050",
+     "url": "https://aqua.kingcounty.gov/Council/Clerk/OldOrdsMotions/Ordinance 18594.pdf",
+     "dated": "October 30, 2017",
+     "saved_as": "research/documents/seattle/king-county-ordinance-18594.pdf",
+     "read": "checked"
     }
    ],
    "waiting": null,
-   "notes": [],
+   "notes": [
+    "The amounts leave out tax and count shipping and later changes."
+   ],
    "missing": [
-    "King County's purchasing page. The county's own purchasing limits didn't turn up. Its procedure for federal money is here, and names no dollar limit.",
-    "Purchasing policy or manual",
-    "Court or board orders on purchasing",
-    "Who can sign and approve, by amount",
-    "The vote or agreement to use each co-op",
-    "Rules for spending federal grants",
-    "Purchasing card policy"
+    "Who approves a contract over $50,000."
    ],
    "law": {
     "as": "WA county",
@@ -546,7 +630,9 @@
   {
    "id": "gov_wa_tacoma",
    "name": "City of Tacoma",
-   "also_called": [],
+   "also_called": [
+    "Tacoma Public Utilities"
+   ],
    "jurisdiction": {
     "state": "WA",
     "kind": "municipality",
@@ -555,32 +641,166 @@
     "people": 228202
    },
    "local": {
-    "status": "not_found",
-    "read_on": null,
-    "looked_on": "2026-12-25",
-    "found": "The city has a purchasing policy page. Its site couldn't be read."
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
    },
    "limits": [
     {
-     "amount": "Up to $40,000",
+     "amount": "Up to $10,000",
      "from": 0,
-     "needs": "3 quotes",
+     "needs": "No quotes needed",
      "set_by": [
-      "state"
+      "local"
      ],
-     "approver": null
+     "approver": "City manager, or the utilities director"
     },
     {
-     "amount": "Over $40,000",
+     "amount": "Over $10,000, up to $40,000",
+     "from": 10000,
+     "needs": "Three quotes",
+     "set_by": [
+      "state",
+      "local"
+     ],
+     "approver": "City manager, or the utilities director"
+    },
+    {
+     "amount": "Over $40,000, up to $50,000",
      "from": 40000,
+     "needs": "Three quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": "City manager, or the utilities director"
+    },
+    {
+     "amount": "Over $50,000, up to $500,000",
+     "from": 50000,
+     "needs": "Quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": "City manager, or the utilities director"
+    },
+    {
+     "amount": "Over $500,000",
+     "from": 500000,
      "needs": "A formal bid",
      "set_by": [
-      "state"
+      "state",
+      "local"
      ],
-     "approver": null
+     "approver": "City council, or the utility board"
     }
    ],
-   "local_rules": [],
+   "local_rules": [
+    {
+     "id": "policy:tcm-small",
+     "topic": "amount",
+     "text": "Up to $10,000, a department can make its own one-time purchases of supplies, materials and some services.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "are delegated purchasing authority less than or equal to $10,000 for non- repetitive purchases of supplies, materials, and limited services",
+     "cite": null,
+     "url": "https://cms.tacoma.gov/Purchasing/COT_Purchasing_Policy_FIN_2.1_01_29_2024.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:tcm-manager",
+     "topic": "approve",
+     "text": "The city manager approves up to $500,000, and the utilities director does for Tacoma Public Utilities.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "City manager, or the utilities director",
+     "quote": "are authorized to approve purchases and to sign contracts and amendments less than or equal to $500,000.",
+     "cite": null,
+     "url": "https://cms.tacoma.gov/Purchasing/COT_Purchasing_Policy_FIN_2.1_01_29_2024.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:tcm-coop",
+     "topic": "contract",
+     "text": "The city joins co-ops and uses other governments' competitively bid contracts, through an interlocal agreement.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "will join cooperative purchasing programs in order to make interlocal purchases using the other governmental agency’s competitively solicited contract.",
+     "cite": null,
+     "url": "https://cms.tacoma.gov/Purchasing/COT_Purchasing_Policy_FIN_2.1_01_29_2024.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:tcm-federal",
+     "topic": "amount",
+     "text": "Purchases with federal money follow the federal rules too.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Supplies and services procurement with federal funds must comply with all applicable federal terms and conditions and contracting requirements contained in 2 Code of Federal Regulations Part 200",
+     "cite": null,
+     "url": "https://cms.tacoma.gov/Purchasing/COT_Purchasing_Policy_FIN_2.1_01_29_2024.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:tcm-three",
+     "topic": "amount",
+     "text": "Over $10,000 and up to $50,000, the city can buy supplies and some services on three written quotes.",
+     "from": 10000,
+     "above": true,
+     "quotes": 3,
+     "approver": null,
+     "quote": "Purchases and contracts for supplies and some services with an estimated cost of less than or equal to $50,000 may be obtained with a competitive three written quote process",
+     "cite": null,
+     "url": "https://cms.tacoma.gov/Purchasing/COT_Purchasing_Policy_FIN_2.1_01_29_2024.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:tcm-unsealed",
+     "topic": "amount",
+     "text": "Over $50,000 and up to $500,000, the city posts a solicitation online. It is usually unsealed.",
+     "from": 50000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "Purchases with an estimated cost of less than or equal to $500,000, are generally conducted as unsealed solicitations",
+     "cite": null,
+     "url": "https://cms.tacoma.gov/Purchasing/COT_Purchasing_Policy_FIN_2.1_01_29_2024.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:tcm-formal",
+     "topic": "amount",
+     "text": "Over $500,000, the city takes sealed bids or proposals, with a newspaper notice.",
+     "from": 500000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "Purchases with an estimated cost over $500,000 shall be conducted as sealed solicitations",
+     "cite": null,
+     "url": "https://cms.tacoma.gov/Purchasing/COT_Purchasing_Policy_FIN_2.1_01_29_2024.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:tcm-council",
+     "topic": "approve",
+     "text": "The city council approves over $500,000, and the Public Utility Board does for Tacoma Public Utilities.",
+     "from": 500000,
+     "above": true,
+     "quotes": null,
+     "approver": "City council, or the utility board",
+     "quote": "has final award approval on all purchases, contracts, and sales of surplus personal property over $500,000",
+     "cite": null,
+     "url": "https://cms.tacoma.gov/Purchasing/COT_Purchasing_Policy_FIN_2.1_01_29_2024.pdf",
+     "read": "checked"
+    }
+   ],
    "disagreements": [],
    "coops": [
     {
@@ -745,24 +965,19 @@
    },
    "documents": [
     {
-     "label": "Its purchasing page",
-     "url": "https://cityoftacoma.org/government/city_departments/finance/procurement_and_payables_division/purchasing/purchasing_policy",
-     "dated": null,
-     "saved_as": "research/documents/seattle/city-of-tacoma-purchasing-glossary.html",
-     "read": "not_opened"
+     "label": "City of Tacoma Purchasing Policy FIN 2.1",
+     "url": "https://cms.tacoma.gov/Purchasing/COT_Purchasing_Policy_FIN_2.1_01_29_2024.pdf",
+     "dated": "January 29, 2024",
+     "saved_as": "research/documents/seattle/city-of-tacoma-purchasing-policy-fin-2-1-january-29-2024.pdf",
+     "read": "checked"
     }
    ],
    "waiting": null,
-   "notes": [],
-   "missing": [
-    "City of Tacoma's purchasing page. The city has a purchasing policy page. Its site couldn't be read.",
-    "Purchasing policy or manual",
-    "City code and charter on purchasing",
-    "Who can sign and approve, by amount",
-    "The vote or agreement to use each co-op",
-    "Rules for spending federal grants",
-    "Purchasing card policy"
+   "notes": [
+    "Up to $200,000, the city can also buy supplies or services without a competition from a business the state certifies as minority-owned or women-owned.",
+    "The amounts leave out sales tax and count shipping."
    ],
+   "missing": [],
    "law": {
     "as": "WA municipality",
     "state": {
@@ -1085,10 +1300,10 @@
      "above": false,
      "quotes": null,
      "approver": null,
-     "quote": "Another government may buy for Sound Transit under that government's own law, in place of these rules.",
+     "quote": "Work, goods, or services acquired for Sound Transit by a government in the manner prescribed by the provisions of applicable law, charter, or regulation of such government is authorized in lieu of the conditions of this section 2.11.",
      "cite": null,
      "url": "https://soundtransit.org/st_sharepoint/download/sites/PRDA/FinalRecords/2023/Resolution%20R2023-30.pdf",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:snd-formal",
@@ -1111,10 +1326,10 @@
      "above": true,
      "quotes": null,
      "approver": "Board committee",
-     "quote": "Committees up to $50 million.",
+     "quote": "The standing Board committees with delegated responsibility for transaction approvals are authorized to award, execute, and modify contracts within their areas of delegated responsibility when the contract value does not exceed $50,000,000, excluding taxes.",
      "cite": null,
      "url": "https://soundtransit.org/st_sharepoint/download/sites/PRDA/FinalRecords/2023/Resolution%20R2023-30.pdf",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:snd-board",

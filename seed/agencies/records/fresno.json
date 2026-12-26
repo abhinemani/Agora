@@ -197,7 +197,7 @@
      "quote": "One-time purchases under $5,000 may be made directly by departments using good business judgment.",
      "cite": null,
      "url": "https://www.fresno.gov/wp-content/uploads/2025/08/Purchasing-Handbook-FY26-10w955.pdf",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:fno-coop",
@@ -210,7 +210,7 @@
      "quote": "must be reviewed and approved by the Purchasing Manager prior to",
      "cite": null,
      "url": "https://www.fresno.gov/wp-content/uploads/2025/08/Purchasing-Handbook-FY26-10w955.pdf",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:fno-three",
@@ -223,7 +223,7 @@
      "quote": "Three quotes must be obtained, not just requested.",
      "cite": null,
      "url": "https://www.fresno.gov/wp-content/uploads/2025/08/Purchasing-Handbook-FY26-10w955.pdf",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:fno-council",
@@ -236,7 +236,7 @@
      "quote": "All contracts for services exceeding $100,000 must be approved by the City Council",
      "cite": null,
      "url": "https://www.fresno.gov/wp-content/uploads/2025/08/Purchasing-Handbook-FY26-10w955.pdf",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:fno-formal",
@@ -321,7 +321,7 @@
      "url": "https://www.fresno.gov/wp-content/uploads/2025/08/Purchasing-Handbook-FY26-10w955.pdf",
      "dated": "July 2025",
      "saved_as": "research/documents/fresno/city-of-fresno-purchasing-handbook-fy-2026.pdf",
-     "read": "once"
+     "read": "checked"
     }
    ],
    "waiting": null,

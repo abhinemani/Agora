@@ -63,6 +63,6 @@ export const leftToItself = (who: Who): boolean =>
 
 /** The ones that can ask something of this government's purchases. */
 export const extraRules = (who: Who, on: string): (ExtraLine & Pick<ExtraRule, "kind" | "things" | "unless">)[] =>
-  EXTRA_RULES.filter((r) => r.shown && (!r.state || r.state === who.state) && (!r.gov || (who.name && r.gov === (heldPolicy({ name: who.name, state: who.state })?.agency ?? who.name))) && (!r.entity || r.entity.includes(who.entity)) && (!r.since || r.since <= on) && (!r.only || reaches({ only: r.only, gov: null, entity: who.entity }, who) !== "no")).map((r) => ({
+  EXTRA_RULES.filter((r) => r.shown && (!r.state || (r.state === who.state && !(who.name && heldPolicy({ name: who.name, state: who.state })?.apart))) && (!r.gov || (who.name && r.gov === (heldPolicy({ name: who.name, state: who.state })?.agency ?? who.name))) && (!r.entity || r.entity.includes(who.entity)) && (!r.since || r.since <= on) && (!r.only || reaches({ only: r.only, gov: null, entity: who.entity }, who) !== "no")).map((r) => ({
     id: r.id, layer: r.gov ? "local" : r.state ? "state" : "federal", does: r.does, label: r.name, text: r.text, amount: r.amount, route: r.route, legal: r.legal, money: r.money, proof: r.proof, fee: r.fee, check: r.check, lead: r.status === "lead", cite: r.cite, quote: r.quote, source: r.source.dated ? `${r.source.label}, ${r.source.dated}` : r.source.label, url: r.source.url, kind: r.kind, things: r.things, unless: r.unless, outside: r.outside, ask: r.ask, vehicles: r.vehicles, assigned: r.assigned,
   }));

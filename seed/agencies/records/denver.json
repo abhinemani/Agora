@@ -683,7 +683,7 @@
      "label": "Denver Revised Municipal Code, chapter 20, article IV",
      "url": "https://library.municode.com/co/denver/codes/code_of_ordinances?nodeId=TITIIREMUCO_CH20FI_ARTIVCOPUCO_DIV2PU",
      "dated": "sections last changed January 6, 2025",
-     "saved_as": null,
+     "saved_as": "seed/rules/source/denver-code-20-61-to-20-69.pdf",
      "read": "checked"
     },
     {
@@ -697,7 +697,7 @@
      "label": "Denver Fiscal Accountability Rule 8.1",
      "url": "https://www.denvergov.org/files/assets/public/v/1/finance/documents/fiscal-accountability/chapter-8-procurement-process/rule_8_1_procurement_of_goods_and_services_related_to_goods.pdf",
      "dated": "Revised September 22, 2014",
-     "saved_as": null,
+     "saved_as": "seed/rules/source/denver-fiscal-rule-8-1.pdf",
      "read": "checked"
     },
     {
@@ -725,7 +725,7 @@
      "label": "Denver Executive Order 8, Memorandum 8C, Unsolicited Proposal Policy",
      "url": "https://www.denvergov.org/files/assets/public/v/1/executive-orders/documents/xo8-memorandum-c_1.pdf",
      "dated": "October 21, 2022",
-     "saved_as": null,
+     "saved_as": "seed/rules/source/denver-executive-order-8-memo-c.pdf",
      "read": "checked"
     },
     {
@@ -3500,35 +3500,35 @@
      "label": "Aurora City Code § 2-672",
      "url": "https://aurora.municipal.codes/Code/2-672",
      "dated": "current through October 26, 2026",
-     "saved_as": null,
+     "saved_as": "seed/rules/source/aurora-city-code-2-672.pdf",
      "read": "checked"
     },
     {
      "label": "Aurora City Code § 2-679",
      "url": "https://aurora.municipal.codes/Code/2-679",
      "dated": "current through October 26, 2026",
-     "saved_as": null,
+     "saved_as": "seed/rules/source/aurora-city-code-2-679.pdf",
      "read": "checked"
     },
     {
      "label": "Aurora City Code § 2-674",
      "url": "https://aurora.municipal.codes/Code/2-674",
      "dated": "Current through Ordinance 2026-51, October 26, 2026",
-     "saved_as": null,
+     "saved_as": "seed/rules/source/aurora-city-code-2-674.pdf",
      "read": "checked"
     },
     {
      "label": "Aurora City Code § 2-675",
      "url": "https://aurora.municipal.codes/Code/2-675",
      "dated": "Current through Ordinance 2026-51, October 26, 2026",
-     "saved_as": null,
+     "saved_as": "seed/rules/source/aurora-city-code-2-675.pdf",
      "read": "checked"
     },
     {
      "label": "Aurora City Code § 2-676",
      "url": "https://aurora.municipal.codes/Code/2-676",
      "dated": "Current through Ordinance 2026-51, October 26, 2026",
-     "saved_as": null,
+     "saved_as": "seed/rules/source/aurora-city-code-2-676.pdf",
      "read": "checked"
     },
     {
@@ -3542,7 +3542,7 @@
      "label": "Aurora City Code § 2-670",
      "url": "https://aurora.municipal.codes/Code/2-670",
      "dated": "current through October 26, 2026",
-     "saved_as": null,
+     "saved_as": "seed/rules/source/aurora-city-code-2-670.pdf",
      "read": "checked"
     }
    ],
@@ -5640,7 +5640,7 @@
      "quote": "Purchases under $10,000 do not require bidding.",
      "cite": null,
      "url": "https://bouldercounty.gov/government/budget-and-finance/procurement/",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:bcc-quotes",
@@ -5666,7 +5666,7 @@
      "quote": "Purchases at and over $100,000 [...] At this level, Boulder County requires the use of a formal competitive process.",
      "cite": null,
      "url": "https://bouldercounty.gov/government/budget-and-finance/procurement/",
-     "read": "once"
+     "read": "checked"
     }
    ],
    "disagreements": [],
@@ -5738,7 +5738,7 @@
      "url": "https://bouldercounty.gov/government/budget-and-finance/procurement/",
      "dated": "May 15, 2026",
      "saved_as": "research/documents/denver/boulder-county-not-established.html",
-     "read": "once"
+     "read": "checked"
     }
    ],
    "waiting": {
@@ -5816,10 +5816,10 @@
      "above": false,
      "quotes": null,
      "approver": null,
-     "quote": "$0 - $12,499 | Purchases made at Department discretion | Procurement Card",
+     "quote": "Purchases made at Department discretion",
      "cite": null,
      "url": "https://www.lakewoodco.gov/files/assets/public/v/3/finance/pdfs/doing-business-with-the-city-of-lakewood-july-2026.pdf",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:lkw-coop",
@@ -5832,7 +5832,7 @@
      "quote": "$85,000 or greater | Formal competitive process (solicitation) via BidNet | Cooperative Agreement | Other Public Agency (piggyback)",
      "cite": null,
      "url": "https://www.lakewoodco.gov/files/assets/public/v/3/finance/pdfs/doing-business-with-the-city-of-lakewood-july-2026.pdf",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:lkw-quotes",
@@ -5842,10 +5842,10 @@
      "above": false,
      "quotes": 3,
      "approver": null,
-     "quote": "$12,500 - $84,999 | Three quotes; or | Cooperative Agreement; or | Other Public Agency (piggyback); or | Sole Source; or | Solicitation via BidNet",
+     "quote": "Three quotes; or Cooperative Agreement; or Other Public Agency (piggyback); or Sole Source; or Solicitation via BidNet",
      "cite": null,
      "url": "https://www.lakewoodco.gov/files/assets/public/v/3/finance/pdfs/doing-business-with-the-city-of-lakewood-july-2026.pdf",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:lkw-formal",
@@ -5858,7 +5858,7 @@
      "quote": "$85,000 or greater | Formal competitive process (solicitation) via BidNet | Cooperative Agreement | Other Public Agency (piggyback)",
      "cite": null,
      "url": "https://www.lakewoodco.gov/files/assets/public/v/3/finance/pdfs/doing-business-with-the-city-of-lakewood-july-2026.pdf",
-     "read": "once"
+     "read": "checked"
     }
    ],
    "disagreements": [],
@@ -5941,7 +5941,7 @@
      "url": "https://www.lakewoodco.gov/files/assets/public/v/3/finance/pdfs/doing-business-with-the-city-of-lakewood-july-2026.pdf",
      "dated": "July 13, 2026",
      "saved_as": "research/documents/denver/lakewood-doing-business-with-the-city-of-lakewood.pdf",
-     "read": "once"
+     "read": "checked"
     },
     {
      "label": "City code and charter on purchasing",
@@ -6031,7 +6031,7 @@
      "quote": "Some of our employees have been issued City Procurement Cards for use when making purchases under $5,000.",
      "cite": null,
      "url": "https://www.thorntonco.gov/business-development/contracts-purchasing",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:thn-coop",
@@ -6044,7 +6044,7 @@
      "quote": "The City of Thornton is committed to cooperative purchasing efforts. We actively participate with the following associations: State of Colorado Division of Purchasing | Multiple Assembly of Procurement Officials | Rocky Mountain Governmental Purchasing Association (RMGPA) | MiCTA | Omnia",
      "cite": null,
      "url": "https://www.thorntonco.gov/business-development/contracts-purchasing",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:thn-quotes",
@@ -6057,7 +6057,7 @@
      "quote": "For procurements above $5,000, we must solicit quotes, bids, or proposals.",
      "cite": null,
      "url": "https://www.thorntonco.gov/business-development/contracts-purchasing",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:thn-office",
@@ -6070,7 +6070,7 @@
      "quote": "In the City of Thornton, all procurements exceeding $10,000 are the responsibility of the Contracts & Purchasing Division.",
      "cite": null,
      "url": "https://www.thorntonco.gov/business-development/contracts-purchasing",
-     "read": "once"
+     "read": "checked"
     }
    ],
    "disagreements": [],
@@ -6225,7 +6225,7 @@
      "url": "https://www.thorntonco.gov/business-development/contracts-purchasing",
      "dated": null,
      "saved_as": "research/documents/denver/city-of-thornton-mapo-colorado-multiple-assembly-of-procurement-officials-evidence-for.html",
-     "read": "once"
+     "read": "checked"
     }
    ],
    "waiting": {
@@ -6524,7 +6524,7 @@
      "quote": "For transactions exceeding $10,000 and up to $50,000, each City Department may solicit, at a minimum, three documented quotes.",
      "cite": null,
      "url": "https://www.westminsterco.gov/652/Bidding-Opportunities",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:wmn-coop",
@@ -6537,7 +6537,7 @@
      "quote": "The city also uses contracts and price agreements established by the State of Colorado, the Multiple Assembly of Procurement Officials, and other cooperatives or agencies.",
      "cite": null,
      "url": "https://www.westminsterco.gov/652/Bidding-Opportunities",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:wmn-quotes",
@@ -6550,7 +6550,7 @@
      "quote": "For transactions exceeding $10,000 and up to $50,000, each City Department may solicit, at a minimum, three documented quotes.",
      "cite": null,
      "url": "https://www.westminsterco.gov/652/Bidding-Opportunities",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:wmn-formal",
@@ -6563,7 +6563,7 @@
      "quote": "To ensure the responsible use of public funds, as well as fair, transparent and equitable competition for all vendors, the City shall issue an open, formal solicitation for goods and services exceeding $50,000.",
      "cite": null,
      "url": "https://www.westminsterco.gov/652/Bidding-Opportunities",
-     "read": "once"
+     "read": "checked"
     }
    ],
    "disagreements": [],
@@ -6652,7 +6652,7 @@
      "url": "https://www.westminsterco.gov/652/Bidding-Opportunities",
      "dated": null,
      "saved_as": "research/documents/denver/westminster-bidding-opportunities-doing-business-with-the-city.html",
-     "read": "once"
+     "read": "checked"
     }
    ],
    "waiting": {
@@ -6744,7 +6744,7 @@
      "quote": "price checks or quotes",
      "cite": null,
      "url": "https://onbase.centennialco.gov/OnBaseAgendaOnline/Documents/DownloadFileBytes/Regular_City_Council_Meeting_2792_Agenda_Packet_2_17_2026_7_00_00_PM.pdf?documentType=5&isAttachment=True&meetingId=2792",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:cen-three",
@@ -6757,7 +6757,7 @@
      "quote": "no less than three (3)",
      "cite": null,
      "url": "https://onbase.centennialco.gov/OnBaseAgendaOnline/Documents/DownloadFileBytes/Regular_City_Council_Meeting_2792_Agenda_Packet_2_17_2026_7_00_00_PM.pdf?documentType=5&isAttachment=True&meetingId=2792",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:cen-formal",
@@ -6770,7 +6770,7 @@
      "quote": "$50,000 and over",
      "cite": null,
      "url": "https://onbase.centennialco.gov/OnBaseAgendaOnline/Documents/DownloadFileBytes/Regular_City_Council_Meeting_2792_Agenda_Packet_2_17_2026_7_00_00_PM.pdf?documentType=5&isAttachment=True&meetingId=2792",
-     "read": "once"
+     "read": "checked"
     }
    ],
    "disagreements": [],
@@ -6827,7 +6827,7 @@
      "url": "https://onbase.centennialco.gov/OnBaseAgendaOnline/Documents/DownloadFileBytes/Regular_City_Council_Meeting_2792_Agenda_Packet_2_17_2026_7_00_00_PM.pdf?documentType=5&isAttachment=True&meetingId=2792",
      "dated": "February 17, 2026",
      "saved_as": "research/documents/national/centennial-centennial-administrative-policy-no-2026-ap-01-centennial-purchasing-p.pdf",
-     "read": "once"
+     "read": "checked"
     }
    ],
    "waiting": {
@@ -6911,7 +6911,7 @@
      "quote": "Up to $9,999 | Comparison shopping by the user department is recommended",
      "cite": null,
      "url": "https://bouldercolorado.gov/services/vendor-guide",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:bou-quotes",
@@ -6924,7 +6924,7 @@
      "quote": "$10,000 - $99,999 | Minimum of 3 informal bids or quotes managed by the user department is required",
      "cite": null,
      "url": "https://bouldercolorado.gov/services/vendor-guide",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:bou-formal",
@@ -6937,7 +6937,7 @@
      "quote": "$100,000 and over | Formal bidding required and managed through the Purchasing Department",
      "cite": null,
      "url": "https://bouldercolorado.gov/services/vendor-guide",
-     "read": "once"
+     "read": "checked"
     }
    ],
    "disagreements": [],
@@ -6965,7 +6965,7 @@
      "url": "https://bouldercolorado.gov/services/vendor-guide",
      "dated": "2026",
      "saved_as": "research/documents/denver/city-of-boulder-city-of-boulder-vendor-guide-web-page.html",
-     "read": "once"
+     "read": "checked"
     },
     {
      "label": "City code and charter on purchasing",
@@ -7063,7 +7063,7 @@
      "quote": "Purchases totaling $10,000 or less are processed directly by the requesting department/division",
      "cite": null,
      "url": "https://longmontcolorado.gov/purchasing-and-contracts/procurement-process/",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:lgm-middle",
@@ -7076,7 +7076,7 @@
      "quote": "Purchases totaling $10,000 or less are processed directly by the requesting department/division",
      "cite": null,
      "url": "https://longmontcolorado.gov/purchasing-and-contracts/procurement-process/",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:lgm-quotes",
@@ -7089,7 +7089,7 @@
      "quote": "at least three vendors known to provide the required good(s) and/or service(s)",
      "cite": null,
      "url": "https://longmontcolorado.gov/purchasing-and-contracts/procurement-process/",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:lgm-formal",
@@ -7102,7 +7102,7 @@
      "quote": "For purchases of goods and/or services costing over $250,000, formal competition is sought",
      "cite": null,
      "url": "https://longmontcolorado.gov/purchasing-and-contracts/procurement-process/",
-     "read": "once"
+     "read": "checked"
     }
    ],
    "disagreements": [],
@@ -7174,7 +7174,7 @@
      "url": "https://longmontcolorado.gov/purchasing-and-contracts/procurement-process/",
      "dated": null,
      "saved_as": "research/documents/denver/city-of-longmont-longmont-procurement-process-web-page.html",
-     "read": "once"
+     "read": "checked"
     }
    ],
    "waiting": null,
@@ -7693,7 +7693,7 @@
      "quote": "We normally solicit quotes for purchases over $10,000 and request formal written solicitations for purchases over $50,000.",
      "cite": null,
      "url": "https://www.broomfield.org/1737/How-to-do-Business-with-Broomfield",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:brm-coop",
@@ -7706,7 +7706,7 @@
      "quote": "We participate in cooperative purchases open to Broomfield whenever possible.",
      "cite": null,
      "url": "https://www.broomfield.org/1737/How-to-do-Business-with-Broomfield",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:brm-quotes",
@@ -7719,7 +7719,7 @@
      "quote": "We normally solicit quotes for purchases over $10,000 and request formal written solicitations for purchases over $50,000.",
      "cite": null,
      "url": "https://www.broomfield.org/1737/How-to-do-Business-with-Broomfield",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:brm-formal",
@@ -7732,7 +7732,7 @@
      "quote": "Purchases over $50,000 require a public notice be posted on BidNet.",
      "cite": null,
      "url": "https://www.broomfield.org/1737/How-to-do-Business-with-Broomfield",
-     "read": "once"
+     "read": "checked"
     }
    ],
    "disagreements": [],
@@ -7832,7 +7832,7 @@
      "url": "https://www.broomfield.org/1737/How-to-do-Business-with-Broomfield",
      "dated": null,
      "saved_as": "research/documents/denver/city-and-county-of-broomfield-mapo-colorado-multiple-assembly-of-procurement-officials-evidence-for.html",
-     "read": "once"
+     "read": "checked"
     }
    ],
    "waiting": {
@@ -8819,7 +8819,7 @@
      "quote": "Up to $500k | City Manager (or designee) [...] $500k+ | City Council [...] Emergency contracts of any amount | City Manager",
      "cite": null,
      "url": "https://www.littletonco.gov/files/sharedassets/public/v/1/legal-notices/2023-city-clerk/o-33-2023-repealing-and-reenacting-title-1-chapter-15-of-the-city-code_1st-reading.pdf",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:ltn-coop",
@@ -8832,7 +8832,7 @@
      "quote": "Purchases of goods and services from valid cooperative entity agreements are exempt from competitive solicitation methods, so long as the agreement was competitively bid by means of a formal solicitation within the preceding three years from the date of the execution of the purchase contract.",
      "cite": null,
      "url": "https://www.littletonco.gov/files/sharedassets/public/v/1/legal-notices/2023-city-clerk/o-33-2023-repealing-and-reenacting-title-1-chapter-15-of-the-city-code_1st-reading.pdf",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:ltn-formal",
@@ -8842,10 +8842,10 @@
      "above": true,
      "quotes": null,
      "approver": null,
-     "quote": "The city, through the purchasing division, shall call for formal competitive bids for the following: Non-Capital purchases over a threshold of $100,000.00; and Capital purchases over a threshold of $250,000.00.",
+     "quote": "The city, through the purchasing division, shall call for formal competitive bids for the following: i. Non-Capital purchases over a threshold of $100,000.00; and ii. Capital purchases over a threshold of $250,000.00.",
      "cite": null,
      "url": "https://www.littletonco.gov/files/sharedassets/public/v/1/legal-notices/2023-city-clerk/o-33-2023-repealing-and-reenacting-title-1-chapter-15-of-the-city-code_1st-reading.pdf",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:ltn-council",
@@ -8858,7 +8858,7 @@
      "quote": "Up to $500k | City Manager (or designee) [...] $500k+ | City Council [...] Emergency contracts of any amount | City Manager",
      "cite": null,
      "url": "https://www.littletonco.gov/files/sharedassets/public/v/1/legal-notices/2023-city-clerk/o-33-2023-repealing-and-reenacting-title-1-chapter-15-of-the-city-code_1st-reading.pdf",
-     "read": "once"
+     "read": "checked"
     }
    ],
    "disagreements": [],
@@ -8908,7 +8908,7 @@
      "url": "https://www.littletonco.gov/files/sharedassets/public/v/1/legal-notices/2023-city-clerk/o-33-2023-repealing-and-reenacting-title-1-chapter-15-of-the-city-code_1st-reading.pdf",
      "dated": "October 17, 2023",
      "saved_as": "research/documents/denver/littleton-ordinance-no-33-series-2023-repealing-and-reenacting-title-1-chapter-1.pdf",
-     "read": "once"
+     "read": "checked"
     }
    ],
    "waiting": {
@@ -8991,7 +8991,7 @@
      "quote": "Generally, the various City departments complete purchases up to $15,000 using a purchasing card (P-card).",
      "cite": null,
      "url": "https://www.brightonco.gov/246/Procurement-Contracts",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:brt-manager",
@@ -9030,7 +9030,7 @@
      "quote": "Purchases in excess of $15,000 up to $50,000 require a minimum of three documented quotes and formal solicitation is required for any purchase of more than $50,000.",
      "cite": null,
      "url": "https://www.brightonco.gov/246/Procurement-Contracts",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:brt-formal",
@@ -9043,7 +9043,7 @@
      "quote": "Under Municipal Code, purchases over $50,000 must be formally solicited through an approved platform available to the public.",
      "cite": null,
      "url": "https://www.brightonco.gov/246/Procurement-Contracts",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:brt-council",
@@ -9139,7 +9139,7 @@
      "url": "https://www.brightonco.gov/246/Procurement-Contracts",
      "dated": null,
      "saved_as": "research/documents/denver/city-of-brighton-brighton-procurement-and-contracts-web-page.html",
-     "read": "once"
+     "read": "checked"
     }
    ],
    "waiting": {
@@ -10711,7 +10711,7 @@
      "quote": "The Executive Director, or designee, is authorized to expend the approved Budget with the following limitations:",
      "cite": null,
      "url": "https://arapahoelibraries.org/library-policies/authorization-of-expenditures/",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:apl-board",
@@ -10724,7 +10724,7 @@
      "quote": "Expenditures with a single vendor which exceed $100,000 (or 1% of the annual operating budget, whichever is lower)",
      "cite": null,
      "url": "https://arapahoelibraries.org/library-policies/authorization-of-expenditures/",
-     "read": "once"
+     "read": "checked"
     }
    ],
    "disagreements": [],
@@ -10763,7 +10763,7 @@
      "url": "https://arapahoelibraries.org/library-policies/authorization-of-expenditures/",
      "dated": "May 2025",
      "saved_as": "research/documents/denver/arapahoe-libraries-authorization-of-expenditures-policy.html",
-     "read": "once"
+     "read": "checked"
     }
    ],
    "waiting": {
@@ -11146,10 +11146,10 @@
      "above": false,
      "quotes": null,
      "approver": "Board of directors",
-     "quote": "The Board shall review and approve all expenditure requests in the amount of $1,000,000 or more.",
+     "quote": "$1,000,000 and over – Level 6: Requestor – CEO – Board – Purchasing.",
      "cite": null,
      "url": "https://www.denverhealth.org/-/media/files/about/for-vendors/2023/methods-of-purchasing",
-     "read": "once"
+     "read": "checked"
     }
    ],
    "disagreements": [],
@@ -11876,7 +11876,7 @@
      "quote": "Purchases valued at $250,000 or greater undergo a formal competitive process.",
      "cite": null,
      "url": "https://www.denverwater.org/contractors/bid-and-contract-opportunities",
-     "read": "once"
+     "read": "checked"
     }
    ],
    "disagreements": [],
@@ -11904,7 +11904,7 @@
      "url": "https://www.denverwater.org/contractors/bid-and-contract-opportunities",
      "dated": null,
      "saved_as": "research/documents/denver/denver-water-denver-water-bid-and-contract-opportunities-web-page.html",
-     "read": "once"
+     "read": "checked"
     },
     {
      "label": "Another page to save by hand",
@@ -12508,7 +12508,7 @@
      "quote": "A Verbal Bid Record form (VBR) must be completed for purchases or services of $10,000 or more.",
      "cite": null,
      "url": "https://www.ssprd.org/Portals/0/Accounting/2027-Budget.pdf",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:ssp-director",
@@ -12521,7 +12521,7 @@
      "quote": "Under the direction of the Board of Directors, the Executive Director is responsible for awarding all contracts",
      "cite": null,
      "url": "https://www.ssprd.org/Portals/0/Accounting/2027-Budget.pdf",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:ssp-coop",
@@ -12534,7 +12534,7 @@
      "quote": "Examples of acceptable no-bid purchases include: State contracts or intergovernmental agreements.",
      "cite": null,
      "url": "https://www.ssprd.org/Portals/0/Accounting/2027-Budget.pdf",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:ssp-quotes",
@@ -12547,7 +12547,7 @@
      "quote": "$10,000 - $59,999 At least three verbal bids or price quotations are required.",
      "cite": null,
      "url": "https://www.ssprd.org/Portals/0/Accounting/2027-Budget.pdf",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:ssp-formal",
@@ -12560,7 +12560,7 @@
      "quote": "$60,000 & above A minimum of three written bids are required, along with Department Director approval.",
      "cite": null,
      "url": "https://www.ssprd.org/Portals/0/Accounting/2027-Budget.pdf",
-     "read": "once"
+     "read": "checked"
     }
    ],
    "disagreements": [],
@@ -12588,7 +12588,7 @@
      "url": "https://www.ssprd.org/Portals/0/Accounting/2027-Budget.pdf",
      "dated": "June 10, 2026",
      "saved_as": "research/documents/denver/south-suburban-parks-and-recreation-2027-budget-authority-to-contract-and-procure-bidding-requirements.pdf",
-     "read": "once"
+     "read": "checked"
     }
    ],
    "waiting": {

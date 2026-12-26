@@ -159,18 +159,27 @@
     "people": 66020
    },
    "local": {
-    "status": "not_found",
-    "read_on": null,
-    "looked_on": "2026-12-26",
-    "found": "A document called Procurement Manual was found and not opened yet."
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
    },
    "limits": [
     {
-     "amount": "Up to $100,000",
+     "amount": "Under $5,000",
      "from": 0,
-     "needs": "No state bid",
+     "needs": "No quotes needed",
      "set_by": [
-      "state"
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "From $5,000, up to $100,000",
+     "from": 5000,
+     "needs": "Three quotes",
+     "set_by": [
+      "local"
      ],
      "approver": null
     },
@@ -179,12 +188,66 @@
      "from": 100000,
      "needs": "A formal bid",
      "set_by": [
-      "state"
+      "state",
+      "local"
      ],
-     "approver": null
+     "approver": "City council"
     }
    ],
-   "local_rules": [],
+   "local_rules": [
+    {
+     "id": "policy:vic-coop",
+     "topic": "contract",
+     "text": "The purchasing department issues co-op orders of any size, once the council has approved the money.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "including purchases in excess of $100,000 provided funding for the purchase has been approved by the City Council",
+     "cite": null,
+     "url": "https://victoriatx.org/DocumentCenter/View/4609/Procurement-Manual",
+     "read": "checked"
+    },
+    {
+     "id": "policy:vic-three",
+     "topic": "amount",
+     "text": "From $5,000 to $100,000, the department gets at least three written quotes. Below that, quotes are recommended.",
+     "from": 5000,
+     "above": false,
+     "quotes": 3,
+     "approver": null,
+     "quote": "If under $100,000: If under $100,000: Professional Services exempt from competitive solicitation • Get 3 informal quotes",
+     "cite": null,
+     "url": "https://victoriatx.org/DocumentCenter/View/4609/Procurement-Manual",
+     "read": "checked"
+    },
+    {
+     "id": "policy:vic-formal",
+     "topic": "amount",
+     "text": "Over $100,000, the city takes sealed bids or proposals with public notice and a public opening, unless exempt.",
+     "from": 100000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "competitive sealed bid or a competitive sealed proposal process, including public notice, public opening of the bids and City Council award, be utilized",
+     "cite": null,
+     "url": "https://victoriatx.org/DocumentCenter/View/4609/Procurement-Manual",
+     "read": "checked"
+    },
+    {
+     "id": "policy:vic-council",
+     "topic": "approve",
+     "text": "The city council awards contracts over $100,000 that came from a formal competition.",
+     "from": 100000,
+     "above": true,
+     "quotes": null,
+     "approver": "City council",
+     "quote": "The City Council must accept and award the contract for any project, and/or the procurement of goods and supplies and non-personal services that exceed $100,000",
+     "cite": null,
+     "url": "https://victoriatx.org/DocumentCenter/View/4609/Procurement-Manual",
+     "read": "checked"
+    }
+   ],
    "disagreements": [],
    "coops": [
     {
@@ -261,24 +324,19 @@
    },
    "documents": [
     {
-     "label": "Its purchasing page",
+     "label": "City of Victoria Procurement Manual",
      "url": "https://victoriatx.org/DocumentCenter/View/4609/Procurement-Manual",
-     "dated": null,
+     "dated": "September 2025",
      "saved_as": "research/documents/victoria/city-of-victoria-procurement-manual.pdf",
-     "read": "not_opened"
+     "read": "checked"
     }
    ],
    "waiting": null,
-   "notes": [],
-   "missing": [
-    "City of Victoria's purchasing page. A document called Procurement Manual was found and not opened yet.",
-    "Purchasing policy or manual",
-    "City code and charter on purchasing",
-    "Who can sign and approve, by amount",
-    "The vote or agreement to use each co-op",
-    "Rules for spending federal grants",
-    "Purchasing card policy"
+   "notes": [
+    "The manual's flow chart asks for three quotes under $100,000. Its reference table starts that at $5,000, and Agora uses the table.",
+    "The manual's own list of co-ops includes BuyBoard, TIPS, HGACBuy, OMNIA Partners, Choice Partners, Sourcewell and Texas DIR."
    ],
+   "missing": [],
    "law": {
     "as": "TX municipality",
     "state": {

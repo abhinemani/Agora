@@ -69,7 +69,7 @@
      "quote": "up to $1,500.00",
      "cite": null,
      "url": "https://www.lubbockcounty.gov/egov/documents/1695648082_90079.pdf",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:lbk-coop",
@@ -82,7 +82,7 @@
      "quote": "shall use cooperative purchasing agreements with other governmental entities",
      "cite": null,
      "url": "https://www.lubbockcounty.gov/egov/documents/1695648082_90079.pdf",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:lbk-three",
@@ -95,7 +95,7 @@
      "quote": "minimum of three (3) vendors",
      "cite": null,
      "url": "https://www.lubbockcounty.gov/egov/documents/1695648082_90079.pdf",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:lbk-formal",
@@ -108,7 +108,7 @@
      "quote": "Purchases of $50,000.00 or more will be subject to the formal bid procedure of Lubbock County.",
      "cite": null,
      "url": "https://www.lubbockcounty.gov/egov/documents/1695648082_90079.pdf",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:lbk-court",
@@ -118,10 +118,10 @@
      "above": false,
      "quotes": null,
      "approver": "Commissioners Court",
-     "quote": "Commissioners Court approves formal purchases, which start at $50,000.",
+     "quote": "the final decision will be made by the Commissioners’ Court.",
      "cite": null,
      "url": "https://www.lubbockcounty.gov/egov/documents/1695648082_90079.pdf",
-     "read": "once"
+     "read": "checked"
     }
    ],
    "disagreements": [],
@@ -215,7 +215,7 @@
      "url": "https://www.lubbockcounty.gov/egov/documents/1695648082_90079.pdf",
      "dated": "July 24, 2023",
      "saved_as": "research/documents/lubbock/lubbock-county-lubbock-county-purchasing-policy.pdf",
-     "read": "once"
+     "read": "checked"
     }
    ],
    "waiting": null,

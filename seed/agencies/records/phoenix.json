@@ -3202,7 +3202,7 @@
      "label": "Maricopa County Procurement Code, Article 5 Procedures Manual",
      "url": "https://www.maricopa.gov/DocumentCenter/View/41108/OPS-Article-5-Operating-Procedures-PDF?bidId=",
      "dated": "July 2024",
-     "saved_as": null,
+     "saved_as": "seed/rules/source/maricopa-county-procedures-manual-2024.pdf",
      "read": "checked"
     }
    ],
@@ -4135,14 +4135,14 @@
      "label": "Phoenix City Council formal meeting agenda",
      "url": "https://www.phoenix.gov/content/dam/phoenix/cityclerksite/city-council-meeting-files/2026/3-4-26%20Formal%20Agenda%20-FINAL.pdf",
      "dated": "March 4, 2026",
-     "saved_as": null,
+     "saved_as": "seed/rules/source/az-phoenix-council-agenda-2026-03-04.pdf",
      "read": "checked"
     },
     {
      "label": "Phoenix City Council formal meeting minutes",
      "url": "https://www.phoenix.gov/content/dam/phoenix/cityclerksite/city-council-meeting-files/2025/6-18-25%20Formal%20Minutes-FINAL.pdf",
      "dated": "June 18, 2025",
-     "saved_as": null,
+     "saved_as": "seed/rules/source/phoenix-council-minutes-2025-06-18.pdf",
      "read": "checked"
     },
     {
@@ -4177,21 +4177,21 @@
      "label": "Phoenix City Charter, chapter IV, section 12",
      "url": "https://phoenix.municipal.codes/Charter/IV_Sec12",
      "dated": "current through the November 6, 2018 election",
-     "saved_as": null,
+     "saved_as": "seed/rules/source/phoenix-charter-4-12.pdf",
      "read": "checked"
     },
     {
      "label": "Phoenix City Council formal meeting minutes",
      "url": "https://www.phoenix.gov/cityclerksite/City%20Council%20Meeting%20Files/6-28-23%20Formal%20Minutes%20Final.pdf",
      "dated": "June 28, 2023",
-     "saved_as": null,
+     "saved_as": "seed/rules/source/phoenix-council-minutes-2023-06-28.pdf",
      "read": "checked"
     },
     {
      "label": "Phoenix City Council formal meeting minutes",
      "url": "https://www.phoenix.gov/content/dam/phoenix/cityclerksite/city-council-meeting-files/2024/6-12-24%20Formal%20Minutes-FINAL.pdf",
      "dated": "June 12, 2024",
-     "saved_as": null,
+     "saved_as": "seed/rules/source/phoenix-council-minutes-2024-06-12.pdf",
      "read": "checked"
     },
     {
@@ -5210,7 +5210,7 @@
      "quote": "less than $10,000.00 may be made without seeking quotations",
      "cite": null,
      "url": "https://www.gilbertaz.gov/home/showpublisheddocument/35885/637184833380100000",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:gbt-coop",
@@ -5223,7 +5223,7 @@
      "quote": "not likely to result in a lower price",
      "cite": null,
      "url": "https://www.gilbertaz.gov/home/showpublisheddocument/35893/637184833768400000",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:gbt-three",
@@ -5236,7 +5236,7 @@
      "quote": "at least three written quotations",
      "cite": null,
      "url": "https://www.gilbertaz.gov/home/showpublisheddocument/35885/637184833380100000",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:gbt-formal",
@@ -5249,7 +5249,7 @@
      "quote": "will exceed $100,000.00",
      "cite": null,
      "url": "https://www.gilbertaz.gov/home/showpublisheddocument/35885/637184833380100000",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:gbt-council",
@@ -5262,7 +5262,7 @@
      "quote": "Awards greater than $100,000.00 require the approval of the council.",
      "cite": null,
      "url": "https://www.gilbertaz.gov/home/showpublisheddocument/35885/637184833380100000",
-     "read": "once"
+     "read": "checked"
     }
    ],
    "disagreements": [],
@@ -5367,14 +5367,14 @@
      "url": "https://www.gilbertaz.gov/home/showpublisheddocument/35885/637184833380100000",
      "dated": "December 19, 2019 printing",
      "saved_as": "research/documents/national/town-of-gilbert-gilbert-az-code-of-ordinances-article-iv-purchasing.pdf",
-     "read": "once"
+     "read": "checked"
     },
     {
      "label": "Gilbert Code of Ordinances § 2-357",
      "url": "https://www.gilbertaz.gov/home/showpublisheddocument/35893/637184833768400000",
      "dated": "December 23, 2019 printing",
      "saved_as": "research/documents/national/town-of-gilbert-gilbert-az-code-of-ordinances-2-357-applicability.pdf",
-     "read": "once"
+     "read": "checked"
     },
     {
      "label": "Purchasing FAQs (town web page); purchasing rules not found",
@@ -5410,7 +5410,6 @@
     "file": "seed/rules/found/gov_az_gilbert.json"
    },
    "notes": [
-    "Read once, by ChatGPT. Agora couldn't open the document to check the words.",
     "This copy of the code is from 2019. A newspaper reports that the council raised its approval line to $150,000 on December 15, 2026."
    ],
    "missing": [
@@ -5490,7 +5489,7 @@
      "quote": "$10,000 - $99,999 [...] Three Quotes",
      "cite": null,
      "url": "https://www.chandleraz.gov/business/vendor-services/purchasing/purchasing-procedures",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:chn-quotes",
@@ -5503,7 +5502,7 @@
      "quote": "$10,000 - $99,999 [...] Three Quotes",
      "cite": null,
      "url": "https://www.chandleraz.gov/business/vendor-services/purchasing/purchasing-procedures",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:chn-formal",
@@ -5516,7 +5515,7 @@
      "quote": "$100,000 and above [...] Formal Solicitation",
      "cite": null,
      "url": "https://www.chandleraz.gov/business/vendor-services/purchasing/purchasing-procedures",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:chn-council",
@@ -5529,7 +5528,7 @@
      "quote": "$100,000 [...] Contracts for materials, supplies, equipment, services and construction.",
      "cite": null,
      "url": "https://www.chandleraz.gov/business/vendor-services/purchasing/purchasing-procedures",
-     "read": "once"
+     "read": "checked"
     }
    ],
    "disagreements": [],
@@ -9370,7 +9369,7 @@
      "url": "https://www.chandleraz.gov/business/vendor-services/purchasing/purchasing-procedures",
      "dated": null,
      "saved_as": "research/documents/phoenix/city-of-chandler-purchasing-procedures-and-thresholds.html",
-     "read": "once"
+     "read": "checked"
     },
     {
      "label": "City code and charter on purchasing",
@@ -12589,7 +12588,7 @@
      "quote": "Formal bids and proposal solicitations are required to be issued when the cost of procurement exceeds $50,000.",
      "cite": null,
      "url": "https://surpriseaz.gov/277/Procurement",
-     "read": "once"
+     "read": "checked"
     }
    ],
    "disagreements": [],
@@ -12700,7 +12699,7 @@
      "url": "https://surpriseaz.gov/277/Procurement",
      "dated": null,
      "saved_as": "research/documents/phoenix/city-of-surprise-save-strategic-alliance-for-volume-expenditures-evidence-for-city-of-s.html",
-     "read": "once"
+     "read": "checked"
     },
     {
      "label": "City code and charter on purchasing",
@@ -12790,7 +12789,7 @@
      "quote": "Department Director or Designee Authority",
      "cite": null,
      "url": "https://www.goodyearaz.gov/government/departments/finance/procurement-office",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:gdy-quotes",
@@ -12803,7 +12802,7 @@
      "quote": "Request for Quotes (RFQ) -Quotes from 3 different sources",
      "cite": null,
      "url": "https://www.goodyearaz.gov/government/departments/finance/procurement-office",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:gdy-formal",
@@ -12816,7 +12815,7 @@
      "quote": "Formal purchases are those over $100,000.",
      "cite": null,
      "url": "https://www.goodyearaz.gov/government/departments/finance/procurement-office",
-     "read": "once"
+     "read": "checked"
     }
    ],
    "disagreements": [],
@@ -12910,7 +12909,7 @@
      "url": "https://www.goodyearaz.gov/government/departments/finance/procurement-office",
      "dated": null,
      "saved_as": "research/documents/phoenix/city-of-goodyear-procurement-office-web-page.html",
-     "read": "once"
+     "read": "checked"
     }
    ],
    "waiting": {
@@ -12994,7 +12993,7 @@
      "quote": "Competitive quotations are not required for purchases of goods & services or repairs/maintenance under $10,000.",
      "cite": null,
      "url": "https://www.buckeyeaz.gov/government/finance/purchasing/how-to-do-business-with-buckeye",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:bky-manager",
@@ -13007,7 +13006,7 @@
      "quote": "the City Manager is designated as the awarding authority",
      "cite": null,
      "url": "https://buckeyeaz.gov/home/showpublisheddocument/12882/638254490291670000",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:bky-coop",
@@ -13020,7 +13019,7 @@
      "quote": "Obtain approval from other Governmental Agency, or be in possession of an Intergovernmental Agreement (IGA)",
      "cite": null,
      "url": "https://buckeyeaz.gov/home/showpublisheddocument/12882/638254490291670000",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:bky-quotes",
@@ -13033,7 +13032,7 @@
      "quote": "Quotations will be solicited from at least three sources, when available.",
      "cite": null,
      "url": "https://www.buckeyeaz.gov/government/finance/purchasing/how-to-do-business-with-buckeye",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:bky-formal",
@@ -13046,7 +13045,7 @@
      "quote": "One option used for the purchase of goods and services or repair/maintenance exceeding $100,000.",
      "cite": null,
      "url": "https://www.buckeyeaz.gov/government/finance/purchasing/how-to-do-business-with-buckeye",
-     "read": "once"
+     "read": "checked"
     }
    ],
    "disagreements": [
@@ -13159,14 +13158,14 @@
      "url": "https://www.buckeyeaz.gov/government/finance/purchasing/how-to-do-business-with-buckeye",
      "dated": null,
      "saved_as": "research/documents/phoenix/city-of-buckeye-how-to-do-business-with-buckeye-city-web-page.html",
-     "read": "once"
+     "read": "checked"
     },
     {
      "label": "City of Buckeye Procurement Policies and Procedures",
      "url": "https://buckeyeaz.gov/home/showpublisheddocument/12882/638254490291670000",
      "dated": "May 2017",
      "saved_as": "research/documents/phoenix/city-of-buckeye-procurement-policies-and-procedures.pdf",
-     "read": "once"
+     "read": "checked"
     },
     {
      "label": "Another page to save by hand",
@@ -15604,7 +15603,7 @@
      "quote": "Purchases, leases, rentals and contracts for supplies, services, equipment, materials, professional services and the sale of personal property of an estimated value in the amount of less than $5,000, may be made directly by the City Manager or his or her designee without quotes.",
      "cite": null,
      "url": "https://www.apachejunctionaz.gov/829/Procurement-Code",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:apj-manager",
@@ -15617,7 +15616,7 @@
      "quote": "Purchases, leases, rentals and contracts for supplies, services, equipment, materials, professional services and the sale of personal property of an estimated value of $10,000, but less than $50,000, may be made by the City Manager, or his or her designee, by soliciting at least 3 formal written quotes, and shall be awarded to the lowest responsive and responsible quote.",
      "cite": null,
      "url": "https://www.apachejunctionaz.gov/829/Procurement-Code",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:apj-coop",
@@ -15630,7 +15629,7 @@
      "quote": "When deemed to be in the best interest of the city, supplies, materials and equipment and services not otherwise exempted herein, may be purchased pursuant to specifications, solicitation or contracts issued by other local, state or federal governmental entities, or through the state bid procurement lists, or by quasi-governmental units, school districts or special districts which have used procurement procedures that are equal to or stricter than the provisions set forth herein.",
      "cite": null,
      "url": "https://www.apachejunctionaz.gov/829/Procurement-Code",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:apj-informal",
@@ -15643,7 +15642,7 @@
      "quote": "Purchases, leases, rentals and contracts for supplies, services, equipment, materials, professional services and the sale of personal property of an estimated value of $5,000 but less than $10,000, may be made by the City Manager, or his or her designee, by soliciting at least 3 informal written quotes, and shall be awarded to the lowest responsive and responsible quote.",
      "cite": null,
      "url": "https://www.apachejunctionaz.gov/829/Procurement-Code",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:apj-written",
@@ -15656,7 +15655,7 @@
      "quote": "Purchases, leases, rentals and contracts for supplies, services, equipment, materials, professional services and the sale of personal property of an estimated value of $10,000, but less than $50,000, may be made by the City Manager, or his or her designee, by soliciting at least 3 formal written quotes, and shall be awarded to the lowest responsive and responsible quote.",
      "cite": null,
      "url": "https://www.apachejunctionaz.gov/829/Procurement-Code",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:apj-formal",
@@ -15669,7 +15668,7 @@
      "quote": "Purchases, leases, rentals and contracts for supplies, services, equipment, materials, professional services and the sale of personal property of $50,000 or more in estimated value, shall be made by written contract, approved by the Mayor and City Council, pursuant to the following provisions:",
      "cite": null,
      "url": "https://www.apachejunctionaz.gov/829/Procurement-Code",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:apj-council",
@@ -15682,7 +15681,7 @@
      "quote": "Purchases, leases, rentals and contracts for supplies, services, equipment, materials, professional services and the sale of personal property of $50,000 or more in estimated value, shall be made by written contract, approved by the Mayor and City Council, pursuant to the following provisions:",
      "cite": null,
      "url": "https://www.apachejunctionaz.gov/829/Procurement-Code",
-     "read": "once"
+     "read": "checked"
     }
    ],
    "disagreements": [],
@@ -15776,7 +15775,7 @@
      "url": "https://www.apachejunctionaz.gov/829/Procurement-Code",
      "dated": "February 15, 2022",
      "saved_as": "research/documents/phoenix/city-of-apache-junction-apache-junction-city-code-article-3-7-procurement-procedure.pdf",
-     "read": "once"
+     "read": "checked"
     }
    ],
    "waiting": {
@@ -17412,7 +17411,7 @@
      "quote": "Purchasing Cards are typically used by CAP staff for purchases less than $10,000.",
      "cite": null,
      "url": "https://www.cap-az.com/doing-business-with-cap/",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:cap-coop",
@@ -17425,7 +17424,7 @@
      "quote": "When using cooperative contracts, CAP does not conduct a separate solicitation process.",
      "cite": null,
      "url": "https://www.cap-az.com/doing-business-with-cap/",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:cap-quotes",
@@ -17438,7 +17437,7 @@
      "quote": "Purchases between $10,000 to $100,000 [...] Generally handled through Requests for Quotations (RFQs).",
      "cite": null,
      "url": "https://www.cap-az.com/doing-business-with-cap/",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:cap-formal",
@@ -17451,7 +17450,7 @@
      "quote": "Purchases Over $100,000 [...] These are typically conducted through: Invitations for Bids (IFBs) [...] Requests for Proposals (RFPs)",
      "cite": null,
      "url": "https://www.cap-az.com/doing-business-with-cap/",
-     "read": "once"
+     "read": "checked"
     }
    ],
    "disagreements": [],
@@ -17512,7 +17511,7 @@
      "url": "https://www.cap-az.com/doing-business-with-cap/",
      "dated": null,
      "saved_as": "research/documents/phoenix/central-arizona-project-central-arizona-water-cons-doing-business-with-central-arizona-project.html",
-     "read": "once"
+     "read": "checked"
     }
    ],
    "waiting": {

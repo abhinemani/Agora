@@ -215,6 +215,8 @@ export const LOCAL_POLICIES: LocalPolicy[] = [
     ],
     missing: ["Which co-op agreements the Commissioners Court has approved."],
     notes: [
+      "Training isn’t treated as a professional service. It follows the same bid rules as any purchase, and purchasing must arrange it first (section 27).",
+      "A procurement card stops at $1,000 a purchase, and is for urgent needs (section 24.4.4).",
       "The county adds up everything it buys of one kind in a year, across all departments, to see if it passes $50,000.",
       "A former county employee involved in a bid within two years of leaving has to say so.",
       "A change order can’t raise a contract by more than 25%.",

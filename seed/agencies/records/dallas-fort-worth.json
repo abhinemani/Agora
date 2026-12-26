@@ -1206,7 +1206,7 @@
     {
      "id": "route:tarrx-check",
      "topic": "special",
-     "text": "Tarrant County can pay for dues, training, postage, permits and subscriptions by check request, without a purchase order.",
+     "text": "Tarrant County can pay for dues, conference fees, postage, permits and subscriptions by check request, without a purchase order.",
      "from": null,
      "above": false,
      "quotes": null,
@@ -1265,6 +1265,19 @@
      "approver": null,
      "quote": "on the basis of demonstrated competence and qualifications",
      "cite": "Purchasing Manual, § 13.3.1",
+     "url": "https://www.tarrantcountytx.gov/content/dam/main/purchasing/Policies%20and%20Procedures%20Manual/PoliciesProceduresManual.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:tarrx-local",
+     "topic": "exempt",
+     "text": "Tarrant County can weigh local jobs and tax revenue before choosing a higher local bid.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The Commissioners Court approves when its approval is required.",
+     "quote": "employment of residents of Tarrant County created through the",
+     "cite": "Purchasing Manual, § 7.6.12",
      "url": "https://www.tarrantcountytx.gov/content/dam/main/purchasing/Policies%20and%20Procedures%20Manual/PoliciesProceduresManual.pdf",
      "read": "checked"
     },
@@ -2686,6 +2699,8 @@
     "file": "seed/rules/found/gov_tx_tarrant-county.json"
    },
    "notes": [
+    "Training isn’t treated as a professional service. It follows the same bid rules as any purchase, and purchasing must arrange it first (section 27).",
+    "A procurement card stops at $1,000 a purchase, and is for urgent needs (section 24.4.4).",
     "The county adds up everything it buys of one kind in a year, across all departments, to see if it passes $50,000.",
     "A former county employee involved in a bid within two years of leaving has to say so.",
     "A change order can’t raise a contract by more than 25%.",

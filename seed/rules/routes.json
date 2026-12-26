@@ -125526,11 +125526,10 @@
    "entity": null,
    "use": "rule",
    "path": "special",
-   "name": "Dues, training, postage and permits, Tarrant County",
-   "covers": "Tarrant County can pay for dues, training, postage, permits and subscriptions by check request, without a purchase order.",
+   "name": "Dues, postage and permits, Tarrant County",
+   "covers": "Tarrant County can pay for dues, conference fees, postage, permits and subscriptions by check request, without a purchase order.",
    "things": [
     "membership dues",
-    "training",
     "conference registration",
     "postage",
     "permits",
@@ -125540,7 +125539,13 @@
    "max": null,
    "only": "Only when state law doesn’t require a bid",
    "conditions": [],
-   "limits": [],
+   "limits": [
+    {
+     "text": "A training class goes through purchasing and the bid rules.",
+     "quote": "professional service and therefore subject to the same bid laws as outlined in Texas Local",
+     "cite": "Purchasing Manual, § 27"
+    }
+   ],
    "approver": null,
    "papers": [],
    "quote": "Association and Membership Dues",
@@ -126883,6 +126888,43 @@
     "label": "Nueces County Purchasing Policy and Procedures Manual",
     "url": "https://nuecesco.com/home/showpublisheddocument/22459/636966439092930000",
     "dated": "February 7, 2018"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "tarrx-local",
+   "state": "TX",
+   "gov": "Tarrant County",
+   "entity": null,
+   "use": "rule",
+   "path": "preference",
+   "name": "A local supplier, Tarrant County",
+   "covers": "Tarrant County can weigh local jobs and tax revenue before choosing a higher local bid.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "It’s decided case by case.",
+     "quote": "doing so on a case-by-case basis",
+     "cite": "Purchasing Manual, § 7.6.12"
+    }
+   ],
+   "limits": [],
+   "approver": {
+    "text": "The Commissioners Court approves when its approval is required.",
+    "quote": "The Purchasing Office, subject to approval by the Commissioners Court when",
+    "cite": "Purchasing Manual, § 7.6.12"
+   },
+   "papers": [],
+   "quote": "employment of residents of Tarrant County created through the",
+   "cite": "Purchasing Manual, § 7.6.12",
+   "source": {
+    "label": "Tarrant County Purchasing Policies and Procedures Manual",
+    "url": "https://www.tarrantcountytx.gov/content/dam/main/purchasing/Policies%20and%20Procedures%20Manual/PoliciesProceduresManual.pdf",
+    "dated": "August 4, 2026"
    },
    "how": "official",
    "asks": null

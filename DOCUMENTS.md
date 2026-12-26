@@ -2,7 +2,7 @@
 
 The laws, codes, manuals, policies and contract papers Agora has collected, and the research done on them. Written by `npm run index:documents` from the README beside each set, so change those and run it again.
 
-**713 documents**, 622 of them read for a rule or a contract, and **222 research files**. **49 more** were saved from the research's links and [nobody has read them yet](#saved-and-not-read-yet).
+**729 documents**, 638 of them read for a rule or a contract, and **222 research files**. **49 more** were saved from the research's links and [nobody has read them yet](#saved-and-not-read-yet).
 
 What couldn't be stored, with its link and the reason, is under [Not kept here](seed/rules/source/README.md#not-kept-here).
 
@@ -53,7 +53,7 @@ What couldn't be stored, with its link and the reason, is under [Not kept here](
 | [South Carolina](#south-carolina) | 6 | 5 | 2 |
 | [South Dakota](#south-dakota) | 2 | 2 | 0 |
 | [Tennessee](#tennessee) | 9 | 9 | 1 |
-| [Texas](#texas) | 125 | 115 | 32 |
+| [Texas](#texas) | 141 | 131 | 32 |
 | [Utah](#utah) | 9 | 7 | 1 |
 | [Vermont](#vermont) | 2 | 2 | 0 |
 | [Virginia](#virginia) | 5 | 4 | 1 |
@@ -1271,10 +1271,26 @@ What each file is, who made it and how far to trust it: [research/README.md](res
 - [Dallas Ordinance 33255, amending chapter 2 (a scan)](seed/rules/source/dallas-ordinance-33255.pdf) ([official source](https://files.amlegal.com/pdffiles/Dallas/33255.pdf))
 - [Dallas Park and Recreation Board, briefing on contracts and amendments, February 18, 2016](seed/rules/source/dallas-park-board-contracting-briefing-2016.pdf) ([official source](https://dallascityhall.com/government/meetings/DCH%20Documents/park-board/Briefing_021816%20Consultant%20and%20Contractor%20Procurement%20and%20Contract%20Amendments.pdf))
 - [City of Dallas, monthly procurement accountability report, October 2026](seed/rules/source/dallas-procurement-accountability-report-2026-10.pdf) ([official source](https://dallascityhall.com/government/citymanager/Documents/Council%20Materials/Monthly%20Procurement%20Accountability%20Report%20-%20Information%20as%20of%20October%2031,%202026.pdf))
+- [Texas, Dallas-Fort Worth: City of Dallas, administrative actions, contracts staff approved (September 2026)](seed/rules/source/tx-dallas-administrative-actions-2026-09.pdf) ([official source](https://dallascityhall.com/departments/procurement/DCH%20Documents/Sep2026_admin-actions.pdf))
 - [Texas, Dallas-Fort Worth: City of Dallas, administrative actions, contracts staff approved (October 2026)](seed/rules/source/tx-dallas-administrative-actions-2026-10.pdf) ([official source](https://dallascityhall.com/departments/procurement/DCH%20Documents/Oct2026_admin-actions.pdf))
 - [Texas, Dallas-Fort Worth: City of Dallas, council briefing on raising the bid limit](seed/rules/source/tx-dallas-bid-threshold-increase.pdf) ([official source](https://dallascityhall.com/government/citymanager/Documents/Council%20Materials/Competitive-Bid-Threshold-Increase-&-Code-Alignment.pdf)). Not yet used by a rule
+- [Texas, Dallas-Fort Worth: City of Dallas, committee briefing on changes to City Code chapters 2 and 15B (March 2018)](seed/rules/source/tx-dallas-code-chapter-2-changes-briefing-2018.pdf) ([official source](https://dallascityhall.com/government/Council%20Meeting%20Documents/gpfm_4_procurement-recommended-changes-to-chapter-2-and-chapter-15b-of-dallas-city-code_combined_031918.pdf))
 - [Texas, Dallas-Fort Worth: Dallas College, approved budget book (fiscal year 2026)](seed/rules/source/tx-dallas-college-budget-2026.pdf) ([official source](https://www.dallascollege.edu/media/dallas-college/content-assets/documents/about-dallas-college/financial/reports/approved-budget/Budget-Book-FY2026_Approved_8.12.2025-Revised_2.5.2026.pdf))
+- [Texas, Dallas-Fort Worth: City of Dallas, memos to the council, with the revised draft Living Wage Policy (September 3, 2026)](seed/rules/source/tx-dallas-council-memos-2026-09.pdf) ([official source](https://dallascityhall.com/government/citymanager/Documents/FY25-26%20Memos/Combined%20Memos_09032026.pdf))
+- [Texas, Dallas-Fort Worth: City of Dallas, council minutes, the two items on buying: the Living Wage Policy and a co-op purchase (September 9, 2026). The speakers' names and home addresses are left out](seed/rules/source/tx-dallas-council-minutes-2026-09-09-items-read.txt) ([official source](https://citysecretary2.dallascityhall.com/pdf/CC2026/090926Min.pdf))
+- [Texas, Dallas-Fort Worth: City of Dallas, council briefing on the DRIVE vendor policy (December 3, 2025)](seed/rules/source/tx-dallas-drive-policy-briefing.pdf) ([official source](https://dallascityhall.com/government/citymanager/Documents/Council%20Materials/ii.%20DRIVE%20-%20Developing%20Regional%20&%20Inclusive%20Vendor%20Enterprises%20Policy.pdf))
 - [Texas, Dallas-Fort Worth: City of Dallas, DRIVE vendor policy (March 1, 2026)](seed/rules/source/tx-dallas-drive-vendor-policy.pdf) ([official source](https://dallascityhall.com/departments/procurement/Documents/DRIVE%20Policy.pdf))
+- [Texas, Dallas-Fort Worth: City of Dallas, council briefing on federal grant compliance (October 1, 2025)](seed/rules/source/tx-dallas-federal-compliance-briefing-2025-10.pdf) ([official source](https://dallascityhall.com/government/citymanager/Documents/Council%20Materials/Federal-Grant-Compliance-Task-Force-Briefing.pdf))
+- [Texas, Dallas-Fort Worth: City of Dallas, grant workshop on procurement procedures (May 10, 2018)](seed/rules/source/tx-dallas-grant-workshop-procurement-2018.pdf) ([official source](https://dallascityhall.com/departments/budget/communitydevelopment/DCH%20Documents/City%20of%20Dallas%20Grant%20Workshop%20-%20Procurement%20Procedures%205-10-18.pdf))
+- [Texas, Dallas-Fort Worth: City of Dallas, ordinance 28705, the 2012 bid and council limits, since replaced (June 27, 2012)](seed/rules/source/tx-dallas-ordinance-28705-2012.pdf) ([official source](https://citysecretary2.dallascityhall.com/resolutions/2012/06-27-12/12-1711.PDF))
+- [Texas, Dallas-Fort Worth: City of Dallas, park board briefing on the purchasing process, with the limits of the time (April 19, 2018)](seed/rules/source/tx-dallas-park-board-purchasing-overview-2018.pdf) ([official source](https://dallascityhall.com/government/meetings/DCH%20Documents/park-board/Purchasing%20Process%20Overview.pdf))
+- [Texas, Dallas-Fort Worth: City of Dallas, council briefing on the purchasing office (June 4, 2025)](seed/rules/source/tx-dallas-procurement-briefing-2025-06.pdf) ([official source](https://dallascityhall.com/government/citymanager/Documents/Council%20Materials/Item%20C.%20Reimagining%20Procurement%20Services.pdf))
+- [Texas, Dallas-Fort Worth: City of Dallas, memos to the council, with the state purchasing card agreement (October 31, 2025)](seed/rules/source/tx-dallas-purchasing-card-memo-2025-10.pdf) ([official source](https://dallascityhall.com/government/citymanager/Documents/FY25-26%20Memos/10.31.25%20Combined%20Memo%20Packet.pdf))
+- [Texas, Dallas-Fort Worth: City of Dallas, resolution 22-0872, vehicle parts through BuyBoard and Sourcewell (June 8, 2022)](seed/rules/source/tx-dallas-resolution-22-0872-vehicle-parts-coops-2022.pdf) ([official source](https://citysecretary2.dallascityhall.com/resolutions/2022/06-08-22/22-0872.pdf))
+- [Texas, Dallas-Fort Worth: City of Dallas, resolution 23-1411, police cameras through Sourcewell (October 11, 2023)](seed/rules/source/tx-dallas-resolution-23-1411-cameras-sourcewell-2023.pdf) ([official source](https://citysecretary2.dallascityhall.com/resolutions/2023/10-11-23/23-1411.pdf))
+- [Texas, Dallas-Fort Worth: City of Dallas, resolution 24-0845, vehicles and equipment through named co-ops for five years (June 12, 2024)](seed/rules/source/tx-dallas-resolution-24-0845-vehicles-coops-2024.pdf) ([official source](https://citysecretary2.dallascityhall.com/resolutions/2024/06-12-24/24-0845.pdf))
+- [Texas, Dallas-Fort Worth: City of Dallas, resolution 24-1674, agreements with grant subrecipients (November 13, 2024)](seed/rules/source/tx-dallas-resolution-24-1674-grant-subrecipients-2024.pdf) ([official source](https://citysecretary2.dallascityhall.com/resolutions/2024/11-13-24/24-1674.pdf))
+- [Texas, Dallas-Fort Worth: City of Dallas, resolution 25-1904, police cameras through Sourcewell, amended (December 10, 2025)](seed/rules/source/tx-dallas-resolution-25-1904-cameras-sourcewell-2025.pdf) ([official source](https://citysecretary2.dallascityhall.com/resolutions/2025/12-10-25/25-1904.pdf))
 
 ### City of Fort Worth Administrative Regulation
 

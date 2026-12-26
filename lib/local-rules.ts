@@ -92,7 +92,7 @@ export const LOCAL_POLICIES: LocalPolicy[] = [
       { id: "dallas-council", kind: "approval", from: 300_000, above: true, who: "City council", elected: true, text: "Goods and services over $300,000 go to the city council.", quote: "increasing the threshold for certain administrative actions and contracts from $100,000 to $300,000 for goods, general, professional, personal, and others services", source: DALLAS },
       { id: "dallas-coop", kind: "coop", step: "Show the city council resolution that lets Dallas use this co-op.", from: null, above: false, text: "The city may buy goods through a co-op once the council has authorized it by resolution. That meets the city's bidding rule.", quote: "The director may, with prior authorization by city council resolution, purchase goods, including high technology items, through a cooperative purchasing program", source: DALLAS_CODE },
     ],
-    missing: ["Dallas's internal steps for purchases under $100,000 (Administrative Directive 4-05). They may add to the city code.", "The city council resolution that names the co-ops Dallas may use."],
+    missing: ["Dallas's internal steps for purchases under $100,000 (Administrative Directive 4-05). They may add to the city code.", "One council resolution on every co-op. The council votes on co-op purchases one at a time, or for one kind of thing: resolution 24-0845 covers vehicles and equipment through named co-ops for five years from June 12, 2024."],
     notes: [],
   },
   {

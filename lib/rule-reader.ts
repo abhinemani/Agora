@@ -187,6 +187,9 @@ export function unturnedIn(text: string, rules: Pick<ReadRule, "quote" | "lead">
   const out = new Map<string, string>();
   for (const s of text.replace(/\s+/g, " ").split(/(?<=[a-z)][.;:])\s+(?=[A-Z("])/)) {
     if (!/\$\s?\d[\d,]*\d/.test(s) || !BUYS.test(s)) continue;
+    // A chart comes out as a run of figures, and states nothing.
+    const words = s.split(" ");
+    if (words.filter((w) => /\d/.test(w)).length > words.length * 0.35 && words.length > 12) continue;
     const f = flat(s);
     // Part of a kept quote, or holding one, counts as read.
     if (quoted.some((q) => f.includes(q) || q.includes(f) || share(q, f) > 0.5)) continue;

@@ -136,17 +136,19 @@ export interface Browsed {
   pages: WebPage[];
   seen: { url: string; title: string }[];
   refused: { url: string; why: string }[];
+  /** How many searches it ran. Each is billed on top of its words. */
+  searches: number;
 }
 
 /** Have the model search the web and open pages, and hand back what it opened. What it says about them is dropped: the
  * caller reads the pages itself. The searching and fetching run on the API's side, which keeps to each site's robots rules. */
-export async function browse(opts: { task: Task; system: string; user: string; about?: string; searches: number; fetches: number; timeoutMs?: number }): Promise<Browsed | null> {
+export async function browse(opts: { task: Task; system: string; user: string; about?: string; searches: number; fetches: number; domains?: string[]; timeoutMs?: number }): Promise<Browsed | null> {
   const meta = { task: opts.task, prompt: fingerprint(MODEL, opts.system), input: opts.about ?? "" };
   promptsSeen.set(opts.task, meta.prompt);
   const started = Date.now();
   const fail = (reason: string) => (record({ ...meta, outcome: "failed", reason, ms: Date.now() - started }), null);
   if (stub === "off") return null;
-  const out: Browsed = { pages: [], seen: [], refused: [] };
+  const out: Browsed = { pages: [], seen: [], refused: [], searches: 0 };
   const tokens: Tokens = { input: 0, output: 0, cache_write: 0, cache_read: 0 };
   if (stub) {
     const canned = (await stub({ task: opts.task, system: opts.system, user: opts.user })) as Partial<Browsed> | null;
@@ -166,8 +168,8 @@ export async function browse(opts: { task: Task; system: string; user: string; a
             system: opts.system,
             messages,
             tools: [
-              { type: "web_search_20260318", name: "web_search", max_uses: opts.searches, allowed_callers: ["direct"] },
-              { type: "web_fetch_20260318", name: "web_fetch", max_uses: opts.fetches, max_content_tokens: 60_000, allowed_callers: ["direct"] },
+              { type: "web_search_20260318", name: "web_search", max_uses: opts.searches, allowed_callers: ["direct"], ...(opts.domains?.length ? { allowed_domains: opts.domains } : {}) },
+              ...(opts.fetches ? [{ type: "web_fetch_20260318" as const, name: "web_fetch" as const, max_uses: opts.fetches, max_content_tokens: 60_000, allowed_callers: ["direct" as const] }] : []),
             ],
             output_config: { effort: "low" },
           },
@@ -177,6 +179,7 @@ export async function browse(opts: { task: Task; system: string; user: string; a
         tokens.output += res.usage.output_tokens;
         tokens.cache_write += res.usage.cache_creation_input_tokens ?? 0;
         tokens.cache_read += res.usage.cache_read_input_tokens ?? 0;
+        out.searches += res.usage.server_tool_use?.web_search_requests ?? 0;
         const asked = new Map(res.content.flatMap((b) => (b.type === "server_tool_use" && b.name === "web_fetch" ? [[b.id, String((b.input as { url?: string }).url ?? "")]] : [])));
         for (const b of res.content) {
           if (b.type === "web_search_tool_result" && Array.isArray(b.content)) out.seen.push(...b.content.map((x) => ({ url: x.url, title: x.title })));

@@ -98,7 +98,7 @@ export function fromResearch(r: Research, row: Row, gov: { id: string; name: str
       const d = listed.find((x) => x.link === url);
       const label = d?.document ?? (url === main ? row.document_title : null) ?? `A document of ${gov.name}`;
       const copy = url ? copies.get(url) : undefined;
-      docs.set(id, { id, label, url, file: copy?.file ?? null, sha: copy ? hash(flat(copy.text), 16) : "", chars: copy?.text.length ?? 0, dated: d?.date ?? (url === main ? (row.effective_or_revision_date ?? null) : null), read_on: on, kind: url === main && gov.entity !== "school_district" ? "manual" : (kindOf(gov.entity, label, url) ?? "manual"), unturned: [], dropped: 0, unread_parts: 0, by: "research" });
+      docs.set(id, { id, label, url, file: copy?.file ?? null, sha: copy ? hash(flat(copy.text), 16) : "", chars: copy?.text.length ?? 0, dated: d?.date ?? (url === main ? (row.effective_or_revision_date ?? null) : null), read_on: on, kind: url === main && gov.entity !== "school_district" && kindOf(gov.entity, label, null) !== "code" ? "manual" : (kindOf(gov.entity, label, url) ?? "manual"), unturned: [], dropped: 0, unread_parts: 0, by: "research" });
     }
     return docs.get(id)!;
   };

@@ -13,7 +13,7 @@
     "quantity": 80,
     "needed_by": null,
     "department": "Justice of the Peace courts",
-    "made_at": "2026-12-26T06:00:32.186Z",
+    "made_at": "2026-12-26T06:15:29.670Z",
     "funding": "no",
     "details": {
      "from": "Example requester",
@@ -432,7 +432,7 @@
      "label": "Justification memo"
     }
    ],
-   "built_at": "2026-12-26T06:00:33.881Z"
+   "built_at": "2026-12-26T06:15:30.857Z"
   }
  },
  {
@@ -449,7 +449,7 @@
     "quantity": 60,
     "needed_by": null,
     "department": "Park and Recreation",
-    "made_at": "2026-12-26T06:00:33.890Z",
+    "made_at": "2026-12-26T06:15:30.865Z",
     "funding": "no",
     "details": {
      "from": "Example requester",
@@ -676,7 +676,7 @@
     "overlaps": [],
     "missing": [
      "Dallas's internal steps for purchases under $100,000 (Administrative Directive 4-05). They may add to the city code.",
-     "The city council resolution that names the co-ops Dallas may use."
+     "One council resolution on every co-op. The council votes on co-op purchases one at a time, or for one kind of thing: resolution 24-0845 covers vehicles and equipment through named co-ops for five years from June 12, 2024."
     ]
    },
    "relied": {
@@ -827,11 +827,11 @@
      "kind": "memo",
      "written_by": "template",
      "title": "Purchase justification memo",
-     "text": "MEMORANDUM\n\nTo: Purchasing, City of Dallas\nFrom: Example requester, Park and Recreation\nDate: December 26, 2026\nSubject: 60 picnic tables\n\n1. Decision needed\n  Approve 60 picnic tables from BCI Burke Company, LLC on OMNIA Partners R220201 for $42,408.\n  Yes, once purchasing agrees. BCI Burke Company, LLC's OMNIA Partners R220201 belongs to OMNIA Partners, a co-op.\n\n2. The purchase\n  What it's for: Replaces broken tables in neighborhood parks\n  Supplier: BCI Burke Company, LLC\n  Contract: OMNIA Partners R220201\n  Allowed by: Purchasing co-ops (City of Dallas, City Code 2-32(h))\n  Price basis: Contract net price\n  Needed by: April 15, 2027\n  Deliver to: [Deliver to]\n  Grant or federal money: No\n  Account code: [Account code]\n  Total: $42,408\n\n3. Before anything is ordered\n  - Using a co-op: The city may buy goods through a co-op once the council has authorized it by resolution. That meets the city's bidding rule.\n  - Contact two certified small businesses: Over $3,000 and under $100,000, a Texas city contacts at least two historically underutilized businesses, taking turns through the state's list. A city is exempt when that list names none in its county.\n  - The agreement behind the contract: Buying under an agreement with another government takes the approval of each side's governing body. The agreement says what each side does, and payment comes from current revenue. A city-owned electric utility can set its own steps for agreements up to $100,000.\n  - Competitively awarded: Listed as awarded by Region 4 Education Service Center. No document on file can be read for this.\n  - Cooperative or piggyback language: No document on file can be read for this.\n\nWhat lets it be bought this way\n  Purchasing co-ops, City of Dallas: Goods, including high technology items, can be bought through a co-op the council has authorized.\n  - The council must have authorized it by resolution first.\n  - Using the co-op meets the city's bidding rule.\n  - “purchase goods, including high technology items, through a cooperative purchasing program established pursuant to Chapter 271, Subchapter D, F, or G, Texas Local Government Code” City Code 2-32(h)\n\n4. Options considered\n  - Quotes from suppliers that sell it. Works only if the total stays under the formal-bid threshold.\n  - A new solicitation. The slowest route: for when nothing already in place fits.\n\n5. What is not known\n  - From the requester: deliver to, account code.\n  - Dallas's internal steps for purchases under $100,000 (Administrative Directive 4-05). They may add to the city code.\n  - The city council resolution that names the co-ops Dallas may use.",
+     "text": "MEMORANDUM\n\nTo: Purchasing, City of Dallas\nFrom: Example requester, Park and Recreation\nDate: December 26, 2026\nSubject: 60 picnic tables\n\n1. Decision needed\n  Approve 60 picnic tables from BCI Burke Company, LLC on OMNIA Partners R220201 for $42,408.\n  Yes, once purchasing agrees. BCI Burke Company, LLC's OMNIA Partners R220201 belongs to OMNIA Partners, a co-op.\n\n2. The purchase\n  What it's for: Replaces broken tables in neighborhood parks\n  Supplier: BCI Burke Company, LLC\n  Contract: OMNIA Partners R220201\n  Allowed by: Purchasing co-ops (City of Dallas, City Code 2-32(h))\n  Price basis: Contract net price\n  Needed by: April 15, 2027\n  Deliver to: [Deliver to]\n  Grant or federal money: No\n  Account code: [Account code]\n  Total: $42,408\n\n3. Before anything is ordered\n  - Using a co-op: The city may buy goods through a co-op once the council has authorized it by resolution. That meets the city's bidding rule.\n  - Contact two certified small businesses: Over $3,000 and under $100,000, a Texas city contacts at least two historically underutilized businesses, taking turns through the state's list. A city is exempt when that list names none in its county.\n  - The agreement behind the contract: Buying under an agreement with another government takes the approval of each side's governing body. The agreement says what each side does, and payment comes from current revenue. A city-owned electric utility can set its own steps for agreements up to $100,000.\n  - Competitively awarded: Listed as awarded by Region 4 Education Service Center. No document on file can be read for this.\n  - Cooperative or piggyback language: No document on file can be read for this.\n\nWhat lets it be bought this way\n  Purchasing co-ops, City of Dallas: Goods, including high technology items, can be bought through a co-op the council has authorized.\n  - The council must have authorized it by resolution first.\n  - Using the co-op meets the city's bidding rule.\n  - “purchase goods, including high technology items, through a cooperative purchasing program established pursuant to Chapter 271, Subchapter D, F, or G, Texas Local Government Code” City Code 2-32(h)\n\n4. Options considered\n  - Quotes from suppliers that sell it. Works only if the total stays under the formal-bid threshold.\n  - A new solicitation. The slowest route: for when nothing already in place fits.\n\n5. What is not known\n  - From the requester: deliver to, account code.\n  - Dallas's internal steps for purchases under $100,000 (Administrative Directive 4-05). They may add to the city code.\n  - One council resolution on every co-op. The council votes on co-op purchases one at a time, or for one kind of thing: resolution 24-0845 covers vehicles and equipment through named co-ops for five years from June 12, 2024.",
      "label": "Justification memo"
     }
    ],
-   "built_at": "2026-12-26T06:00:33.953Z"
+   "built_at": "2026-12-26T06:15:30.898Z"
   }
  },
  {
@@ -848,7 +848,7 @@
     "quantity": 25,
     "needed_by": null,
     "department": "Public Health",
-    "made_at": "2026-12-26T06:00:33.960Z",
+    "made_at": "2026-12-26T06:15:30.903Z",
     "funding": "yes",
     "details": {
      "from": "Example requester",
@@ -1369,7 +1369,7 @@
      "label": "Justification memo"
     }
    ],
-   "built_at": "2026-12-26T06:00:34.032Z"
+   "built_at": "2026-12-26T06:15:30.946Z"
   }
  },
  {
@@ -1386,7 +1386,7 @@
     "quantity": 40,
     "needed_by": null,
     "department": "Police",
-    "made_at": "2026-12-26T06:00:34.041Z",
+    "made_at": "2026-12-26T06:15:30.951Z",
     "funding": "no",
     "details": {
      "from": "Example requester",
@@ -1737,7 +1737,7 @@
      "label": "Justification memo"
     }
    ],
-   "built_at": "2026-12-26T06:00:34.072Z"
+   "built_at": "2026-12-26T06:15:30.973Z"
   }
  },
  {
@@ -1754,7 +1754,7 @@
     "quantity": 12,
     "needed_by": null,
     "department": "Parks and Recreation",
-    "made_at": "2026-12-26T06:00:34.077Z",
+    "made_at": "2026-12-26T06:15:30.978Z",
     "funding": "no",
     "details": {
      "from": "Example requester",
@@ -2127,7 +2127,7 @@
      "label": "Justification memo"
     }
    ],
-   "built_at": "2026-12-26T06:00:34.100Z"
+   "built_at": "2026-12-26T06:15:30.995Z"
   }
  },
  {
@@ -2144,7 +2144,7 @@
     "quantity": 1,
     "needed_by": null,
     "department": "Flood Control",
-    "made_at": "2026-12-26T06:00:34.105Z",
+    "made_at": "2026-12-26T06:15:30.999Z",
     "funding": "no",
     "details": {
      "from": "Example requester",
@@ -2350,7 +2350,7 @@
      "label": "Purchase record"
     }
    ],
-   "built_at": "2026-12-26T06:00:34.129Z"
+   "built_at": "2026-12-26T06:15:31.016Z"
   }
  }
 ]

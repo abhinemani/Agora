@@ -43,14 +43,25 @@ export function WaysToBuy({ buyer, item, total }: { buyer: Buyer | null; item: s
       </p>
     );
   const open = got.fits.filter((f) => f.fit !== "closed");
+  const count = (fit: FittedRoute["fit"], word: string) => {
+    const n = got.fits.filter((f) => f.fit === fit).length;
+    return n ? `${n} ${word}` : null;
+  };
   const shown = all ? got.fits : open.slice(0, 4);
   return (
-    <section aria-labelledby="ways-heading" data-ways className="border border-base-light bg-white">
-      <div className="px-4 pb-3 pt-4 sm:px-5">
-        <h2 id="ways-heading" className="font-heading text-heading-md font-bold text-ink">
-          Ways to buy it without a bid
-        </h2>
-        <p className="mt-1 text-ui-xs text-base-darker">{got.read ? `From ${theGov(name)}'s own rules, with ${got.state} law where they are silent.` : `From ${got.state} law. Agora hasn't read ${theGov(name)}'s own rules, which can be stricter.`}</p>
+    <details data-ways className="group/ways border border-base-light bg-white">
+      <summary className="flex min-h-[52px] cursor-pointer list-none items-center gap-4 px-5 py-3 hover:bg-base-lightest [&::-webkit-details-marker]:hidden">
+        <span className="min-w-0 flex-1">
+          <span className="block text-body-sm font-bold text-ink">Every way to buy it without a bid</span>
+          <span className="block text-ui-2xs text-base-dark">
+            {[count("open", "open"), count("if", "with a condition")].filter(Boolean).join(", ") || "None open"}
+          </span>
+        </span>
+        <span aria-hidden className="shrink-0 text-ui-xs font-bold text-primary group-open/ways:hidden">Show</span>
+        <span aria-hidden className="hidden shrink-0 text-ui-xs font-bold text-primary group-open/ways:inline">Hide</span>
+      </summary>
+      <div className="px-4 pb-3 sm:px-5">
+        <p className="text-ui-xs text-base-darker">{got.read ? `From ${theGov(name)}'s own rules, with ${got.state} law where they are silent.` : `From ${got.state} law. Agora hasn't read ${theGov(name)}'s own rules, which can be stricter.`}</p>
       </div>
       <div className="border-t border-base-lighter">
         {shown.map((f) => (
@@ -67,6 +78,6 @@ export function WaysToBuy({ buyer, item, total }: { buyer: Buyer | null; item: s
           {got.read ? `All of ${theGov(name)}'s rules` : `All of ${got.state}'s rules`}
         </Link>
       </div>
-    </section>
+    </details>
   );
 }

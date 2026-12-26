@@ -1,7 +1,7 @@
 // What a verdict leaves to a person. The home page promises one press, the legwork done and one step left; this works out
 // both halves for a real request, by rules, so the guided search and the results page keep that promise the same way.
 
-import { packetKinds, PAPERWORK_LABEL, type PaperworkKind } from "./paperwork";
+import { packetKinds, paperLabel, type PaperworkKind } from "./paperwork";
 import type { Verdict } from "./verdict";
 
 /** Where the step's button goes: a price typed in on the spot, the cart, the program's own site, the quotes, the packet, the form that sends it to
@@ -40,7 +40,7 @@ type Said = Pick<Verdict, "kind" | "cover" | "total" | "join"> & { sure?: boolea
 export function legwork(v: Said, f: LegworkFacts): Legwork {
   const found = v.small ? "Checked the contracts" : v.cover === "open" ? "Found the contract" : v.cover === "join" ? "Found a contract that fits" : "Checked the contracts";
   const done = [found, f.agency ? v.sure === false ? "Checked the rules on file" : "Checked the agency's buying rules" : "Checked typical buying rules"];
-  return { done, papers: packetKinds(v).map((kind) => ({ kind, label: PAPERWORK_LABEL[kind] })), step: nextStep(v, f) };
+  return { done, papers: packetKinds(v).map((kind) => ({ kind, label: paperLabel(kind, v) })), step: nextStep(v, f) };
 }
 
 function nextStep(v: Omit<Said, "join">, f: LegworkFacts): NextStep {

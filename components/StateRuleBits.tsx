@@ -1,13 +1,16 @@
 // Pieces shared by the state rule note (client) and the /data state table (server). No hooks, so both can use them.
 
-/** "[mirror]" and the other research flags, set in small grey type so the finding reads first. */
+import { plainFlags } from "@/lib/route-words";
+
+const FLAG = /(\((?:unofficial copy|second-hand source|not confirmed|may have changed since)[^)]*\))/g;
+/** The research flags in words ("unofficial copy"), set in small grey type so the finding reads first. */
 export function Flagged({ text }: { text: string }) {
-  const parts = text.split(/(\[[^\]]+\])/g);
+  const parts = plainFlags(text).split(FLAG);
   return (
     <>
       {parts.map((p, i) =>
-        /^\[[^\]]+\]$/.test(p) ? (
-          <span key={i} className="whitespace-nowrap eyebrow text-slate" title={FLAG_HELP[p.slice(1, -1).split(/[;,]/)[0].trim()] ?? "A note from the research"}>
+        i % 2 ? (
+          <span key={i} className="eyebrow text-slate" title={FLAG_HELP[p.slice(1, -1).split(/[;,:]/)[0].trim()] ?? "A note from the research"}>
             {p}
           </span>
         ) : (
@@ -37,10 +40,10 @@ export function Linked({ text }: { text: string }) {
 }
 
 const FLAG_HELP: Record<string, string> = {
-  mirror: "Read on a third-party site (Justia, FindLaw and similar), not the official code",
-  secondary: "Rests on a league, law-firm, association or vendor source, not checked against statute text",
-  unverified: "Could not be confirmed in any source read",
-  "currency unconfirmed": "The text read may have been amended since",
+  "unofficial copy": "Read on a third-party site (Justia, FindLaw and similar), not the official code",
+  "second-hand source": "Rests on a league, law-firm, association or vendor source, not checked against statute text",
+  "not confirmed": "Could not be confirmed in any source read",
+  "may have changed since": "The text read may have been amended since",
 };
 
 export function tierTone(tier: number) {

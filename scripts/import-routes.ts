@@ -89,7 +89,7 @@ const unmarked = (text: string, gap: string) => text.replace(/<(style|script)[\s
 const plainText = (file: string) => {
   if (file.endsWith(".docx")) return unmarked(execFileSync("unzip", ["-p", file, "word/document.xml"], { encoding: "utf8", maxBuffer: 1 << 26 }).replace(/<\/w:p>/g, " ").replace(/<w:instrText[\s\S]*?<\/w:instrText>/g, ""), "");
   const text = readFileSync(file, "utf8").replace(/\x02|\u00ad/g, "");
-  if (file.endsWith(".html")) return unmarked(text, " ");
+  if (/\.html?$/.test(file)) return unmarked(text, " ");
   return file.endsWith(".xml") ? text.replace(/<[^>]*>/g, " ") : text;
 };
 const textOf = (file: string) => {

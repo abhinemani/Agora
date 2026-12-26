@@ -100,6 +100,10 @@ The repository is public, so read each document for personal details, such as a 
 | `tx-local-gov-code-262.pdf` | Texas Local Government Code, chapter 262. Rests on it: TX-COUNTY-01 to 03 | https://tcss.legis.texas.gov/resources/LG/htm/LG.262.htm |
 | `tx-local-gov-code-271.pdf` | Texas Local Government Code, chapter 271. Rests on it: TX-COOP-01 to 04 | https://tcss.legis.texas.gov/resources/LG/htm/LG.271.htm |
 | `tx-procurement-contract-guide-v4.txt` | Texas Comptroller, Procurement and Contract Management Guide, version 4.0, for state agencies. A text copy of the official PDF, not the PDF itself. Rests on it: TX-STATE-01 and 02 | https://comptroller.texas.gov/purchasing/publications/procurement-contract.php |
+| `tx-health-code-281.pdf` | Texas Health and Safety Code, chapter 281 (Hospital districts) | https://tcss.legis.texas.gov/resources/HS/pdf/HS.281.pdf |
+| `tx-local-gov-code-391.pdf` | Texas Local Government Code, chapter 391 (Councils of governments) | https://tcss.legis.texas.gov/resources/LG/pdf/LG.391.pdf |
+| `tx-transportation-code-22.pdf` | Texas Transportation Code, chapter 22 (County and municipal airports) | https://tcss.legis.texas.gov/resources/TN/pdf/TN.22.pdf |
+| `tx-transportation-code-366.pdf` | Texas Transportation Code, chapter 366 (Regional tollway authorities) | https://tcss.legis.texas.gov/resources/TN/pdf/TN.366.pdf |
 | `tx-transportation-code-452.pdf` | Texas Transportation Code, chapter 452 (Regional transportation authorities) | https://tcss.legis.texas.gov/resources/TN/pdf/TN.452.pdf |
 | `tx-transportation-code-460.pdf` | Texas Transportation Code, chapter 460 (Coordinated county transportation authorities) | https://tcss.legis.texas.gov/resources/TN/pdf/TN.460.pdf |
 | `tx-water-code-49.txt` | Texas Water Code, chapter 49 (Water districts). A text copy of the official PDF, not the PDF itself. Rests on it: TX-WATER-01 to 03 | https://statutes.capitol.texas.gov/Docs/WA/htm/WA.49.htm |
@@ -149,6 +153,21 @@ These were downloaded on December 25 and 26, 2026, from sites whose robots rules
 | `ut-state-bulletin-purchasing-rules-r33-2024.pdf` | Utah Administrative Code R33, as printed in the Utah State Bulletin, September 15, 2024 (Printed September 15, 2024; in effect since October 22, 2024) | https://rules.utah.gov/wp-content/uploads/b20240915.pdf |
 | `co-state-procurement-code-and-rules-2026.pdf` | Colorado Procurement Code and Rules, the state's own combined copy (updated August 1, 2026) | https://osc.colorado.gov/sites/osc/files/documents/Unofficial%20Code%20&%20Rules%20Updated%2008-01-2026.pdf |
 | `ny-comptroller-guide-to-financial-operations-xi-2-a-thresholds-2026.pdf` | New York State Comptroller, Guide to Financial Operations, XI.2.A Thresholds (revised June 23, 2026) | https://www.osc.ny.gov/state-agencies/gfo/chapter-xi/xi2a-thresholds |
+| `az-ars-11-00254-01.htm` | Arizona Revised Statutes § 11-254.01, county purchasing | https://www.azleg.gov/ars/11/00254-01.htm |
+| `az-ars-11-00951.htm` | Arizona Revised Statutes § 11-951, what a public agency is | https://www.azleg.gov/ars/11/00951.htm |
+| `az-ars-11-00952.htm` | Arizona Revised Statutes § 11-952, agreements between public agencies | https://www.azleg.gov/ars/11/00952.htm |
+| `az-ars-34-00201.htm` | Arizona Revised Statutes § 34-201, bids for public works | https://www.azleg.gov/ars/34/00201.htm |
+| `az-ars-34-00603.htm` | Arizona Revised Statutes § 34-603, construction and design services | https://www.azleg.gov/ars/34/00603.htm |
+| `az-ars-34-00604.htm` | Arizona Revised Statutes § 34-604, several job-order contracts from one procurement | https://www.azleg.gov/ars/34/00604.htm |
+| `az-ars-34-00605.htm` | Arizona Revised Statutes § 34-605, job-order contracting | https://www.azleg.gov/ars/34/00605.htm |
+| `az-ars-35-00394.htm` | Arizona Revised Statutes § 35-394, contracts and forced labor of Uyghurs | https://www.azleg.gov/ars/35/00394.htm |
+| `az-ars-41-02535.htm` | Arizona Revised Statutes § 41-2535, small purchases (web page) | https://www.azleg.gov/ars/41/02535.htm |
+| `az-ars-41-02631.htm` | Arizona Revised Statutes § 41-2631, definitions for shared purchasing | https://www.azleg.gov/ars/41/02631.htm |
+| `az-ars-41-02632.htm` | Arizona Revised Statutes § 41-2632, cooperative purchasing | https://www.azleg.gov/ars/41/02632.htm |
+| `az-ars-41-02634.htm` | Arizona Revised Statutes § 41-2634, what a shared purchase satisfies | https://www.azleg.gov/ars/41/02634.htm |
+| `az-ars-41-02636.htm` | Arizona Revised Statutes § 41-2636, buying from nonprofits and correctional industries | https://www.azleg.gov/ars/41/02636.htm |
+| `az-ars-48-04857.htm` | Arizona Revised Statutes § 48-4857, bids by one kind of special district | https://www.azleg.gov/ars/48/04857.htm |
+| `az-ars-48-05122.htm` | Arizona Revised Statutes § 48-5122, regional public transportation authorities | https://www.azleg.gov/ars/48/05122.htm |
 | `az-ars-41-2535.pdf` | Arizona Revised Statutes § 41-2535 | https://www.azleg.gov/ars/41/02535.htm |
 | `ca-education-school-bid-threshold-letter-2026-12-03.pdf` | California Department of Education, school bid threshold letter, December 3, 2026 | https://www.cde.ca.gov/fg/ac/co/bidthreshold2026.asp |
 | `co-constitution-2024.pdf` | Colorado Constitution, 2024 edition | https://leg.colorado.gov/sites/default/files/images/olls/crs2024-title-00.pdf |

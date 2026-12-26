@@ -4055,13 +4055,13 @@
    "does": "requires",
    "name": "A school year's purchases add up",
    "text": "The amount that counts is everything of the same kind the district might buy in the fiscal year, from any supplier and on any card or order.",
-   "quote": "amount of all like-item purchases that might occur during the fiscal year.",
-   "cite": "VI-G-11, Analyzing Cumulative Purchases",
+   "quote": "districts should consider the total dollar amount that may be spent on like-item purchases, across all purchasing methods",
+   "cite": "Procurement, Like Items",
    "source": {
     "label": "Arizona Auditor General, Uniform System of Financial Records for Arizona School Districts",
-    "url": "https://www.azauditor.gov/sites/default/files/2026-06/USFR63025_0_0.pdf",
-    "dated": "Pages dated June 2019, in the 2026 edition",
-    "file": "az-auditor-general-uniform-system-of-financial-records-for-arizona-school-2026.pdf"
+    "url": "https://www.azauditor.gov/sites/default/files/2026-10/USFR_Issued_63026_0.pdf",
+    "dated": "Issued June 30, 2026",
+    "file": "az-usfr-manual-2026.pdf"
    },
    "status": "confirmed",
    "amount": null,
@@ -4086,13 +4086,13 @@
    "does": "requires",
    "name": "A school contract over several years",
    "text": "Contracts run up to five years, or longer if the board finds in writing first that it helps the district. The total for every year decides the steps.",
-   "quote": "a district must consider the total expenditures that will be made over the multiple years.",
-   "cite": "VI-G-12, Multiple Year Purchases",
+   "quote": "analyze the total expenditures that will be made over multiple years",
+   "cite": "Procurement, Multiterm Contracts, on A.R.S. 15-213(L)",
    "source": {
     "label": "Arizona Auditor General, Uniform System of Financial Records for Arizona School Districts",
-    "url": "https://www.azauditor.gov/sites/default/files/2026-06/USFR63025_0_0.pdf",
-    "dated": "Pages dated June 2019, in the 2026 edition",
-    "file": "az-auditor-general-uniform-system-of-financial-records-for-arizona-school-2026.pdf"
+    "url": "https://www.azauditor.gov/sites/default/files/2026-10/USFR_Issued_63026_0.pdf",
+    "dated": "Issued June 30, 2026",
+    "file": "az-usfr-manual-2026.pdf"
    },
    "status": "confirmed",
    "amount": null,
@@ -4148,13 +4148,13 @@
    "does": "adds",
    "name": "Checking the co-op behind a school purchase",
    "text": "The district makes sure the co-op bought by the school buying rules. A clean yearly review of the co-op can be enough. The file keeps what was checked.",
-   "quote": "documentation of the due diligence performed and its results in a procurement file.",
-   "cite": "VI-G-13, Due Diligence",
+   "quote": "Districts are responsible for performing due diligence to ensure purchases completed through cooperative purchasing agreements or contracts comply with the Rules.",
+   "cite": "Procurement, Due Diligence, on A.A.C. R7-2-1191(D)",
    "source": {
     "label": "Arizona Auditor General, Uniform System of Financial Records for Arizona School Districts",
-    "url": "https://www.azauditor.gov/sites/default/files/2026-06/USFR63025_0_0.pdf",
-    "dated": "Pages dated June 2019, in the 2026 edition",
-    "file": "az-auditor-general-uniform-system-of-financial-records-for-arizona-school-2026.pdf"
+    "url": "https://www.azauditor.gov/sites/default/files/2026-10/USFR_Issued_63026_0.pdf",
+    "dated": "Issued June 30, 2026",
+    "file": "az-usfr-manual-2026.pdf"
    },
    "status": "confirmed",
    "amount": null,
@@ -4181,17 +4181,17 @@
    "does": "adds",
    "name": "When a school doesn't take the lowest quote",
    "text": "The district writes down why and keeps it with the quotes.",
-   "quote": "the reasons should be fully documented and retained with the quotes.",
-   "cite": "VI-G-10",
+   "quote": "document the rationale for the determination if a vendor is selected based on factors other than the lowest price.",
+   "cite": "Procurement, Written Quote Guidelines",
    "source": {
     "label": "Arizona Auditor General, Uniform System of Financial Records for Arizona School Districts",
-    "url": "https://www.azauditor.gov/sites/default/files/2026-06/USFR63025_0_0.pdf",
-    "dated": "Pages dated June 2019, in the 2026 edition",
-    "file": "az-auditor-general-uniform-system-of-financial-records-for-arizona-school-2026.pdf"
+    "url": "https://www.azauditor.gov/sites/default/files/2026-10/USFR_Issued_63026_0.pdf",
+    "dated": "Issued June 30, 2026",
+    "file": "az-usfr-manual-2026.pdf"
    },
    "status": "confirmed",
    "amount": {
-    "from": 10000,
+    "from": 15000,
     "above": false,
     "to": 100000,
     "through": false
@@ -4248,13 +4248,13 @@
    "does": "requires",
    "name": "Who can buy for an Arizona school board",
    "text": "The board passes authority to named jobs in a public meeting, with limits, a top amount and an end date.",
-   "quote": "The governing board may, in a public meeting, delegate procurement authority to a designated district employee or employees.",
-   "cite": "VI-G-9",
+   "quote": "adopt a policy to delegate procurement authority to a designated district employee or employees.",
+   "cite": "Procurement, item 3, on A.A.C. R7-2-1007",
    "source": {
     "label": "Arizona Auditor General, Uniform System of Financial Records for Arizona School Districts",
-    "url": "https://www.azauditor.gov/sites/default/files/2026-06/USFR63025_0_0.pdf",
-    "dated": "Pages dated June 2019, in the 2026 edition",
-    "file": "az-auditor-general-uniform-system-of-financial-records-for-arizona-school-2026.pdf"
+    "url": "https://www.azauditor.gov/sites/default/files/2026-10/USFR_Issued_63026_0.pdf",
+    "dated": "Issued June 30, 2026",
+    "file": "az-usfr-manual-2026.pdf"
    },
    "status": "confirmed",
    "amount": null,
@@ -6698,6 +6698,716 @@
    "check": null,
    "fee": false,
    "shown": false
+  },
+  {
+   "id": "txhx-own",
+   "state": "TX",
+   "entity": [
+    "special_district"
+   ],
+   "does": "conflict",
+   "name": "The county sets a hospital district's buying rules",
+   "text": "State law gives this district no bid amount. The county's commissioners court decides how it buys, and can pass that to the hospital board.",
+   "quote": "the method of making purchases and expenditures by and for the district",
+   "cite": "Health and Safety Code 281.049(a), (b)",
+   "source": {
+    "label": "Texas Health and Safety Code, chapter 281, as published by the state",
+    "url": "https://tcss.legis.texas.gov/resources/HS/pdf/HS.281.pdf",
+    "dated": "Read December 26, 2026",
+    "file": "tx-health-code-281.pdf"
+   },
+   "status": "confirmed",
+   "amount": null,
+   "counts": null,
+   "things": [],
+   "kind": null,
+   "route": null,
+   "legal": null,
+   "money": null,
+   "proof": null,
+   "since": null,
+   "check": null,
+   "fee": false,
+   "shown": true,
+   "only": "Only the Dallas County and Tarrant County hospital districts, under Health and Safety Code chapter 281",
+   "leaves": true
+  },
+  {
+   "id": "txhx-approval",
+   "state": "TX",
+   "entity": [
+    "special_district"
+   ],
+   "does": "adds",
+   "name": "The county's approval of a hospital district's agreement",
+   "text": "The board needs the commissioners court's approval to contract with another government.",
+   "quote": "With the approval of the commissioners court, the board may, in performing its powers under Section 281.050, contract or cooperate with",
+   "cite": "Health and Safety Code 281.051(a)",
+   "source": {
+    "label": "Texas Health and Safety Code, chapter 281, as published by the state",
+    "url": "https://tcss.legis.texas.gov/resources/HS/pdf/HS.281.pdf",
+    "dated": "Read December 26, 2026",
+    "file": "tx-health-code-281.pdf"
+   },
+   "status": "confirmed",
+   "amount": null,
+   "counts": null,
+   "things": [],
+   "kind": null,
+   "route": [
+    "coop"
+   ],
+   "legal": [
+    "A"
+   ],
+   "money": null,
+   "proof": "The commissioners court's approval, or the order that already gives it",
+   "since": null,
+   "check": "Ask whether the county has already given it for this program.",
+   "fee": false,
+   "shown": true,
+   "only": "Only the Dallas County and Tarrant County hospital districts, under Health and Safety Code chapter 281"
+  },
+  {
+   "id": "txtx-own",
+   "state": "TX",
+   "entity": [
+    "special_district"
+   ],
+   "does": "conflict",
+   "name": "A tollway authority writes its own buying rules",
+   "text": "State law gives a tollway authority no bid amount for ordinary buying. It adopts written procedures of its own, in line with the general laws that apply to it.",
+   "quote": "shall adopt written procedures governing its procurement of goods and services that are consistent with general laws applicable to the authority",
+   "cite": "Transportation Code 366.033(j)",
+   "source": {
+    "label": "Texas Transportation Code, chapter 366, as published by the state",
+    "url": "https://tcss.legis.texas.gov/resources/TN/pdf/TN.366.pdf",
+    "dated": "Read December 26, 2026",
+    "file": "tx-transportation-code-366.pdf"
+   },
+   "status": "confirmed",
+   "amount": null,
+   "counts": null,
+   "things": [],
+   "kind": null,
+   "route": null,
+   "legal": null,
+   "money": null,
+   "proof": null,
+   "since": null,
+   "check": null,
+   "fee": false,
+   "shown": true,
+   "only": "Only the North Texas Tollway Authority, under Transportation Code chapter 366",
+   "leaves": true
+  },
+  {
+   "id": "txtx-works",
+   "state": "TX",
+   "entity": [
+    "special_district"
+   ],
+   "does": "conflict",
+   "name": "Tollway building work",
+   "text": "The authority may let construction and maintenance by competitive bids, under rules it adopts.",
+   "quote": "The authority shall adopt rules governing the award of contracts through competitive bidding.",
+   "cite": "Transportation Code 366.185(a), (b)",
+   "source": {
+    "label": "Texas Transportation Code, chapter 366, as published by the state",
+    "url": "https://tcss.legis.texas.gov/resources/TN/pdf/TN.366.pdf",
+    "dated": "Read December 26, 2026",
+    "file": "tx-transportation-code-366.pdf"
+   },
+   "status": "confirmed",
+   "amount": null,
+   "counts": null,
+   "things": [],
+   "kind": "building",
+   "route": null,
+   "legal": null,
+   "money": null,
+   "proof": null,
+   "since": null,
+   "check": null,
+   "fee": false,
+   "shown": true,
+   "only": "Only the North Texas Tollway Authority, under Transportation Code chapter 366",
+   "leaves": true
+  },
+  {
+   "id": "txrx-serve",
+   "state": "TX",
+   "entity": [
+    "special_district"
+   ],
+   "does": "exempts",
+   "name": "A regional council working for its members",
+   "text": "A council can contract with a member government to do a job for it, if that government could hire a private firm for the same job.",
+   "quote": "the participating governmental unit could contract with a private organization without governmental powers to perform the service",
+   "cite": "Local Government Code 391.005(a)",
+   "source": {
+    "label": "Texas Local Government Code, chapter 391, as published by the state",
+    "url": "https://tcss.legis.texas.gov/resources/LG/pdf/LG.391.pdf",
+    "dated": "Read December 26, 2026",
+    "file": "tx-local-gov-code-391.pdf"
+   },
+   "status": "confirmed",
+   "amount": null,
+   "counts": null,
+   "things": [],
+   "kind": null,
+   "route": null,
+   "legal": null,
+   "money": null,
+   "proof": null,
+   "since": null,
+   "check": null,
+   "fee": false,
+   "shown": false,
+   "only": "Only regional councils of governments, under Local Government Code chapter 391"
+  },
+  {
+   "id": "txax-consent",
+   "state": "TX",
+   "entity": [
+    "special_district"
+   ],
+   "does": "requires",
+   "name": "The owner cities' consent at the airport",
+   "text": "Dallas and Fort Worth must consent before the board buys property that costs more than its agreement or budget allows, or leases airport property for over 40 years.",
+   "quote": "if the cost of the property exceeds the amount set by the joint agreement or allotted in the annual budget",
+   "cite": "Transportation Code 22.080(a)",
+   "source": {
+    "label": "Texas Transportation Code, chapter 22, as published by the state",
+    "url": "https://tcss.legis.texas.gov/resources/TN/pdf/TN.22.pdf",
+    "dated": "Read December 26, 2026",
+    "file": "tx-transportation-code-22.pdf"
+   },
+   "status": "confirmed",
+   "amount": null,
+   "counts": null,
+   "things": [],
+   "kind": null,
+   "route": null,
+   "legal": null,
+   "money": null,
+   "proof": null,
+   "since": null,
+   "check": null,
+   "fee": false,
+   "shown": false,
+   "only": "Only Dallas Fort Worth International Airport, under Transportation Code chapter 22"
+  },
+  {
+   "id": "txrt-rules",
+   "state": "TX",
+   "entity": [
+    "special_district"
+   ],
+   "does": "adds",
+   "name": "A regional transit authority's own bidding rules",
+   "text": "The executive committee can adopt rules for asking for bids and awarding contracts.",
+   "quote": "committee may adopt and enforce procurement procedures, guidelines, and rules",
+   "cite": "Transportation Code 452.106(a)",
+   "source": {
+    "label": "Texas Transportation Code, chapter 452, as published by the state",
+    "url": "https://tcss.legis.texas.gov/resources/TN/pdf/TN.452.pdf",
+    "dated": "Read December 26, 2026",
+    "file": "tx-transportation-code-452.pdf"
+   },
+   "status": "confirmed",
+   "amount": null,
+   "counts": null,
+   "things": [],
+   "kind": null,
+   "route": null,
+   "legal": null,
+   "money": null,
+   "proof": null,
+   "since": null,
+   "check": null,
+   "fee": false,
+   "shown": false,
+   "only": "Only Dallas Area Rapid Transit and Trinity Metro, under chapter 452"
+  },
+  {
+   "id": "cox-st-order",
+   "state": "CO",
+   "entity": [
+    "state_agency"
+   ],
+   "does": "requires",
+   "name": "The order a Colorado state agency looks for contracts",
+   "text": "State agencies use the state's own agreements first, then other state bodies', then anyone else's. The law doesn't ask this of local governments.",
+   "quote": "(a) First, state-issued cooperative purchasing agreements; (b) Second, state public procurement unit cooperative purchasing agreements",
+   "cite": "C.R.S. § 24-110-201(4)",
+   "source": {
+    "label": "Colorado Revised Statutes 2026, title 24",
+    "url": "https://olls.info/crs/crs2026-title-24.pdf",
+    "dated": "2026 edition",
+    "file": "co-c-r-s-title-colorado-revised-statutes-title-24-state-government-includes-2026.pdf"
+   },
+   "status": "confirmed",
+   "amount": null,
+   "counts": null,
+   "things": [],
+   "kind": null,
+   "route": null,
+   "legal": null,
+   "money": null,
+   "proof": null,
+   "since": null,
+   "check": null,
+   "fee": false,
+   "shown": false
+  },
+  {
+   "id": "cox-iga-who",
+   "state": "CO",
+   "entity": null,
+   "does": "exempts",
+   "name": "Who can sign a Colorado agreement between governments",
+   "text": "Cities, counties, school districts, state and federal agencies and tribes can. Of other states' governments, the law names only those next door.",
+   "quote": "any agency or department of the state government or of the United States, a federally recognized tribal entity, and any political subdivision of an adjoining state.",
+   "cite": "C.R.S. § 29-1-202",
+   "source": {
+    "label": "Colorado Revised Statutes 2026, title 29",
+    "url": "https://olls.info/crs/crs2026-title-29.pdf",
+    "dated": "2026 edition",
+    "file": "co-c-r-s-title-colorado-revised-statutes-title-29-local-government-includes-2026.pdf"
+   },
+   "status": "confirmed",
+   "amount": null,
+   "counts": null,
+   "things": [],
+   "kind": null,
+   "route": null,
+   "legal": null,
+   "money": null,
+   "proof": null,
+   "since": null,
+   "check": null,
+   "fee": false,
+   "shown": false
+  },
+  {
+   "id": "cox-iga-body",
+   "state": "CO",
+   "entity": null,
+   "does": "exempts",
+   "name": "A body two Colorado governments set up together",
+   "text": "It is a political subdivision of its own, so it can sign and buy as one. The agreement has to say this section applies.",
+   "quote": "Any separate legal entity established is a political subdivision and public corporation of the state",
+   "cite": "C.R.S. § 29-1-203.5",
+   "source": {
+    "label": "Colorado Revised Statutes 2026, title 29",
+    "url": "https://olls.info/crs/crs2026-title-29.pdf",
+    "dated": "2026 edition",
+    "file": "co-c-r-s-title-colorado-revised-statutes-title-29-local-government-includes-2026.pdf"
+   },
+   "status": "confirmed",
+   "amount": null,
+   "counts": null,
+   "things": [],
+   "kind": null,
+   "route": null,
+   "legal": null,
+   "money": null,
+   "proof": null,
+   "since": null,
+   "check": null,
+   "fee": false,
+   "shown": false
+  },
+  {
+   "id": "azx-coop-deemed",
+   "state": "AZ",
+   "entity": null,
+   "does": "replaces",
+   "name": "A co-op bid run by the state code",
+   "text": "If the body that ran the bid followed the state's buying code, everyone taking part is treated as having followed it. That speaks to the state code, not to a city's or county's own rules.",
+   "quote": "any public procurement unit participating in such a purchase is deemed to have complied with this chapter",
+   "cite": "A.R.S. 41-2634",
+   "source": {
+    "label": "A.R.S. 41-02634, cooperative purchasing and compliance",
+    "url": "https://www.azleg.gov/ars/41/02634.htm",
+    "dated": "Read December 26, 2026",
+    "file": "az-ars-41-02634.htm"
+   },
+   "status": "confirmed",
+   "amount": null,
+   "counts": null,
+   "things": [],
+   "kind": null,
+   "route": [
+    "coop"
+   ],
+   "legal": null,
+   "money": null,
+   "proof": null,
+   "since": null,
+   "check": null,
+   "fee": false,
+   "shown": true
+  },
+  {
+   "id": "azx-coop-design",
+   "state": "AZ",
+   "entity": null,
+   "does": "adds",
+   "name": "Building and design work through an Arizona co-op",
+   "text": "The body that ran the bid had to choose firms on their qualifications, as state law asks.",
+   "quote": "shall comply with the requirements of section 34-603 or 41-2578",
+   "cite": "A.R.S. 41-2632(G)",
+   "source": {
+    "label": "A.R.S. 41-02632, cooperative purchasing",
+    "url": "https://www.azleg.gov/ars/41/02632.htm",
+    "dated": "Read December 26, 2026",
+    "file": "az-ars-41-02632.htm"
+   },
+   "status": "confirmed",
+   "amount": null,
+   "counts": null,
+   "things": [],
+   "kind": "building",
+   "route": [
+    "coop"
+   ],
+   "legal": null,
+   "money": null,
+   "proof": "The award record that shows firms were chosen on qualifications",
+   "since": null,
+   "check": null,
+   "fee": false,
+   "shown": true
+  },
+  {
+   "id": "azx-sch-agree",
+   "state": "AZ",
+   "entity": [
+    "school_district"
+   ],
+   "does": "adds",
+   "name": "A school's own agreement and note on a co-op purchase",
+   "text": "The district signs an agreement with each co-op or lead district it uses. For each purchase it writes down why it used that co-op and that vendor.",
+   "quote": "the district must enter into a written agreement or contract with each cooperative or lead district it uses and make a written determination for each purchase",
+   "cite": "Cooperative Purchasing, on A.A.C. R7-2-1191",
+   "source": {
+    "label": "Arizona Auditor General, Uniform System of Financial Records for Arizona School Districts",
+    "url": "https://www.azauditor.gov/sites/default/files/2026-10/USFR_Issued_63026_0.pdf",
+    "dated": "Issued June 30, 2026",
+    "file": "az-usfr-manual-2026.pdf"
+   },
+   "status": "confirmed",
+   "amount": null,
+   "counts": null,
+   "things": [],
+   "kind": null,
+   "route": [
+    "coop"
+   ],
+   "legal": null,
+   "money": null,
+   "proof": "The agreement, and the signed note on this purchase",
+   "since": null,
+   "check": null,
+   "fee": false,
+   "shown": true
+  },
+  {
+   "id": "azx-sch-gift",
+   "state": "AZ",
+   "entity": [
+    "school_district"
+   ],
+   "does": "forbids",
+   "name": "No gifts to school buyers",
+   "text": "Anyone who plans, recommends or picks a purchase can't take a personal gift from a supplier that has a contract or wants one.",
+   "quote": "prohibited from accepting any personal gift or benefit from a person or vendor",
+   "cite": "Procurement, item 4, on A.R.S. 15-213(N)",
+   "source": {
+    "label": "Arizona Auditor General, Uniform System of Financial Records for Arizona School Districts",
+    "url": "https://www.azauditor.gov/sites/default/files/2026-10/USFR_Issued_63026_0.pdf",
+    "dated": "Issued June 30, 2026",
+    "file": "az-usfr-manual-2026.pdf"
+   },
+   "status": "confirmed",
+   "amount": null,
+   "counts": null,
+   "things": [],
+   "kind": null,
+   "route": null,
+   "legal": null,
+   "money": null,
+   "proof": null,
+   "since": null,
+   "check": null,
+   "fee": false,
+   "shown": false
+  },
+  {
+   "id": "azx-sch-vote",
+   "state": "AZ",
+   "entity": [
+    "school_district"
+   ],
+   "does": "requires",
+   "name": "Voters approve a new school building",
+   "text": "The district's voters approve building a school or buying a site, unless certain funds pay for all of it.",
+   "quote": "the governing board must obtain approval by a vote of the district electors",
+   "cite": "Procurement, item 6, on A.R.S. 15-341 and 15-342(25)",
+   "source": {
+    "label": "Arizona Auditor General, Uniform System of Financial Records for Arizona School Districts",
+    "url": "https://www.azauditor.gov/sites/default/files/2026-10/USFR_Issued_63026_0.pdf",
+    "dated": "Issued June 30, 2026",
+    "file": "az-usfr-manual-2026.pdf"
+   },
+   "status": "confirmed",
+   "amount": null,
+   "counts": null,
+   "things": [
+    "school building",
+    "school site"
+   ],
+   "kind": null,
+   "route": null,
+   "legal": null,
+   "money": null,
+   "proof": null,
+   "since": null,
+   "check": null,
+   "fee": false,
+   "shown": false
+  },
+  {
+   "id": "azx-works-bid",
+   "state": "AZ",
+   "entity": [
+    "municipality",
+    "county"
+   ],
+   "does": "requires",
+   "name": "Bids on Arizona public building work",
+   "text": "Building work goes out to bid once the plans are approved, and each bidder backs its bid with 10%.",
+   "quote": "every agent, on acceptance and approval of the working drawings and specifications, shall publish a notice to contractors of intention to receive bids and contract for the proposed work",
+   "cite": "A.R.S. 34-201(A)",
+   "source": {
+    "label": "A.R.S. 34-00201, bids on public buildings",
+    "url": "https://www.azleg.gov/ars/34/00201.htm",
+    "dated": "Read December 26, 2026",
+    "file": "az-ars-34-00201.htm"
+   },
+   "status": "confirmed",
+   "amount": null,
+   "counts": null,
+   "things": [],
+   "kind": "building",
+   "route": [
+    "open_market"
+   ],
+   "legal": null,
+   "money": null,
+   "proof": "The advertisement, the bids and the 10% guarantee",
+   "since": null,
+   "check": null,
+   "fee": false,
+   "shown": true
+  },
+  {
+   "id": "azx-labor",
+   "state": "AZ",
+   "entity": null,
+   "does": "adds",
+   "name": "A pledge against Uyghur forced labor",
+   "text": "The supplier certifies in writing that it doesn't use the forced labor of ethnic Uyghurs in China, or goods or services made with it. It covers companies with ten or more full-time employees.",
+   "quote": "unless the contract includes a written certification that the company does not currently, and agrees for the duration of the contract that it will not, use: 1. The forced labor of ethnic Uyghurs in the People's Republic of China.",
+   "cite": "A.R.S. 35-394(A)",
+   "source": {
+    "label": "A.R.S. 35-00394, contracts and forced labor",
+    "url": "https://www.azleg.gov/ars/35/00394.htm",
+    "dated": "Read December 26, 2026",
+    "file": "az-ars-35-00394.htm"
+   },
+   "status": "confirmed",
+   "amount": null,
+   "counts": null,
+   "things": [],
+   "kind": null,
+   "route": null,
+   "legal": null,
+   "money": null,
+   "proof": "The supplier's written certification",
+   "since": null,
+   "check": null,
+   "fee": false,
+   "shown": true
+  },
+  {
+   "id": "azx-st-smallfirm",
+   "state": "AZ",
+   "entity": null,
+   "does": "adds",
+   "name": "State code: small firms first under $100,000",
+   "text": "The state's own code keeps purchases under $100,000 for small businesses where it can, and rotates who is asked. It reaches a local government only if that government adopted the code.",
+   "quote": "shall be restricted, if practicable, to small businesses as defined in rules adopted by the director",
+   "cite": "A.R.S. 41-2535(B)",
+   "source": {
+    "label": "A.R.S. 41-02535, procurements not exceeding a prescribed amount",
+    "url": "https://www.azleg.gov/ars/41/02535.htm",
+    "dated": "Read December 26, 2026",
+    "file": "az-ars-41-02535.htm"
+   },
+   "status": "confirmed",
+   "amount": {
+    "from": null,
+    "above": false,
+    "to": 100000,
+    "through": false
+   },
+   "counts": null,
+   "things": [],
+   "kind": null,
+   "route": [
+    "open_market"
+   ],
+   "legal": null,
+   "money": null,
+   "proof": null,
+   "since": null,
+   "check": null,
+   "fee": false,
+   "shown": false
+  },
+  {
+   "id": "azx-st-simple",
+   "state": "AZ",
+   "entity": null,
+   "does": "exempts",
+   "name": "State code: a simpler way to bid small building work",
+   "text": "Building work up to $100,000 can go to a year-round list of firms that asked to bid. It reaches a local government only if that government adopted the code.",
+   "quote": "shall be known as the simplified construction procurement program",
+   "cite": "A.R.S. 41-2535(D)",
+   "source": {
+    "label": "A.R.S. 41-02535, procurements not exceeding a prescribed amount",
+    "url": "https://www.azleg.gov/ars/41/02535.htm",
+    "dated": "Read December 26, 2026",
+    "file": "az-ars-41-02535.htm"
+   },
+   "status": "confirmed",
+   "amount": {
+    "from": null,
+    "above": false,
+    "to": 100000,
+    "through": true
+   },
+   "counts": null,
+   "things": [],
+   "kind": "building",
+   "route": null,
+   "legal": null,
+   "money": null,
+   "proof": null,
+   "since": null,
+   "check": null,
+   "fee": false,
+   "shown": false
+  },
+  {
+   "id": "azx-design-order",
+   "state": "AZ",
+   "entity": [
+    "municipality",
+    "county"
+   ],
+   "does": "requires",
+   "name": "Arizona designers and builders chosen on skill",
+   "text": "An architect, engineer, design-build team or job-order builder is chosen on competence and qualifications. Fees and prices stay out of the choice. State law has separate, shorter ways for smaller design contracts.",
+   "quote": "shall award the single contract on the basis of demonstrated competence and qualifications for the type of professional services or construction services",
+   "cite": "A.R.S. 34-603(B), (C)",
+   "source": {
+    "label": "A.R.S. 34-00603, choosing design and construction firms",
+    "url": "https://www.azleg.gov/ars/34/00603.htm",
+    "dated": "Read December 26, 2026",
+    "file": "az-ars-34-00603.htm"
+   },
+   "status": "confirmed",
+   "amount": null,
+   "counts": null,
+   "things": [],
+   "kind": null,
+   "route": null,
+   "legal": null,
+   "money": null,
+   "proof": null,
+   "since": null,
+   "check": null,
+   "fee": false,
+   "shown": false
+  },
+  {
+   "id": "azx-works-developer",
+   "state": "AZ",
+   "entity": [
+    "municipality",
+    "county"
+   ],
+   "does": "exempts",
+   "name": "Paying toward a developer's streets and pipes",
+   "text": "A public contribution under a development agreement needs no bid under this law up to $100,000 for one development, a 1994 figure that rises each year.",
+   "quote": "A contribution by an agent for the financing of public infrastructure made pursuant to a development agreement is exempt from this section",
+   "cite": "A.R.S. 34-201(G)",
+   "source": {
+    "label": "A.R.S. 34-00201, bids on public buildings",
+    "url": "https://www.azleg.gov/ars/34/00201.htm",
+    "dated": "Read December 26, 2026",
+    "file": "az-ars-34-00201.htm"
+   },
+   "status": "confirmed",
+   "amount": null,
+   "counts": null,
+   "things": [],
+   "kind": "building",
+   "route": null,
+   "legal": null,
+   "money": null,
+   "proof": null,
+   "since": null,
+   "check": null,
+   "fee": false,
+   "shown": false
+  },
+  {
+   "id": "azx-rpta-own",
+   "state": "AZ",
+   "entity": [
+    "special_district"
+   ],
+   "does": "conflict",
+   "name": "A regional transit authority writes its own buying rules",
+   "text": "The section on this authority's powers gives it no bid amount. The board writes its own code for running itself. Federal transit rules apply to federal money.",
+   "quote": "Prescribes methods, procedures and systems of operating and managing the board.",
+   "cite": "A.R.S. 48-5122",
+   "source": {
+    "label": "A.R.S. 48-05122, powers of a regional public transportation authority",
+    "url": "https://www.azleg.gov/ars/48/05122.htm",
+    "dated": "Read December 26, 2026",
+    "file": "az-ars-48-05122.htm"
+   },
+   "status": "confirmed",
+   "amount": null,
+   "counts": null,
+   "things": [],
+   "kind": null,
+   "route": null,
+   "legal": null,
+   "money": null,
+   "proof": null,
+   "since": null,
+   "check": null,
+   "fee": false,
+   "shown": true,
+   "only": "Only Valley Metro, the regional public transportation authority",
+   "leaves": true
   }
  ]
 }

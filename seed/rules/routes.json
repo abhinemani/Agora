@@ -10188,28 +10188,28 @@
    "entity": "school_district",
    "use": "rule",
    "path": "small",
-   "name": "School purchases under $10,000",
-   "covers": "A school district needs no quotes for a purchase under $10,000. It uses reasonable judgment.",
+   "name": "School purchases under $15,000",
+   "covers": "A school district needs no written quotes for a purchase under $15,000. The figure was $10,000 until July 1, 2026.",
    "things": [],
    "min": null,
-   "max": 9999.99,
+   "max": 14999.99,
    "only": null,
    "conditions": [],
    "limits": [
     {
-     "text": "This doesn’t cover purchases from employees or board members, or with federal grant money.",
-     "quote": "Except for purchases from employees and governing board members and purchases using federal grant monies",
-     "cite": "VI-G-10"
+     "text": "Purchases from employees and board members follow rules of their own.",
+     "quote": "related to purchasing any equipment, material, or services from District governing board members and employees.",
+     "cite": "Procurement, item 5"
     }
    ],
    "approver": null,
    "papers": [],
-   "quote": "competitive purchasing is not required for purchases less than $10,000.",
-   "cite": "Uniform System of Financial Records, VI-G-10",
+   "quote": "For purchases costing at least $15,000 and less than $100,000, districts should obtain written price quotes from at least 3 vendors.",
+   "cite": "Uniform System of Financial Records, Procurement, Written Quote Guidelines",
    "source": {
     "label": "Arizona Auditor General, Uniform System of Financial Records for Arizona School Districts",
-    "url": "https://www.azauditor.gov/sites/default/files/2026-06/USFR63025_0_0.pdf",
-    "dated": "Pages dated June 2019, in the 2026 edition"
+    "url": "https://www.azauditor.gov/sites/default/files/2026-10/USFR_Issued_63026_0.pdf",
+    "dated": "Issued June 30, 2026"
    },
    "how": "official",
    "asks": "The district’s own policy can be stricter."
@@ -10221,28 +10221,28 @@
    "entity": "school_district",
    "use": "rule",
    "path": "small",
-   "name": "School purchases from $10,000 to under $100,000",
+   "name": "School purchases from $15,000 to under $100,000",
    "covers": "A school district gets written quotes from at least three vendors.",
    "things": [],
-   "min": 10000,
+   "min": 15000,
    "max": 99999.99,
    "only": null,
    "conditions": [
     {
-     "text": "Keep each vendor’s name, the person asked and the price. If three quotes couldn’t be had, keep the reasons.",
-     "quote": "If three written quotes were requested but could not be obtained, districts should document the vendors contacted and their reasons for not providing quotes",
-     "cite": "VI-G-10"
+     "text": "Keep every quote, and who was asked. If a vendor gave none, keep the reason.",
+     "quote": "This should include vendors that did not provide a quote, including the reason no quote was provided, if known.",
+     "cite": "Written Quote Guidelines"
     }
    ],
    "limits": [],
    "approver": null,
    "papers": [],
-   "quote": "The district should obtain written quotes from at least three vendors for purchases costing at least $10,000, and less than $100,000.",
-   "cite": "Uniform System of Financial Records, VI-G-9",
+   "quote": "For purchases costing at least $15,000 and less than $100,000, districts should obtain written price quotes from at least 3 vendors.",
+   "cite": "Uniform System of Financial Records, Procurement, Written Quote Guidelines",
    "source": {
     "label": "Arizona Auditor General, Uniform System of Financial Records for Arizona School Districts",
-    "url": "https://www.azauditor.gov/sites/default/files/2026-06/USFR63025_0_0.pdf",
-    "dated": "Pages dated June 2019, in the 2026 edition"
+    "url": "https://www.azauditor.gov/sites/default/files/2026-10/USFR_Issued_63026_0.pdf",
+    "dated": "Issued June 30, 2026"
    },
    "how": "official",
    "asks": "The district’s own policy can be stricter."
@@ -10301,6 +10301,124 @@
     "label": "Arizona Auditor General, Uniform System of Financial Records for Arizona School Districts",
     "url": "https://www.azauditor.gov/sites/default/files/2026-06/USFR63025_0_0.pdf",
     "dated": "Pages dated June 2019, in the 2026 edition"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "az-sch-coop",
+   "state": "AZ",
+   "gov": null,
+   "entity": "school_district",
+   "use": "rule",
+   "path": "coop",
+   "name": "Co-op purchasing, for a school district",
+   "covers": "A school district can buy goods, services, building work and some professional services on a co-op's contract, or on another public body's.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "Only what was awarded, at the contract's terms and prices.",
+     "quote": "construction services in compliance with the terms, conditions, and prices in the contract.",
+     "cite": "Cooperative Purchasing"
+    }
+   ],
+   "approver": null,
+   "papers": [
+    {
+     "text": "A written agreement with each co-op or lead district.",
+     "quote": "the district must enter into a written agreement or contract with each cooperative or lead district it uses",
+     "cite": "Cooperative Purchasing"
+    },
+    {
+     "text": "A written note for each purchase: why this co-op, how that was decided, and why this vendor.",
+     "quote": "make a written determination for each purchase",
+     "cite": "Cooperative Purchasing"
+    }
+   ],
+   "quote": "Districts may participate in, sponsor, conduct, or administer a cooperative purchasing agreement",
+   "cite": "Uniform System of Financial Records, Cooperative Purchasing, on A.A.C. R7-2-1191 to 1196",
+   "source": {
+    "label": "Arizona Auditor General, Uniform System of Financial Records for Arizona School Districts",
+    "url": "https://www.azauditor.gov/sites/default/files/2026-10/USFR_Issued_63026_0.pdf",
+    "dated": "Issued June 30, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "az-sch-sole",
+   "state": "AZ",
+   "gov": null,
+   "entity": "school_district",
+   "use": "rule",
+   "path": "sole_source",
+   "name": "Only one source, for a school district",
+   "covers": "A school district can award a contract without competition if only one vendor can provide it.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "The governing board, in writing, before the contract is signed.",
+    "quote": "the governing board must make a written determination",
+    "cite": "Sole-Source Procurements"
+   },
+   "papers": [
+    {
+     "text": "The written finding: the need, the supplier, the cost, why the price is fair, and where else the district looked.",
+     "quote": "A description of efforts made to seek other sources.",
+     "cite": "Sole-Source Procurements"
+    }
+   ],
+   "quote": "Districts may award a contract for a material, service, or construction item without competition if the governing board determines, in writing, that only 1 vendor can provide",
+   "cite": "Uniform System of Financial Records, Sole-Source Procurements, on A.A.C. R7-2-1053",
+   "source": {
+    "label": "Arizona Auditor General, Uniform System of Financial Records for Arizona School Districts",
+    "url": "https://www.azauditor.gov/sites/default/files/2026-10/USFR_Issued_63026_0.pdf",
+    "dated": "Issued June 30, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "az-sch-emergency",
+   "state": "AZ",
+   "gov": null,
+   "entity": "school_district",
+   "use": "rule",
+   "path": "emergency",
+   "name": "An emergency at a school district",
+   "covers": "A school district can buy what an emergency needs, with as much competition as it can get.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "A person the board has named. The board approves it first, or hears about it at its next meeting.",
+    "quote": "An individual designated by the governing board is authorized to make emergency procurements.",
+    "cite": "Emergency Procurements"
+   },
+   "papers": [
+    {
+     "text": "A signed note on the emergency, the vendor and the price.",
+     "quote": "The basis for the selection of the particular vendor.",
+     "cite": "Emergency Procurements"
+    }
+   ],
+   "quote": "Districts may purchase materials, services, or construction if an emergency condition creates a need that can’t be met through normal procurement methods",
+   "cite": "Uniform System of Financial Records, Emergency Procurements, on A.A.C. R7-2-1055 and 1056",
+   "source": {
+    "label": "Arizona Auditor General, Uniform System of Financial Records for Arizona School Districts",
+    "url": "https://www.azauditor.gov/sites/default/files/2026-10/USFR_Issued_63026_0.pdf",
+    "dated": "Issued June 30, 2026"
    },
    "how": "official",
    "asks": null
@@ -72595,6 +72713,256 @@
    "source": {
     "label": "Texas Transportation Code, chapter 460, as published by the state",
     "url": "https://tcss.legis.texas.gov/resources/TN/pdf/TN.460.pdf",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "txr-small",
+   "state": "TX",
+   "gov": null,
+   "entity": "special_district",
+   "use": "rule",
+   "path": "small",
+   "name": "No state bid at $100,000 or less, for a regional council",
+   "covers": "A regional council can buy at $100,000 or less without the state's formal bid. It follows the same rules as a city.",
+   "things": [],
+   "min": null,
+   "max": 100000,
+   "only": "Only regional councils of governments, under Local Government Code chapter 391",
+   "conditions": [],
+   "limits": [
+    {
+     "text": "A regional council buys by the same rules as a local government, the city bidding law included.",
+     "quote": "complies with the same provisions for purchasing goods",
+     "cite": "391.0115(d)",
+     "url": "https://tcss.legis.texas.gov/resources/LG/pdf/LG.391.pdf"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "contract that requires an expenditure of more than $100,000 from one or more municipal funds",
+   "cite": "Local Government Code 252.021(a), through 391.0115(d)",
+   "source": {
+    "label": "Texas Local Government Code, chapter 252, as published by the state",
+    "url": "https://tcss.legis.texas.gov/resources/LG/htm/LG.252.htm",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": "The law sends a council to the rules “applying to a local government” and gives no figure of its own. The council's own policy can be stricter."
+  },
+  {
+   "id": "txr-source",
+   "state": "TX",
+   "gov": null,
+   "entity": "special_district",
+   "use": "rule",
+   "path": "sole_source",
+   "name": "Only one source, for a regional council",
+   "covers": "An item only one source can sell because of a patent, copyright, secret process or natural monopoly.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": "Only regional councils of governments, under Local Government Code chapter 391",
+   "conditions": [],
+   "limits": [
+    {
+     "text": "A regional council buys by the same rules as a local government, the city bidding law included.",
+     "quote": "complies with the same provisions for purchasing goods",
+     "cite": "391.0115(d)",
+     "url": "https://tcss.legis.texas.gov/resources/LG/pdf/LG.391.pdf"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "items that are available from only one source because of patents, copyrights, secret processes, or natural monopolies",
+   "cite": "Local Government Code 252.022(a)(7)(A), through 391.0115(d)",
+   "source": {
+    "label": "Texas Local Government Code, chapter 252, as published by the state",
+    "url": "https://tcss.legis.texas.gov/resources/LG/htm/LG.252.htm",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "txr-emergency",
+   "state": "TX",
+   "gov": null,
+   "entity": "special_district",
+   "use": "rule",
+   "path": "emergency",
+   "name": "An emergency at a regional council",
+   "covers": "A purchase needed at once to protect public health or safety.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": "Only regional councils of governments, under Local Government Code chapter 391",
+   "conditions": [],
+   "limits": [
+    {
+     "text": "A regional council buys by the same rules as a local government, the city bidding law included.",
+     "quote": "complies with the same provisions for purchasing goods",
+     "cite": "391.0115(d)",
+     "url": "https://tcss.legis.texas.gov/resources/LG/pdf/LG.391.pdf"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "procurement necessary to preserve or protect the",
+   "cite": "Local Government Code 252.022(a)(2), through 391.0115(d)",
+   "source": {
+    "label": "Texas Local Government Code, chapter 252, as published by the state",
+    "url": "https://tcss.legis.texas.gov/resources/LG/htm/LG.252.htm",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "txr-services",
+   "state": "TX",
+   "gov": null,
+   "entity": "special_district",
+   "use": "rule",
+   "path": "professional",
+   "name": "Personal, professional and planning services, for a regional council",
+   "covers": "Personal, professional or planning services can be hired without the state bidding steps, lobbying aside.",
+   "things": [
+    "planning services",
+    "consultant"
+   ],
+   "min": null,
+   "max": null,
+   "only": "Only regional councils of governments, under Local Government Code chapter 391",
+   "conditions": [],
+   "limits": [
+    {
+     "text": "A regional council buys by the same rules as a local government, the city bidding law included.",
+     "quote": "complies with the same provisions for purchasing goods",
+     "cite": "391.0115(d)",
+     "url": "https://tcss.legis.texas.gov/resources/LG/pdf/LG.391.pdf"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "a procurement for personal, professional, or planning services",
+   "cite": "Local Government Code 252.022(a)(4), through 391.0115(d)",
+   "source": {
+    "label": "Texas Local Government Code, chapter 252, as published by the state",
+    "url": "https://tcss.legis.texas.gov/resources/LG/htm/LG.252.htm",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "txa-small",
+   "state": "TX",
+   "gov": null,
+   "entity": "special_district",
+   "use": "rule",
+   "path": "small",
+   "name": "No state bid at $100,000 or less, for the airport",
+   "covers": "The airport's board acts with the powers of Dallas and Fort Worth, and says it buys by the city bidding law. That law asks for no bid at $100,000 or less.",
+   "things": [],
+   "min": null,
+   "max": 100000,
+   "only": "Only Dallas Fort Worth International Airport, under Transportation Code chapter 22",
+   "conditions": [],
+   "limits": [
+    {
+     "text": "The city bidding law starts above $100,000.",
+     "quote": "contract that requires an expenditure of more than $100,000 from one or more municipal funds",
+     "cite": "Local Government Code 252.021(a)",
+     "url": "https://tcss.legis.texas.gov/resources/LG/htm/LG.252.htm"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "joint board may exercise on behalf of its constituent agencies all the powers of each",
+   "cite": "Transportation Code 22.074(b)",
+   "source": {
+    "label": "Texas Transportation Code, chapter 22, as published by the state",
+    "url": "https://tcss.legis.texas.gov/resources/TN/pdf/TN.22.pdf",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": "The law gives the board its owner cities' powers and doesn't name a bid limit. That the city limit applies is the airport's own statement of what it follows."
+  },
+  {
+   "id": "txa-revenue",
+   "state": "TX",
+   "gov": null,
+   "entity": "special_district",
+   "use": "rule",
+   "path": "exempt",
+   "name": "Airport facilities paid for with airport revenue",
+   "covers": "An airport project paid with airport income or revenue bonds can go ahead without competitive bids.",
+   "things": [
+    "airport facility",
+    "terminal construction",
+    "runway"
+   ],
+   "min": null,
+   "max": null,
+   "only": "Only Dallas Fort Worth International Airport, under Transportation Code chapter 22",
+   "conditions": [
+    {
+     "text": "No property tax money pays for any of it.",
+     "quote": "wholly or partly from ad valorem taxes",
+     "cite": "22.084(b)(2)"
+    },
+    {
+     "text": "The airport's own rules on contracting with minority- and women-owned businesses apply.",
+     "quote": "shall be let in accordance with the joint board",
+     "cite": "22.084(a)"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "without inviting, advertising for, or otherwise requiring competitive bids. A contract wholly or partly funded",
+   "cite": "Transportation Code 22.084(a)",
+   "source": {
+    "label": "Texas Transportation Code, chapter 22, as published by the state",
+    "url": "https://tcss.legis.texas.gov/resources/TN/pdf/TN.22.pdf",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "txa-furniture",
+   "state": "TX",
+   "gov": null,
+   "entity": "special_district",
+   "use": "rule",
+   "path": "exempt",
+   "name": "Leased airport furniture and equipment",
+   "covers": "Furniture, fixtures and equipment bought with revenue bonds, and leased to a private company before the bonds are delivered, need no competitive bids.",
+   "things": [
+    "leased airport furniture"
+   ],
+   "min": null,
+   "max": null,
+   "only": "Only Dallas Fort Worth International Airport, under Transportation Code chapter 22",
+   "conditions": [
+    {
+     "text": "The company that leases it pays rent that covers the bonds.",
+     "quote": "to make payments of net rent in amounts and at times sufficient to provide for the timely payment of all principal, interest",
+     "cite": "22.088(c)(2)"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "furniture, fixtures, and equipment to be used at an airport operated by the joint board without inviting, advertising for, or otherwise requiring competitive bids",
+   "cite": "Transportation Code 22.088(a)",
+   "source": {
+    "label": "Texas Transportation Code, chapter 22, as published by the state",
+    "url": "https://tcss.legis.texas.gov/resources/TN/pdf/TN.22.pdf",
     "dated": "Read December 26, 2026"
    },
    "how": "official",

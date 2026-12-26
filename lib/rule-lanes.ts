@@ -3,7 +3,7 @@
 // and decide(), and this only lays their inputs side by side. Server only, for the state's limits. Not legal advice.
 
 import { agencyLawFor } from "./agency-reach";
-import { allRoutes, govSlug, lawRead, limitsFor } from "./buy-routes";
+import { allRoutes, govSlug, lawRead, ownRulesDecide, limitsFor } from "./buy-routes";
 import { bandFor, federalMicro, reaches, ruleAt, rulesAt, rulesFor, rulesOwner, stepAt, type ItemLimits, type RuleSet, ceilingOf, pastSmall } from "./buying-rules";
 import { answerOf, type Answer } from "./answers";
 import { findGovernment, getGovernment, peopleIn } from "./directory";
@@ -165,7 +165,7 @@ export function stackOf(q: { asker: Asker; item: string; total: number; grant: b
   const row = { state: st.state, authority: asker.entity === "school_district" ? st.schools : st.local, quotes: st.quotes, formal_bid: st.formal_bid, source: st.threshold_source };
   const facts = { rules, state: asker.state, entity: asker.entity, row, total, item, route: coop ? ("coop" as const) : ("open_market" as const), funding, transit: grant && runsTransit(asker), shared: program ? sharedFacts(who, item, [program]) : null };
   const map = ruleMap(facts);
-  const answer = answerOf(facts, map, { said: asker.said, law_unread: asker.named && !lawRead(who) });
+  const answer = answerOf(facts, map, { said: asker.said, law_unread: asker.named && !lawRead(who), own_rules_decide: ownRulesDecide(who) });
   const verdict = decide({ rules, buyer, item, total, cover: coop ? "open" : "off_contract", contract: coop ? "a co-op contract" : null, supplier: null, coop: coop ? "a co-op" : null, funding, state: { state: st.state, quotes: st.quotes, formal_bid: st.formal_bid, source: st.threshold_source } });
 
   const lanes = [federalLane(rules, item, total, grant), stateLane(asker, item, total, st.state, limits), localLane(asker, rules, total)];

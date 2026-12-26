@@ -1,7 +1,7 @@
 // Amounts on a route, in words. Client-safe.
 
 /** "The City of Aurora" in a sentence, and plain "Dallas County". */
-export const theGov = (name: string) => (/^(city|town|village|borough|township|county|parish)\b.* of /i.test(name) || /^(city|town|village|borough|township|county|parish) of /i.test(name) || /\b(authority( of \w+)?|airport|water district)$/i.test(name) ? `the ${name}` : name);
+export const theGov = (name: string) => (/^(city|town|village|borough|township|county|parish)\b.* of /i.test(name) || /^(city|town|village|borough|township|county|parish) of /i.test(name) || /\b(authority( of \w+)?|airport|(water|transportation|recreation) district|council of governments)$/i.test(name) ? `the ${name}` : name);
 
 const usd = (n: number) => `$${n.toLocaleString("en-US")}`;
 const WHOM: Record<string, string> = { county: "Counties", school_district: "School districts" };

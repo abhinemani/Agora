@@ -339,7 +339,7 @@ export const addedTitle = (l: RuleLine) => ({ "contract-ask": "Check the contrac
 const brief = (n: number) => (n >= 1_000_000 ? `$${+(n / 1_000_000).toFixed(2)}M` : n >= 1_000 ? `$${+(n / 1_000).toFixed(1)}K` : `$${n}`);
 
 /** Every rung as columns, with neighbours that say the same thing joined into one cell. */
-function gridOf(seen: { rung: Rung; lanes: Lane[] }[], coop: boolean, quotesUnread: boolean, added: Grid["added"], rungs: Rung[]): Grid {
+function gridOf(seen: { rung: Rung; lanes: Lane[] }[], coop: boolean, unread: { quotes: boolean; bid: boolean }, added: Grid["added"], rungs: Rung[]): Grid {
   type Raw = Omit<GridCell, "span">;
   const join = (cells: Raw[]) =>
     cells.reduce<GridCell[]>((out, c) => {
@@ -353,7 +353,7 @@ function gridOf(seen: { rung: Rung; lanes: Lane[] }[], coop: boolean, quotesUnre
     const blank = (text: string): Raw => ({ text, need: null, met: false });
     if (lane.status === "off") return blank("Counts only when a federal grant pays");
     if (lane.status === "unread") return blank("Not read yet. Ask purchasing");
-    if (id === "local" && quotesUnread && lane.need !== "formal") return blank("Not read here. Ask purchasing");
+    if (id === "local" && (lane.need === "formal" ? unread.bid : unread.quotes)) return blank("Not read here. Ask purchasing");
     if (lane.status === "silent" || lane.need === null) return blank("No amount found in the law");
     const label = lane.spans.filter((s) => s.from < rung.from || (s.from === rung.from && (!s.above || rung.above))).at(-1)?.label ?? lane.asks;
     const met = coop && id !== "federal" && lane.need !== "none";
@@ -438,7 +438,7 @@ export function ladderOf(q: { asker: Asker; grant: boolean; coop: boolean; /** O
   const head = headOf(asker, state, rungs, grant, coop);
   if (shared) for (const r of rungs) r.doubt = null;
   const silent = !asker.read && first.lanes[1].status === "silent";
-  return { asker, state, rungs, doubt: shared, lanes: first.lanes, grid: gridOf(seen, coop, quotesUnread, [...steps.values()], rungs), research: silent ? { quotes: plainFlags(row.quotes), formal_bid: plainFlags(row.formal_bid), source: plainFlags(row.threshold_source) } : null, coop: coop ? see(1_000_000).map.lines.filter((l) => /coop/.test(l.id) && (l.layer === "agency" || l.layer === "state")) : [], ...head, missing: [...(policy ? policy.missing : [`${cap(whose(asker.said))} own purchasing rules: where quotes and bids start, and who approves.${sought ? ` Agora looked on ${day(sought.looked_on)}. ${sought.found}` : ""}`]), ...(policy && gap && !coop ? [gap.to === null ? "Who approves a purchase, at any amount." : `Who approves a purchase ${gap.through ? "of" : "under"} ${usd(gap.to)}${gap.through ? " or less" : ""}.`] : [])] };
+  return { asker, state, rungs, doubt: shared, lanes: first.lanes, grid: gridOf(seen, coop, { quotes: quotesUnread, bid: bidUnread }, [...steps.values()], rungs), research: silent ? { quotes: plainFlags(row.quotes), formal_bid: plainFlags(row.formal_bid), source: plainFlags(row.threshold_source) } : null, coop: coop ? see(1_000_000).map.lines.filter((l) => /coop/.test(l.id) && (l.layer === "agency" || l.layer === "state")) : [], ...head, missing: [...(policy ? policy.missing : [`${cap(whose(asker.said))} own purchasing rules: where quotes and bids start, and who approves.${sought ? ` Agora looked on ${day(sought.looked_on)}. ${sought.found}` : ""}`]), ...(policy && gap && !coop ? [gap.to === null ? "Who approves a purchase, at any amount." : `Who approves a purchase ${gap.through ? "of" : "under"} ${usd(gap.to)}${gap.through ? " or less" : ""}.`] : [])] };
 }
 
 /** Whether an amount falls inside a stretch. */
@@ -474,7 +474,7 @@ function rungOf(s: Stack, c: { from: number; above: boolean }, next: { from: num
     : own === "quotes" ? { title: local.need === "quotes" && !blank ? s.map.method.replace(/^No quotes needed$/, "Quotes") : law.need === "quotes" ? law.asks : "Quotes, or a bid", text: says?.why ?? "" }
     : own === "none" && asker.read ? { title: "No quotes needed", text: says?.why ?? "" }
     : own === "none" ? { title: law.need === "none" ? "No state bid" : "No quotes for the grant", text: `${says?.why ?? ""} ${cap(whose(asker.said))} own limit may be lower.` }
-    : blank && !noBid ? { title: "Ask whether quotes are needed", text: `No formal bid at this size. Agora hasn't read where ${rulesName(asker)} starts asking for quotes.` }
+    : blank && !noBid ? { title: "Ask whether quotes are needed", text: unread.bid ? `Agora hasn't read where ${rulesName(asker)} starts asking for quotes or bids.` : `No formal bid at this size. Agora hasn't read where ${rulesName(asker)} starts asking for quotes.` }
     : { title: "Ask purchasing", text: `Agora found no ${state} dollar limit for this, and hasn't read the ${kind}'s own.` };
   const onContract = {
     title: own === null ? "Ask purchasing" : "Order from the contract",

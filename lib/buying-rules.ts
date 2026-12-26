@@ -141,7 +141,8 @@ export function rulesFromPolicy(policy: Policy): { rules: BuyingRules; assumed: 
   const formal = first("formal");
   const assumed: Threshold[] = [...(quotes ? [] : ["quotes" as const]), ...(formal ? [] : ["bid" as const]), ...(quotes?.quotes ? [] : ["count" as const])];
   const start = quotes?.from ?? Math.min(TYPICAL.quote_threshold, formal?.from ?? TYPICAL.quote_threshold);
-  const bid = formal?.from ?? Math.max(TYPICAL.bid_threshold, start);
+  // Quote steps that go on past the typical bid line move it up: the document asks for quotes there, not a bid.
+  const bid = formal?.from ?? Math.max(TYPICAL.bid_threshold, ...policy.rules.filter((r) => r.kind === "quotes" && r.from !== null).map((r) => r.from!));
   const federal = first("federal");
   return {
     rules: {

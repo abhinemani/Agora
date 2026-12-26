@@ -8,7 +8,7 @@ import { allRoutes, deepStates, fitRoutes, limitsFor, localGovs, missingFor, rou
 import { ceilingOf, rulesFor, stateFigure } from "../lib/buying-rules";
 import { homeRuleDoubt, homeRuleIn, homeRuleOf, homeRuleStates } from "../lib/home-rule";
 import { LOCAL_POLICIES, heldPolicy } from "../lib/local-rules";
-import { agenciesIn, METROS, readIn } from "../lib/metros";
+import { agenciesIn, METROS, metroOf, readIn } from "../lib/metros";
 import { factIds } from "../lib/route-facts";
 import { askerFor, askerOf, askersIn, ladderOf, rungAmount, stackOf, type Ladder } from "../lib/rule-lanes";
 import { EXTRA_RULES } from "../lib/extra-rules";
@@ -229,6 +229,40 @@ export const RULE_LIMIT_CASES: Case[] = [
     ],
   },
   {
+    id: "buy.guard.metro-research",
+    task: "rules_read",
+    title: "The metro research keeps its labels: a line nobody opened says so, an old or unsigned rule is dated, and what wasn't found is named",
+    canned: {},
+    run: async () => {
+      const at = (state: string, name: string) => heldPolicy({ state, name });
+      const notes = (state: string, name: string) => at(state, name)?.notes.join(" ") ?? "";
+      const ids = LOCAL_POLICIES.flatMap((p) => p.rules.map((r) => r.id));
+      return {
+        kaufman: at("TX", "Kaufman County")!.rules.filter((r) => r.kind === "quotes" || r.kind === "formal").map((r) => `${r.from}:${r.quotes ?? r.kind}`).join(" "),
+        dart: ["tx.dallas-area-rapid-transit"].map((k) => ladder(k).rungs.map((r) => `${rungAmount(r)}: ${r.need}`).join("; ")).join(),
+        chatgpt: [["TX", "Kaufman County"], ["TX", "City of Irving"], ["TX", "Dallas Area Rapid Transit"], ["CO", "Town of Castle Rock"], ["AZ", "Town of Gilbert"], ["AZ", "City of Peoria"], ["AZ", "City of Avondale"]].filter(([st, n]) => !/read once, by ChatGPT/i.test(notes(st, n)) || at(st, n)!.rules.some((r) => r.source.how !== "once")).join("; "),
+        gilbert: notes("AZ", "Town of Gilbert"),
+        centennial: notes("CO", "City of Centennial"),
+        repeated: ids.filter((x, i) => ids.indexOf(x) !== i).join(),
+        lost: LOCAL_POLICIES.filter((p) => at(p.state, p.agency) !== p).map((p) => `${p.state} ${p.agency}`).join(),
+        texas: [ladder("tx.city-of-waco"), ladder("gov_tx_el-paso-county")].map((l) => `${l.asker.read}`).join(),
+        elPaso: ladder("gov_tx_el-paso-county").missing.join(" "),
+        indianapolis: ladder("in.city-of-indianapolis").rungs.map((r) => `${r.from}:${r.need}`).join(" "),
+        across: ["KS Johnson County", "WA Clark County"].map((x) => metroOf(x.slice(0, 2), x.slice(3))?.name).join("; "),
+      };
+    },
+    expect: [
+      is<S>("Kaufman County's steps: one quote, two, three, then a bid over $100,000", (v) => v.kaufman === "1000:1 15000:2 50000:3 100000:formal"),
+      is<S>("DART asks for no quotes to $2,500 and bids over $50,000", (v) => /^Up to \$2,500: none; Over \$2,500, up to \$50,000: quotes; Over \$50,000.*: formal/.test(v.dart!)),
+      is<S>("every line from ChatGPT says it was read once and not checked", (v) => v.chatgpt === ""),
+      is<S>("an old code and an unsigned draft say what they are", (v) => /from 2019/.test(v.gilbert!) && /\$150,000 on December 15, 2026/.test(v.gilbert!) && /unsigned draft/.test(v.centennial!)),
+      is<S>("every government on file finds its own rules by its own name", (v) => v.lost === ""),
+      is<S>("Waco is read; El Paso County isn't, keeps Texas law, and says what was tried", (v) => v.texas === "true,false" && /returned an error/.test(v.elPaso!)),
+      is<S>("Indianapolis asks for quotes to $150,000 and bids above", (v) => /^(\d+:quotes ){2,}150000:formal$/.test(v.indianapolis!)),
+      is<S>("no two governments share a rule id, and a metro area can cross a state line", (v) => v.repeated === "" && v.across === "Kansas City; Portland"),
+    ],
+  },
+  {
     id: "documents.guard.index",
     task: "rules_read",
     title: "Every document and research file held is described, and in the one list by state and agency",
@@ -302,14 +336,14 @@ export const RULE_LIMIT_CASES: Case[] = [
         county: lines(ladder("tx.dallas-county")),
         countyCoop: lines(ladder("tx.dallas-county", { coop: true })),
         madison: ladderOf({ asker: named("City of Madison", "WI")!, ...LOOK }).head,
-        jerseyCity: JSON.stringify([ladderOf({ asker: named("City of Jersey City", "NJ")!, grant: true, coop: false })].map((l) => [l.note, l.doubt])),
+        jerseyCity: JSON.stringify([ladderOf({ asker: named("City of Hoboken", "NJ")!, grant: true, coop: false })].map((l) => [l.note, l.doubt])),
         cityName: named("City of Dallas", "TX")!.key,
         university: String(named("Rutgers University", "NJ", "higher_education")),
         typical: which(({ asker, l }) => !asker.read && l.rungs.some((r) => r.approver || (r.need !== null && !r.sources.length))),
         unsigned: which(({ asker, coop, l }) => asker.read && !coop && l.rungs.some((r) => !r.approver) && !l.missing.some((m) => /^Who approves/.test(m))),
         broken: which(({ l }) => /undefined|NaN|null law/.test(JSON.stringify(l.rungs) + l.head + l.note)),
         gaps: which(({ l }) => l.rungs[0].from !== 0 || l.rungs.at(-1)!.to !== null || l.rungs.some((r, i) => i > 0 && r.from !== l.rungs[i - 1].to)),
-        metros: METROS.map((m) => `${m.name} ${readIn(m).length} ${agenciesIn(m).filter((g) => g.read).length} ${agenciesIn(m).length > 50}`).join("; "),
+        metros: `${METROS.length} metros; unlisted: ${METROS.filter((m) => readIn(m).length !== agenciesIn(m).filter((g) => g.read && metroOf(g.state, g.name) === m).length).map((m) => m.name).join()}; unread: ${METROS.filter((m) => !readIn(m).length).map((m) => m.name).join()}`,
         decides: ([["tx.city-of-dallas", 45_000], ["tx.city-of-dallas", 150_000], ["co.city-of-aurora", 20_000, true], ["gov_tx_lewisville", 150_000]] as [string, number, boolean?][]).map(([key, total, grant = false]) => stackOf({ asker: askerOf(key)!, item: "office chairs", total, grant, coop: false }).decides.join("+")).join(", "),
         architect: stackOf({ asker: askerOf("tx.city-of-dallas")!, item: "architect", total: 150_000, ...LOOK }).verdict.answer,
       };
@@ -343,7 +377,7 @@ export const RULE_LIMIT_CASES: Case[] = [
       is<S>("New Jersey's higher limit is said to be a second one, and its own law asks for quotes before a grant does", (v) => /Above that, New Jersey law does/.test(v.jerseyCity!) && /higher limit too, \$53,000\. Only with a qualified/.test(v.jerseyCity!)),
       is<S>("a saved agency finds its own rules by name, and a university gets no answer", (v) => v.cityName === "tx.city-of-dallas" && v.university === "null"),
       is<S>("every state and kind has an unbroken list of amounts", (v) => v.broken === "" && v.gaps === ""),
-      is<S>("each metro's read governments are found in its list", (v) => v.metros === "Dallas–Fort Worth 41 41 true; Denver 39 39 true; Phoenix 23 23 true; Houston 30 30 true; Los Angeles 28 28 true; Chicago 21 21 true; Atlanta 20 20 true; Miami 23 23 true"),
+      is<S>("each of the 79 metros' read governments are found in its list", (v) => /^79 metros; unlisted: ; unread: Columbus,Abilene,/.test(v.metros!)),
       is<S>("one purchase names the layer that decides", (v) => v.decides === "local, state+local, federal, state"),
       is<S>("an architect is chosen on qualifications, not sent to a bid", (v) => v.architect === "Not on price alone"),
     ],
@@ -561,7 +595,7 @@ export const RULE_LIMIT_CASES: Case[] = [
         home: ask(gov("City of Las Cruces", "NM"), "office chairs", 90_000).answer,
         homeNote: ask(gov("City of Las Cruces", "NM"), "office chairs", 90_000).notes.join(" "),
         third: chair(gov("Erie County", "PA", "county", 270_000), 12_000, "pa-county-small"),
-        second: chair(gov("Allegheny County", "PA", "county", 1_258_000), 12_000, "pa-county-small"),
+        second: chair(gov("Allegheny County", "PA", "county", 1_130_000), 12_000, "pa-county-small"),
         lancaster: chair(gov("Lancaster County", "PA", "county", 560_000), 12_000, "pa-county-small"),
         boro: ask(gov("Borough of State College", "PA"), "office chairs", 20_000).answer,
         dayton: ask(gov("City of Dayton", "OH"), "office chairs", 5_000).answer,

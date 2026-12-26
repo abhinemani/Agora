@@ -59,14 +59,15 @@ const Bar = ({ x, most }: { x: number; most: number }) => (
 
 export default function DataPage() {
   const c = compiled();
-  const loaded = c.metros.filter((m) => m.loaded);
-  const groups = c.elsewhere.length ? [...c.metros.filter((m) => m.loaded), { id: "elsewhere", name: "Other places", states: [], total: null, loaded: true, agencies: c.elsewhere }, ...c.metros.filter((m) => !m.loaded)] : c.metros;
+  const other = { id: "elsewhere", name: "Other places", states: [], total: null, loaded: true, agencies: c.elsewhere };
+  // Every loaded area, then the agencies outside them, then the areas still to load.
+  const groups = [...c.metros.filter((m) => m.loaded), ...(c.elsewhere.length ? [other] : []), ...c.metros.filter((m) => !m.loaded)];
   const mostContracts = Math.max(...c.programs.map((p) => p.contracts)), mostMembers = Math.max(...c.programs.map((p) => p.governments));
   const bids = c.bids.steps.reduce((t, s) => t + s.agencies.length, 0);
   const common = [...c.bids.steps].sort((a, b) => b.agencies.length - a.agencies.length)[0];
   const facts: [number, string, string][] = [
     [c.rules.total, "buying rules on file", `${n(c.rules.federal)} federal, ${n(c.rules.state)} state, ${n(c.rules.local)} local`],
-    [c.agencies.read, "agencies with their own rules read", c.agencies.received ? `Research on ${n(c.agencies.received)} more is waiting to load` : `In ${n(loaded.length)} metro areas and beyond`],
+    [c.agencies.read, "agencies with their own rules read", `${n(c.agencies.read + c.agencies.waiting + c.agencies.nothing + c.agencies.received)} looked into, in ${n(c.metros.length)} metro areas and beyond`],
     [c.contracts.total, "shared contracts", `${n(c.contracts.suppliers)} suppliers, ${n(c.contracts.programs)} programs`],
     [c.governments.total, "governments on file", `${n(c.governments.listed)} named on a co-op's list`],
     [c.documents.held + c.documents.saved, "laws, policies and papers kept", `${n(c.documents.used)} read for a rule or a contract`],

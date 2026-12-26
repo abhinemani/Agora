@@ -273,7 +273,7 @@ export const RULE_READER_CASES: Case[] = [
         const r = regionOf(m.id)!;
         const rules = rulesIn(m);
         const keys = new Set(rules.map((x) => x.key));
-        const lost = r.agencies.filter((a) => a.local === "read").flatMap((a) => rulesReaching({ state: m.state, name: heldPolicy({ name: a.name, state: m.state })!.agency, entity: a.entity, population: null }).rules).filter((x) => !keys.has(x.key));
+        const lost = r.agencies.filter((a) => a.local === "read").flatMap((a) => rulesReaching({ state: a.in, name: heldPolicy({ name: a.name, state: a.in })!.agency, entity: a.entity, population: null }).rules).filter((x) => !keys.has(x.key));
         const odd = [40_000, 250_000].flatMap((n) => outcomesIn(m, n, false).filter((o) => stackOf({ asker: askerOf(o.key)!, item: "", total: n, grant: false, coop: false }).takes.title !== o.takes));
         return { id: m.id, region: r, twice: rules.length - keys.size, lost: lost.map((x) => x.key), odd: odd.length, at75: outcomesIn(m, 75_000, false) };
       }),

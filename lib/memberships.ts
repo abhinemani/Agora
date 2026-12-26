@@ -202,7 +202,7 @@ export function metroAgencies(metroId: string): Who[] {
   if (!m) return [];
   const byHand = agencies.filter((a) => a.metro === metroId);
   const covered = new Set(byHand.flatMap((a) => a.directory));
-  return [...byHand.map((a) => ({ name: a.name, state: a.state, entity: a.type as EntityType })), ...agenciesIn(m).filter((a) => !covered.has(a.id)).map((a) => ({ name: a.name, state: m.state, entity: a.entity }))];
+  return [...byHand.map((a) => ({ name: a.name, state: a.state, entity: a.type as EntityType })), ...agenciesIn(m).filter((a) => !covered.has(a.id)).map((a) => ({ name: a.name, state: a.state, entity: a.entity }))];
 }
 
 export type FactCounts = Record<FactName, Record<FactStatus, number>>;

@@ -138,7 +138,10 @@ export function AgencySquares({ metros }: { metros: MetroMark[] }) {
         ))}
       </ul>
       <div className="mt-6 grid gap-x-8 gap-y-7 md:grid-cols-2">
-        {loaded.map((m) => <Metro key={m.id} m={m} open={open} setOpen={setOpen} />)}
+        {loaded.filter(wide).map((m) => <Metro key={m.id} m={m} open={open} setOpen={setOpen} />)}
+      </div>
+      <div className="mt-8 grid grid-cols-2 gap-x-5 gap-y-6 sm:grid-cols-3 lg:grid-cols-4">
+        {loaded.filter((m) => !wide(m)).map((m) => <Metro key={m.id} m={m} open={open} setOpen={setOpen} />)}
       </div>
       {waiting.length > 0 && (
         <>
@@ -155,15 +158,19 @@ export function AgencySquares({ metros }: { metros: MetroMark[] }) {
   );
 }
 
+/** An area with this many agencies or fewer shares its row with others. */
+const SMALL = 10;
+const wide = (m: MetroMark) => m.agencies.length > SMALL && m.total !== null;
+
 function Metro({ m, open, setOpen }: { m: MetroMark; open: string | null; setOpen: (k: string | null) => void }) {
   const keyOf = (i: number) => `${m.id}:${i}`;
   const at = m.agencies.findIndex((_, i) => keyOf(i) === open);
   const a = at < 0 ? null : m.agencies[at];
   return (
-    <section data-metro={m.id} className={a && !m.loaded ? "col-span-2" : ""}>
+    <section data-metro={m.id} className={a && !wide(m) ? "col-span-2" : ""}>
       <h3 className="text-ui-sm font-bold text-ink">{m.name}{m.states.length ? <span className="font-normal text-base-dark">, {m.states.join(", ")}</span> : null}</h3>
       <p className="mt-0.5 text-ui-3xs text-base-dark">
-        {some(m.agencies.length, "agency", "agencies")}{m.total ? ` read or looked for. The area has ${n(m.total)} cities, counties and school districts.` : ""}
+        {some(m.agencies.length, "agency", "agencies")}{m.total && m.agencies.length > SMALL ? ` read or looked for. The area has ${n(m.total)} cities, counties and school districts.` : ""}
       </p>
       <div className="mt-2 flex flex-wrap gap-1">
         {m.agencies.map((x, i) => (

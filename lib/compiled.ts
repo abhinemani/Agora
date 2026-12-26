@@ -9,11 +9,11 @@ import { readTable } from "@/scripts/research-tables";
 import { govSlug } from "./buy-routes";
 import { catalogIndex } from "./catalog";
 import { SEED_COOPS } from "./coops";
-import { directoryRows, directorySize, getGovernment } from "./directory";
+import { directoryRows, directorySize, getGovernment, matchGovernment } from "./directory";
 import { foundFiles, foundFor, type FoundFile } from "./found-rules";
-import { heldPolicy, LOCAL_POLICIES, type LocalPolicy } from "./local-rules";
+import { heldPolicy, LOCAL_GAPS, LOCAL_POLICIES, type LocalPolicy } from "./local-rules";
 import { MEMBER_LISTS, MEMBERSHIP_DATA, membershipsOf, shownToBelong } from "./memberships";
-import { agenciesIn, METROS, readIn, type Metro } from "./metros";
+import { agenciesIn, areasOf, inStates, METROS, readIn, type Metro } from "./metros";
 import { lineUp } from "./region";
 import { askerOf } from "./rule-lanes";
 import { rulebook, rulesReaching, SAME, type Rule } from "./rulebook";
@@ -82,7 +82,7 @@ const names = () => new Map([...allStateRules().map((s) => [s.code, s.state] as 
 /** Rules somebody can rely on: a past purchase and a research note aren't, and a rule read twice counts once. */
 const counts = (r: Pick<Rule, "fit" | "how">) => r.fit !== "example" && r.how !== "research";
 
-function mark(m: Pick<Metro, "state">, name: string, entity: EntityType, held: LocalPolicy | null, found: FoundFile | null): AgencyMark {
+function mark(m: { state: string }, name: string, entity: EntityType, held: LocalPolicy | null, found: FoundFile | null): AgencyMark {
   const reach = rulesReaching({ state: m.state, name, entity, population: null }).rules.filter(counts);
   const layer = (l: Rule["layer"]) => reach.filter((r) => r.layer === l).length;
   const own = reach.filter((r) => r.layer === "local");
@@ -127,29 +127,62 @@ function receivedMetros(): Received[] {
 const ORDER: Stage[] = ["checked", "once", "waiting", "nothing", "received"];
 const sorted = (xs: AgencyMark[]) => xs.sort((a, b) => ORDER.indexOf(a.stage) - ORDER.indexOf(b.stage) || b.local + b.waiting - (a.local + a.waiting) || a.name.localeCompare(b.name));
 
+/** An agency somebody looked into whose own rules aren't in use: its passages wait for a person, or nothing could be read. */
+interface Looked {
+  id: string | null;
+  agency: string;
+  state: string;
+  entity: EntityType;
+  found: FoundFile | null;
+}
+function lookedFor(): Looked[] {
+  const files = foundFiles().map((f): Looked => ({ id: f.id, agency: f.agency, state: f.state, entity: f.entity, found: f }));
+  const had = new Set(files.map((f) => `${f.state}|${plain(f.agency)}`));
+  const ids = new Set(files.map((f) => f.id));
+  const gaps = LOCAL_GAPS.flatMap((g): Looked[] => {
+    const gov = matchGovernment(g.agency, g.state);
+    if (had.has(`${g.state}|${plain(g.agency)}`) || (gov && ids.has(gov.id))) return [];
+    had.add(`${g.state}|${plain(g.agency)}`);
+    return [{ id: gov?.id ?? null, agency: g.agency, state: g.state, entity: gov?.entity_type ?? "special_district", found: null }];
+  });
+  return [...files, ...gaps].filter((f) => !heldPolicy({ name: f.agency, state: f.state }));
+}
+
+/** Whether a metro research file is for this area. The two can write its name differently. */
+const isMetro = (m: Metro, r: Received) => [m.name, m.policy ?? ""].some((x) => plain(x) === plain(r.name));
+
 function metroMarks(received: Received[]): { metros: MetroMark[]; elsewhere: AgencyMark[] } {
-  const placed = new Set<FoundFile>();
+  const placed = new Set<Looked>();
+  const looked = lookedFor();
   const inMetro = METROS.map((m) => {
     const all = agenciesIn(m);
-    const ids = new Set(all.flatMap((a) => [a.id, a.name]));
-    const file = received.find((r) => plain(r.name) === plain(m.name));
-    const theirs = new Set(file?.agencies.map((a) => plain(a.name)));
-    const alone = METROS.filter((x) => x.state === m.state).length === 1;
+    const ids = new Set(all.flatMap((a) => [a.id, `${a.state}|${a.name}`]));
+    const theirs = new Set(received.find((r) => isMetro(m, r))?.agencies.map((a) => plain(a.name)));
     // A transit, water or college district isn't among the area's cities, counties and schools, so its county places it.
-    const here = (f: FoundFile) => {
-      if (f.state !== m.state) return false;
-      if (ids.has(f.id) || ids.has(f.agency) || theirs.has(plain(f.agency))) return true;
-      const county = getGovernment(f.id)?.county;
-      return county && m.counties.some((c) => plain(c) === plain(county)) ? true : alone;
+    const here = (f: Looked) => {
+      const area = areasOf(m).find((a) => a.state === f.state);
+      if (!area) return false;
+      if ((f.id && ids.has(f.id)) || ids.has(`${f.state}|${f.agency}`) || theirs.has(plain(f.agency))) return true;
+      const county = f.id ? getGovernment(f.id)?.county : null;
+      return Boolean(county && area.counties.some((c) => plain(c) === plain(county)));
     };
     const held = readIn(m);
-    const files = foundFiles().filter((f) => !placed.has(f) && !held.some((p) => foundFor(m.state, p.agency) === f) && here(f));
+    const files = looked.filter((f) => !placed.has(f) && here(f));
     files.forEach((f) => placed.add(f));
-    const agencies = [...held.map((p) => mark(m, p.agency, p.entity, p, foundFor(m.state, p.agency))), ...files.filter((f) => heldPolicy({ name: f.agency, state: f.state }) === null).map((f) => mark(m, f.agency, f.entity, null, f))];
-    return { id: m.id, name: m.name, states: [m.state], total: all.length, loaded: true, agencies: sorted(agencies) };
+    const agencies = [...held.map((p) => mark(p, p.agency, p.entity, p, foundFor(p.state, p.agency))), ...files.map((f) => mark(f, f.agency, f.entity, null, f.found))];
+    return { id: m.id, name: m.name, states: inStates(m), total: all.length, loaded: true, agencies };
   });
+  // What is left goes to the only area in its state, where there is one.
+  for (const f of looked) {
+    if (placed.has(f)) continue;
+    const one = inMetro.filter((m) => m.states.includes(f.state));
+    if (one.length !== 1) continue;
+    placed.add(f);
+    one[0].agencies.push(mark(f, f.agency, f.entity, null, f.found));
+  }
+  inMetro.forEach((m) => sorted(m.agencies));
   const waiting = received
-    .filter((r) => !METROS.some((m) => plain(m.name) === plain(r.name)))
+    .filter((r) => !METROS.some((m) => isMetro(m, r)))
     .map((r): MetroMark => ({
       id: plain(r.name).replaceAll(" ", "-"), name: r.name, states: r.states, total: null, loaded: false,
       agencies: r.agencies.map((a) => ({ name: a.name, kind: a.type.charAt(0).toUpperCase() + a.type.slice(1), stage: "received", federal: 0, state: 0, local: 0, waiting: a.quotes, documents: a.documents, coops: 0, key: null })),
@@ -157,7 +190,7 @@ function metroMarks(received: Received[]): { metros: MetroMark[]; elsewhere: Age
   const metros = [...inMetro, ...waiting];
   const rest = [
     ...LOCAL_POLICIES.filter((p) => !METROS.some((m) => m.policy === p.metro)).map((p) => mark(p, p.agency, p.entity, p, foundFor(p.state, p.agency))),
-    ...foundFiles().filter((f) => !placed.has(f) && !heldPolicy({ name: f.agency, state: f.state })).map((f) => mark(f, f.agency, f.entity, null, f)),
+    ...looked.filter((f) => !placed.has(f)).map((f) => mark(f, f.agency, f.entity, null, f.found)),
   ];
   return { metros: metros.sort((a, b) => Number(b.loaded) - Number(a.loaded) || b.agencies.length - a.agencies.length || a.name.localeCompare(b.name)), elsewhere: sorted(rest) };
 }

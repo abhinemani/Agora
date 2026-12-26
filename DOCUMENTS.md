@@ -2,7 +2,7 @@
 
 The laws, codes, manuals, policies and contract papers Agora has collected, and the research done on them. Written by `npm run index:documents` from the README beside each set, so change those and run it again.
 
-**813 documents**, 722 of them read for a rule or a contract, and **317 research files**. **1651 more** were saved from the research's links and [nobody has read them yet](#saved-and-not-read-yet).
+**814 documents**, 723 of them read for a rule or a contract, and **317 research files**. **1651 more** were saved from the research's links and [nobody has read them yet](#saved-and-not-read-yet).
 
 What couldn't be stored, with its link and the reason, is under [Not kept here](seed/rules/source/README.md#not-kept-here).
 
@@ -39,7 +39,7 @@ What couldn't be stored, with its link and the reason, is under [Not kept here](
 | [Nebraska](#nebraska) | 3 | 3 | 0 |
 | [Nevada](#nevada) | 5 | 3 | 2 |
 | [New Hampshire](#new-hampshire) | 6 | 6 | 2 |
-| [New Jersey](#new-jersey) | 11 | 7 | 0 |
+| [New Jersey](#new-jersey) | 12 | 8 | 0 |
 | [New Mexico](#new-mexico) | 11 | 6 | 3 |
 | [New York](#new-york) | 11 | 7 | 1 |
 | [North Carolina](#north-carolina) | 3 | 3 | 0 |
@@ -1187,6 +1187,7 @@ What each file is, who made it and how far to trust it: [research/README.md](res
 - [New Jersey: NJAC 5-34-7, Cooperative purchasing systems rules (no date seen)](seed/rules/source/nj-njac-5-34-7-cooperative-purchasing-systems-rules.pdf) ([official source](https://www.nj.gov/dca/dlgs/resources/rules_docs/5_34/534_7.pdf)). Not yet used by a rule
 - [New Jersey: Division of Purchase and Property, Circular 26-09-DPP waivers of advertising (2026)](seed/rules/source/nj-purchase-property-circular-26-09-dpp-waivers-of-advertising-2026.pdf) ([official source](https://nj.gov/infobank/circular/cir26-09-DPP.pdf))
 - [New Jersey: Division of Purchase and Property, State purchasing rules NJAC 17-12 (no date seen)](seed/rules/source/nj-purchase-property-state-purchasing-rules-njac-17-12.pdf) ([official source](https://nj.gov/treasury/purchase/pdf/NJAC1712.pdf))
+- [N.J.S.A. 52:34-6.2, cooperative purchasing, copied from the Legislature's statutes file of December 25, 2026](seed/rules/source/nj-statutes-52-34-6-2-cooperative-purchasing.txt) ([official source](https://pub.njleg.state.nj.us/statutes/STATUTES-TEXT.zip))
 - [New Jersey, tables of local and school contracting thresholds, July 2025](seed/rules/source/nj-threshold-tables-2025.pdf) ([official source](https://www.nj.gov/dca/dlgs/programs/lpcl_docs/Contracting%20Threshold%20Tables.pdf))
 - [New Jersey Treasury, public bidding thresholds, two-year schedule, July 2025](seed/rules/source/nj-treasury-bid-thresholds-2-year-2025.pdf) ([official source](https://www.nj.gov/treasury/purchase/adjpubbid052yr.shtml))
 - [New Jersey Treasury, public bidding thresholds, five-year schedule, July 1, 2025](seed/rules/source/nj-treasury-bid-thresholds-5-year-2025.pdf) ([official source](https://www.nj.gov/treasury/purchase/adjpubbid05.shtml))

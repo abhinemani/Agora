@@ -53,6 +53,8 @@ export const legalRoutesOf = (state: string): LegalRoute[] => STATES[state]?.rou
 export const programsOf = (state: string): Program[] => Object.entries(STATES[state]?.programs ?? {}).map(([id, p]) => ({ id, ...p }));
 /** A program by its own id, its co-op's id or its name. */
 export const programOf = (state: string, key: string | null | undefined): Program | null => programsOf(state).find((p) => key && (p.id === key || p.coop === key || p.name === key)) ?? null;
+/** The state of the body that runs a co-op's bids, from whichever state's list names it. */
+export const leadOf = (key: string): string | null => legalStates().map((s) => programOf(s, key)?.lead ?? null).find(Boolean) ?? null;
 
 const COVERED = new Set<EntityType>(["municipality", "county", "school_district"]);
 

@@ -16,6 +16,7 @@ import { askerFor, askerOf, askersIn, ladderOf, rungAmount, stackOf, type Ladder
 import { EXTRA_RULES } from "../lib/extra-rules";
 import { SCHOOL_LAWS, UNPROVEN } from "../lib/school-reach";
 import type { Who } from "../lib/route-facts";
+import { RESEARCH_ROWS } from "../lib/research-rows";
 import { ruleMap } from "../lib/rule-map";
 import { DIFFERENCES, rulebook, rulesReaching, SAME } from "../lib/rulebook";
 import { allStateRules } from "../lib/state-rules";
@@ -36,9 +37,10 @@ const fitOf = (who: Who, item: string, total: number | null, id: string, on = DA
 const MOBILE = gov("City of Mobile", "AL");
 const RALEIGH = gov("City of Raleigh", "NC");
 const AURORA = gov("City of Aurora", "CO");
-const TACOMA = gov("City of Tacoma", "WA");
+const EVERETT = gov("City of Everett", "WA");
 type V = Record<string, ReturnType<typeof decide>>;
 type S = Record<string, string | undefined>;
+type Fifty = { pa: string; rows: number; decides: number; unsaid: number; twins: number; joined: string };
 type Book = { kept: number; keys: number; off: string[]; research: string; dangling: string[]; blank: string[]; dallas: string; once: string; tyler: number; cityOnly: boolean; said: number };
 
 /** "What can I buy?" for one government, as lines: the amount, what it takes, whose rule, who approves. */
@@ -647,7 +649,7 @@ export const RULE_LIMIT_CASES: Case[] = [
     title: "A limit follows its date, a law that has ended closes, and an indexed figure never gives a firm no",
     canned: {},
     run: async () => {
-      const roof = (total: number, on: string) => `${fitOf(TACOMA, "roof replacement", total, "wa-works-roster", on)?.fit}/${ask(TACOMA, "roof replacement", total, {}, on).kind}`;
+      const roof = (total: number, on: string) => `${fitOf(EVERETT, "roof replacement", total, "wa-works-roster", on)?.fit}/${ask(EVERETT, "roof replacement", total, {}, on).kind}`;
       const buffalo = gov("City of Buffalo", "NY");
       const orlando = gov("City of Orlando", "FL");
       return {
@@ -655,7 +657,7 @@ export const RULE_LIMIT_CASES: Case[] = [
         after: roof(400_000, "2027-01-01"),
         summer: roof(550_000, "2027-06-30") + " " + roof(550_000, "2027-07-01"),
         last: roof(650_000, "2030-07-01") + " " + roof(650_001, "2030-07-01"),
-        next: fitOf(TACOMA, "roof replacement", 100_000, "wa-works-roster")?.asks ?? "",
+        next: fitOf(EVERETT, "roof replacement", 100_000, "wa-works-roster")?.asks ?? "",
         nyNow: fitOf(buffalo, "office chairs", 5_000, "ny-piggyback", "2027-06-30")?.fit,
         nyLater: fitOf(buffalo, "office chairs", 5_000, "ny-piggyback", "2027-07-01")?.why,
         indexed: `${fitOf(orlando, "roof replacement", 400_000, "fl-small-works")?.fit}/${ask(orlando, "roof replacement", 400_000).answer}`,
@@ -909,6 +911,31 @@ export const RULE_LIMIT_CASES: Case[] = [
       };
     },
     expect: [is<Record<string, string[]>>("nothing stray, nothing unmarked", (v) => Object.values(v).every((x) => !x.length))],
+  },
+  {
+    id: "limits.guard.fifty-states",
+    task: "rules_read",
+    title: "Pennsylvania's 2027 limits start on January 1, and every row of the 50-state research is shown without deciding anything",
+    canned: {},
+    run: async () => {
+      const pa = (total: number, on: string) => fitRoutes(routesOf("PA", null, "municipality"), "office chairs", total, [], gov("City of Example", "PA"), on).fits.find((f) => f.id === "pa-city-small")?.fit ?? "none";
+      const book = rulebook().filter((r) => r.key.startsWith("research:"));
+      const keys = new Set(book.map((r) => r.key));
+      const seen = rulesReaching(gov("County of Example", "AL", "county")).rules;
+      return {
+        pa: [pa(25_000, "2026-12-31"), pa(25_000, "2027-01-01"), pa(25_201, "2027-01-01")].join(),
+        rows: RESEARCH_ROWS.filter((r) => !keys.has(`research:${r.id}`)).length,
+        decides: book.filter((r) => r.fit !== "example" || r.does !== null || r.status === "confirmed").length,
+        unsaid: book.filter((r) => RESEARCH_ROWS.some((x) => `research:${x.id}` === r.key) && !r.check).length,
+        twins: RESEARCH_ROWS.flatMap((r) => r.twins).filter((id) => !allRoutes().some((x) => x.id === id)).length,
+        joined: String(seen.some((r) => r.also.some((x) => x.how === "research")) && new Set(seen.map((r) => r.key)).size === seen.length),
+      };
+    },
+    expect: [
+      is<Fifty>("$25,000 to need quotes in Pennsylvania this year and none from January 1, 2027", (v) => /^closed,(open|if|yes),closed$/.test(v.pa) || v.pa === "if,open,if"),
+      is<Fifty>("no row dropped, and none that decides a purchase", (v) => v.rows === 0 && v.decides === 0 && v.unsaid === 0),
+      is<Fifty>("a row that repeats a record joined to it and shown once", (v) => v.twins === 0 && v.joined === "true"),
+    ],
   },
   {
     id: "limits.guard.saved-documents",

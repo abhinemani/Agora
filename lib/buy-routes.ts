@@ -335,7 +335,7 @@ export function limitsFor(who: Who, item: string, on = today()): ItemLimits | nu
   const name = mine ? who.name : `${rule?.state ?? who.state} law`;
   const kindOf = kindOfThing(item);
   // Steps, bans and conditions that aren't a way to buy, for this kind of government and this thing.
-  const also = extraRules(who, on).filter((x) => (!x.kind || x.kind === kindOf) && (!x.things.length || (Boolean(item) && x.things.some((t) => names(t, item)))));
+  const also = extraRules(who, on).filter((x) => (!x.kind || x.kind === kindOf) && (!x.things.length || (Boolean(item) && x.things.some((t) => names(t, item)))) && !(item && x.unless?.some((t) => new RegExp(`\\b${t}`, "i").test(item))));
   const line = (f: FittedRoute, l: RouteLine | null, why: string) => ({ why, text: l?.text ?? f.covers, cite: l?.cite ?? f.cite, quote: l?.quote ?? f.quote, label: f.source.label, url: f.source.url });
   const small = fits.filter((f) => f.path === "small" && f.max !== null && !forOneUse(f));
   const apart = (f: FittedRoute) => f.things.length > 0;

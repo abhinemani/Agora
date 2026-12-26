@@ -386,6 +386,8 @@ export interface PolicyRule {
   elected?: boolean;
   /** Where it only matters on one kind of route: a co-op's contract, or the agency's own competition. */
   route?: "coop" | "open";
+  /** What a buyer does first on a co-op purchase, where the rule asks for something: a council resolution, a waiver. */
+  step?: string;
   text: string;
   quote: string | null;
   source: RuleSource;

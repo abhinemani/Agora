@@ -29,6 +29,8 @@ interface Reach {
   /** Words in the name that settle it, and words that only make it possible: a water district may buy under chapter 49. */
   says?: string;
   like?: string;
+  /** Governments whose own policy says they follow this law. */
+  named?: string[];
   /** It narrows the rule to one use, so it says nothing about an ordinary purchase. */
   purpose?: boolean;
 }
@@ -47,9 +49,11 @@ interface Facts {
   /** What the amount is a total of: each contract, a year of buying, every renewal. */
   counts?: string;
   /** The figure in force until a date, for a purchase made before it. */
-  before?: { until: string; max: number; covers: string };
+  before?: { until: string; min?: number; max: number; covers: string };
   /** The headline answer when a co-op contract counts only if the record's `only` holds, which Agora can't see. */
   head?: string;
+  /** The law allows it only as far as the agency's own rules do, so silence there leaves the question open. */
+  own_rules?: boolean;
 }
 
 const RECORDS = data.records as unknown as Record<string, Facts>;
@@ -63,7 +67,7 @@ const day = (d: string) => new Date(`${d}T12:00:00Z`).toLocaleDateString("en-US"
 /** A record as it stands on a day: with the figure in force then, and what is coming next. */
 export function onDay(r: BuyRoute, on: string): BuyRoute {
   const { later = [], until, before } = factsOf(r);
-  if (before && on <= before.until) return { ...r, max: before.max, covers: before.covers };
+  if (before && on <= before.until) return { ...r, min: before.min ?? r.min, max: before.max, covers: before.covers };
   const now = later.filter((x) => x.from <= on).at(-1);
   const next = later.find((x) => x.from > on);
   const asks = later.length ? (next ? `This figure becomes $${next.max.toLocaleString("en-US")} on ${day(next.from)}.` : null) : r.asks;
@@ -110,7 +114,7 @@ export function reaches(r: Pick<BuyRoute, "only" | "gov" | "entity" | "schools">
     const k = kindOfGov(who);
     answers.push(k ? f.kinds.includes(k) : null);
   }
-  if (f.says) answers.push(who.name.toLowerCase().includes(f.says) ? true : f.like && new RegExp(f.like, "i").test(who.name) ? null : false);
+  if (f.says) answers.push(who.name.toLowerCase().includes(f.says) || f.named?.some((p) => isPlace(who, p)) ? true : f.like && new RegExp(f.like, "i").test(who.name) ? null : false);
   if (f.places) answers.push(f.places.some((p) => isPlace(who, p)));
   if (f.except) answers.push(!f.except.some((p) => isPlace(who, p)));
   if (f.unsure?.some((p) => isPlace(who, p))) answers.push(null);

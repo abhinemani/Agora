@@ -322,7 +322,7 @@ export const METRO_FINAL_POLICIES: LocalPolicy[] = [
     notes: ["The council can change the $50,000 line by ordinance, so ask for the current one."],
   },
   {
-    agency: "City of Indianapolis and Marion County", aka: ["City of Indianapolis - Marion County", "City of Indianapolis"], state: "IN", entity: "municipality", metro: "Indianapolis", read_on: "2026-12-26", main: once("City of Indianapolis and Marion County Purchasing Manual", "https://us-east-1-indy.graphassets.com/ActDBC5rvRWeCZlNNnLrDz/cmqtp2tne1ptt07lkj7djn4fy", "June 24, 2026"),
+    agency: "City of Indianapolis", aka: ["City of Indianapolis - Marion County", "City of Indianapolis and Marion County"], state: "IN", entity: "municipality", metro: "Indianapolis", read_on: "2026-12-26", main: once("City of Indianapolis and Marion County Purchasing Manual", "https://us-east-1-indy.graphassets.com/ActDBC5rvRWeCZlNNnLrDz/cmqtp2tne1ptt07lkj7djn4fy", "June 24, 2026"),
     rules: [
       { id: "ind-one", kind: "quotes", from: 0, above: false, quotes: 1, text: "Under $500, one quote is enough.", quote: "A quote shall be invited from at least one person known to deal in the goods and/or services", source: once("City of Indianapolis and Marion County Purchasing Manual", "https://us-east-1-indy.graphassets.com/ActDBC5rvRWeCZlNNnLrDz/cmqtp2tne1ptt07lkj7djn4fy", "June 24, 2026") },
       { id: "ind-three", kind: "quotes", from: 500, above: false, quotes: 3, text: "From $500 to $50,000, the city gets informal quotes from at least three vendors. The Purchasing Division runs it from $2,500.", quote: "$500 to $2,499.99: informal quotes from at least three vendors, by the agency. $2,500 to $49,999.99: informal quotes from three vendors, by Purchasing.", source: once("City of Indianapolis and Marion County Purchasing Manual", "https://us-east-1-indy.graphassets.com/ActDBC5rvRWeCZlNNnLrDz/cmqtp2tne1ptt07lkj7djn4fy", "June 24, 2026") },
@@ -330,7 +330,7 @@ export const METRO_FINAL_POLICIES: LocalPolicy[] = [
       { id: "ind-formal", kind: "formal", from: 150_000, above: true, text: "Over $150,000, the city takes public bids.", quote: "PUBLIC BIDS (OVER $150,000)", source: once("City of Indianapolis and Marion County Purchasing Manual", "https://us-east-1-indy.graphassets.com/ActDBC5rvRWeCZlNNnLrDz/cmqtp2tne1ptt07lkj7djn4fy", "June 24, 2026") },
       { id: "ind-board", kind: "approval", from: 150_000, above: true, who: "Governing board", text: "The governing board approves a public bid.", quote: "Public Bids require submittal to the governing board for approval", source: once("City of Indianapolis and Marion County Purchasing Manual", "https://us-east-1-indy.graphassets.com/ActDBC5rvRWeCZlNNnLrDz/cmqtp2tne1ptt07lkj7djn4fy", "June 24, 2026") },
     ],
-    missing: ["Who approves up to $150,000.", "Section 10.2 of the manual, on co-op, interlocal, state and GSA contracts."],
+    missing: ["Section 10.2 of the manual, on co-op, interlocal, state and GSA contracts."],
     notes: ["Services follow their own steps with federal money: three quotes from $2,500, qualifications from $50,000 and proposals over $150,000."],
   },
   {

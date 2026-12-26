@@ -91,7 +91,9 @@ async function runOnce(c: Case, fx: Awaited<ReturnType<typeof fixtures>>): Promi
   const key = Boolean(apiKey());
   const only = arg("only");
   const runs = Math.max(1, Number(arg("runs")) || 1);
-  const picked = CASES.filter((c) => (!only || c.id.includes(only) || c.task.includes(only)) && (!has("guards") || c.canned !== undefined));
+  // "--shard 2/4" runs the second quarter of the cases picked, so four processes can share a run.
+  const [part, parts] = (arg("shard") ?? "1/1").split("/").map(Number);
+  const picked = CASES.filter((c) => (!only || c.id.includes(only) || c.task.includes(only)) && (!has("guards") || c.canned !== undefined)).filter((_, i) => i % parts === part - 1);
   const live = picked.filter((c) => c.canned === undefined);
   const skipped = key ? [] : live;
 

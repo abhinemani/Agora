@@ -1,5 +1,5 @@
 {
- "about": "Where each of the 35 Texas and federal rules in the handoff of December 26, 2026 lives in Agora, by record id. `law:` names a line in lib/local-rules.ts and `home:` one in home-rule.json. `new` lists the ones Agora didn't hold before, and `note` is where the row and the law's own words differ. No record was replaced or removed.",
+ "about": "Where each of the 56 Texas and federal rules in the two handoffs of December 26, 2026 lives in Agora, by record id. `law:` names a line in lib/local-rules.ts and `home:` one in home-rule.json. `new` lists the ones Agora didn't hold before, and `note` is where the row and the law's own words differ. No record was replaced or removed. A row with no record names nothing Agora checks, and its note says why.",
  "rules": [
   {
    "id": "TX-CITY-01",
@@ -341,6 +341,205 @@
     "fedx-transit-terms"
    ],
    "note": "The transit agency's own circular (FTA C 4220.1G) is now read. It settles the terms a contract must carry: they can be added to the order. The `ftax-` records in extra.json hold the rest of it."
+  },
+  {
+   "id": "TX-TRANSIT-01",
+   "records": [
+    "txt-small",
+    "txt-source",
+    "txt-emergency",
+    "txt-services"
+   ],
+   "new": []
+  },
+  {
+   "id": "TX-TRANSIT-02",
+   "records": [
+    "txrt-rules"
+   ],
+   "new": [
+    "txrt-rules"
+   ]
+  },
+  {
+   "id": "TX-TRANSIT-03",
+   "records": [],
+   "new": [],
+   "note": "A power to make contracts, not a rule about buying. Nothing in it changes what a purchase needs."
+  },
+  {
+   "id": "TX-TRANSIT-04",
+   "records": [
+    "txt-county-small",
+    "txt-county-source",
+    "txt-county-emergency",
+    "txt-county-services",
+    "txt-county-power",
+    "txt-county-auction"
+   ],
+   "new": []
+  },
+  {
+   "id": "TX-HOSP-01",
+   "records": [
+    "txhx-own"
+   ],
+   "new": [
+    "txhx-own"
+   ]
+  },
+  {
+   "id": "TX-HOSP-02",
+   "records": [
+    "txhx-approval"
+   ],
+   "new": [
+    "txhx-approval"
+   ]
+  },
+  {
+   "id": "TX-TOLL-01",
+   "records": [
+    "txtx-own"
+   ],
+   "new": [
+    "txtx-own"
+   ]
+  },
+  {
+   "id": "TX-TOLL-02",
+   "records": [
+    "txtx-works"
+   ],
+   "new": [
+    "txtx-works"
+   ]
+  },
+  {
+   "id": "TX-REGIONAL-01",
+   "records": [
+    "txr-small",
+    "txr-source",
+    "txr-emergency",
+    "txr-services"
+   ],
+   "new": [
+    "txr-small",
+    "txr-source",
+    "txr-emergency",
+    "txr-services"
+   ]
+  },
+  {
+   "id": "TX-REGIONAL-02",
+   "records": [
+    "txrx-serve"
+   ],
+   "new": [
+    "txrx-serve"
+   ]
+  },
+  {
+   "id": "TX-COOP-06",
+   "records": [
+    "tx-dir"
+   ],
+   "new": []
+  },
+  {
+   "id": "TX-AIRPORT-01",
+   "records": [
+    "txa-small"
+   ],
+   "new": [
+    "txa-small"
+   ],
+   "note": "The law gives the board its owner cities' powers and names no bid limit. The record says the $100,000 figure rests on what the airport itself says it follows."
+  },
+  {
+   "id": "TX-AIRPORT-02",
+   "records": [
+    "txax-consent"
+   ],
+   "new": [
+    "txax-consent"
+   ]
+  },
+  {
+   "id": "TX-AIRPORT-03",
+   "records": [
+    "txa-revenue",
+    "txa-furniture"
+   ],
+   "new": [
+    "txa-revenue",
+    "txa-furniture"
+   ]
+  },
+  {
+   "id": "TX-CHANGE-01",
+   "records": [
+    "txc-small",
+    "law:tx-formal-city",
+    "law:tx-formal-county"
+   ],
+   "new": [],
+   "note": "The $100,000 figures were already on file. A purchase made before September 1, 2025 is answered at $50,000."
+  },
+  {
+   "id": "US-FTA-02",
+   "records": [
+    "fedx-transit",
+    "ftax-multistate",
+    "ftax-notice",
+    "ftax-start"
+   ],
+   "new": [],
+   "note": "The row starts the circular on February 18, 2025. A later federal notice (90 Fed. Reg. 9492) moved that to March 20, 2025, and Agora uses the later one."
+  },
+  {
+   "id": "US-FTA-03",
+   "records": [
+    "fedx-transit-terms"
+   ],
+   "new": [],
+   "note": "The row starts the circular on February 18, 2025. A later federal notice (90 Fed. Reg. 9492) moved that to March 20, 2025, and Agora uses the later one."
+  },
+  {
+   "id": "US-FTA-04",
+   "records": [
+    "ftax-rolling",
+    "ftax-related",
+    "ftax-permitted",
+    "ftax-five"
+   ],
+   "new": [],
+   "note": "The row starts the circular on February 18, 2025. A later federal notice (90 Fed. Reg. 9492) moved that to March 20, 2025, and Agora uses the later one."
+  },
+  {
+   "id": "US-FTA-05",
+   "records": [
+    "ftax-joint"
+   ],
+   "new": [],
+   "note": "The row starts the circular on February 18, 2025. A later federal notice (90 Fed. Reg. 9492) moved that to March 20, 2025, and Agora uses the later one."
+  },
+  {
+   "id": "US-FTA-06",
+   "records": [
+    "ftax-piggyback",
+    "ftax-spare"
+   ],
+   "new": [],
+   "note": "The row starts the circular on February 18, 2025. A later federal notice (90 Fed. Reg. 9492) moved that to March 20, 2025, and Agora uses the later one."
+  },
+  {
+   "id": "US-FTA-07",
+   "records": [
+    "ftax-gsa"
+   ],
+   "new": [],
+   "note": "The row starts the circular on February 18, 2025. A later federal notice (90 Fed. Reg. 9492) moved that to March 20, 2025, and Agora uses the later one."
   }
  ]
 }

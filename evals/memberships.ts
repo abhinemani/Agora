@@ -3,10 +3,14 @@
 
 import { catalogIndex } from "../lib/catalog";
 import { contractsOf, CONTRACT_LISTS, hasEnded, HELD_CONTRACTS } from "../lib/agency-contracts";
+import { getDb } from "../lib/db";
 import { getGovernment } from "../lib/directory";
 import { FACTS, MEMBER_LISTS, MEMBERSHIP_DATA, membershipsOf, metroAgencies, shownToBelong, type MembershipRow } from "../lib/memberships";
 import { programOf } from "../lib/shared-routes";
+import { today } from "../lib/route-facts";
+import type { Asker } from "../lib/rule-lanes";
 import type { EntityType } from "../lib/types";
+import { waysToGet, type Ways } from "../lib/ways-to-get";
 import txshare from "../seed/catalog/source/txshare/contracts.json";
 import type { Case, Check } from "./cases";
 
@@ -14,6 +18,7 @@ const is = <T>(what: string, test: (v: T) => boolean): Check => (r) => (test(r.r
 const of = (name: string, state = "TX", entity: EntityType = "municipality") => membershipsOf({ name, state, entity });
 const row = (rows: MembershipRow[], id: string) => rows.find((r) => r.coop.id === id);
 type Rows = Record<string, MembershipRow[]>;
+type Offers = { chandler: ReturnType<typeof contractsOf> } & Record<"plano" | "glendale" | "douglas" | "jefferson", Ways>;
 
 export const MEMBERSHIP_CASES: Case[] = [
   {
@@ -86,6 +91,34 @@ export const MEMBERSHIP_CASES: Case[] = [
       is<Record<string, ReturnType<typeof contractsOf>>>("the water district's contracts open to other agencies", (v) => v.water.contracts.length === 88 && v.water.contracts.every((c) => c.others_may_use === "yes" && c.supplier && c.number && c.end)),
       is<unknown>("a proposed contract never to read as approved", () => HELD_CONTRACTS.every((c) => !/vote not (checked|shown)/.test(c.vote) || c.status !== "approved")),
       is<unknown>("a link on every contract and list, and none called complete", () => [...HELD_CONTRACTS, ...CONTRACT_LISTS].every((c) => /^https:\/\//.test(c.url)) && CONTRACT_LISTS.every((l) => l.complete !== "complete")),
+    ],
+  },
+  {
+    id: "memberships.guard.offers",
+    task: "rules_read",
+    title: "A contract that has ended, or that nobody can say what it is for, is never offered as a way to buy",
+    canned: {},
+    run: async () => {
+      const ways = (name: string, state: string, entity: EntityType, item: string) => waysToGet(getDb(), { asker: { state, name, key: "", said: "it", read: true, entity, population: null, named: true } as Asker, item, total: 40_000, grant: false });
+      return {
+        chandler: contractsOf({ name: "City of Chandler", state: "AZ" }, "2026-12-26"),
+        // Tarrant County's list is from July 2024 and every end date on it has passed. Its members may use its contracts.
+        plano: await ways("City of Plano", "TX", "municipality", "body scanner"),
+        // Chandler, Maricopa County and Mesa's schools are in Arizona, so no Texas agency is shown them.
+        glendale: await ways("City of Glendale", "AZ", "municipality", "traffic signs"),
+        douglas: await ways("Douglas County", "CO", "county", "public works"),
+        jefferson: await ways("Jefferson County", "CO", "county", "chilled water system replacement"),
+      };
+    },
+    expect: [
+      is<Offers>("Chandler's whole list, with more than half of it past its end date and said so", (v) => v.chandler.contracts.length === 461 && /past the end date on file/.test(v.chandler.caution)),
+      is<Offers>("nothing offered that has ended", (v) => [v.plano, v.glendale, v.douglas, v.jefferson].every((w) => [...w.own.map((o) => o.contract), ...w.neighbors].every((c) => !hasEnded(c, today())))),
+      is<Offers>("a county's ended contracts not offered to its neighbors", (v) => v.plano.neighbors.every((c) => c.agency !== "tx-county-tarrant")),
+      is<Offers>("other agencies' contracts only from the same state", (v) => v.plano.neighbors.every((c) => c.agency.startsWith("tx-")) && v.glendale.neighbors.every((c) => c.agency.startsWith("az-"))),
+      is<Offers>("a department's name never taken for what a contract covers", (v) => v.douglas.own.length === 0),
+      is<Offers>("a 2019 list with no end dates not offered in 2026", (v) => v.jefferson.own.length === 0),
+      is<unknown>("a supplier or a caution on every contract nobody can describe", () => HELD_CONTRACTS.every((c) => !/^not (stated|shown)/i.test(c.covers) || c.covers_unknown)),
+      is<unknown>("an old list, an agenda or an agency's own word never counted as a yes", () => MEMBERSHIP_DATA.facts.every((f) => f.status !== "yes" || !/an old list|a search result|staff memo/.test(f.how))),
     ],
   },
   {

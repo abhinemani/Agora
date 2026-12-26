@@ -242,7 +242,10 @@
    "law": {
     "as": "MD county",
     "state": {
-     "more": [],
+     "more": [
+      "research:MD-COUNTY-01",
+      "research:MD-COUNTY-02"
+     ],
      "not": [
       "route:mdk-small",
       "route:mdk-small-marys",
@@ -551,7 +554,9 @@
    "law": {
     "as": "MD county",
     "state": {
-     "more": [],
+     "more": [
+      "research:MD-COUNTY-02"
+     ],
      "not": [
       "route:mdk-small-marys",
       "route:mdk-somerset-design",
@@ -767,7 +772,8 @@
       "route:wdc-ex-venues",
       "route:wdc-ex-subs",
       "route:wdc-ex-tickets",
-      "research:DC-bids"
+      "research:DC-bids",
+      "research:DC-SPECIAL-01"
      ]
     },
     "federal": {

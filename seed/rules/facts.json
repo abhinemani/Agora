@@ -338,21 +338,73 @@
    "moves": true
   },
   "pa-city-small": {
-   "moves": true
+   "moves": "2028-01-01",
+   "later": [
+    {
+     "from": "2027-01-01",
+     "max": 25200,
+     "covers": "A contract or purchase up to $25,200, without advertising or bidding. The figure is from the state's December 2026 notice, read in a summary.",
+     "quote": "The annual increase in the preliminary adjusted base amounts obtained under paragraphs (3) and (4) shall not exceed 3%.",
+     "cite": "11 Pa.C.S. § 11903.1 on the yearly rise; amount from 56 Pa.B. 7974",
+     "url": "https://www.psats.org/2027-bid-thresholds-announced/"
+    }
+   ]
   },
   "pa-boro-small": {
-   "moves": true
+   "moves": "2028-01-01",
+   "later": [
+    {
+     "from": "2027-01-01",
+     "max": 13600,
+     "covers": "A purchase up to $13,600, with no bids and no set number of quotes. The figure is from the state's December 2026 notice, read in a summary.",
+     "quote": "The annual increase in the preliminary adjusted base amounts obtained under paragraphs (3) and (4) may not exceed 3%.",
+     "cite": "8 Pa.C.S. § 1402 on the yearly rise; amount from 56 Pa.B. 7974",
+     "url": "https://www.psats.org/2027-bid-thresholds-announced/"
+    }
+   ]
   },
   "pa-county-small": {
-   "moves": true
+   "moves": "2028-01-01",
+   "later": [
+    {
+     "from": "2027-01-01",
+     "max": 13600,
+     "covers": "A purchase up to $13,600, with no bids and no set number of quotes. The figure is from the state's December 2026 notice, read in a summary.",
+     "quote": "The annual increase in the preliminary adjusted base amounts obtained under paragraphs (3) and (4) may not exceed 3%.",
+     "cite": "16 Pa.C.S. § 15101 on the yearly rise; amount from 56 Pa.B. 7974",
+     "url": "https://www.psats.org/2027-bid-thresholds-announced/"
+    }
+   ]
   },
   "pa-boro-quotes": {
    "quotes": 3,
-   "moves": true
+   "moves": "2028-01-01",
+   "later": [
+    {
+     "from": "2027-01-01",
+     "min": 13600.01,
+     "max": 25200,
+     "covers": "A purchase over $13,600 and up to $25,200, on three written or telephone quotes. The figure is from the state's December 2026 notice, read in a summary.",
+     "quote": "The annual increase in the preliminary adjusted base amounts obtained under paragraphs (3) and (4) may not exceed 3%.",
+     "cite": "8 Pa.C.S. § 1402 on the yearly rise; amount from 56 Pa.B. 7974",
+     "url": "https://www.psats.org/2027-bid-thresholds-announced/"
+    }
+   ]
   },
   "pa-county-quotes": {
    "quotes": 3,
-   "moves": true
+   "moves": "2028-01-01",
+   "later": [
+    {
+     "from": "2027-01-01",
+     "min": 13600.01,
+     "max": 25200,
+     "covers": "A purchase over $13,600 and up to $25,200, on three written or telephone quotes. The figure is from the state's December 2026 notice, read in a summary.",
+     "quote": "The annual increase in the preliminary adjusted base amounts obtained under paragraphs (3) and (4) may not exceed 3%.",
+     "cite": "16 Pa.C.S. § 15101 on the yearly rise; amount from 56 Pa.B. 7974",
+     "url": "https://www.psats.org/2027-bid-thresholds-announced/"
+    }
+   ]
   },
   "tn-small": {
    "quotes": 3

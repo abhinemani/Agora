@@ -45,6 +45,12 @@ export interface ExtraRule {
   vehicles?: boolean;
   /** The law sets no amount and leaves this agency to write its own buying rules. */
   leaves?: boolean;
+  /** Reaches only a contract that a body outside the state bid. */
+  outside?: boolean;
+  /** A ban that turns on a fact nobody has given, and the fact. */
+  ask?: string;
+  /** Things the ban leaves out, in the law's own list. */
+  unless?: string[];
   /** About taking over a contract another agency bid for itself. */
   assigned?: boolean;
 }
@@ -56,7 +62,7 @@ export const leftToItself = (who: Who): boolean =>
   EXTRA_RULES.some((r) => r.leaves && !r.kind && r.state === who.state && r.entity?.includes(who.entity) && reaches({ only: r.only ?? null, gov: null, entity: who.entity }, who) === "yes");
 
 /** The ones that can ask something of this government's purchases. */
-export const extraRules = (who: Who, on: string): (ExtraLine & Pick<ExtraRule, "kind" | "things">)[] =>
+export const extraRules = (who: Who, on: string): (ExtraLine & Pick<ExtraRule, "kind" | "things" | "unless">)[] =>
   EXTRA_RULES.filter((r) => r.shown && (!r.state || (r.state === who.state && !(who.name && heldPolicy({ name: who.name, state: who.state })?.apart))) && (!r.gov || (who.name && r.gov === (heldPolicy({ name: who.name, state: who.state })?.agency ?? who.name))) && (!r.entity || r.entity.includes(who.entity)) && (!r.since || r.since <= on) && (!r.only || reaches({ only: r.only, gov: null, entity: who.entity }, who) !== "no")).map((r) => ({
-    id: r.id, layer: r.gov ? "local" : r.state ? "state" : "federal", does: r.does, label: r.name, text: r.text, amount: r.amount, route: r.route, legal: r.legal, money: r.money, proof: r.proof, fee: r.fee, check: r.check, lead: r.status === "lead", cite: r.cite, quote: r.quote, source: r.source.dated ? `${r.source.label}, ${r.source.dated}` : r.source.label, url: r.source.url, kind: r.kind, things: r.things, vehicles: r.vehicles, assigned: r.assigned,
+    id: r.id, layer: r.gov ? "local" : r.state ? "state" : "federal", does: r.does, label: r.name, text: r.text, amount: r.amount, route: r.route, legal: r.legal, money: r.money, proof: r.proof, fee: r.fee, check: r.check, lead: r.status === "lead", cite: r.cite, quote: r.quote, source: r.source.dated ? `${r.source.label}, ${r.source.dated}` : r.source.label, url: r.source.url, kind: r.kind, things: r.things, unless: r.unless, outside: r.outside, ask: r.ask, vehicles: r.vehicles, assigned: r.assigned,
   }));

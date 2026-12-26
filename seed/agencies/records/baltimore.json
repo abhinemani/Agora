@@ -99,7 +99,10 @@
    "law": {
     "as": "MD county",
     "state": {
-     "more": [],
+     "more": [
+      "research:MD-COUNTY-01",
+      "research:MD-COUNTY-02"
+     ],
      "not": [
       "route:mdk-small",
       "route:mdk-small-marys",
@@ -286,7 +289,10 @@
    "law": {
     "as": "MD county",
     "state": {
-     "more": [],
+     "more": [
+      "research:MD-COUNTY-01",
+      "research:MD-COUNTY-02"
+     ],
      "not": [
       "route:mdk-small",
       "route:mdk-small-marys",
@@ -588,7 +594,10 @@
    "law": {
     "as": "MD county",
     "state": {
-     "more": [],
+     "more": [
+      "research:MD-COUNTY-01",
+      "research:MD-COUNTY-02"
+     ],
      "not": [
       "route:mdk-small",
       "route:mdk-small-marys",

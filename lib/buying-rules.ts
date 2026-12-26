@@ -77,6 +77,10 @@ export interface ExtraLine {
   lead: boolean;
   vehicles?: boolean;
   assigned?: boolean;
+  /** Reaches only a contract that a body outside the state bid. */
+  outside?: boolean;
+  /** A ban that turns on a fact nobody has given, and the fact. */
+  ask?: string;
   cite: string;
   quote: string | null;
   source: string;

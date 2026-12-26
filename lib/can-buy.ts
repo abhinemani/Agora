@@ -8,7 +8,7 @@ import { rulesFor } from "./buying-rules";
 import { today, type Who } from "./route-facts";
 import { theGov } from "./route-words";
 import { ruleMap, type RuleMap, type SharedFacts } from "./rule-map";
-import { lawsFor, programOf, sharedFacts, type FittedLaw } from "./shared-routes";
+import { lawsFor, leadOf, programOf, sharedFacts, type FittedLaw } from "./shared-routes";
 import type { FundingAnswer } from "./types";
 
 export interface Amount {
@@ -56,10 +56,12 @@ export function canBuy(p: Purchase): Bought {
   const rules = rulesFor({ agency_settings: [] }, { name: who.name ?? "", state: who.state }, limits);
   const funding: FundingAnswer | null = p.money === null ? null : p.money === "local" ? "no" : "yes";
   const programs = (shared?.programs ?? []).flatMap((x) => programOf(who.state, x) ?? []);
+  // Who ran the bid is a fact about the co-op, so it holds in a state whose sharing laws nobody has laid out.
+  const lead = shared && !programs.length && shared.programs.length === 1 ? leadOf(shared.programs[0]) : null;
   const facts = {
     rules, state: who.state, entity: who.entity, row: null, total: counted, item, on, funding, transit: p.money === "transit",
     route: shared ? ("coop" as const) : p.by === "own_contract" ? ("own" as const) : ("open_market" as const),
-    shared: shared && sharedFacts(who, item, programs, shared.facts),
+    shared: shared && sharedFacts(who, item, programs, { ...(lead ? { lead } : {}), ...shared.facts }),
   };
   const map = ruleMap(facts);
   // An exemption somebody has to grant matters only where the law would ask for a bid.

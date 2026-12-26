@@ -177,18 +177,27 @@ const oregon = existsSync(OREGON_FILE)
   ? (JSON.parse(gunzipSync(readFileSync(OREGON_FILE)).toString("utf8")) as { retrieved: string; suppliers: RawSupplier[]; contracts: RawContract[]; products: RawProduct[]; offerings: RawOffering[]; documents: RawDocument[] })
   : null;
 const orSummary = existsSync(join(SRC, "oregon/summary.json")) ? JSON.parse(readFileSync(join(SRC, "oregon/summary.json"), "utf8")) : null;
+// TXShare, the North Central Texas Council of Governments' co-op (npm run import:txshare). It is a co-op like the 13 in the
+// November capture, read later: it gets no state contract fields, and its own retrieval date.
+const TXSHARE_FILE = join(SRC, "txshare/records.json.gz");
+const txshare = existsSync(TXSHARE_FILE)
+  ? (JSON.parse(gunzipSync(readFileSync(TXSHARE_FILE)).toString("utf8")) as { retrieved: string; suppliers: RawSupplier[]; contracts: RawContract[]; products: RawProduct[]; offerings: RawOffering[]; documents: RawDocument[] })
+  : null;
+const txSummary = existsSync(join(SRC, "txshare/summary.json")) ? JSON.parse(readFileSync(join(SRC, "txshare/summary.json"), "utf8")) : null;
 /** The state programs folded in, by program name. */
 const STATE_SOURCES = [njstart && { program: "NJSTART", ...njstart }, hawaii && { program: "Hawaii SPO", ...hawaii }, arkansas && { program: "Arkansas OSP", ...arkansas }, newYork && { program: "NYS OGS", ...newYork }, epc && { program: "Empire Procure Connect", ...epc }, oregon && { program: "OregonBuys", ...oregon }].filter(<T,>(x: T | null): x is T => Boolean(x));
 const STATE_PROGRAMS = new Set(["NJSTART", "Hawaii SPO", "Arkansas OSP", "NYS OGS", "NY Preferred Source", "Empire Procure Connect", "OregonBuys"]);
 const arSummary = existsSync(join(SRC, "arkansas/summary.json")) ? JSON.parse(readFileSync(join(SRC, "arkansas/summary.json"), "utf8")) : null;
-for (const src of STATE_SOURCES) {
+const ADDED_SOURCES = [...STATE_SOURCES, ...(txshare ? [{ program: "TXShare", ...txshare }] : [])];
+for (const src of ADDED_SOURCES) {
   rawSuppliers.push(...src.suppliers);
   rawContracts.push(...src.contracts);
   rawProducts.push(...src.products);
   rawOfferings.push(...src.offerings);
   rawDocuments.push(...src.documents);
 }
-const stateCount = (k: "suppliers" | "contracts" | "products" | "offerings" | "documents") => STATE_SOURCES.reduce((n, s) => n + s[k].length, 0);
+/** Records that came from a source other than the 13 co-ops' capture. */
+const addedCount = (k: "suppliers" | "contracts" | "products" | "offerings" | "documents") => ADDED_SOURCES.reduce((n, s) => n + s[k].length, 0);
 const hiSummary = existsSync(join(SRC, "hawaii/summary.json")) ? JSON.parse(readFileSync(join(SRC, "hawaii/summary.json"), "utf8")) : null;
 const njSummary = existsSync(join(SRC, "njstart/summary.json")) ? JSON.parse(readFileSync(join(SRC, "njstart/summary.json"), "utf8")) : null;
 
@@ -275,6 +284,7 @@ const COOP_ID: Record<string, string> = {
   "NY Preferred Source": "state_ny_ps",
   "Empire Procure Connect": "trx_epc",
   OregonBuys: "state_or",
+  TXShare: "coop_txshare",
 };
 
 // ------------------------------------------------------------------ suppliers: one record per company
@@ -293,7 +303,7 @@ function supplierKey(name: string): string {
 const dbaOf = (name: string) => name.match(/\bd\/?b\/?a\b\.?\s+(.+)$/i)?.[1]?.trim() ?? null;
 
 /** A company website, or nothing when the "website" is a platform or a co-op's own page. */
-const NOT_A_COMPANY = /(^|\.)(gsa\.gov|gsaadvantage\.gov|tips-usa\.com|peppm\.org|sourcewell(-mn)?\.(gov|org)|omniapartners\.com|naspovaluepoint\.org|buyboard\.com|hgacbuy\.org|equalisgroup\.org|1gpa\.org|choicepartners\.org|nppgov\.com|eandi\.org|facebook\.com|linkedin\.com|google\.com|gmail\.com|yahoo\.com|outlook\.com|wixsite\.com|squarespace\.com|godaddysites\.com)$/;
+const NOT_A_COMPANY = /(^|\.)(gsa\.gov|gsaadvantage\.gov|tips-usa\.com|peppm\.org|sourcewell(-mn)?\.(gov|org)|omniapartners\.com|naspovaluepoint\.org|buyboard\.com|hgacbuy\.org|equalisgroup\.org|1gpa\.org|choicepartners\.org|nppgov\.com|txshare\.org|nctcog\.org|eandi\.org|facebook\.com|linkedin\.com|google\.com|gmail\.com|yahoo\.com|outlook\.com|wixsite\.com|squarespace\.com|godaddysites\.com)$/;
 const site = (w: string) => {
   const d = normalizeDomain(w).replace(/:\d+$/, "");
   return d.includes(".") && !NOT_A_COMPANY.test(d) ? d : "";
@@ -1025,7 +1035,7 @@ for (const [what, rows] of [["suppliers", suppliers], ["contracts", contracts], 
   if (repeated.length) throw new Error(`${repeated.length} ${what} share an id with another: ${repeated.slice(0, 5).join(", ")}`);
 }
 
-const catalog = { version: 1, retrieved: RETRIEVED, state_retrieved: Object.fromEntries(STATE_SOURCES.map((s) => [s.program, s.retrieved])), suppliers, contracts, products, offerings, documents, awarded };
+const catalog = { version: 1, retrieved: RETRIEVED, state_retrieved: Object.fromEntries(ADDED_SOURCES.map((s) => [s.program, s.retrieved])), suppliers, contracts, products, offerings, documents, awarded };
 mkdirSync(join(ROOT, "seed/catalog"), { recursive: true });
 writeFileSync(join(ROOT, "seed/catalog/catalog.json.gz"), gzipSync(JSON.stringify(catalog), { level: 9 }));
 
@@ -1133,13 +1143,13 @@ const multiCoop = suppliers.filter((s) => s.coops.filter((c) => c !== "GSA MAS" 
 const sheetServed = offerings.filter((o) => o.id.startsWith("off_dp_"));
 const insights = {
   retrieved: RETRIEVED,
-  // The 13 co-ops' capture alone; the state programs' counts are under njstart and hawaii.
+  // The 13 co-ops' capture alone; every other source's counts are under its own name.
   source_counts: {
-    suppliers: rawSuppliers.length - stateCount("suppliers"),
-    contracts: rawContracts.length - stateCount("contracts"),
-    products: rawProducts.length - stateCount("products"),
-    offerings: rawOfferings.length - stateCount("offerings"),
-    documents: rawDocuments.length - stateCount("documents"),
+    suppliers: rawSuppliers.length - addedCount("suppliers"),
+    contracts: rawContracts.length - addedCount("contracts"),
+    products: rawProducts.length - addedCount("products"),
+    offerings: rawOfferings.length - addedCount("offerings"),
+    documents: rawDocuments.length - addedCount("documents"),
   },
   cleanup: {
     gsa_contracts: contracts.filter((c) => c.coop === "GSA MAS").length,
@@ -1201,6 +1211,10 @@ const insights = {
     classes_used: new Set(contracts.flatMap((c) => c.nigp?.classes ?? [])).size,
     priced_offerings_coded: offerings.filter((o) => o.nigp).length,
     top_classes: Object.entries(contracts.reduce<Record<string, number>>((m, c) => { for (const k of c.nigp?.classes ?? []) m[k] = (m[k] ?? 0) + 1; return m; }, {})).sort((a, b) => b[1] - a[1]).slice(0, 12),
+  },
+  txshare: txSummary && {
+    ...txSummary,
+    suppliers_shared_with_coops: suppliers.filter((s) => s.coops.includes("TXShare") && s.coops.some((c) => c !== "TXShare" && !STATE_PROGRAMS.has(c))).length,
   },
   oregon: orSummary && {
     ...orSummary,

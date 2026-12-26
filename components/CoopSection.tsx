@@ -91,7 +91,7 @@ export function CoopContracts({ section, requestId, onMembershipChange, refs, qu
 
       {section.catalog && (
         <p className="mt-4 text-ui-4xs text-slate">
-          Includes contracts from 13 co-ops' public directories{state.length ? ` and ${[...new Set(state.map((h) => h.coop))].join(" and ")}` : ""}, retrieved {new Date(`${section.catalog.retrieved}T12:00:00Z`).toLocaleDateString("en-US", { month: "long", day: "numeric", year: "numeric" })}.{" "}
+          Includes contracts from 14 co-ops' public directories{state.length ? ` and ${[...new Set(state.map((h) => h.coop))].join(" and ")}` : ""}, retrieved {new Date(`${section.catalog.retrieved}T12:00:00Z`).toLocaleDateString("en-US", { month: "long", day: "numeric", year: "numeric" })} or later.{" "}
           <a href="/data#catalog" className="underline">
             About the co-op catalog
           </a>

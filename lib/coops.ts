@@ -162,6 +162,7 @@ export const PUBLISHED_COOPS: Coop[] = [
   published("coop_kpn", "Keystone Purchasing Network", "https://www.kpn.org", "No bulk roster. Known from agencies' procurement pages and published awards."),
   published("coop_nppgov", "NPPGov", "https://nppgov.com", "No bulk roster. Known from agencies' procurement pages and published purchases."),
   published("coop_peppm", "PEPPM", "https://www.peppm.org", "Eligibility list names entity classes, not members. Known from agencies' procurement pages."),
+  published("coop_txshare", "TXShare", "https://www.txshare.org", "The North Central Texas Council of Governments' co-op. Its published list of participating organizations was read December 26, 2026."),
   published("coop_mmcap", "MMCAP Infuse", "https://mmcap.org", "Roster restricted to authenticated portals. Known from agencies' procurement pages."),
 ];
 

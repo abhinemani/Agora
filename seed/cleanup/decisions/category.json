@@ -19148,5 +19148,370 @@
   "pick": "Professional services",
   "confidence": "medium",
   "reason": "Based on title and program headings"
+ },
+ "title:9-1-1 artificial intelligence translation, transcription, and quality control services": {
+  "pick": "Software and services",
+  "confidence": "high",
+  "reason": "TXShare contract title"
+ },
+ "title:9-1-1 learning management systems": {
+  "pick": "Software and services",
+  "confidence": "high",
+  "reason": "TXShare contract title"
+ },
+ "title:9-1-1 telecommunications fee audit and compliance services": {
+  "pick": "Professional services",
+  "confidence": "medium",
+  "reason": "TXShare contract title"
+ },
+ "title:ai-enabled robotic solutions for public sector operations": {
+  "pick": "IT hardware",
+  "confidence": "low",
+  "reason": "TXShare contract title"
+ },
+ "title:advanced metering infrastructure (ami)": {
+  "pick": "Public works materials",
+  "confidence": "medium",
+  "reason": "TXShare contract title"
+ },
+ "title:ambulance debt collections and billing services": {
+  "pick": "Professional services",
+  "confidence": "high",
+  "reason": "TXShare contract title"
+ },
+ "title:animal care supplies": {
+  "pick": "Other",
+  "confidence": "low",
+  "reason": "TXShare contract title"
+ },
+ "title:aquatic staffing, training, operations, and related services": {
+  "pick": "Professional services",
+  "confidence": "low",
+  "reason": "TXShare contract title"
+ },
+ "title:artificial intelligence (ai) building and plan review software": {
+  "pick": "Software and services",
+  "confidence": "high",
+  "reason": "TXShare contract title"
+ },
+ "title:artificial intelligence (ai) consultancy services": {
+  "pick": "Professional services",
+  "confidence": "high",
+  "reason": "TXShare contract title"
+ },
+ "title:artificial intelligence (ai) governance, compliance, and enablement platform": {
+  "pick": "Software and services",
+  "confidence": "high",
+  "reason": "TXShare contract title"
+ },
+ "title:artificial intelligence (ai) solutions for public sector entities": {
+  "pick": "Software and services",
+  "confidence": "high",
+  "reason": "TXShare contract title"
+ },
+ "title:audience engagement and marketing strategy consulting services": {
+  "pick": "Professional services",
+  "confidence": "high",
+  "reason": "TXShare contract title"
+ },
+ "title:automatic external defibrillator": {
+  "pick": "Safety and uniforms",
+  "confidence": "medium",
+  "reason": "TXShare contract title"
+ },
+ "title:automatic gate maintenance and repair services": {
+  "pick": "Facilities and MRO",
+  "confidence": "medium",
+  "reason": "TXShare contract title"
+ },
+ "title:background check services": {
+  "pick": "Professional services",
+  "confidence": "medium",
+  "reason": "TXShare contract title"
+ },
+ "title:bicycle safety infrastructure": {
+  "pick": "Public works materials",
+  "confidence": "medium",
+  "reason": "TXShare contract title"
+ },
+ "title:biosolid recycling and related treatment plant services": {
+  "pick": "Professional services",
+  "confidence": "medium",
+  "reason": "TXShare contract title"
+ },
+ "title:building restoration and remediation services": {
+  "pick": "Facilities and MRO",
+  "confidence": "medium",
+  "reason": "TXShare contract title"
+ },
+ "title:charter bus services": {
+  "pick": "Professional services",
+  "confidence": "medium",
+  "reason": "TXShare contract title"
+ },
+ "title:compensation study services": {
+  "pick": "Professional services",
+  "confidence": "high",
+  "reason": "TXShare contract title"
+ },
+ "title:concrete pavement grinding services": {
+  "pick": "Public works materials",
+  "confidence": "high",
+  "reason": "TXShare contract title"
+ },
+ "title:contract lifecycle management": {
+  "pick": "Software and services",
+  "confidence": "high",
+  "reason": "TXShare contract title"
+ },
+ "title:dbits - application development": {
+  "pick": "Software and services",
+  "confidence": "high",
+  "reason": "TXShare contract title"
+ },
+ "title:dbits - application maintenance and support": {
+  "pick": "Software and services",
+  "confidence": "high",
+  "reason": "TXShare contract title"
+ },
+ "title:dbits - business intelligence": {
+  "pick": "Software and services",
+  "confidence": "high",
+  "reason": "TXShare contract title"
+ },
+ "title:dbits - data management, analytics, and automation": {
+  "pick": "Software and services",
+  "confidence": "high",
+  "reason": "TXShare contract title"
+ },
+ "title:dbits - enterprise architecture": {
+  "pick": "Software and services",
+  "confidence": "high",
+  "reason": "TXShare contract title"
+ },
+ "title:dbits - geospatial software and data support": {
+  "pick": "Software and services",
+  "confidence": "high",
+  "reason": "TXShare contract title"
+ },
+ "title:dbits - kentico maintenance and support": {
+  "pick": "Software and services",
+  "confidence": "high",
+  "reason": "TXShare contract title"
+ },
+ "title:dbits - laserfiche maintenance and support": {
+  "pick": "Software and services",
+  "confidence": "high",
+  "reason": "TXShare contract title"
+ },
+ "title:dbits - microsoft maintenance and support": {
+  "pick": "Software and services",
+  "confidence": "high",
+  "reason": "TXShare contract title"
+ },
+ "title:dbits - project management": {
+  "pick": "Software and services",
+  "confidence": "medium",
+  "reason": "TXShare contract title"
+ },
+ "title:dbits - smartsheet maintenance and support": {
+  "pick": "Software and services",
+  "confidence": "high",
+  "reason": "TXShare contract title"
+ },
+ "title:dbits - technology upgrade, migration, and transformation": {
+  "pick": "Software and services",
+  "confidence": "high",
+  "reason": "TXShare contract title"
+ },
+ "title:document management solutions": {
+  "pick": "Software and services",
+  "confidence": "medium",
+  "reason": "TXShare contract title"
+ },
+ "title:early warning flood management software, hardware and related services": {
+  "pick": "Software and services",
+  "confidence": "medium",
+  "reason": "TXShare contract title"
+ },
+ "title:electric motors/pumps, repair & service": {
+  "pick": "Facilities and MRO",
+  "confidence": "medium",
+  "reason": "TXShare contract title"
+ },
+ "title:electronic console cleaning services": {
+  "pick": "Facilities and MRO",
+  "confidence": "low",
+  "reason": "TXShare contract title"
+ },
+ "title:electronic devices with related equipment and technology": {
+  "pick": "IT hardware",
+  "confidence": "medium",
+  "reason": "TXShare contract title"
+ },
+ "title:electronic invoicing and reporting": {
+  "pick": "Software and services",
+  "confidence": "medium",
+  "reason": "TXShare contract title"
+ },
+ "title:electronic warrant payment services": {
+  "pick": "Professional services",
+  "confidence": "medium",
+  "reason": "TXShare contract title"
+ },
+ "title:employee assistance program services": {
+  "pick": "Professional services",
+  "confidence": "medium",
+  "reason": "TXShare contract title"
+ },
+ "title:enterprise resource planning consultancy services": {
+  "pick": "Professional services",
+  "confidence": "high",
+  "reason": "TXShare contract title"
+ },
+ "title:enterprise resource planning software solutions": {
+  "pick": "Software and services",
+  "confidence": "high",
+  "reason": "TXShare contract title"
+ },
+ "title:executive search and recruitment services": {
+  "pick": "Professional services",
+  "confidence": "medium",
+  "reason": "TXShare contract title"
+ },
+ "title:fire inspection services fire hoses, pumps, nozzles, aerial & ground ladders": {
+  "pick": "Safety and uniforms",
+  "confidence": "high",
+  "reason": "TXShare contract title"
+ },
+ "title:grant management and consulting services": {
+  "pick": "Professional services",
+  "confidence": "high",
+  "reason": "TXShare contract title"
+ },
+ "title:gunshot detection systems": {
+  "pick": "Safety and uniforms",
+  "confidence": "medium",
+  "reason": "TXShare contract title"
+ },
+ "title:healthcare benefits brokerage, consulting, and ancillary services": {
+  "pick": "Professional services",
+  "confidence": "high",
+  "reason": "TXShare contract title"
+ },
+ "title:library books and print periodicals": {
+  "pick": "Other",
+  "confidence": "medium",
+  "reason": "TXShare contract title"
+ },
+ "title:ng9-1-1 call handling system, data analytics, dispatch mapping, and ancillary services": {
+  "pick": "Software and services",
+  "confidence": "medium",
+  "reason": "TXShare contract title"
+ },
+ "title:night vision systems": {
+  "pick": "Safety and uniforms",
+  "confidence": "medium",
+  "reason": "TXShare contract title"
+ },
+ "title:office and classroom furniture with installation and related services": {
+  "pick": "Furniture",
+  "confidence": "high",
+  "reason": "TXShare contract title"
+ },
+ "title:other post-employment benefits": {
+  "pick": "Professional services",
+  "confidence": "medium",
+  "reason": "TXShare contract title"
+ },
+ "title:pavement analysis services": {
+  "pick": "Professional services",
+  "confidence": "medium",
+  "reason": "TXShare contract title"
+ },
+ "title:police & first responder uniforms": {
+  "pick": "Safety and uniforms",
+  "confidence": "medium",
+  "reason": "TXShare contract title"
+ },
+ "title:print, graphic design, and promotional products services": {
+  "pick": "Professional services",
+  "confidence": "medium",
+  "reason": "TXShare contract title"
+ },
+ "title:property cleanup, tree trimming and debris removal services": {
+  "pick": "Facilities and MRO",
+  "confidence": "medium",
+  "reason": "TXShare contract title"
+ },
+ "title:public hazard alerting system": {
+  "pick": "Safety and uniforms",
+  "confidence": "low",
+  "reason": "TXShare contract title"
+ },
+ "title:public safety strategic consulting": {
+  "pick": "Professional services",
+  "confidence": "high",
+  "reason": "TXShare contract title"
+ },
+ "title:public sector procurement consulting": {
+  "pick": "Professional services",
+  "confidence": "high",
+  "reason": "TXShare contract title"
+ },
+ "title:road and highway asset management software": {
+  "pick": "Software and services",
+  "confidence": "high",
+  "reason": "TXShare contract title"
+ },
+ "title:roadway materials": {
+  "pick": "Public works materials",
+  "confidence": "medium",
+  "reason": "TXShare contract title"
+ },
+ "title:roadway workzone data reporting services": {
+  "pick": "Software and services",
+  "confidence": "low",
+  "reason": "TXShare contract title"
+ },
+ "title:self-contained breathing apparatuses, related accessories, and services": {
+  "pick": "Safety and uniforms",
+  "confidence": "high",
+  "reason": "TXShare contract title"
+ },
+ "title:smart surfaces - cool pavement": {
+  "pick": "Public works materials",
+  "confidence": "medium",
+  "reason": "TXShare contract title"
+ },
+ "title:solar energy consulting services": {
+  "pick": "Professional services",
+  "confidence": "high",
+  "reason": "TXShare contract title"
+ },
+ "title:technical skills training": {
+  "pick": "Professional services",
+  "confidence": "high",
+  "reason": "TXShare contract title"
+ },
+ "title:vehicle wrapping, decals, and related signage": {
+  "pick": "Fleet and parts",
+  "confidence": "medium",
+  "reason": "TXShare contract title"
+ },
+ "title:water storage tank inspection & cleaning services": {
+  "pick": "Facilities and MRO",
+  "confidence": "low",
+  "reason": "TXShare contract title"
+ },
+ "title:waterworks and wastewater construction materials": {
+  "pick": "Public works materials",
+  "confidence": "medium",
+  "reason": "TXShare contract title"
+ },
+ "title:work boots": {
+  "pick": "Safety and uniforms",
+  "confidence": "high",
+  "reason": "TXShare contract title"
  }
 }

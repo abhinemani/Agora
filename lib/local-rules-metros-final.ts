@@ -94,9 +94,12 @@ export const METRO_FINAL_POLICIES: LocalPolicy[] = [
     rules: [
       { id: "hnr-director", kind: "approval", from: 0, above: false, who: "Purchasing director", text: "The purchasing director awards contracts, except construction expected to cost over $200,000 and professional services over $80,000.", quote: "expected to exceed $200,000.00", source: read("Henrico County Code, chapter 16, Public Procurement", "https://henrico.gov/pdfs/countyattorney/Chpt016PublicProcurement.pdf", "May 29, 2024") },
       { id: "hnr-coop", kind: "coop", from: null, above: false, text: "The county can buy from another public body's contract if its solicitation said it was a cooperative procurement.", quote: "specified that the procurement was a cooperative procurement", source: read("Henrico County Code, chapter 16, Public Procurement", "https://henrico.gov/pdfs/countyattorney/Chpt016PublicProcurement.pdf", "May 29, 2024") },
+      { id: "hnr-one", kind: "quotes", from: 0, above: false, quotes: 1, text: "Up to $10,000, the department asks for one quote, spoken or written.", quote: "Departments shall solicit a minimum of one (1) quote/proposal (written or oral).", source: read("Henrico County Purchasing, Frequently Asked Questions", "https://henrico.us/finance/divisions/purchasing/frequently-asked-questions/", null) },
+      { id: "hnr-four", kind: "quotes", from: 10_000, above: true, quotes: 4, text: "Over $10,000 and up to $200,000, the county asks for four written quotes, one from a county, small, women-owned or minority-owned business. Over $100,000, the Purchasing Division does it.", quote: "Departments shall solicit a minimum of four (4) written quotes/proposals.", source: read("Henrico County Purchasing, Frequently Asked Questions", "https://henrico.us/finance/divisions/purchasing/frequently-asked-questions/", null) },
+      { id: "hnr-formal", kind: "formal", from: 200_000, above: true, text: "Over $200,000, the Purchasing Division takes formal bids or proposals. The line for professional services is $80,000.", quote: "Purchases greater than $200,000 The Purchasing Division completes a formal IFB", source: read("Henrico County Purchasing, Frequently Asked Questions", "https://henrico.us/finance/divisions/purchasing/frequently-asked-questions/", null) },
     ],
-    missing: ["Quote and bid amounts for goods and services. The county's code points to state law, and its procurement manual wasn't found."],
-    notes: [],
+    missing: [],
+    notes: ["For professional services, one written proposal is enough up to $10,000, and four firms are asked up to $80,000."],
   },
   {
     agency: "City of Rochester", state: "NY", entity: "municipality", metro: "Rochester", read_on: "2026-12-26", main: read("City of Rochester Purchasing Law page", "https://cityofrochester.gov/purchasinglaw", null),
@@ -353,13 +356,13 @@ export const METRO_FINAL_POLICIES: LocalPolicy[] = [
     notes: ["The page shows no date."],
   },
   {
-    agency: "City of Philadelphia", state: "PA", entity: "municipality", metro: "Philadelphia", read_on: "2026-12-26", main: once("City of Philadelphia Types of Contracts page", "https://www.phila.gov/departments/procurement-department/contracts-information/types-of-contracts/", "September 6, 2019"),
+    agency: "City of Philadelphia", state: "PA", entity: "municipality", metro: "Philadelphia", read_on: "2026-12-26", main: read("City of Philadelphia, Introducing the Local Business Purchasing Initiative", "https://www.phila.gov/2020-06-17-introducing-the-local-business-purchasing-initiative/", "June 17, 2020"),
     rules: [
-      { id: "phc-informal", kind: "quotes", from: 500, above: true, quotes: null, text: "Over $500 and under $34,000, the city takes informal bids.", quote: "Bids with an expected value less than $34,000, but greater than $500.", source: once("City of Philadelphia Types of Contracts page", "https://www.phila.gov/departments/procurement-department/contracts-information/types-of-contracts/", "September 6, 2019") },
-      { id: "phc-formal", kind: "formal", from: 34_000, above: false, text: "At $34,000 or more, the city takes sealed bids.", quote: "Competitive, sealed bids with an expected value of $34,000 or more.", source: once("City of Philadelphia Types of Contracts page", "https://www.phila.gov/departments/procurement-department/contracts-information/types-of-contracts/", "September 6, 2019") },
+      { id: "phc-informal", kind: "quotes", from: 500, above: true, quotes: null, text: "Over $500 and under $75,000, the city takes informal bids. For a certified Local Business Entity, that runs to $100,000.", quote: "raised the threshold when a formal Request for Proposals or bids is required from $34,000 to $75,000 for all businesses and from $34,000 to $100,000 for certified Local Business Entities (LBEs).", source: read("City of Philadelphia, Introducing the Local Business Purchasing Initiative", "https://www.phila.gov/2020-06-17-introducing-the-local-business-purchasing-initiative/", "June 17, 2020") },
+      { id: "phc-formal", kind: "formal", from: 75_000, above: false, text: "At $75,000 or more, the city takes formal bids or proposals. The line is $100,000 for certified local businesses.", quote: "raised the threshold when a formal Request for Proposals or bids is required from $34,000 to $75,000 for all businesses and from $34,000 to $100,000 for certified Local Business Entities (LBEs).", source: read("City of Philadelphia, Introducing the Local Business Purchasing Initiative", "https://www.phila.gov/2020-06-17-introducing-the-local-business-purchasing-initiative/", "June 17, 2020") },
     ],
     missing: ["Whether a purchase of $500 or less needs a quote.", "Who approves by amount, and whether the city can use co-ops. The charter and code are on a site closed to automated readers."],
-    notes: ["The page is from 2019. Ask whether its amounts have changed."],
+    notes: ["Voters raised the line from $34,000 in November 2019, from July 1, 2020. Older city pages still print $34,000, and the $500 comes from one of them.", "The charter is said to raise the $75,000 each year with prices, so ask for this year's figure."],
   },
   {
     agency: "City of Pittsburgh", state: "PA", entity: "municipality", metro: "Pittsburgh", read_on: "2026-12-26", main: read("Pittsburgh City Controller, City Contracting & Waiver Procedures", "https://www.pittsburghpa.gov/files/assets/city/v/1/controller/documents/25256_waivers__contracts_report_final_with_cover_1.pdf", "June 2024"),

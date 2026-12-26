@@ -400,6 +400,175 @@
      "read": "checked"
     },
     {
+     "id": "route:sea-r-ads",
+     "topic": "exempt",
+     "text": "A Seattle department can buy advertising without bids.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The director of finance and administrative services lets the department decide, with no dollar limit.",
+     "quote": "The cost of discretionary advertising in printed, audio, visual, and electronic media.",
+     "cite": "Rule FAS-01-15 § IV(1)",
+     "url": "https://seattle.gov/documents/departments/fas/rules/cf-320017-fas-01-15.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:sea-r-experts",
+     "topic": "exempt",
+     "text": "A Seattle department can hire arbitrators and expert witnesses without bids.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The director of finance and administrative services lets the department decide, with no dollar limit.",
+     "quote": "Payments for arbitration and litigation services, witness expenses, or expert witness services",
+     "cite": "Rule FAS-01-15 § IV(3)",
+     "url": "https://seattle.gov/documents/departments/fas/rules/cf-320017-fas-01-15.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:sea-r-art",
+     "topic": "exempt",
+     "text": "A Seattle department can buy artwork and pay performers without bids.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The director of finance and administrative services lets the department decide, with no dollar limit.",
+     "quote": "Costs for artwork, artist work and services including art conservation, and payments to performing artists.",
+     "cite": "Rule FAS-01-15 § IV(4)",
+     "url": "https://seattle.gov/documents/departments/fas/rules/cf-320017-fas-01-15.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:sea-r-governments",
+     "topic": "exempt",
+     "text": "A Seattle department can pay another government’s taxes, permits and fees without bids.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The director of finance and administrative services lets the department decide, with no dollar limit.",
+     "quote": "Payments made to other government jurisdictions including but not limited to taxes, claims, permit fees and other assessments levied by governmental agencies.",
+     "cite": "Rule FAS-01-15 § IV(10)",
+     "url": "https://seattle.gov/documents/departments/fas/rules/cf-320017-fas-01-15.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:sea-r-shipping",
+     "topic": "exempt",
+     "text": "A Seattle department can buy shipping, delivery and postage without bids.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The director of finance and administrative services lets the department decide, with no dollar limit.",
+     "quote": "Payments of freight and shipping costs, all types of delivery services, legal messengers, international custom fees, and postage.",
+     "cite": "Rule FAS-01-15 § IV(11)",
+     "url": "https://seattle.gov/documents/departments/fas/rules/cf-320017-fas-01-15.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:sea-r-insurance",
+     "topic": "exempt",
+     "text": "A Seattle department can buy insurance without bids.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The director of finance and administrative services lets the department decide, with no dollar limit.",
+     "quote": "All insurance costs such as, but not limited to general liability insurance, fraud insurance, any premiums, service fees and similar.",
+     "cite": "Rule FAS-01-15 § IV(13)",
+     "url": "https://seattle.gov/documents/departments/fas/rules/cf-320017-fas-01-15.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:sea-r-dues",
+     "topic": "exempt",
+     "text": "A Seattle department can pay professional dues and licenses without bids.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The director of finance and administrative services lets the department decide, with no dollar limit.",
+     "quote": "Payment of professional dues, memberships, professional licenses, accreditation and certifications.",
+     "cite": "Rule FAS-01-15 § IV(18)",
+     "url": "https://seattle.gov/documents/departments/fas/rules/cf-320017-fas-01-15.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:sea-r-subscriptions",
+     "topic": "exempt",
+     "text": "A Seattle department can buy publications without bids.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The director of finance and administrative services lets the department decide, with no dollar limit.",
+     "quote": "Publications and subscription costs for subscriptions, newspapers, magazines, electronic publications",
+     "cite": "Rule FAS-01-15 § IV(19)",
+     "url": "https://seattle.gov/documents/departments/fas/rules/cf-320017-fas-01-15.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:sea-r-instructors",
+     "topic": "exempt",
+     "text": "A Seattle department can hire referees and class instructors without bids.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The director of finance and administrative services lets the department decide, with no dollar limit.",
+     "quote": "Payment to referees, trainers and instructors for programs offered to the public.",
+     "cite": "Rule FAS-01-15 § IV(20)",
+     "url": "https://seattle.gov/documents/departments/fas/rules/cf-320017-fas-01-15.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:sea-r-training",
+     "topic": "exempt",
+     "text": "A Seattle department can pay for staff training and conferences without bids.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The director of finance and administrative services lets the department decide, with no dollar limit.",
+     "quote": "Payment of education, training and convention expenses for City employees.",
+     "cite": "Rule FAS-01-15 § IV(25)",
+     "url": "https://seattle.gov/documents/departments/fas/rules/cf-320017-fas-01-15.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:sea-r-utilities",
+     "topic": "exempt",
+     "text": "A Seattle department can pay for utilities, phones and internet without bids.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The director of finance and administrative services lets the department decide, with no dollar limit.",
+     "quote": "Utility payments, including but not limited to water, electricity, solid waste services, outsourced utility operations, natural gas, cable TV, internet services, cell phones, telephone and other telecommunications services.",
+     "cite": "Rule FAS-01-15 § IV(26)",
+     "url": "https://seattle.gov/documents/departments/fas/rules/cf-320017-fas-01-15.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:sea-r-animals",
+     "topic": "exempt",
+     "text": "A Seattle department can buy service animals and their care without bids.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The director of finance and administrative services lets the department decide, with no dollar limit.",
+     "quote": "All costs for service animals, including purchase and expenses.",
+     "cite": "Rule FAS-01-15 § IV(28)",
+     "url": "https://seattle.gov/documents/departments/fas/rules/cf-320017-fas-01-15.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:sea-r-translation",
+     "topic": "exempt",
+     "text": "A Seattle department can hire translators and interpreters without bids.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The director of finance and administrative services lets the department decide, with no dollar limit.",
+     "quote": "Translation and interpretation services provided by individuals or others.",
+     "cite": "Rule FAS-01-15 § IV(33)",
+     "url": "https://seattle.gov/documents/departments/fas/rules/cf-320017-fas-01-15.pdf",
+     "read": "checked"
+    },
+    {
      "id": "policy:sea-quotes",
      "topic": "amount",
      "text": "Over $10,000 and under $71,000, it gets three quotes.",
@@ -596,6 +765,13 @@
      "url": "https://www.seattle.gov/documents/Departments/FAS/PurchasingAndContracting/Purchasing/fascpcsbidsthresholdstable.pdf",
      "dated": "2026",
      "saved_as": "seed/rules/source/wa-seattle-bid-thresholds-table.pdf",
+     "read": "checked"
+    },
+    {
+     "label": "City of Seattle Rule FAS-01-15, Exceptions to City Purchases",
+     "url": "https://seattle.gov/documents/departments/fas/rules/cf-320017-fas-01-15.pdf",
+     "dated": "February 13, 2015",
+     "saved_as": "research/documents/seattle/city-of-seattle-fas-rule-01-15-cf-320017.pdf",
      "read": "checked"
     },
     {
@@ -1013,8 +1189,15 @@
    },
    "limits": [
     {
-     "amount": "Up to $75,000",
+     "amount": "Up to $40,000",
      "from": 0,
+     "needs": "Not on file: ask purchasing",
+     "set_by": [],
+     "approver": null
+    },
+    {
+     "amount": "Over $40,000, up to $75,000",
+     "from": 40000,
      "needs": "Not on file: ask purchasing",
      "set_by": [],
      "approver": null
@@ -1039,6 +1222,45 @@
     }
    ],
    "local_rules": [
+    {
+     "id": "policy:sps-services",
+     "topic": "paper",
+     "text": "Services under $40,000 need no competition, unless federal money pays. From $40,000 to $75,000, the district can take quotes or informal proposals. At $75,000 or more, it advertises.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "competition is not required under $40,000, except for contracts paid using federal grant funds.",
+     "cite": null,
+     "url": "https://www.seattleschools.org/wp-content/uploads/2021/08/6220SP.D.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:sps-roster",
+     "topic": "paper",
+     "text": "Goods up to $75,000 can come from the state vendor roster, and works under $350,000 from its small works roster.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "This is an informal procurement process and may be used for contracts up to $75,000.",
+     "cite": null,
+     "url": "https://www.seattleschools.org/wp-content/uploads/2025/11/6222SP.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:sps-r-sole",
+     "topic": "special",
+     "text": "The district can buy unique or sole source services without competition.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Competition is not required for contracts for unique items, or sole source services",
+     "cite": "Procedure 6220SP.D § II.E.2(d)",
+     "url": "https://www.seattleschools.org/wp-content/uploads/2021/08/6220SP.D.pdf",
+     "read": "checked"
+    },
     {
      "id": "policy:sps-board",
      "topic": "approve",
@@ -1195,6 +1417,20 @@
    },
    "documents": [
     {
+     "label": "Seattle Public Schools Procedure 6220SP.D, Contracting for Services",
+     "url": "https://www.seattleschools.org/wp-content/uploads/2021/08/6220SP.D.pdf",
+     "dated": "June 30, 2022",
+     "saved_as": "research/documents/seattle/seattle-public-schools-superintendent-procedure-6220sp-d.pdf",
+     "read": "checked"
+    },
+    {
+     "label": "Seattle Public Schools Procedure 6222SP, Rosters",
+     "url": "https://www.seattleschools.org/wp-content/uploads/2025/11/6222SP.pdf",
+     "dated": "October 8, 2025",
+     "saved_as": "research/documents/seattle/seattle-public-schools-superintendent-procedure-6222sp.pdf",
+     "read": "checked"
+    },
+    {
      "label": "Seattle Public Schools Policy 6220, Procurement",
      "url": "https://www.seattleschools.org/wp-content/uploads/2026/07/6220.pdf",
      "dated": "March 11, 2026",
@@ -1205,7 +1441,7 @@
    "waiting": null,
    "notes": [],
    "missing": [
-    "Quote and bid amounts. The policy points to a separate procedure, 6220SP.E.",
+    "Quote and bid amounts for goods bought off the roster. The policy points to a separate procedure, 6220SP.E.",
     "Whether the district can use co-ops."
    ],
    "law": {

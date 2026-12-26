@@ -29,7 +29,7 @@
      "approver": null
     },
     {
-     "amount": "Over $500, under $34,000",
+     "amount": "Over $500, under $75,000",
      "from": 500,
      "needs": "Quotes",
      "set_by": [
@@ -38,8 +38,8 @@
      "approver": null
     },
     {
-     "amount": "$34,000 or more",
-     "from": 34000,
+     "amount": "$75,000 or more",
+     "from": 75000,
      "needs": "A formal bid",
      "set_by": [
       "local"
@@ -51,31 +51,33 @@
     {
      "id": "policy:phc-informal",
      "topic": "amount",
-     "text": "Over $500 and under $34,000, the city takes informal bids.",
+     "text": "Over $500 and under $75,000, the city takes informal bids. For a certified Local Business Entity, that runs to $100,000.",
      "from": 500,
      "above": true,
      "quotes": null,
      "approver": null,
-     "quote": "Bids with an expected value less than $34,000, but greater than $500.",
+     "quote": "raised the threshold when a formal Request for Proposals or bids is required from $34,000 to $75,000 for all businesses and from $34,000 to $100,000 for certified Local Business Entities (LBEs).",
      "cite": null,
-     "url": "https://www.phila.gov/departments/procurement-department/contracts-information/types-of-contracts/",
-     "read": "once"
+     "url": "https://www.phila.gov/2020-06-17-introducing-the-local-business-purchasing-initiative/",
+     "read": "checked"
     },
     {
      "id": "policy:phc-formal",
      "topic": "amount",
-     "text": "At $34,000 or more, the city takes sealed bids.",
-     "from": 34000,
+     "text": "At $75,000 or more, the city takes formal bids or proposals. The line is $100,000 for certified local businesses.",
+     "from": 75000,
      "above": false,
      "quotes": null,
      "approver": null,
-     "quote": "Competitive, sealed bids with an expected value of $34,000 or more.",
+     "quote": "raised the threshold when a formal Request for Proposals or bids is required from $34,000 to $75,000 for all businesses and from $34,000 to $100,000 for certified Local Business Entities (LBEs).",
      "cite": null,
-     "url": "https://www.phila.gov/departments/procurement-department/contracts-information/types-of-contracts/",
-     "read": "once"
+     "url": "https://www.phila.gov/2020-06-17-introducing-the-local-business-purchasing-initiative/",
+     "read": "checked"
     }
    ],
-   "disagreements": [],
+   "disagreements": [
+    "The city's current page starts formal bids at $75,000, or $100,000 for certified local businesses. Older city pages still print $34,000."
+   ],
    "coops": [
     {
      "name": "NASPO ValuePoint",
@@ -162,16 +164,17 @@
    },
    "documents": [
     {
-     "label": "City of Philadelphia Types of Contracts page",
-     "url": "https://www.phila.gov/departments/procurement-department/contracts-information/types-of-contracts/",
-     "dated": "September 6, 2019",
-     "saved_as": null,
-     "read": "once"
+     "label": "City of Philadelphia, Introducing the Local Business Purchasing Initiative",
+     "url": "https://www.phila.gov/2020-06-17-introducing-the-local-business-purchasing-initiative/",
+     "dated": "June 17, 2020",
+     "saved_as": "research/documents/philadelphia/city-of-philadelphia-introducing-the-local-business-purchasing-initiative.html",
+     "read": "checked"
     }
    ],
    "waiting": null,
    "notes": [
-    "The page is from 2019. Ask whether its amounts have changed."
+    "Voters raised the line from $34,000 in November 2019, from July 1, 2020. Older city pages still print $34,000, and the $500 comes from one of them.",
+    "The charter is said to raise the $75,000 each year with prices, so ask for this year's figure."
    ],
    "missing": [
     "Whether a purchase of $500 or less needs a quote.",
@@ -555,6 +558,58 @@
      "read": "checked"
     },
     {
+     "id": "policy:phs-coop",
+     "topic": "contract",
+     "text": "The district can use a public body's co-op contract in place of bids, if that body followed its own buying law and the item was in the award.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "The District may utilize a cooperative purchasing agreement from an external public entity to satisfy the requirement to seek competitive bids",
+     "cite": null,
+     "url": "https://www.philasd.org/schoolboard/wp-content/uploads/sites/892/2020/01/613_Cooperative-Purchasing_Policy_November.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:phs-r-emergency",
+     "topic": "special",
+     "text": "The district can skip bids in an emergency.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "Procurement Services approves, with the general counsel’s office.",
+     "quote": "Procurement Services may make or authorize others to make an emergency procurement when there exists a threat to public health, welfare, or safety",
+     "cite": "Policy 611, Emergency Procurement",
+     "url": "https://www.philasd.org/schoolboard/wp-content/uploads/sites/892/2020/01/611_Exception-to-Purchases-Subject-to-a-Competitive-Process_Policy_November.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:phs-r-sole",
+     "topic": "special",
+     "text": "The district can go to a sole source when its procurement manual lists the reason as valid.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "Procurement Services approves, with the general counsel’s office.",
+     "quote": "The District may obtain goods and services from sole source vendors when a valid condition set forth in the Procurement Manual exists, as determined by Procurement Services.",
+     "cite": "Policy 611, Sole Source/Proprietary Procurement",
+     "url": "https://www.philasd.org/schoolboard/wp-content/uploads/sites/892/2020/01/611_Exception-to-Purchases-Subject-to-a-Competitive-Process_Policy_November.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:phs-r-coop",
+     "topic": "contract",
+     "text": "The district can use another public body’s co-op contract in place of its own bids.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The district’s purchasing agent oversees the decision.",
+     "quote": "The District may utilize a cooperative purchasing agreement from an external public entity to satisfy the requirement to seek competitive bids for the purchase of goods and services.",
+     "cite": "Policy 613",
+     "url": "https://www.philasd.org/schoolboard/wp-content/uploads/sites/892/2020/01/613_Cooperative-Purchasing_Policy_November.pdf",
+     "read": "checked"
+    },
+    {
      "id": "policy:phs-three",
      "topic": "amount",
      "text": "From $10,000 to $18,500, goods and construction need at least three documented quotes.",
@@ -651,6 +706,20 @@
      "dated": "May 2019",
      "saved_as": "research/documents/philadelphia/school-district-of-philadelphia-administrative-procedures-for-purchases-subject-to-a-competitive-proce.pdf",
      "read": "checked"
+    },
+    {
+     "label": "School District of Philadelphia Policy 613, Cooperative Purchasing",
+     "url": "https://www.philasd.org/schoolboard/wp-content/uploads/sites/892/2020/01/613_Cooperative-Purchasing_Policy_November.pdf",
+     "dated": "January 30, 2020",
+     "saved_as": "research/documents/philadelphia/school-district-of-philadelphia-613-cooperative-purchasing-policy.pdf",
+     "read": "checked"
+    },
+    {
+     "label": "School District of Philadelphia Policy 611, Exceptions",
+     "url": "https://www.philasd.org/schoolboard/wp-content/uploads/sites/892/2020/01/611_Exception-to-Purchases-Subject-to-a-Competitive-Process_Policy_November.pdf",
+     "dated": "January 30, 2020",
+     "saved_as": "research/documents/philadelphia/school-district-of-philadelphia-611-exceptions-policy.pdf",
+     "read": "checked"
     }
    ],
    "waiting": null,
@@ -658,7 +727,7 @@
     "The $10,000 and $18,500 lines rise each year with inflation, so today's are higher than these from 2019."
    ],
    "missing": [
-    "The board's approval line, and whether the district can use co-ops."
+    "The board's approval line."
    ],
    "law": {
     "as": "PA school_district",

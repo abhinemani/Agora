@@ -297,7 +297,7 @@
    },
    "local": {
     "status": "read",
-    "read_on": "2026-12-25",
+    "read_on": "2026-12-26",
     "looked_on": null,
     "found": null
    },
@@ -321,7 +321,7 @@
      "approver": null
     },
     {
-     "amount": "From $25,000, up to $100,000",
+     "amount": "From $25,000, under $200,000",
      "from": 25000,
      "needs": "A formal bid",
      "set_by": [
@@ -330,8 +330,8 @@
      "approver": null
     },
     {
-     "amount": "Over $100,000",
-     "from": 100000,
+     "amount": "$200,000 or more",
+     "from": 200000,
      "needs": "A formal bid",
      "set_by": [
       "local"
@@ -348,23 +348,23 @@
      "above": false,
      "quotes": 1,
      "approver": null,
-     "quote": "One phone/written quote",
+     "quote": "One phone or written quote",
      "cite": null,
-     "url": "https://tampa.gov/sites/default/files/document/2024/how-to-do-business-with-cot-digital-12-18.pdf",
-     "read": "once"
+     "url": "https://www.tampa.gov/purchasing/how-do-business-city",
+     "read": "checked"
     },
     {
      "id": "policy:tpa-quotewire",
      "topic": "amount",
-     "text": "From $2,000 to $25,000, the city posts the request on its online quote system. If that fails, one or more written quotes will do.",
+     "text": "From $2,000 to $25,000, the city posts the request on OpenGov. If that brings nothing, one or more written quotes will do.",
      "from": 2000,
      "above": false,
      "quotes": null,
      "approver": null,
-     "quote": "$2,000 to $24,999.99: posted through QuoteWire, or one or more written quotes if that fails.",
+     "quote": "OpenGov or 1+ written quotes when OpenGov is unsuccessful",
      "cite": null,
-     "url": "https://tampa.gov/sites/default/files/document/2024/how-to-do-business-with-cot-digital-12-18.pdf",
-     "read": "once"
+     "url": "https://www.tampa.gov/purchasing/how-do-business-city",
+     "read": "checked"
     },
     {
      "id": "policy:tpa-formal",
@@ -374,23 +374,23 @@
      "above": false,
      "quotes": null,
      "approver": null,
-     "quote": "Formal Competitive Bid",
+     "quote": "$25,000.00 – $199,999.99 Purchasing Formal Competitive Bid",
      "cite": null,
-     "url": "https://tampa.gov/sites/default/files/document/2024/how-to-do-business-with-cot-digital-12-18.pdf",
-     "read": "once"
+     "url": "https://www.tampa.gov/purchasing/how-do-business-city",
+     "read": "checked"
     },
     {
      "id": "policy:tpa-council",
      "topic": "approve",
-     "text": "The city council approves purchases over $100,000, or with a formal agreement, by resolution.",
-     "from": 100000,
-     "above": true,
+     "text": "The city council approves purchases of $200,000 or more, or with a formal agreement, by resolution.",
+     "from": 200000,
+     "above": false,
      "quotes": null,
      "approver": "City council",
-     "quote": "All purchases over $100,000, or those with a formal agreement, require City Council Approval by Resolution",
+     "quote": "All purchases over $200,000, or those with a formal agreement, require City Council Approval by Resolution.",
      "cite": null,
-     "url": "https://tampa.gov/sites/default/files/document/2024/how-to-do-business-with-cot-digital-12-18.pdf",
-     "read": "once"
+     "url": "https://www.tampa.gov/purchasing/how-do-business-city",
+     "read": "checked"
     }
    ],
    "disagreements": [],
@@ -448,16 +448,18 @@
    "documents": [
     {
      "label": "City of Tampa, How to Do Business with the City",
-     "url": "https://tampa.gov/sites/default/files/document/2024/how-to-do-business-with-cot-digital-12-18.pdf",
-     "dated": "September 2024",
-     "saved_as": null,
-     "read": "once"
+     "url": "https://www.tampa.gov/purchasing/how-do-business-city",
+     "dated": "December 21, 2026",
+     "saved_as": "research/documents/tampa/city-of-tampa-how-to-do-business-with-the-city-web-page.html",
+     "read": "checked"
     }
    ],
    "waiting": null,
-   "notes": [],
+   "notes": [
+    "The council's line was $100,000 in the city's 2024 guide. If three or more certified small local businesses sell the item, only they are asked for a quote or bid."
+   ],
    "missing": [
-    "Whether the city can use co-ops. This is the city's guide for vendors, not its policy."
+    "Whether the city can use co-ops. This is the city's page for vendors, not its policy."
    ],
    "law": {
     "as": "FL municipality",

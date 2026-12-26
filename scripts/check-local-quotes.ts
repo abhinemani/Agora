@@ -1,14 +1,16 @@
 /**
  * Compares every local rule's quote with the document it came from, word for word, where that
  * document is saved in the repository. Run `npm run build:agencies` first: the agency records say
- * which file belongs to which address. Needs `pdftotext` (poppler-utils) and `unzip`.
+ * which file belongs to which address. Needs `pdftotext` (poppler-utils), `unzip`, and
+ * LibreOffice (`soffice`) for an old Word file.
  *
  *   npm run check:quotes             every rule marked as checked
  *   npm run check:quotes -- --once   rules read only once, to find those that can be marked checked
  */
 import { execFileSync } from "node:child_process";
-import { existsSync, readFileSync, readdirSync } from "node:fs";
-import { join } from "node:path";
+import { existsSync, mkdtempSync, readFileSync, readdirSync } from "node:fs";
+import { tmpdir } from "node:os";
+import { basename, join } from "node:path";
 
 type Rule = { id: string; read: string; quote: string | null; url: string };
 type Agency = { name: string; local_rules: Rule[]; documents: { url: string; saved_as: string | null }[] };
@@ -41,6 +43,11 @@ function textOf(file: string): string {
   }
   if (file.endsWith(".docx")) {
     text = plain(execFileSync("unzip", ["-p", file, "word/document.xml"], { maxBuffer: 1 << 28 }).toString().replace(/<[^>]+>/g, "").replace(/&[a-z]+;/g, " "));
+  }
+  if (file.endsWith(".doc")) {
+    const out = mkdtempSync(join(tmpdir(), "quotes-"));
+    execFileSync("soffice", ["--headless", "--convert-to", "txt:Text", "--outdir", out, file], { stdio: "ignore" });
+    text = plain(readFileSync(join(out, basename(file).replace(/doc$/, "txt")), "utf8"));
   }
   texts.set(file, text);
   return text;

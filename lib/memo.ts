@@ -84,7 +84,7 @@ function request(p: Packet): string {
   }
   const buy = p.route.total === null ? `use of ${p.route.contract ?? "this route"} for ${what}${from}, at a price still to be quoted` : `${what}${from}${on}${at}`;
   if (v.kind === "staff") return `Order ${what}${from}${on}${at}.`;
-  if (v.gate) return `Confirm this contract meets ${v.gate}'s condition, then approve ${buy}.`;
+  if (v.gate) return `Confirm this contract meets ${v.gate}'s condition, then approve ${what}${from}${on}${at}.`;
   if (p.request.funding === "yes") return `Confirm the federal terms, then approve ${buy}.`;
   if (p.request.funding === "not_sure") return `Confirm what money pays, then approve ${buy}.`;
   return `Approve ${buy}.`;
@@ -114,7 +114,7 @@ export function memoOf(p: Packet): Memo {
   ];
 
   // What a person must do before ordering, most binding first. The approval itself is the signature block.
-  const waiting = map.lines.filter((l) => l.layer !== "approval" && l.id !== "state-row" && !(starting && l.id === "agency-unpriced") && (l.status === "needed" || l.status === "confirm"));
+  const waiting = map.lines.filter((l) => l.layer !== "approval" && l.id !== "state-row" && l.label !== "What it would need off contract" && !(starting && l.id === "agency-unpriced") && (l.status === "needed" || l.status === "confirm"));
   const first = [...waiting.filter((l) => l.status === "needed"), ...waiting.filter((l) => l.status === "confirm")].map((l) => ({ label: l.label, text: sentences(l.text) }));
 
   const blanks = facts.filter((f) => f.blank && f.label !== "Grant or federal money").map((f) => f.label.charAt(0).toLowerCase() + f.label.slice(1));

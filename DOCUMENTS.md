@@ -2,7 +2,7 @@
 
 The laws, codes, manuals, policies and contract papers Agora has collected, and the research done on them. Written by `npm run index:documents` from the README beside each set, so change those and run it again.
 
-**589 documents**, 505 of them read for a rule or a contract, and **35 research files**.
+**589 documents**, 498 of them read for a rule or a contract, and **35 research files**.
 
 What couldn't be stored, with its link and the reason, is under [Not kept here](seed/rules/source/README.md#not-kept-here).
 
@@ -11,10 +11,10 @@ What couldn't be stored, with its link and the reason, is under [Not kept here](
 | [Federal](#federal) | 17 | 14 | 0 |
 | [Alabama](#alabama) | 7 | 7 | 0 |
 | [Alaska](#alaska) | 10 | 4 | 0 |
-| [Arizona](#arizona) | 34 | 32 | 9 |
+| [Arizona](#arizona) | 34 | 29 | 9 |
 | [Arkansas](#arkansas) | 19 | 18 | 1 |
 | [California](#california) | 5 | 4 | 2 |
-| [Colorado](#colorado) | 52 | 52 | 8 |
+| [Colorado](#colorado) | 52 | 49 | 8 |
 | [Connecticut](#connecticut) | 6 | 3 | 0 |
 | [Delaware](#delaware) | 7 | 6 | 1 |
 | [District of Columbia](#district-of-columbia) | 4 | 1 | 0 |
@@ -53,7 +53,7 @@ What couldn't be stored, with its link and the reason, is under [Not kept here](
 | [South Carolina](#south-carolina) | 5 | 4 | 2 |
 | [South Dakota](#south-dakota) | 2 | 2 | 0 |
 | [Tennessee](#tennessee) | 9 | 9 | 1 |
-| [Texas](#texas) | 96 | 87 | 20 |
+| [Texas](#texas) | 96 | 86 | 20 |
 | [Utah](#utah) | 9 | 7 | 1 |
 | [Vermont](#vermont) | 2 | 2 | 0 |
 | [Virginia](#virginia) | 5 | 4 | 1 |
@@ -152,14 +152,14 @@ What each file is, who made it and how far to trust it: [research/README.md](res
 ## Arizona
 
 - [Arizona: Arizona Auditor General, Uniform System of Financial Records for Arizona School Districts, includes purchasing rules (2026)](seed/rules/source/az-auditor-general-uniform-system-of-financial-records-for-arizona-school-2026.pdf) ([official source](https://www.azauditor.gov/sites/default/files/2026-06/USFR63025_0_0.pdf))
-- [Arizona, Phoenix: Housing Authority of Maricopa County, board minutes (2025)](seed/rules/source/az-maricopa-county-housing-authority-minutes-2025.pdf) ([official source](https://maricopahousing.org/wp-content/uploads/2025/12/2025-Archived-BOC-Minutes.pdf))
+- [Arizona, Phoenix: Housing Authority of Maricopa County, board minutes (2025)](seed/rules/source/az-maricopa-county-housing-authority-minutes-2025.pdf) ([official source](https://maricopahousing.org/wp-content/uploads/2025/12/2025-Archived-BOC-Minutes.pdf)). Not yet used by a rule
 - [Arizona: Auditor General, school districts' financial records compliance questionnaire (fiscal year 2025)](seed/rules/source/az-usfr-compliance-questionnaire-2025.pdf) ([official source](https://www.azauditor.gov/sites/default/files/2025-09/FY_2025_USFR_Compliance_Questionnaire.pdf)). Not yet used by a rule
 - [Arizona: Auditor General, Uniform System of Financial Records for school districts (June 30, 2026)](seed/rules/source/az-usfr-manual-2026.pdf) ([official source](https://www.azauditor.gov/sites/default/files/2026-10/USFR_Issued_63026_0.pdf))
 - [Arizona, Phoenix: Valleywise Health, Procurement Code (August 2026)](seed/rules/source/az-valleywise-procurement-code-2026.pdf) ([official source](https://valleywisehealth.org/wp-content/uploads/2026/08/Valleywise-Health-Procurement-Code.pdf))
 
 ### City of Casa Grande
 
-- [Arizona, Phoenix: City of Casa Grande, invitation for bids 1054-26-CG](seed/rules/source/az-casa-grande-ifb-1054-26.pdf) ([official source](https://casagrandeaz.gov/DocumentCenter/View/5073/Firework-Display-IFB-1054-26-CG-Final?bidId=))
+- [Arizona, Phoenix: City of Casa Grande, invitation for bids 1054-26-CG](seed/rules/source/az-casa-grande-ifb-1054-26.pdf) ([official source](https://casagrandeaz.gov/DocumentCenter/View/5073/Firework-Display-IFB-1054-26-CG-Final?bidId=)). Not yet used by a rule
 
 ### City of Glendale
 
@@ -192,7 +192,7 @@ What each file is, who made it and how far to trust it: [research/README.md](res
 
 ### Deer Valley Unified School District
 
-- [Arizona, Phoenix: Deer Valley Unified School District, financial records questionnaire (fiscal year 2021)](seed/rules/source/az-deer-valley-usfr-questionnaire-2021.pdf) ([official source](https://resources.finalsite.net/images/v1733168455/dvusdorg/avleugo4syc3gz4ipwmg/DeerValleyUSDUSFRCQ211.pdf))
+- [Arizona, Phoenix: Deer Valley Unified School District, financial records questionnaire (fiscal year 2021)](seed/rules/source/az-deer-valley-usfr-questionnaire-2021.pdf) ([official source](https://resources.finalsite.net/images/v1733168455/dvusdorg/avleugo4syc3gz4ipwmg/DeerValleyUSDUSFRCQ211.pdf)). Not yet used by a rule
 
 ### Dysart Unified School District
 
@@ -274,11 +274,11 @@ What each file is, who made it and how far to trust it: [research/README.md](res
 - [Colorado, Denver: Highlands Ranch Water, 2025 adopted budget](seed/rules/source/co-highlands-ranch-water-budget-2025.pdf) ([official source](https://www.highlandsranchwater.org/files/28d394740/HRWSD+2025+ADOPTED+BUDGET.pdf))
 - [Colorado, Denver: Jeffco Public Schools, Doing Business with Jeffco Public Schools](seed/rules/source/co-jeffco-public-schools-doing-business.pdf) ([official source](https://resources.finalsite.net/images/v1703954868/jeffcopublicschoolsorg/wrogg2kfpvgkvidb6chv/doing-business-with-jeffco-public-schools.pdf))
 - [Colorado Legislative Council, Local Government Handbook, 2023](seed/rules/source/co-local-government-handbook-2023.pdf) ([official source](https://content.leg.colorado.gov/sites/default/files/local_gov_hb_web_0.pdf))
-- [Colorado, Denver: Metro Water Recovery, board minutes (November 18, 2025)](seed/rules/source/co-metro-water-recovery-minutes-2025-11-18.pdf) ([official source](https://www.metrowaterrecovery.com/wp-content/uploads/2025/12/November-18-2025.pdf))
-- [Colorado, Denver: Mile High Flood District, prequalified contractor information sheet](seed/rules/source/co-mile-high-flood-contractor-sheet.pdf) ([official source](https://www.mhfd.org/files/92bff9bfa/Prequalified+Contractor+Information+Sheet.pdf))
+- [Colorado, Denver: Metro Water Recovery, board minutes (November 18, 2025)](seed/rules/source/co-metro-water-recovery-minutes-2025-11-18.pdf) ([official source](https://www.metrowaterrecovery.com/wp-content/uploads/2025/12/November-18-2025.pdf)). Not yet used by a rule
+- [Colorado, Denver: Mile High Flood District, prequalified contractor information sheet](seed/rules/source/co-mile-high-flood-contractor-sheet.pdf) ([official source](https://www.mhfd.org/files/92bff9bfa/Prequalified+Contractor+Information+Sheet.pdf)). Not yet used by a rule
 - [Colorado, Denver: Regional Transportation District, Resolution 10 of 2022, who can approve purchases](seed/rules/source/co-rtd-resolution-10-2022.pdf) ([official source](https://cdn.rtd-denver.com/image/upload/v1727116932/2022-010_Amended_and_Restated_Delegation_of_Authority_and_Competative_Selection_kmwjh9.pdf))
 - [Colorado, Denver: South Metro Fire Rescue, special meeting packet with Resolution 2025-13 (November 17, 2025)](seed/rules/source/co-south-metro-fire-packet-2025-11-17.pdf) ([official source](https://www.southmetro.org/files/9c3fb7ea8/11:17:25+Special+Meeting+Packet.pdf))
-- [Colorado, Denver: West Metro Fire Protection District, 2027 proposed budget](seed/rules/source/co-west-metro-fire-proposed-budget-2027.pdf) ([official source](https://www.westmetrofire.org/files/22f573976/WMFR+2027+Proposed+Budget.pdf))
+- [Colorado, Denver: West Metro Fire Protection District, 2027 proposed budget](seed/rules/source/co-west-metro-fire-proposed-budget-2027.pdf) ([official source](https://www.westmetrofire.org/files/22f573976/WMFR+2027+Proposed+Budget.pdf)). Not yet used by a rule
 - [The Word file from the code site that `denver-code-20-61-to-20-69.pdf` was made from](seed/rules/source/denver-code-20-61-to-20-69.docx) ([official source](https://library.municode.com/co/denver/codes/code_of_ordinances?nodeId=TITIIREMUCO_CH20FI_ARTIVCOPUCO_DIV2PU))
 
 ### Adams County
@@ -843,7 +843,7 @@ What each file is, who made it and how far to trust it: [research/README.md](res
 - [Texas Government Code, chapter 2269. Rests on it: TX-WORKS-01](seed/rules/source/tx-gov-code-2269.pdf) ([official source](https://tcss.legis.texas.gov/resources/GV/htm/GV.2269.htm))
 - [Texas Government Code, chapter 791. Rests on it: TX-INTER-01 to 04](seed/rules/source/tx-gov-code-791.pdf) ([official source](https://tcss.legis.texas.gov/resources/GV/htm/GV.791.htm))
 - [Texas Senate Research Center, analysis of H.B. 2223 (2011). It names Dallas Area Rapid Transit and the Fort Worth Transportation Authority as buying under chapter 452](seed/rules/source/tx-hb-2223-analysis-2011.pdf) ([official source](https://capitol.texas.gov/tlodocs/82R/analysis/pdf/HB02223E.pdf))
-- [Texas, Dallas-Fort Worth: JPS Health Network, board agenda (May 8, 2025)](seed/rules/source/tx-jps-health-board-agenda-2025-05-08.pdf) ([official source](https://www.jpshealthnet.org/sites/default/files/2025-05/Board-of-Managers-meeting-agenda-May-8-2025.pdf))
+- [Texas, Dallas-Fort Worth: JPS Health Network, board agenda (May 8, 2025)](seed/rules/source/tx-jps-health-board-agenda-2025-05-08.pdf) ([official source](https://www.jpshealthnet.org/sites/default/files/2025-05/Board-of-Managers-meeting-agenda-May-8-2025.pdf)). Not yet used by a rule
 - [Texas, Dallas-Fort Worth: JPS Health Network, board minutes (April 10, 2025)](seed/rules/source/tx-jps-health-board-minutes-2025-04-10.pdf) ([official source](https://www.jpshealthnet.org/sites/default/files/2026-01/Board-of-Managers-meeting-minutes-April-10-2025.pdf)). Not yet used by a rule
 - [Texas: Legislature, Water Code Ch 49 - Water Districts General Law (no date seen)](seed/rules/source/tx-legislature-water-code-ch-49-water-districts-general-law.pdf) ([official source](https://tcss.legis.texas.gov/resources/WA/pdf/WA.49.pdf))
 - [Texas Local Government Code, chapter 252. Rests on it: TX-CITY-01 to 07](seed/rules/source/tx-local-gov-code-252.pdf) ([official source](https://tcss.legis.texas.gov/resources/LG/htm/LG.252.htm))

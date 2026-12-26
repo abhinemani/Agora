@@ -25,6 +25,7 @@ export const COMPILED_CASES: Case[] = [
       is("every agency whose rules are held exactly once", (c) => all(c).filter((a) => a.key).length === new Set(all(c).flatMap((a) => a.key ?? [])).size && all(c).filter((a) => a.stage !== "received" && a.local > 0).length >= LOCAL_POLICIES.filter((p) => p.rules.length).length),
       is("every researched agency placed somewhere", (c) => all(c).filter((a) => a.stage !== "received").reduce((n, a) => n + a.waiting, 0) === foundFiles().reduce((n, f) => n + f.rules.filter((r) => !r.review).length, 0)),
       is("research that isn't loaded to carry no rules", (c) => all(c).filter((a) => a.stage === "received").every((a) => a.local === 0 && a.key === null)),
+      is("the 50-state co-op pairs split by kind of proof, with bid participants and leads apart from members", ({ stateLists: s }) => s.member + s.signed + s.two_way + s.bidders + s.leads === s.pairs && s.bidders > 0 && s.leads > 0 && s.tied < s.agencies),
       is("every state, D.C. and Puerto Rico", (c) => c.states.length === 52),
     ],
   },

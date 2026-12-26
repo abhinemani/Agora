@@ -111,6 +111,17 @@
        "as_of": "2023-08-28"
       }
      }
+    },
+    {
+     "name": "CPV Cooperative Purchasing Venture",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the member list Cooperative Purchasing Venture (CPV) publishes. The list has no date",
+       "url": "https://mn.gov/admin-stat/osp/download/cpvusers.csv",
+       "as_of": null
+      }
+     }
     }
    ],
    "contracts": {
@@ -675,6 +686,17 @@
        "proof": "Named on the HGACBuy member list",
        "url": "https://www.hgacbuy.org",
        "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "CPV Cooperative Purchasing Venture",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the member list Cooperative Purchasing Venture (CPV) publishes. The list has no date",
+       "url": "https://mn.gov/admin-stat/osp/download/cpvusers.csv",
+       "as_of": null
       }
      }
     }

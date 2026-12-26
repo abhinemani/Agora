@@ -290,6 +290,17 @@
        "as_of": "2026-11-13"
       }
      }
+    },
+    {
+     "name": "Ohio Valley Educational Cooperative (OVEC)",
+     "facts": {
+      "listed": {
+       "status": "lead",
+       "proof": "Belongs to Ohio Valley Educational Cooperative (OVEC). The list doesn't show that it uses the contracts. The list has no date",
+       "url": "https://www.ovec.org/boardofdirectors",
+       "as_of": null
+      }
+     }
     }
    ],
    "contracts": {

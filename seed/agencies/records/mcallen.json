@@ -97,6 +97,17 @@
      }
     },
     {
+     "name": "Texas Coalition for Affordable Power (TCAP)",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the member list Texas Coalition for Affordable Power (TCAP) publishes",
+       "url": "https://interchange.puc.texas.gov/Documents/26280_1671_1415864.PDF",
+       "as_of": "2024-08-01"
+      }
+     }
+    },
+    {
      "name": "Texas DIR contracts",
      "facts": {
       "bought": {
@@ -307,6 +318,17 @@
        "proof": "Suppliers reported $7,080,585 of sales to it, September 2025 to September 2026",
        "url": "https://data.texas.gov/resource/a743-wj72.json",
        "as_of": "2026-09"
+      }
+     }
+    },
+    {
+     "name": "Texas Coalition for Affordable Power (TCAP)",
+     "facts": {
+      "listed": {
+       "status": "lead",
+       "proof": "Named on the member list Texas Coalition for Affordable Power (TCAP) publishes",
+       "url": "https://interchange.puc.texas.gov/Documents/26280_1671_1415864.PDF",
+       "as_of": "2024-08-01"
       }
      }
     }

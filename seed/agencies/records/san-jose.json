@@ -73,6 +73,17 @@
        "as_of": "2026-05-14"
       }
      }
+    },
+    {
+     "name": "Super Co-Op Joint Powers Authority",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the member list Super Co-Op Joint Powers Authority publishes, as \"COUNTY OF SANTA CLARA\". The list has no date",
+       "url": "https://docs.google.com/spreadsheets/d/1K9V-KKJ36JSxve8J2l6vNZFn_SmdzPJ6um1zcLBP89U/edit?usp=sharing",
+       "as_of": null
+      }
+     }
     }
    ],
    "contracts": {
@@ -230,6 +241,17 @@
        "as_of": "2026-11-13"
       }
      }
+    },
+    {
+     "name": "Bay Area Chemical Consortium (BACC)",
+     "facts": {
+      "bought": {
+       "status": "lead",
+       "proof": "Named as a buyer or participant in a bid of Bay Area Chemical Consortium (BACC). That isn't membership, and no order was checked",
+       "url": "https://www.nidwater.com/files/6fa4b9aa7/01282026_BOD_4D-Final.pdf",
+       "as_of": "2026-01-28"
+      }
+     }
     }
    ],
    "contracts": {
@@ -356,6 +378,17 @@
        "proof": "Named on the HGACBuy member list",
        "url": "https://www.hgacbuy.org",
        "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "Bay Area Chemical Consortium (BACC)",
+     "facts": {
+      "bought": {
+       "status": "lead",
+       "proof": "Named as a buyer or participant in a bid of Bay Area Chemical Consortium (BACC). That isn't membership, and no order was checked",
+       "url": "https://www.nidwater.com/files/6fa4b9aa7/01282026_BOD_4D-Final.pdf",
+       "as_of": "2026-01-28"
       }
      }
     }
@@ -513,6 +546,17 @@
        "as_of": "2026-11-13"
       }
      }
+    },
+    {
+     "name": "Education Technology Joint Powers Authority (Ed Tech JPA)",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the member list Education Technology Joint Powers Authority (Ed Tech JPA) publishes. The list has no date",
+       "url": "https://edtechjpa.org/about/our-ed-tech-jpa-members",
+       "as_of": null
+      }
+     }
     }
    ],
    "contracts": {
@@ -569,6 +613,17 @@
    "local_rules": [],
    "disagreements": [],
    "coops": [
+    {
+     "name": "NASPO ValuePoint",
+     "facts": {
+      "agreed": {
+       "status": "yes",
+       "proof": "Named on the list of signed agreements for NASPO ValuePoint. The list has no date",
+       "url": "https://www.naspovaluepoint.org/?p=1355",
+       "as_of": null
+      }
+     }
+    },
     {
      "name": "Sourcewell",
      "facts": {

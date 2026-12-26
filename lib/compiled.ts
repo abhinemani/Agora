@@ -11,7 +11,7 @@ import { SEED_COOPS } from "./coops";
 import { directoryRows, directorySize, getGovernment, matchGovernment } from "./directory";
 import { foundFiles, foundFor, type FoundFile } from "./found-rules";
 import { heldPolicy, LOCAL_GAPS, LOCAL_POLICIES, type LocalPolicy } from "./local-rules";
-import { MEMBER_LISTS, MEMBERSHIP_DATA, membershipsOf, shownToBelong } from "./memberships";
+import { MEMBER_LISTS, MEMBERSHIP_DATA, membershipsOf, shownToBelong, stateListCounts, type StateListCounts } from "./memberships";
 import { agenciesIn, areasOf, inStates, METROS, readIn, type Metro } from "./metros";
 import { lineUp } from "./region";
 import { askerOf } from "./rule-lanes";
@@ -72,6 +72,8 @@ export interface Compiled {
   programs: { name: string; contracts: number; governments: number }[];
   contracts: { total: number; suppliers: number; programs: number };
   governments: { total: number; listed: number };
+  /** The 50-state co-op research, by kind of proof. It overlaps the lists above, so it is never added to them. */
+  stateLists: StateListCounts;
 }
 
 const KIND: Partial<Record<EntityType, string>> = { municipality: "City or town", county: "County", school_district: "School district", higher_education: "College", state_agency: "State agency" };
@@ -233,5 +235,6 @@ export function compiled(): Compiled {
     programs,
     contracts: { total: contracts.length, suppliers: new Set(contracts.map((c) => c.supplier)).size, programs: byProgram.size },
     governments: { total: directorySize(), listed: states.reduce((n, s) => n + s.listed, 0) },
+    stateLists: stateListCounts(),
   });
 }

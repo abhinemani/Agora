@@ -320,6 +320,28 @@
        "as_of": "2026-11-13"
       }
      }
+    },
+    {
+     "name": "SoCal Procurement Alliance",
+     "facts": {
+      "listed": {
+       "status": "lead",
+       "proof": "On a list of contacts or possible members of SoCal Procurement Alliance, as \"County of Los Angeles\"",
+       "url": "https://cpo.oc.gov/sites/cpo/files/2026-08/SoCal%20Procurement%20Alliance%20-%20Roster%208.19.26.pdf",
+       "as_of": "2026-08-19"
+      }
+     }
+    },
+    {
+     "name": "City of Seattle interlocal purchasing agreements",
+     "facts": {
+      "agreed": {
+       "status": "lead",
+       "proof": "Named on a published list of two-way agreements: City of Seattle interlocal purchasing agreements, as \"Los Angeles (County)\". The list is from 2011, so check that it still holds",
+       "url": "https://www.seattle.gov/documents/departments/fas/purchasingandcontracting/purchasing/interlocal.pdf",
+       "as_of": "2011-05-25"
+      }
+     }
     }
    ],
    "contracts": {
@@ -452,6 +474,17 @@
    "disagreements": [],
    "coops": [
     {
+     "name": "NASPO ValuePoint",
+     "facts": {
+      "agreed": {
+       "status": "yes",
+       "proof": "Named on the list of signed agreements for NASPO ValuePoint. The list has no date",
+       "url": "https://www.naspovaluepoint.org/?p=1355",
+       "as_of": null
+      }
+     }
+    },
+    {
      "name": "Sourcewell",
      "facts": {
       "listed": {
@@ -481,6 +514,28 @@
        "proof": "Named on the E&I member directory",
        "url": "https://www.eandi.org/member-center/member-locator/",
        "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "SoCal Procurement Alliance",
+     "facts": {
+      "listed": {
+       "status": "lead",
+       "proof": "On a list of contacts or possible members of SoCal Procurement Alliance",
+       "url": "https://cpo.oc.gov/sites/cpo/files/2026-08/SoCal%20Procurement%20Alliance%20-%20Roster%208.19.26.pdf",
+       "as_of": "2026-08-19"
+      }
+     }
+    },
+    {
+     "name": "Yakima County interlocal purchasing agreements",
+     "facts": {
+      "agreed": {
+       "status": "lead",
+       "proof": "Named on a published list of two-way agreements: Yakima County interlocal purchasing agreements, as \"Los Angeles, CA\". The list is from 2016, so check that it still holds",
+       "url": "https://www.yakimawa.gov/services/purchasing/files/County-Interlocal-Agreements-09-01-16.pdf",
+       "as_of": "2016-09-01"
       }
      }
     }
@@ -721,6 +776,28 @@
    "disagreements": [],
    "coops": [
     {
+     "name": "Texas DIR contracts",
+     "facts": {
+      "agreed": {
+       "status": "yes",
+       "proof": "Named on the list of signed agreements for Texas DIR Cooperative Contracts, out-of-state buyers, as \"County of Orange\". The list has no date",
+       "url": "https://dir.texas.gov/it-solutions-and-services/organization-outside-texas/icc",
+       "as_of": null
+      }
+     }
+    },
+    {
+     "name": "NASPO ValuePoint",
+     "facts": {
+      "agreed": {
+       "status": "yes",
+       "proof": "Named on the list of signed agreements for NASPO ValuePoint. The list has no date",
+       "url": "https://www.naspovaluepoint.org/?p=1355",
+       "as_of": null
+      }
+     }
+    },
+    {
      "name": "Sourcewell",
      "facts": {
       "listed": {
@@ -750,6 +827,17 @@
        "proof": "Named on the E&I member directory",
        "url": "https://www.eandi.org/member-center/member-locator/",
        "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "SoCal Procurement Alliance",
+     "facts": {
+      "listed": {
+       "status": "lead",
+       "proof": "On a list of contacts or possible members of SoCal Procurement Alliance, as \"County of Orange\"",
+       "url": "https://cpo.oc.gov/sites/cpo/files/2026-08/SoCal%20Procurement%20Alliance%20-%20Roster%208.19.26.pdf",
+       "as_of": "2026-08-19"
       }
      }
     }
@@ -945,6 +1033,17 @@
    "disagreements": [],
    "coops": [
     {
+     "name": "Texas DIR contracts",
+     "facts": {
+      "agreed": {
+       "status": "yes",
+       "proof": "Named on the list of signed agreements for Texas DIR Cooperative Contracts, out-of-state buyers. The list has no date",
+       "url": "https://dir.texas.gov/it-solutions-and-services/organization-outside-texas/icc",
+       "as_of": null
+      }
+     }
+    },
+    {
      "name": "Sourcewell",
      "facts": {
       "listed": {
@@ -996,6 +1095,17 @@
        "proof": "Named on the E&I member directory",
        "url": "https://www.eandi.org/member-center/member-locator/",
        "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "SoCal Procurement Alliance",
+     "facts": {
+      "listed": {
+       "status": "lead",
+       "proof": "On a list of contacts or possible members of SoCal Procurement Alliance",
+       "url": "https://cpo.oc.gov/sites/cpo/files/2026-08/SoCal%20Procurement%20Alliance%20-%20Roster%208.19.26.pdf",
+       "as_of": "2026-08-19"
       }
      }
     }
@@ -1103,6 +1213,17 @@
    "disagreements": [],
    "coops": [
     {
+     "name": "Texas DIR contracts",
+     "facts": {
+      "agreed": {
+       "status": "yes",
+       "proof": "Named on the list of signed agreements for Texas DIR Cooperative Contracts, out-of-state buyers. The list has no date",
+       "url": "https://dir.texas.gov/it-solutions-and-services/organization-outside-texas/icc",
+       "as_of": null
+      }
+     }
+    },
+    {
      "name": "Sourcewell",
      "facts": {
       "listed": {
@@ -1143,6 +1264,28 @@
        "proof": "Named on the E&I member directory",
        "url": "https://www.eandi.org/member-center/member-locator/",
        "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "CPV Cooperative Purchasing Venture",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the member list Cooperative Purchasing Venture (CPV) publishes. The list has no date",
+       "url": "https://mn.gov/admin-stat/osp/download/cpvusers.csv",
+       "as_of": null
+      }
+     }
+    },
+    {
+     "name": "SoCal Procurement Alliance",
+     "facts": {
+      "listed": {
+       "status": "lead",
+       "proof": "On a list of contacts or possible members of SoCal Procurement Alliance",
+       "url": "https://cpo.oc.gov/sites/cpo/files/2026-08/SoCal%20Procurement%20Alliance%20-%20Roster%208.19.26.pdf",
+       "as_of": "2026-08-19"
       }
      }
     }
@@ -1384,6 +1527,17 @@
        "as_of": "2026-11-13"
       }
      }
+    },
+    {
+     "name": "SoCal Procurement Alliance",
+     "facts": {
+      "listed": {
+       "status": "lead",
+       "proof": "On a list of contacts or possible members of SoCal Procurement Alliance",
+       "url": "https://cpo.oc.gov/sites/cpo/files/2026-08/SoCal%20Procurement%20Alliance%20-%20Roster%208.19.26.pdf",
+       "as_of": "2026-08-19"
+      }
+     }
     }
    ],
    "contracts": {
@@ -1584,6 +1738,17 @@
        "proof": "Named on the HGACBuy member list",
        "url": "https://www.hgacbuy.org",
        "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "SoCal Procurement Alliance",
+     "facts": {
+      "listed": {
+       "status": "lead",
+       "proof": "On a list of contacts or possible members of SoCal Procurement Alliance",
+       "url": "https://cpo.oc.gov/sites/cpo/files/2026-08/SoCal%20Procurement%20Alliance%20-%20Roster%208.19.26.pdf",
+       "as_of": "2026-08-19"
       }
      }
     }
@@ -1851,6 +2016,17 @@
        "as_of": "2026-11-13"
       }
      }
+    },
+    {
+     "name": "SoCal Procurement Alliance",
+     "facts": {
+      "listed": {
+       "status": "lead",
+       "proof": "On a list of contacts or possible members of SoCal Procurement Alliance",
+       "url": "https://cpo.oc.gov/sites/cpo/files/2026-08/SoCal%20Procurement%20Alliance%20-%20Roster%208.19.26.pdf",
+       "as_of": "2026-08-19"
+      }
+     }
     }
    ],
    "contracts": {
@@ -2028,6 +2204,17 @@
        "as_of": "2026-11-13"
       }
      }
+    },
+    {
+     "name": "CPV Cooperative Purchasing Venture",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the member list Cooperative Purchasing Venture (CPV) publishes. The list has no date",
+       "url": "https://mn.gov/admin-stat/osp/download/cpvusers.csv",
+       "as_of": null
+      }
+     }
     }
    ],
    "contracts": {
@@ -2185,6 +2372,17 @@
        "proof": "Named on the HGACBuy member list",
        "url": "https://www.hgacbuy.org",
        "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "SoCal Procurement Alliance",
+     "facts": {
+      "listed": {
+       "status": "lead",
+       "proof": "On a list of contacts or possible members of SoCal Procurement Alliance",
+       "url": "https://cpo.oc.gov/sites/cpo/files/2026-08/SoCal%20Procurement%20Alliance%20-%20Roster%208.19.26.pdf",
+       "as_of": "2026-08-19"
       }
      }
     }
@@ -2480,6 +2678,17 @@
    "disagreements": [],
    "coops": [
     {
+     "name": "Texas DIR contracts",
+     "facts": {
+      "agreed": {
+       "status": "yes",
+       "proof": "Named on the list of signed agreements for Texas DIR Cooperative Contracts, out-of-state buyers. The list has no date",
+       "url": "https://dir.texas.gov/it-solutions-and-services/organization-outside-texas/icc",
+       "as_of": null
+      }
+     }
+    },
+    {
      "name": "Sourcewell",
      "facts": {
       "listed": {
@@ -2531,6 +2740,17 @@
        "proof": "Named on the E&I member directory",
        "url": "https://www.eandi.org/member-center/member-locator/",
        "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "Education Technology Joint Powers Authority (Ed Tech JPA)",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the member list Education Technology Joint Powers Authority (Ed Tech JPA) publishes. The list has no date",
+       "url": "https://edtechjpa.org/about/our-ed-tech-jpa-members",
+       "as_of": null
       }
      }
     }
@@ -2632,6 +2852,17 @@
        "proof": "Named on the Sourcewell participating agency list, member 9861",
        "url": "https://www.sourcewell-mn.gov/become-member/search",
        "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "Education Technology Joint Powers Authority (Ed Tech JPA)",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the member list Education Technology Joint Powers Authority (Ed Tech JPA) publishes. The list has no date",
+       "url": "https://edtechjpa.org/about/our-ed-tech-jpa-members",
+       "as_of": null
       }
      }
     }
@@ -2755,6 +2986,17 @@
        "as_of": "2023-08-28"
       }
      }
+    },
+    {
+     "name": "Education Technology Joint Powers Authority (Ed Tech JPA)",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the member list Education Technology Joint Powers Authority (Ed Tech JPA) publishes. The list has no date",
+       "url": "https://edtechjpa.org/about/our-ed-tech-jpa-members",
+       "as_of": null
+      }
+     }
     }
    ],
    "contracts": {
@@ -2863,6 +3105,17 @@
        "proof": "Named on the Sourcewell participating agency list, member 94406",
        "url": "https://www.sourcewell-mn.gov/become-member/search",
        "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "Education Technology Joint Powers Authority (Ed Tech JPA)",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the member list Education Technology Joint Powers Authority (Ed Tech JPA) publishes. The list has no date",
+       "url": "https://edtechjpa.org/about/our-ed-tech-jpa-members",
+       "as_of": null
       }
      }
     }
@@ -3047,6 +3300,17 @@
        "as_of": "2026-11-13"
       }
      }
+    },
+    {
+     "name": "SoCal Procurement Alliance",
+     "facts": {
+      "listed": {
+       "status": "lead",
+       "proof": "On a list of contacts or possible members of SoCal Procurement Alliance",
+       "url": "https://cpo.oc.gov/sites/cpo/files/2026-08/SoCal%20Procurement%20Alliance%20-%20Roster%208.19.26.pdf",
+       "as_of": "2026-08-19"
+      }
+     }
     }
    ],
    "contracts": {
@@ -3143,6 +3407,28 @@
        "proof": "Named on the Sourcewell participating agency list, member 1032",
        "url": "https://www.sourcewell-mn.gov/become-member/search",
        "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "Education Technology Joint Powers Authority (Ed Tech JPA)",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the member list Education Technology Joint Powers Authority (Ed Tech JPA) publishes. The list has no date",
+       "url": "https://edtechjpa.org/about/our-ed-tech-jpa-members",
+       "as_of": null
+      }
+     }
+    },
+    {
+     "name": "Super Co-Op Joint Powers Authority",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the member list Super Co-Op Joint Powers Authority publishes, as \"ANAHEIM UNION HIGH SCHOOL DISTRICT\". The list has no date",
+       "url": "https://docs.google.com/spreadsheets/d/1K9V-KKJ36JSxve8J2l6vNZFn_SmdzPJ6um1zcLBP89U/edit?usp=sharing",
+       "as_of": null
       }
      }
     }
@@ -3410,7 +3696,19 @@
     }
    ],
    "disagreements": [],
-   "coops": [],
+   "coops": [
+    {
+     "name": "NASPO ValuePoint",
+     "facts": {
+      "agreed": {
+       "status": "yes",
+       "proof": "Named on the list of signed agreements for NASPO ValuePoint. The list has no date",
+       "url": "https://www.naspovaluepoint.org/?p=1355",
+       "as_of": null
+      }
+     }
+    }
+   ],
    "contracts": {
     "on_file": [],
     "past_end_date": 0,
@@ -3606,6 +3904,17 @@
    ],
    "disagreements": [],
    "coops": [
+    {
+     "name": "Washington DES Cooperative contracts (users outside Washington)",
+     "facts": {
+      "agreed": {
+       "status": "yes",
+       "proof": "Named on the list of signed agreements for Washington DES Cooperative contracts (users outside Washington), as \"LOS ANGELES COUNTY METROPOLITAN TRANSPORTATION AUTHORITY\"",
+       "url": "https://apps.des.wa.gov/DESContracts/Home/CooperativeCUA",
+       "as_of": "2026"
+      }
+     }
+    },
     {
      "name": "Sourcewell",
      "facts": {
@@ -3889,6 +4198,17 @@
        "proof": "Named on the Sourcewell participating agency list, member 227519",
        "url": "https://www.sourcewell-mn.gov/become-member/search",
        "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "SoCal Procurement Alliance",
+     "facts": {
+      "listed": {
+       "status": "lead",
+       "proof": "On a list of contacts or possible members of SoCal Procurement Alliance",
+       "url": "https://cpo.oc.gov/sites/cpo/files/2026-08/SoCal%20Procurement%20Alliance%20-%20Roster%208.19.26.pdf",
+       "as_of": "2026-08-19"
       }
      }
     }
@@ -4195,6 +4515,17 @@
        "as_of": "2026-11-13"
       }
      }
+    },
+    {
+     "name": "SoCal Procurement Alliance",
+     "facts": {
+      "listed": {
+       "status": "lead",
+       "proof": "On a list of contacts or possible members of SoCal Procurement Alliance",
+       "url": "https://cpo.oc.gov/sites/cpo/files/2026-08/SoCal%20Procurement%20Alliance%20-%20Roster%208.19.26.pdf",
+       "as_of": "2026-08-19"
+      }
+     }
     }
    ],
    "contracts": {
@@ -4361,6 +4692,28 @@
        "proof": "Named on the Sourcewell participating agency list, member 109519",
        "url": "https://www.sourcewell-mn.gov/become-member/search",
        "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "CPV Cooperative Purchasing Venture",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the member list Cooperative Purchasing Venture (CPV) publishes. The list has no date",
+       "url": "https://mn.gov/admin-stat/osp/download/cpvusers.csv",
+       "as_of": null
+      }
+     }
+    },
+    {
+     "name": "SoCal Procurement Alliance",
+     "facts": {
+      "listed": {
+       "status": "lead",
+       "proof": "On a list of contacts or possible members of SoCal Procurement Alliance",
+       "url": "https://cpo.oc.gov/sites/cpo/files/2026-08/SoCal%20Procurement%20Alliance%20-%20Roster%208.19.26.pdf",
+       "as_of": "2026-08-19"
       }
      }
     }
@@ -4647,6 +5000,17 @@
        "proof": "Named on the Sourcewell participating agency list, member 28716",
        "url": "https://www.sourcewell-mn.gov/become-member/search",
        "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "SoCal Procurement Alliance",
+     "facts": {
+      "listed": {
+       "status": "lead",
+       "proof": "On a list of contacts or possible members of SoCal Procurement Alliance",
+       "url": "https://cpo.oc.gov/sites/cpo/files/2026-08/SoCal%20Procurement%20Alliance%20-%20Roster%208.19.26.pdf",
+       "as_of": "2026-08-19"
       }
      }
     }

@@ -28743,6 +28743,384 @@
    "asks": null
   },
   {
+   "id": "brc-coop-contract",
+   "state": "FL",
+   "gov": "Broward College",
+   "entity": null,
+   "use": "rule",
+   "path": "coop",
+   "name": "Co-op contracts",
+   "covers": "The college can buy at prices a government or a nonprofit buying co-op set by competition.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "The higher line is $325,000, a figure set in state law.",
+     "quote": "Category Five (currently $325,000)",
+     "cite": "Procedure A6Hx2-6.34"
+    }
+   ],
+   "approver": {
+    "text": "The president approves up to $325,000. The board of trustees approves more.",
+    "quote": "Recommendations for award exceeding Category Five, section 287.017, Florida Statutes, shall be approved by The District Board of Trustees.",
+    "cite": "Procedure A6Hx2-6.34, Authority to Award"
+   },
+   "papers": [],
+   "quote": "Purchases at the unit or contract prices established through competitive solicitations by any unit of government established by law or a non-profit buying cooperative.",
+   "cite": "Procedure A6Hx2-6.34, exceptions 3",
+   "source": {
+    "label": "Broward College Procurement Procedures, A6Hx2-6.34",
+    "url": "https://www.broward.edu/legal/policies-and-procedures/_docs/procedure/a6hx2-6.34.pdf",
+    "dated": "June 27, 2023"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "brc-piggyback",
+   "state": "FL",
+   "gov": "Broward College",
+   "entity": null,
+   "use": "rule",
+   "path": "piggyback",
+   "name": "Another government's contract",
+   "covers": "The college can use another government's contract, local, state or federal, that was bid.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "It was bid, it hasn't expired, and its prices are current and fair.",
+     "quote": "the unexpired contract/agreement of the government entity contains rates/pricing that is considered current, fair and reasonable.",
+     "cite": "Procedure A6Hx2-6.34, Piggybacking"
+    }
+   ],
+   "limits": [
+    {
+     "text": "The higher line is $325,000, a figure set in state law.",
+     "quote": "Category Five (currently $325,000)",
+     "cite": "Procedure A6Hx2-6.34"
+    }
+   ],
+   "approver": {
+    "text": "The president approves up to $325,000. The board of trustees approves more.",
+    "quote": "Recommendations for award exceeding Category Five, section 287.017, Florida Statutes, shall be approved by The District Board of Trustees.",
+    "cite": "Procedure A6Hx2-6.34, Authority to Award"
+   },
+   "papers": [],
+   "quote": "enables the College to obtain goods and services using unit or contract pricing and terms established under contracts issued by other governmental entities (local, state, or federal)",
+   "cite": "Procedure A6Hx2-6.34, Piggybacking",
+   "source": {
+    "label": "Broward College Procurement Procedures, A6Hx2-6.34",
+    "url": "https://www.broward.edu/legal/policies-and-procedures/_docs/procedure/a6hx2-6.34.pdf",
+    "dated": "June 27, 2023"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "brc-books",
+   "state": "FL",
+   "gov": "Broward College",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Books, tests and teaching materials",
+   "covers": "Textbooks, tests, teaching materials and equipment, and library books need no competition.",
+   "things": [
+    "textbooks",
+    "educational tests",
+    "instructional materials",
+    "instructional equipment",
+    "library books",
+    "reference books",
+    "periodicals",
+    "instructional software"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "The higher line is $325,000, a figure set in state law.",
+     "quote": "Category Five (currently $325,000)",
+     "cite": "Procedure A6Hx2-6.34"
+    }
+   ],
+   "approver": {
+    "text": "The president approves up to $325,000. The board of trustees approves more.",
+    "quote": "Recommendations for award exceeding Category Five, section 287.017, Florida Statutes, shall be approved by The District Board of Trustees.",
+    "cite": "Procedure A6Hx2-6.34, Authority to Award"
+   },
+   "papers": [],
+   "quote": "Educational tests, textbooks, instructional materials and equipment, films, filmstrips, video tapes, disc or tape recordings (or similar audio-visual materials), computer based instructional software.",
+   "cite": "Procedure A6Hx2-6.34, exceptions 1 and 2",
+   "source": {
+    "label": "Broward College Procurement Procedures, A6Hx2-6.34",
+    "url": "https://www.broward.edu/legal/policies-and-procedures/_docs/procedure/a6hx2-6.34.pdf",
+    "dated": "June 27, 2023"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "brc-food",
+   "state": "FL",
+   "gov": "Broward College",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Food",
+   "covers": "Food needs no competition.",
+   "things": [
+    "food",
+    "catering"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "The higher line is $325,000, a figure set in state law.",
+     "quote": "Category Five (currently $325,000)",
+     "cite": "Procedure A6Hx2-6.34"
+    }
+   ],
+   "approver": {
+    "text": "The president approves up to $325,000. The board of trustees approves more.",
+    "quote": "Recommendations for award exceeding Category Five, section 287.017, Florida Statutes, shall be approved by The District Board of Trustees.",
+    "cite": "Procedure A6Hx2-6.34, Authority to Award"
+   },
+   "papers": [],
+   "quote": "4. Food.",
+   "cite": "Procedure A6Hx2-6.34, exceptions 4",
+   "source": {
+    "label": "Broward College Procurement Procedures, A6Hx2-6.34",
+    "url": "https://www.broward.edu/legal/policies-and-procedures/_docs/procedure/a6hx2-6.34.pdf",
+    "dated": "June 27, 2023"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "brc-professional",
+   "state": "FL",
+   "gov": "Broward College",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Professional, legal, health and artistic services",
+   "covers": "These services need no competition.",
+   "things": [
+    "artistic services",
+    "health services",
+    "lectures",
+    "legal services",
+    "auditors",
+    "management consultants"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "The higher line is $325,000, a figure set in state law.",
+     "quote": "Category Five (currently $325,000)",
+     "cite": "Procedure A6Hx2-6.34"
+    }
+   ],
+   "approver": {
+    "text": "The president approves up to $325,000. The board of trustees approves more.",
+    "quote": "Recommendations for award exceeding Category Five, section 287.017, Florida Statutes, shall be approved by The District Board of Trustees.",
+    "cite": "Procedure A6Hx2-6.34, Authority to Award"
+   },
+   "papers": [],
+   "quote": "Professional services, including but not limited to, artistic services, instructional services, health services, academic program reviews, lectures by individuals, attorneys, legal services, auditors, and management consultants.",
+   "cite": "Procedure A6Hx2-6.34, exceptions 6",
+   "source": {
+    "label": "Broward College Procurement Procedures, A6Hx2-6.34",
+    "url": "https://www.broward.edu/legal/policies-and-procedures/_docs/procedure/a6hx2-6.34.pdf",
+    "dated": "June 27, 2023"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "brc-technology",
+   "state": "FL",
+   "gov": "Broward College",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Information technology",
+   "covers": "Technology, and the services that support it, need no competition.",
+   "things": [
+    "computers",
+    "laptops",
+    "software",
+    "network equipment",
+    "information technology services"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "The higher line is $325,000, a figure set in state law.",
+     "quote": "Category Five (currently $325,000)",
+     "cite": "Procedure A6Hx2-6.34"
+    }
+   ],
+   "approver": {
+    "text": "The president approves up to $325,000. The board of trustees approves more.",
+    "quote": "Recommendations for award exceeding Category Five, section 287.017, Florida Statutes, shall be approved by The District Board of Trustees.",
+    "cite": "Procedure A6Hx2-6.34, Authority to Award"
+   },
+   "papers": [],
+   "quote": "Information technology resources defined as all forms of technology used to create, process, store, transmit, exchange and use information",
+   "cite": "Procedure A6Hx2-6.34, exceptions 7",
+   "source": {
+    "label": "Broward College Procurement Procedures, A6Hx2-6.34",
+    "url": "https://www.broward.edu/legal/policies-and-procedures/_docs/procedure/a6hx2-6.34.pdf",
+    "dated": "June 27, 2023"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "brc-resale",
+   "state": "FL",
+   "gov": "Broward College",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Items bought to resell",
+   "covers": "Items for resale need no competition.",
+   "things": [
+    "items for resale"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "The higher line is $325,000, a figure set in state law.",
+     "quote": "Category Five (currently $325,000)",
+     "cite": "Procedure A6Hx2-6.34"
+    }
+   ],
+   "approver": {
+    "text": "The president approves up to $325,000. The board of trustees approves more.",
+    "quote": "Recommendations for award exceeding Category Five, section 287.017, Florida Statutes, shall be approved by The District Board of Trustees.",
+    "cite": "Procedure A6Hx2-6.34, Authority to Award"
+   },
+   "papers": [],
+   "quote": "Items for resale",
+   "cite": "Procedure A6Hx2-6.34, exceptions 9",
+   "source": {
+    "label": "Broward College Procurement Procedures, A6Hx2-6.34",
+    "url": "https://www.broward.edu/legal/policies-and-procedures/_docs/procedure/a6hx2-6.34.pdf",
+    "dated": "June 27, 2023"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "brc-sole",
+   "state": "FL",
+   "gov": "Broward College",
+   "entity": null,
+   "use": "rule",
+   "path": "sole_source",
+   "name": "Only one source, or a standard item",
+   "covers": "A purchase can skip competition when one source has it, or when buying from one source keeps equipment standard.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Over $65,000, post a description for at least 7 business days.",
+     "quote": "the College shall electronically post a description of the commodities or contractual services sought for a period of at least 7 business days.",
+     "cite": "Procedure A6Hx2-6.34, exceptions"
+    }
+   ],
+   "limits": [
+    {
+     "text": "The higher line is $325,000, a figure set in state law.",
+     "quote": "Category Five (currently $325,000)",
+     "cite": "Procedure A6Hx2-6.34"
+    }
+   ],
+   "approver": {
+    "text": "The president approves up to $325,000. The board of trustees approves more.",
+    "quote": "Recommendations for award exceeding Category Five, section 287.017, Florida Statutes, shall be approved by The District Board of Trustees.",
+    "cite": "Procedure A6Hx2-6.34, Authority to Award"
+   },
+   "papers": [],
+   "quote": "Services or Commodities available only from a single or sole source.",
+   "cite": "Procedure A6Hx2-6.34, exceptions 5 and 8",
+   "source": {
+    "label": "Broward College Procurement Procedures, A6Hx2-6.34",
+    "url": "https://www.broward.edu/legal/policies-and-procedures/_docs/procedure/a6hx2-6.34.pdf",
+    "dated": "June 27, 2023"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "brc-emergency",
+   "state": "FL",
+   "gov": "Broward College",
+   "entity": null,
+   "use": "rule",
+   "path": "emergency",
+   "name": "Emergencies",
+   "covers": "The president can waive bidding when people or buildings are at risk.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Tell the board chair within 24 hours.",
+     "quote": "hours notify the Board Chair of the contract(s) or the purchase order(s).",
+     "cite": "Procedure A6Hx2-6.34, exceptions"
+    }
+   ],
+   "limits": [
+    {
+     "text": "Over $325,000, it is reported at the next board meeting.",
+     "quote": "shall report all necessary",
+     "cite": "Procedure A6Hx2-6.34, exceptions"
+    }
+   ],
+   "approver": {
+    "text": "The president or someone they name.",
+    "quote": "The College President, or designee, may waive solicitation requirements in emergencies",
+    "cite": "Procedure A6Hx2-6.34, exceptions"
+   },
+   "papers": [],
+   "quote": "may waive solicitation requirements in emergencies when there is imminent threat to students, employees, or public safety",
+   "cite": "Procedure A6Hx2-6.34, exceptions",
+   "source": {
+    "label": "Broward College Procurement Procedures, A6Hx2-6.34",
+    "url": "https://www.broward.edu/legal/policies-and-procedures/_docs/procedure/a6hx2-6.34.pdf",
+    "dated": "June 27, 2023"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
    "id": "ga-change",
    "state": "GA",
    "gov": null,
@@ -43741,6 +44119,125 @@
     "label": "Michigan Procurement Policy Manual, Chapter 5, Pre-Solicitation",
     "dated": "Revised May 10, 2024",
     "url": "https://www.michigan.gov/-/media/Project/Websites/dtmb/Procurement/documents/MPPM/Chapter_5__PreSolicitation.pdf"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "mae-state",
+   "state": "MI",
+   "gov": "Macatawa Area Express Transportation Authority",
+   "entity": null,
+   "use": "rule",
+   "path": "state",
+   "name": "Michigan state contracts (MiDEAL)",
+   "covers": "The authority can use MiDEAL contracts for buses and other vehicles in passenger service only.",
+   "things": [
+    "buses",
+    "transit vans",
+    "cutaway bus"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "Not for other vehicles, tires, computers or anything else.",
+     "quote": "Non-revenue vehicles, tires, computers and other items is prohibited.",
+     "cite": "Manual, geographic preference"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "MiDeal contracts may be considered for revenue vehicles only.",
+   "cite": "Manual, geographic preference",
+   "source": {
+    "label": "MAX Purchasing Policy & Manual, Rev 17",
+    "url": "https://catchamax.org/wp-content/uploads/2025/11/Procurement-Policy-Rev-17.pdf",
+    "dated": "November 24, 2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "mae-piggyback",
+   "state": "MI",
+   "gov": "Macatawa Area Express Transportation Authority",
+   "entity": null,
+   "use": "rule",
+   "path": "piggyback",
+   "name": "Another government's contract",
+   "covers": "The authority can use another government's contract, and handles it like its own bid.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The other agency agrees in writing.",
+     "quote": "Was a written request sent to the contracting agency?",
+     "cite": "Manual, Method 4"
+    }
+   ],
+   "limits": [
+    {
+     "text": "Not a MiDEAL contract, except for vehicles in passenger service.",
+     "quote": "MiDeal contracts apply to revenue vehicles only.",
+     "cite": "Manual, Method 4"
+    }
+   ],
+   "approver": {
+    "text": "The board approves at $250,000 or more.",
+    "quote": "Purchases of $250,000 or more must be approved by the MAX Board prior to acceptance",
+    "cite": "Manual, Competitive Bid Method"
+   },
+   "papers": [],
+   "quote": "Your Agency may be able to take advantage of existing contracts awarded by other governmental entities for goods/services which you currently need.",
+   "cite": "Manual, Method 4",
+   "source": {
+    "label": "MAX Purchasing Policy & Manual, Rev 17",
+    "url": "https://catchamax.org/wp-content/uploads/2025/11/Procurement-Policy-Rev-17.pdf",
+    "dated": "November 24, 2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "mae-emergency",
+   "state": "MI",
+   "gov": "Macatawa Area Express Transportation Authority",
+   "entity": null,
+   "use": "rule",
+   "path": "emergency",
+   "name": "Emergencies",
+   "covers": "The executive director can authorize an emergency purchase without a purchase order.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "There is a threat to health, safety or welfare, or of serious property damage.",
+     "quote": "When there is a threat to public health, safety or welfare, or threat of significant property damage",
+     "cite": "Manual, Emergency Purchases"
+    }
+   ],
+   "limits": [
+    {
+     "text": "Over $250,000, the director tells the board's executive committee.",
+     "quote": "If the emergency purchase exceeds $250,000 the Executive Director will inform the Executive Committee",
+     "cite": "Manual, Emergency Purchases"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "an emergency purchase may be authorized by the Executive Director or designee without obtaining a Purchase Order.",
+   "cite": "Manual, Emergency Purchases",
+   "source": {
+    "label": "MAX Purchasing Policy & Manual, Rev 17",
+    "url": "https://catchamax.org/wp-content/uploads/2025/11/Procurement-Policy-Rev-17.pdf",
+    "dated": "November 24, 2025"
    },
    "how": "official",
    "asks": null
@@ -60363,6 +60860,229 @@
     "label": "New York City Procurement Policy Board Rules",
     "url": "https://www.nyc.gov/assets/mocs/downloads/Regulations/PPB/PPBRules.pdf",
     "dated": "with changes through January 11, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "nft-state",
+   "state": "NY",
+   "gov": "Niagara Frontier Transportation Authority",
+   "entity": null,
+   "use": "rule",
+   "path": "state",
+   "name": "State and county contracts",
+   "covers": "The authority can award on a state or county contract price with no more competition.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Contracts may be awarded based on the state or county contract price without additional competitive procedures.",
+   "cite": "Article 16",
+   "source": {
+    "label": "Niagara Frontier Transportation Authority Procurement Guidelines",
+    "url": "https://metro.nfta.com/sites/default/files/DocLibMediaFileUpload/Procurement%20Info/Procurement%20Guidelines%202024.pdf",
+    "dated": "April 24, 2024"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "nft-gsa",
+   "state": "NY",
+   "gov": "Niagara Frontier Transportation Authority",
+   "entity": null,
+   "use": "rule",
+   "path": "federal",
+   "name": "Federal GSA contracts",
+   "covers": "The authority can award on a federal contract price where GSA allows it.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "GSA opened the contract to the authority.",
+     "quote": "has identified specific contracts that the Authority is authorized to use.",
+     "cite": "Article 16"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Contracts may be awarded based on the federal contract price when allowed by the GSA.",
+   "cite": "Article 16",
+   "source": {
+    "label": "Niagara Frontier Transportation Authority Procurement Guidelines",
+    "url": "https://metro.nfta.com/sites/default/files/DocLibMediaFileUpload/Procurement%20Info/Procurement%20Guidelines%202024.pdf",
+    "dated": "April 24, 2024"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "nft-small-firms",
+   "state": "NY",
+   "gov": "Niagara Frontier Transportation Authority",
+   "entity": null,
+   "use": "rule",
+   "path": "preference",
+   "name": "Small, minority-owned and women-owned firms, and recycled goods",
+   "covers": "The board can waive competition to buy from a small business or a certified minority- or women-owned one, or to buy recycled goods, up to $500,000.",
+   "things": [
+    "small businesses",
+    "minority-owned businesses",
+    "women-owned businesses",
+    "recycled goods",
+    "remanufactured goods"
+   ],
+   "min": null,
+   "max": 500000,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "Not with federal money.",
+     "quote": "Such a waiver may only be granted for non-federally funded purchases",
+     "cite": "Article 25.A"
+    }
+   ],
+   "approver": {
+    "text": "The board waives competition by a two-thirds vote of those present.",
+    "quote": "shall require a two-thirds vote of the Members in attendance at a Meeting of the Board.",
+    "cite": "Article 25.A"
+   },
+   "papers": [],
+   "quote": "the Board may waive competition for the purchase of goods or services from small business concerns or those certified as minority or women-owned business enterprises, or goods or technology that are recycled or remanufactured, in an amount not-to-exceed $500,000.00",
+   "cite": "Article 25.A",
+   "source": {
+    "label": "Niagara Frontier Transportation Authority Procurement Guidelines",
+    "url": "https://metro.nfta.com/sites/default/files/DocLibMediaFileUpload/Procurement%20Info/Procurement%20Guidelines%202024.pdf",
+    "dated": "April 24, 2024"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "nft-veterans",
+   "state": "NY",
+   "gov": "Niagara Frontier Transportation Authority",
+   "entity": null,
+   "use": "rule",
+   "path": "preference",
+   "name": "Businesses owned by disabled veterans",
+   "covers": "The board can waive competition to buy from a certified business owned by a disabled veteran, up to $750,000.",
+   "things": [
+    "veteran-owned businesses",
+    "service-disabled veteran-owned businesses"
+   ],
+   "min": null,
+   "max": 750000,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Get three quotes from certified firms.",
+     "quote": "A minimum of three quotes from NYS certified SDVOBs must be obtained to justify the adequacy of competition and reasonableness of price.",
+     "cite": "Article 25.B"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "the Board may waive competition for the purchase of commodities or services from certified SDVOBs in an amount not to exceed $750,000",
+   "cite": "Article 25.B",
+   "source": {
+    "label": "Niagara Frontier Transportation Authority Procurement Guidelines",
+    "url": "https://metro.nfta.com/sites/default/files/DocLibMediaFileUpload/Procurement%20Info/Procurement%20Guidelines%202024.pdf",
+    "dated": "April 24, 2024"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "nft-professional",
+   "state": "NY",
+   "gov": "Niagara Frontier Transportation Authority",
+   "entity": null,
+   "use": "rule",
+   "path": "professional",
+   "name": "Professional services",
+   "covers": "Professional services are competed, unless the board waives it.",
+   "things": [
+    "legal services",
+    "audit services",
+    "planning services",
+    "accounting",
+    "architect",
+    "engineer",
+    "land surveying"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Up to $150,000 and a year or less, the usual small purchase steps apply.",
+     "quote": "may be awarded following either the Formal Bidding or Informal Bidding Small Purchase guidelines set forth under Article 15, as is appropriate.",
+     "cite": "Article 18.B"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "The selection of professional service contractors shall be on a competitive basis, except that the Board may waive competition by a two-thirds vote of the Members in attendance",
+   "cite": "Article 18.C",
+   "source": {
+    "label": "Niagara Frontier Transportation Authority Procurement Guidelines",
+    "url": "https://metro.nfta.com/sites/default/files/DocLibMediaFileUpload/Procurement%20Info/Procurement%20Guidelines%202024.pdf",
+    "dated": "April 24, 2024"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "nft-emergency",
+   "state": "NY",
+   "gov": "Niagara Frontier Transportation Authority",
+   "entity": null,
+   "use": "rule",
+   "path": "emergency",
+   "name": "Emergencies",
+   "covers": "Senior staff can declare an emergency and award at once.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Report it to the executive director at the first chance.",
+     "quote": "shall report same to the Executive Director at the earliest opportunity",
+     "cite": "Article 23.A"
+    }
+   ],
+   "limits": [
+    {
+     "text": "At $150,000 or more, a report goes to the Board for ratification.",
+     "quote": "A request for Board ratification of the response to the Emergency or Exigency.",
+     "cite": "Article 23.D"
+    }
+   ],
+   "approver": {
+    "text": "Department heads approve up to $14,999, the executive director up to $150,000, and the Board's chair above that.",
+    "quote": "The Executive Director is authorized to declare an emergency or exigency and to make awards not to exceed One Hundred Fifty Thousand Dollars ($150,000), per occurrence",
+    "cite": "Article 23.A to C"
+   },
+   "papers": [],
+   "quote": "are authorized to declare an emergency or exigency and to make awards not to exceed Fourteen Thousand Nine Hundred Ninety-Nine Dollars ($14,999), per occurrence",
+   "cite": "Article 23.A",
+   "source": {
+    "label": "Niagara Frontier Transportation Authority Procurement Guidelines",
+    "url": "https://metro.nfta.com/sites/default/files/DocLibMediaFileUpload/Procurement%20Info/Procurement%20Guidelines%202024.pdf",
+    "dated": "April 24, 2024"
    },
    "how": "official",
    "asks": null
@@ -79245,6 +79965,224 @@
     "label": "City of Houston Administrative Policy 5-10, Requests for Qualifications and Proposals",
     "url": "https://houstontx.gov/policies/adminpolicies/5-10.pdf",
     "dated": "July 10, 2018"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "hcc-state",
+   "state": "TX",
+   "gov": "Houston Community College System",
+   "entity": null,
+   "use": "rule",
+   "path": "state",
+   "name": "State of Texas contracts",
+   "covers": "The college can buy on contracts the state already bid. That counts as competitive bidding.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The board has adopted a resolution to join the program.",
+     "quote": "through the adoption of a resolution by the HCC Board of Trustees, participate in procurements for goods through the State of Texas",
+     "cite": "Manual § 6.C"
+    },
+    {
+     "text": "At $25,000 or more, write down any fee the contract carries and report it to the board.",
+     "quote": "to document any contract-related fee, including any management fee, along with the purpose of the fee.",
+     "cite": "Manual § 6.B"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "State Contract is compliant with state law requiring HCC to seek competitive bids for the purchase of an item.",
+   "cite": "Manual § 6.C",
+   "source": {
+    "label": "Houston Community College Procurement Operations Procedures Manual",
+    "url": "https://www.hccs.edu/media/hccsedu/content-assets/documents/about-us/departments--offices/Procurement-Operations-Procedures-Manual-SE-Rv.1-(003)_8.23.2026-(1).pdf",
+    "dated": "September 1, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "hcc-interlocal",
+   "state": "TX",
+   "gov": "Houston Community College System",
+   "entity": null,
+   "use": "rule",
+   "path": "piggyback",
+   "name": "Another government's contract",
+   "covers": "The college can use another local government's competitively bid contract through an interlocal agreement. That covers the state's technology contracts too.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The agreement says its purpose, terms, rights and duties.",
+     "quote": "must state the purpose, terms, rights, and duties of the contracting parties",
+     "cite": "Manual § 6.D"
+    },
+    {
+     "text": "At $25,000 or more, write down any fee the contract carries and report it to the board.",
+     "quote": "to document any contract-related fee, including any management fee, along with the purpose of the fee.",
+     "cite": "Manual § 6.B"
+    }
+   ],
+   "limits": [],
+   "approver": {
+    "text": "The chancellor approves contracts under $500,000.",
+    "quote": "The HCC Board of Trustees has authorized the Chancellor to approve of contracts up to $499,999.99 necessary and appropriate for the ongoing operations of HCC in accordance with state law.",
+    "cite": "Manual § 6.D"
+   },
+   "papers": [],
+   "quote": "allows local governments to purchase goods and services using contracts from other local governments, councils of governments, the state or state agencies that have been competitively procured.",
+   "cite": "Manual § 6.A.2",
+   "source": {
+    "label": "Houston Community College Procurement Operations Procedures Manual",
+    "url": "https://www.hccs.edu/media/hccsedu/content-assets/documents/about-us/departments--offices/Procurement-Operations-Procedures-Manual-SE-Rv.1-(003)_8.23.2026-(1).pdf",
+    "dated": "September 1, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "hcc-direct",
+   "state": "TX",
+   "gov": "Houston Community College System",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Dues, utilities, legal services and other direct payments",
+   "covers": "The college pays these directly, without a purchase order or quotes.",
+   "things": [
+    "memberships",
+    "utilities",
+    "legal services",
+    "permits",
+    "postage",
+    "conference registration",
+    "seminar",
+    "accreditation",
+    "advertisements",
+    "subscriptions",
+    "courier",
+    "insurance premiums"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "If a year's purchases pass $100,000, the college can require bids.",
+     "quote": "HCC reserves the right to restrict payment and execute the Competitive Bid Process if annual purchase of products or services exceeds $100,000.",
+     "cite": "Manual § 3"
+    },
+    {
+     "text": "Software subscriptions aren't included.",
+     "quote": "journal subscriptions (excludes software).",
+     "cite": "Manual § 3, Allowable Direct Payments 26"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "the following types of purchases have been determined can be paid for using the direct payment process.",
+   "cite": "Manual § 3, Allowable Direct Payments",
+   "source": {
+    "label": "Houston Community College Procurement Operations Procedures Manual",
+    "url": "https://www.hccs.edu/media/hccsedu/content-assets/documents/about-us/departments--offices/Procurement-Operations-Procedures-Manual-SE-Rv.1-(003)_8.23.2026-(1).pdf",
+    "dated": "September 1, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "hcc-sole",
+   "state": "TX",
+   "gov": "Houston Community College System",
+   "entity": null,
+   "use": "rule",
+   "path": "sole_source",
+   "name": "Only one source",
+   "covers": "A purchase can go to one supplier when it needs something no other supplier can provide.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Send a written reason, signed by the budget manager and a member of the chancellor's cabinet.",
+     "quote": "Executive Cabinet member, must be forwarded to Procurement Operations as an attachment to a properly completed and approved requisition in PeopleSoft.",
+     "cite": "Manual § 5.A.1"
+    }
+   ],
+   "limits": [
+    {
+     "text": "Price, or a dislike of other products, isn't a reason.",
+     "quote": "The following reasons to justify a sole source purchase will NOT be accepted:",
+     "cite": "Manual § 5.A.2"
+    },
+    {
+     "text": "Mainframe computers and add-ons over $15,000 don't qualify.",
+     "quote": "an item is not a sole source item if it is mainframe data-processing equipment and peripheral attachments with a single-item purchase price in excess of $15,000.",
+     "cite": "Manual § 5.A"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "that is unique to the requested product or service that cannot be provided by any other vendor",
+   "cite": "Manual § 5.A.1",
+   "source": {
+    "label": "Houston Community College Procurement Operations Procedures Manual",
+    "url": "https://www.hccs.edu/media/hccsedu/content-assets/documents/about-us/departments--offices/Procurement-Operations-Procedures-Manual-SE-Rv.1-(003)_8.23.2026-(1).pdf",
+    "dated": "September 1, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "hcc-emergency",
+   "state": "TX",
+   "gov": "Houston Community College System",
+   "entity": null,
+   "use": "rule",
+   "path": "emergency",
+   "name": "Emergencies",
+   "covers": "An emergency can bypass the usual process.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Give the reason in writing.",
+     "quote": "any requisition claiming an emergency shall provide detailed information on the goods and/or services needed, and the Requestor must provide",
+     "cite": "Manual § 5.B.1"
+    }
+   ],
+   "limits": [
+    {
+     "text": "Poor planning isn't an emergency.",
+     "quote": "care should be taken that emergency purchases do not result from improper planning rather than from a true emergency.",
+     "cite": "Manual § 5.B.3"
+    }
+   ],
+   "approver": {
+    "text": "The head of procurement decides. Where the purchase would need state bidding, the board decides.",
+    "quote": "Director of Procurement Operations will determine whether an emergency exists unless state law requires that the Board of Trustees make such determination.",
+    "cite": "Manual § 5.B.1"
+   },
+   "papers": [],
+   "quote": "The second type is a situation that requires immediate action that may bypass local procurement requirements, but does not bypass any state requirement.",
+   "cite": "Manual § 5.B.1",
+   "source": {
+    "label": "Houston Community College Procurement Operations Procedures Manual",
+    "url": "https://www.hccs.edu/media/hccsedu/content-assets/documents/about-us/departments--offices/Procurement-Operations-Procedures-Manual-SE-Rv.1-(003)_8.23.2026-(1).pdf",
+    "dated": "September 1, 2026"
    },
    "how": "official",
    "asks": null

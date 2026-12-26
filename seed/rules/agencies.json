@@ -95,6 +95,23 @@
     "dated": "Read December 25, 2026"
    },
    "nots": []
+  },
+  {
+   "state": "OR",
+   "cites": [
+    "ORS 279A.",
+    "ORS 279B.",
+    "ORS 279C."
+   ],
+   "text": "Oregon’s public contracting code covers state agencies and local governments alike.",
+   "quote": "“Contracting agency” means a public body authorized by law to conduct a procurement.",
+   "cite": "ORS 279A.010(1)(b)",
+   "source": {
+    "label": "Oregon Revised Statutes, chapter 279A",
+    "url": "https://www.oregonlegislature.gov/bills_laws/Archive/2023ors279a.pdf",
+    "dated": "2023 edition"
+   },
+   "nots": []
   }
  ]
 }

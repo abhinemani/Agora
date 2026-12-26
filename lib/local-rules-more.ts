@@ -21,6 +21,7 @@ const ALBUQUERQUE = doc("City of Albuquerque Procurement Manual", "https://www.c
 const SANTA_FE = doc("City of Santa Fe Procurement Manual", "https://santafenm.gov/2020_Procurement_Manual.pdf", "2020");
 const PORTLAND = doc("City of Portland, procurement methods and thresholds", "https://www.portland.gov/procurement/inclusivecontracting/documents/procurement-methods-used-city-contracting/download", "January 1, 2025");
 const MULTNOMAH = doc("Multnomah County Public Contract Review Board Rules", "https://multco.us/file/resolution_adopting_revised_multnomah_county_public_contract_review_board_rules_effective_may_21,_2026/download", "May 21, 2026");
+const MULTNOMAH_SERVICES = doc("Multnomah County Procedure PUR-1, Personal Services Contracts", "https://multco.us/file/pur-1_effective_1-01-25/download", "2025");
 const SEDGWICK = doc("Sedgwick County Charter Resolution 68, Purchasing and Contracting Procedures", "https://sedgwickcounty.org/media/66401/2401-charter-68-purchasing-and-contracting-procedures.pdf", "April 10, 2017");
 const MIAMI_DADE = doc("Miami-Dade County Implementing Order 3-38", "https://documents.miamidade.gov/ao-io/IO/IO-03-38.pdf", "April 11, 2025");
 const FULTON = doc("Fulton County Purchasing Standard Operating Procedures", "https://fultoncountyga.gov/-/media/Departments/Purchasing-and-Contract-Compliance/Purchasing-SOP-Standard-Operating-Procedures-5-14-24.pdf", "July 12, 2022");
@@ -34,10 +35,14 @@ const MEMPHIS = doc("City of Memphis Purchasing Policies and Procedures", "https
 const NASHVILLE = doc("Metro Nashville Regulations to the Procurement Code", "https://filetransfer.nashville.gov/portals/0/sitecontent/Finance/Purchasing/Procurement%20Standard/Procurement-Regulations.pdf", "November 2020");
 const FAIRFAX = doc("Fairfax County Purchasing Resolution", "https://www.fairfaxcounty.gov/procurement/sites/procurement/files/assets/documents/FY2027%20Purchasing%20Resolution.pdf", "July 14, 2026");
 const SEATTLE = doc("City of Seattle Bid Limits and Thresholds", "https://www.seattle.gov/documents/Departments/FAS/PurchasingAndContracting/Purchasing/fascpcsbidsthresholdstable.pdf", "2026");
+const SEATTLE_CONSULTANTS = doc("City of Seattle Consultant Contract Guidelines", "https://www.seattle.gov/documents/Departments/FAS/PurchasingAndContracting/Consulting/fas-cpcs-consultant-contract-guidelines.pdf", null);
 const CHEYENNE = doc("City of Cheyenne Purchasing Policy", "https://www.cheyennecity.org/files/sharedassets/public/v/1/departments/city-treasurer/purchasing/city-of-cheyenne-purchasing-policy.pdf", "May 2023");
 const ALLEGHENY = doc("Allegheny County Supplier’s Guide", "https://www.alleghenycounty.us/files/assets/county/v/2/projects-and-initiatives/bids-and-solicitations/documents/suppliers-guide.pdf", "May 12, 2020");
 const SALT_LAKE_COOPS = doc("Salt Lake County Policy 7020, State Contracts and Cooperative Agreements", "https://prod.saltlakecounty.gov/globalassets/1-site-files/policiesordinances/countywide/7020.pdf", null);
 const SALT_LAKE_COUNTY = doc("Salt Lake County Policy 7021, Small Cost Purchasing Procedures", "https://prod.saltlakecounty.gov/globalassets/1-site-files/policiesordinances/countywide/7021.pdf", null);
+const NEW_ORLEANS = doc("City of New Orleans Federal Grant Procurement Procedures, version 10", "https://www.nola.gov/getattachment/NEXT/Purchasing/Topics/Policies,-Procedures,-Forms-and-Templates/CNO-Federal-Purchasing-Procedures_v-10-3-26-24-FINAL.pdf/?lang=en-US", "March 26, 2024");
+const LOS_ANGELES_COUNTY = doc("County of Los Angeles Purchasing Policy A-0300", "https://doingbusiness.lacounty.gov/wp-content/uploads/2018/01/A-0300.pdf", "November 22, 2016");
+const ABQ_WATER = doc("Albuquerque Bernalillo County Water Utility Authority Purchasing Rules", "https://www.abcwua.org/wp-content/uploads/Builders_Info/Water_Authority_Purchasing_Rules_Eff070118.pdf", "July 1, 2018");
 
 export const MORE_POLICIES: LocalPolicy[] = [
   {
@@ -227,9 +232,10 @@ export const MORE_POLICIES: LocalPolicy[] = [
       { id: "mlt-quotes", kind: "quotes", from: 0, above: false, quotes: null, text: "Up to $250,000, the county asks for quotes. The smallest purchases are exempt, up to an amount kept in another county rule.", quote: "Small Procurements are exempt from Competitive Solicitation; however, Departments shall where practicable, obtain Quotes as provided in Rule 47-0270.", source: MULTNOMAH },
       { id: "mlt-formal", kind: "formal", from: 250_000, above: true, text: "Over $250,000, the county takes sealed bids or proposals.", quote: "less than or equal to $250,000, a Department may Award a Contract as an Intermediate Procurement", source: MULTNOMAH },
       { id: "mlt-coop", kind: "coop", from: null, above: false, text: "The county may join co-op contracts.", quote: "The County may participate in, sponsor, conduct or administer Interstate Cooperative Procurements to establish Contracts or Price Agreements for the acquisition of Goods or Services, but not Public Improvements", source: MULTNOMAH },
+      { id: "mlt-services", kind: "paperwork", from: 25_000, above: true, text: "Personal services, such as consultants, take a competition by the department over $25,000 and by Central Purchasing over $250,000. Up to $25,000, the department can pick.", quote: "Personal Services purchases less than or equal to the Small Purchase Threshold may be fulfilled by Departments without soliciting competitive offers.", source: MULTNOMAH_SERVICES },
       { id: "mlt-notice", kind: "paperwork", from: 250_000, above: true, text: "Over $250,000 on some co-op contracts, the county first posts a notice and takes comments.", quote: "through a Permissive Cooperative Procurement if the estimated amount of the Procurement exceeds $250,000", source: MULTNOMAH },
     ],
-    missing: ["The county's small purchase amount, which is in its rule FIN-16.", "Who approves at each amount."],
+    missing: ["The county's small purchase amount for goods, which is in its rule FIN-16. For personal services it is $25,000.", "Who approves at each amount."],
     notes: ["Some goods and services must come from Oregon's qualified nonprofit agencies when they offer them, before any of these steps."],
   },
   {
@@ -387,6 +393,7 @@ export const MORE_POLICIES: LocalPolicy[] = [
       { id: "sea-small", kind: "discretion", from: 0, above: false, text: "Up to $10,000 before tax, the department buys without competition.", quote: "Direct Voucher: $10,000 or less (excluding sales tax) without", source: SEATTLE },
       { id: "sea-quotes", kind: "quotes", from: 10_000, above: true, quotes: 3, text: "Over $10,000 and under $71,000, it gets three quotes.", quote: "For acquisitions above $10,000 (excluding sales tax) with a total anticipated spend under $71,000, obtain 3 quotes.", source: SEATTLE },
       { id: "sea-formal", kind: "formal", from: 71_000, above: true, text: "Over $71,000, the city's purchasing office runs the bid.", quote: "Acquisitions above $71,000 require Purchasing to conduct acquisition process.", source: SEATTLE },
+      { id: "sea-roster", kind: "paperwork", from: 71_000, above: false, text: "A consultant contract from $71,000 and under $420,000 can come from the city's consultant roster. Above that, it is advertised.", quote: "The Consultant Roster is a good choice for work under $420,000.", source: SEATTLE_CONSULTANTS },
       { id: "sea-blanket", kind: "paperwork", from: 0, above: false, text: "Staff check the city's own blanket contracts first and use one if it fits.", quote: "Blanket contracts must be used if available", source: SEATTLE },
     ],
     missing: ["Who approves at each amount.", "Any rule on co-ops."],
@@ -423,5 +430,46 @@ export const MORE_POLICIES: LocalPolicy[] = [
     ],
     missing: ["The amounts where a small purchase ends and a formal bid starts, which are in the county's ordinance.", "Who approves at each amount."],
     notes: [],
+  },
+  {
+    agency: "City of New Orleans", state: "LA", entity: "municipality", metro: null, read_on: "2026-12-26", main: NEW_ORLEANS,
+    rules: [
+      { id: "nola-small", kind: "quotes", from: 0, above: false, quotes: 3, text: "Up to $10,000, the department asks for quotes on goods and ordinary services, and should seek three or more.", quote: "Departments should seek to obtain three (3) or more quotes to demonstrate that the purchase is fair and reasonable.", source: NEW_ORLEANS },
+      { id: "nola-itq", kind: "quotes", from: 10_000, above: true, quotes: 3, text: "Over $10,000 and under $60,000, Purchasing posts an invitation to quote. The city needs at least three answers.", quote: "the City must receive no less than three quotes in response to an ITQ", source: NEW_ORLEANS },
+      { id: "nola-formal", kind: "formal", from: 60_000, above: true, text: "Over $60,000, goods and ordinary services go out to competitive bids.", quote: "For all bids for goods and non-professional services valued at $60,000.01 and above, the City utilizes a competitive bidding procurement process.", source: NEW_ORLEANS },
+      { id: "nola-pro", kind: "paperwork", from: 15_000, above: true, text: "Professional services over $15,000 go through competitive proposals. Up to $15,000, the city wants three written proposals and accepts two.", quote: "Professional Services valued over $15,000 are procured through a competitive proposal process", source: NEW_ORLEANS },
+      { id: "nola-works", kind: "paperwork", from: 0, above: false, text: "Building work gets at least three quotes up to $50,000, and is advertised above that.", quote: "reach out to vendors and obtain at least 3 quotes", source: NEW_ORLEANS },
+      { id: "nola-dbe", kind: "paperwork", from: 15_000, above: true, text: "Bids over $15,000 require disadvantaged businesses to take part.", quote: "goods and non-professional services over $15,000 require DBE participation", source: NEW_ORLEANS },
+    ],
+    missing: ["The city’s rules for purchases with its own money. These are its procedures for federal grants, which call themselves the methods the city uses.", "Who approves each purchase, and which co-ops the city can use."],
+    notes: ["Something bought again and again over 12 months goes to sealed bids rather than an invitation to quote (section 1.2)."],
+  },
+  {
+    agency: "Los Angeles County", state: "CA", entity: "county", metro: null, read_on: "2026-12-26", main: LOS_ANGELES_COUNTY,
+    rules: [
+      { id: "lac-one", kind: "quotes", from: 0, above: false, quotes: 1, text: "Up to $1,500, one quote is enough. Two are encouraged.", quote: "Up to $1,500 – Only one quote is required.", source: LOS_ANGELES_COUNTY },
+      { id: "lac-three", kind: "quotes", from: 1_500, above: true, quotes: 3, text: "Over $1,500, the department gets three quotes. One is enough from a certified local small, social or disabled veteran business up to $5,000.", quote: "A Minimum of three quotes are required, unless a department uses a PPE to fulfill the requirement", source: LOS_ANGELES_COUNTY },
+      { id: "lac-dept", kind: "approval", from: 0, above: false, who: "Department", text: "A department can buy up to $5,000 itself when no county agreement covers the item. Some departments are cleared for $15,000.", quote: "County departments with Level One authority may purchase non-agreement goods or services up to $5000 without the direct involvement of the Purchasing Agent.", source: LOS_ANGELES_COUNTY },
+      { id: "lac-agent", kind: "approval", from: 5_000, above: true, who: "Purchasing agent", text: "Over $5,000, the request goes to the county’s Purchasing Division, unless the department is cleared for $15,000.", quote: "any requirements over $5,000", source: LOS_ANGELES_COUNTY },
+      { id: "lac-web", kind: "paperwork", from: 10_000, above: true, text: "A request for prices over $10,000 is posted on the county’s bid page.", quote: "Any solicitation over $10,000 must be posted on the County’s bid webpage", source: LOS_ANGELES_COUNTY },
+      { id: "lac-sole", kind: "paperwork", from: 5_000, above: true, text: "A purchase from the only source over $5,000 is reported to the Board of Supervisors and isn’t left to the department.", quote: "Sole source purchases over $5,000, which are reported to the Board by the Purchasing Agent on a monthly basis", source: LOS_ANGELES_COUNTY },
+      { id: "lac-ppe", kind: "paperwork", from: 5_000, above: true, text: "From $5,001 to $24,999, a department can buy straight from certified local small, social or disabled veteran businesses with two bids.", quote: "A Minimum of two quotes are required from a PPE.", source: LOS_ANGELES_COUNTY },
+    ],
+    missing: ["A newer edition. This one took effect November 22, 2016.", "The amount where the county’s Purchasing Division takes formal bids, and which co-ops the county uses."],
+    notes: ["County agreements come first. Buying the same thing elsewhere is allowed only at a lower price (page 2).", "Orders on a county agreement have limits of their own: $250,000 for copiers, and $100,000 for computers and for furniture (page 1)."],
+  },
+  {
+    agency: "Albuquerque Bernalillo County Water Utility Authority", state: "NM", entity: "special_district", metro: null, read_on: "2026-12-26", main: ABQ_WATER,
+    rules: [
+      { id: "abw-small", kind: "discretion", from: 0, above: false, text: "Up to $20,000 before tax, the authority buys at the best price it can get.", quote: "based upon the Best Obtainable Price", source: ABQ_WATER },
+      { id: "abw-quotes", kind: "quotes", from: 20_000, above: true, quotes: 3, text: "Over $20,000 and up to $100,000, it asks at least three businesses in writing.", quote: "no fewer than three businesses shall be solicited via written requests", source: ABQ_WATER },
+      { id: "abw-formal", kind: "formal", from: 100_000, above: true, text: "Its small purchase steps stop at $100,000. Above that, it takes sealed bids or proposals.", quote: "having a value not exceeding $100,000, excluding applicable state and local gross receipts taxes, in accordance with the applicable small purchase rules", source: ABQ_WATER },
+      { id: "abw-director", kind: "approval", from: 0, above: false, who: "Executive director", text: "The executive director or someone they name approves up to $500,000.", quote: "All other purchases shall be approved by the Executive Director or his/her designee", source: ABQ_WATER },
+      { id: "abw-board", kind: "approval", from: 500_000, above: true, who: "Governing board", elected: true, text: "The authority’s board approves any purchase over $500,000.", quote: "in an amount exceeding $500,000", source: ABQ_WATER },
+      { id: "abw-coop", kind: "coop", from: null, above: false, text: "The authority can use another public agency’s or a co-op’s contract that was competed under that agency’s rules, and state price agreements.", quote: "at a current Contract price obtained by any other public agency, Local Public Body, External Procurement Unit or cooperative purchasing agency using competitive solicitation processes", source: ABQ_WATER },
+      { id: "abw-pro", kind: "paperwork", from: 80_000, above: true, text: "Professional services can be bought at the best price up to $80,000. Engineers and architects follow their own steps.", quote: "may procure Professional Services having a value not exceeding $80,000", source: ABQ_WATER },
+    ],
+    missing: ["A newer edition. This one took effect July 1, 2018."],
+    notes: ["It can also buy at or below a supplier’s federal schedule price if the supplier agrees in writing (section 2-371)."],
   },
 ];

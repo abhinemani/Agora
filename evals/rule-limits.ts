@@ -106,11 +106,39 @@ export const RULE_LIMIT_CASES: Case[] = [
       };
     },
     expect: [
-      is<S>("an answer for the agencies of 31 states and Puerto Rico", (v) => v.states === "32"),
+      is<S>("an answer for the agencies of 35 states and Puerto Rico", (v) => v.states === "36"),
       is<S>("each state's own line", (v) => /no bid up to \$100,000/.test(v.illinois!) && /\$50,000/.test(v.ohio!) && /\$100,000/.test(v.dakota!)),
       is<S>("no city or county rule lent to one, and none of its rules lent to a city", (v) => v.lent === "" && v.city === "" && v.virginia === "vas-small,vas-informal"),
       is<S>("a law that names state agencies to reach them", (v) => v.mexico === "true"),
       is<S>("no answer where nothing on their limits has been read", (v) => v.jersey === "false"),
+    ],
+  },
+  {
+    id: "limits.guard.last-documents",
+    task: "rules_read",
+    title: "The manuals read last give Parkland, New Orleans, Los Angeles County and four more states' agencies their own steps",
+    canned: {},
+    run: async () => {
+      const say = (name: string, state: string, entity: EntityType) => lines(ladderOf({ asker: named(name, state, entity)!, ...LOOK }));
+      const state = (code: string) => lines(ladderOf({ asker: askersIn(code).find((a) => a.entity === "state_agency")!, ...LOOK }));
+      return {
+        parkland: say("Parkland Health & Hospital System", "TX", "special_district"),
+        orleans: say("City of New Orleans", "LA", "municipality"),
+        angeles: say("Los Angeles County", "CA", "county"),
+        delaware: state("DE"),
+        nevada: state("NV"),
+        oregon: state("OR"),
+        wyoming: state("WY"),
+      };
+    },
+    expect: [
+      is<S>("Parkland's one, three, four and five quotes, then a formal bid at $50,000", (v) => /Under \$2,500: One quote/.test(v.parkland!) && /under \$25,000: Four quotes/.test(v.parkland!) && /under \$50,000: Five quotes/.test(v.parkland!) && /From \$50,000.*A formal bid/.test(v.parkland!)),
+      is<S>("New Orleans takes bids over $60,000", (v) => /Over \$60,000: A formal bid/.test(v.orleans!)),
+      is<S>("Los Angeles County sends a request over $5,000 to its purchasing agent", (v) => /Over \$1,500, up to \$5,000: Three quotes \(local, Department\)/.test(v.angeles!) && /Over \$5,000.*Purchasing agent/.test(v.angeles!)),
+      is<S>("Delaware's agencies: no quotes under $50,000, bids at $100,000", (v) => /Under \$50,000: No state bid/.test(v.delaware!) && /\$100,000 or more: A formal bid/.test(v.delaware!)),
+      is<S>("Nevada's agencies: bids at $50,000", (v) => /\$50,000 or more: A formal bid/.test(v.nevada!)),
+      is<S>("Oregon's agencies: three offers over $25,000, bids over $250,000", (v) => /Up to \$25,000: No state bid/.test(v.oregon!) && /Over \$250,000: A formal bid/.test(v.oregon!)),
+      is<S>("Wyoming's agencies: the law's $15,000, not the older $7,500", (v) => /Over \$15,000: A formal bid/.test(v.wyoming!) && !/7,500/.test(v.wyoming!)),
     ],
   },
   {
@@ -196,7 +224,7 @@ export const RULE_LIMIT_CASES: Case[] = [
         fortWorth: lines(ladder("gov_tx_ft-worth")),
         garland: lines(ladder("gov_tx_garland")),
         head: ladder("tx.tarrant-county").note,
-        parkland: ladder("tx.parkland-health-hospital-system").head,
+        southMetro: ladder("co.south-metro-fire-rescue").head,
         irvingMissing: ladder("gov_tx_irving").missing.join(),
         arlingtonIsd: lines(ladder("tx.arlington-independent-school-district")),
         carrollton: lines(ladder("tx.city-of-carrollton")),
@@ -206,7 +234,7 @@ export const RULE_LIMIT_CASES: Case[] = [
         valleywise: lines(ladder("az.valleywise-health")),
         renamed: [named("Jefferson County Public Library", "CO", "special_district"), named("Denver Regional Transportation District", "CO", "special_district"), named("Central Arizona Water Conservation District", "AZ", "special_district")].map((a) => a?.name).join("; "),
         ellis: heldPolicy({ name: "Ellis County", state: "TX" })!.rules.filter((r) => r.kind === "quotes" || r.kind === "formal").map((r) => `${r.kind}:${r.from}:${r.quotes ?? ""}`).join(" "),
-        bidCells: ["az.valleywise-health", "co.city-of-arvada", "co.south-metro-fire-rescue", "co.centennial-water-and-sanitation-district", "tx.parkland-health-hospital-system"].filter((k) => ladder(k).grid.rows.find((r) => r.id === "local")!.cells.some((c) => c.need === "formal")).join(),
+        bidCells: ["az.valleywise-health", "co.city-of-arvada", "co.south-metro-fire-rescue", "co.centennial-water-and-sanitation-district", "co.city-of-thornton"].filter((k) => ladder(k).grid.rows.find((r) => r.id === "local")!.cells.some((c) => c.need === "formal")).join(),
         golden: ladder("gov_co_golden").missing.join(),
         dentonCounty: lines(ladder("gov_tx_denton-county")),
         county: lines(ladder("tx.dallas-county")),
@@ -235,7 +263,7 @@ export const RULE_LIMIT_CASES: Case[] = [
       is<S>("Fort Worth: $3,000 and $100,000, with the council above that", (v) => /^Under \$3,000: No quotes needed \(local, Department head/.test(v.fortWorth!) && /, up to \$100,000: .*Chief procurement officer/.test(v.fortWorth!) && /Over \$100,000: A formal bid \(state\+local, City council\)$/.test(v.fortWorth!)),
       is<S>("Garland bids above $50,000, its council votes over $250,000, and its unread quote line isn't filled in", (v) => /^Up to \$50,000: Ask whether quotes are needed \(unread/.test(v.garland!) && /Over \$250,000: A formal bid \(state\+local, City council\)$/.test(v.garland!)),
       is<S>("Tarrant County wants two quotes at any size, and the page doesn't say that line is unread", (v) => /^It asks for at least two quotes, however small/.test(v.head!)),
-      is<S>("Parkland's bid line wasn't found, so no figure is given", (v) => v.parkland === "Parkland Health & Hospital System has rules Agora hasn't read in full."),
+      is<S>("South Metro Fire Rescue's bid line wasn't found, so no figure is given", (v) => v.southMetro === "South Metro Fire Rescue has rules Agora hasn't read in full."),
       is<S>("Irving is unread, and the page says what was tried", (v) => /turn automated readers away/.test(v.irvingMissing!)),
       is<S>("Arlington ISD's bid line comes from state law, never a typical figure", (v) => /\$100,000 or more: A formal bid \(state, Board of trustees\)$/.test(v.arlingtonIsd!) && !/local/.test(v.arlingtonIsd!)),
       is<S>("Carrollton's council votes above $50,000, not at it", (v) => /Exactly \$50,000: .*Department director/.test(v.carrollton!) && /Over \$100,000: .*City council/.test(v.carrollton!)),

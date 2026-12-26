@@ -984,6 +984,51 @@
   },
   "il-sch-small": {
    "quotes": "some"
+  },
+  "des-small": {
+   "quotes": 0
+  },
+  "des-quotes": {
+   "quotes": 3
+  },
+  "des-works": {
+   "quotes": 0,
+   "buys": "works"
+  },
+  "des-works-quotes": {
+   "quotes": 3,
+   "buys": "works"
+  },
+  "des-professional": {
+   "quotes": 0
+  },
+  "des-professional-quotes": {
+   "quotes": 3
+  },
+  "nvs-goods": {
+   "quotes": 0,
+   "buys": "goods"
+  },
+  "nvs-goods-quote": {
+   "quotes": "some",
+   "buys": "goods"
+  },
+  "nvs-services": {
+   "quotes": "some",
+   "buys": "services"
+  },
+  "wys-small": {
+   "quotes": 0,
+   "buys": "goods"
+  },
+  "wys-informal": {
+   "quotes": "some"
+  },
+  "ors-small": {
+   "quotes": 0
+  },
+  "ors-quotes": {
+   "quotes": 3
   }
  },
  "only": {

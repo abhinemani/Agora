@@ -6369,6 +6369,335 @@
    "check": "The state’s 2026 desk guide says $50,000 a year.",
    "fee": false,
    "shown": false
+  },
+  {
+   "id": "orx-notice",
+   "state": "OR",
+   "entity": [
+    "state_agency"
+   ],
+   "does": "requires",
+   "name": "A notice on OregonBuys",
+   "text": "For a purchase over $25,000 and up to $250,000, an Oregon state agency posts on OregonBuys that it wants at least three offers.",
+   "quote": "a notice that it is seeking at least three Offers",
+   "cite": "OAR 125-247-0270(2)(e)",
+   "source": {
+    "label": "Oregon Department of Administrative Services, public contracting rules, OAR chapter 125",
+    "url": "https://www.oregon.gov/das/Financial/Documents/125-055_thru_249_Public-Contracting-Perm-Rules-Effect-010124.pdf",
+    "dated": "January 1, 2024",
+    "file": "or-administrative-services-public-contracting-rules-oar-125-055-through-125-2024.pdf"
+   },
+   "status": "confirmed",
+   "amount": {
+    "from": 25000,
+    "above": true,
+    "to": 250000,
+    "through": true
+   },
+   "counts": null,
+   "things": [],
+   "kind": null,
+   "route": [
+    "open_market"
+   ],
+   "legal": null,
+   "money": null,
+   "proof": null,
+   "since": null,
+   "check": null,
+   "fee": false,
+   "shown": false
+  },
+  {
+   "id": "orx-seven",
+   "state": "OR",
+   "entity": [
+    "state_agency"
+   ],
+   "does": "requires",
+   "name": "Seven days to answer over $100,000",
+   "text": "On a purchase over $100,000 and up to $250,000, an Oregon state agency gives suppliers at least seven days, unless it writes down why not.",
+   "quote": "the Time Period must be a reasonable interval of at least seven (7) calendar Days",
+   "cite": "OAR 125-247-0270(2)(e)(A)(iv)",
+   "source": {
+    "label": "Oregon Department of Administrative Services, public contracting rules, OAR chapter 125",
+    "url": "https://www.oregon.gov/das/Financial/Documents/125-055_thru_249_Public-Contracting-Perm-Rules-Effect-010124.pdf",
+    "dated": "January 1, 2024",
+    "file": "or-administrative-services-public-contracting-rules-oar-125-055-through-125-2024.pdf"
+   },
+   "status": "confirmed",
+   "amount": {
+    "from": 100000,
+    "above": true,
+    "to": 250000,
+    "through": true
+   },
+   "counts": null,
+   "things": [],
+   "kind": null,
+   "route": [
+    "open_market"
+   ],
+   "legal": null,
+   "money": null,
+   "proof": null,
+   "since": null,
+   "check": null,
+   "fee": false,
+   "shown": false
+  },
+  {
+   "id": "nvx-clerk",
+   "state": "NV",
+   "entity": [
+    "state_agency"
+   ],
+   "does": "requires",
+   "name": "The Board of Examiners’ clerk approves services from $2,000",
+   "text": "A Nevada state agency’s service contract from $2,000 to under $100,000 gets its final approval from the clerk of the Board of Examiners. Under $2,000, it is the department’s director.",
+   "quote": "$2k to under$100k",
+   "cite": "Solicitation flow chart, approvals",
+   "source": {
+    "label": "Nevada State Purchasing Division, solicitation flow chart",
+    "url": "https://www.purchasing.nv.gov/siteassets/content/toolbox/Solicitation-flow-chart.pdf",
+    "dated": "No date on it",
+    "file": "nv-state-purchasing-division-solicitation-flow-chart.pdf"
+   },
+   "status": "confirmed",
+   "amount": {
+    "from": 2000,
+    "above": false,
+    "to": 100000,
+    "through": false
+   },
+   "counts": null,
+   "things": [],
+   "kind": "service",
+   "route": null,
+   "legal": null,
+   "money": null,
+   "proof": null,
+   "since": null,
+   "check": null,
+   "fee": false,
+   "shown": false
+  },
+  {
+   "id": "nvx-board",
+   "state": "NV",
+   "entity": [
+    "state_agency"
+   ],
+   "does": "requires",
+   "name": "The Board of Examiners approves services from $100,000",
+   "text": "A Nevada state agency’s service contract of $100,000 or more goes to the full Board of Examiners.",
+   "quote": "$100k and over",
+   "cite": "Solicitation flow chart, approvals",
+   "source": {
+    "label": "Nevada State Purchasing Division, solicitation flow chart",
+    "url": "https://www.purchasing.nv.gov/siteassets/content/toolbox/Solicitation-flow-chart.pdf",
+    "dated": "No date on it",
+    "file": "nv-state-purchasing-division-solicitation-flow-chart.pdf"
+   },
+   "status": "confirmed",
+   "amount": {
+    "from": 100000,
+    "above": false,
+    "to": null,
+    "through": false
+   },
+   "counts": null,
+   "things": [],
+   "kind": "service",
+   "route": null,
+   "legal": null,
+   "money": null,
+   "proof": null,
+   "since": null,
+   "check": null,
+   "fee": false,
+   "shown": false
+  },
+  {
+   "id": "wyx-governor",
+   "state": "WY",
+   "entity": [
+    "state_agency"
+   ],
+   "does": "requires",
+   "name": "The governor approves services over $15,000",
+   "text": "A Wyoming state agency’s service contract over $15,000 is approved by the governor or someone they name. An elected official’s own contract isn’t.",
+   "quote": "exceeding fifteen thousand dollars ($15,000.00) require the approval of the governor or the governor's designee",
+   "cite": "W.S. 9-2-3204(b)(iv)(D)(II)",
+   "source": {
+    "label": "Wyoming Statutes, title 9",
+    "url": "https://wyoleg.gov/statutes/compress/title09.pdf",
+    "dated": "Read December 26, 2026",
+    "file": "wy-stat-title-09.pdf"
+   },
+   "status": "confirmed",
+   "amount": {
+    "from": 15000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "counts": null,
+   "things": [],
+   "kind": "service",
+   "route": null,
+   "legal": null,
+   "money": null,
+   "proof": null,
+   "since": null,
+   "check": null,
+   "fee": false,
+   "shown": false
+  },
+  {
+   "id": "wyx-private",
+   "state": "WY",
+   "entity": [
+    "state_agency"
+   ],
+   "does": "requires",
+   "name": "A 5% edge for private bidders",
+   "text": "When a Wyoming state agency has to take sealed bids, a private company wins if its bid is no more than 5% over the lowest one from a bidder that isn’t private.",
+   "quote": "not more than five percent (5%) higher than that of the lowest responsible nonprivate sector bidder",
+   "cite": "W.S. 9-2-3204(b)(iv)(G)",
+   "source": {
+    "label": "Wyoming Statutes, title 9",
+    "url": "https://wyoleg.gov/statutes/compress/title09.pdf",
+    "dated": "Read December 26, 2026",
+    "file": "wy-stat-title-09.pdf"
+   },
+   "status": "confirmed",
+   "amount": {
+    "from": 15000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "counts": null,
+   "things": [],
+   "kind": null,
+   "route": [
+    "open_market"
+   ],
+   "legal": null,
+   "money": null,
+   "proof": null,
+   "since": null,
+   "check": null,
+   "fee": false,
+   "shown": false
+  },
+  {
+   "id": "okx-paused",
+   "state": "OK",
+   "entity": [
+    "state_agency"
+   ],
+   "does": "conflict",
+   "name": "Higher agency limits are on hold",
+   "text": "The law lets Oklahoma raise a state agency’s own limit to $250,000. The state’s manual says that has stopped for now, by an executive order, and sends most purchases over $50,000 to the state’s purchasing office.",
+   "quote": "This authority has been temporarily ceased due to Executive Order 2023-04.",
+   "cite": "Oklahoma Purchasing Manual 2.1.2(b)",
+   "source": {
+    "label": "Oklahoma Purchasing Manual",
+    "url": "https://oklahoma.gov/content/dam/ok/en/omes/documents/oklahoma-purchasing-manual-UA.pdf",
+    "dated": "As held, read December 26, 2026",
+    "file": "ok-management-enterprise-services-oklahoma-purchasing-manual.pdf"
+   },
+   "status": "confirmed",
+   "amount": {
+    "from": 50000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "counts": null,
+   "things": [],
+   "kind": null,
+   "route": null,
+   "legal": null,
+   "money": null,
+   "proof": null,
+   "since": null,
+   "check": null,
+   "fee": false,
+   "shown": false
+  },
+  {
+   "id": "scx-seven",
+   "state": "SC",
+   "entity": [
+    "state_agency"
+   ],
+   "does": "requires",
+   "name": "Seven days’ notice over $25,000",
+   "text": "When a South Carolina state agency has to post a small purchase over $25,000, suppliers get at least seven days to bid.",
+   "quote": "When conducting a small purchase over twenty-five thousand dollars for which adequate public notice is required",
+   "cite": "S.C. Reg. 19-445.2100(D)",
+   "source": {
+    "label": "South Carolina procurement regulations, chapter 19-445",
+    "url": "http://www.scstatehouse.gov/coderegs/Chapter%2019.pdf",
+    "dated": "As held, read December 26, 2026",
+    "file": "sc-sc-code-regulations-chapter-procurement-regulations-19-445-within-chapter-19-regulations.pdf"
+   },
+   "status": "confirmed",
+   "amount": {
+    "from": 25000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "counts": null,
+   "things": [],
+   "kind": null,
+   "route": [
+    "open_market"
+   ],
+   "legal": null,
+   "money": null,
+   "proof": null,
+   "since": null,
+   "check": null,
+   "fee": false,
+   "shown": false
+  },
+  {
+   "id": "njx-waiver",
+   "state": "NJ",
+   "entity": [
+    "state_agency"
+   ],
+   "does": "requires",
+   "name": "Competition even when a bid is waived",
+   "text": "A New Jersey state agency still seeks competition when it asks to skip an advertised bid, unless it buys from a government, there is one source, or it is a public emergency.",
+   "quote": "competition must be pursued by the agency for all waivers",
+   "cite": "Circular 26-09-DPP, section I",
+   "source": {
+    "label": "New Jersey Division of Purchase and Property, Circular 26-09-DPP",
+    "url": "https://nj.gov/infobank/circular/cir26-09-DPP.pdf",
+    "dated": "2026",
+    "file": "nj-purchase-property-circular-26-09-dpp-waivers-of-advertising-2026.pdf"
+   },
+   "status": "confirmed",
+   "amount": null,
+   "counts": null,
+   "things": [],
+   "kind": null,
+   "route": [
+    "open_market"
+   ],
+   "legal": null,
+   "money": null,
+   "proof": null,
+   "since": null,
+   "check": null,
+   "fee": false,
+   "shown": false
   }
  ]
 }

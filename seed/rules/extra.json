@@ -4716,6 +4716,628 @@
    "check": null,
    "fee": false,
    "shown": false
+  },
+  {
+   "id": "wix-no-local",
+   "state": "WI",
+   "entity": [
+    "municipality",
+    "county"
+   ],
+   "does": "forbids",
+   "name": "No local preference",
+   "text": "A city, village, town or county that bids a contract can’t favor a bidder for where it is based. The lowest responsible bidder wins.",
+   "quote": "may not use a bidding method that gives preference based on the geographic location of the bidder or that uses criteria other than the lowest responsible bidder in awarding a contract",
+   "cite": "Wis. Stat. 66.0901(1m)(b)",
+   "source": {
+    "label": "Wisconsin Statutes, chapter 66, General municipality law",
+    "url": "https://docs.legis.wisconsin.gov/statutes/statutes/66.pdf",
+    "dated": "Statutes as updated through December 4, 2026",
+    "file": "wi-chapter-66-general-municipal-law-including-intergovernmental-cooperation-66-0301.pdf"
+   },
+   "status": "confirmed",
+   "amount": null,
+   "counts": null,
+   "things": [],
+   "kind": null,
+   "route": [
+    "open_market"
+   ],
+   "legal": null,
+   "money": null,
+   "proof": null,
+   "since": null,
+   "check": "The rule gives way where federal aid needs something else.",
+   "fee": false,
+   "shown": false
+  },
+  {
+   "id": "wix-sworn",
+   "state": "WI",
+   "entity": null,
+   "does": "requires",
+   "name": "A sworn statement and a list of subcontractors",
+   "text": "Each bidder on a public contract swears that it checked its bid, and lists its subcontractors.",
+   "quote": "the bidder also shall submit a list of the subcontractors the bidder proposes to contract with and the class of work to be performed by each",
+   "cite": "Wis. Stat. 66.0901(7)",
+   "source": {
+    "label": "Wisconsin Statutes, chapter 66, General municipality law",
+    "url": "https://docs.legis.wisconsin.gov/statutes/statutes/66.pdf",
+    "dated": "Statutes as updated through December 4, 2026",
+    "file": "wi-chapter-66-general-municipal-law-including-intergovernmental-cooperation-66-0301.pdf"
+   },
+   "status": "confirmed",
+   "amount": null,
+   "counts": null,
+   "things": [],
+   "kind": "building",
+   "route": [
+    "open_market"
+   ],
+   "legal": null,
+   "money": null,
+   "proof": null,
+   "since": null,
+   "check": null,
+   "fee": false,
+   "shown": false
+  },
+  {
+   "id": "wix-labor",
+   "state": "WI",
+   "entity": null,
+   "does": "forbids",
+   "name": "No union agreement as a condition",
+   "text": "Bid terms can’t require a deal with a union, or count one for or against a bidder.",
+   "quote": "Require that a bidder enter into or adhere to an agreement with a labor organization",
+   "cite": "Wis. Stat. 66.0901(6m)(a)",
+   "source": {
+    "label": "Wisconsin Statutes, chapter 66, General municipality law",
+    "url": "https://docs.legis.wisconsin.gov/statutes/statutes/66.pdf",
+    "dated": "Statutes as updated through December 4, 2026",
+    "file": "wi-chapter-66-general-municipal-law-including-intergovernmental-cooperation-66-0301.pdf"
+   },
+   "status": "confirmed",
+   "amount": null,
+   "counts": null,
+   "things": [],
+   "kind": null,
+   "route": [
+    "open_market"
+   ],
+   "legal": null,
+   "money": null,
+   "proof": null,
+   "since": null,
+   "check": null,
+   "fee": false,
+   "shown": false
+  },
+  {
+   "id": "wix-retainage",
+   "state": "WI",
+   "entity": null,
+   "does": "requires",
+   "name": "Holding back part of the pay",
+   "text": "A government can hold back up to 5% of each payment until half the work is done.",
+   "quote": "The retainage shall be an amount equal to not more than 5 percent of the estimate until 50 percent of the work has been completed",
+   "cite": "Wis. Stat. 66.0901(9)(b)",
+   "source": {
+    "label": "Wisconsin Statutes, chapter 66, General municipality law",
+    "url": "https://docs.legis.wisconsin.gov/statutes/statutes/66.pdf",
+    "dated": "Statutes as updated through December 4, 2026",
+    "file": "wi-chapter-66-general-municipal-law-including-intergovernmental-cooperation-66-0301.pdf"
+   },
+   "status": "confirmed",
+   "amount": {
+    "from": 1000,
+    "above": false,
+    "to": null,
+    "through": false
+   },
+   "counts": null,
+   "things": [],
+   "kind": "building",
+   "route": null,
+   "legal": null,
+   "money": null,
+   "proof": null,
+   "since": null,
+   "check": null,
+   "fee": false,
+   "shown": false
+  },
+  {
+   "id": "wix-lifecycle",
+   "state": "WI",
+   "entity": null,
+   "does": "requires",
+   "name": "Cost over the item’s life",
+   "text": "Where it makes sense, a local government picks by what an item costs over its whole life, not the price alone.",
+   "quote": "A local governmental unit shall award each order or contract for materials, supplies or equipment on the basis of life cycle cost estimates whenever that action is appropriate",
+   "cite": "Wis. Stat. 66.0131(5)",
+   "source": {
+    "label": "Wisconsin Statutes, chapter 66, General municipality law",
+    "url": "https://docs.legis.wisconsin.gov/statutes/statutes/66.pdf",
+    "dated": "Statutes as updated through December 4, 2026",
+    "file": "wi-chapter-66-general-municipal-law-including-intergovernmental-cooperation-66-0301.pdf"
+   },
+   "status": "confirmed",
+   "amount": null,
+   "counts": null,
+   "things": [],
+   "kind": "goods",
+   "route": null,
+   "legal": null,
+   "money": null,
+   "proof": null,
+   "since": null,
+   "check": null,
+   "fee": false,
+   "shown": false
+  },
+  {
+   "id": "wix-recycled",
+   "state": "WI",
+   "entity": null,
+   "does": "requires",
+   "name": "Recycled paper",
+   "text": "At least 40% of the fiber in the paper a local government buys in a year is recycled.",
+   "quote": "By 1995, 40 percent of all purchased paper",
+   "cite": "Wis. Stat. 66.0131(3)(a)2.c",
+   "source": {
+    "label": "Wisconsin Statutes, chapter 66, General municipality law",
+    "url": "https://docs.legis.wisconsin.gov/statutes/statutes/66.pdf",
+    "dated": "Statutes as updated through December 4, 2026",
+    "file": "wi-chapter-66-general-municipal-law-including-intergovernmental-cooperation-66-0301.pdf"
+   },
+   "status": "confirmed",
+   "amount": null,
+   "counts": null,
+   "things": [
+    "paper"
+   ],
+   "kind": null,
+   "route": null,
+   "legal": null,
+   "money": null,
+   "proof": null,
+   "since": null,
+   "check": null,
+   "fee": false,
+   "shown": false
+  },
+  {
+   "id": "wix-deposit",
+   "state": "WI",
+   "entity": [
+    "municipality"
+   ],
+   "does": "requires",
+   "name": "Wisconsin’s bid deposit for city building work",
+   "text": "Each bidder sends a check or bond for 5% to 10% of its bid.",
+   "quote": "No bid shall be received unless accompanied by a certified check or a bid bond equal to at least 5 percent but not more than 10 percent of the bid",
+   "cite": "Wis. Stat. 62.15(3)",
+   "source": {
+    "label": "Wisconsin Statutes, chapter 62, Cities",
+    "url": "https://docs.legis.wisconsin.gov/statutes/statutes/62.pdf",
+    "dated": "Statutes as updated through December 4, 2026",
+    "file": "wi-chapter-62-cities-law-including-public-works-bidding-62-15.pdf"
+   },
+   "status": "confirmed",
+   "amount": {
+    "from": 50000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "counts": null,
+   "things": [],
+   "kind": "building",
+   "route": [
+    "open_market"
+   ],
+   "legal": null,
+   "money": null,
+   "proof": null,
+   "since": null,
+   "check": null,
+   "fee": false,
+   "shown": false
+  },
+  {
+   "id": "wix-county-crew",
+   "state": "WI",
+   "entity": [
+    "municipality"
+   ],
+   "does": "forbids",
+   "name": "County crews on a larger city’s roads",
+   "text": "A city of 5,000 people or more can’t have a county’s crew do its road project, with narrow exceptions.",
+   "quote": "a city having a population of 5,000 or more may not have a highway improvement project performed by a county workforce",
+   "cite": "Wis. Stat. 62.15(1d)",
+   "source": {
+    "label": "Wisconsin Statutes, chapter 62, Cities",
+    "url": "https://docs.legis.wisconsin.gov/statutes/statutes/62.pdf",
+    "dated": "Statutes as updated through December 4, 2026",
+    "file": "wi-chapter-62-cities-law-including-public-works-bidding-62-15.pdf"
+   },
+   "status": "confirmed",
+   "amount": null,
+   "counts": null,
+   "things": [
+    "road work"
+   ],
+   "kind": null,
+   "route": null,
+   "legal": null,
+   "money": null,
+   "proof": null,
+   "since": null,
+   "check": "Check the city’s population. The exceptions are in Wis. Stat. 86.31(2)(b).",
+   "fee": false,
+   "shown": false
+  },
+  {
+   "id": "wix-prison",
+   "state": "WI",
+   "entity": [
+    "state_agency"
+   ],
+   "does": "requires",
+   "name": "Offer it to prison industries first",
+   "text": "Before asking for bids on anything prison industries makes, a state agency gives it the chance to match the price.",
+   "quote": "shall offer prison industries the opportunity to supply the materials, supplies, equipment or contractual services",
+   "cite": "Wis. Stat. 16.75(3t)(c)",
+   "source": {
+    "label": "Wisconsin Statutes, chapter 16, Department of Administration",
+    "url": "https://docs.legis.wisconsin.gov/statutes/statutes/16.pdf",
+    "dated": "Statutes as updated through December 4, 2026",
+    "file": "wi-chapter-16-department-of-administration-statute-including-state-purchasing.pdf"
+   },
+   "status": "confirmed",
+   "amount": null,
+   "counts": null,
+   "things": [],
+   "kind": null,
+   "route": [
+    "open_market"
+   ],
+   "legal": null,
+   "money": null,
+   "proof": null,
+   "since": null,
+   "check": null,
+   "fee": false,
+   "shown": false
+  },
+  {
+   "id": "wix-legal",
+   "state": "WI",
+   "entity": [
+    "state_agency"
+   ],
+   "does": "requires",
+   "name": "Outside lawyers and vehicles",
+   "text": "A state agency needs the governor’s approval to hire outside lawyers, at any price. Buying a vehicle takes it too.",
+   "quote": "Statutes require that no agency may employ outside legal counsel unless approved by the Governor",
+   "cite": "Legal Services, page 8",
+   "source": {
+    "label": "State of Wisconsin Procurement Desk Guide",
+    "url": "https://doa.wi.gov/Documents/DEO/ProcurementDeskGuide.pdf",
+    "dated": "June 2026",
+    "file": "wi-administration-state-procurement-desk-guide.pdf"
+   },
+   "status": "confirmed",
+   "amount": null,
+   "counts": null,
+   "things": [
+    "legal services",
+    "vehicles"
+   ],
+   "kind": null,
+   "route": null,
+   "legal": null,
+   "money": null,
+   "proof": null,
+   "since": null,
+   "check": null,
+   "fee": false,
+   "shown": false
+  },
+  {
+   "id": "wix-cba",
+   "state": "WI",
+   "entity": [
+    "state_agency"
+   ],
+   "does": "requires",
+   "name": "A cost comparison for services",
+   "text": "For a service over $50,000 a year, a state agency compares the cost with having state employees do it.",
+   "quote": "agencies must complete a CBA for each contractual service valued at more than $50,000 per year",
+   "cite": "Cost Benefit Analysis, page 8",
+   "source": {
+    "label": "State of Wisconsin Procurement Desk Guide",
+    "url": "https://doa.wi.gov/Documents/DEO/ProcurementDeskGuide.pdf",
+    "dated": "June 2026",
+    "file": "wi-administration-state-procurement-desk-guide.pdf"
+   },
+   "status": "confirmed",
+   "amount": {
+    "from": 50000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "counts": null,
+   "things": [],
+   "kind": "service",
+   "route": null,
+   "legal": null,
+   "money": null,
+   "proof": null,
+   "since": null,
+   "check": null,
+   "fee": false,
+   "shown": false
+  },
+  {
+   "id": "wix-signs",
+   "state": "WI",
+   "entity": [
+    "state_agency"
+   ],
+   "does": "requires",
+   "name": "Bids for signs",
+   "text": "A state agency bids signs over $3,500, not $50,000.",
+   "quote": "bids shall be solicited unless the estimated cost does not exceed $3,500",
+   "cite": "Wis. Stat. 16.75(1)(b)2",
+   "source": {
+    "label": "Wisconsin Statutes, chapter 16, Department of Administration",
+    "url": "https://docs.legis.wisconsin.gov/statutes/statutes/16.pdf",
+    "dated": "Statutes as updated through December 4, 2026",
+    "file": "wi-chapter-16-department-of-administration-statute-including-state-purchasing.pdf"
+   },
+   "status": "confirmed",
+   "amount": {
+    "from": 3500,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "counts": null,
+   "things": [
+    "signs"
+   ],
+   "kind": null,
+   "route": null,
+   "legal": null,
+   "money": null,
+   "proof": null,
+   "since": null,
+   "check": null,
+   "fee": false,
+   "shown": false
+  },
+  {
+   "id": "akx-us",
+   "state": "AK",
+   "entity": [
+    "state_agency"
+   ],
+   "does": "requires",
+   "name": "Services done in the United States",
+   "text": "Work under a state service contract over $50,000 has to be done in the United States, unless the state’s purchasing chief waives it.",
+   "quote": "service contracts above $50,000 be performed in the United States, unless a waiver has been approved by the Chief Procurement Officer",
+   "cite": "AAM 81.015",
+   "source": {
+    "label": "Alaska Administrative Manual, chapter 81, Procurement",
+    "url": "https://doa.alaska.gov/dof/manuals/aam/resource/81.pdf",
+    "dated": "Sections dated 1999 to 2024",
+    "file": "ak-administration-alaska-administrative-manual-chapter-81-procurement.pdf"
+   },
+   "status": "confirmed",
+   "amount": {
+    "from": 50000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "counts": null,
+   "things": [],
+   "kind": "service",
+   "route": null,
+   "legal": null,
+   "money": null,
+   "proof": null,
+   "since": null,
+   "check": null,
+   "fee": false,
+   "shown": false
+  },
+  {
+   "id": "akx-irb",
+   "state": "AK",
+   "entity": [
+    "state_agency"
+   ],
+   "does": "requires",
+   "name": "Technology review over $25,000",
+   "text": "A state agency finishes the state’s technology investment review before it starts a technology purchase over $25,000.",
+   "quote": "For IT procurements that exceed $25,000, completed Investment Review Board (IRB) review must be received prior to conducting a procurement",
+   "cite": "AAM 81.070",
+   "source": {
+    "label": "Alaska Administrative Manual, chapter 81, Procurement",
+    "url": "https://doa.alaska.gov/dof/manuals/aam/resource/81.pdf",
+    "dated": "Sections dated 1999 to 2024",
+    "file": "ak-administration-alaska-administrative-manual-chapter-81-procurement.pdf"
+   },
+   "status": "confirmed",
+   "amount": {
+    "from": 25000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "counts": null,
+   "things": [
+    "software",
+    "computers"
+   ],
+   "kind": null,
+   "route": null,
+   "legal": null,
+   "money": null,
+   "proof": null,
+   "since": null,
+   "check": null,
+   "fee": false,
+   "shown": false
+  },
+  {
+   "id": "vtx-micro",
+   "state": "VT",
+   "entity": [
+    "municipality",
+    "county"
+   ],
+   "does": "requires",
+   "name": "Vermont community development grants: up to $10,000",
+   "text": "With this grant’s money, a town can buy without quotes up to $10,000, or $2,000 for building work under federal wage law.",
+   "quote": "Purchases of goods and services that cost up to $10,000 may be awarded without soliciting competitive quotations",
+   "cite": "Procurement Options, 1",
+   "source": {
+    "label": "Vermont Community Development Program, Grants Management Guide, Procurement",
+    "url": "https://outside.vermont.gov/agency/ACCD/ACCD_Web_Docs/CD/VCDP/GMG/CD-VCDP-GMG-Procurement-Chapter.pdf",
+    "dated": "November 2023",
+    "file": "vt-agency-commerce-community-development-community-development-grants-procurement-chapter-for-municipalities.pdf"
+   },
+   "status": "confirmed",
+   "amount": null,
+   "counts": null,
+   "things": [],
+   "kind": null,
+   "route": null,
+   "legal": null,
+   "money": "named",
+   "proof": null,
+   "since": null,
+   "check": "The guide is from November 2023. Ask the state whether its amounts have moved with the federal ones.",
+   "fee": false,
+   "shown": false
+  },
+  {
+   "id": "vtx-quotes",
+   "state": "VT",
+   "entity": [
+    "municipality",
+    "county"
+   ],
+   "does": "requires",
+   "name": "Vermont community development grants: three quotes",
+   "text": "With this grant’s money, a purchase up to $250,000 takes quotes from at least three suppliers, or a note on why fewer.",
+   "quote": "This generally requires getting quotes from at least 3 qualified sources",
+   "cite": "Procurement Options, 2",
+   "source": {
+    "label": "Vermont Community Development Program, Grants Management Guide, Procurement",
+    "url": "https://outside.vermont.gov/agency/ACCD/ACCD_Web_Docs/CD/VCDP/GMG/CD-VCDP-GMG-Procurement-Chapter.pdf",
+    "dated": "November 2023",
+    "file": "vt-agency-commerce-community-development-community-development-grants-procurement-chapter-for-municipalities.pdf"
+   },
+   "status": "confirmed",
+   "amount": {
+    "from": 10000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "counts": null,
+   "things": [],
+   "kind": null,
+   "route": null,
+   "legal": null,
+   "money": "named",
+   "proof": "The three quotes, or a note that three weren’t available",
+   "since": null,
+   "check": null,
+   "fee": false,
+   "shown": false
+  },
+  {
+   "id": "vtx-notice",
+   "state": "VT",
+   "entity": [
+    "municipality",
+    "county"
+   ],
+   "does": "requires",
+   "name": "Vermont community development grants: 15 days’ notice",
+   "text": "With this grant’s money, a sealed bid is advertised in a newspaper at least 15 days before bids are due.",
+   "quote": "at least 15 days before the bid due date",
+   "cite": "Procurement Options, 3",
+   "source": {
+    "label": "Vermont Community Development Program, Grants Management Guide, Procurement",
+    "url": "https://outside.vermont.gov/agency/ACCD/ACCD_Web_Docs/CD/VCDP/GMG/CD-VCDP-GMG-Procurement-Chapter.pdf",
+    "dated": "November 2023",
+    "file": "vt-agency-commerce-community-development-community-development-grants-procurement-chapter-for-municipalities.pdf"
+   },
+   "status": "confirmed",
+   "amount": {
+    "from": 250000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "counts": null,
+   "things": [],
+   "kind": null,
+   "route": [
+    "open_market"
+   ],
+   "legal": null,
+   "money": "named",
+   "proof": "The advertisement",
+   "since": null,
+   "check": null,
+   "fee": false,
+   "shown": false
+  },
+  {
+   "id": "vtx-contract",
+   "state": "VT",
+   "entity": [
+    "municipality",
+    "county"
+   ],
+   "does": "requires",
+   "name": "Vermont community development grants: a written contract",
+   "text": "With this grant’s money, every purchase of $1,000 or more has a written contract.",
+   "quote": "There must be written contracts for all purchases with CDBG grant funds except small purchases under $1,000",
+   "cite": "Contracts",
+   "source": {
+    "label": "Vermont Community Development Program, Grants Management Guide, Procurement",
+    "url": "https://outside.vermont.gov/agency/ACCD/ACCD_Web_Docs/CD/VCDP/GMG/CD-VCDP-GMG-Procurement-Chapter.pdf",
+    "dated": "November 2023",
+    "file": "vt-agency-commerce-community-development-community-development-grants-procurement-chapter-for-municipalities.pdf"
+   },
+   "status": "confirmed",
+   "amount": {
+    "from": 1000,
+    "above": false,
+    "to": null,
+    "through": false
+   },
+   "counts": null,
+   "things": [],
+   "kind": null,
+   "route": null,
+   "legal": null,
+   "money": "named",
+   "proof": "The written contract",
+   "since": null,
+   "check": null,
+   "fee": false,
+   "shown": false
   }
  ]
 }

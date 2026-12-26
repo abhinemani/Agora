@@ -62,11 +62,15 @@ const KIND: Record<string, string> = { municipality: "city", county: "county", s
 const BY_LAW = new Set<EntityType>(["municipality", "county", "school_district"]);
 /** Kinds with a law of their own that has been read in one state, offered there and nowhere else. */
 const ALSO: Record<string, { key: string; name: string; entity: EntityType }[]> = {
+  AK: [{ key: "agency", name: "an Alaska state agency", entity: "state_agency" }],
+  CT: [{ key: "agency", name: "a Connecticut state agency", entity: "state_agency" }],
+  OK: [{ key: "agency", name: "an Oklahoma state agency", entity: "state_agency" }],
   PR: [{ key: "agency", name: "a Puerto Rico government agency", entity: "state_agency" }],
   TX: [
     { key: "water", name: "a Texas water district under chapter 49", entity: "special_district" },
     { key: "agency", name: "a Texas state agency", entity: "state_agency" },
   ],
+  WI: [{ key: "agency", name: "a Wisconsin state agency", entity: "state_agency" }],
 };
 /** Places without every kind: the District of Columbia is one government, and Puerto Rico's schools and services belong to it or to a municipality. */
 const KINDS_IN: Record<string, AsKind[]> = { DC: ["city", "school"], PR: ["city"] };

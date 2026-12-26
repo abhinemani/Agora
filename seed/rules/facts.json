@@ -758,6 +758,27 @@
    "buys": "works",
    "counts": "Each contract",
    "moves": "2028-07-01"
+  },
+  "was-small": {
+   "quotes": 0
+  },
+  "was-quotes": {
+   "quotes": 3
+  },
+  "aks-small": {
+   "quotes": "some"
+  },
+  "aks-verbal": {
+   "quotes": 3
+  },
+  "aks-written": {
+   "quotes": 3
+  },
+  "cts-minor": {
+   "quotes": 0
+  },
+  "cts-quotes": {
+   "quotes": 3
   }
  },
  "only": {
@@ -1048,6 +1069,9 @@
   },
   "Only counties of 20,000 people or fewer with one public golf course": {
    "max": 20000,
+   "purpose": true
+  },
+  "Only a one-time purchase finished within a year": {
    "purpose": true
   }
  }

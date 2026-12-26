@@ -205,6 +205,276 @@
    "asks": null
   },
   {
+   "id": "aks-small",
+   "state": "AK",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "small",
+   "name": "State agency purchases up to $25,000",
+   "covers": "A state agency can use any fair and reasonable way to buy at $25,000 or less.",
+   "things": [],
+   "min": null,
+   "max": 25000,
+   "only": null,
+   "conditions": [
+    {
+     "text": "It asks an Alaska supplier first.",
+     "quote": "The minimum number of quotations or proposals must be sought from Alaskan vendors prior to soliciting any non-Alaskan vendors",
+     "cite": "AAM 81.220"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Reasonable and adequate $ 25,000 or less",
+   "cite": "AAM 81.020",
+   "source": {
+    "label": "Alaska Administrative Manual, chapter 81, Procurement",
+    "url": "https://doa.alaska.gov/dof/manuals/aam/resource/81.pdf",
+    "dated": "Sections dated 1999 to 2024"
+   },
+   "asks": "The state’s regulations in Agora are the 2014 copy, which put this line at $10,000. The state’s 2024 matrix and its manual both say $25,000."
+  },
+  {
+   "id": "aks-verbal",
+   "state": "AK",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "small",
+   "name": "State agency purchases to $50,000, on three quotes",
+   "covers": "Over $25,000 and up to $50,000, a state agency asks at least three suppliers, by phone or in writing.",
+   "things": [],
+   "min": 25000,
+   "max": 50000,
+   "only": null,
+   "conditions": [
+    {
+     "text": "It asks Alaska suppliers first.",
+     "quote": "The minimum number of quotations or proposals must be sought from Alaskan vendors prior to soliciting any non-Alaskan vendors",
+     "cite": "AAM 81.220"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "$25,001 to $50,000",
+   "cite": "AAM 81.020",
+   "source": {
+    "label": "Alaska Administrative Manual, chapter 81, Procurement",
+    "url": "https://doa.alaska.gov/dof/manuals/aam/resource/81.pdf",
+    "dated": "Sections dated 1999 to 2024"
+   },
+   "asks": null
+  },
+  {
+   "id": "aks-written",
+   "state": "AK",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "small",
+   "name": "State agency purchases to $100,000, on three written quotes",
+   "covers": "Over $50,000 and up to $100,000, a state agency gets written quotes from at least three suppliers.",
+   "things": [],
+   "min": 50000,
+   "max": 100000,
+   "only": null,
+   "conditions": [
+    {
+     "text": "It asks Alaska suppliers first.",
+     "quote": "The minimum number of quotations or proposals must be sought from Alaskan vendors prior to soliciting any non-Alaskan vendors",
+     "cite": "AAM 81.220"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [
+    {
+     "text": "A written notice of award to everyone who quoted",
+     "quote": "A written notice of award is required for small procurements above $50,000.",
+     "cite": "AAM 81.200"
+    }
+   ],
+   "quote": "Agencies must seek written quotations for procurements that exceed $50,000.",
+   "cite": "AAM 81.240",
+   "source": {
+    "label": "Alaska Administrative Manual, chapter 81, Procurement",
+    "url": "https://doa.alaska.gov/dof/manuals/aam/resource/81.pdf",
+    "dated": "Sections dated 1999 to 2024"
+   },
+   "asks": null
+  },
+  {
+   "id": "aks-contracts",
+   "state": "AK",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "state",
+   "name": "Statewide contracts",
+   "covers": "A state agency can order from a statewide contract without any other buying step.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "Where a contract is mandatory, the agency has to use it.",
+     "quote": "Purchases are required to be made from mandatory contracts, no exceptions.",
+     "cite": "AAM 81.040"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "you may purchase according to the terms of the contract without additional purchasing activity",
+   "cite": "AAM 81.040",
+   "source": {
+    "label": "Alaska Administrative Manual, chapter 81, Procurement",
+    "url": "https://doa.alaska.gov/dof/manuals/aam/resource/81.pdf",
+    "dated": "Sections dated 1999 to 2024"
+   },
+   "asks": null
+  },
+  {
+   "id": "aks-coop",
+   "state": "AK",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "coop",
+   "name": "Goods and services shared between governments",
+   "covers": "A state agency needs no quotes or bids for what it buys from or shares with another public agency.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "A joint contract with a private supplier needs the state purchasing office’s approval first.",
+     "quote": "prior approval from the Office of Procurement and Property Management must be obtained",
+     "cite": "AAM 81.060"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "Competitive quotes, bids, or proposals are not required for goods or services acquired from or shared by agencies under AS 36.30.700-730.",
+   "cite": "AAM 81.060",
+   "source": {
+    "label": "Alaska Administrative Manual, chapter 81, Procurement",
+    "url": "https://doa.alaska.gov/dof/manuals/aam/resource/81.pdf",
+    "dated": "Sections dated 1999 to 2024"
+   },
+   "asks": null
+  },
+  {
+   "id": "aks-employment",
+   "state": "AK",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "preference",
+   "name": "Certified employment programs",
+   "covers": "A state agency can buy straight from a certified employment program or an accredited youth program.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "It meets the state’s needs at a reasonable cost.",
+     "quote": "the price represents a reasonable cost",
+     "cite": "AAM 81.055"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "agencies may purchase directly from certified employment programs or accredited youth education and employment programs",
+   "cite": "AAM 81.055",
+   "source": {
+    "label": "Alaska Administrative Manual, chapter 81, Procurement",
+    "url": "https://doa.alaska.gov/dof/manuals/aam/resource/81.pdf",
+    "dated": "Sections dated 1999 to 2024"
+   },
+   "asks": null
+  },
+  {
+   "id": "aks-single",
+   "state": "AK",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "sole_source",
+   "name": "Only one supplier for a state agency",
+   "covers": "A state agency can buy from one supplier when it proves that competing would be impractical or against the public interest.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "The commissioner or a designee at $100,000 or less, and the chief procurement officer above that.",
+    "quote": "Commissioner or Commissioner’s designee",
+    "cite": "AAM 81.500"
+   },
+   "papers": [
+    {
+     "text": "A request with the facts that prove it",
+     "quote": "The RAP must contain findings of fact that support by clear and convincing evidence",
+     "cite": "AAM 81.530"
+    }
+   ],
+   "quote": "award of a single source contract is in the state’s best interest",
+   "cite": "AAM 81.530",
+   "source": {
+    "label": "Alaska Administrative Manual, chapter 81, Procurement",
+    "url": "https://doa.alaska.gov/dof/manuals/aam/resource/81.pdf",
+    "dated": "Sections dated 1999 to 2024"
+   },
+   "asks": null
+  },
+  {
+   "id": "aks-emergency",
+   "state": "AK",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "emergency",
+   "name": "State agency emergencies",
+   "covers": "A state agency can buy at once to prevent loss of life, damage to property or a threat to public health or safety.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "Only what the emergency calls for.",
+     "quote": "Emergency procurements are limited to the procurements necessary to meet the emergency.",
+     "cite": "AAM 81.510"
+    }
+   ],
+   "approver": {
+    "text": "The chief procurement officer, in writing, before the purchase.",
+    "quote": "you must obtain a written determination of emergency from the Chief Procurement Officer",
+    "cite": "AAM 81.510"
+   },
+   "papers": [],
+   "quote": "Emergency conditions exist when a timely decision is required to prevent loss of life or damage to property, or to mitigate an imminent threat to public health, welfare, or safety.",
+   "cite": "AAM 81.510",
+   "source": {
+    "label": "Alaska Administrative Manual, chapter 81, Procurement",
+    "url": "https://doa.alaska.gov/dof/manuals/aam/resource/81.pdf",
+    "dated": "Sections dated 1999 to 2024"
+   },
+   "asks": null
+  },
+  {
    "id": "al-small",
    "state": "AL",
    "gov": null,
@@ -21755,6 +22025,133 @@
     "dated": "Read December 26, 2026"
    },
    "how": "official",
+   "asks": null
+  },
+  {
+   "id": "cts-minor",
+   "state": "CT",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "small",
+   "name": "One-time purchases up to $25,000",
+   "covers": "A state agency can make a one-time purchase of $25,000 or less without quotes when the work is done within a year.",
+   "things": [],
+   "min": null,
+   "max": 25000,
+   "only": "Only a one-time purchase finished within a year",
+   "conditions": [],
+   "limits": [
+    {
+     "text": "Not when a state contract already covers it.",
+     "quote": "the Agency must purchase under the existing DAS contract",
+     "cite": "General Letter 71, 2(a)"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "may be made directly between an executive branch agency and provider without obtaining quotations or bids",
+   "cite": "General Letter 71, 3(a)(i)",
+   "source": {
+    "label": "Connecticut Department of Administrative Services, General Letter 71",
+    "url": "https://portal.ct.gov/das/-/media/das/procurement-services/contracting/gl71-2025/gl71-current.pdf?rev=879b8fef4e8f45dfaa813cef799e92d5",
+    "dated": "July 22, 2025"
+   },
+   "asks": null
+  },
+  {
+   "id": "cts-quotes",
+   "state": "CT",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "small",
+   "name": "State agency purchases up to $100,000, on three quotes",
+   "covers": "A state agency can run its own purchase of $100,000 or less, with at least three written quotes or bids.",
+   "things": [],
+   "min": null,
+   "max": 100000,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "Not when a state contract already covers it.",
+     "quote": "the Agency must purchase under the existing DAS contract",
+     "cite": "General Letter 71, 2(a)"
+    },
+    {
+     "text": "Technology needs the state technology office’s approval first.",
+     "quote": "Agency IT purchases require prior BITS approval",
+     "cite": "General Letter 71, 4(d)"
+    }
+   ],
+   "approver": null,
+   "papers": [
+    {
+     "text": "The request and quotes, posted on the state’s contracting portal",
+     "quote": "Bids must be posted on the State Contracting Portal",
+     "cite": "General Letter 71, 4(b)"
+    }
+   ],
+   "quote": "based upon at least 3 written quotations or bids from",
+   "cite": "General Letter 71, 3(b)",
+   "source": {
+    "label": "Connecticut Department of Administrative Services, General Letter 71",
+    "url": "https://portal.ct.gov/das/-/media/das/procurement-services/contracting/gl71-2025/gl71-current.pdf?rev=879b8fef4e8f45dfaa813cef799e92d5",
+    "dated": "July 22, 2025"
+   },
+   "asks": null
+  },
+  {
+   "id": "cts-contract",
+   "state": "CT",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "state",
+   "name": "State contracts",
+   "covers": "A state agency orders from the state’s own contract where there is one.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "If there is an existing DAS contract for the agency’s desired goods and/or service, the Agency must purchase under the existing DAS contract.",
+   "cite": "General Letter 71, 2(a)",
+   "source": {
+    "label": "Connecticut Department of Administrative Services, General Letter 71",
+    "url": "https://portal.ct.gov/das/-/media/das/procurement-services/contracting/gl71-2025/gl71-current.pdf?rev=879b8fef4e8f45dfaa813cef799e92d5",
+    "dated": "July 22, 2025"
+   },
+   "asks": null
+  },
+  {
+   "id": "cts-emergency",
+   "state": "CT",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "emergency",
+   "name": "State agency emergencies, up to $25,000",
+   "covers": "A state agency can make an emergency purchase of $25,000 or less without quotes.",
+   "things": [],
+   "min": null,
+   "max": 25000,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Minor nonrecurring or emergency purchases of $25,000 or less may be made directly",
+   "cite": "General Letter 71, 3(a)(i)",
+   "source": {
+    "label": "Connecticut Department of Administrative Services, General Letter 71",
+    "url": "https://portal.ct.gov/das/-/media/das/procurement-services/contracting/gl71-2025/gl71-current.pdf?rev=879b8fef4e8f45dfaa813cef799e92d5",
+    "dated": "July 22, 2025"
+   },
    "asks": null
   },
   {
@@ -74500,6 +74897,484 @@
    "asks": "The law speaks of buying from a government. It doesn't say whether that covers buying from a company on another government's contract, so ask the attorney before using a co-op or state contract this way."
   },
   {
+   "id": "wi-energy",
+   "state": "WI",
+   "gov": null,
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Energy savings contracts",
+   "covers": "A local government can sign a contract that cuts energy or water costs with the provider that best suits it, even if it isn’t the cheapest.",
+   "things": [
+    "energy savings contracts",
+    "energy efficiency upgrades"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "It still asks for bids or sealed proposals first.",
+     "quote": "a local governmental unit shall solicit bids or competitive sealed proposals from qualified providers",
+     "cite": "Wis. Stat. 66.0133(3)"
+    },
+    {
+     "text": "The provider first reports the costs and guarantees a minimum saving.",
+     "quote": "guarantee specifying a minimum amount by which energy or operating costs",
+     "cite": "Wis. Stat. 66.0133(2)(b)"
+    }
+   ],
+   "limits": [],
+   "approver": {
+    "text": "The governing body awards it, at a meeting announced at least 10 days ahead.",
+    "quote": "at least 10 days’ notice of the meeting at which the body intends to award a performance contract",
+    "cite": "Wis. Stat. 66.0133(3)"
+   },
+   "papers": [
+    {
+     "text": "The provider’s report and guarantee, and bonds for the full amount",
+     "quote": "Each qualified provider under a performance contract shall provide labor and material payment and performance bonds",
+     "cite": "Wis. Stat. 66.0133(8)"
+    }
+   ],
+   "quote": "which need not be the lowest cost provider",
+   "cite": "Wis. Stat. 66.0133(3)",
+   "source": {
+    "label": "Wisconsin Statutes, chapter 66, General municipality law",
+    "url": "https://docs.legis.wisconsin.gov/statutes/statutes/66.pdf",
+    "dated": "Statutes as updated through December 4, 2026"
+   },
+   "asks": null
+  },
+  {
+   "id": "wi-interlocal",
+   "state": "WI",
+   "gov": null,
+   "entity": null,
+   "use": "rule",
+   "path": "interlocal",
+   "name": "Agreements between governments",
+   "covers": "Local governments can contract with each other, or with the state or a tribe in Wisconsin, to provide a service or do a job together.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "Each government can act only as far as its own legal powers go.",
+     "quote": "each may act under the contract to the extent of its lawful powers and duties",
+     "cite": "Wis. Stat. 66.0301(2)"
+    }
+   ],
+   "approver": null,
+   "papers": [
+    {
+     "text": "The signed agreement",
+     "quote": "A contract under this subsection may bind the contracting parties for the length of time specified in the contract",
+     "cite": "Wis. Stat. 66.0301(2)"
+    }
+   ],
+   "quote": "any municipality may contract with other municipalities and with federally recognized Indian tribes and bands in this state, for the receipt or furnishing of services or the joint exercise of any power or duty required or authorized by law",
+   "cite": "Wis. Stat. 66.0301(2)",
+   "source": {
+    "label": "Wisconsin Statutes, chapter 66, General municipality law",
+    "url": "https://docs.legis.wisconsin.gov/statutes/statutes/66.pdf",
+    "dated": "Statutes as updated through December 4, 2026"
+   },
+   "asks": "City road work by a county’s crew has its own limit, in Wis. Stat. 62.15(1d)."
+  },
+  {
+   "id": "wi-coop",
+   "state": "WI",
+   "gov": null,
+   "entity": null,
+   "use": "rule",
+   "path": "coop",
+   "name": "Joint contracts with the state or other governments",
+   "covers": "A local government can buy under a joint contract it shares with the state or with other local governments.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "It can’t be used for building work that has to be bid.",
+     "quote": "This subsection does not apply to construction contracts that are subject to s. 16.855 or 66.0901",
+     "cite": "Wis. Stat. 16.73(1)"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "any of the parties may agree to participate in, administer, sponsor or conduct purchasing transactions under a joint contract for the purchase of materials, supplies, equipment, permanent personal property, miscellaneous capital or contractual services",
+   "cite": "Wis. Stat. 16.73(1)",
+   "source": {
+    "label": "Wisconsin Statutes, chapter 16, Department of Administration",
+    "url": "https://docs.legis.wisconsin.gov/statutes/statutes/16.pdf",
+    "dated": "Statutes as updated through December 4, 2026"
+   },
+   "asks": "The law speaks of agreements among Wisconsin’s own governments. Ask whether a national co-op’s contract counts."
+  },
+  {
+   "id": "wi-state-contracts",
+   "state": "WI",
+   "gov": null,
+   "entity": null,
+   "use": "rule",
+   "path": "state",
+   "name": "State contracts opened to local governments",
+   "covers": "Most of Wisconsin’s statewide contracts are open to cities, counties and tribal governments.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Most statewide contracts are available for use by municipalities, including Tribal governments.",
+   "cite": "Contracts, page 4",
+   "source": {
+    "label": "State of Wisconsin Procurement Desk Guide",
+    "url": "https://doa.wi.gov/Documents/DEO/ProcurementDeskGuide.pdf",
+    "dated": "June 2026"
+   },
+   "asks": "Check the contract itself: a few aren’t open."
+  },
+  {
+   "id": "wi-warehouse",
+   "state": "WI",
+   "gov": null,
+   "entity": null,
+   "use": "rule",
+   "path": "state",
+   "name": "Supplies from the state’s warehouses",
+   "covers": "The state can sell a local government items it keeps in stock, at cost.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "The department may sell stored articles to municipalities at cost.",
+   "cite": "Wis. Stat. 16.73(2)",
+   "source": {
+    "label": "Wisconsin Statutes, chapter 16, Department of Administration",
+    "url": "https://docs.legis.wisconsin.gov/statutes/statutes/16.pdf",
+    "dated": "Statutes as updated through December 4, 2026"
+   },
+   "asks": null
+  },
+  {
+   "id": "wic-own-crew",
+   "state": "WI",
+   "gov": null,
+   "entity": "municipality",
+   "use": "rule",
+   "path": "special",
+   "name": "City work by its own crew",
+   "covers": "A city can pass an ordinance that lets its own workers do a kind of building or road work without bidding it.",
+   "things": [
+    "building work"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "Three-fourths of all the city council’s members vote for the ordinance.",
+    "quote": "by a vote of threefourths of all the members-elect",
+    "cite": "Wis. Stat. 62.15(1)(a)"
+   },
+   "papers": [],
+   "quote": "provide by ordinance that any class of public construction or any part thereof may be done directly by the city without submitting the same for bids",
+   "cite": "Wis. Stat. 62.15(1)(a)",
+   "source": {
+    "label": "Wisconsin Statutes, chapter 62, Cities",
+    "url": "https://docs.legis.wisconsin.gov/statutes/statutes/62.pdf",
+    "dated": "Statutes as updated through December 4, 2026"
+   },
+   "asks": null
+  },
+  {
+   "id": "wic-reject",
+   "state": "WI",
+   "gov": null,
+   "entity": "municipality",
+   "use": "rule",
+   "path": "special",
+   "name": "City work after bad bids",
+   "covers": "When the bids are too high, rigged or bad for the city, it can reject them all and do the work itself.",
+   "things": [
+    "building work"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "Two-thirds of the city council votes for it.",
+    "quote": "by resolution adopted by two-thirds of its members",
+    "cite": "Wis. Stat. 62.15(5)(b)"
+   },
+   "papers": [],
+   "quote": "reject any bids received and order the work done directly by the city",
+   "cite": "Wis. Stat. 62.15(5)(b)",
+   "source": {
+    "label": "Wisconsin Statutes, chapter 62, Cities",
+    "url": "https://docs.legis.wisconsin.gov/statutes/statutes/62.pdf",
+    "dated": "Statutes as updated through December 4, 2026"
+   },
+   "asks": null
+  },
+  {
+   "id": "was-small",
+   "state": "WI",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "small",
+   "name": "State agency purchases up to $5,000",
+   "covers": "A state agency can buy from any supplier at $5,000 or less.",
+   "things": [],
+   "min": null,
+   "max": 5000,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "Not when a mandatory state contract covers it.",
+     "quote": "may not be used for goods or services available on a mandatory contract",
+     "cite": "Best Judgment, page 6"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "Agencies may procure from any vendor when the commodity or service costs $5,000 or less.",
+   "cite": "Best Judgment, page 6",
+   "source": {
+    "label": "State of Wisconsin Procurement Desk Guide",
+    "url": "https://doa.wi.gov/Documents/DEO/ProcurementDeskGuide.pdf",
+    "dated": "June 2026"
+   },
+   "asks": "Printing over $50, signs over $3,500, legal services and vehicles have their own rules."
+  },
+  {
+   "id": "was-quotes",
+   "state": "WI",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "small",
+   "name": "State agency purchases to $50,000, on three quotes",
+   "covers": "Over $5,000 and up to $50,000, any state employee can get quotes from three suppliers instead of running a sealed bid.",
+   "things": [],
+   "min": 5000,
+   "max": 50000,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "Not when a mandatory state contract covers it.",
+     "quote": "Simplified bidding may not be used to purchase a commodity or service otherwise available on a mandatory contract.",
+     "cite": "Simplified Bids, page 6"
+    }
+   ],
+   "approver": null,
+   "papers": [
+    {
+     "text": "The three quotes",
+     "quote": "Agencies must document the results of simplified bidding.",
+     "cite": "Simplified Bids, page 6"
+    }
+   ],
+   "quote": "any employee may obtain quotes from three viable vendors via telephone, email, catalog or the Internet",
+   "cite": "Simplified Bids, page 6",
+   "source": {
+    "label": "State of Wisconsin Procurement Desk Guide",
+    "url": "https://doa.wi.gov/Documents/DEO/ProcurementDeskGuide.pdf",
+    "dated": "June 2026"
+   },
+   "asks": null
+  },
+  {
+   "id": "was-contract",
+   "state": "WI",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "state",
+   "name": "Statewide contracts",
+   "covers": "A state agency orders from the statewide contract where there is one.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Most statewide contracts are mandatory.",
+   "cite": "Contracts, page 4",
+   "source": {
+    "label": "State of Wisconsin Procurement Desk Guide",
+    "url": "https://doa.wi.gov/Documents/DEO/ProcurementDeskGuide.pdf",
+    "dated": "June 2026"
+   },
+   "asks": "An agency can ask for an exception."
+  },
+  {
+   "id": "was-sole",
+   "state": "WI",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "sole_source",
+   "name": "Only one supplier for a state agency",
+   "covers": "The state can waive bidding and buy from one chosen supplier when that is best for the state.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "Over $25,000, the state posts a notice at least 7 days before the award.",
+     "quote": "stating the intent to make the purchase from a private source without soliciting bids",
+     "cite": "Wis. Stat. 16.75(6)(c)"
+    }
+   ],
+   "approver": {
+    "text": "The secretary of administration, with the governor’s approval. An agency given that power can approve $25,000 or less.",
+    "quote": "he or she may, with the approval of the governor",
+    "cite": "Wis. Stat. 16.75(6)(c)"
+   },
+   "papers": [],
+   "quote": "waive the requirements of subs. (1) to (5) and may purchase supplies, material, equipment, or contractual services, other than printing and stationery, from a private source",
+   "cite": "Wis. Stat. 16.75(6)(c)",
+   "source": {
+    "label": "Wisconsin Statutes, chapter 16, Department of Administration",
+    "url": "https://docs.legis.wisconsin.gov/statutes/statutes/16.pdf",
+    "dated": "Statutes as updated through December 4, 2026"
+   },
+   "asks": "The $25,000 an agency can approve comes from the state’s desk guide of June 2026."
+  },
+  {
+   "id": "was-government",
+   "state": "WI",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "piggyback",
+   "name": "Another government’s contract",
+   "covers": "The state can buy without bids from another state, a local government or a nonprofit education consortium, or through a contract one of them set up.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "Printing and stationery are left out.",
+     "quote": "other than printing and stationery",
+     "cite": "Wis. Stat. 16.75(6)(b)"
+    }
+   ],
+   "approver": {
+    "text": "The secretary of administration decides it is best for the state.",
+    "quote": "If the secretary determines that it is in the best interest of this state to do so, he or she may waive",
+    "cite": "Wis. Stat. 16.75(6)(b)"
+   },
+   "papers": [],
+   "quote": "from another state, from any county, city, village, town or other governmental body in this state or from a regional or national consortium composed of nonprofit institutions that support governmental or educational services, or through a contract established by one of those entities",
+   "cite": "Wis. Stat. 16.75(6)(b)",
+   "source": {
+    "label": "Wisconsin Statutes, chapter 16, Department of Administration",
+    "url": "https://docs.legis.wisconsin.gov/statutes/statutes/16.pdf",
+    "dated": "Statutes as updated through December 4, 2026"
+   },
+   "asks": null
+  },
+  {
+   "id": "was-federal",
+   "state": "WI",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "federal",
+   "name": "Buying from the federal government",
+   "covers": "A state agency can buy from the federal government without bids.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "Printing and stationery are left out.",
+     "quote": "Except with respect to purchases of printing and stationery",
+     "cite": "Wis. Stat. 16.75(6)(a)"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "do not apply to the purchase of supplies, materials, equipment or contractual services from the federal government",
+   "cite": "Wis. Stat. 16.75(6)(a)",
+   "source": {
+    "label": "Wisconsin Statutes, chapter 16, Department of Administration",
+    "url": "https://docs.legis.wisconsin.gov/statutes/statutes/16.pdf",
+    "dated": "Statutes as updated through December 4, 2026"
+   },
+   "asks": null
+  },
+  {
+   "id": "was-emergency",
+   "state": "WI",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "emergency",
+   "name": "State agency emergencies",
+   "covers": "The governor can lift the buying rules in an emergency that threatens health, safety or welfare.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "It still gets as much competition as it can.",
+     "quote": "to be made with such competition as is practicable under the circumstances",
+     "cite": "Wis. Stat. 16.75(6)(e)"
+    }
+   ],
+   "limits": [],
+   "approver": {
+    "text": "The governor or a designee.",
+    "quote": "The governor or his or her designee may waive any requirement of this subchapter",
+    "cite": "Wis. Stat. 16.75(6)(e)"
+   },
+   "papers": [
+    {
+     "text": "A written reason, within three business days",
+     "quote": "Within three business days following an emergency purchase, agencies must write a justification",
+     "cite": "Emergency Procurement, page 6"
+    }
+   ],
+   "quote": "finds that there exists an emergency which threatens the public health, safety or welfare and the waiver is necessary to meet the emergency",
+   "cite": "Wis. Stat. 16.75(6)(e)",
+   "source": {
+    "label": "Wisconsin Statutes, chapter 16, Department of Administration",
+    "url": "https://docs.legis.wisconsin.gov/statutes/statutes/16.pdf",
+    "dated": "Statutes as updated through December 4, 2026"
+   },
+   "asks": null
+  },
+  {
    "id": "wvk-small-1",
    "state": "WV",
    "gov": null,
@@ -78014,11 +78889,6 @@
    "state": "WI",
    "gov": null,
    "text": "Wisconsin counties: § 83.04, on county highway contracts, was not read."
-  },
-  {
-   "state": "WI",
-   "gov": null,
-   "text": "Wisconsin: § 66.0301, on agreements between governments, was not read."
   },
   {
    "state": "WI",

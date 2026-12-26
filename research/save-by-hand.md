@@ -141,7 +141,7 @@ If there is time for only a few, save these, from the top.
 - [ ] [Deer Valley Unified School District: portal.dvusd.org](https://portal.dvusd.org/cms/browser/file/secure/44279), Phoenix. Finance and Accounting Handbook; the site's robots file bars Claude, so it was skipped
 - [ ] [Town of Gilbert: gilbert.granicus.com](https://gilbert.granicus.com/GeneratedAgendaViewer.php?view_id=6&clip_id=559), Phoenix. The agenda host bars automated readers; on this host save the December 15, 2026 council item amending the purchasing code, with its ordinance and staff report
 
-## The other 594, most useful first
+## The other 596, most useful first
 
 - [ ] [City of Sandy Springs: Procurement portal](https://sandysprings.bonfirehub.com/portal), Atlanta. The site's robots.txt bars this page
 - [ ] [Cobb County: Procurement Services page](https://cobbcounty.org/procurement-services), Atlanta. County robots file names ClaudeBot, Claude-Web and anthropic-ai as barred
@@ -210,6 +210,7 @@ If there is time for only a few, save these, from the top.
 - [ ] [Rancho Santiago Community College District: Dollar Amount Limitations for Procurement, January 5, 2026](https://rsccd.edu/employee/uploads/business-services/purchasing-services/documents/Dollar_Amount_Limitations_For_Procurement_1-05-2026.pdf), Los Angeles. Robots.txt could not be read, so the fetch tool refused
 - [ ] [Santa Ana Unified School District: Informal bids under the uniform cost accounting act](https://www.sausd.us/departments/business-services/finance-operations/purchasing/purchasing-transportation/cupccaa-informal-bids), Los Angeles. The site refused (403)
 - [ ] [Santa Ana Unified School District: Vendor registration and bids](https://www.sausd.us/departments/business-services/finance-operations/purchasing/purchasing-transportation/vendor-registration-bids-rfps-rfqs), Los Angeles. The site refused (403)
+- [ ] [Broward College: Purchasing bid limits, November 2020 (older)](https://www.broward.edu/about/community/facilities/_docs/purchasing-bid-limits-2020-11-18.pdf), Miami. Tried: the site sent an error or a sign-in page
 - [ ] [Broward County: Broward County Purchasing Division](https://www.broward.org/Purchasing/Pages/default.aspx), Miami. The site bars AI readers
 - [ ] [Broward County: Cone of Silence](https://www.broward.org/PURCHASING/Documents/ConeOfSilence.pdf), Miami. The site bars AI readers
 - [ ] [Broward County: Procurement Process Improvement Options](https://www.broward.org/Budget/Archives/Documents/ProcurementProcessImprovementOptions.pdf), Miami. The site bars AI readers
@@ -564,6 +565,7 @@ If there is time for only a few, save these, from the top.
 - [ ] [City of Baltimore: City Charter, Article VI, section 11](https://codes.baltimorecity.gov/us/md/cities/baltimore/charter/VI/11), Baltimore. Robots.txt bars ClaudeBot by name
 - [ ] [City of Birmingham: Bidding opportunities page, not read](https://www.birminghamal.gov/work/bidding-opportunities/), Birmingham. Site's robots.txt bars Claude; open it in your own browser
 - [ ] [Jefferson County AL: Purchasing Process Narrative FY25, not read](https://paca.jccal.org/Sites/PACA/Documents/Main/Purchasing%20Process%20Narrative%20FY25.pdf), Birmingham. Site's robots.txt bars Claude; open it in your own browser
+- [ ] [City of Meridian: Procurement page](https://meridiancity.org/finance/procurement), Boise. The site refused (403)
 - [ ] [City of Boston: Procurement slides](https://docs.google.com/presentation/d/1L2cu3ngOwQMaYQexAB_zve2YsrD3Y-8wt9u1Xf3_7fI/htmlpresent), Boston. Found by search, not read. The site's reader rules were not checked
 - [ ] [Mecklenburg County: Mecklenburg County Procurement (not read)](https://fin.mecknc.gov/procurement), Charlotte. Site bars automated reading
 - [ ] [Union County: Union County purchasing document 2148](https://www.unioncountync.gov/home/showpublisheddocument/2148/638993145903900000), Charlotte. The site refused (403)

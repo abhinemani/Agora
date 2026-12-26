@@ -2,7 +2,7 @@
 
 The laws, codes, manuals, policies and contract papers Agora has collected, and the research done on them. Written by `npm run index:documents` from the README beside each set, so change those and run it again.
 
-**727 documents**, 636 of them read for a rule or a contract, and **302 research files**. **1608 more** were saved from the research's links and [nobody has read them yet](#saved-and-not-read-yet).
+**727 documents**, 636 of them read for a rule or a contract, and **303 research files**. **1639 more** were saved from the research's links and [nobody has read them yet](#saved-and-not-read-yet).
 
 What couldn't be stored, with its link and the reason, is under [Not kept here](seed/rules/source/README.md#not-kept-here).
 
@@ -84,6 +84,7 @@ What each file is, who made it and how far to trust it: [research/README.md](res
 - [download-results/2026-12-26-run-51907038621.csv](research/download-results/2026-12-26-run-51907038621.csv)
 - [download-results/2026-12-26-run-51907457676.csv](research/download-results/2026-12-26-run-51907457676.csv)
 - [download-results/2026-12-26-run-51908096633.csv](research/download-results/2026-12-26-run-51908096633.csv)
+- [download-results/2026-12-26-run-51908350093.csv](research/download-results/2026-12-26-run-51908350093.csv)
 - [download-results/2026-12-26-states-and-coops.csv](research/download-results/2026-12-26-states-and-coops.csv)
 - [found-links.csv](research/found-links.csv)
 - [handoff-2026-12-26/agencies.csv](research/handoff-2026-12-26/agencies.csv)
@@ -1627,6 +1628,8 @@ Documents and web pages the research links to, kept as they were on the day. No 
 - [City of Atlanta: Legislative and Policy Changes (Procurement Reform Round II), August](research/documents/atlanta/city-of-atlanta-legislative-and-policy-changes-procurement-reform-round-ii-august.pdf) ([where it came from](https://citycouncil.atlantaga.gov/home/showpublisheddocument/1937/637013867614200000))
 - [City of Atlanta: Legislative and Policy Changes (Procurement Reform Round II), May](research/documents/atlanta/city-of-atlanta-legislative-and-policy-changes-procurement-reform-round-ii-may.pdf) ([where it came from](https://citycouncil.atlantaga.gov/home/showpublisheddocument/1790/636947367576170000))
 - [City of Atlanta: Performance Audit: Annual Contract Administration (city auditor, restating the code)](research/documents/atlanta/city-of-atlanta-performance-audit-annual-contract-administration-city-auditor-restatin.pdf) ([where it came from](https://citycouncil.atlantaga.gov/home/showpublisheddocument/322/636274285223000000))
+- [City of Brookhaven: Purchasing Policy, revised February 2023](research/documents/atlanta/city-of-brookhaven-purchasing-policy-revised-february-2023.pdf) ([where it came from](https://www.brookhavenga.gov/DocumentCenter/View/850/2023-Purchasing-Policy-PDF))
+- [City of Brookhaven: Purchasing quick reference guide](research/documents/atlanta/city-of-brookhaven-purchasing-quick-reference-guide.pdf) ([where it came from](https://www.brookhavenga.gov/DocumentCenter/View/3979))
 - [City of Dunwoody: City document found with the purchasing search, contents not checked (2)](research/documents/atlanta/city-of-dunwoody-city-document-found-with-the-purchasing-search-contents-not-checked-2.pdf) ([where it came from](https://www.dunwoodyga.gov/home/showpublisheddocument/4209/638983367249170000))
 - [City of Dunwoody: City document found with the purchasing search, contents not checked (3)](research/documents/atlanta/city-of-dunwoody-city-document-found-with-the-purchasing-search-contents-not-checked-3.pdf) ([where it came from](https://dunwoodyga.gov/home/showpublisheddocument/2106/637795880791600000))
 - [City of Dunwoody: City document found with the purchasing search, contents not checked](research/documents/atlanta/city-of-dunwoody-city-document-found-with-the-purchasing-search-contents-not-checked.pdf) ([where it came from](https://www.dunwoodyga.gov/home/showpublisheddocument/1421/637502340004670000))
@@ -1723,6 +1726,10 @@ Documents and web pages the research links to, kept as they were on the day. No 
 - [Birmingham-Jefferson County Transit Authority: MAX Purchasing Policy & Manual, Rev 17](research/documents/birmingham/birmingham-jefferson-county-transit-authority-max-purchasing-policy-and-manual-rev-17.pdf) ([where it came from](https://catchamax.org/wp-content/uploads/2025/11/Procurement-Policy-Rev-17.pdf))
 - [Birmingham-Jefferson County Transit Authority: Procurement page](research/documents/birmingham/birmingham-jefferson-county-transit-authority-procurement-page.html) ([where it came from](https://maxtransit.org/procurement/))
 - [Birmingham-Jefferson County Transit Authority: Procurement Policy 14](research/documents/birmingham/birmingham-jefferson-county-transit-authority-procurement-policy-14.pdf) ([where it came from](https://catchamax.org/wp-content/uploads/2023/10/Procurement-Policy-14_Aug-28_2023.pdf))
+
+### Boise
+
+- [City of Meridian: Procurement Policy, December 9, 2024](research/documents/boise/city-of-meridian-procurement-policy-december-9-2024.pdf) ([where it came from](https://hansen8train.meridiancity.org/media/laamqtjn/procurement-policy-12-9-2024-final.pdf))
 
 ### Boston
 
@@ -1962,6 +1969,8 @@ Documents and web pages the research links to, kept as they were on the day. No 
 
 ### Dallas fort worth
 
+- [All Texas local governments using a purchasing co-op under ch. 791: H.B. 1050, 83rd Leg., enrolled](research/documents/dallas-fort-worth/all-texas-local-governments-using-a-purchasing-co-h-b-1050-83rd-leg-enrolled.html) ([where it came from](https://capitol.texas.gov/tlodocs/83R/billtext/html/HB01050F.htm))
+- [All Texas local governments using a purchasing co-op under ch. 791: S.B. 1173, 89th Leg., enrolled](research/documents/dallas-fort-worth/all-texas-local-governments-using-a-purchasing-co-s-b-1173-89th-leg-enrolled.html) ([where it came from](https://capitol.texas.gov/tlodocs/89R/billtext/html/SB01173F.htm))
 - [All Texas local governments using a purchasing co-op under ch. 791: Tex. Gov't Code 791.011 (public.law copy of the statute)](research/documents/dallas-fort-worth/all-texas-local-governments-using-a-purchasing-co-tex-gov-t-code-791-011-public-law-copy-of-the-statute.html) ([where it came from](https://texas.public.law/statutes/tex._gov't_code_section_791.011))
 - [Arlington ISD: Sourcewell evidence for Arlington ISD](research/documents/dallas-fort-worth/arlington-isd-58490.html) ([where it came from](https://www.sourcewell-mn.gov/en-US/agencies/58490))
 - [City of Allen: Sourcewell evidence for City of Allen](research/documents/dallas-fort-worth/city-of-allen-31765.html) ([where it came from](https://www.sourcewell-mn.gov/en-US/agencies/31765))
@@ -2122,7 +2131,16 @@ Documents and web pages the research links to, kept as they were on the day. No 
 - [Tarrant County Purchasing: TRWD board minutes](research/documents/dallas-fort-worth/tarrant-county-purchasing-trwd-board-minutes.pdf) ([where it came from](https://www.trwd.com/wp-content/uploads/2025/12/Board-Minutes-20251118.pdf))
 - [Tarrant Regional Water District: TRWD Board agenda packet, March 2026](research/documents/dallas-fort-worth/tarrant-regional-water-district-trwd-board-agenda-packet-march-2026.pdf) ([where it came from](https://www.trwd.com/wp-content/uploads/2026/03/TRWD-March-2026-Board-Agenda-Packet-WEBSITE.pdf))
 - [Tarrant Regional Water District: TRWD Board agenda packet, November 2025](research/documents/dallas-fort-worth/tarrant-regional-water-district-trwd-board-agenda-packet-november-2025.pdf) ([where it came from](https://www.trwd.com/wp-content/uploads/2025/11/TRWD-November-2025-Board-Agenda-Packet.pdf))
+- [Texas cities: H.B. 223, 89th Leg., enrolled](research/documents/dallas-fort-worth/texas-cities-h-b-223-89th-leg-enrolled.html) ([where it came from](https://capitol.texas.gov/tlodocs/89R/billtext/html/HB00223F.htm))
+- [Texas law: Gov't Code 2054.0565(a)-(b)](research/documents/dallas-fort-worth/texas-law-gov-t-code-2054-0565-a-b.html) ([where it came from](https://tcss.legis.texas.gov/resources/GV/htm/GV.2054.htm))
+- [Texas law: Health & Safety Code 281.049](research/documents/dallas-fort-worth/texas-law-health-and-safety-code-281-049.html) ([where it came from](https://tcss.legis.texas.gov/resources/HS/htm/HS.281.htm))
+- [Texas law: Local Gov't Code 391.0115(d)](research/documents/dallas-fort-worth/texas-law-local-gov-t-code-391-0115-d.html) ([where it came from](https://tcss.legis.texas.gov/resources/LG/htm/LG.391.htm))
+- [Texas law: Transp. Code 22.074(b)](research/documents/dallas-fort-worth/texas-law-transp-code-22-074-b.html) ([where it came from](https://tcss.legis.texas.gov/resources/TN/htm/TN.22.htm))
+- [Texas law: Transp. Code 366.033(j)](research/documents/dallas-fort-worth/texas-law-transp-code-366-033-j.html) ([where it came from](https://tcss.legis.texas.gov/resources/TN/htm/TN.366.htm))
+- [Texas law: Transp. Code 452.107](research/documents/dallas-fort-worth/texas-law-transp-code-452-107.html) ([where it came from](https://tcss.legis.texas.gov/resources/TN/htm/TN.452.htm))
+- [Texas law: Transp. Code 460.406(c)(1)](research/documents/dallas-fort-worth/texas-law-transp-code-460-406-c-1.pdf) ([where it came from](https://capitol.texas.gov/tlodocs/85R/billtext/pdf/HB01558I.pdf))
 - [Texas law: Water Code 49.273(d)-(f), (i)](research/documents/dallas-fort-worth/texas-law-water-code-49-273-d-f-i.html) ([where it came from](https://texas.public.law/statutes/tex._water_code_section_49.273))
+- [Texas local governments: S.B. 1225, 89th Leg., introduced](research/documents/dallas-fort-worth/texas-local-governments-s-b-1225-89th-leg-introduced.html) ([where it came from](https://capitol.texas.gov/tlodocs/89R/billtext/html/SB01225I.htm))
 - [Texas school districts: Tex. Educ. Code 44.0331 (public.law copy)](research/documents/dallas-fort-worth/texas-school-districts-tex-educ-code-44-0331-public-law-copy.html) ([where it came from](https://texas.public.law/statutes/tex._educ._code_section_44.0331))
 - [Town of Bartonville: Bartonville Town Council packet, 17 March 2026](research/documents/dallas-fort-worth/town-of-bartonville-bartonville-town-council-packet-17-march-2026.pdf) ([where it came from](https://mccmeetings.blob.core.usgovcloudapi.net/brtnvlletx-pubu/MEET-Packet-fe91808f0f8f47fc9a6c4b901fa119bc.pdf))
 - [Town of Flower Mound: Sourcewell evidence for Town of Flower Mound](research/documents/dallas-fort-worth/town-of-flower-mound-77514.html) ([where it came from](https://www.sourcewell-mn.gov/en-US/agencies/77514))
@@ -2130,6 +2148,7 @@ Documents and web pages the research links to, kept as they were on the day. No 
 - [Trinity Metro (Fort Worth Transportation Authority): Trinity Metro Board packet, 15 June 2026](research/documents/dallas-fort-worth/trinity-metro-fort-worth-transportation-authority-trinity-metro-board-packet-15-june-2026.pdf) ([where it came from](https://ridetrinitymetro.org/wp-content/uploads/2026/06/Board-Packet-June-15-2026-FINAL.pdf))
 - [Trinity Metro: no list seen; a bid results page and board packets](research/documents/dallas-fort-worth/trinity-metro-no-list-seen-a-bid-results-page-and-board-packets.html) ([where it came from](https://ridetrinitymetro.org/business-center/procurement/bid-results/))
 - [Trinity Metro: Trinity Metro board packet](research/documents/dallas-fort-worth/trinity-metro-trinity-metro-board-packet.pdf) ([where it came from](https://www.ridetrinitymetro.org/wp-content/uploads/2025/01/Board-Packet-March-17-2025.pdf))
+- [University of North Texas at Dallas: Post-payment audit, University of North Texas at Dallas, Report 773-21-01 (Texas Comptroller)](research/documents/dallas-fort-worth/university-of-north-texas-at-dallas-post-payment-audit-university-of-north-texas-at-dallas-report-773-21-0.pdf) ([where it came from](https://fmx.cpa.texas.gov/fm/audit/ar23-1q/UNTD.pdf))
 
 ### Delaware
 
@@ -2325,6 +2344,7 @@ Documents and web pages the research links to, kept as they were on the day. No 
 
 - [City of Hartford: City of Hartford Procurement Regulations](research/documents/hartford/city-of-hartford-city-of-hartford-procurement-regulations.pdf) ([where it came from](https://www.hartfordct.gov/files/assets/public/v/1/finance/procurement/procurement-documents/procurement_regulations.pdf))
 - [City of Hartford: Section 4 Terms, Conditions and Miscellaneous](research/documents/hartford/city-of-hartford-section-4-terms-conditions-and-miscellaneous.pdf) ([where it came from](https://www.hartfordct.gov/files/assets/public/v/1/finance/procurement/procurement-documents/section4_termsnconformisc.pdf))
+- [Metropolitan District Commission: 2025 journal of the District Board, with its ordinance changes](research/documents/hartford/metropolitan-district-commission-2025-journal-of-the-district-board-with-its-ordinance-changes.pdf) ([where it came from](https://themdc.org/wp-content/uploads/2026/02/2025-GOV-Journal.pdf))
 
 ### Hawaii
 
@@ -2413,6 +2433,7 @@ Documents and web pages the research links to, kept as they were on the day. No 
 - [HGACBuy: HGACBuy Contractor and Customer Handbook](research/documents/houston/hgacbuy-hgacbuy-contractor-and-customer-handbook.pdf) ([where it came from](https://hgacbuy.org/getmedia/de0540b4-3aa8-435d-b76c-57d5fd1b36c0/HGACBuy-Contractor-and-Customer-Handbook.pdf))
 - [Houston Airport System: Airport business opportunity office](research/documents/houston/houston-airport-system-airport-business-opportunity-office.html) ([where it came from](https://www.fly2houston.com/airport-business/contracting/office-of-business-opportunity/))
 - [Houston Airport System: Contracting overview](research/documents/houston/houston-airport-system-contracting-overview.html) ([where it came from](https://www.fly2houston.com/airport-business/contracting/))
+- [Houston Community College System: Procurement Operations Procedures Manual (cover dated September 1, 2026)](research/documents/houston/houston-community-college-system-procurement-operations-procedures-manual-cover-dated-september-1-2026.pdf) ([where it came from](https://www.hccs.edu/media/hccsedu/content-assets/documents/about-us/departments--offices/Procurement-Operations-Procedures-Manual-SE-Rv.1-%28003%29_8.23.2026-%281%29.pdf))
 - [Humble Independent School District: Purchasing-Spending Level Guidance](research/documents/houston/humble-independent-school-district-purchasing-spending-level-guidance.html) ([where it came from](https://humbleisd.net/o/humbleisd/page/purchasing-spending-level-guidance))
 - [Humble Independent School District: Same guidance, main site address](research/documents/houston/humble-independent-school-district-same-guidance-main-site-address.html) ([where it came from](https://www.humbleisd.net/page/purchasing-spending-level-guidance/))
 - [Katy Independent School District: Purchasing Procedures Manual](research/documents/houston/katy-independent-school-district-purchasing-procedures-manual.pdf) ([where it came from](https://resources.finalsite.net/images/v1788120556/katyisdorg/zw29xrv9e7sl5p0m6izr/purchasing_procedures_manual.pdf))
@@ -2676,6 +2697,12 @@ Documents and web pages the research links to, kept as they were on the day. No 
 
 ### Miami
 
+- [Broward College: Policy 6Hx2-6.34](research/documents/miami/broward-college-policy-6hx2-6-34.pdf) ([where it came from](https://www.broward.edu/legal/policies-and-procedures/_docs/policy/6hx2-6.34.pdf))
+- [Broward College: Policy 6Hx2-6.40](research/documents/miami/broward-college-policy-6hx2-6-40.pdf) ([where it came from](https://www.broward.edu/legal/policies-and-procedures/_docs/policy/6hx2-6.40.pdf))
+- [Broward College: Policy 6Hx2-6.41](research/documents/miami/broward-college-policy-6hx2-6-41.pdf) ([where it came from](https://www.broward.edu/legal/policies-and-procedures/_docs/policy/6hx2-6.41.pdf))
+- [Broward College: Procedure A6Hx2-6.34, purchasing](research/documents/miami/broward-college-procedure-a6hx2-6-34-purchasing.pdf) ([where it came from](https://www.broward.edu/legal/policies-and-procedures/_docs/procedure/a6hx2-6.34.pdf))
+- [Broward College: Procedure A6Hx2-6.36](research/documents/miami/broward-college-procedure-a6hx2-6-36.pdf) ([where it came from](https://www.broward.edu/legal/policies-and-procedures/_docs/procedure/a6hx2-6.36.pdf))
+- [Broward College: Purchasing bid limits, December 2024](research/documents/miami/broward-college-purchasing-bid-limits-december-2024.pdf) ([where it came from](https://broward.edu/about/community/facilities/_docs/purchasing-bid-limits-12-2024.pdf))
 - [Broward County Housing Authority: Doing Business with BCHA](research/documents/miami/broward-county-housing-authority-doing-business-with-bcha.html) ([where it came from](https://bchafl.org/doing-business-with-bchafl/))
 - [Broward County Housing Authority: Procurement Policy](research/documents/miami/broward-county-housing-authority-procurement-policy.pdf) ([where it came from](https://bchafl.org/wp-content/uploads/2024/06/BCHA-Procurement-Policy-rev-2-21-23-Final.pdf))
 - [Broward Metropolitan Planning Organization: Procurement Rules page](research/documents/miami/broward-metropolitan-planning-organization-procurement-rules-page.html) ([where it came from](https://browardmpo.org/procurement/procurement-code))
@@ -2693,6 +2720,7 @@ Documents and web pages the research links to, kept as they were on the day. No 
 - [City of Doral: Cone of Silence](research/documents/miami/city-of-doral-cone-of-silence.html) ([where it came from](https://www.cityofdoral.com/Departments/Procurement-and-Asset-Management-Department/Cone-of-Silence))
 - [City of Doral: Formal Bid Process](research/documents/miami/city-of-doral-formal-bid-process.html) ([where it came from](https://www.cityofdoral.com/Departments/Procurement-and-Asset-Management-Department/Formal-Bid-Process))
 - [City of Doral: How to do Business with City of Doral](research/documents/miami/city-of-doral-how-to-do-business-with-city-of-doral.html) ([where it came from](https://www.cityofdoral.com/Departments/Procurement-and-Asset-Management-Department/How-to-do-Business-with-City-of-Doral))
+- [City of Fort Lauderdale: Procurement Services page, which links the current manual](research/documents/miami/city-of-fort-lauderdale-procurement-services-page-which-links-the-current-manual.html) ([where it came from](https://www.fortlauderdale.gov/Government/Departments/Procurement-Services))
 - [City of Hialeah: Bidding Guidelines](research/documents/miami/city-of-hialeah-bidding-guidelines.html) ([where it came from](https://www.hialeahfl.gov/310/Bidding-Guidelines))
 - [City of Hialeah: Contracts](research/documents/miami/city-of-hialeah-contracts.html) ([where it came from](https://www.hialeahfl.gov/818/Contracts))
 - [City of Hialeah: Doing Business With The City](research/documents/miami/city-of-hialeah-doing-business-with-the-city.html) ([where it came from](https://www.hialeahfl.gov/960/Doing-Business-With-The-City))
@@ -2736,6 +2764,9 @@ Documents and web pages the research links to, kept as they were on the day. No 
 - [Miami-Dade County: Agenda item 5(E), Ordinance 26-61, bid protest changes](research/documents/miami/miami-dade-county-agenda-item-5-e-ordinance-26-61-bid-protest-changes.pdf) ([where it came from](https://www.miamidade.gov/govaction/legistarfiles/MinMatters/Y2026/261725min.pdf))
 - [Miami-Dade County: Agenda item 5(F), Ordinance 26-62, small business and local preference changes](research/documents/miami/miami-dade-county-agenda-item-5-f-ordinance-26-62-small-business-and-local-preference-ch.pdf) ([where it came from](https://www.miamidade.gov/govaction/legistarfiles/MinMatters/Y2026/261777min.pdf))
 - [Miami-Dade County: Resolution R-363-25, amends Implementing Order 3-38](research/documents/miami/miami-dade-county-resolution-r-363-25-amends-implementing-order-3-38.pdf) ([where it came from](https://www.miamidade.gov/govaction/legistarfiles/MinMatters/Y2025/250658min.pdf))
+- [Miami International Airport (Miami-Dade Aviation Department): 5 Steps to Do Business with the County (Aviation Department)](research/documents/miami/miami-international-airport-miami-dade-aviation-de-5-steps-to-do-business-with-the-county-aviation-department.pdf) ([where it came from](https://www.miami-airport.com/library/pdfdoc/Contracts/How%20to%20Do%20Business%20with%20Miami-Dade%20County%20-%20Contracting%20with%20County%20and%20MDAD.pdf))
+- [Miami International Airport (Miami-Dade Aviation Department): Doing Business with MIA Concessions](research/documents/miami/miami-international-airport-miami-dade-aviation-de-doing-business-with-mia-concessions.html) ([where it came from](https://www.miami-airport.com/business_mia_concessions.asp))
+- [Miami International Airport (Miami-Dade Aviation Department): Procurement and Materials Management Division](research/documents/miami/miami-international-airport-miami-dade-aviation-de-procurement-and-materials-management-division.html) ([where it came from](https://www.miami-airport.com/contracts_division.asp))
 - [Miami Parking Authority: Board agenda, July 10, 2024](research/documents/miami/miami-parking-authority-board-agenda-july-10-2024.pdf) ([where it came from](https://www.miamiparking.com/wp-content/uploads/2024/07/Agenda-MPA-BOD-7-10-2024.pdf))
 - [Palm Beach County: Board agenda, April 21, 2026](research/documents/miami/palm-beach-county-board-agenda-april-21-2026.pdf) ([where it came from](https://discover.pbc.gov/countycommissioners/Agenda_Master/20260421.pdf))
 - [Palm Beach County: Board agenda, April 9, 2024 (item 5B-1, first reading of the new code)](research/documents/miami/palm-beach-county-board-agenda-april-9-2024-item-5b-1-first-reading-of-the-new-code.pdf) ([where it came from](https://discover.pbc.gov/countycommissioners/Agenda_Master/20240409.pdf))
@@ -2799,6 +2830,7 @@ Documents and web pages the research links to, kept as they were on the day. No 
 - [Milwaukee Metropolitan Sewerage District: Doing Business with MMSD](research/documents/milwaukee/milwaukee-metropolitan-sewerage-district-doing-business-with-mmsd.html) ([where it came from](https://www.mmsd.com/procurement/how-to-do-business))
 - [Milwaukee Metropolitan Sewerage District: Procurement Opportunities with MMSD](research/documents/milwaukee/milwaukee-metropolitan-sewerage-district-procurement-opportunities-with-mmsd.html) ([where it came from](https://mmsd.com/procurement))
 - [Milwaukee Metropolitan Sewerage District: Supplier Development](research/documents/milwaukee/milwaukee-metropolitan-sewerage-district-supplier-development.html) ([where it came from](https://www.mmsd.com/procurement/supplier-development))
+- [Milwaukee Metropolitan Sewerage District: Wisconsin Statutes 200.49](research/documents/milwaukee/milwaukee-metropolitan-sewerage-district-wisconsin-statutes-200-49.html) ([where it came from](https://docs.legis.wisconsin.gov/document/statutes/200.49%284%29))
 - [Waukesha County: County Code Chapter 7, Administration (second copy)](research/documents/milwaukee/waukesha-county-county-code-chapter-7-administration-second-copy.pdf) ([where it came from](https://waukeshacounty.gov/media/53oh5n2x/chapter-7-administration.pdf))
 - [Waukesha County: Purchasing page](research/documents/milwaukee/waukesha-county-procurement-page.html) ([where it came from](https://www.waukeshacounty.gov/administration/purchasing/))
 - [Waukesha County: Waukesha County Code, Chapter 7 Administration, Division 5 Purchasing Policy](research/documents/milwaukee/waukesha-county-waukesha-county-code-chapter-7-administration-division-5-purchasing-po.pdf) ([where it came from](https://www.waukeshacounty.gov/media/bhyh5gc4/chapter-7-administration.pdf))
@@ -2835,6 +2867,7 @@ Documents and web pages the research links to, kept as they were on the day. No 
 ### Montana
 
 - [MCA 18-4 Part 3: Montana Procurement Act source selection](research/documents/montana/mca-18-4-part-3-montana-procurement-act-source-selection.html) ([where it came from](https://mca.legmt.gov/bills/mca/title_0180/chapter_0040/part_0030/sections_index.html))
+- [MCA 7-5-2301: County bidding law](research/documents/montana/mca-7-5-2301-county-bidding-law.html) ([where it came from](https://archive.legmt.gov/bills/MCA/title_0070/chapter_0050/part_0230/section_0010/0070-0050-0230-0010.html))
 - [MCA 7-5-4302: City bidding law](research/documents/montana/mca-7-5-4302-city-bidding-law.html) ([where it came from](https://mca.legmt.gov/bills/mca/title_0070/chapter_0050/part_0430/section_0020/0070-0050-0430-0020.html))
 
 ### Nashville
@@ -2869,6 +2902,7 @@ Documents and web pages the research links to, kept as they were on the day. No 
 - [Johnson County: Johnson County Purchasing Policy Amendment — Competitive Bidding Threshold from 50000 to 100000](research/documents/national/johnson-county-johnson-county-purchasing-policy-amendment-competitive-bidding-thresho.pdf) ([where it came from](https://www.johnsoncountytx.org/home/showpublisheddocument/20027/639122660548300000))
 - [JPS Health Network: Tarrant County Hospital District Finance Committee minutes](research/documents/national/jps-health-network-tarrant-county-hospital-district-finance-committee-minutes.pdf) ([where it came from](https://www.jpshealthnet.org/sites/default/files/inline-files/TCHD%20Finance%20Comm%20Minutes%2007%2023%202020%20FINAL%20SIGNED%20ocr.pdf))
 - [Littleton Public Schools: Littleton Public Schools — Purchasing & Warehouse](research/documents/national/littleton-public-schools-littleton-public-schools-purchasing-and-warehouse.html) ([where it came from](https://www.littletonpublicschools.net/page/purchasing-warehouse))
+- [Louisiana Office of State Procurement: Procurement Handbook, revised July 2024](research/documents/national/louisiana-office-of-state-procurement-procurement-handbook-revised-july-2024.pdf) ([where it came from](https://www.doa.la.gov/media/q05pg2ym/procurement-handbook-revised-2024.pdf))
 - [Metro Water Recovery: Metro Water Recovery 2023 Annual Comprehensive Financial Report](research/documents/national/metro-water-recovery-metro-water-recovery-2023-annual-comprehensive-financial-report.pdf) ([where it came from](https://www.metrowaterrecovery.com/wp-content/uploads/2024/08/Metro-2023-Annual-Comp-Financial-Report_Final_Molly-Kostelecky.pdf))
 - [Metro Water Recovery: Metro Water Recovery — Contractors & Consultants](research/documents/national/metro-water-recovery-metro-water-recovery-contractors-and-consultants.html) ([where it came from](https://www.metrowaterrecovery.com/business/engineering-construction/))
 - [NASPO ValuePoint: Data Communications portfolio](research/documents/national/naspo-valuepoint-data-communications-portfolio.html) ([where it came from](https://www.naspovaluepoint.org/portfolios/data-communications-2019-2026/))
@@ -3255,6 +3289,7 @@ Documents and web pages the research links to, kept as they were on the day. No 
 ### Salt lake city
 
 - [Salt Lake County: Policy 7035 (title not seen)](research/documents/salt-lake-city/salt-lake-county-policy-7035-title-not-seen.pdf) ([where it came from](https://prod.saltlakecounty.gov/globalassets/1-site-files/policiesordinances/countywide/7035.pdf))
+- [Utah Transit Authority: Board packet of June 26, 2019, with Board Policy 2.2 as adopted](research/documents/salt-lake-city/utah-transit-authority-board-packet-of-june-26-2019-with-board-policy-2-2-as-adopted.pdf) ([where it came from](https://accounts.rideuta.com/-/media/Files/Board-of-Trustees/Board-Agenda-PDFs/2019/June/2019_0626_ePacket_Board_Meeting.pdf))
 
 ### San angelo
 

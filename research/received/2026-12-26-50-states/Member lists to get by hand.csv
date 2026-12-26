@@ -1,0 +1,17 @@
+﻿order,co_op,states,link,what_to_do,size,note
+1,Texas SmartBuy (state co-op),Texas,https://www.txsmartbuy.gov/member_search,Press the button Active List (CSV).,not shown; probably the largest Texas list,Seen in a browser on 2026-12-26. The file could not be brought here.
+2,BuyBoard,"all states, mostly Texas",https://app.buyboard.com/Reports/CurrentCustomers_All.pdf,"Open the PDF. One name a line, no types.","11,107 customers stated",Left out on purpose: Agora may already hold it.
+3,Minnesota Cooperative Purchasing Venture,Minnesota and others,https://mn.gov/admin-stat/osp/download/cpvusers.csv,The link is the file.,"3,041 saved here, through part of T",Needed for the rest of T to Z.
+4,Ohio state co-op program,Ohio,https://apps.das.ohio.gov/CoopMap/districtMap.aspx,Use County Report or District Report.,not known,"The page would not connect here in three tries. Best lead for Ohio cities, counties and townships."
+5,HGACBuy end users,all states,https://hgacbuy.org/about/end-users,"Pick a state; the table shows name, county, city, state and type.",not shown; Delaware has 16,Left out on purpose: Agora may already hold it.
+6,Sourcewell,all states,https://www.sourcewell-mn.gov/lookup,"A lookup, 10 agencies a page. Ask Sourcewell for a file.",thousands of pages,Left out on purpose: Agora may already hold it.
+7,Massachusetts Higher Education Consortium,New England,https://private.mhec.net/ListMembersConsortium.aspx,Open and save the page.,"682 saved here, municipal names stop at about Ma",The site did not answer the browser here.
+8,Indiana road salt 2025-26,Indiana,https://secure.in.gov/dA/86689a408e/Local-Entities-and-Other-State-Agencies-OSA-Tonnage-Commitments-and-Delivery-Information-8.5.xlsx?language_id=1,The link is the file.,253 in the 2022-23 contracts,Newer than the buyers saved here.
+9,North Carolina Procurement Alliance (school food),North Carolina,https://www.dpi.nc.gov/3-directory-member-districts092025xlsx/download?attachment,The link is the file.,not known,
+10,Texas 20 food co-op,Texas,https://4.files.edl.io/5c11/08/13/26/192825-a5b4aede-2492-4027-93b9-3acb7c2578d9.xlsx,The link is the file.,over 100 stated,The site turned the page reader away.
+11,LaMATS co-op (LACPC),Louisiana,https://www.lamats.net/lacpcmembers,Scroll the whole page.,"12 saved here, A to E",
+12,Wisconsin school buying groups,Wisconsin,https://dpi.state.wi.us/media/27147,Open the page and press download.,not known,"Lists groups, perhaps with members."
+13,Wisconsin School Nutrition Purchasing Cooperative,Wisconsin,https://drive.google.com/file/d/15l_cadyTdkTKExg0iapEMzm99iNiM6jp/view?usp=sharing,Open the PDF.,not known,
+14,"MRSC Rosters (vendor lists, not a contract co-op)",Washington,https://www.mrscrosters.org/participating-agencies,Open and save the page.,not known,
+15,"Pennsylvania COSTARS, full membership",Pennsylvania,,Ask the Department of General Services.,"1,646 road salt participants saved here",No full member file was found.
+16,"MiDEAL, full membership",Michigan,,Ask the program for the list.,"just under 1,400 stated in 2024",No public list was found. 171 road salt buyers saved here.

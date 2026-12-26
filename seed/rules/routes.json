@@ -1760,6 +1760,60 @@
    "asks": null
   },
   {
+   "id": "al-ex-light-repair",
+   "state": "AL",
+   "gov": null,
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Car and light truck repairs up to $15,000",
+   "covers": "Repairing a vehicle of 12,000 pounds or less, up to $15,000 each time, with two price estimates.",
+   "things": [
+    "vehicle repair",
+    "car repair",
+    "truck repair",
+    "auto repair",
+    "repair parts"
+   ],
+   "min": null,
+   "max": 15000,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Get price estimates from at least two vendors first, and keep them.",
+     "quote": "solicits and documents price estimates from at least two different vendors prior to awarding the contract",
+     "cite": "Ala. Code § 41-16-52.1(b)(3)"
+    },
+    {
+     "text": "The vehicle weighs 12,000 pounds or less, fully loaded.",
+     "quote": "gross vehicle weight rating of 12,000 pounds or less",
+     "cite": "Ala. Code § 41-16-52.1(b)(1)"
+    }
+   ],
+   "limits": [],
+   "approver": {
+    "text": "The governing body approves it first, or has a formal policy that sets the terms.",
+    "quote": "official prior approval of the respective awarding authority or unless exercised pursuant to a formal policy adopted by the awarding authority",
+    "cite": "Ala. Code § 41-16-52.1(d)(2)"
+   },
+   "papers": [
+    {
+     "text": "Name the section on the purchase order.",
+     "quote": "by specific reference to this section on any purchase orders and purchase commitments",
+     "cite": "Ala. Code § 41-16-52.1(d)(1)"
+    }
+   ],
+   "quote": "does not involve more than fifteen thousand dollars ($15,000)",
+   "cite": "Ala. Code § 41-16-52.1(b)",
+   "source": {
+    "label": "Code of Alabama, title 41, chapter 16, article 3",
+    "url": "https://alaleg.gov/files/pdf/SearchableInstruments/2026RS/SB115-enr.pdf",
+    "dated": "With the 2026 acts"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
    "id": "arc-small-first",
    "state": "AR",
    "gov": null,
@@ -56725,7 +56779,7 @@
    ],
    "limits": [
     {
-     "text": "It cannot be used if any part of the work needs a contractor's license.",
+     "text": "Not for construction, repair or other work where any part needs a contractor’s license.",
      "quote": "if a contractor’s license issued pursuant to chapter 624 of NRS is required for any portion of the work to be performed under the contract",
      "cite": "NRS 332.195(2)"
     }
@@ -57160,7 +57214,7 @@
    ],
    "limits": [
     {
-     "text": "Services are limited to installing, maintaining or repairing goods.",
+     "text": "Not for construction or other public works. Services are limited to installing, maintaining or repairing goods.",
      "quote": "may contract for such services related to the installation, maintenance or repair of apparatus, materials, equipment, and supplies",
      "cite": "N.Y. General Municipal Law 103(16)"
     },
@@ -62505,7 +62559,7 @@
    "entity": "municipality",
    "use": "rule",
    "path": "small",
-   "name": "City purchase up to $24,500 (2026)",
+   "name": "City purchase up to the yearly bid limit",
    "covers": "A contract or purchase up to the yearly limit, without advertising or bidding.",
    "things": [],
    "min": null,
@@ -62819,7 +62873,7 @@
    "entity": "municipality",
    "use": "rule",
    "path": "small",
-   "name": "Borough purchase up to $13,200 (2026)",
+   "name": "Borough purchase up to the yearly quotes limit",
    "covers": "A purchase up to the yearly quotes limit, with no bids and no set number of quotes.",
    "things": [],
    "min": null,
@@ -62852,7 +62906,7 @@
    "entity": "municipality",
    "use": "rule",
    "path": "small",
-   "name": "Borough purchase on three quotes, up to $24,500 (2026)",
+   "name": "Borough purchase on three quotes, up to the yearly bid limit",
    "covers": "A purchase over the quotes limit and up to the bid limit, on three written or telephone quotes.",
    "things": [],
    "min": 13200.01,
@@ -63252,7 +63306,7 @@
    "entity": "county",
    "use": "rule",
    "path": "small",
-   "name": "County purchase up to $13,200 (2026)",
+   "name": "County purchase up to the yearly quotes limit",
    "covers": "A purchase up to the yearly quotes limit, with no bids and no set number of quotes.",
    "things": [],
    "min": null,
@@ -63291,7 +63345,7 @@
    "entity": "county",
    "use": "rule",
    "path": "small",
-   "name": "County purchase on three quotes, up to $24,500 (2026)",
+   "name": "County purchase on three quotes, up to the yearly bid limit",
    "covers": "A purchase over the quotes limit and up to the bid limit, on three written or telephone quotes.",
    "things": [],
    "min": 13200.01,

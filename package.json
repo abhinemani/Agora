@@ -42,6 +42,7 @@
     "import:price-files": "tsx scripts/import-price-files.ts",
     "import:brand-awards": "tsx scripts/import-brand-awards.ts",
     "analyze": "NODE_USE_ENV_PROXY=1 tsx scripts/analyze-agency.ts",
+    "load:state-research": "tsx scripts/load-state-research.ts",
     "load:research": "tsx scripts/load-research.ts",
     "review:rules": "tsx scripts/review-rules.ts",
     "watch:rules": "NODE_USE_ENV_PROXY=1 tsx scripts/watch-rules.ts",

@@ -10,7 +10,7 @@ import { getGovernment } from "../lib/directory";
 import { FACTS, MEMBER_LISTS, MEMBERSHIP_DATA, membershipsOf, metroAgencies, shownToBelong, stateListCounts, stateLists, type MembershipRow } from "../lib/memberships";
 import { programOf } from "../lib/shared-routes";
 import { today } from "../lib/route-facts";
-import type { Asker } from "../lib/rule-lanes";
+import { stackOf, type Asker, type Stack } from "../lib/rule-lanes";
 import type { EntityType } from "../lib/types";
 import { waysToGet, type Ways } from "../lib/ways-to-get";
 import txshare from "../seed/catalog/source/txshare/contracts.json";
@@ -184,6 +184,8 @@ export const MEMBERSHIP_CASES: Case[] = [
         roof: ask("Clark County", "NV", "county", "roof replacement", 200_000),
         chairs: ask("Clark County", "NV", "county", "office furniture", 200_000),
         paving: ask("Town of Babylon", "NY", "municipality", "road paving", 60_000),
+        page: stackOf({ asker: { state: "NV", name: "Clark County", key: "", said: "it", read: false, entity: "county", population: null, named: true } as Asker, item: "roof replacement", total: 200_000, grant: false, coop: false }),
+        ways: await waysToGet(getDb(), { asker: { state: "NV", name: "Clark County", key: "", said: "it", read: false, entity: "county", population: null, named: true } as Asker, item: "roof replacement", total: 200_000, grant: false }),
       };
     },
     expect: [
@@ -191,6 +193,8 @@ export const MEMBERSHIP_CASES: Case[] = [
       is<Record<string, Bought>>("Mississippi to turn on the state's approval of the co-op", (v) => v.ms.answer.word === "Can't tell yet" && /state purchasing office has opened/.test(v.ms.answer.why)),
       is<Record<string, Bought>>("Hawaii's agreement and policy board rules on the page", (v) => v.hi.answer.word !== "Yes" && v.hi.map.lines.some((l) => /policy board/.test(l.text))),
       is<Record<string, Bought>>("Nevada to close a co-op for work that needs a contractor's license", (v) => v.roof.answer.word === "No"),
+      is<{ page: Stack }>("the page not to offer a contract already bid where the state bars one", (v) => v.page.shared_closed),
+      is<{ ways: Ways }>("nothing listed for a roof but roofing, and all of it closed", (v) => v.ways.shared.every((w) => /roof/i.test(w.title) && w.answer.word === "No")),
       is<Record<string, Bought>>("Nevada to leave it open for goods", (v) => v.chairs.answer.word === "Yes, if"),
       is<Record<string, Bought>>("New York not to pass road paving", (v) => !v.paving.answer.word.startsWith("Yes")),
     ],

@@ -130,6 +130,8 @@ function spansOf(limits: ItemLimits, none = "No quotes"): Span[] {
 }
 
 export interface Stack {
+  /** The law closes contracts somebody else bid for this purchase, so they can't stand in for the agency's own bid. */
+  shared_closed: boolean;
   asker: Asker;
   verdict: Verdict;
   map: RuleMap;
@@ -177,7 +179,8 @@ export function stackOf(q: { asker: Asker; item: string; total: number; grant: b
   const closed = rules.limits?.closed ? ((rules.limits.whose === "own" ? "local" : "state") as LaneId) : null;
   const decides: LaneId[] = closed ? [closed] : [...(fed ? (["federal"] as const) : []), ...said];
   const lines = { federal: map.lines.filter((l) => l.layer === "money"), state: map.lines.filter((l) => l.layer === "state" || isStatePaper(l, asker)), local: map.lines.filter((l) => l.layer === "agency" || l.layer === "approval" || (l.layer === "paperwork" && !isStatePaper(l, asker))), contract: coop ? map.lines.filter((l) => l.layer === "contract") : [] };
-  return { asker, verdict, map, answer, laws: coop ? lawsFor(who, item, program) : [], programs, program, lanes, decides, settled, winner: winnerOf({ lanes, decides, asker, state: st.state, total, settled, closed: Boolean(closed), coop }), takes: takesOf(map, settled, decides, Boolean(closed), coop), lines };
+  const shared_closed = coop ? answer.word === "No" : map.method === "A formal bid" && stackOf({ ...q, coop: true, via: undefined }).answer.word === "No";
+  return { asker, shared_closed, verdict, map, answer, laws: coop ? lawsFor(who, item, program) : [], programs, program, lanes, decides, settled, winner: winnerOf({ lanes, decides, asker, state: st.state, total, settled, closed: Boolean(closed), coop }), takes: takesOf(map, settled, decides, Boolean(closed), coop), lines };
 }
 
 const isStatePaper = (l: RuleLine, who: Asker) => l.layer === "paperwork" && stateLaw(who.state, who.entity).some((r) => r.id === l.id);

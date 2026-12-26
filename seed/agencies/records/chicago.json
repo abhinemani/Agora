@@ -141,7 +141,9 @@
    "law": {
     "as": "IL county",
     "state": {
-     "more": [],
+     "more": [
+      "research:IL-COUNTY-01"
+     ],
      "not": [
       "route:ilk-small",
       "route:ilk-professional",
@@ -333,7 +335,9 @@
    "law": {
     "as": "IL municipality",
     "state": {
-     "more": [],
+     "more": [
+      "research:IL-WORKS-01"
+     ],
      "not": [
       "route:ilc-works-small",
       "route:ilc-works-vote",

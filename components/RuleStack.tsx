@@ -92,14 +92,14 @@ export function RuleStack({ stack, item, total, grant, coop, grantHref, coopHref
 }
 
 /** The answer in the four words, and what it hangs on. */
-function headline({ answer, map, takes }: Stack, coop: boolean): string {
+function headline({ answer, map, takes, shared_closed }: Stack, coop: boolean): string {
   if (answer.word === "Yes") return "Yes";
   if (answer.word === "No") return coop ? "No, not on a co-op contract" : "No, not this way";
   if (answer.word === "Can't tell yet") return "Can't tell yet";
   if (answer.guess) return "Yes, if the agency's own rules allow it";
   if (coop) return "Yes, if the contract checks out";
   if (/^Purchasing decides/.test(takes.title)) return "Yes, if it's chosen the way the law says";
-  if (map.method === "A formal bid") return "Yes, if it's put out to bid or on a contract already bid";
+  if (map.method === "A formal bid") return shared_closed ? "Yes, if it's put out to bid" : "Yes, if it's put out to bid or on a contract already bid";
   if (/quote/i.test(takes.title)) return `Yes, if it gets ${takes.title.charAt(0).toLowerCase()}${takes.title.slice(1)}`;
   return "Yes, if the steps below are done";
 }

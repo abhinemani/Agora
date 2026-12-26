@@ -167,6 +167,10 @@ export const COMBINE_CASES: Case[] = [
       is<B>("Trinity Metro is found by its legal name, with its own approver", (v) => has(v.fort, /^Board of directors votes/)),
       is<B>("a co-op contract stands in for the bid", (v) => v.coop.answer.word === "Yes, if" && !has(v.coop, BID)),
       is<B>("a water district's notice stays with water districts", (v) => line(v.water, "txwx-notice") && !line(v.dartBig, "txwx-notice")),
+      is<B>("the page answers Dallas's authority, and a grant to it follows the transit rules", () => {
+        const asker = askerOf("gov_tx_dallas-area-rapid-transit");
+        return Boolean(asker) && stackOf({ asker: asker!, item: "radios", total: 80000, grant: true, coop: true, via: "sourcewell" }).answer.word === "No" && stackOf({ asker: asker!, item: "buses", total: 80000, grant: true, coop: true, via: "sourcewell" }).answer.word === "Yes, if";
+      }),
       is<B>("an authority under a chapter nobody has read still can't be told", (v) => v.other.answer.word === "Can't tell yet"),
     ],
   },

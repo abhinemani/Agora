@@ -9,6 +9,7 @@ import { canBuy } from "./can-buy";
 import { catalogCoopHits, catalogContract } from "./catalog";
 import { membershipsOf, shownToBelong, type MembershipRow } from "./memberships";
 import { fitScore, requestTokens } from "./assistant";
+import { runsTransit } from "./rolling-stock";
 import { today } from "./route-facts";
 import { programOf } from "./shared-routes";
 import { similarContracts } from "./similar";
@@ -95,7 +96,7 @@ export async function waysToGet(db: Db, q: { asker: Asker; item: string; words?:
   const shared = shown.map(({ h, standing: s, proof }): SharedWay => {
     const program = programOf(asker.state, h.coop_id);
     const c = catalogContract(h.contract_id);
-    const { answer } = canBuy({ who, item, amount: total === null ? null : { amount: total }, money: grant ? "federal" : "local", by: { programs: program ? [program.id] : [] } });
+    const { answer } = canBuy({ who, item, amount: total === null ? null : { amount: total }, money: !grant ? "local" : runsTransit(asker) ? "transit" : "federal", by: { programs: program ? [program.id] : [] } });
     return { id: h.contract_id, title: h.title, supplier: h.supplier, coop: h.coop, via: program?.id ?? null, number: h.contract_number ?? c?.number ?? null, end: h.end ?? null, standing: s, proof, answer };
   });
 

@@ -7364,20 +7364,20 @@
     {
      "id": "policy:csr-small",
      "topic": "amount",
-     "text": "At $1,000 or less, the town needs no bids.",
+     "text": "Up to $1,000, the town needs no bids. Staff are encouraged to get two spoken ones.",
      "from": null,
      "above": false,
      "quotes": null,
      "approver": null,
-     "quote": "do not require bids",
+     "quote": "or less do not require bids, but Town staff is encouraged to obtain two (2) verbal bids whenever possible.",
      "cite": null,
      "url": "https://mcclibraryfunctions.azurewebsites.us/api/ordinanceDownload/18037/1175951/pdf",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:csr-manager",
      "topic": "approve",
-     "text": "The town manager approves contracts up to $250,000.",
+     "text": "In most cases the town manager approves contracts up to $250,000.",
      "from": null,
      "above": false,
      "quotes": null,
@@ -7385,46 +7385,46 @@
      "quote": "up to and including $250,000",
      "cite": null,
      "url": "https://mcclibraryfunctions.azurewebsites.us/api/ordinanceDownload/18037/1175951/pdf",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:csr-verbal",
      "topic": "amount",
-     "text": "Over $1,000 and up to $5,000, the town gets three spoken bids, unless the town manager agrees otherwise.",
+     "text": "Over $1,000 and up to $5,000, the town gets three spoken bids. The town manager can approve fewer for a single source, an emergency or a lack of responsive bidders.",
      "from": 1000,
      "above": true,
      "quotes": 3,
      "approver": null,
-     "quote": "require three (3) verbal bids unless approved by the Town Manager.",
+     "quote": "require three (3) verbal bids unless approved by the Town Manager on the basis of sole source, emergency or unresponsive bidders.",
      "cite": null,
      "url": "https://mcclibraryfunctions.azurewebsites.us/api/ordinanceDownload/18037/1175951/pdf",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:csr-written",
      "topic": "amount",
-     "text": "Over $5,000 and up to $75,000, it gets three informal written bids, unless the town manager agrees otherwise.",
+     "text": "Over $5,000 and up to $75,000, it gets three informal written bids, with the same exceptions. The town manager can ask for sealed bids instead.",
      "from": 5000,
      "above": true,
      "quotes": 3,
      "approver": null,
-     "quote": "require three (3) informal written bids unless approved by the Town Manager.",
+     "quote": "require three (3) informal written bids unless approved by the Town Manager on the basis of sole source, emergency or unresponsive bidders.",
      "cite": null,
      "url": "https://mcclibraryfunctions.azurewebsites.us/api/ordinanceDownload/18037/1175951/pdf",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:csr-formal",
      "topic": "amount",
-     "text": "Over $75,000, it takes formal sealed bids. The town manager can waive them up to $250,000, and the council above that.",
+     "text": "Over $75,000, it takes formal sealed bids. For a single source, an emergency or a lack of responsive bidders, the town manager can waive them up to $250,000, and the town council above that.",
      "from": 75000,
      "above": true,
      "quotes": null,
      "approver": null,
-     "quote": "unless waived by the TOWN MANAGER.",
+     "quote": "require formal written sealed bids unless waived by the TOWN MANAGER FOR PURCHASES UP TO AND INCLUDING TWO HUNDRED FIFTY THOUSAND DOLLARS ($250,000.00) OR BY Town Council",
      "cite": null,
      "url": "https://mcclibraryfunctions.azurewebsites.us/api/ordinanceDownload/18037/1175951/pdf",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:csr-council",
@@ -7437,7 +7437,7 @@
      "quote": "up to and including $250,000",
      "cite": null,
      "url": "https://mcclibraryfunctions.azurewebsites.us/api/ordinanceDownload/18037/1175951/pdf",
-     "read": "once"
+     "read": "checked"
     }
    ],
    "disagreements": [],
@@ -7472,11 +7472,11 @@
    },
    "documents": [
     {
-     "label": "Town of Castle Rock Ordinance 2022-015",
+     "label": "Castle Rock Ordinance 2022-015, on Code section 3.02.060",
      "url": "https://mcclibraryfunctions.azurewebsites.us/api/ordinanceDownload/18037/1175951/pdf",
      "dated": "August 16, 2022",
      "saved_as": "research/documents/denver/town-of-castle-rock-castle-rock-ordinance-2022-015-code-3-02-060.pdf",
-     "read": "once"
+     "read": "checked"
     },
     {
      "label": "Purchasing policy or manual",
@@ -7495,11 +7495,10 @@
    ],
    "waiting": null,
    "notes": [
-    "The ordinance is from 2022, so check for a later change.",
-    "The line on purchases up to $1,000 was read once, by ChatGPT. Agora couldn't open the document to check the words."
+    "The ordinance is from 2022, so check for a later change."
    ],
    "missing": [
-    "The town's rule on co-ops.",
+    "The town's rule on co-ops. The ordinance points to a list of exempt purchases in section 3.02.050, which hasn't been read.",
     "Purchasing policy or manual. page refused (client error); the town's page on contracting",
     "Another page to save by hand. page refused (client error); council item ORD 2020-012, which came up in searches on purchasing, subject not confirmed"
    ],

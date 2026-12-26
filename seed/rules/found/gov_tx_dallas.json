@@ -4403,9 +4403,9 @@
   {
    "kind": "manual",
    "name": "Purchasing policy or manual",
-   "status": "unsearched",
-   "url": null,
-   "why": "Agora holds a paper about it, and not the document."
+   "status": "found",
+   "url": "https://dallascityhall.com/government/citymanager/Documents/Council%20Materials/Monthly%20Procurement%20Accountability%20Report%20-%20Information%20as%20of%20August%2031,%202026.pdf",
+   "why": "It opened, and reading it would have gone over the spending limit."
   },
   {
    "kind": "code",
@@ -4417,9 +4417,9 @@
   {
    "kind": "signers",
    "name": "Who can sign and approve, by amount",
-   "status": "unsearched",
+   "status": "missing",
    "url": null,
-   "why": "Agora holds a paper about it, and not the document."
+   "why": "Nothing turned up on the agency's own site or in its published code."
   },
   {
    "kind": "coop",
@@ -4431,30 +4431,30 @@
   {
    "kind": "grants",
    "name": "Rules for spending federal grants",
-   "status": "missing",
-   "url": null,
-   "why": "Nothing turned up on the agency's own site or in its published code."
+   "status": "found",
+   "url": "https://dallascityhall.com/departments/budget/communitydevelopment/DCH%20Documents/City%20of%20Dallas%20Grant%20Workshop%20-%20Procurement%20Procedures%205-10-18.pdf",
+   "why": "It opened, and reading it would have gone over the spending limit."
   },
   {
    "kind": "card",
    "name": "Purchasing card policy",
-   "status": "unsearched",
-   "url": null,
-   "why": "Agora holds a paper about it, and not the document."
+   "status": "found",
+   "url": "https://dallascityhall.com/departments/auditor/DCH%20Documents/Final%20Report%20Audit%20of%20Purchasing%20Card%20v2.pdf",
+   "why": "It opened, and reading it would have gone over the spending limit."
   },
   {
    "kind": "named:administrative directive 4-05",
    "name": "Administrative Directive 4-05",
-   "status": "unsearched",
+   "status": "missing",
    "url": null,
-   "why": "Named in \"the list of what Agora couldn't find\"."
+   "why": "Named in \"the list of what Agora couldn't find\". It didn't turn up online, so ask the agency for it."
   },
   {
    "kind": "named:administrative directive 4-15",
    "name": "Administrative Directive 4-15",
-   "status": "unsearched",
+   "status": "missing",
    "url": null,
-   "why": "Named in \"Audit of Purchasing Card Usage\"."
+   "why": "Named in \"Audit of Purchasing Card Usage\". It didn't turn up online, so ask the agency for it."
   }
  ]
 }

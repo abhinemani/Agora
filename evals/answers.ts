@@ -77,6 +77,17 @@ export const ANSWER_CASES: Case[] = [
     expect: [is<number[]>("the request's figure, then the price on file twice", (v) => v.join() === "45000,11200,300")],
   },
   {
+    id: "answers.guard.quotes-in-headline",
+    task: "rules_read",
+    title: "The headline asks for as many quotes as the step does: one under a contract, the rule's number without one",
+    canned: {},
+    run: async () => {
+      const at = (cover: "open" | "none") => decide({ rules: rulesFor({ agency_settings: [] }, null), buyer: null, item: "furniture", state: null, total: null, cover, contract: cover === "open" ? "a contract" : null, supplier: null, coop: null, stated: { total: 45_000, ceiling: false, whole: true } }).answer;
+      return [at("open"), at("none")];
+    },
+    expect: [is<string[]>("one quote, then three", (v) => v.join("; ") === "Yes, with a quote; Probably, with three quotes" || v.join("; ") === "Yes, with a quote; Yes, with three quotes")],
+  },
+  {
     id: "answers.guard.state-condition",
     task: "rules_read",
     title: "Where a state lets only some co-op contracts count, that condition is the answer, in the memo too",

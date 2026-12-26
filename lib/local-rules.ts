@@ -331,7 +331,7 @@ export const LOCAL_POLICIES: LocalPolicy[] = [
       { id: "adams-coop", kind: "coop", step: "Write down why the co-op purchase is justified, and get it approved.", from: null, above: false, text: "A co-op purchase that skips the county's own quotes or bids needs a written justification and approval.", quote: "A Single/Sole/Cooperative/Emergency Purchase, that does not comply with these solicitation thresholds, requires written justification and approval in accordance with Policy 1080.", source: ADAMS },
     ],
     missing: ["Which co-ops the Purchasing Division recognizes, beyond the State of Colorado and MAPO, which the manual names."],
-    notes: ["The manual was posted in 2025 and is a scan. The pages with these amounts were last revised on February 26, 2019."],
+    notes: ["The manual was posted in 2025 and is a scan. The pages with these amounts were last revised on February 26, 2019.", "Only the county attorney hires outside lawyers (Policy 1010)."],
   },
   {
     agency: "Arapahoe County", state: "CO", entity: "county", metro: "Denver", read_on: "2026-12-26", main: ARAPAHOE,

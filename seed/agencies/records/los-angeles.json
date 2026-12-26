@@ -997,6 +997,58 @@
      "read": "checked"
     },
     {
+     "id": "route:ocolx-list",
+     "topic": "exempt",
+     "text": "Orange County can agree a fee with a design firm on its qualified list, up to $200,000 a year.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "to a QVL firm by negotiating the fee and scope of work",
+     "cite": "Contract Policy Manual, § 3.4-108(1)(a)(ii)",
+     "url": "https://cpo.oc.gov/sites/cpo/files/2026-07/2026-Contract-Policy-Manual_July.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:ocolx-order",
+     "topic": "special",
+     "text": "Orange County can give more design work to a firm already on a task order contract.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The board is told before an order over $1,000,000.",
+     "quote": "Contract task orders may be issued against an existing Task Order",
+     "cite": "Contract Policy Manual, § 3.4-108(1)(a)(i)",
+     "url": "https://cpo.oc.gov/sites/cpo/files/2026-07/2026-Contract-Policy-Manual_July.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:ocolx-job",
+     "topic": "special",
+     "text": "Orange County can order repairs and remodeling on its yearly job order contract at the unit prices already set.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Annual JOCs may only be used for repair, remodeling, or other repetitive work",
+     "cite": "Contract Policy Manual, § 3.5-114(1)(e)",
+     "url": "https://cpo.oc.gov/sites/cpo/files/2026-07/2026-Contract-Policy-Manual_July.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:ocolx-nobids",
+     "topic": "special",
+     "text": "Orange County can negotiate a building contract, or use its own staff, when nobody bids.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "If no bids are received by formal or informal bid procedure, the County may have the work",
+     "cite": "Contract Policy Manual, § 3.5-107(4)(c)",
+     "url": "https://cpo.oc.gov/sites/cpo/files/2026-07/2026-Contract-Policy-Manual_July.pdf",
+     "read": "checked"
+    },
+    {
      "id": "policy:oco-two",
      "topic": "amount",
      "text": "Over $10,000 and up to $25,000, the county gets two written quotes for goods.",
@@ -1164,10 +1216,12 @@
     "With federal money, the supplier must have an active SAM.gov registration, and where county and grant rules differ the stricter one applies (§ 3.3-125).",
     "A supplier can’t win on quotes again and again: the last three years of similar contracts count together (§ 3.3-109).",
     "Services have their own steps: one written quote up to $75,000 over the contract, and a written solicitation above it.",
-    "The board also approves a goods contract with a single source over $250,000 a year or longer than three years."
+    "The board also approves a goods contract with a single source over $250,000 a year or longer than three years.",
+    "A public works job from $75,000 to $220,000 can go out on informal bids, with notice to the contractors on the county's list ten days ahead (§ 3.5-107).",
+    "A design task order contract over $200,000 goes to the board and stops at $3,000,000 (§ 3.4-108).",
+    "The county's workforce board has its own policy for federal job training money (April 29, 2026): no competition up to $15,000, three quotes to $350,000 and sealed bids above that. Equipment over $10,000 a unit needs the state's approval first."
    ],
    "missing": [
-    "The 2026 manual's section on federal money, which wasn't read.",
     "Another page to save by hand. Save by hand. Found by search, not read. Site rules could not be read or bar it (unreachable)",
     "Another page to save by hand. Save by hand. Found by search, not read. The site's reader rules were not checked"
    ],
@@ -2680,16 +2734,25 @@
      "set_by": [
       "local"
      ],
-     "approver": null
+     "approver": "Department head"
     },
     {
-     "amount": "Over $5,000, up to $150,000",
+     "amount": "Over $5,000, up to $30,000",
      "from": 5000,
      "needs": "Three quotes",
      "set_by": [
       "local"
      ],
-     "approver": null
+     "approver": "Finance director"
+    },
+    {
+     "amount": "Over $30,000, up to $150,000",
+     "from": 30000,
+     "needs": "Three quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": "City manager"
     },
     {
      "amount": "Over $150,000",
@@ -2716,6 +2779,97 @@
      "read": "checked"
     },
     {
+     "id": "policy:wcv-head",
+     "topic": "approve",
+     "text": "A department head approves up to $5,000.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "Department head",
+     "quote": "Department Head",
+     "cite": null,
+     "url": "https://www.westcovina.gov/DocumentCenter/View/3452",
+     "read": "checked"
+    },
+    {
+     "id": "policy:wcv-coop",
+     "topic": "contract",
+     "text": "The city lists using another agency's contract as exempt from its own bidding. It still needs approval first.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Piggybacking",
+     "cite": null,
+     "url": "https://www.westcovina.gov/DocumentCenter/View/3452",
+     "read": "checked"
+    },
+    {
+     "id": "route:wcvg-professional",
+     "topic": "exempt",
+     "text": "West Covina doesn’t have to bid professional services.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Professional services",
+     "cite": "Purchasing at a Glance, Exemptions from Competitive Bidding",
+     "url": "https://www.westcovina.gov/DocumentCenter/View/3452",
+     "read": "checked"
+    },
+    {
+     "id": "route:wcvg-temporary",
+     "topic": "exempt",
+     "text": "West Covina doesn’t have to bid temporary work or services.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Temporary work or services",
+     "cite": "Purchasing at a Glance, Exemptions from Competitive Bidding",
+     "url": "https://www.westcovina.gov/DocumentCenter/View/3452",
+     "read": "checked"
+    },
+    {
+     "id": "route:wcvg-sole",
+     "topic": "special",
+     "text": "West Covina doesn’t have to bid something only one source sells.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Sole source procurements",
+     "cite": "Purchasing at a Glance, Exemptions from Competitive Bidding",
+     "url": "https://www.westcovina.gov/DocumentCenter/View/3452",
+     "read": "checked"
+    },
+    {
+     "id": "route:wcvg-emergency",
+     "topic": "special",
+     "text": "West Covina doesn’t have to bid an emergency purchase.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Emergency purchases",
+     "cite": "Purchasing at a Glance, Exemptions from Competitive Bidding",
+     "url": "https://www.westcovina.gov/DocumentCenter/View/3452",
+     "read": "checked"
+    },
+    {
+     "id": "route:wcvg-piggyback",
+     "topic": "contract",
+     "text": "West Covina can use another agency’s contract without its own bid.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Piggybacking",
+     "cite": "Purchasing at a Glance, Exemptions from Competitive Bidding",
+     "url": "https://www.westcovina.gov/DocumentCenter/View/3452",
+     "read": "checked"
+    },
+    {
      "id": "policy:wcv-three",
      "topic": "amount",
      "text": "Over $5,000, West Covina gets at least three written quotes.",
@@ -2726,6 +2880,32 @@
      "quote": "a minimum of three written quotes are solicited for items that exceed $5,000.",
      "cite": null,
      "url": "https://www.westcovina.gov/262/Lets-Do-Business",
+     "read": "checked"
+    },
+    {
+     "id": "policy:wcv-finance",
+     "topic": "approve",
+     "text": "The finance director approves from $5,000 to $30,000.",
+     "from": 5000,
+     "above": true,
+     "quotes": null,
+     "approver": "Finance director",
+     "quote": "Approved by Finance",
+     "cite": null,
+     "url": "https://www.westcovina.gov/DocumentCenter/View/3452",
+     "read": "checked"
+    },
+    {
+     "id": "policy:wcv-manager",
+     "topic": "approve",
+     "text": "The city manager approves from $30,000 to $150,000, and is the only employee who can sign a contract.",
+     "from": 30000,
+     "above": true,
+     "quotes": null,
+     "approver": "City manager",
+     "quote": "The City Manager is the only",
+     "cite": null,
+     "url": "https://www.westcovina.gov/DocumentCenter/View/3452",
      "read": "checked"
     },
     {
@@ -2805,11 +2985,11 @@
      "read": "checked"
     },
     {
-     "label": "Another page to save by hand",
+     "label": "City of West Covina, Purchasing at a Glance",
      "url": "https://www.westcovina.gov/DocumentCenter/View/3452",
      "dated": null,
      "saved_as": "research/documents/los-angeles/city-of-west-covina-purchasing-at-a-glance.pdf",
-     "read": "not_opened"
+     "read": "checked"
     }
    ],
    "waiting": {
@@ -2817,10 +2997,11 @@
     "file": "seed/rules/found/gov_ca_west-covina.json"
    },
    "notes": [
-    "The page describes quotes by email only up to $30,000, and says nothing more about $30,000 to $150,000."
+    "From $30,000 to $150,000, the city runs an informal bid or request for proposals.",
+    "Public projects have their own steps: the city manager approves up to $220,000, with informal bids over $75,000. Above $220,000 the city takes formal bids and the council approves."
    ],
    "missing": [
-    "Whether the city can use co-ops.",
+    "Which co-ops the city uses.",
     "Another page to save by hand. Save by hand. Found by search, not read. The site limits automated reading in places"
    ],
    "law": {
@@ -3292,7 +3473,7 @@
     "status": "checking",
     "read_on": null,
     "looked_on": "2026-12-25",
-    "found": "Its page covers purchases with federal money only. The district's own limits weren't found."
+    "found": "Its page covers purchases with federal money only: a micro-purchase stops at $10,000, and the state's bid limit still applies. The district's own limits weren't found."
    },
    "limits": [
     {
@@ -3360,7 +3541,7 @@
    },
    "notes": [],
    "missing": [
-    "Capistrano Unified School District's purchasing page. Its page covers purchases with federal money only. The district's own limits weren't found.",
+    "Capistrano Unified School District's purchasing page. Its page covers purchases with federal money only: a micro-purchase stops at $10,000, and the state's bid limit still applies. The district's own limits weren't found.",
     "Board policy on purchasing. Nothing turned up on the agency's own site or in its published code.",
     "Purchasing policy or manual. Nothing turned up on the agency's own site or in its published code.",
     "Who can sign and approve, by amount. Nothing turned up on the agency's own site or in its published code.",
@@ -3542,32 +3723,84 @@
     "people": 37763
    },
    "local": {
-    "status": "not_found",
-    "read_on": null,
-    "looked_on": "2026-12-25",
-    "found": "No written purchasing limits were found. A petty cash rule lets a school buy a few items it needs at once, usually up to $175."
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
    },
    "limits": [
     {
      "amount": "Up to $119,100",
      "from": 0,
-     "needs": "No state bid",
-     "set_by": [
-      "state"
-     ],
-     "approver": null
+     "needs": "Not on file: ask purchasing",
+     "set_by": [],
+     "approver": "Superintendent"
     },
     {
      "amount": "Over $119,100",
      "from": 119100,
      "needs": "A formal bid",
      "set_by": [
-      "state"
+      "state",
+      "local"
      ],
-     "approver": null
+     "approver": "Board of education"
     }
    ],
-   "local_rules": [],
+   "local_rules": [
+    {
+     "id": "policy:ggu-super",
+     "topic": "approve",
+     "text": "The superintendent can contract without formal bids, up to the state's bid limit.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "Superintendent",
+     "quote": "without benefit of a formal bid, to the limits specified in the California Education and Public Contract Codes.",
+     "cite": null,
+     "url": "https://policy.ggusd.us/2115",
+     "read": "checked"
+    },
+    {
+     "id": "policy:ggu-coop",
+     "topic": "contract",
+     "text": "The district can buy through county, state and federal agencies and their contracts.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Authorization to obtain materials, equipment and supplies, through county, state, and federal procurement agencies and contracts is granted.",
+     "cite": null,
+     "url": "https://policy.ggusd.us/2115",
+     "read": "checked"
+    },
+    {
+     "id": "policy:ggu-formal",
+     "topic": "amount",
+     "text": "Over the state's bid limit, $119,100 for 2026, the district advertises for formal bids.",
+     "from": 119100,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "the inflation adjusted bid threshold will increase by $4,300, from $114,800 to $119,100.",
+     "cite": null,
+     "url": "https://www.lacoe.edu/content/dam/lacoeedu/bulletin/7088.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:ggu-board",
+     "topic": "approve",
+     "text": "Over the state's bid limit, the board of education approves beforehand.",
+     "from": 119100,
+     "above": true,
+     "quotes": null,
+     "approver": "Board of education",
+     "quote": "be offered on a formal advertised bid basis; have prior Board approval",
+     "cite": null,
+     "url": "https://policy.ggusd.us/2115",
+     "read": "checked"
+    }
+   ],
    "disagreements": [],
    "coops": [
     {
@@ -3600,11 +3833,18 @@
    },
    "documents": [
     {
-     "label": "Its purchasing page",
+     "label": "Garden Grove Unified School District Board Policy 2115",
      "url": "https://policy.ggusd.us/2115",
-     "dated": null,
+     "dated": "September 19, 2000",
      "saved_as": "research/documents/los-angeles/garden-grove-unified-school-district-board-policy-2115.pdf",
-     "read": "not_opened"
+     "read": "checked"
+    },
+    {
+     "label": "Los Angeles County Office of Education bulletin 7088",
+     "url": "https://www.lacoe.edu/content/dam/lacoeedu/bulletin/7088.pdf",
+     "dated": "2026",
+     "saved_as": "seed/rules/source/ca-los-angeles-county-education-school-bid-threshold-bulletin-7088.pdf",
+     "read": "checked"
     },
     {
      "label": "Who can sign and approve, by amount",
@@ -3615,14 +3855,16 @@
     }
    ],
    "waiting": null,
-   "notes": [],
+   "notes": [
+    "Perishable food and seasonal items for school meals can be bought on negotiated bids in place of formal ones.",
+    "When bids are equal, a vendor in the district wins if its delivery and service compare.",
+    "The policy was last revised in 2000 and points to the state's limit. The figure for 2026 comes from the Los Angeles County Office of Education.",
+    "A school can pay up to about $175 from petty cash for a few items it needs at once."
+   ],
    "missing": [
-    "Garden Grove Unified School District's purchasing page. No written purchasing limits were found. A petty cash rule lets a school buy a few items it needs at once, usually up to $175.",
-    "Purchasing policy or manual. Nothing turned up on the agency's own site or in its published code.",
-    "Who can sign and approve, by amount. Save by hand. Found by search, not read. The site's reader rules were not checked",
-    "The vote or agreement to use each co-op. Nothing turned up on the agency's own site or in its published code.",
-    "Rules for spending federal grants. Nothing turned up on the agency's own site or in its published code.",
-    "Purchasing card policy. Nothing turned up on the agency's own site or in its published code."
+    "How many quotes a purchase under the bid limit needs.",
+    "Board policy on purchasing. Save by hand. Found by search, not read. The site's reader rules were not checked",
+    "Who can sign and approve, by amount. Save by hand. Found by search, not read. The site's reader rules were not checked"
    ],
    "law": {
     "as": "CA school_district",

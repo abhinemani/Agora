@@ -21181,6 +21181,321 @@
    "asks": null
   },
   {
+   "id": "ocolx-list",
+   "state": "CA",
+   "gov": "Orange County",
+   "entity": null,
+   "use": "rule",
+   "path": "professional",
+   "name": "A design firm on the county’s list, Orange County",
+   "covers": "Orange County can agree a fee with a design firm on its qualified list, up to $200,000 a year.",
+   "things": [
+    "architect",
+    "engineer",
+    "landscape architect",
+    "land surveyor"
+   ],
+   "min": null,
+   "max": 200000,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "to a QVL firm by negotiating the fee and scope of work",
+   "cite": "Contract Policy Manual, § 3.4-108(1)(a)(ii)",
+   "source": {
+    "label": "Orange County 2026 Contract Policy Manual",
+    "url": "https://cpo.oc.gov/sites/cpo/files/2026-07/2026-Contract-Policy-Manual_July.pdf",
+    "dated": "July 24, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "ocolx-order",
+   "state": "CA",
+   "gov": "Orange County",
+   "entity": null,
+   "use": "rule",
+   "path": "change",
+   "name": "A task order with a design firm, Orange County",
+   "covers": "Orange County can give more design work to a firm already on a task order contract.",
+   "things": [
+    "architect",
+    "engineer",
+    "landscape architect",
+    "land surveyor"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "Changes can’t raise the order by more than half.",
+     "quote": "more than 50% in aggregate above that of the original task order",
+     "cite": "Contract Policy Manual, § 3.4-108(1)(a)(i)"
+    }
+   ],
+   "approver": {
+    "text": "The board is told before an order over $1,000,000.",
+    "quote": "over $1,000,000 will require a Board",
+    "cite": "Contract Policy Manual, § 3.4-108(1)(a)(i)"
+   },
+   "papers": [],
+   "quote": "Contract task orders may be issued against an existing Task Order",
+   "cite": "Contract Policy Manual, § 3.4-108(1)(a)(i)",
+   "source": {
+    "label": "Orange County 2026 Contract Policy Manual",
+    "url": "https://cpo.oc.gov/sites/cpo/files/2026-07/2026-Contract-Policy-Manual_July.pdf",
+    "dated": "July 24, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "ocolx-job",
+   "state": "CA",
+   "gov": "Orange County",
+   "entity": null,
+   "use": "rule",
+   "path": "change",
+   "name": "Repairs on a job order contract, Orange County",
+   "covers": "Orange County can order repairs and remodeling on its yearly job order contract at the unit prices already set.",
+   "things": [
+    "building repair",
+    "remodeling",
+    "renovation"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "Not for new construction.",
+     "quote": "annual JOCs may not be used for new",
+     "cite": "Contract Policy Manual, § 3.5-114(1)(e)"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "Annual JOCs may only be used for repair, remodeling, or other repetitive work",
+   "cite": "Contract Policy Manual, § 3.5-114(1)(e)",
+   "source": {
+    "label": "Orange County 2026 Contract Policy Manual",
+    "url": "https://cpo.oc.gov/sites/cpo/files/2026-07/2026-Contract-Policy-Manual_July.pdf",
+    "dated": "July 24, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "ocolx-nobids",
+   "state": "CA",
+   "gov": "Orange County",
+   "entity": null,
+   "use": "rule",
+   "path": "special",
+   "name": "No bids came in on a building project, Orange County",
+   "covers": "Orange County can negotiate a building contract, or use its own staff, when nobody bids.",
+   "things": [
+    "construction",
+    "renovation",
+    "building repair"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "If no bids are received by formal or informal bid procedure, the County may have the work",
+   "cite": "Contract Policy Manual, § 3.5-107(4)(c)",
+   "source": {
+    "label": "Orange County 2026 Contract Policy Manual",
+    "url": "https://cpo.oc.gov/sites/cpo/files/2026-07/2026-Contract-Policy-Manual_July.pdf",
+    "dated": "July 24, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "wcvg-professional",
+   "state": "CA",
+   "gov": "City of West Covina",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Professional services, City of West Covina",
+   "covers": "West Covina doesn’t have to bid professional services.",
+   "things": [
+    "consultant",
+    "architect",
+    "engineer",
+    "attorney"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Get approval first, on the city’s form.",
+     "quote": "Still requires prior authorization/form",
+     "cite": "Purchasing at a Glance, Exemptions from Competitive Bidding"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Professional services",
+   "cite": "Purchasing at a Glance, Exemptions from Competitive Bidding",
+   "source": {
+    "label": "City of West Covina, Purchasing at a Glance",
+    "url": "https://www.westcovina.gov/DocumentCenter/View/3452",
+    "dated": null
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "wcvg-temporary",
+   "state": "CA",
+   "gov": "City of West Covina",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Temporary work, City of West Covina",
+   "covers": "West Covina doesn’t have to bid temporary work or services.",
+   "things": [
+    "temporary staffing",
+    "temporary labor"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Get approval first, on the city’s form.",
+     "quote": "Still requires prior authorization/form",
+     "cite": "Purchasing at a Glance, Exemptions from Competitive Bidding"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Temporary work or services",
+   "cite": "Purchasing at a Glance, Exemptions from Competitive Bidding",
+   "source": {
+    "label": "City of West Covina, Purchasing at a Glance",
+    "url": "https://www.westcovina.gov/DocumentCenter/View/3452",
+    "dated": null
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "wcvg-sole",
+   "state": "CA",
+   "gov": "City of West Covina",
+   "entity": null,
+   "use": "rule",
+   "path": "sole_source",
+   "name": "Only one source, City of West Covina",
+   "covers": "West Covina doesn’t have to bid something only one source sells.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Get approval first, on the city’s form.",
+     "quote": "Still requires prior authorization/form",
+     "cite": "Purchasing at a Glance, Exemptions from Competitive Bidding"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Sole source procurements",
+   "cite": "Purchasing at a Glance, Exemptions from Competitive Bidding",
+   "source": {
+    "label": "City of West Covina, Purchasing at a Glance",
+    "url": "https://www.westcovina.gov/DocumentCenter/View/3452",
+    "dated": null
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "wcvg-emergency",
+   "state": "CA",
+   "gov": "City of West Covina",
+   "entity": null,
+   "use": "rule",
+   "path": "emergency",
+   "name": "Emergencies, City of West Covina",
+   "covers": "West Covina doesn’t have to bid an emergency purchase.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Get approval first, on the city’s form.",
+     "quote": "Still requires prior authorization/form",
+     "cite": "Purchasing at a Glance, Exemptions from Competitive Bidding"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Emergency purchases",
+   "cite": "Purchasing at a Glance, Exemptions from Competitive Bidding",
+   "source": {
+    "label": "City of West Covina, Purchasing at a Glance",
+    "url": "https://www.westcovina.gov/DocumentCenter/View/3452",
+    "dated": null
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "wcvg-piggyback",
+   "state": "CA",
+   "gov": "City of West Covina",
+   "entity": null,
+   "use": "rule",
+   "path": "piggyback",
+   "name": "Another agency’s contract, City of West Covina",
+   "covers": "West Covina can use another agency’s contract without its own bid.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Get approval first, on the city’s form.",
+     "quote": "Still requires prior authorization/form",
+     "cite": "Purchasing at a Glance, Exemptions from Competitive Bidding"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Piggybacking",
+   "cite": "Purchasing at a Glance, Exemptions from Competitive Bidding",
+   "source": {
+    "label": "City of West Covina, Purchasing at a Glance",
+    "url": "https://www.westcovina.gov/DocumentCenter/View/3452",
+    "dated": null
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
    "id": "den-g-pcard",
    "state": "CO",
    "gov": "City and County of Denver",
@@ -42996,6 +43311,764 @@
    "asks": null
   },
   {
+   "id": "brcx-design-small",
+   "state": "FL",
+   "gov": "Broward College",
+   "entity": null,
+   "use": "rule",
+   "path": "professional",
+   "name": "Design work up to $25,000, Broward College",
+   "covers": "Broward College keeps design work up to $25,000 for its small business firms.",
+   "things": [
+    "architect",
+    "engineer",
+    "landscape architect",
+    "land surveyor"
+   ],
+   "min": null,
+   "max": 25000,
+   "only": null,
+   "conditions": [
+    {
+     "text": "At least three of those firms are available, or the board has approved another way.",
+     "quote": "providing there are at least three SBE bidders",
+     "cite": "Policy 6Hx2-6.40, II"
+    }
+   ],
+   "limits": [],
+   "approver": {
+    "text": "The president approves up to $250,000 when the work is one phase and done within 12 months. The board of trustees approves the rest.",
+    "quote": "contract is able to be fully completed or satisfied within twelve (12) months",
+    "cite": "Policy 6Hx2-6.40, III"
+   },
+   "papers": [],
+   "quote": "Projects within this project value category shall be limited to the College’s Small",
+   "cite": "Policy 6Hx2-6.40, II",
+   "source": {
+    "label": "Broward College Policy 6Hx2-6.40, architects and engineers",
+    "url": "https://www.broward.edu/legal/policies-and-procedures/_docs/policy/6hx2-6.40.pdf",
+    "dated": "September 29, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "brcx-design",
+   "state": "FL",
+   "gov": "Broward College",
+   "entity": null,
+   "use": "rule",
+   "path": "professional",
+   "name": "Design work from $25,000 to $500,000, Broward College",
+   "covers": "Broward College can use a design firm it already has on a continuing contract.",
+   "things": [
+    "architect",
+    "engineer",
+    "landscape architect",
+    "land surveyor"
+   ],
+   "min": 25000.01,
+   "max": 499999.99,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Without a continuing contract, it runs a competition for the project.",
+     "quote": "procured through a continuing contract or a project",
+     "cite": "Policy 6Hx2-6.40, II"
+    }
+   ],
+   "limits": [],
+   "approver": {
+    "text": "The president approves up to $250,000 when the work is one phase and done within 12 months. The board of trustees approves the rest.",
+    "quote": "contract is able to be fully completed or satisfied within twelve (12) months",
+    "cite": "Policy 6Hx2-6.40, III"
+   },
+   "papers": [],
+   "quote": "procured through a continuing contract or a project",
+   "cite": "Policy 6Hx2-6.40, II",
+   "source": {
+    "label": "Broward College Policy 6Hx2-6.40, architects and engineers",
+    "url": "https://www.broward.edu/legal/policies-and-procedures/_docs/policy/6hx2-6.40.pdf",
+    "dated": "September 29, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "mdgm-legacy",
+   "state": "FL",
+   "gov": "Miami-Dade County",
+   "entity": null,
+   "use": "rule",
+   "path": "special",
+   "name": "Keeping an existing system running, Miami-Dade County",
+   "covers": "Miami-Dade County can skip competition to keep a system it already runs, when replacing it would cost a great deal.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": "Only for a system the county already runs",
+   "conditions": [
+    {
+     "text": "Competition isn’t available or practical.",
+     "quote": "competition is unavailable, impractical, or constrained, because there is a",
+     "cite": "Procurement Guidance Manual, § 3.7.9"
+    }
+   ],
+   "limits": [
+    {
+     "text": "With federal money, only in the cases the federal rules allow.",
+     "quote": "purchases are allowed only under specific circumstances and must be",
+     "cite": "Procurement Guidance Manual, § 3.7.9"
+    }
+   ],
+   "approver": {
+    "text": "The department up to $25,000, the purchasing director up to $250,000, and the Board of County Commissioners above that.",
+    "quote": "Legacy               $.01-$25,000            >$25,000-$250,000                   >$250,000",
+    "cite": "Procurement Guidance Manual, § 3.1"
+   },
+   "papers": [],
+   "quote": "need to continue to operate an existing County system which may not be",
+   "cite": "Procurement Guidance Manual, § 3.7.9",
+   "source": {
+    "label": "Miami-Dade County Procurement Guidance and Best Practices Manual",
+    "url": "https://www.miamidade.gov/resources/strategic-procurement/documents/procurement-guidance-and-best-practices-manual.pdf",
+    "dated": "July 2, 2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "mdgm-pilot",
+   "state": "FL",
+   "gov": "Miami-Dade County",
+   "entity": null,
+   "use": "rule",
+   "path": "special",
+   "name": "A free trial, Miami-Dade County",
+   "covers": "Miami-Dade County can test a product or technology at no cost for up to twelve months.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": "Only a trial that costs the county nothing",
+   "conditions": [
+    {
+     "text": "It ends within twelve months.",
+     "quote": "agreements are: (1) for a period not to exceed twelve months from the",
+     "cite": "Procurement Guidance Manual, § 3.7.2"
+    },
+    {
+     "text": "The county can end it at any time.",
+     "quote": "are terminable at will by the County",
+     "cite": "Procurement Guidance Manual, § 3.7.2"
+    }
+   ],
+   "limits": [
+    {
+     "text": "A trial can’t be the only reason for skipping bids later.",
+     "quote": "serve as the sole basis of the justification of any bid waiver",
+     "cite": "Procurement Guidance Manual, § 3.7.2"
+    }
+   ],
+   "approver": {
+    "text": "The county mayor or a delegate, after the county attorney reviews it.",
+    "quote": "and approval by the County Attorney’s Office for legal sufficiency prior to",
+    "cite": "Procurement Guidance Manual, § 3.7.2"
+   },
+   "papers": [],
+   "quote": "demonstration agreements with vendors for the purpose of testing and",
+   "cite": "Procurement Guidance Manual, § 3.7.2",
+   "source": {
+    "label": "Miami-Dade County Procurement Guidance and Best Practices Manual",
+    "url": "https://www.miamidade.gov/resources/strategic-procurement/documents/procurement-guidance-and-best-practices-manual.pdf",
+    "dated": "July 2, 2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "mdgm-pool",
+   "state": "FL",
+   "gov": "Miami-Dade County",
+   "entity": null,
+   "use": "rule",
+   "path": "special",
+   "name": "A quick competition among approved vendors, Miami-Dade County",
+   "covers": "Miami-Dade County can ask the vendors in a prequalified pool for quotes instead of running a full bid.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": "Only where the county has a pool of prequalified vendors",
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "A department can award up to its share of the pool. The board ratifies one over $5,000,000.",
+    "quote": "Competition          Total Allocation                                            >$5million",
+    "cite": "Procurement Guidance Manual, § 3.1"
+   },
+   "papers": [],
+   "quote": "procurement used to secure pricing and terms for a Small Purchase Order",
+   "cite": "Procurement Guidance Manual, § 3.7.11",
+   "source": {
+    "label": "Miami-Dade County Procurement Guidance and Best Practices Manual",
+    "url": "https://www.miamidade.gov/resources/strategic-procurement/documents/procurement-guidance-and-best-practices-manual.pdf",
+    "dated": "July 2, 2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "mdgm-direct",
+   "state": "FL",
+   "gov": "Miami-Dade County",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Bills paid directly, Miami-Dade County",
+   "covers": "Miami-Dade County pays some bills directly, outside its purchasing steps.",
+   "things": [
+    "membership dues",
+    "subscriptions",
+    "advertising",
+    "postage",
+    "freight",
+    "permits",
+    "registration fees",
+    "tuition",
+    "utilities",
+    "publications"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "Not if a county contract already covers it.",
+     "quote": "direct payment, the item being purchased must not be available under an",
+     "cite": "Procurement Guidance Manual, § 3.7.14"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "following items are authorized for direct payment and are exempt from the",
+   "cite": "Procurement Guidance Manual, § 3.7.14",
+   "source": {
+    "label": "Miami-Dade County Procurement Guidance and Best Practices Manual",
+    "url": "https://www.miamidade.gov/resources/strategic-procurement/documents/procurement-guidance-and-best-practices-manual.pdf",
+    "dated": "July 2, 2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "mdgm-design",
+   "state": "FL",
+   "gov": "Miami-Dade County",
+   "entity": null,
+   "use": "rule",
+   "path": "professional",
+   "name": "Design work given out in turn, Miami-Dade County",
+   "covers": "Miami-Dade County can assign design work to a firm in its rotation program without a new competition.",
+   "things": [
+    "architect",
+    "engineer",
+    "landscape architect",
+    "land surveyor"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The firm holds the county’s design certification.",
+     "quote": "Registration is open to all A&E consultants that hold a valid PQC/TC",
+     "cite": "Procurement Guidance Manual, § 6.6"
+    }
+   ],
+   "limits": [
+    {
+     "text": "The project’s construction cost is $7.5 million or less.",
+     "quote": "the Contract does not exceed $7.5 million, for study activity the fee for",
+     "cite": "Procurement Guidance Manual, § 6.6"
+    },
+    {
+     "text": "A study’s fee is $500,000 or less. Both figures move each July.",
+     "quote": "$500,000, or for work of a specified nature as outlined in the contract required by",
+     "cite": "Procurement Guidance Manual, § 6.6"
+    }
+   ],
+   "approver": {
+    "text": "The county mayor or a delegate awards these agreements.",
+    "quote": "award EDP Professional Service Agreements to eligible participants",
+    "cite": "Procurement Guidance Manual, § 6.6"
+   },
+   "papers": [],
+   "quote": "procure and distribute A&E assignments to eligible participants",
+   "cite": "Procurement Guidance Manual, § 6.6",
+   "source": {
+    "label": "Miami-Dade County Procurement Guidance and Best Practices Manual",
+    "url": "https://www.miamidade.gov/resources/strategic-procurement/documents/procurement-guidance-and-best-practices-manual.pdf",
+    "dated": "July 2, 2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "pbsex-education",
+   "state": "FL",
+   "gov": "School District of Palm Beach County",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Educational services, School District of Palm Beach County",
+   "covers": "The district can buy educational services from a recognized school or college without competition.",
+   "things": [
+    "educational services",
+    "tuition"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Educational Services from a recognized educational institution",
+   "cite": "Purchasing Manual, § 4-1(B)",
+   "source": {
+    "label": "School District of Palm Beach County Purchasing Manual, chapter 4",
+    "url": "https://resources.finalsite.net/images/v1747422537/palmbeachschoolsorg/umrdjdsylw7l66tpbdmx/chapter4-exemptpurchases-51625.pdf",
+    "dated": "May 16, 2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "pbsex-books",
+   "state": "FL",
+   "gov": "School District of Palm Beach County",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Books, tests and copyrighted software, School District of Palm Beach County",
+   "covers": "The district can buy textbooks, tests, library books and software straight from the publisher or owner.",
+   "things": [
+    "textbooks",
+    "library books",
+    "educational tests",
+    "instructional materials",
+    "software"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "Only from the publisher, the copyright owner, its only agent in Florida, or a government.",
+     "quote": "materials are purchased directly from the producer or publisher, the owner of the",
+     "cite": "Purchasing Manual, § 4-1(C)"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "Copyrighted Materials such as educational tests, textbooks, printed instructional",
+   "cite": "Purchasing Manual, § 4-1(C)",
+   "source": {
+    "label": "School District of Palm Beach County Purchasing Manual, chapter 4",
+    "url": "https://resources.finalsite.net/images/v1747422537/palmbeachschoolsorg/umrdjdsylw7l66tpbdmx/chapter4-exemptpurchases-51625.pdf",
+    "dated": "May 16, 2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "pbsex-professional",
+   "state": "FL",
+   "gov": "School District of Palm Beach County",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Professional services, School District of Palm Beach County",
+   "covers": "The district can hire artists, speakers, trainers, auditors, lawyers and health services without competition.",
+   "things": [
+    "auditor",
+    "legal services",
+    "attorney",
+    "health services",
+    "training",
+    "lecturer",
+    "artist"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Professional Services to include artistic services, academic program reviews",
+   "cite": "Purchasing Manual, § 4-1(D)",
+   "source": {
+    "label": "School District of Palm Beach County Purchasing Manual, chapter 4",
+    "url": "https://resources.finalsite.net/images/v1747422537/palmbeachschoolsorg/umrdjdsylw7l66tpbdmx/chapter4-exemptpurchases-51625.pdf",
+    "dated": "May 16, 2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "pbsex-pride",
+   "state": "FL",
+   "gov": "School District of Palm Beach County",
+   "entity": null,
+   "use": "rule",
+   "path": "special",
+   "name": "PRIDE and RESPECT of Florida, School District of Palm Beach County",
+   "covers": "The district can buy from Florida’s prison industries or its program for people with disabilities without competition.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": "Only from PRIDE or RESPECT of Florida",
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Purchases made from PRIDE (Prison Rehabilitative Industries and Diversified",
+   "cite": "Purchasing Manual, § 4-1(E)",
+   "source": {
+    "label": "School District of Palm Beach County Purchasing Manual, chapter 4",
+    "url": "https://resources.finalsite.net/images/v1747422537/palmbeachschoolsorg/umrdjdsylw7l66tpbdmx/chapter4-exemptpurchases-51625.pdf",
+    "dated": "May 16, 2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "pbsex-directed",
+   "state": "FL",
+   "gov": "School District of Palm Beach County",
+   "entity": null,
+   "use": "rule",
+   "path": "special",
+   "name": "A supplier the law or a grant names, School District of Palm Beach County",
+   "covers": "The district can buy without competition when a law, a grant or an agency names the supplier.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": "Only where a law, a grant or an agency names the supplier",
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "prescribes with whom the School Board must contract with if the rate of payment",
+   "cite": "Purchasing Manual, § 4-1(F)",
+   "source": {
+    "label": "School District of Palm Beach County Purchasing Manual, chapter 4",
+    "url": "https://resources.finalsite.net/images/v1747422537/palmbeachschoolsorg/umrdjdsylw7l66tpbdmx/chapter4-exemptpurchases-51625.pdf",
+    "dated": "May 16, 2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "pbsex-emergency",
+   "state": "FL",
+   "gov": "School District of Palm Beach County",
+   "entity": null,
+   "use": "rule",
+   "path": "emergency",
+   "name": "Emergencies, School District of Palm Beach County",
+   "covers": "The district can skip competition in an emergency, by its board’s policy.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Emergency Purchases made in accordance with Board Policy 6.14",
+   "cite": "Purchasing Manual, § 4-1(G)",
+   "source": {
+    "label": "School District of Palm Beach County Purchasing Manual, chapter 4",
+    "url": "https://resources.finalsite.net/images/v1747422537/palmbeachschoolsorg/umrdjdsylw7l66tpbdmx/chapter4-exemptpurchases-51625.pdf",
+    "dated": "May 16, 2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "pbsex-maker",
+   "state": "FL",
+   "gov": "School District of Palm Beach County",
+   "entity": null,
+   "use": "rule",
+   "path": "special",
+   "name": "Service only the maker offers, School District of Palm Beach County",
+   "covers": "The district can buy upkeep of technical equipment from its maker when nobody else offers it or the warranty needs it.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": "Only from the maker or its representative",
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "equipment that are offered and/or supplied only by the original manufacturer or",
+   "cite": "Purchasing Manual, § 4-1(H)",
+   "source": {
+    "label": "School District of Palm Beach County Purchasing Manual, chapter 4",
+    "url": "https://resources.finalsite.net/images/v1747422537/palmbeachschoolsorg/umrdjdsylw7l66tpbdmx/chapter4-exemptpurchases-51625.pdf",
+    "dated": "May 16, 2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "pbsex-tech",
+   "state": "FL",
+   "gov": "School District of Palm Beach County",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Information technology, School District of Palm Beach County",
+   "covers": "The district can buy technology without competition when that is in its best interest.",
+   "things": [
+    "computers",
+    "software",
+    "technology services"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "The director of purchasing approves.",
+    "quote": "interest of the School District and approved by the Director of Purchasing",
+    "cite": "Purchasing Manual, § 4-1(I)"
+   },
+   "papers": [],
+   "quote": "Information Technology may be exempt from competition when in the best",
+   "cite": "Purchasing Manual, § 4-1(I)",
+   "source": {
+    "label": "School District of Palm Beach County Purchasing Manual, chapter 4",
+    "url": "https://resources.finalsite.net/images/v1747422537/palmbeachschoolsorg/umrdjdsylw7l66tpbdmx/chapter4-exemptpurchases-51625.pdf",
+    "dated": "May 16, 2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "pbsex-utilities",
+   "state": "FL",
+   "gov": "School District of Palm Beach County",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Utilities, School District of Palm Beach County",
+   "covers": "The district doesn’t compete regulated utilities or franchise services.",
+   "things": [
+    "electricity",
+    "water service",
+    "utilities"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Regulated Utilities or government franchise services",
+   "cite": "Purchasing Manual, § 4-1(J)",
+   "source": {
+    "label": "School District of Palm Beach County Purchasing Manual, chapter 4",
+    "url": "https://resources.finalsite.net/images/v1747422537/palmbeachschoolsorg/umrdjdsylw7l66tpbdmx/chapter4-exemptpurchases-51625.pdf",
+    "dated": "May 16, 2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "pbsex-insurance",
+   "state": "FL",
+   "gov": "School District of Palm Beach County",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Insurance, School District of Palm Beach County",
+   "covers": "The district can buy insurance without competition when that is in its best interest.",
+   "things": [
+    "insurance"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "Not employee group insurance.",
+     "quote": "Insurance, other than employee group insurance",
+     "cite": "Purchasing Manual, § 4-1(K)"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "Insurance, other than employee group insurance, risk management programs, or",
+   "cite": "Purchasing Manual, § 4-1(K)",
+   "source": {
+    "label": "School District of Palm Beach County Purchasing Manual, chapter 4",
+    "url": "https://resources.finalsite.net/images/v1747422537/palmbeachschoolsorg/umrdjdsylw7l66tpbdmx/chapter4-exemptpurchases-51625.pdf",
+    "dated": "May 16, 2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "pbsex-food",
+   "state": "FL",
+   "gov": "School District of Palm Beach County",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Food, School District of Palm Beach County",
+   "covers": "The district can buy food without competition under Florida’s school food rule.",
+   "things": [
+    "food"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "Milk is left out.",
+     "quote": "and Policy 6.17, except milk unless in accordance with Board Policy 6.14",
+     "cite": "Purchasing Manual, § 4-1(L)"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "Food products in compliance with Rule 5P-1.003, Florida Administrative Code",
+   "cite": "Purchasing Manual, § 4-1(L)",
+   "source": {
+    "label": "School District of Palm Beach County Purchasing Manual, chapter 4",
+    "url": "https://resources.finalsite.net/images/v1747422537/palmbeachschoolsorg/umrdjdsylw7l66tpbdmx/chapter4-exemptpurchases-51625.pdf",
+    "dated": "May 16, 2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "pbsex-sole",
+   "state": "FL",
+   "gov": "School District of Palm Beach County",
+   "entity": null,
+   "use": "rule",
+   "path": "sole_source",
+   "name": "Only one source, School District of Palm Beach County",
+   "covers": "The district can skip competition when a single source has the goods or services.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Purchases of goods or services available only from a single source in",
+   "cite": "Purchasing Manual, § 4-1(M)",
+   "source": {
+    "label": "School District of Palm Beach County Purchasing Manual, chapter 4",
+    "url": "https://resources.finalsite.net/images/v1747422537/palmbeachschoolsorg/umrdjdsylw7l66tpbdmx/chapter4-exemptpurchases-51625.pdf",
+    "dated": "May 16, 2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "pbcad-legal",
+   "state": "FL",
+   "gov": "Palm Beach County",
+   "entity": null,
+   "use": "rule",
+   "path": "professional",
+   "name": "Outside lawyers, Palm Beach County",
+   "covers": "The county attorney can hire a special lawyer without a competition in an emergency or when only one will do.",
+   "things": [
+    "attorney",
+    "legal services"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Otherwise the county attorney runs a competition.",
+     "quote": "selection process shall be utilized by the County Attorney's Office to select and hire special counsel",
+     "cite": "Administrative Code, § 305.04"
+    },
+    {
+     "text": "The contract sets a top price.",
+     "quote": "Special counsel contracts must include a not-to-exceed dollar provision",
+     "cite": "Administrative Code, § 305.04"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "provided, however, that such procedure need not be utilized when the County Attorney determines",
+   "cite": "Administrative Code, § 305.04",
+   "source": {
+    "label": "Palm Beach County Administrative Code",
+    "url": "https://discover.pbc.gov/PDF/CodeManual/ADMNCODE.pdf",
+    "dated": "March 10, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "pbcad-change",
+   "state": "FL",
+   "gov": "Palm Beach County",
+   "entity": null,
+   "use": "rule",
+   "path": "change",
+   "name": "Changing a building or design contract, Palm Beach County",
+   "covers": "The county administrator can approve change orders that add up to less than $300,000.",
+   "things": [
+    "construction",
+    "architect",
+    "engineer",
+    "landscape architect",
+    "land surveyor"
+   ],
+   "min": null,
+   "max": 299999.99,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Each one is reported to the board every month.",
+     "quote": "All such approved change orders must be reported monthly to the Board of",
+     "cite": "Administrative Code, § 307.04"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "of less than $300,000 is hereby delegated to the County Administrator",
+   "cite": "Administrative Code, § 307.04",
+   "source": {
+    "label": "Palm Beach County Administrative Code",
+    "url": "https://discover.pbc.gov/PDF/CodeManual/ADMNCODE.pdf",
+    "dated": "March 10, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
    "id": "ga-change",
    "state": "GA",
    "gov": null,
@@ -47098,6 +48171,130 @@
     "label": "MARTA Procurement Procedure Manual, revision 4.0",
     "url": "https://itsmarta.com/uploadedFiles/Procurement%20Procedure%20Manual%20-%20Updated%207.14.26%20REV%203.0.1%20New.pdf",
     "dated": "July 14, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "hadci-inadequate",
+   "state": "GA",
+   "gov": "Housing Authority of DeKalb County",
+   "entity": null,
+   "use": "rule",
+   "path": "special",
+   "name": "Too little competition, Housing Authority of DeKalb County",
+   "covers": "The authority can buy without competition after asking several sources and finding too little competition.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": "Written for purchases without federal money",
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "The contracting officer, in writing.",
+    "quote": "justification shall be approved in writing by the",
+    "cite": "Procurement Policy, Noncompetitive Proposals"
+   },
+   "papers": [],
+   "quote": "After solicitation of a number of sources, competition is determined inadequate",
+   "cite": "Procurement Policy, Noncompetitive Proposals",
+   "source": {
+    "label": "Housing Authority of DeKalb County Procurement Policy, non-federal funds, Resolution 4774",
+    "url": "http://www.dekalbhousing.org/pdfs/hadc_procurement_policy_nonfederal.pdf",
+    "dated": "September 27, 2013"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "hadci-design",
+   "state": "GA",
+   "gov": "Housing Authority of DeKalb County",
+   "entity": null,
+   "use": "rule",
+   "path": "professional",
+   "name": "Architects and engineers, Housing Authority of DeKalb County",
+   "covers": "The authority picks an architect or engineer on qualifications, then agrees a fair price.",
+   "things": [
+    "architect",
+    "engineer"
+   ],
+   "min": null,
+   "max": null,
+   "only": "Written for purchases without federal money",
+   "conditions": [
+    {
+     "text": "Price isn’t used to choose the firm.",
+     "quote": "Price is not used as a selection factor under this method",
+     "cite": "Procurement Policy, Competitive Proposals, F"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "HADC shall contract for A/E services using QBS procedures",
+   "cite": "Procurement Policy, Competitive Proposals, F",
+   "source": {
+    "label": "Housing Authority of DeKalb County Procurement Policy, non-federal funds, Resolution 4774",
+    "url": "http://www.dekalbhousing.org/pdfs/hadc_procurement_policy_nonfederal.pdf",
+    "dated": "September 27, 2013"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "hadci-legal",
+   "state": "GA",
+   "gov": "Housing Authority of DeKalb County",
+   "entity": null,
+   "use": "rule",
+   "path": "professional",
+   "name": "Outside lawyers, Housing Authority of DeKalb County",
+   "covers": "The authority can hire outside lawyers by the hour under one contract, until its money runs out.",
+   "things": [
+    "attorney",
+    "legal services"
+   ],
+   "min": null,
+   "max": null,
+   "only": "Written for purchases without federal money",
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Legal services can be procured on an hourly basis",
+   "cite": "Procurement Policy, Competitive Proposals, G",
+   "source": {
+    "label": "Housing Authority of DeKalb County Procurement Policy, non-federal funds, Resolution 4774",
+    "url": "http://www.dekalbhousing.org/pdfs/hadc_procurement_policy_nonfederal.pdf",
+    "dated": "September 27, 2013"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "hadci-cash",
+   "state": "GA",
+   "gov": "Housing Authority of DeKalb County",
+   "entity": null,
+   "use": "rule",
+   "path": "special",
+   "name": "Petty cash under $50, Housing Authority of DeKalb County",
+   "covers": "The authority can pay for a purchase under $50 from petty cash.",
+   "things": [],
+   "min": null,
+   "max": 49.99,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Purchases under $50 may be handled through the use of a petty cash account",
+   "cite": "Procurement Policy, Purchasing Methods",
+   "source": {
+    "label": "Housing Authority of DeKalb County Procurement Policy, non-federal funds, Resolution 4774",
+    "url": "http://www.dekalbhousing.org/pdfs/hadc_procurement_policy_nonfederal.pdf",
+    "dated": "September 27, 2013"
    },
    "how": "official",
    "asks": null
@@ -72856,6 +74053,208 @@
     "label": "A Guide to Doing Business with the City of Minneapolis",
     "url": "https://www.minneapolismn.gov/media/-www-content-assets/documents/Doing-Business-with-the-City-Guide_July-2024_Final.pdf",
     "dated": "July 2024"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "henst-emergency",
+   "state": "MN",
+   "gov": "Hennepin County",
+   "entity": null,
+   "use": "rule",
+   "path": "emergency",
+   "name": "Emergencies, Hennepin County",
+   "covers": "Hennepin County can buy without bids after breakage, damage or decay, or when delay would hurt the public.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "The county board, or the administrator if the board has given that power. The board then ratifies it at its next meeting.",
+    "quote": "If the administrator makes the purchase, the board shall present the matter for",
+    "cite": "Minnesota Statutes § 383B.145, subd. 2"
+   },
+   "papers": [],
+   "quote": "In the case of an emergency arising from breakage, damage or decay",
+   "cite": "Minnesota Statutes § 383B.145, subd. 2",
+   "source": {
+    "label": "Minnesota Statutes § 383B.145, competitive bidding in Hennepin County",
+    "url": "https://www.revisor.mn.gov/statutes/2025/2025-10-19%2013:31:46+00:00/cite/383B.145/pdf",
+    "dated": "2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "henst-sole",
+   "state": "MN",
+   "gov": "Hennepin County",
+   "entity": null,
+   "use": "rule",
+   "path": "sole_source",
+   "name": "Only one price, Hennepin County",
+   "covers": "Hennepin County can skip bids when a copyright, patent or exclusive franchise fixes the price.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Advertising for bids would gain nothing.",
+     "quote": "no advantage can be secured by advertisement",
+     "cite": "Minnesota Statutes § 383B.145, subd. 3"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "When, by reason of a copyright, patent or exclusive franchise, purchases",
+   "cite": "Minnesota Statutes § 383B.145, subd. 3",
+   "source": {
+    "label": "Minnesota Statutes § 383B.145, competitive bidding in Hennepin County",
+    "url": "https://www.revisor.mn.gov/statutes/2025/2025-10-19%2013:31:46+00:00/cite/383B.145/pdf",
+    "dated": "2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "henst-medical",
+   "state": "MN",
+   "gov": "Hennepin County",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Hospital services, Hennepin County",
+   "covers": "Hennepin County can contract for professional or shared medical services for its hospital without bids.",
+   "things": [
+    "medical services",
+    "hospital services"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "Only the services in the county’s hospital law.",
+     "quote": "medically related services provided for in the Hennepin County Hospital Act",
+     "cite": "Minnesota Statutes § 383B.145, subd. 4"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "Contracts for professional, noncompetitive, unique, or shared",
+   "cite": "Minnesota Statutes § 383B.145, subd. 4",
+   "source": {
+    "label": "Minnesota Statutes § 383B.145, competitive bidding in Hennepin County",
+    "url": "https://www.revisor.mn.gov/statutes/2025/2025-10-19%2013:31:46+00:00/cite/383B.145/pdf",
+    "dated": "2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "henst-setaside",
+   "state": "MN",
+   "gov": "Hennepin County",
+   "entity": null,
+   "use": "rule",
+   "path": "special",
+   "name": "Firms that employ people who need public assistance, Hennepin County",
+   "covers": "Hennepin County can agree a price with a business or social service group that employs people who would otherwise need public assistance.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": "Only under the county’s set-aside program",
+   "conditions": [
+    {
+     "text": "The county checks the group and records what it found.",
+     "quote": "whom it seeks to contract and shall make findings, to be contained in the provisions of the contract",
+     "cite": "Minnesota Statutes § 383B.145, subd. 5(c)"
+    }
+   ],
+   "limits": [
+    {
+     "text": "The price is no more than five percent above the open market.",
+     "quote": "five percent the estimated price for the goods or services, if they were to be purchased on the open market",
+     "cite": "Minnesota Statutes § 383B.145, subd. 5(b)"
+    },
+    {
+     "text": "The program is at most two percent of last year’s budget.",
+     "quote": "The set-aside amount may not exceed two percent of the amount appropriated",
+     "cite": "Minnesota Statutes § 383B.145, subd. 5(a)"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "The board may elect to use a negotiated price or bid contract procedure in the awarding of a",
+   "cite": "Minnesota Statutes § 383B.145, subd. 5(b)",
+   "source": {
+    "label": "Minnesota Statutes § 383B.145, competitive bidding in Hennepin County",
+    "url": "https://www.revisor.mn.gov/statutes/2025/2025-10-19%2013:31:46+00:00/cite/383B.145/pdf",
+    "dated": "2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "henst-small-firm",
+   "state": "MN",
+   "gov": "Hennepin County",
+   "entity": null,
+   "use": "rule",
+   "path": "special",
+   "name": "Certified small or veteran-owned firms, Hennepin County",
+   "covers": "Up to $500,000, Hennepin County can use quotes or direct negotiation when it asks a certified small or veteran-owned firm.",
+   "things": [],
+   "min": null,
+   "max": 500000,
+   "only": "Only when soliciting certified small or veteran-owned firms",
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "estimated not to exceed $500,000 may be made pursuant to the provisions",
+   "cite": "Minnesota Statutes § 383B.145, subd. 11",
+   "source": {
+    "label": "Minnesota Statutes § 383B.145, competitive bidding in Hennepin County",
+    "url": "https://www.revisor.mn.gov/statutes/2025/2025-10-19%2013:31:46+00:00/cite/383B.145/pdf",
+    "dated": "2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "henst-transfer",
+   "state": "MN",
+   "gov": "Hennepin County",
+   "entity": null,
+   "use": "rule",
+   "path": "interlocal",
+   "name": "Property from another government, Hennepin County",
+   "covers": "Hennepin County can take personal property from another government, free or at an agreed price, without bids.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "The county board approves.",
+    "quote": "The administrator shall have authority, upon approval by the county board",
+    "cite": "Minnesota Statutes § 383B.145, subd. 9"
+   },
+   "papers": [],
+   "quote": "to transfer to or to accept personal property from any unit of government for no consideration or consideration",
+   "cite": "Minnesota Statutes § 383B.145, subd. 9",
+   "source": {
+    "label": "Minnesota Statutes § 383B.145, competitive bidding in Hennepin County",
+    "url": "https://www.revisor.mn.gov/statutes/2025/2025-10-19%2013:31:46+00:00/cite/383B.145/pdf",
+    "dated": "2025"
    },
    "how": "official",
    "asks": null
@@ -126925,6 +128324,929 @@
     "label": "Tarrant County Purchasing Policies and Procedures Manual",
     "url": "https://www.tarrantcountytx.gov/content/dam/main/purchasing/Policies%20and%20Procedures%20Manual/PoliciesProceduresManual.pdf",
     "dated": "August 4, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "sugfx-sole",
+   "state": "TX",
+   "gov": "City of Sugar Land",
+   "entity": null,
+   "use": "rule",
+   "path": "sole_source",
+   "name": "Only one source, City of Sugar Land",
+   "covers": "Sugar Land can buy without competition when one source has the item and no other method works.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": "Only purchases with federal transit money",
+   "conditions": [
+    {
+     "text": "Write down why only one supplier will do.",
+     "quote": "must be documented as to the reasons why only one supplier is",
+     "cite": "Guidelines for FTA Procurement, § 10.1"
+    },
+    {
+     "text": "Check the cost and the profit in it.",
+     "quote": "A cost analysis, i.e., verifying the proposed cost data",
+     "cite": "Guidelines for FTA Procurement, § 10.2.3"
+    }
+   ],
+   "limits": [],
+   "approver": {
+    "text": "The Purchasing Department makes the final decision.",
+    "quote": "which is responsible for making the final determination",
+    "cite": "Guidelines for FTA Procurement, § 10.1"
+   },
+   "papers": [],
+   "quote": "The item is available only from a single source",
+   "cite": "Guidelines for FTA Procurement, § 10.2.2.1",
+   "source": {
+    "label": "City of Sugar Land Guidelines for FTA Procurement",
+    "url": "https://www.sugarlandtx.gov/DocumentCenter/View/40842/COSL-Guidelines-for-FTA-Procurement---FINAL",
+    "dated": "February 1, 2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "sugfx-emergency",
+   "state": "TX",
+   "gov": "City of Sugar Land",
+   "entity": null,
+   "use": "rule",
+   "path": "emergency",
+   "name": "Emergencies, City of Sugar Land",
+   "covers": "Sugar Land can buy without competition when a threat to health, safety or property can’t wait.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": "Only purchases with federal transit money",
+   "conditions": [
+    {
+     "text": "Write down why only one supplier will do.",
+     "quote": "must be documented as to the reasons why only one supplier is",
+     "cite": "Guidelines for FTA Procurement, § 10.1"
+    },
+    {
+     "text": "Check the cost and the profit in it.",
+     "quote": "A cost analysis, i.e., verifying the proposed cost data",
+     "cite": "Guidelines for FTA Procurement, § 10.2.3"
+    }
+   ],
+   "limits": [],
+   "approver": {
+    "text": "The Purchasing Department makes the final decision.",
+    "quote": "which is responsible for making the final determination",
+    "cite": "Guidelines for FTA Procurement, § 10.1"
+   },
+   "papers": [],
+   "quote": "The public exigency or emergency",
+   "cite": "Guidelines for FTA Procurement, § 10.2.2.2",
+   "source": {
+    "label": "City of Sugar Land Guidelines for FTA Procurement",
+    "url": "https://www.sugarlandtx.gov/DocumentCenter/View/40842/COSL-Guidelines-for-FTA-Procurement---FINAL",
+    "dated": "February 1, 2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "sugfx-inadequate",
+   "state": "TX",
+   "gov": "City of Sugar Land",
+   "entity": null,
+   "use": "rule",
+   "path": "special",
+   "name": "Too little competition, City of Sugar Land",
+   "covers": "Sugar Land can buy without competition after asking several sources and finding too little competition.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": "Only purchases with federal transit money",
+   "conditions": [
+    {
+     "text": "Write down why only one supplier will do.",
+     "quote": "must be documented as to the reasons why only one supplier is",
+     "cite": "Guidelines for FTA Procurement, § 10.1"
+    },
+    {
+     "text": "Check the cost and the profit in it.",
+     "quote": "A cost analysis, i.e., verifying the proposed cost data",
+     "cite": "Guidelines for FTA Procurement, § 10.2.3"
+    }
+   ],
+   "limits": [],
+   "approver": {
+    "text": "The Purchasing Department makes the final decision.",
+    "quote": "which is responsible for making the final determination",
+    "cite": "Guidelines for FTA Procurement, § 10.1"
+   },
+   "papers": [],
+   "quote": "After solicitation of a number of sources, competition is determined inadequate",
+   "cite": "Guidelines for FTA Procurement, § 10.2.2.4",
+   "source": {
+    "label": "City of Sugar Land Guidelines for FTA Procurement",
+    "url": "https://www.sugarlandtx.gov/DocumentCenter/View/40842/COSL-Guidelines-for-FTA-Procurement---FINAL",
+    "dated": "February 1, 2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "sugfx-parts",
+   "state": "TX",
+   "gov": "City of Sugar Land",
+   "entity": null,
+   "use": "rule",
+   "path": "special",
+   "name": "Replacement transit parts from the maker, City of Sugar Land",
+   "covers": "Sugar Land can buy a replacement part straight from the original maker.",
+   "things": [
+    "bus parts",
+    "vehicle parts"
+   ],
+   "min": null,
+   "max": null,
+   "only": "Only purchases with federal transit money",
+   "conditions": [
+    {
+     "text": "The city certifies to the Federal Transit Administration that nobody else makes it and others pay no less.",
+     "quote": "The City must first certify in writing to FTA",
+     "cite": "Guidelines for FTA Procurement, § 10.2.2.5"
+    }
+   ],
+   "limits": [],
+   "approver": {
+    "text": "The Purchasing Department makes the final decision.",
+    "quote": "which is responsible for making the final determination",
+    "cite": "Guidelines for FTA Procurement, § 10.1"
+   },
+   "papers": [],
+   "quote": "directly from the original manufacturer or supplier",
+   "cite": "Guidelines for FTA Procurement, § 10.2.2.5",
+   "source": {
+    "label": "City of Sugar Land Guidelines for FTA Procurement",
+    "url": "https://www.sugarlandtx.gov/DocumentCenter/View/40842/COSL-Guidelines-for-FTA-Procurement---FINAL",
+    "dated": "February 1, 2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "sugfx-interlocal",
+   "state": "TX",
+   "gov": "City of Sugar Land",
+   "entity": null,
+   "use": "rule",
+   "path": "interlocal",
+   "name": "An agreement with another government, City of Sugar Land",
+   "covers": "Sugar Land can buy common goods and services through a state or local agreement.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": "Only purchases with federal transit money",
+   "conditions": [
+    {
+     "text": "Compare its price and supply with the open market first.",
+     "quote": "the City shall compare the cost and availability of the identified supplies",
+     "cite": "Guidelines for FTA Procurement, § 9.12(i)"
+    },
+    {
+     "text": "It covers common, routine supplies or services.",
+     "quote": "common supplies and services that are of a routine nature only",
+     "cite": "Guidelines for FTA Procurement, § 9.12(ii)"
+    },
+    {
+     "text": "The other agency followed the federal buying rules.",
+     "quote": "were purchased in compliance with 2 C.F.R. 200",
+     "cite": "Guidelines for FTA Procurement, § 9.12(iii)"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "the City may opt to enter into state and local interlocal agreements or",
+   "cite": "Guidelines for FTA Procurement, § 9.12",
+   "source": {
+    "label": "City of Sugar Land Guidelines for FTA Procurement",
+    "url": "https://www.sugarlandtx.gov/DocumentCenter/View/40842/COSL-Guidelines-for-FTA-Procurement---FINAL",
+    "dated": "February 1, 2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "sugfx-piggyback",
+   "state": "TX",
+   "gov": "City of Sugar Land",
+   "entity": null,
+   "use": "rule",
+   "path": "piggyback",
+   "name": "Another agency’s contract, City of Sugar Land",
+   "covers": "Sugar Land can take over buying rights from another agency’s contract.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": "Only purchases with federal transit money",
+   "conditions": [
+    {
+     "text": "The bid and the contract both let the rights be assigned.",
+     "quote": "contain an assignability clause",
+     "cite": "Guidelines for FTA Procurement, § 16.0"
+    }
+   ],
+   "limits": [
+    {
+     "text": "Nothing may be added beyond the original contract’s scope.",
+     "quote": "The use of tag-ons is prohibited",
+     "cite": "Guidelines for FTA Procurement, § 17.0"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "Piggybacking is permissible when the solicitation document and",
+   "cite": "Guidelines for FTA Procurement, § 16.0",
+   "source": {
+    "label": "City of Sugar Land Guidelines for FTA Procurement",
+    "url": "https://www.sugarlandtx.gov/DocumentCenter/View/40842/COSL-Guidelines-for-FTA-Procurement---FINAL",
+    "dated": "February 1, 2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "sugpx-small",
+   "state": "TX",
+   "gov": "City of Sugar Land",
+   "entity": null,
+   "use": "rule",
+   "path": "professional",
+   "name": "A professional up to $50,000, City of Sugar Land",
+   "covers": "Sugar Land can pick a professional up to $50,000 from an informal request for qualifications.",
+   "things": [
+    "architect",
+    "landscape architect",
+    "engineer",
+    "land surveyor",
+    "accountant",
+    "real estate appraiser",
+    "physician",
+    "planner",
+    "attorney"
+   ],
+   "min": null,
+   "max": 50000,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Choose on competence, then agree a fair price.",
+     "quote": "on the basis of demonstrated competence and qualifications",
+     "cite": "Policy PU-109, Procedures"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "initiating department will select a firm using an",
+   "cite": "Policy PU-109, C(5)(a)",
+   "source": {
+    "label": "City of Sugar Land Policy PU-109, professional services",
+    "url": "https://www.sugarlandtx.gov/DocumentCenter/View/30894/Procurement-of-Professional-Services-and-Consulting",
+    "dated": "March 25, 2022"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "sugpx-mid",
+   "state": "TX",
+   "gov": "City of Sugar Land",
+   "entity": null,
+   "use": "rule",
+   "path": "professional",
+   "name": "A professional from $50,000 to $250,000, City of Sugar Land",
+   "covers": "Sugar Land can choose from its list of firms already approved, up to $250,000.",
+   "things": [
+    "architect",
+    "landscape architect",
+    "engineer",
+    "land surveyor",
+    "accountant",
+    "real estate appraiser",
+    "physician",
+    "planner",
+    "attorney"
+   ],
+   "min": 50000.01,
+   "max": 250000,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Consider at least three firms on the list.",
+     "quote": "a minimum of three (3) firms from the list of pre-qualified providers",
+     "cite": "Policy PU-109, C(5)(b)"
+    },
+    {
+     "text": "With no list, ask openly for qualifications.",
+     "quote": "If a pre-qualification list does not exist",
+     "cite": "Policy PU-109, C(5)(b)"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "a minimum of three (3) firms from the list of pre-qualified providers",
+   "cite": "Policy PU-109, C(5)(b)",
+   "source": {
+    "label": "City of Sugar Land Policy PU-109, professional services",
+    "url": "https://www.sugarlandtx.gov/DocumentCenter/View/30894/Procurement-of-Professional-Services-and-Consulting",
+    "dated": "March 25, 2022"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "sugpx-waive",
+   "state": "TX",
+   "gov": "City of Sugar Land",
+   "entity": null,
+   "use": "rule",
+   "path": "professional",
+   "name": "Skipping the formal request, City of Sugar Land",
+   "covers": "Above $250,000, Sugar Land can hire a professional without a formal request when one isn’t in its best interest.",
+   "things": [
+    "architect",
+    "landscape architect",
+    "engineer",
+    "land surveyor",
+    "accountant",
+    "real estate appraiser",
+    "physician",
+    "planner",
+    "attorney"
+   ],
+   "min": 250000.01,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "Purchasing approves before any talks start. A department can appeal to its executive.",
+    "quote": "required to have the approval of Purchasing in advance of",
+    "cite": "Policy PU-109, C(7)(c)"
+   },
+   "papers": [],
+   "quote": "proceed with a formal solicitation process",
+   "cite": "Policy PU-109, C(7)(b)",
+   "source": {
+    "label": "City of Sugar Land Policy PU-109, professional services",
+    "url": "https://www.sugarlandtx.gov/DocumentCenter/View/30894/Procurement-of-Professional-Services-and-Consulting",
+    "dated": "March 25, 2022"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "sjrm-support",
+   "state": "TX",
+   "gov": "San Jacinto River Authority",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Upkeep of software and hardware in use, San Jacinto River Authority",
+   "covers": "The authority needs no quotes to keep paying for support on software or hardware it already uses.",
+   "things": [
+    "software maintenance",
+    "hardware maintenance",
+    "software support"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "software/hardware already in use and requiring continuous support",
+   "cite": "Procurement Manual, chapter 4, 7.1",
+   "source": {
+    "label": "San Jacinto River Authority Procurement and Contract Policy and Procedure Manual",
+    "url": "https://www.sjra.net/wp-content/uploads/2022/05/Procurement-and-Contract-Policy-and-Procedure-Manual.pdf",
+    "dated": "April 25, 2022"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "sjrm-emergency",
+   "state": "TX",
+   "gov": "San Jacinto River Authority",
+   "entity": null,
+   "use": "rule",
+   "path": "emergency",
+   "name": "Emergencies, San Jacinto River Authority",
+   "covers": "The authority can skip competition to protect public health or safety, or after unforeseen damage to public property.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Over $25,000, fill in the emergency form and try for quotes if there is time.",
+     "quote": "The Department/Division must complete an Emergency Declaration Form",
+     "cite": "Procurement Manual, chapter 7, 1.2"
+    },
+    {
+     "text": "The general manager tells a board officer within three working days.",
+     "quote": "the General Manager shall, within three working days of the authorization",
+     "cite": "Procurement Manual, chapter 7, III.A.1.2"
+    }
+   ],
+   "limits": [],
+   "approver": {
+    "text": "The general manager decides. The full board gets a report at its next meeting.",
+    "quote": "an Emergency that in the judgment of the GM may create a serious health",
+    "cite": "Procurement Manual, chapter 7, III.A.1.2"
+   },
+   "papers": [],
+   "quote": "protect the public health or safety of Authority facilities or residents, or",
+   "cite": "Procurement Manual, chapter 7, III.A.1.1",
+   "source": {
+    "label": "San Jacinto River Authority Procurement and Contract Policy and Procedure Manual",
+    "url": "https://www.sjra.net/wp-content/uploads/2022/05/Procurement-and-Contract-Policy-and-Procedure-Manual.pdf",
+    "dated": "April 25, 2022"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "sjrm-auction",
+   "state": "TX",
+   "gov": "San Jacinto River Authority",
+   "entity": null,
+   "use": "rule",
+   "path": "special",
+   "name": "A public auction, San Jacinto River Authority",
+   "covers": "The authority can buy materials, supplies or equipment at a public auction without its own competition.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": "Only at an auction open to the public",
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "open to the public are not subject to competitive procurement",
+   "cite": "Procurement Manual, chapter 7, III.A.6",
+   "source": {
+    "label": "San Jacinto River Authority Procurement and Contract Policy and Procedure Manual",
+    "url": "https://www.sjra.net/wp-content/uploads/2022/05/Procurement-and-Contract-Policy-and-Procedure-Manual.pdf",
+    "dated": "April 25, 2022"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "sjrm-land",
+   "state": "TX",
+   "gov": "San Jacinto River Authority",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Land, San Jacinto River Authority",
+   "covers": "The authority doesn’t have to compete the purchase of land or right-of-way.",
+   "things": [
+    "land",
+    "right-of-way",
+    "real estate"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Land or Right-of-Way. The purchase or sale of land or right-of-way is not subject to",
+   "cite": "Procurement Manual, chapter 7, III.A.5",
+   "source": {
+    "label": "San Jacinto River Authority Procurement and Contract Policy and Procedure Manual",
+    "url": "https://www.sjra.net/wp-content/uploads/2022/05/Procurement-and-Contract-Policy-and-Procedure-Manual.pdf",
+    "dated": "April 25, 2022"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "sjrm-design",
+   "state": "TX",
+   "gov": "San Jacinto River Authority",
+   "entity": null,
+   "use": "rule",
+   "path": "professional",
+   "name": "Design work up to $25,000, San Jacinto River Authority",
+   "covers": "The authority can pick a design firm on judgment when the whole project is $25,000 or less.",
+   "things": [
+    "architect",
+    "engineer",
+    "landscape architect",
+    "land surveyor"
+   ],
+   "min": null,
+   "max": 25000,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "It can’t grow past $25,000 without a business reason.",
+     "quote": "over $25,000 without a legitimate business justification",
+     "cite": "Procurement Manual, chapter 5, C.3"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "will recommend the most highly qualified provider using their professional judgment",
+   "cite": "Procurement Manual, chapter 5, C.3",
+   "source": {
+    "label": "San Jacinto River Authority Procurement and Contract Policy and Procedure Manual",
+    "url": "https://www.sjra.net/wp-content/uploads/2022/05/Procurement-and-Contract-Policy-and-Procedure-Manual.pdf",
+    "dated": "April 25, 2022"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "sjrm-design-mid",
+   "state": "TX",
+   "gov": "San Jacinto River Authority",
+   "entity": null,
+   "use": "rule",
+   "path": "professional",
+   "name": "Design work from $25,000 to $75,000, San Jacinto River Authority",
+   "covers": "The authority can send an informal request to the design firms already on its list.",
+   "things": [
+    "architect",
+    "engineer",
+    "landscape architect",
+    "land surveyor"
+   ],
+   "min": 25000.01,
+   "max": 75000,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Send it to every approved firm in that field.",
+     "quote": "minimum, to all relevant pre-qualified firms in the qualifications list based on",
+     "cite": "Procurement Manual, chapter 5, C.2.2"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "An informal RFQ may be used in lieu of a formal RFQ when the estimated total",
+   "cite": "Procurement Manual, chapter 5, C.2.1",
+   "source": {
+    "label": "San Jacinto River Authority Procurement and Contract Policy and Procedure Manual",
+    "url": "https://www.sjra.net/wp-content/uploads/2022/05/Procurement-and-Contract-Policy-and-Procedure-Manual.pdf",
+    "dated": "April 25, 2022"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "sjrm-design-more",
+   "state": "TX",
+   "gov": "San Jacinto River Authority",
+   "entity": null,
+   "use": "rule",
+   "path": "professional",
+   "name": "More work on an earlier design project, San Jacinto River Authority",
+   "covers": "The authority needs no new request when design work extends an earlier project.",
+   "things": [
+    "architect",
+    "engineer",
+    "landscape architect",
+    "land surveyor"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "The firm must still be the most qualified one.",
+     "quote": "however, in all instances, the selection made must ultimately be the most highly",
+     "cite": "Procurement Manual, chapter 5, C.4.1"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "The proposed Project is the extension or expansion of a previous project",
+   "cite": "Procurement Manual, chapter 5, C.4.1",
+   "source": {
+    "label": "San Jacinto River Authority Procurement and Contract Policy and Procedure Manual",
+    "url": "https://www.sjra.net/wp-content/uploads/2022/05/Procurement-and-Contract-Policy-and-Procedure-Manual.pdf",
+    "dated": "April 25, 2022"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "sjrm-legal",
+   "state": "TX",
+   "gov": "San Jacinto River Authority",
+   "entity": null,
+   "use": "rule",
+   "path": "professional",
+   "name": "Outside lawyers, San Jacinto River Authority",
+   "covers": "The general manager can choose an outside lawyer on experience and agree a fair price.",
+   "things": [
+    "attorney",
+    "legal services"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Over $25,000, ask for their qualifications in writing.",
+     "quote": "written materials documenting the qualifications of the attorneys or law firms being",
+     "cite": "Procurement Manual, chapter 5, D"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "For any new engagement the GM will select a well-qualified attorney or law firm on the",
+   "cite": "Procurement Manual, chapter 5, D",
+   "source": {
+    "label": "San Jacinto River Authority Procurement and Contract Policy and Procedure Manual",
+    "url": "https://www.sjra.net/wp-content/uploads/2022/05/Procurement-and-Contract-Policy-and-Procedure-Manual.pdf",
+    "dated": "April 25, 2022"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "sjcpp-sole",
+   "state": "TX",
+   "gov": "San Jacinto College District",
+   "entity": null,
+   "use": "rule",
+   "path": "sole_source",
+   "name": "Only one source, San Jacinto College",
+   "covers": "San Jacinto College can skip competition when only one known source can supply the item.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Explain in writing what is unique about it and why the need calls for it.",
+     "quote": "Identification of the unique feature(s) or character(s)/specification(s) of the",
+     "cite": "Procedure III.3007.A.a, Sole Source Purchases"
+    },
+    {
+     "text": "Say why a competitor’s product won’t do. A better price isn’t a reason.",
+     "quote": "A reason stating why a competitor’s product is not satisfactory",
+     "cite": "Procedure III.3007.A.a, Sole Source Purchases"
+    },
+    {
+     "text": "Review it again each year.",
+     "quote": "justification on all sole source purchases shall be reviewed on an annual basis",
+     "cite": "Procedure III.3007.A.a, Sole Source Purchases"
+    }
+   ],
+   "limits": [],
+   "approver": {
+    "text": "The Purchasing Department has the last word.",
+    "quote": "final authority to determine if a product or service meets the sole source criteria",
+    "cite": "Procedure III.3007.A.a, Sole Source Purchases"
+   },
+   "papers": [],
+   "quote": "Sole source may exist when there is only one known source of supply available",
+   "cite": "Procedure III.3007.A.a, Sole Source Purchases",
+   "source": {
+    "label": "San Jacinto College Procedure III.3007.A.a, Purchasing",
+    "url": "https://accessibilityapp.sanjac.edu/about/policies-procedures/III-3007-A-a-Purchasing.pdf",
+    "dated": "November 12, 2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "sjcpp-professional",
+   "state": "TX",
+   "gov": "San Jacinto College District",
+   "entity": null,
+   "use": "rule",
+   "path": "professional",
+   "name": "Professional services, San Jacinto College",
+   "covers": "San Jacinto College picks these professionals on competence and never by competitive bids.",
+   "things": [
+    "accountant",
+    "architect",
+    "landscape architect",
+    "land surveyor",
+    "physician",
+    "optometrist",
+    "engineer",
+    "real estate appraiser",
+    "nurse"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Ask for qualifications first where that applies.",
+     "quote": "a Request for Qualifications process should be initiated",
+     "cite": "Procedure III.3007.A.a, Professional Services"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Contracts for these professional services shall be made on the basis of demonstrated competence",
+   "cite": "Procedure III.3007.A.a, Professional Services",
+   "source": {
+    "label": "San Jacinto College Procedure III.3007.A.a, Purchasing",
+    "url": "https://accessibilityapp.sanjac.edu/about/policies-procedures/III-3007-A-a-Purchasing.pdf",
+    "dated": "November 12, 2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "sjcpp-books",
+   "state": "TX",
+   "gov": "San Jacinto College District",
+   "entity": null,
+   "use": "rule",
+   "path": "special",
+   "name": "Books from the campus bookstore, San Jacinto College",
+   "covers": "San Jacinto College buys its books and textbooks through its own bookstore.",
+   "things": [
+    "books",
+    "textbooks"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "Computers can’t be bought there.",
+     "quote": "Computer supplies and equipment purchases are prohibited",
+     "cite": "Procedure III.3007.A.a, Campus Bookstore Purchases"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "bookstore. All purchases of books and textbooks utilized by the College should be done through",
+   "cite": "Procedure III.3007.A.a, Campus Bookstore Purchases",
+   "source": {
+    "label": "San Jacinto College Procedure III.3007.A.a, Purchasing",
+    "url": "https://accessibilityapp.sanjac.edu/about/policies-procedures/III-3007-A-a-Purchasing.pdf",
+    "dated": "November 12, 2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "hhfpr-small",
+   "state": "TX",
+   "gov": "City of Houston",
+   "entity": null,
+   "use": "rule",
+   "path": "preference",
+   "name": "Hire Houston First under $100,000, City of Houston",
+   "covers": "Under $100,000, a Houston business within 5% of the lowest bid wins.",
+   "things": [],
+   "min": null,
+   "max": 99999.99,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The city must approve the firm’s application first.",
+     "quote": "must complete the Hire Houston First Application and Affidavit",
+     "cite": "Hire Houston First"
+    },
+    {
+     "text": "For services, a firm anywhere in the Houston area counts.",
+     "quote": "If contract value is under $100,000, then contract is awarded to local business that is within",
+     "cite": "Hire Houston First, Program Criteria for Awards"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "If contract value is under $100,000, then contract is awarded to city business that is within 5%",
+   "cite": "Hire Houston First, Program Criteria for Awards",
+   "source": {
+    "label": "City of Houston, Hire Houston First program rules",
+    "url": "https://houstontx.gov/obo/hirehoustonfirst",
+    "dated": null
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "hhfpr-large",
+   "state": "TX",
+   "gov": "City of Houston",
+   "entity": null,
+   "use": "rule",
+   "path": "preference",
+   "name": "Hire Houston First from $100,000, City of Houston",
+   "covers": "At $100,000 or more, a Houston business within 3% of the lowest bid wins.",
+   "things": [],
+   "min": 100000,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The city must approve the firm’s application first.",
+     "quote": "must complete the Hire Houston First Application and Affidavit",
+     "cite": "Hire Houston First"
+    },
+    {
+     "text": "For services, a firm anywhere in the Houston area counts.",
+     "quote": "If contract value is $100,000 or greater, then contract is awarded to local business that is",
+     "cite": "Hire Houston First, Program Criteria for Awards"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "If contract value is $100,000 or greater, then contract is awarded to city business that is within",
+   "cite": "Hire Houston First, Program Criteria for Awards",
+   "source": {
+    "label": "City of Houston, Hire Houston First program rules",
+    "url": "https://houstontx.gov/obo/hirehoustonfirst",
+    "dated": null
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "housh-petty",
+   "state": "TX",
+   "gov": "City of Houston",
+   "entity": null,
+   "use": "rule",
+   "path": "special",
+   "name": "Petty cash up to $100, City of Houston",
+   "covers": "Houston can pay for a purchase of $100 or less from petty cash.",
+   "things": [],
+   "min": null,
+   "max": 100,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Petty cash purchases are valued at $100 or less",
+   "cite": "Procurement Standard Operating Procedures, Petty Cash Purchase",
+   "source": {
+    "label": "City of Houston housing department, Procurement Standard Operating Procedures",
+    "url": "https://houstontx.gov/hcdrecovery/policies/05-08_Procurement_Standard_Operating_Procedures-032426.pdf",
+    "dated": "January 21, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "ntmbp-change",
+   "state": "TX",
+   "gov": "North Texas Municipal Water District",
+   "entity": null,
+   "use": "rule",
+   "path": "change",
+   "name": "Changing a contract outside the yearly budget, North Texas Municipal Water District",
+   "covers": "The general manager can approve a change under $100,000, or within 15% of the original contract.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "From $100,000 to $500,000 it goes on the board’s consent agenda. Above $500,000 or 25%, the board votes on it alone.",
+     "quote": "cumulative change orders for construction contracts between $100,000 and $500,000",
+     "cite": "Board Policies Manual, § 8.5"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "changes below $100,000 or",
+   "cite": "Board Policies Manual, § 8.4",
+   "source": {
+    "label": "North Texas Municipal Water District Board Policies Manual",
+    "url": "https://ntmwd.com/DocumentCenter/View/221/Board-Policies-Manual-PDF",
+    "dated": "September 2026"
    },
    "how": "official",
    "asks": null

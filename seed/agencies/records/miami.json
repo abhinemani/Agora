@@ -162,6 +162,71 @@
      "read": "checked"
     },
     {
+     "id": "route:mdgm-legacy",
+     "topic": "special",
+     "text": "Miami-Dade County can skip competition to keep a system it already runs, when replacing it would cost a great deal.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The department up to $25,000, the purchasing director up to $250,000, and the Board of County Commissioners above that.",
+     "quote": "need to continue to operate an existing County system which may not be",
+     "cite": "Procurement Guidance Manual, § 3.7.9",
+     "url": "https://www.miamidade.gov/resources/strategic-procurement/documents/procurement-guidance-and-best-practices-manual.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:mdgm-pilot",
+     "topic": "special",
+     "text": "Miami-Dade County can test a product or technology at no cost for up to twelve months.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The county mayor or a delegate, after the county attorney reviews it.",
+     "quote": "demonstration agreements with vendors for the purpose of testing and",
+     "cite": "Procurement Guidance Manual, § 3.7.2",
+     "url": "https://www.miamidade.gov/resources/strategic-procurement/documents/procurement-guidance-and-best-practices-manual.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:mdgm-pool",
+     "topic": "special",
+     "text": "Miami-Dade County can ask the vendors in a prequalified pool for quotes instead of running a full bid.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "A department can award up to its share of the pool. The board ratifies one over $5,000,000.",
+     "quote": "procurement used to secure pricing and terms for a Small Purchase Order",
+     "cite": "Procurement Guidance Manual, § 3.7.11",
+     "url": "https://www.miamidade.gov/resources/strategic-procurement/documents/procurement-guidance-and-best-practices-manual.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:mdgm-direct",
+     "topic": "exempt",
+     "text": "Miami-Dade County pays some bills directly, outside its purchasing steps.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "following items are authorized for direct payment and are exempt from the",
+     "cite": "Procurement Guidance Manual, § 3.7.14",
+     "url": "https://www.miamidade.gov/resources/strategic-procurement/documents/procurement-guidance-and-best-practices-manual.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:mdgm-design",
+     "topic": "exempt",
+     "text": "Miami-Dade County can assign design work to a firm in its rotation program without a new competition.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The county mayor or a delegate awards these agreements.",
+     "quote": "procure and distribute A&E assignments to eligible participants",
+     "cite": "Procurement Guidance Manual, § 6.6",
+     "url": "https://www.miamidade.gov/resources/strategic-procurement/documents/procurement-guidance-and-best-practices-manual.pdf",
+     "read": "checked"
+    },
+    {
      "id": "policy:mdc-informal",
      "topic": "amount",
      "text": "Over $25,000 and up to $250,000, the county follows its purchasing office's guidelines, which allow informal bids.",
@@ -302,6 +367,13 @@
      "read": "checked"
     },
     {
+     "label": "Miami-Dade County Procurement Guidance and Best Practices Manual",
+     "url": "https://www.miamidade.gov/resources/strategic-procurement/documents/procurement-guidance-and-best-practices-manual.pdf",
+     "dated": "July 2, 2025",
+     "saved_as": "seed/rules/source/fl-miami-dade-county-procurement-guidance-and-best-practices-manual.pdf",
+     "read": "checked"
+    },
+    {
      "label": "Procurement Guidance Document and Best Practices Manual",
      "url": "https://miamidade.gov/procurement/library/procurement-guidance-and-best-practices-manual.pdf",
      "dated": "2025-07-02",
@@ -356,7 +428,13 @@
     "file": "seed/rules/found/gov_fl_miami-dade-county.json"
    },
    "notes": [
-    "The county's guidance manual has the purchasing director award up to $500,000, and the mayor from there to $5,000,000."
+    "The county's guidance manual has the purchasing director award up to $500,000, and the mayor from there to $5,000,000.",
+    "A single source, a bid waiver or keeping an existing system has lower lines: the department up to $25,000, the purchasing director up to $250,000 and the board above that (manual, § 3.1).",
+    "Staff must always consider another government's contract before starting a bid (Resolution R-252-25).",
+    "From $25,000 to $250,000, a purchase is set aside for certified small firms when at least two can do it.",
+    "A county purchasing card stops at $1,000 a transaction.",
+    "A firm needs a county tax receipt at least a year old to count as local (Ordinance 26-62).",
+    "With federal money, the local and small business preferences don't apply, and a price over $250,000 needs a cost or price analysis."
    ],
    "missing": [
     "How many quotes staff get from $25,000 to $250,000.",
@@ -763,6 +841,32 @@
      "read": "checked"
     },
     {
+     "id": "route:pbcad-legal",
+     "topic": "exempt",
+     "text": "The county attorney can hire a special lawyer without a competition in an emergency or when only one will do.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "provided, however, that such procedure need not be utilized when the County Attorney determines",
+     "cite": "Administrative Code, § 305.04",
+     "url": "https://discover.pbc.gov/PDF/CodeManual/ADMNCODE.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:pbcad-change",
+     "topic": "special",
+     "text": "The county administrator can approve change orders that add up to less than $300,000.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "of less than $300,000 is hereby delegated to the County Administrator",
+     "cite": "Administrative Code, § 307.04",
+     "url": "https://discover.pbc.gov/PDF/CodeManual/ADMNCODE.pdf",
+     "read": "checked"
+    },
+    {
      "id": "policy:pbc-formal",
      "topic": "amount",
      "text": "At $150,000 or more, the county takes bids or proposals. The line rose from $100,000 in 2024.",
@@ -835,17 +939,17 @@
      "read": "checked"
     },
     {
+     "label": "Palm Beach County Administrative Code",
+     "url": "https://discover.pbc.gov/PDF/CodeManual/ADMNCODE.pdf",
+     "dated": "March 10, 2026",
+     "saved_as": "research/documents/miami/palm-beach-county-county-administrative-code.pdf",
+     "read": "checked"
+    },
+    {
      "label": "Board agenda, April 21, 2026",
      "url": "https://discover.pbc.gov/countycommissioners/Agenda_Master/20260421.pdf",
      "dated": "2026-04-21",
      "saved_as": "research/documents/miami/palm-beach-county-board-agenda-april-21-2026.pdf",
-     "read": "once"
-    },
-    {
-     "label": "County Administrative Code",
-     "url": "https://discover.pbc.gov/PDF/CodeManual/ADMNCODE.pdf",
-     "dated": "2026-03-10",
-     "saved_as": "research/documents/miami/palm-beach-county-county-administrative-code.pdf",
      "read": "once"
     }
    ],
@@ -854,6 +958,7 @@
     "file": "seed/rules/found/gov_fl_palm-beach-county.json"
    },
    "notes": [
+    "The county can hire a special lawyer without competition, but over $50,000 the board approves.",
     "These figures come from a presentation of the changes. A September 2024 agenda says they took effect on November 16, 2024, and an April 2026 agenda uses the same ones."
    ],
    "missing": [
@@ -2186,6 +2291,162 @@
      "read": "checked"
     },
     {
+     "id": "route:pbsex-education",
+     "topic": "exempt",
+     "text": "The district can buy educational services from a recognized school or college without competition.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Educational Services from a recognized educational institution",
+     "cite": "Purchasing Manual, § 4-1(B)",
+     "url": "https://resources.finalsite.net/images/v1747422537/palmbeachschoolsorg/umrdjdsylw7l66tpbdmx/chapter4-exemptpurchases-51625.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:pbsex-books",
+     "topic": "exempt",
+     "text": "The district can buy textbooks, tests, library books and software straight from the publisher or owner.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Copyrighted Materials such as educational tests, textbooks, printed instructional",
+     "cite": "Purchasing Manual, § 4-1(C)",
+     "url": "https://resources.finalsite.net/images/v1747422537/palmbeachschoolsorg/umrdjdsylw7l66tpbdmx/chapter4-exemptpurchases-51625.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:pbsex-professional",
+     "topic": "exempt",
+     "text": "The district can hire artists, speakers, trainers, auditors, lawyers and health services without competition.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Professional Services to include artistic services, academic program reviews",
+     "cite": "Purchasing Manual, § 4-1(D)",
+     "url": "https://resources.finalsite.net/images/v1747422537/palmbeachschoolsorg/umrdjdsylw7l66tpbdmx/chapter4-exemptpurchases-51625.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:pbsex-pride",
+     "topic": "special",
+     "text": "The district can buy from Florida’s prison industries or its program for people with disabilities without competition.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Purchases made from PRIDE (Prison Rehabilitative Industries and Diversified",
+     "cite": "Purchasing Manual, § 4-1(E)",
+     "url": "https://resources.finalsite.net/images/v1747422537/palmbeachschoolsorg/umrdjdsylw7l66tpbdmx/chapter4-exemptpurchases-51625.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:pbsex-directed",
+     "topic": "special",
+     "text": "The district can buy without competition when a law, a grant or an agency names the supplier.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "prescribes with whom the School Board must contract with if the rate of payment",
+     "cite": "Purchasing Manual, § 4-1(F)",
+     "url": "https://resources.finalsite.net/images/v1747422537/palmbeachschoolsorg/umrdjdsylw7l66tpbdmx/chapter4-exemptpurchases-51625.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:pbsex-emergency",
+     "topic": "special",
+     "text": "The district can skip competition in an emergency, by its board’s policy.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Emergency Purchases made in accordance with Board Policy 6.14",
+     "cite": "Purchasing Manual, § 4-1(G)",
+     "url": "https://resources.finalsite.net/images/v1747422537/palmbeachschoolsorg/umrdjdsylw7l66tpbdmx/chapter4-exemptpurchases-51625.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:pbsex-maker",
+     "topic": "special",
+     "text": "The district can buy upkeep of technical equipment from its maker when nobody else offers it or the warranty needs it.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "equipment that are offered and/or supplied only by the original manufacturer or",
+     "cite": "Purchasing Manual, § 4-1(H)",
+     "url": "https://resources.finalsite.net/images/v1747422537/palmbeachschoolsorg/umrdjdsylw7l66tpbdmx/chapter4-exemptpurchases-51625.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:pbsex-tech",
+     "topic": "exempt",
+     "text": "The district can buy technology without competition when that is in its best interest.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The director of purchasing approves.",
+     "quote": "Information Technology may be exempt from competition when in the best",
+     "cite": "Purchasing Manual, § 4-1(I)",
+     "url": "https://resources.finalsite.net/images/v1747422537/palmbeachschoolsorg/umrdjdsylw7l66tpbdmx/chapter4-exemptpurchases-51625.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:pbsex-utilities",
+     "topic": "exempt",
+     "text": "The district doesn’t compete regulated utilities or franchise services.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Regulated Utilities or government franchise services",
+     "cite": "Purchasing Manual, § 4-1(J)",
+     "url": "https://resources.finalsite.net/images/v1747422537/palmbeachschoolsorg/umrdjdsylw7l66tpbdmx/chapter4-exemptpurchases-51625.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:pbsex-insurance",
+     "topic": "exempt",
+     "text": "The district can buy insurance without competition when that is in its best interest.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Insurance, other than employee group insurance, risk management programs, or",
+     "cite": "Purchasing Manual, § 4-1(K)",
+     "url": "https://resources.finalsite.net/images/v1747422537/palmbeachschoolsorg/umrdjdsylw7l66tpbdmx/chapter4-exemptpurchases-51625.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:pbsex-food",
+     "topic": "exempt",
+     "text": "The district can buy food without competition under Florida’s school food rule.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Food products in compliance with Rule 5P-1.003, Florida Administrative Code",
+     "cite": "Purchasing Manual, § 4-1(L)",
+     "url": "https://resources.finalsite.net/images/v1747422537/palmbeachschoolsorg/umrdjdsylw7l66tpbdmx/chapter4-exemptpurchases-51625.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:pbsex-sole",
+     "topic": "special",
+     "text": "The district can skip competition when a single source has the goods or services.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Purchases of goods or services available only from a single source in",
+     "cite": "Purchasing Manual, § 4-1(M)",
+     "url": "https://resources.finalsite.net/images/v1747422537/palmbeachschoolsorg/umrdjdsylw7l66tpbdmx/chapter4-exemptpurchases-51625.pdf",
+     "read": "checked"
+    },
+    {
      "id": "policy:pbs-three",
      "topic": "amount",
      "text": "From $5,000 to $50,000, the district gets three quotes. From $10,000 the purchasing office asks for them online.",
@@ -2295,17 +2556,17 @@
      "read": "checked"
     },
     {
+     "label": "School District of Palm Beach County Purchasing Manual, chapter 4",
+     "url": "https://resources.finalsite.net/images/v1747422537/palmbeachschoolsorg/umrdjdsylw7l66tpbdmx/chapter4-exemptpurchases-51625.pdf",
+     "dated": "May 16, 2025",
+     "saved_as": "research/documents/miami/school-district-of-palm-beach-county-chapter-4-exempt-purchases.pdf",
+     "read": "checked"
+    },
+    {
      "label": "Chapter 20, Cooperative Purchasing",
      "url": "https://resources.finalsite.net/images/v1726077901/palmbeachschoolsorg/uyhbuwpz9ssrsttnzpu9/chapter-cooperativepurchasing.pdf",
      "dated": "2013-06",
      "saved_as": "research/documents/miami/school-district-of-palm-beach-county-chapter-20-cooperative-purchasing.pdf",
-     "read": "once"
-    },
-    {
-     "label": "Chapter 4, Exempt Purchases",
-     "url": "https://resources.finalsite.net/images/v1747422537/palmbeachschoolsorg/umrdjdsylw7l66tpbdmx/chapter4-exemptpurchases-51625.pdf",
-     "dated": "2025-05-16",
-     "saved_as": "research/documents/miami/school-district-of-palm-beach-county-chapter-4-exempt-purchases.pdf",
      "read": "once"
     }
    ],
@@ -5413,6 +5674,7 @@
     "file": "seed/rules/found/gov_fl_miami-dade-college.json"
    },
    "notes": [
+    "Under $1,000, a department can pay with a college purchasing card.",
     "The college's procedure names the state's purchasing categories, not dollars. The amounts are the ones in section 287.017 of the Florida Statutes: $20,000, $65,000 and $325,000.",
     "With federal money, two or more quotes are needed above the federal micro-purchase amount."
    ],
@@ -5651,6 +5913,19 @@
      "read": "checked"
     },
     {
+     "id": "route:brcx-design-small",
+     "topic": "exempt",
+     "text": "Broward College keeps design work up to $25,000 for its small business firms.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The president approves up to $250,000 when the work is one phase and done within 12 months. The board of trustees approves the rest.",
+     "quote": "Projects within this project value category shall be limited to the College’s Small",
+     "cite": "Policy 6Hx2-6.40, II",
+     "url": "https://www.broward.edu/legal/policies-and-procedures/_docs/policy/6hx2-6.40.pdf",
+     "read": "checked"
+    },
+    {
      "id": "policy:brc-three",
      "topic": "amount",
      "text": "Over $10,000 and up to $35,000, the department gets three quotes.",
@@ -5661,6 +5936,19 @@
      "quote": "The requesting department shall obtain three (3)",
      "cite": null,
      "url": "https://broward.edu/about/community/facilities/_docs/purchasing-bid-limits-12-2024.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:brcx-design",
+     "topic": "exempt",
+     "text": "Broward College can use a design firm it already has on a continuing contract.",
+     "from": 25000,
+     "above": true,
+     "quotes": null,
+     "approver": "The president approves up to $250,000 when the work is one phase and done within 12 months. The board of trustees approves the rest.",
+     "quote": "procured through a continuing contract or a project",
+     "cite": "Policy 6Hx2-6.40, II",
+     "url": "https://www.broward.edu/legal/policies-and-procedures/_docs/policy/6hx2-6.40.pdf",
      "read": "checked"
     },
     {
@@ -5810,6 +6098,13 @@
      "read": "checked"
     },
     {
+     "label": "Broward College Policy 6Hx2-6.40, architects and engineers",
+     "url": "https://www.broward.edu/legal/policies-and-procedures/_docs/policy/6hx2-6.40.pdf",
+     "dated": "September 29, 2026",
+     "saved_as": "research/documents/miami/broward-college-policy-6hx2-6-40.pdf",
+     "read": "checked"
+    },
+    {
      "label": "Purchasing policy or manual",
      "url": "https://www.broward.edu",
      "dated": null,
@@ -5839,13 +6134,6 @@
     },
     {
      "label": "Another page to save by hand",
-     "url": "https://www.broward.edu/legal/policies-and-procedures/_docs/policy/6hx2-6.40.pdf",
-     "dated": null,
-     "saved_as": "research/documents/miami/broward-college-policy-6hx2-6-40.pdf",
-     "read": "not_opened"
-    },
-    {
-     "label": "Another page to save by hand",
      "url": "https://www.broward.edu/legal/policies-and-procedures/_docs/policy/6hx2-6.41.pdf",
      "dated": null,
      "saved_as": "research/documents/miami/broward-college-policy-6hx2-6-41.pdf",
@@ -5854,7 +6142,10 @@
    ],
    "waiting": null,
    "notes": [
-    "The $35,000, $65,000 and $325,000 lines follow amounts in Florida law, so they move when the law does."
+    "The $35,000, $65,000 and $325,000 lines follow amounts in Florida law, so they move when the law does.",
+    "The policy on architects and engineers (6Hx2-6.40) prints $250,000 for the board's approval of design work. It ties that to the same state amount, which is now $325,000.",
+    "On a three-quote purchase over $10,000 and up to $35,000, two of the quotes come from the college's small business list where that is practical (A6Hx2-6.36).",
+    "Small businesses can get a 10% price preference, and a bid can be set aside for them where three or more can do the work (A6Hx2-6.36)."
    ],
    "missing": [
     "Purchasing policy or manual. robots.txt could not be read",

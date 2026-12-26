@@ -2161,7 +2161,8 @@
     "file": "seed/rules/found/gov_co_adams-county.json"
    },
    "notes": [
-    "The manual was posted in 2025 and is a scan. The pages with these amounts were last revised on February 26, 2019."
+    "The manual was posted in 2025 and is a scan. The pages with these amounts were last revised on February 26, 2019.",
+    "Only the county attorney hires outside lawyers (Policy 1010)."
    ],
    "missing": [
     "Which co-ops the Purchasing Division recognizes, beyond the State of Colorado and MAPO, which the manual names.",

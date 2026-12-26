@@ -266,6 +266,7 @@ export const DFW_POLICIES: LocalPolicy[] = [
     notes: [
       "In an emergency outside the budget, the general manager can spend up to $25,000, the executive committee up to $100,000, and the board above that (§ 1.5).",
       "Construction of $25,000 or more always goes through the procurement department (§ 6.2).",
+      "Spending outside the yearly budget has its own lines: the general manager under $100,000, the board's consent agenda to $500,000 and a separate board vote above that (Board Policies Manual, § 8.4).",
     ],
   },
   {

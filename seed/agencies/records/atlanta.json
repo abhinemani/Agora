@@ -5398,6 +5398,58 @@
      "read": "checked"
     },
     {
+     "id": "route:hadci-inadequate",
+     "topic": "special",
+     "text": "The authority can buy without competition after asking several sources and finding too little competition.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The contracting officer, in writing.",
+     "quote": "After solicitation of a number of sources, competition is determined inadequate",
+     "cite": "Procurement Policy, Noncompetitive Proposals",
+     "url": "http://www.dekalbhousing.org/pdfs/hadc_procurement_policy_nonfederal.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:hadci-design",
+     "topic": "exempt",
+     "text": "The authority picks an architect or engineer on qualifications, then agrees a fair price.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "HADC shall contract for A/E services using QBS procedures",
+     "cite": "Procurement Policy, Competitive Proposals, F",
+     "url": "http://www.dekalbhousing.org/pdfs/hadc_procurement_policy_nonfederal.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:hadci-legal",
+     "topic": "exempt",
+     "text": "The authority can hire outside lawyers by the hour under one contract, until its money runs out.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Legal services can be procured on an hourly basis",
+     "cite": "Procurement Policy, Competitive Proposals, G",
+     "url": "http://www.dekalbhousing.org/pdfs/hadc_procurement_policy_nonfederal.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:hadci-cash",
+     "topic": "special",
+     "text": "The authority can pay for a purchase under $50 from petty cash.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Purchases under $50 may be handled through the use of a petty cash account",
+     "cite": "Procurement Policy, Purchasing Methods",
+     "url": "http://www.dekalbhousing.org/pdfs/hadc_procurement_policy_nonfederal.pdf",
+     "read": "checked"
+    },
+    {
      "id": "policy:hdc-three",
      "topic": "amount",
      "text": "Over $2,000 and up to $100,000, the authority gets at least three quotes.",
@@ -5489,7 +5541,9 @@
     "passages": 5,
     "file": "seed/rules/found/gov_ga_housing-authority-of-dekalb-county.json"
    },
-   "notes": [],
+   "notes": [
+    "A second policy, from September 27, 2013 (Resolution 4774), covers purchases without federal money. Over $100,000 it takes competitive proposals, and it asks for bonds on construction over $100,000."
+   ],
    "missing": [
     "A newer policy than this one, from 2010. It rests on federal limits that have since changed."
    ],

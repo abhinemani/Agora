@@ -21859,6 +21859,19 @@
      "read": "checked"
     },
     {
+     "id": "route:ntmbp-change",
+     "topic": "special",
+     "text": "The general manager can approve a change under $100,000, or within 15% of the original contract.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "changes below $100,000 or",
+     "cite": "Board Policies Manual, § 8.4",
+     "url": "https://ntmwd.com/DocumentCenter/View/221/Board-Policies-Manual-PDF",
+     "read": "checked"
+    },
+    {
      "id": "policy:ntm-quotes",
      "topic": "amount",
      "text": "From $3,000 and under $100,000, the department gets written quotes from at least three sources. A year's spending with one supplier is counted together.",
@@ -22754,6 +22767,13 @@
      "dated": "September 2026",
      "saved_as": "seed/rules/source/north-texas-municipal-water-district-finance-policies-2026.pdf",
      "read": "checked"
+    },
+    {
+     "label": "North Texas Municipal Water District Board Policies Manual",
+     "url": "https://ntmwd.com/DocumentCenter/View/221/Board-Policies-Manual-PDF",
+     "dated": "September 2026",
+     "saved_as": "seed/rules/source/tx-ntmwd-board-policies.pdf",
+     "read": "checked"
     }
    ],
    "waiting": {
@@ -22762,7 +22782,8 @@
    },
    "notes": [
     "In an emergency outside the budget, the general manager can spend up to $25,000, the executive committee up to $100,000, and the board above that (§ 1.5).",
-    "Construction of $25,000 or more always goes through the procurement department (§ 6.2)."
+    "Construction of $25,000 or more always goes through the procurement department (§ 6.2).",
+    "Spending outside the yearly budget has its own lines: the general manager under $100,000, the board's consent agenda to $500,000 and a separate board vote above that (Board Policies Manual, § 8.4)."
    ],
    "missing": [
     "Which co-ops are on the district's approved list."

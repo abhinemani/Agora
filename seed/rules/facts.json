@@ -399,7 +399,25 @@
   },
   "ca-sch-small": {
    "quotes": 0,
-   "moves": true
+   "moves": "2028-01-01",
+   "later": [
+    {
+     "from": "2026-01-01",
+     "max": 119100,
+     "covers": "A school district can buy equipment, supplies, services and repairs without formal bids up to $119,100.",
+     "quote": "2026 $119,100 3.772%",
+     "cite": "Pub. Contract Code 20111(a), state letter of December 3, 2026",
+     "url": "https://www.cde.ca.gov/fg/ac/co/bidthreshold2026.asp"
+    },
+    {
+     "from": "2027-01-01",
+     "max": 123500,
+     "covers": "A school district can buy equipment, supplies, services and repairs without formal bids up to $123,500.",
+     "quote": "the inflation adjusted bid threshold will increase from $119,100 to $123,500",
+     "cite": "Pub. Contract Code 20111(a), state letter of December 3, 2026",
+     "url": "https://www.cde.ca.gov/fg/ac/co/bidthreshold2026.asp"
+    }
+   ]
   },
   "ca-sch-piggyback": {
    "buys": "goods"
@@ -456,15 +474,47 @@
   },
   "nj-sch-small-1": {
    "quotes": 0,
-   "moves": true
+   "moves": "2030-07-01",
+   "later": [
+    {
+     "from": "2025-07-01",
+     "max": 5849.99,
+     "covers": "A board of education can buy without asking for quotes when the total is under 15 percent of its bid limit: under $5,850 since July 1, 2025.",
+     "quote": "PSCL Units without QPAs $39,000 $5,850",
+     "cite": "Local Finance Notice 2025-08",
+     "url": "https://www.nj.gov/dca/dlgs/lfns/2025/2025-08.pdf"
+    }
+   ]
   },
   "nj-sch-small-2": {
    "quotes": 2,
-   "moves": true
+   "moves": "2030-07-01",
+   "later": [
+    {
+     "from": "2025-07-01",
+     "max": 39000,
+     "covers": "A board of education can buy from $5,850 up to $39,000 on two quotes instead of bids.",
+     "quote": "PSCL Units without QPAs $39,000 $5,850",
+     "cite": "Local Finance Notice 2025-08",
+     "url": "https://www.nj.gov/dca/dlgs/lfns/2025/2025-08.pdf",
+     "min": 5850
+    }
+   ]
   },
   "nj-sch-small-3": {
    "quotes": 2,
-   "moves": true
+   "moves": "2030-07-01",
+   "later": [
+    {
+     "from": "2025-07-01",
+     "max": 53000,
+     "covers": "A board whose purchasing agent holds the state certificate can set its bid limit as high as $53,000, with quotes from $7,950.",
+     "quote": "LPCL & PSCL Units with QPAs $53,000 $7,950",
+     "cite": "Local Finance Notice 2025-08",
+     "url": "https://www.nj.gov/dca/dlgs/lfns/2025/2025-08.pdf",
+     "min": 39000.01
+    }
+   ]
   },
   "nc-sch-state": {
    "buys": "goods"
@@ -1061,6 +1111,103 @@
   },
   "co-coop-local": {
    "own_rules": true
+  },
+  "scs-small-1": {
+   "quotes": 0,
+   "binds": [
+    "higher_education"
+   ]
+  },
+  "scs-small-2": {
+   "quotes": 3,
+   "binds": [
+    "higher_education"
+   ]
+  },
+  "scs-small-3": {
+   "quotes": "some",
+   "binds": [
+    "higher_education"
+   ]
+  },
+  "scs-small-shelf": {
+   "quotes": 3,
+   "binds": [
+    "higher_education"
+   ]
+  },
+  "scs-sole": {
+   "binds": [
+    "higher_education"
+   ]
+  },
+  "scs-emergency": {
+   "binds": [
+    "higher_education"
+   ]
+  },
+  "scs-coop": {
+   "binds": [
+    "higher_education"
+   ]
+  },
+  "sc-sch-code-1": {
+   "quotes": 0
+  },
+  "sc-sch-code-2": {
+   "quotes": 3
+  },
+  "sc-sch-code-3": {
+   "quotes": "some"
+  },
+  "azs-small": {
+   "quotes": "some"
+  },
+  "mos-small-1": {
+   "quotes": 0
+  },
+  "mos-small-2": {
+   "quotes": "some"
+  },
+  "njs-small": {
+   "moves": "2030-07-01"
+  },
+  "njs-small-design": {
+   "moves": "2030-07-01",
+   "buys": "services"
+  },
+  "njs-small-works": {
+   "moves": "2030-07-01",
+   "buys": "works"
+  },
+  "njh-state": {
+   "moves": "2027-07-01"
+  },
+  "njh-state-works": {
+   "moves": "2027-07-01"
+  },
+  "njh-county": {
+   "moves": "2027-07-01"
+  },
+  "njh-njit": {
+   "moves": "2027-07-01"
+  },
+  "nj-sch-transport": {
+   "moves": "2027-07-01"
+  },
+  "wyd-water": {
+   "quotes": 0
+  },
+  "wyd-irrigation": {
+   "quotes": 0,
+   "buys": "works"
+  },
+  "cah-small": {
+   "quotes": 0,
+   "moves": "2027-01-01"
+  },
+  "txh-small": {
+   "quotes": 0
   }
  },
  "only": {
@@ -1423,6 +1570,46 @@
     "Valley Metro",
     "Valley Metro Regional Public Transportation Authority",
     "Regional Public Transportation Authority"
+   ]
+  },
+  "Only ready-made commercial products or building work": {
+   "purpose": true,
+   "more": true
+  },
+  "Only districts spending over $75 million a year with no approved code of their own": {
+   "more": true
+  },
+  "Only the state’s Division of Property Management and Construction": {
+   "purpose": true,
+   "more": true
+  },
+  "Only state colleges": {
+   "more": true
+  },
+  "Only county colleges": {
+   "more": true
+  },
+  "Only the New Jersey Institute of Technology": {
+   "places": [
+    "New Jersey Institute of Technology"
+   ]
+  },
+  "Only water and sewer districts": {
+   "says": "water and sewer",
+   "like": "water|sewer|sanitation"
+  },
+  "Only irrigation districts": {
+   "says": "irrigation",
+   "like": "irrigation"
+  },
+  "Only community college districts": {
+   "says": "community college",
+   "like": "college"
+  },
+  "Only junior college districts": {
+   "says": "college",
+   "except": [
+    "Texas State Technical College"
    ]
   }
  }

@@ -10424,6 +10424,50 @@
    "asks": null
   },
   {
+   "id": "azs-small",
+   "state": "AZ",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "small",
+   "name": "State purchases up to $100,000",
+   "covers": "An Arizona state agency can buy up to $100,000 without sealed bids, under the state director’s rules and with as much competition as is practicable.",
+   "things": [],
+   "min": null,
+   "max": 100000,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Get as much competition as is practicable.",
+     "quote": "the procurements shall be made with such competition as is practicable under the circumstances",
+     "cite": "A.R.S. 41-2535(A)"
+    },
+    {
+     "text": "Under $100,000, keep it to small businesses where that is practicable, and take turns among them.",
+     "quote": "shall be restricted, if practicable, to small businesses as defined in rules adopted by the director",
+     "cite": "A.R.S. 41-2535(B)"
+    }
+   ],
+   "limits": [
+    {
+     "text": "Don’t divide a purchase to stay under the limit.",
+     "quote": "Procurement requirements shall not be artificially divided or fragmented so as to constitute a purchase under this section",
+     "cite": "A.R.S. 41-2535(C)"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "Any procurement that does not exceed the aggregate dollar amount of one hundred thousand dollars may be made in accordance with rules adopted by the director",
+   "cite": "A.R.S. 41-2535(A)",
+   "source": {
+    "label": "Arizona Revised Statutes 41-2535",
+    "url": "https://www.azleg.gov/ars/41/02535.htm",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": "The number of quotes at each amount is in the state’s procurement rules (A.A.C. title 2, chapter 7), which Agora hasn’t read. Ask the State Procurement Office."
+  },
+  {
    "id": "cac-small-works",
    "state": "CA",
    "gov": null,
@@ -12537,6 +12581,45 @@
    },
    "how": "official",
    "asks": null
+  },
+  {
+   "id": "cah-small",
+   "state": "CA",
+   "gov": null,
+   "entity": "higher_education",
+   "use": "rule",
+   "path": "small",
+   "name": "Community college purchases up to the yearly limit",
+   "covers": "A California community college district can buy equipment, supplies, services and repairs without formal bids up to $119,100 in 2026.",
+   "things": [],
+   "min": null,
+   "max": 119100,
+   "only": "Only community college districts",
+   "conditions": [
+    {
+     "text": "The section for community colleges sets the same rule as the one for school districts.",
+     "quote": "Section 20651(a) for community college districts, respectively, require district governing boards to competitively bid before awarding any contract",
+     "cite": "Pub. Contract Code 20651(a)"
+    }
+   ],
+   "limits": [
+    {
+     "text": "Construction has a lower limit of $15,000.",
+     "quote": "The $15,000 threshold for construction contracts under the PCC remains unchanged.",
+     "cite": "Bulletin 7088, page 2"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "inflation adjusted bid threshold will increase by $4,300, from $114,800 to $119,100",
+   "cite": "Pub. Contract Code 20651(a), as stated by the county education office",
+   "source": {
+    "label": "Los Angeles County Office of Education, bulletin 7088, bid limit increase to $119,100",
+    "url": "https://www.lacoe.edu/content/dam/lacoeedu/bulletin/7088.pdf",
+    "dated": "January 9, 2026"
+   },
+   "how": "official",
+   "asks": "This is a county education office’s notice, not the state chancellor’s. The 2027 figure for community colleges hadn’t been announced on December 11, 2026."
   },
   {
    "id": "den-g-pcard",
@@ -25528,6 +25611,143 @@
     "label": "Florida Administrative Code 6A-1.012, Purchasing Policies, as published by the Department of State",
     "url": "https://flrules.org/gateway/RuleNo.asp?id=6A-1.012",
     "dated": "Effective February 25, 2009; the version in force on December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "fls-small",
+   "state": "FL",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "small",
+   "name": "State purchases up to $35,000",
+   "covers": "A Florida state agency can buy goods or contractual services up to $35,000 without a formal competition.",
+   "things": [],
+   "min": null,
+   "max": 35000,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Category two is $35,000.",
+     "quote": "CATEGORY TWO: $35,000.",
+     "cite": "s. 287.017(2)",
+     "url": "https://www.flsenate.gov/Laws/Statutes/2026/287.017"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "If the purchase price of commodities or contractual services exceeds the threshold amount provided in s. 287.017 for CATEGORY TWO, purchase of commodities or contractual services may not be made without receiving competitive sealed bids, competitive sealed proposals, or competitive sealed replies",
+   "cite": "s. 287.057(3)",
+   "source": {
+    "label": "Florida Statutes 2026, section 287.057, as published by the Florida Senate",
+    "url": "https://www.flsenate.gov/Laws/Statutes/2026/287.057",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": "How many quotes a purchase under $35,000 needs is in the state’s purchasing rule (60A-1.002), which Agora hasn’t read. Ask the agency’s purchasing office."
+  },
+  {
+   "id": "fls-sole",
+   "state": "FL",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "sole_source",
+   "name": "Only one source, state agencies",
+   "covers": "A Florida state agency can buy over $35,000 without competing it when only one source has the item.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Post a description of what is needed for at least 15 business days first.",
+     "quote": "the agency shall electronically post a description of the commodities or contractual services sought for at least 15 business days",
+     "cite": "s. 287.057(3)(c)"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Commodities or contractual services available only from a single source may be excepted from the competitive-solicitation requirements.",
+   "cite": "s. 287.057(3)(c)",
+   "source": {
+    "label": "Florida Statutes 2026, section 287.057, as published by the Florida Senate",
+    "url": "https://www.flsenate.gov/Laws/Statutes/2026/287.057",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "fls-emergency",
+   "state": "FL",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "emergency",
+   "name": "Emergency purchases, state agencies",
+   "covers": "A Florida state agency can skip the formal competition when its head finds in writing an immediate danger to the public or a substantial loss to the state.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "The agency head decides, in writing.",
+    "quote": "The agency head determines in writing",
+    "cite": "s. 287.057(3)(a)"
+   },
+   "papers": [],
+   "quote": "The agency head determines in writing that an immediate danger to the public health, safety, or welfare or other substantial loss to the state requires emergency action.",
+   "cite": "s. 287.057(3)(a)",
+   "source": {
+    "label": "Florida Statutes 2026, section 287.057, as published by the Florida Senate",
+    "url": "https://www.flsenate.gov/Laws/Statutes/2026/287.057",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "fld-piggyback",
+   "state": "FL",
+   "gov": null,
+   "entity": "special_district",
+   "use": "rule",
+   "path": "piggyback",
+   "name": "Another district’s, city’s or county’s contract",
+   "covers": "A Florida special district can buy goods and services from a contract another special district, city or county bid.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The way it was bid would have met this district’s own rules.",
+     "quote": "was procured by a process that would have met the procurement requirements of the purchasing special district",
+     "cite": "s. 189.053"
+    }
+   ],
+   "limits": [
+    {
+     "text": "Architects, engineers and surveyors are left out.",
+     "quote": "other than services the acquisition of which is governed by s. 287.055",
+     "cite": "s. 189.053"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "Special districts may purchase commodities and contractual services, other than services the acquisition of which is governed by s. 287.055, from the purchasing agreements of other special districts, municipalities, or counties",
+   "cite": "s. 189.053",
+   "source": {
+    "label": "Florida Statutes 2026, section 189.053, as published by the Florida Senate",
+    "url": "https://www.flsenate.gov/Laws/Statutes/2026/189.053",
+    "dated": "Read December 26, 2026"
    },
    "how": "official",
    "asks": null
@@ -41965,6 +42185,177 @@
    "asks": null
   },
   {
+   "id": "mos-small-1",
+   "state": "MO",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "small",
+   "name": "State purchases up to $10,000",
+   "covers": "A Missouri state agency’s purchase of $10,000 or less needs no competitive bids under state law.",
+   "things": [],
+   "min": null,
+   "max": 10000,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "All purchases in excess of ten thousand dollars shall be based on competitive bids",
+   "cite": "RSMo 34.040(1)",
+   "source": {
+    "label": "Missouri Revised Statutes, section 34.040",
+    "url": "https://revisor.mo.gov/main/OneSection.aspx?section=34.040",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": "The Office of Administration sets how much an agency can buy by itself. Ask what this agency’s limit is."
+  },
+  {
+   "id": "mos-small-2",
+   "state": "MO",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "small",
+   "name": "State purchases under $100,000, on bids",
+   "covers": "A Missouri state purchase over $10,000 and under $100,000 goes on competitive bids, without the newspaper advertising and posted notice a larger one needs.",
+   "things": [],
+   "min": 10000.01,
+   "max": 99999.99,
+   "only": null,
+   "conditions": [
+    {
+     "text": "It still needs competitive bids.",
+     "quote": "All purchases in excess of ten thousand dollars shall be based on competitive bids",
+     "cite": "RSMo 34.040(1)"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "On any purchase where the estimated expenditure shall be one hundred thousand dollars or over",
+   "cite": "RSMo 34.040(2)",
+   "source": {
+    "label": "Missouri Revised Statutes, section 34.040",
+    "url": "https://revisor.mo.gov/main/OneSection.aspx?section=34.040",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": "The law gives no number of bids for this range. Ask the Office of Administration’s Division of Purchasing."
+  },
+  {
+   "id": "mos-sole",
+   "state": "MO",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "sole_source",
+   "name": "Only one source, state agencies",
+   "covers": "Missouri’s commissioner of administration can waive bids for supplies when only one feasible source exists.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "From $10,000, notice is posted, and from $100,000 it is also advertised.",
+     "quote": "On any single feasible source purchase where the estimated expenditure shall be ten thousand dollars or over, the commissioner of administration shall post notice of the proposed purchase.",
+     "cite": "RSMo 34.044(2)"
+    }
+   ],
+   "limits": [],
+   "approver": {
+    "text": "The commissioner of administration decides, in writing.",
+    "quote": "when the commissioner has determined in writing",
+    "cite": "RSMo 34.044(1)"
+   },
+   "papers": [],
+   "quote": "The commissioner of administration may waive the requirement of competitive bids or proposals for supplies when the commissioner has determined in writing that there is only a single feasible source for the supplies.",
+   "cite": "RSMo 34.044(1)",
+   "source": {
+    "label": "Missouri Revised Statutes, section 34.044",
+    "url": "https://revisor.mo.gov/main/OneSection.aspx?section=34.044",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "mos-emergency",
+   "state": "MO",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "emergency",
+   "name": "Emergency purchases, state agencies",
+   "covers": "Missouri’s commissioner of administration can waive bids when life, property, public health or safety is threatened, or state property needs repair at once.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Get as much competition as is practicable.",
+     "quote": "Emergency procurements shall be made with as much competition as is practicable under the circumstances.",
+     "cite": "RSMo 34.045"
+    }
+   ],
+   "limits": [],
+   "approver": {
+    "text": "The commissioner of administration decides.",
+    "quote": "The commissioner of administration may waive",
+    "cite": "RSMo 34.045"
+   },
+   "papers": [],
+   "quote": "The commissioner of administration may waive the requirement of competitive bids or proposals for supplies when the commissioner of administration has determined that there exists a threat to life, property, public health or public safety",
+   "cite": "RSMo 34.045",
+   "source": {
+    "label": "Missouri Revised Statutes, section 34.045",
+    "url": "https://revisor.mo.gov/main/OneSection.aspx?section=34.045",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "mos-coop",
+   "state": "MO",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "coop",
+   "name": "Other governments’ contracts, state agencies",
+   "covers": "Missouri’s commissioner of administration can buy supplies from a contract another government set up under its own laws.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Since August 28, 2026, a co-op run by a nonprofit counts only when governments alone are its members and choose its board.",
+     "quote": "a contract established by a nonprofit entity whose membership is exclusively made up of governmental entities and whose governing body is selected or elected exclusively by governmental entities",
+     "cite": "RSMo 34.046(2)"
+    }
+   ],
+   "limits": [],
+   "approver": {
+    "text": "The commissioner of administration signs on for the state.",
+    "quote": "The commissioner of administration may also participate in, sponsor, conduct or administer a cooperative purchasing agreement",
+    "cite": "RSMo 34.046(1)"
+   },
+   "papers": [],
+   "quote": "supplies are procured in accordance with a contract established by another governmental entity provided that such contract was established in accordance with the laws and regulations applicable to the establishing governmental entity",
+   "cite": "RSMo 34.046(1)",
+   "source": {
+    "label": "Missouri Revised Statutes, section 34.046",
+    "url": "https://revisor.mo.gov/main/OneSection.aspx?section=34.046",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
    "id": "ms-small-1",
    "state": "MS",
    "gov": null,
@@ -51372,6 +51763,258 @@
     "url": "https://nj.gov/treasury/purchase/pdf/NJAC1712.pdf",
     "dated": "As held, read December 26, 2026"
    },
+   "asks": null
+  },
+  {
+   "id": "njs-small",
+   "state": "NJ",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "small",
+   "name": "State purchases up to $304,000",
+   "covers": "A New Jersey state agency can buy up to $304,000 under the authority the state’s purchasing division gives it, without formal advertised sealed bids.",
+   "things": [],
+   "min": null,
+   "max": 304000,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The agency buys under its delegated purchasing authority.",
+     "quote": "State using agencies may make purchases pursuant to their assigned Delegated Purchasing Authority",
+     "cite": "N.J.A.C. 17:12-1A.2(b)",
+     "url": "https://www.nj.gov/treasury/purchase/"
+    },
+    {
+     "text": "The item can’t be had through a state contract or the state’s own suppliers.",
+     "quote": "The purchase is one that cannot be made through a State contract",
+     "cite": "N.J.A.C. 17:12-1A.2(b)3",
+     "url": "https://www.nj.gov/treasury/purchase/"
+    },
+    {
+     "text": "Count the whole fiscal year’s expected volume of the item.",
+     "quote": "The using agency's anticipated fiscal year volume for a qualifying item or service is no greater than the formal advertised bidding threshold amount",
+     "cite": "N.J.A.C. 17:12-1A.2(b)2",
+     "url": "https://www.nj.gov/treasury/purchase/"
+    }
+   ],
+   "limits": [
+    {
+     "text": "Don’t divide a purchase to get around the limit.",
+     "quote": "The purchase has not been divided to circumvent the dollar limit imposed.",
+     "cite": "N.J.A.C. 17:12-1A.2(b)4",
+     "url": "https://www.nj.gov/treasury/purchase/"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "Division of Purchase and Property $304,000",
+   "cite": "N.J.S.A. 52:25-23 and 52:34-7, adjusted July 1, 2025",
+   "source": {
+    "label": "New Jersey Treasury, public bidding thresholds, five-year schedule",
+    "url": "https://www.nj.gov/treasury/purchase/adjpubbid05.shtml",
+    "dated": "July 1, 2025"
+   },
+   "how": "official",
+   "asks": "How many quotes each amount needs is in the Treasury’s delegated purchasing circular, which Agora hasn’t read."
+  },
+  {
+   "id": "njs-small-design",
+   "state": "NJ",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "small",
+   "name": "Design consultants for state building work",
+   "covers": "New Jersey’s building division can hire professional consultants for construction up to $53,000 without advertising.",
+   "things": [
+    "architects",
+    "engineers",
+    "design services"
+   ],
+   "min": null,
+   "max": 53000,
+   "only": "Only the state’s Division of Property Management and Construction",
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "$53,000 Professional consultant services for construction",
+   "cite": "N.J.S.A. 52:34-7, adjusted July 1, 2025",
+   "source": {
+    "label": "New Jersey Treasury, public bidding thresholds, five-year schedule",
+    "url": "https://www.nj.gov/treasury/purchase/adjpubbid05.shtml",
+    "dated": "July 1, 2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "njs-small-works",
+   "state": "NJ",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "small",
+   "name": "State building work up to $86,000",
+   "covers": "New Jersey’s building division can award construction contracts up to $86,000 without advertising.",
+   "things": [
+    "construction"
+   ],
+   "min": null,
+   "max": 86000,
+   "only": "Only the state’s Division of Property Management and Construction",
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "$86,000 Construction Contracts",
+   "cite": "N.J.S.A. 52:34-7, adjusted July 1, 2025",
+   "source": {
+    "label": "New Jersey Treasury, public bidding thresholds, five-year schedule",
+    "url": "https://www.nj.gov/treasury/purchase/adjpubbid05.shtml",
+    "dated": "July 1, 2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "njh-state",
+   "state": "NJ",
+   "gov": null,
+   "entity": "higher_education",
+   "use": "rule",
+   "path": "small",
+   "name": "State college purchases up to $119,800",
+   "covers": "A New Jersey state college can buy up to $119,800 without public bids, apart from public works.",
+   "things": [],
+   "min": null,
+   "max": 119800,
+   "only": "Only state colleges",
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "State Colleges Non-Public Works $119,800",
+   "cite": "N.J.S.A. 18A:64-54, adjusted July 1, 2025",
+   "source": {
+    "label": "New Jersey Treasury, public bidding thresholds, two-year schedule",
+    "url": "https://www.nj.gov/treasury/purchase/adjpubbid052yr.shtml",
+    "dated": "July 2025"
+   },
+   "how": "official",
+   "asks": "The statute behind this figure wasn’t read, so check what quotes it asks for below the limit."
+  },
+  {
+   "id": "njh-state-works",
+   "state": "NJ",
+   "gov": null,
+   "entity": "higher_education",
+   "use": "rule",
+   "path": "small",
+   "name": "State college building work up to $42,600",
+   "covers": "A New Jersey state college can award public works up to $42,600 without public bids.",
+   "things": [
+    "construction"
+   ],
+   "min": null,
+   "max": 42600,
+   "only": "Only state colleges",
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "State Colleges Public Works $42,600",
+   "cite": "N.J.S.A. 18A:64-54, adjusted July 1, 2025",
+   "source": {
+    "label": "New Jersey Treasury, public bidding thresholds, two-year schedule",
+    "url": "https://www.nj.gov/treasury/purchase/adjpubbid052yr.shtml",
+    "dated": "July 2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "njh-county",
+   "state": "NJ",
+   "gov": null,
+   "entity": "higher_education",
+   "use": "rule",
+   "path": "small",
+   "name": "County college purchases up to $44,900",
+   "covers": "A New Jersey county college can buy up to $44,900 without public bids.",
+   "things": [],
+   "min": null,
+   "max": 44900,
+   "only": "Only county colleges",
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "County Colleges $44,900",
+   "cite": "N.J.S.A. 18A:64A-25.3, adjusted July 1, 2025",
+   "source": {
+    "label": "New Jersey Treasury, public bidding thresholds, two-year schedule",
+    "url": "https://www.nj.gov/treasury/purchase/adjpubbid052yr.shtml",
+    "dated": "July 2025"
+   },
+   "how": "official",
+   "asks": "The statute behind this figure wasn’t read, so check what quotes it asks for below the limit."
+  },
+  {
+   "id": "njh-njit",
+   "state": "NJ",
+   "gov": null,
+   "entity": "higher_education",
+   "use": "rule",
+   "path": "small",
+   "name": "New Jersey Institute of Technology, up to $34,900",
+   "covers": "The New Jersey Institute of Technology can buy up to $34,900 without public bids.",
+   "things": [],
+   "min": null,
+   "max": 34900,
+   "only": "Only the New Jersey Institute of Technology",
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "New Jersey Institute of Technology $34,900",
+   "cite": "N.J.S.A. 18A:64E-18, adjusted July 1, 2025",
+   "source": {
+    "label": "New Jersey Treasury, public bidding thresholds, two-year schedule",
+    "url": "https://www.nj.gov/treasury/purchase/adjpubbid052yr.shtml",
+    "dated": "July 2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "nj-sch-transport",
+   "state": "NJ",
+   "gov": null,
+   "entity": "school_district",
+   "use": "rule",
+   "path": "small",
+   "name": "Student transportation up to $24,200",
+   "covers": "A New Jersey school district can contract to transport students up to $24,200 without public bids.",
+   "things": [
+    "student transportation"
+   ],
+   "min": null,
+   "max": 24200,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "School Districts Boards of Education Transporting Pupils $24,200",
+   "cite": "N.J.S.A. 18A:39-3, adjusted July 1, 2025",
+   "source": {
+    "label": "New Jersey Treasury, public bidding thresholds, two-year schedule",
+    "url": "https://www.nj.gov/treasury/purchase/adjpubbid052yr.shtml",
+    "dated": "July 2025"
+   },
+   "how": "official",
    "asks": null
   },
   {
@@ -62428,6 +63071,418 @@
    "asks": null
   },
   {
+   "id": "scs-small-1",
+   "state": "SC",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "small",
+   "name": "State purchases up to $10,000",
+   "covers": "A South Carolina state agency can buy up to $10,000 with no quotes, when the price is reasonable.",
+   "things": [],
+   "min": null,
+   "max": 10000,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The purchasing office writes that the price is fair and reasonable, and signs.",
+     "quote": "The purchasing office must annotate the purchase requisition: \"Price is fair and reasonable\" and sign.",
+     "cite": "S.C. Code § 11-35-1550(2)(a)"
+    },
+    {
+     "text": "Spread purchases among qualified suppliers.",
+     "quote": "The purchases must be distributed equitably among qualified suppliers.",
+     "cite": "S.C. Code § 11-35-1550(2)(a)"
+    }
+   ],
+   "limits": [
+    {
+     "text": "Don’t divide a purchase to make it small.",
+     "quote": "Procurement requirements must not be artificially divided by governmental bodies so as to constitute a small purchase",
+     "cite": "S.C. Code § 11-35-1550(1)"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "Small purchases not exceeding ten thousand dollars may be accomplished without securing competitive quotations if the prices are considered reasonable.",
+   "cite": "S.C. Code § 11-35-1550(2)(a)",
+   "source": {
+    "label": "South Carolina Code, title 11, chapter 35, as published by the legislature",
+    "url": "https://www.scstatehouse.gov/code/t11c035.php",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "scs-small-2",
+   "state": "SC",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "small",
+   "name": "State purchases up to $25,000, three quotes",
+   "covers": "A South Carolina state agency can buy over $10,000 and up to $25,000 on three written quotes.",
+   "things": [],
+   "min": 10000.01,
+   "max": 25000,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Posting the request in South Carolina Business Opportunities takes the place of three quotes.",
+     "quote": "unless adequate public notice is provided in the South Carolina Business Opportunities",
+     "cite": "S.C. Code § 11-35-1550(2)(b)"
+    }
+   ],
+   "limits": [
+    {
+     "text": "Don’t divide a purchase to make it small.",
+     "quote": "Procurement requirements must not be artificially divided by governmental bodies so as to constitute a small purchase",
+     "cite": "S.C. Code § 11-35-1550(1)"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "documentation of at least three bona fide, responsive, and responsible quotes must be attached to the purchase requisition for a small purchase not in excess of twenty-five thousand dollars",
+   "cite": "S.C. Code § 11-35-1550(2)(b)",
+   "source": {
+    "label": "South Carolina Code, title 11, chapter 35, as published by the legislature",
+    "url": "https://www.scstatehouse.gov/code/t11c035.php",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "scs-small-3",
+   "state": "SC",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "small",
+   "name": "State purchases up to $100,000, advertised",
+   "covers": "A South Carolina state agency can buy over $25,000 and up to $100,000 on written quotes, bids or proposals after advertising once.",
+   "things": [],
+   "min": 25000.01,
+   "max": 100000,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Advertise at least once in South Carolina Business Opportunities.",
+     "quote": "The procurement must be advertised at least once in the South Carolina Business Opportunities publication.",
+     "cite": "S.C. Code § 11-35-1550(2)(c)"
+    }
+   ],
+   "limits": [
+    {
+     "text": "Don’t divide a purchase to make it small.",
+     "quote": "Procurement requirements must not be artificially divided by governmental bodies so as to constitute a small purchase",
+     "cite": "S.C. Code § 11-35-1550(1)"
+    },
+    {
+     "text": "Above $50,000 the agency needs its own buying authority raised first; otherwise the state’s procurement office makes the purchase.",
+     "quote": "In an amount up to fifty thousand dollars in actual or potential value, individual governmental bodies may make direct procurements not under term contracts.",
+     "cite": "S.C. Code § 11-35-1210(1)"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "Written solicitation of written quotes, bids, or proposals may be made for a small purchase, other than a small purchase of construction, not in excess of one hundred thousand dollars.",
+   "cite": "S.C. Code § 11-35-1550(2)(c)",
+   "source": {
+    "label": "South Carolina Code, title 11, chapter 35, as published by the legislature",
+    "url": "https://www.scstatehouse.gov/code/t11c035.php",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "scs-small-shelf",
+   "state": "SC",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "small",
+   "name": "Off-the-shelf products and building work, three quotes",
+   "covers": "For ready-made commercial products or building work, a South Carolina state agency can buy up to $100,000 on three written quotes, without advertising.",
+   "things": [],
+   "min": 25000.01,
+   "max": 100000,
+   "only": "Only ready-made commercial products or building work",
+   "conditions": [],
+   "limits": [
+    {
+     "text": "Don’t divide a purchase to make it small.",
+     "quote": "Procurement requirements must not be artificially divided by governmental bodies so as to constitute a small purchase",
+     "cite": "S.C. Code § 11-35-1550(1)"
+    },
+    {
+     "text": "Above $50,000 the agency needs its own buying authority raised first; otherwise the state’s procurement office makes the purchase.",
+     "quote": "In an amount up to fifty thousand dollars in actual or potential value, individual governmental bodies may make direct procurements not under term contracts.",
+     "cite": "S.C. Code § 11-35-1210(1)"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "or for a small purchase of commercially available off-the-shelf products not in excess of one hundred thousand dollars, or for a small purchase of construction not in excess of one hundred thousand dollars",
+   "cite": "S.C. Code § 11-35-1550(2)(b)",
+   "source": {
+    "label": "South Carolina Code, title 11, chapter 35, as published by the legislature",
+    "url": "https://www.scstatehouse.gov/code/t11c035.php",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "scs-sole",
+   "state": "SC",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "sole_source",
+   "name": "Only one source, state agencies",
+   "covers": "A South Carolina state agency can buy without competition when someone above the buyer’s level finds in writing that only one source exists.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Over $50,000, post notice at least five business days before signing, and ten business days over $250,000.",
+     "quote": "such notice must be posted at least ten business days before entering a contract",
+     "cite": "S.C. Code § 11-35-1560(A)"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [
+    {
+     "text": "The written finding and the reason for it.",
+     "quote": "Written documentation must include the determination and basis for the proposed sole source procurement.",
+     "cite": "S.C. Code § 11-35-1560(B)"
+    }
+   ],
+   "quote": "determines in writing that there is only one source for the required supply, service, information technology, or construction item",
+   "cite": "S.C. Code § 11-35-1560(A)",
+   "source": {
+    "label": "South Carolina Code, title 11, chapter 35, as published by the legislature",
+    "url": "https://www.scstatehouse.gov/code/t11c035.php",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "scs-emergency",
+   "state": "SC",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "emergency",
+   "name": "Emergency purchases, state agencies",
+   "covers": "A South Carolina state agency can sign an emergency contract when there is an immediate threat to public health, welfare, critical economy and efficiency, or safety.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Get as much competition as is practicable.",
+     "quote": "such emergency procurements shall be made with as much competition as is practicable under the circumstances",
+     "cite": "S.C. Code § 11-35-1570(A)"
+    },
+    {
+     "text": "Post notice of an award over $50,000.",
+     "quote": "notice of the award must be posted in South Carolina Business Opportunities (SCBO) as soon as practicable thereafter",
+     "cite": "S.C. Code § 11-35-1570(B)"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [
+    {
+     "text": "A written finding on the emergency and why that contractor was chosen.",
+     "quote": "A written determination of the basis for the emergency and for the selection of the particular contractor shall be included in the contract file.",
+     "cite": "S.C. Code § 11-35-1570(A)"
+    }
+   ],
+   "quote": "may award or authorize others to award emergency contracts only when there exists an immediate threat to public health, welfare, critical economy and efficiency, or safety",
+   "cite": "S.C. Code § 11-35-1570(A)",
+   "source": {
+    "label": "South Carolina Code, title 11, chapter 35, as published by the legislature",
+    "url": "https://www.scstatehouse.gov/code/t11c035.php",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "scs-coop",
+   "state": "SC",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "coop",
+   "name": "Co-op contracts for a state agency",
+   "covers": "A South Carolina state agency can join a co-op purchase only after the state’s chief procurement officer approves it in writing.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "A contract shared with other states must have been awarded through full and open competition.",
+     "quote": "all cooperative purchasing with other states conducted under this article must be through contracts awarded through full and open competition",
+     "cite": "S.C. Code § 11-35-4810(2)"
+    },
+    {
+     "text": "Give 30 days’ notice of a multistate solicitation.",
+     "quote": "Thirty days' prior notice of a proposed multistate solicitation must be provided",
+     "cite": "S.C. Code § 11-35-4810(4)"
+    }
+   ],
+   "limits": [],
+   "approver": {
+    "text": "The state’s chief procurement officer approves in writing.",
+    "quote": "only if the appropriate chief procurement officer determines in writing",
+    "cite": "S.C. Code § 11-35-4810(3)"
+   },
+   "papers": [],
+   "quote": "may participate in cooperative purchasing as provided in Section 11-35-4810(1) only if the appropriate chief procurement officer determines in writing",
+   "cite": "S.C. Code § 11-35-4810(3)",
+   "source": {
+    "label": "South Carolina Code, title 11, chapter 35, as published by the legislature",
+    "url": "https://www.scstatehouse.gov/code/t11c035.php",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "sc-sch-code-1",
+   "state": "SC",
+   "gov": null,
+   "entity": "school_district",
+   "use": "rule",
+   "path": "small",
+   "name": "Larger districts, up to $10,000",
+   "covers": "A South Carolina school district under the state code can buy up to $10,000 with no quotes, when the price is reasonable.",
+   "things": [],
+   "min": null,
+   "max": 10000,
+   "only": "Only districts spending over $75 million a year with no approved code of their own",
+   "conditions": [
+    {
+     "text": "The state code binds a district that spends over $75 million a year.",
+     "quote": "any school district whose budget of total expenditures, including debt service, exceeds seventy-five million dollars annually is subject to the provisions of Chapter 35, Title 11",
+     "cite": "S.C. Code § 11-35-5340"
+    }
+   ],
+   "limits": [
+    {
+     "text": "Don’t divide a purchase to make it small.",
+     "quote": "Procurement requirements must not be artificially divided by governmental bodies so as to constitute a small purchase",
+     "cite": "S.C. Code § 11-35-1550(1)"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "Small purchases not exceeding ten thousand dollars may be accomplished without securing competitive quotations if the prices are considered reasonable.",
+   "cite": "S.C. Code § 11-35-1550(2)(a)",
+   "source": {
+    "label": "South Carolina Code, title 11, chapter 35, as published by the legislature",
+    "url": "https://www.scstatehouse.gov/code/t11c035.php",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "sc-sch-code-2",
+   "state": "SC",
+   "gov": null,
+   "entity": "school_district",
+   "use": "rule",
+   "path": "small",
+   "name": "Larger districts, up to $25,000 on three quotes",
+   "covers": "A South Carolina school district under the state code can buy over $10,000 and up to $25,000 on three written quotes.",
+   "things": [],
+   "min": 10000.01,
+   "max": 25000,
+   "only": "Only districts spending over $75 million a year with no approved code of their own",
+   "conditions": [
+    {
+     "text": "The state code binds a district that spends over $75 million a year.",
+     "quote": "any school district whose budget of total expenditures, including debt service, exceeds seventy-five million dollars annually is subject to the provisions of Chapter 35, Title 11",
+     "cite": "S.C. Code § 11-35-5340"
+    }
+   ],
+   "limits": [
+    {
+     "text": "Don’t divide a purchase to make it small.",
+     "quote": "Procurement requirements must not be artificially divided by governmental bodies so as to constitute a small purchase",
+     "cite": "S.C. Code § 11-35-1550(1)"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "documentation of at least three bona fide, responsive, and responsible quotes must be attached to the purchase requisition for a small purchase not in excess of twenty-five thousand dollars",
+   "cite": "S.C. Code § 11-35-1550(2)(b)",
+   "source": {
+    "label": "South Carolina Code, title 11, chapter 35, as published by the legislature",
+    "url": "https://www.scstatehouse.gov/code/t11c035.php",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "sc-sch-code-3",
+   "state": "SC",
+   "gov": null,
+   "entity": "school_district",
+   "use": "rule",
+   "path": "small",
+   "name": "Larger districts, up to $100,000, advertised",
+   "covers": "A South Carolina school district under the state code can buy over $25,000 and up to $100,000 on written quotes, bids or proposals after advertising once.",
+   "things": [],
+   "min": 25000.01,
+   "max": 100000,
+   "only": "Only districts spending over $75 million a year with no approved code of their own",
+   "conditions": [
+    {
+     "text": "The state code binds a district that spends over $75 million a year.",
+     "quote": "any school district whose budget of total expenditures, including debt service, exceeds seventy-five million dollars annually is subject to the provisions of Chapter 35, Title 11",
+     "cite": "S.C. Code § 11-35-5340"
+    },
+    {
+     "text": "Advertise at least once in South Carolina Business Opportunities.",
+     "quote": "The procurement must be advertised at least once in the South Carolina Business Opportunities publication.",
+     "cite": "S.C. Code § 11-35-1550(2)(c)"
+    }
+   ],
+   "limits": [
+    {
+     "text": "Don’t divide a purchase to make it small.",
+     "quote": "Procurement requirements must not be artificially divided by governmental bodies so as to constitute a small purchase",
+     "cite": "S.C. Code § 11-35-1550(1)"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "Written solicitation of written quotes, bids, or proposals may be made for a small purchase, other than a small purchase of construction, not in excess of one hundred thousand dollars.",
+   "cite": "S.C. Code § 11-35-1550(2)(c)",
+   "source": {
+    "label": "South Carolina Code, title 11, chapter 35, as published by the legislature",
+    "url": "https://www.scstatehouse.gov/code/t11c035.php",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
    "id": "sd-small-1",
    "state": "SD",
    "gov": null,
@@ -72969,6 +74024,69 @@
    "asks": null
   },
   {
+   "id": "txh-small",
+   "state": "TX",
+   "gov": null,
+   "entity": "higher_education",
+   "use": "rule",
+   "path": "small",
+   "name": "Junior college purchases under $100,000",
+   "covers": "A Texas junior college district follows the school purchasing law, so goods and services under $100,000 over 12 months need no formal method.",
+   "things": [],
+   "min": null,
+   "max": 99999.99,
+   "only": "Only junior college districts",
+   "conditions": [
+    {
+     "text": "The $100,000 counts every purchase of a kind over 12 months.",
+     "quote": "valued at $100,000 or more in the aggregate for each 12-month period shall be made by the method, of the following methods, that provides the best value for the district",
+     "cite": "Education Code 44.031(a)"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "this subchapter applies to junior college districts",
+   "cite": "Education Code 44.0311(a)",
+   "source": {
+    "label": "Texas Education Code, chapter 44",
+    "url": "https://tcss.legis.texas.gov/resources/ED/htm/ED.44.htm",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "txh-library",
+   "state": "TX",
+   "gov": null,
+   "entity": "higher_education",
+   "use": "rule",
+   "path": "exempt",
+   "name": "Library goods and services, junior colleges",
+   "covers": "A Texas junior college district’s library goods and services are outside the school purchasing law.",
+   "things": [
+    "library books",
+    "library services"
+   ],
+   "min": null,
+   "max": null,
+   "only": "Only junior college districts",
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "This subchapter does not apply to a purchase, acquisition, or license of library goods and services for a library operated as a part of a junior college district.",
+   "cite": "Education Code 44.0311(c)",
+   "source": {
+    "label": "Texas Education Code, chapter 44",
+    "url": "https://tcss.legis.texas.gov/resources/ED/htm/ED.44.htm",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
    "id": "ut-building-small",
    "state": "UT",
    "gov": null,
@@ -80670,6 +81788,95 @@
     "dated": "Read December 26, 2026"
    },
    "asks": null
+  },
+  {
+   "id": "wyd-water",
+   "state": "WY",
+   "gov": null,
+   "entity": "special_district",
+   "use": "rule",
+   "path": "small",
+   "name": "Water and sewer districts, under $75,000",
+   "covers": "A Wyoming water or sewer district can buy supplies, materials and equipment costing under $75,000 without advertising for bids.",
+   "things": [],
+   "min": null,
+   "max": 74999.99,
+   "only": "Only water and sewer districts",
+   "conditions": [
+    {
+     "text": "Improvements need a bid contract once they cost over $75,000.",
+     "quote": "shall exceed seventy-five thousand dollars ($75,000.00)",
+     "cite": "W.S. 41-10-113(a)(xi)"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "costing seventy-five thousand dollars ($75,000.00) or more shall be purchased only after notice by publication for competitive bids",
+   "cite": "W.S. 41-10-113(a)(xi)",
+   "source": {
+    "label": "Wyoming Statutes, title 41",
+    "url": "https://wyoleg.gov/statutes/compress/title41.pdf",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": "The limit was $30,000 until July 1, 2025, so a district’s own policy may still say that."
+  },
+  {
+   "id": "wyd-water-patented",
+   "state": "WY",
+   "gov": null,
+   "entity": "special_district",
+   "use": "rule",
+   "path": "exempt",
+   "name": "Patented products or one dealer, water and sewer districts",
+   "covers": "A Wyoming water or sewer district needs no bids for a patented and manufactured product sold in a noncompetitive market or only by the maker’s dealer.",
+   "things": [
+    "patented products"
+   ],
+   "min": null,
+   "max": null,
+   "only": "Only water and sewer districts",
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "shall not apply to the purchase of patented and manufactured products offered for sale in a noncompetitive market or solely by a manufacturer's authorized dealer",
+   "cite": "W.S. 41-10-113(a)(xi)",
+   "source": {
+    "label": "Wyoming Statutes, title 41",
+    "url": "https://wyoleg.gov/statutes/compress/title41.pdf",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "wyd-irrigation",
+   "state": "WY",
+   "gov": null,
+   "entity": "special_district",
+   "use": "rule",
+   "path": "small",
+   "name": "Irrigation districts, up to $20,000",
+   "covers": "A Wyoming irrigation district can buy materials, machinery or irrigation work estimated at $20,000 or less without advertising for sealed bids.",
+   "things": [],
+   "min": null,
+   "max": 20000,
+   "only": "Only irrigation districts",
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "if such estimated cost shall exceed the sum of twenty thousand dollars ($20,000.00) no such contract shall be entered into for a price, cost or consideration exceeding such estimate nor without advertising for sealed bids",
+   "cite": "W.S. 41-7-813",
+   "source": {
+    "label": "Wyoming Statutes, title 41",
+    "url": "https://wyoleg.gov/statutes/compress/title41.pdf",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": "The limit was $1,000 until July 1, 2025."
   }
  ],
  "missing": [
@@ -80877,11 +82084,6 @@
    "state": "CA",
    "gov": null,
    "text": "California: the vote rules for city construction change orders were not found in state law."
-  },
-  {
-   "state": "CA",
-   "gov": null,
-   "text": "California’s adjusted school bid limit for 2027 (Public Contract Code 20111(e)): not read. The Department of Education’s page blocks this session. The figure on file is the $50,000 base in the statute."
   },
   {
    "state": "CO",
@@ -81972,6 +83174,11 @@
    "state": "NJ",
    "gov": null,
    "text": "New Jersey: limits on contracts with political donors (pay-to-play laws) were not read."
+  },
+  {
+   "state": "NJ",
+   "gov": null,
+   "text": "New Jersey’s independent authorities have limits of their own, last adjusted July 1, 2025: NJ Transit $304,000, the South Jersey Transportation Authority $243,000, and the Turnpike Authority, the Sports and Exposition Authority and the Water Supply Authority $53,000 each. They come from the Treasury’s list. The laws behind them weren’t read, so they aren’t records."
   },
   {
    "state": "NM",

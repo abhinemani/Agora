@@ -125,7 +125,7 @@ export const HANDOFF_POLICIES: LocalPolicy[] = [
     notes: [],
   },
   {
-    agency: "Deer Valley Unified School District", state: "AZ", entity: "school_district", aka: ["Deer Valley Unified School District 97", "Deer Valley USD 97"], metro: "Phoenix", read_on: READ, main: DEER_VALLEY,
+    agency: "Deer Valley Unified School District 97", state: "AZ", entity: "school_district", aka: ["Deer Valley Unified School District", "Deer Valley USD 97"], metro: "Phoenix", read_on: READ, main: DEER_VALLEY,
     rules: [
       { id: "dvs-quotes", kind: "quotes", from: 10_000, above: false, quotes: 3, text: "From $10,000 and under $100,000, the district gets three written quotes, and gives a reason if it doesn't pick the lowest.", quote: null, source: DEER_VALLEY },
       { id: "dvs-formal", kind: "formal", from: 100_000, above: false, text: "At $100,000 or more, Purchasing Services takes sealed bids or proposals.", quote: null, source: DEER_VALLEY },

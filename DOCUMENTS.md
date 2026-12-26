@@ -2,7 +2,7 @@
 
 The laws, codes, manuals, policies and contract papers Agora has collected, and the research done on them. Written by `npm run index:documents` from the README beside each set, so change those and run it again.
 
-**727 documents**, 636 of them read for a rule or a contract, and **300 research files**. **1559 more** were saved from the research's links and [nobody has read them yet](#saved-and-not-read-yet).
+**727 documents**, 636 of them read for a rule or a contract, and **301 research files**. **1608 more** were saved from the research's links and [nobody has read them yet](#saved-and-not-read-yet).
 
 What couldn't be stored, with its link and the reason, is under [Not kept here](seed/rules/source/README.md#not-kept-here).
 
@@ -83,6 +83,7 @@ What each file is, who made it and how far to trust it: [research/README.md](res
 - [download-results/2026-12-26-run-51906444239.csv](research/download-results/2026-12-26-run-51906444239.csv)
 - [download-results/2026-12-26-run-51907038621.csv](research/download-results/2026-12-26-run-51907038621.csv)
 - [download-results/2026-12-26-run-51907457676.csv](research/download-results/2026-12-26-run-51907457676.csv)
+- [download-results/2026-12-26-run-51908096633.csv](research/download-results/2026-12-26-run-51908096633.csv)
 - [download-results/2026-12-26-states-and-coops.csv](research/download-results/2026-12-26-states-and-coops.csv)
 - [found-links.csv](research/found-links.csv)
 - [handoff-2026-12-26/agencies.csv](research/handoff-2026-12-26/agencies.csv)
@@ -1597,6 +1598,17 @@ What each file is, who made it and how far to trust it: [research/README.md](res
 
 Documents and web pages the research links to, kept as they were on the day. No rule in Agora rests on these copies.
 
+### Abilene
+
+- [Taylor County: Purchasing web page](research/documents/abilene/taylor-county-purchasing-web-page.html) ([where it came from](https://www.taylorcounty.texas.gov/172/Purchasing))
+- [Taylor County: Taylor County document 1604 (title not shown; from purchasing policy search)](research/documents/abilene/taylor-county-taylor-county-document-1604-title-not-shown-from-purchasing-policy-sea.docx) ([where it came from](https://www.taylorcounty.texas.gov/DocumentCenter/View/1604))
+- [Taylor County: Taylor County Policy and Procedures Manual (web page)](research/documents/abilene/taylor-county-taylor-county-policy-and-procedures-manual-web-page.html) ([where it came from](https://www.taylorcounty.texas.gov/413/Taylor-County-Policy-and-Procedures-Manu))
+
+### Amarillo
+
+- [Potter County: Potter County Purchasing Policy and Procedures Manual](research/documents/amarillo/potter-county-potter-county-purchasing-policy-and-procedures-manual.pdf) ([where it came from](https://newtools.cira.state.tx.us/upload/page/7483/docs/Purchasing/PU-policy.pdf))
+- [Potter County: Potter County Purchasing web page](research/documents/amarillo/potter-county-potter-county-purchasing-web-page.html) ([where it came from](https://newtools.cira.state.tx.us/page/potter.Purchasing))
+
 ### Atlanta
 
 - [Atlanta Regional Commission: Procurement Department page](research/documents/atlanta/atlanta-regional-commission-procurement-department-page.html) ([where it came from](https://atlantaregional.org/about-arc/procurement-department/))
@@ -1727,6 +1739,12 @@ Documents and web pages the research links to, kept as they were on the day. No 
 ### Bridgeport
 
 - [City of Bridgeport: Purchasing ordinance page](research/documents/bridgeport/city-of-bridgeport-purchasing-ordinance-page.html) ([where it came from](https://www.bridgeportct.gov/government/departments/purchasing/purchasing-ordinance))
+
+### Brownsville harlingen
+
+- [Cameron County: Cameron County web page (title not shown)](research/documents/brownsville-harlingen/cameron-county-cameron-county-web-page-title-not-shown.html) ([where it came from](https://www.cameroncountytx.gov/?p=26854))
+- [Cameron County: Purchasing manual, section 2 Introduction](research/documents/brownsville-harlingen/cameron-county-purchasing-manual-section-2-introduction.pdf) ([where it came from](https://cameroncountytx.gov/wp-content/uploads/Purchasing/2-Introduction.pdf))
+- [Cameron County: Purchasing manual, Section XII, Procurements Subject to Federal Funding (Revised)](research/documents/brownsville-harlingen/cameron-county-purchasing-manual-section-xii-procurements-subject-to-federal-funding.pdf) ([where it came from](https://cameroncountytx.gov/wp-content/uploads/2022/10/12-Procurement-Subject-to-Federal-Funding-Revised.pdf))
 
 ### Buffalo
 
@@ -1903,6 +1921,12 @@ Documents and web pages the research links to, kept as they were on the day. No 
 - [Northeast Ohio Regional Sewer District: Procurement page](research/documents/cleveland/northeast-ohio-regional-sewer-district-procurement-page.html) ([where it came from](https://www.neorsd.org/business-home/procurement/))
 - [Northeast Ohio Regional Sewer District: Small Business Enterprise Program policy](research/documents/cleveland/northeast-ohio-regional-sewer-district-small-business-enterprise-program-policy.pdf) ([where it came from](https://www.neorsd.org/wordpress/wp-content/uploads/2017/01/SBE-Policy-rev-02_08_16-1.pdf))
 
+### College station bryan
+
+- [City of College Station: Contracts and Procurement (web page)](research/documents/college-station-bryan/city-of-college-station-contracts-and-procurement-web-page.html) ([where it came from](https://www.cstx.gov/your-government/budget-and-finance/financial-transparency/contracts-and-procurement/))
+- [City of College Station: Procurement Manual](research/documents/college-station-bryan/city-of-college-station-procurement-manual.pdf) ([where it came from](https://www.cstx.gov/media/fdoh1pzs/procurementmanual.pdf))
+- [City of College Station: Purchasing Manual](research/documents/college-station-bryan/city-of-college-station-purchasing-manual.pdf) ([where it came from](https://www.cstx.gov/media/g24eth3y/purchasing-manual.pdf))
+
 ### Colorado
 
 - [Office of the State Architect: Public Projects bidding statutes and policy](research/documents/colorado/office-of-the-state-architect-public-projects-bidding-statutes-and-policy.pdf) ([where it came from](https://osa.colorado.gov/sites/osa/files/documents/PublicProjects.pdf))
@@ -1927,6 +1951,13 @@ Documents and web pages the research links to, kept as they were on the day. No 
 
 - [Department of Administrative Services: DAS Purchasing Policy and Procedures Manual](research/documents/connecticut/department-of-administrative-services-das-purchasing-policy-and-procedures-manual.html) ([where it came from](https://portal.ct.gov/das/knowledge-base/articles/policies/das-purchasing-policy/das-purchasing-policy-and-procedures-manual))
 - [General Statutes Chapter 58: State purchasing law including cooperative purchasing 4a-53](research/documents/connecticut/general-statutes-chapter-58-state-purchasing-law-including-cooperative-purchasing-4a-53.html) ([where it came from](https://www.cga.ct.gov/current/pub/chap_058.htm))
+
+### Corpus christi
+
+- [City of Corpus Christi: Supplier Portal Information (web page)](research/documents/corpus-christi/city-of-corpus-christi-supplier-portal-information-web-page.html) ([where it came from](https://www.corpuschristitx.gov/department-directory/finance-procurement/contracts-and-procurement/supplier-portal-information/))
+- [Nueces County: Nueces County document 22459 (title not shown; from purchasing manual search)](research/documents/corpus-christi/nueces-county-nueces-county-document-22459-title-not-shown-from-purchasing-manual-se.pdf) ([where it came from](https://nuecesco.com/home/showpublisheddocument/22459/636966439092930000))
+- [Nueces County: Nueces County Purchase Order Standard Terms and Conditions](research/documents/corpus-christi/nueces-county-nueces-county-purchase-order-standard-terms-and-conditions.pdf) ([where it came from](https://nuecesco.com/home/showpublisheddocument/31423/638531989855830000))
+- [Nueces County: Purchasing: description of office (web page)](research/documents/corpus-christi/nueces-county-purchasing-description-of-office-web-page.html) ([where it came from](https://www.nuecesco.com/county-services/purchasing/description-of-office))
 
 ### Dallas fort worth
 
@@ -2206,6 +2237,11 @@ Documents and web pages the research links to, kept as they were on the day. No 
 - [Wayne County Airport Authority: Procurement and Contracting Ordinance](research/documents/detroit/wayne-county-airport-authority-procurement-and-contracting-ordinance.pdf) ([where it came from](https://cdn.metroairport.com/uploads/Procurement%20and%20Contracting%20Ordinance%20Revisions%20RES%2026-93.pdf))
 - [Wayne County: Procurement FAQs](research/documents/detroit/wayne-county-procurement-faqs.html) ([where it came from](https://www.waynecountymi.gov/Government/Departments/Management-Budget/Procurement/FAQs))
 
+### El paso
+
+- [City of El Paso: City Council agenda item 6.1.1](research/documents/el-paso/city-of-el-paso-city-council-agenda-item-6-1-1.pdf) ([where it came from](https://www2.elpasotexas.gov/municipal-clerk/agenda/04-17-18/6.1.1.pdf))
+- [City of El Paso: City of El Paso Purchasing Manual](research/documents/el-paso/city-of-el-paso-city-of-el-paso-purchasing-manual.pdf) ([where it came from](https://www.elpasompo.org/media/FTASection5310/CityofElPasoPurchasingManual.pdf))
+
 ### Federal
 
 - [1122 Program (counter-drug, homeland security, emergency res: GSA 1122 Program page](research/documents/federal/1122-program-counter-drug-homeland-security-emerge-gsa-1122-program-page.html) ([where it came from](https://www.gsa.gov/buy-through-us/purchasing-programs/programs-for-state-and-local-governments/1122-program))
@@ -2469,6 +2505,16 @@ Documents and web pages the research links to, kept as they were on the day. No 
 - [Kentucky Finance and Administration Cabinet: Manual of Policies and Procedures](research/documents/kentucky/kentucky-finance-and-administration-cabinet-manual-of-policies-and-procedures.pdf) ([where it came from](https://finance.ky.gov/office-of-the-secretary/Documents/FAP%20Manual_Rev%20May%202026.pdf))
 - [KRS Chapter 45A: Kentucky Model Procurement Code section index](research/documents/kentucky/krs-chapter-45a-kentucky-model-procurement-code-section-index.html) ([where it came from](https://apps.legislature.ky.gov/law/statutes/chapter.aspx?id=37250))
 
+### Killeen temple
+
+- [City of Killeen: Doing Business with Killeen (council presentation, August 2, 2022)](research/documents/killeen-temple/city-of-killeen-doing-business-with-killeen-council-presentation-august-2-2022.pdf) ([where it came from](https://www.killeentexas.gov/627/How-to-do-Business-with-the-City))
+- [City of Killeen: Purchasing web page](research/documents/killeen-temple/city-of-killeen-purchasing-web-page.html) ([where it came from](https://killeentexas.gov/414/Purchasing))
+
+### Laredo
+
+- [City of Laredo: City of Laredo document 1856 (title not shown)](research/documents/laredo/city-of-laredo-city-of-laredo-document-1856-title-not-shown.pdf) ([where it came from](https://cityoflaredo.com/home/showpublisheddocument/1856/638106011492000000))
+- [City of Laredo: City of Laredo Vendor and Payment Guide](research/documents/laredo/city-of-laredo-city-of-laredo-vendor-and-payment-guide.pdf) ([where it came from](https://cityoflaredo.com/home/showpublisheddocument/1646/638102819673400000))
+
 ### Las vegas
 
 - [City of Henderson: Purchasing (department page)](research/documents/las-vegas/city-of-henderson-purchasing-department-page.html) ([where it came from](https://www.cityofhenderson.com/government/departments/finance/purchasing))
@@ -2477,6 +2523,12 @@ Documents and web pages the research links to, kept as they were on the day. No 
 - [City of Las Vegas: Purchasing](research/documents/las-vegas/city-of-las-vegas-purchasing.html) ([where it came from](https://www.lasvegasnevada.gov/Business/Purchasing))
 - [Clark County: Doing Business with Clark County (Purchasing and Contracts Division)](research/documents/las-vegas/clark-county-doing-business-with-clark-county-purchasing-and-contracts-division.pdf) ([where it came from](https://www.clarkcountynv.gov/assets/documents/business/business_opportunities/r-doing-business-with-clark-county-presentation-1-22-25-3.pdf))
 - [Clark County: Purchasing Fiscal Directive 6 Follow Up](research/documents/las-vegas/clark-county-purchasing-fiscal-directive-6-follow-up.pdf) ([where it came from](https://www.clarkcountynv.gov/adobe/assets/urn:aaid:aem:9d2479d6-f557-48c6-bc96-41d821194752/original/as/Purchasing-Fiscal-Directive-6-Follow-Up.pdf))
+
+### Longview
+
+- [Gregg County: How to do business (web page)](research/documents/longview/gregg-county-how-to-do-business-web-page.html) ([where it came from](https://greggcounty.texas.gov/departments/purchasing/how-to-do-business))
+- [Gregg County: Purchasing FAQs (web page)](research/documents/longview/gregg-county-purchasing-faqs-web-page.html) ([where it came from](https://greggcounty.texas.gov/departments/purchasing/faqs))
+- [Gregg County: Purchasing Manual, adopted 2021](research/documents/longview/gregg-county-purchasing-manual-adopted-2021.pdf) ([where it came from](https://greggcounty.texas.gov/assets/main/purchasing/purchasing-manual-adopted-2021.pdf))
 
 ### Los angeles
 
@@ -2575,6 +2627,10 @@ Documents and web pages the research links to, kept as they were on the day. No 
 - [Transit Authority of River City (TARC): Doing Business with TARC](research/documents/louisville/transit-authority-of-river-city-tarc-doing-business-with-tarc.html) ([where it came from](https://ridetarc.org/?p=687))
 - [Transit Authority of River City (TARC): Resolution 2025-9, Amendment 3 to TARC Procurement Policy](research/documents/louisville/transit-authority-of-river-city-tarc-resolution-2025-9-amendment-3-to-tarc-procurement-policy.pdf) ([where it came from](https://www.ridetarc.org/wp-content/uploads/2025/06/Resolution-2025-9-Procurement-Policy-2025.pdf))
 
+### Lubbock
+
+- [Lubbock County: Lubbock County Purchasing Policy](research/documents/lubbock/lubbock-county-lubbock-county-purchasing-policy.pdf) ([where it came from](https://www.lubbockcounty.gov/egov/documents/1695648082_90079.pdf))
+
 ### Maine
 
 - [Department of Education: Child nutrition procurement quick guide](research/documents/maine/department-of-education-child-nutrition-procurement-quick-guide.pdf) ([where it came from](https://www.maine.gov/doe/sites/maine.gov.doe/files/inline-files/Child%20Nutrition%20-%20Procurement%20Quick%20Guide%20-%203.16.2026.pdf))
@@ -2590,6 +2646,13 @@ Documents and web pages the research links to, kept as they were on the day. No 
 
 - [General Laws Ch 30B: Uniform Procurement Act for local governments section 1](research/documents/massachusetts/general-laws-ch-30b-uniform-procurement-act-for-local-governments-section-1.html) ([where it came from](https://malegislature.gov/Laws/GeneralLaws/PartI/TitleIII/Chapter30b/section1))
 - [General Laws Ch 40 s 4A: Intermunicipal agreements law](research/documents/massachusetts/general-laws-ch-40-s-4a-intermunicipal-agreements-law.html) ([where it came from](https://malegislature.gov/Laws/GeneralLaws/PartI/TitleVII/Chapter40/Section4A))
+
+### Mcallen
+
+- [City of McAllen: Code of Ethics (web page)](research/documents/mcallen/city-of-mcallen-code-of-ethics-web-page.html) ([where it came from](https://mcallen.net/departments/purchasing/code-of-ethics))
+- [City of McAllen: Conducting Business with the City of McAllen (web page)](research/documents/mcallen/city-of-mcallen-conducting-business-with-the-city-of-mcallen-web-page.html) ([where it came from](https://mcallen.net/departments/purchasing/city-s-bidding-portal))
+- [City of McAllen: Purchase order terms and conditions](research/documents/mcallen/city-of-mcallen-purchase-order-terms-and-conditions.pdf) ([where it came from](https://www.mcallen.net/docs/default-source/purchasing-docs/terms-_-conditions---po-10-01-2025.pdf?sfvrsn=4))
+- [City of McAllen: Purchasing department web page](research/documents/mcallen/city-of-mcallen-purchasing-department-web-page.html) ([where it came from](https://mcallen.net/departments/purchasing))
 
 ### Memphis
 
@@ -2708,6 +2771,12 @@ Documents and web pages the research links to, kept as they were on the day. No 
 
 - [Department of Education: School competitive bid dollar limits for fiscal year 2026](research/documents/michigan/department-of-education-school-competitive-bid-dollar-limits-for-fiscal-year-2026.pdf) ([where it came from](https://www.michigan.gov/mde/-/media/Project/Websites/mde/Memos/2025/10/Thresholds-for-Competitive-Bids-Posting.pdf?rev=a3c247168c334081bb2e5ea5953b5f04))
 - [Department of Technology Management and Budget: Administrative guide policy 0510 purchasing](research/documents/michigan/department-of-technology-management-and-budget-administrative-guide-policy-0510-purchasing.pdf) ([where it came from](https://www.michigan.gov/dtmb/-/media/Project/Websites/dtmb/Law-and-Policies/Admin-Guide/500/POLICY-0510-Purchasing.pdf))
+
+### Midland
+
+- [City of Midland: City of Midland document 8678 (title not shown)](research/documents/midland/city-of-midland-city-of-midland-document-8678-title-not-shown.pdf) ([where it came from](https://midlandtexas.gov/DocumentCenter/View/8678))
+- [City of Midland: Purchasing FAQ (web page)](research/documents/midland/city-of-midland-purchasing-faq-web-page.html) ([where it came from](https://golf.midlandtexas.gov/1421/Purchasing-FAQ))
+- [City of Midland: Purchasing Policy Rev 081225](research/documents/midland/city-of-midland-purchasing-policy-rev-081225.pdf) ([where it came from](https://midlandtexas.gov/DocumentCenter/View/10772/Purchasing-Policy-Rev-081225))
 
 ### Milwaukee
 
@@ -2884,6 +2953,12 @@ Documents and web pages the research links to, kept as they were on the day. No 
 - [Port Authority of New York and New Jersey: PA3764B](research/documents/new-york/port-authority-of-new-york-and-new-jersey-pa3764b.pdf) ([where it came from](https://www.panynj.gov/content/dam/port-authority/pdfs/PA3764B.pdf))
 - [Port Authority of New York and New Jersey: Procurement process, websites and portals](research/documents/new-york/port-authority-of-new-york-and-new-jersey-procurement-process-websites-and-portals.pdf) ([where it came from](https://www.panynj.gov:443/content/dam/port-authority/business-opportunities/procurement-process-websites-and-portals.pdf))
 - [State Education Department: School Purchasing Handbook](research/documents/new-york/state-education-department-school-purchasing-handbook.html) ([where it came from](https://www.p12.nysed.gov/mgtserv/purchasing/handbook.htm))
+
+### Odessa
+
+- [City of Odessa: Purchasing web page](research/documents/odessa/city-of-odessa-purchasing-web-page.html) ([where it came from](https://www.odessa-tx.gov/263/Purchasing))
+- [Ector County: Ector County Purchasing web page](research/documents/odessa/ector-county-ector-county-purchasing-web-page.html) ([where it came from](https://newtools.cira.state.tx.us/page/ector.Purchasing))
+- [Ector County: Procurement Policies and Procedures](research/documents/odessa/ector-county-procurement-policies-and-procedures.pdf) ([where it came from](https://newtools.cira.state.tx.us/upload/page/7969/docs/Purchasing/Procurement%20Policies%20and%20Procedures.pdf))
 
 ### Ohio
 
@@ -3180,6 +3255,13 @@ Documents and web pages the research links to, kept as they were on the day. No 
 
 - [Salt Lake County: Policy 7035 (title not seen)](research/documents/salt-lake-city/salt-lake-county-policy-7035-title-not-seen.pdf) ([where it came from](https://prod.saltlakecounty.gov/globalassets/1-site-files/policiesordinances/countywide/7035.pdf))
 
+### San angelo
+
+- [City of San Angelo: Purchasing web page](research/documents/san-angelo/city-of-san-angelo-purchasing-web-page.html) ([where it came from](https://cosatx.us/departments-services/purchasing))
+- [Tom Green County: Commissioners Court minutes (old; purchasing policy hit)](research/documents/san-angelo/tom-green-county-commissioners-court-minutes-old-purchasing-policy-hit.pdf) ([where it came from](https://tomgreencountytx.gov/upload/page/0128/docs/20010410cc.pdf))
+- [Tom Green County: Commissioners Court minutes (old)](research/documents/san-angelo/tom-green-county-commissioners-court-minutes-old.pdf) ([where it came from](https://www.tomgreencountytx.gov/upload/page/0128/docs/20060509cc.pdf))
+- [Tom Green County: Purchasing web page](research/documents/san-angelo/tom-green-county-purchasing-web-page.html) ([where it came from](https://www.tomgreencountytx.gov/page/pur.PurchasingHome))
+
 ### San antonio
 
 - [Bexar County: SLOVBE Program Policy and Procedures page](research/documents/san-antonio/bexar-county-slovbe-program-policy-and-procedures-page.html) ([where it came from](https://www.bexar.org/4167/SLOVBE-Program-Policy-and-Procedures))
@@ -3282,6 +3364,11 @@ Documents and web pages the research links to, kept as they were on the day. No 
 - [Sound Transit: Resolution R2025-05](research/documents/seattle/sound-transit-resolution-r2025-05.pdf)
 - [Sound Transit: Unsolicited Proposals](research/documents/seattle/sound-transit-unsolicited-proposals.pdf) ([where it came from](https://www.soundtransit.org/sites/default/files/documents/procurement-contracts-unsolicited-proposals.pdf))
 
+### Sherman denison
+
+- [Grayson County: Comprehensive Policy Code](research/documents/sherman-denison/grayson-county-comprehensive-policy-code.pdf) ([where it came from](https://www.co.grayson.tx.us/upload/page/0348/docs/Comprehensive_Policy_Code_Approved_10.02.2023.pdf))
+- [Grayson County: Grayson County Purchasing Office (web page)](research/documents/sherman-denison/grayson-county-grayson-county-purchasing-office-web-page.html) ([where it came from](https://www.co.grayson.tx.us/page/pur.home))
+
 ### St louis
 
 - [Bi-State Development Agency (Metro Transit): Collected Board Policies, Chapter 50, Purchasing](research/documents/st-louis/bi-state-development-agency-metro-transit-collected-board-policies-chapter-50-purchasing.pdf) ([where it came from](https://www.bistatedev.org/wp-content/uploads/Chapter-50-Purchasing-REVISED-CLEAN-06-24-22.pdf))
@@ -3324,6 +3411,13 @@ Documents and web pages the research links to, kept as they were on the day. No 
 - [Pinellas County: Purchasing Procedure Manual](research/documents/tampa/pinellas-county-purchasing-procedure-manual.pdf) ([where it came from](https://pinellas.gov/wp-content/uploads/2025/04/Purchasing-Manual_03-2025-1.pdf))
 - [Pinellas County: SBE procedure for professional services (CCNA)](research/documents/tampa/pinellas-county-sbe-procedure-for-professional-services-ccna.pdf) ([where it came from](https://pinellas.gov/wp-content/uploads/2026/05/SBE_CCNA_SOP.pdf))
 - [Pinellas County: Small Business Enterprise Program](research/documents/tampa/pinellas-county-small-business-enterprise-program.html) ([where it came from](https://pinellas.gov/small-business-enterprise-program/))
+
+### Texarkana
+
+- [Bowie County: Bowie County Purchasing web page](research/documents/texarkana/bowie-county-bowie-county-purchasing-web-page.html) ([where it came from](https://newtools.cira.state.tx.us/page/bowie.Purchasing))
+- [City of Texarkana: Purchasing FAQs (web page)](research/documents/texarkana/city-of-texarkana-purchasing-faqs-web-page.html) ([where it came from](https://texarkanatexas.gov/m/faq?cat=33))
+- [City of Texarkana: Purchasing Policy Manual, Updated 2025 (2025-114 EXH A)](research/documents/texarkana/city-of-texarkana-purchasing-policy-manual-updated-2025-2025-114-exh-a.docx) ([where it came from](https://texarkanatexas.gov/DocumentCenter/View/11504/Purchasing-Policy-Manual-Updated-2025))
+- [City of Texarkana: Purchasing web page](research/documents/texarkana/city-of-texarkana-purchasing-web-page.html) ([where it came from](https://texarkanatexas.gov/542/Purchasing))
 
 ### Texas
 
@@ -3376,6 +3470,12 @@ Documents and web pages the research links to, kept as they were on the day. No 
 - [16 VSA 559: School public bids law](research/documents/vermont/16-vsa-559-school-public-bids-law.html) ([where it came from](https://legislature.vermont.gov/statutes/section/16/009/00559))
 - [24 VSA Ch 121: Intermunicipal cooperation and services law](research/documents/vermont/24-vsa-ch-121-intermunicipal-cooperation-and-services-law.html) ([where it came from](https://legislature.vermont.gov/statutes/fullchapter/24/121))
 
+### Victoria
+
+- [City of Victoria: Procurement Flow Chart](research/documents/victoria/city-of-victoria-procurement-flow-chart.pdf) ([where it came from](https://victoriatx.org/DocumentCenter/View/10937/Procurement-Flow-Chart))
+- [City of Victoria: Procurement Manual](research/documents/victoria/city-of-victoria-procurement-manual.pdf) ([where it came from](https://victoriatx.org/DocumentCenter/View/4609/Procurement-Manual))
+- [City of Victoria: Procurement Quick Reference Card](research/documents/victoria/city-of-victoria-procurement-quick-reference-card.pdf) ([where it came from](https://victoriatx.org/DocumentCenter/View/5876/Procurement-Quick-Reference-Card-PDF))
+
 ### Virginia beach norfolk
 
 - [City of Chesapeake: A Guide to Procurement Information and Opportunities](research/documents/virginia-beach-norfolk/city-of-chesapeake-a-guide-to-procurement-information-and-opportunities.pdf) ([where it came from](https://chesapeakeva.biz/wp-content/uploads/2024/12/Guide-to-Procurement-Opportunities.pdf))
@@ -3384,6 +3484,10 @@ Documents and web pages the research links to, kept as they were on the day. No 
 - [City of Virginia Beach: Supplier Services](research/documents/virginia-beach-norfolk/city-of-virginia-beach-supplier-services.html) ([where it came from](https://finance.virginiabeach.gov/purchasing/supplier-services))
 - [City of Virginia Beach: Vendor Information and Opportunities](research/documents/virginia-beach-norfolk/city-of-virginia-beach-vendor-information-and-opportunities.html) ([where it came from](https://finance.virginiabeach.gov/swam-business/vendor-information-and-opportunities))
 - [Hampton Roads Transit: Procurement Policy and Procedures Manual, PRO-001 Rev. 16](research/documents/virginia-beach-norfolk/hampton-roads-transit-procurement-policy-and-procedures-manual-pro-001-rev-16.pdf) ([where it came from](https://gohrt.com/wp-content/uploads/2021/10/PRO-001-Procurement-Policy-and-Procedures-Manual-Rev.-16.pdf))
+
+### Waco
+
+- [City of Waco: Purchasing, City of Waco (web page)](research/documents/waco/city-of-waco-purchasing-city-of-waco-web-page.html) ([where it came from](https://www.waco-texas.com/purchasing-rules.asp))
 
 ### Washington
 

@@ -11392,6 +11392,1335 @@
    "asks": null
   },
   {
+   "id": "vwise-coop",
+   "state": "AZ",
+   "gov": "Valleywise Health",
+   "entity": null,
+   "use": "rule",
+   "path": "coop",
+   "name": "Co-op contracts, Valleywise Health",
+   "covers": "Valleywise can take part in a co-op agreement with other governments, outside its own bidding rules.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The agreement is with one or more governments.",
+     "quote": "with one or more governmental entities in accordance with an agreement entered into between the parties",
+     "cite": "Procurement Code § HS-803"
+    }
+   ],
+   "limits": [],
+   "approver": {
+    "text": "The Board of Directors approves the agreement.",
+    "quote": "The Board of Directors shall approve all agreements (including IGA’s) entered into pursuant to this article",
+    "cite": "Procurement Code § HS-802"
+   },
+   "papers": [],
+   "quote": "The District may participate in, sponsor, conduct or administer a Cooperative Purchasing agreement for the Procurement of any materials or Services",
+   "cite": "Procurement Code § HS-803",
+   "source": {
+    "label": "Maricopa County Special Health Care District Procurement Code",
+    "url": "https://valleywisehealth.org/wp-content/uploads/2026/08/Valleywise-Health-Procurement-Code.pdf",
+    "dated": "August 27, 2025"
+   },
+   "how": "official",
+   "asks": "Has the Board of Directors approved this co-op agreement?"
+  },
+  {
+   "id": "vwise-government",
+   "state": "AZ",
+   "gov": "Valleywise Health",
+   "entity": null,
+   "use": "rule",
+   "path": "interlocal",
+   "name": "From another government, Valleywise Health",
+   "covers": "Valleywise’s bidding rules don’t cover its contracts with other political subdivisions.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "The Board of Directors approves the agreement.",
+    "quote": "The Board of Directors shall approve all agreements (including IGA’s) entered into pursuant to this article",
+    "cite": "Procurement Code § HS-802"
+   },
+   "papers": [],
+   "quote": "Contracts between the District and other political subdivisions",
+   "cite": "Procurement Code § HS-102(B)",
+   "source": {
+    "label": "Maricopa County Special Health Care District Procurement Code",
+    "url": "https://valleywisehealth.org/wp-content/uploads/2026/08/Valleywise-Health-Procurement-Code.pdf",
+    "dated": "August 27, 2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "vwise-memberships",
+   "state": "AZ",
+   "gov": "Valleywise Health",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Professional memberships and medical research, Valleywise Health",
+   "covers": "Valleywise’s bidding rules don’t cover professional memberships or medical research projects.",
+   "things": [
+    "association membership",
+    "professional membership",
+    "medical research"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Professional association memberships and medical research projects.",
+   "cite": "Procurement Code § HS-102(B)",
+   "source": {
+    "label": "Maricopa County Special Health Care District Procurement Code",
+    "url": "https://valleywisehealth.org/wp-content/uploads/2026/08/Valleywise-Health-Procurement-Code.pdf",
+    "dated": "August 27, 2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "vwise-tissue",
+   "state": "AZ",
+   "gov": "Valleywise Health",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Blood, tissue and organs, Valleywise Health",
+   "covers": "Valleywise’s bidding rules don’t cover blood, tissue, bone marrow or organs.",
+   "things": [
+    "blood products",
+    "human tissue",
+    "bone marrow"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "The acquisition of human/synthetic blood, tissue, bone marrow, human organs, or other body parts.",
+   "cite": "Procurement Code § HS-102(B)",
+   "source": {
+    "label": "Maricopa County Special Health Care District Procurement Code",
+    "url": "https://valleywisehealth.org/wp-content/uploads/2026/08/Valleywise-Health-Procurement-Code.pdf",
+    "dated": "August 27, 2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "vwise-schools",
+   "state": "AZ",
+   "gov": "Valleywise Health",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Contracts with schools and colleges, Valleywise Health",
+   "covers": "Valleywise’s bidding rules don’t cover contracts with educational institutions.",
+   "things": [
+    "clinical training agreement",
+    "university contract"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Contracts with Educational Institutions (financial & non-financial)",
+   "cite": "Procurement Code § HS-102(B)",
+   "source": {
+    "label": "Maricopa County Special Health Care District Procurement Code",
+    "url": "https://valleywisehealth.org/wp-content/uploads/2026/08/Valleywise-Health-Procurement-Code.pdf",
+    "dated": "August 27, 2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "vwise-travel",
+   "state": "AZ",
+   "gov": "Valleywise Health",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Travel, Valleywise Health",
+   "covers": "Valleywise can buy airline tickets, car rentals and hotel rooms without bids.",
+   "things": [
+    "airline ticket",
+    "car rental",
+    "hotel room"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Look online for the lowest fare or rate that fits.",
+     "quote": "shall be procured using the internet to obtain the lowest available fare/rate meeting the District requirements",
+     "cite": "Procurement Code § HS-102(B)"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Travel and travel related services, such as airline tickets, automobile rental, and hotel/motel accommodations",
+   "cite": "Procurement Code § HS-102(B)",
+   "source": {
+    "label": "Maricopa County Special Health Care District Procurement Code",
+    "url": "https://valleywisehealth.org/wp-content/uploads/2026/08/Valleywise-Health-Procurement-Code.pdf",
+    "dated": "August 27, 2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "vwise-sole",
+   "state": "AZ",
+   "gov": "Valleywise Health",
+   "entity": null,
+   "use": "rule",
+   "path": "sole_source",
+   "name": "Only one supplier, Valleywise Health",
+   "covers": "Valleywise can award without competition when no reasonable other source exists.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The department writes down that no reasonable alternative exists.",
+     "quote": "based on written documentation submitted by the applicable Maricopa County Special Health Care District department that no reasonable alternative source exists",
+     "cite": "Procurement Code § HS-328(A)"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "A Contract may be Awarded for a material, Service, or Construction without competition",
+   "cite": "Procurement Code § HS-328",
+   "source": {
+    "label": "Maricopa County Special Health Care District Procurement Code",
+    "url": "https://valleywisehealth.org/wp-content/uploads/2026/08/Valleywise-Health-Procurement-Code.pdf",
+    "dated": "August 27, 2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "vwise-emergency",
+   "state": "AZ",
+   "gov": "Valleywise Health",
+   "entity": null,
+   "use": "rule",
+   "path": "emergency",
+   "name": "Emergencies, Valleywise Health",
+   "covers": "Valleywise can buy fast when health, safety or its own operation is under threat.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Get what competition you can, and buy only what the emergency needs.",
+     "quote": "shall be limited in time and quantity to those materials, Services or Construction necessary to satisfy the emergency need",
+     "cite": "Procurement Code § HS-329(A)"
+    }
+   ],
+   "limits": [],
+   "approver": {
+    "text": "The director up to $50,000, and the president and chief executive officer above that.",
+    "quote": "All emergency Procurements in excess of $50,000 must be approved by the Valleywise Health President and Chief Executive Officer. Those emergency Procurements not exceeding $50,000 must be approved by the Director.",
+    "cite": "Procurement Code § HS-329(B)"
+   },
+   "papers": [],
+   "quote": "the Director may make, or authorize others to make, emergency Procurements if there exists a threat to public health, welfare, property or safety",
+   "cite": "Procurement Code § HS-329(A)",
+   "source": {
+    "label": "Maricopa County Special Health Care District Procurement Code",
+    "url": "https://valleywisehealth.org/wp-content/uploads/2026/08/Valleywise-Health-Procurement-Code.pdf",
+    "dated": "August 27, 2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "mgate-coop",
+   "state": "AZ",
+   "gov": "Mesa Gateway Airport Authority",
+   "entity": null,
+   "use": "rule",
+   "path": "coop",
+   "name": "Co-op contracts, Mesa Gateway Airport Authority",
+   "covers": "The airport can use a co-op agreement in place of its own competition.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Check that the contract was meant for shared use and gives the best value.",
+     "quote": "shall exercise reasonable efforts to ensure that the original contract was solicited with the intent to be used for cooperative procurement",
+     "cite": "Policy 24-59, Cooperative Purchasing Agreements"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Documented procurement actions of this type will meet the competition requirements of this policy.",
+   "cite": "Policy 24-59, Cooperative Purchasing Agreements",
+   "source": {
+    "label": "Mesa Gateway Airport Authority Procurement Policy",
+    "url": "https://www.gatewayairport.com/wp-content/uploads/2026/07/procurement_policy.pdf",
+    "dated": null
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "mgate-members",
+   "state": "AZ",
+   "gov": "Mesa Gateway Airport Authority",
+   "entity": null,
+   "use": "rule",
+   "path": "interlocal",
+   "name": "From a member government, Mesa Gateway Airport Authority",
+   "covers": "The airport can buy services straight from a government that belongs to it.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "The purchasing director.",
+    "quote": "The Purchasing Director may purchase services from or contract directly with any member government",
+    "cite": "Policy 24-59, Purchases from Member Governments"
+   },
+   "papers": [],
+   "quote": "may purchase services from or contract directly with any member government as necessary without using a Competitive Procurement process",
+   "cite": "Policy 24-59, Purchases from Member Governments",
+   "source": {
+    "label": "Mesa Gateway Airport Authority Procurement Policy",
+    "url": "https://www.gatewayairport.com/wp-content/uploads/2026/07/procurement_policy.pdf",
+    "dated": null
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "mgate-professional",
+   "state": "AZ",
+   "gov": "Mesa Gateway Airport Authority",
+   "entity": null,
+   "use": "rule",
+   "path": "professional",
+   "name": "Professional services, Mesa Gateway Airport Authority",
+   "covers": "The airport can take one quote for professional services where competing them isn’t practical.",
+   "things": [
+    "consultant",
+    "attorney",
+    "auditor",
+    "financial advisor"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The purchasing director finds that competition isn’t practical.",
+     "quote": "may deem a professional service procurement as competition not practical because of the proprietary nature, existing experience, warranty, statutory requirements, or other relevant factors",
+     "cite": "Policy 24-59, Professional Services"
+    }
+   ],
+   "limits": [
+    {
+     "text": "Architects and engineers follow a different rule.",
+     "quote": "Professional Services (not including A/E Professional Services)",
+     "cite": "Policy 24-59, Professional Services"
+    }
+   ],
+   "approver": {
+    "text": "Over $50,000, the Board approves first.",
+    "quote": "if the services are over $50,000, Board approval will be required prior to executing a contract",
+    "cite": "Policy 24-59, Professional Services"
+   },
+   "papers": [],
+   "quote": "the requesting department may obtain one quote/proposal, ensuring pricing received is in line with expected services",
+   "cite": "Policy 24-59, Professional Services",
+   "source": {
+    "label": "Mesa Gateway Airport Authority Procurement Policy",
+    "url": "https://www.gatewayairport.com/wp-content/uploads/2026/07/procurement_policy.pdf",
+    "dated": null
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "mgate-resale",
+   "state": "AZ",
+   "gov": "Mesa Gateway Airport Authority",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Fuel and goods for resale, Mesa Gateway Airport Authority",
+   "covers": "The airport can buy fuel, oil and other goods it resells from any qualified seller.",
+   "things": [
+    "aviation fuel",
+    "jet fuel",
+    "goods for resale"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Fuel, oil, and other goods for resale may be purchased without formality from any qualified Offeror as needed to fulfill customer orders",
+   "cite": "Policy 24-59, Procurements Involving Gateway Aviation Services",
+   "source": {
+    "label": "Mesa Gateway Airport Authority Procurement Policy",
+    "url": "https://www.gatewayairport.com/wp-content/uploads/2026/07/procurement_policy.pdf",
+    "dated": null
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "mgate-dues",
+   "state": "AZ",
+   "gov": "Mesa Gateway Airport Authority",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Memberships, training and subscriptions, Mesa Gateway Airport Authority",
+   "covers": "The airport doesn’t need quotes or bids for memberships, public training or trade journals.",
+   "things": [
+    "professional membership",
+    "training seminar",
+    "conference registration",
+    "journal subscription"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Memberships in professional associations.",
+   "cite": "Policy 24-59, Purchases Excluded from Quotation/Competitive Selection",
+   "source": {
+    "label": "Mesa Gateway Airport Authority Procurement Policy",
+    "url": "https://www.gatewayairport.com/wp-content/uploads/2026/07/procurement_policy.pdf",
+    "dated": null
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "mgate-ads",
+   "state": "AZ",
+   "gov": "Mesa Gateway Airport Authority",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Advertising and sponsorships, Mesa Gateway Airport Authority",
+   "covers": "The airport doesn’t need quotes or bids for media advertising or sponsorships.",
+   "things": [
+    "newspaper advertising",
+    "radio advertising",
+    "sponsorship"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Advertisements in magazines, newspapers, or other media.",
+   "cite": "Policy 24-59, Purchases Excluded from Quotation/Competitive Selection",
+   "source": {
+    "label": "Mesa Gateway Airport Authority Procurement Policy",
+    "url": "https://www.gatewayairport.com/wp-content/uploads/2026/07/procurement_policy.pdf",
+    "dated": null
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "mgate-matching",
+   "state": "AZ",
+   "gov": "Mesa Gateway Airport Authority",
+   "entity": null,
+   "use": "rule",
+   "path": "special",
+   "name": "Matching what is already there, Mesa Gateway Airport Authority",
+   "covers": "The airport can skip competition to match furniture and fixtures, for warranty service or to keep one standard.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Get what competition you can.",
+     "quote": "All procurements completed under this Section must be conducted with as much competition as practical under the circumstances.",
+     "cite": "Policy 24-59, Impractical Procurements"
+    },
+    {
+     "text": "Write down why quotes or bids are impractical.",
+     "quote": "A written determination of the basis for the impracticality must be included in the procurement file",
+     "cite": "Policy 24-59, Impractical Procurements"
+    }
+   ],
+   "limits": [],
+   "approver": {
+    "text": "The purchasing director.",
+    "quote": "Purchasing Director may make or authorize other employees to make procurements without following this policy",
+    "cite": "Policy 24-59, Impractical Procurements"
+   },
+   "papers": [],
+   "quote": "Such examples include but are not limited to: matching existing furniture and fixtures, warranty service, and standardization.",
+   "cite": "Policy 24-59, Impractical Procurements",
+   "source": {
+    "label": "Mesa Gateway Airport Authority Procurement Policy",
+    "url": "https://www.gatewayairport.com/wp-content/uploads/2026/07/procurement_policy.pdf",
+    "dated": null
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "mgate-sole",
+   "state": "AZ",
+   "gov": "Mesa Gateway Airport Authority",
+   "entity": null,
+   "use": "rule",
+   "path": "sole_source",
+   "name": "Only one supplier, Mesa Gateway Airport Authority",
+   "covers": "The airport can buy from one source when only one can supply it, or to fit equipment it has.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Write down why only this source will do.",
+     "quote": "these circumstances must be documented",
+     "cite": "Policy 24-59, Sole Source"
+    }
+   ],
+   "limits": [],
+   "approver": {
+    "text": "The purchasing director or a designee.",
+    "quote": "The Purchasing Director or designee may then authorize a sole source procurement",
+    "cite": "Policy 24-59, Sole Source"
+   },
+   "papers": [],
+   "quote": "may then authorize a sole source procurement and waive the requirement for multiple quotes or a Competitive Procurement process",
+   "cite": "Policy 24-59, Sole Source",
+   "source": {
+    "label": "Mesa Gateway Airport Authority Procurement Policy",
+    "url": "https://www.gatewayairport.com/wp-content/uploads/2026/07/procurement_policy.pdf",
+    "dated": null
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "mgate-emergency",
+   "state": "AZ",
+   "gov": "Mesa Gateway Airport Authority",
+   "entity": null,
+   "use": "rule",
+   "path": "emergency",
+   "name": "Emergencies, Mesa Gateway Airport Authority",
+   "covers": "The airport can buy outside its policy when public health, safety or welfare is at risk.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Get what competition you can.",
+     "quote": "All procurements completed under this Section must be conducted with as much competition as practicable under the circumstances.",
+     "cite": "Policy 24-59, Emergency Procurements"
+    },
+    {
+     "text": "Put the reason in the file.",
+     "quote": "A written determination of the basis for the emergency must be included in the procurement file",
+     "cite": "Policy 24-59, Emergency Procurements"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "make emergency procurements without following this policy if a threat to the public health, safety, or welfare exists",
+   "cite": "Policy 24-59, Emergency Procurements",
+   "source": {
+    "label": "Mesa Gateway Airport Authority Procurement Policy",
+    "url": "https://www.gatewayairport.com/wp-content/uploads/2026/07/procurement_policy.pdf",
+    "dated": null
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "qcrk-coop",
+   "state": "AZ",
+   "gov": "Town of Queen Creek",
+   "entity": null,
+   "use": "rule",
+   "path": "coop",
+   "name": "Co-op contracts, Town of Queen Creek",
+   "covers": "Queen Creek can use regional and national co-ops without its own competition.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The contract was awarded through full and open competition.",
+     "quote": "shall be through Contracts awarded through full and open competition",
+     "cite": "Procurement Policy, article 9"
+    }
+   ],
+   "limits": [],
+   "approver": {
+    "text": "The purchasing agent approves each arrangement first.",
+    "quote": "must review and approve all Cooperative Purchasing arrangements before they are used",
+    "cite": "Procurement Policy, article 9"
+   },
+   "papers": [],
+   "quote": "The Town may use regional and national cooperatives when the Purchasing Agent makes a written determination that it is in the Town’s best interest.",
+   "cite": "Procurement Policy, article 9",
+   "source": {
+    "label": "Town of Queen Creek Procurement Policy",
+    "url": "https://www.queencreekaz.gov/home/showpublisheddocument/40220/638833570838300000",
+    "dated": "June 1, 2024"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "qcrk-piggyback",
+   "state": "AZ",
+   "gov": "Town of Queen Creek",
+   "entity": null,
+   "use": "rule",
+   "path": "piggyback",
+   "name": "Another agency’s contract, Town of Queen Creek",
+   "covers": "Queen Creek can use another agency’s contract when the purchasing agent finds it fits.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The other agency’s bidding meets all of the town’s rules.",
+     "quote": "the originating agency meets all the Town’s requirements in its solicitation",
+     "cite": "Procurement Policy, article 9"
+    }
+   ],
+   "limits": [],
+   "approver": {
+    "text": "The purchasing agent.",
+    "quote": "requires a written determination and checklist from the Purchasing Agent",
+    "cite": "Procurement Policy, article 9"
+   },
+   "papers": [],
+   "quote": "The usage of another entity’s Contract requires a written determination and checklist from the Purchasing Agent",
+   "cite": "Procurement Policy, article 9",
+   "source": {
+    "label": "Town of Queen Creek Procurement Policy",
+    "url": "https://www.queencreekaz.gov/home/showpublisheddocument/40220/638833570838300000",
+    "dated": "June 1, 2024"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "qcrk-insurance",
+   "state": "AZ",
+   "gov": "Town of Queen Creek",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Insurance and bonds, Town of Queen Creek",
+   "covers": "Queen Creek doesn’t have to compete insurance and bonds.",
+   "things": [
+    "insurance",
+    "surety bond"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "You may still need a purchase order.",
+     "quote": "A purchase order may still be required to process payment",
+     "cite": "Procurement Policy § 1-104"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Insurance and Bonds (see Article 5).",
+   "cite": "Procurement Policy § 1-104",
+   "source": {
+    "label": "Town of Queen Creek Procurement Policy",
+    "url": "https://www.queencreekaz.gov/home/showpublisheddocument/40220/638833570838300000",
+    "dated": "June 1, 2024"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "qcrk-art",
+   "state": "AZ",
+   "gov": "Town of Queen Creek",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Art and entertainment, Town of Queen Creek",
+   "covers": "Queen Creek doesn’t have to compete works of art, entertainment and performances.",
+   "things": [
+    "artwork",
+    "entertainer",
+    "performance"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "You may still need a purchase order.",
+     "quote": "A purchase order may still be required to process payment",
+     "cite": "Procurement Policy § 1-104"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Works of art, entertainment, or performance.",
+   "cite": "Procurement Policy § 1-104",
+   "source": {
+    "label": "Town of Queen Creek Procurement Policy",
+    "url": "https://www.queencreekaz.gov/home/showpublisheddocument/40220/638833570838300000",
+    "dated": "June 1, 2024"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "qcrk-used",
+   "state": "AZ",
+   "gov": "Town of Queen Creek",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Used equipment, Town of Queen Creek",
+   "covers": "Queen Creek doesn’t have to compete used equipment.",
+   "things": [
+    "used equipment"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "You may still need a purchase order.",
+     "quote": "A purchase order may still be required to process payment",
+     "cite": "Procurement Policy § 1-104"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Used equipment.",
+   "cite": "Procurement Policy § 1-104",
+   "source": {
+    "label": "Town of Queen Creek Procurement Policy",
+    "url": "https://www.queencreekaz.gov/home/showpublisheddocument/40220/638833570838300000",
+    "dated": "June 1, 2024"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "qcrk-dues",
+   "state": "AZ",
+   "gov": "Town of Queen Creek",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Memberships, subscriptions, training and travel, Town of Queen Creek",
+   "covers": "Queen Creek doesn’t have to compete dues, subscriptions, conventions, training and travel.",
+   "things": [
+    "membership dues",
+    "subscription",
+    "training",
+    "conference registration"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "You may still need a purchase order.",
+     "quote": "A purchase order may still be required to process payment",
+     "cite": "Procurement Policy § 1-104"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Membership dues, subscriptions, employee reimbursement, conventions, training, and travel arrangements.",
+   "cite": "Procurement Policy § 1-104",
+   "source": {
+    "label": "Town of Queen Creek Procurement Policy",
+    "url": "https://www.queencreekaz.gov/home/showpublisheddocument/40220/638833570838300000",
+    "dated": "June 1, 2024"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "qcrk-ads",
+   "state": "AZ",
+   "gov": "Town of Queen Creek",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Advertising, Town of Queen Creek",
+   "covers": "Queen Creek doesn’t have to compete advertisements in the media.",
+   "things": [
+    "newspaper advertising",
+    "radio advertising"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "You may still need a purchase order.",
+     "quote": "A purchase order may still be required to process payment",
+     "cite": "Procurement Policy § 1-104"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Advertisements in magazines, newspapers, or other media.",
+   "cite": "Procurement Policy § 1-104",
+   "source": {
+    "label": "Town of Queen Creek Procurement Policy",
+    "url": "https://www.queencreekaz.gov/home/showpublisheddocument/40220/638833570838300000",
+    "dated": "June 1, 2024"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "qcrk-resale",
+   "state": "AZ",
+   "gov": "Town of Queen Creek",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Goods for resale, Town of Queen Creek",
+   "covers": "Queen Creek doesn’t have to compete goods it buys to resell to the public.",
+   "things": [
+    "goods for resale"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "You may still need a purchase order.",
+     "quote": "A purchase order may still be required to process payment",
+     "cite": "Procurement Policy § 1-104"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Goods procured for resale to the public.",
+   "cite": "Procurement Policy § 1-104",
+   "source": {
+    "label": "Town of Queen Creek Procurement Policy",
+    "url": "https://www.queencreekaz.gov/home/showpublisheddocument/40220/638833570838300000",
+    "dated": "June 1, 2024"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "qcrk-instructors",
+   "state": "AZ",
+   "gov": "Town of Queen Creek",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Recreation instructors, Town of Queen Creek",
+   "covers": "Queen Creek doesn’t have to compete recreation program instructors.",
+   "things": [
+    "recreation instructor"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "You may still need a purchase order.",
+     "quote": "A purchase order may still be required to process payment",
+     "cite": "Procurement Policy § 1-104"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Recreational program instructors.",
+   "cite": "Procurement Policy § 1-104",
+   "source": {
+    "label": "Town of Queen Creek Procurement Policy",
+    "url": "https://www.queencreekaz.gov/home/showpublisheddocument/40220/638833570838300000",
+    "dated": "June 1, 2024"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "qcrk-software",
+   "state": "AZ",
+   "gov": "Town of Queen Creek",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Upkeep of software it already has, Town of Queen Creek",
+   "covers": "Queen Creek doesn’t have to compete ongoing maintenance and support fees for software it has already bought.",
+   "things": [
+    "software maintenance",
+    "software support renewal"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "You may still need a purchase order.",
+     "quote": "A purchase order may still be required to process payment",
+     "cite": "Procurement Policy § 1-104"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "On-going payments for fees for maintenance and support of existing software/technology which has already been purchased.",
+   "cite": "Procurement Policy § 1-104",
+   "source": {
+    "label": "Town of Queen Creek Procurement Policy",
+    "url": "https://www.queencreekaz.gov/home/showpublisheddocument/40220/638833570838300000",
+    "dated": "June 1, 2024"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "qcrk-books",
+   "state": "AZ",
+   "gov": "Town of Queen Creek",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Books and periodicals, Town of Queen Creek",
+   "covers": "Queen Creek doesn’t have to compete published books, maps, periodicals and technical pamphlets.",
+   "things": [
+    "books",
+    "maps",
+    "periodicals"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "You may still need a purchase order.",
+     "quote": "A purchase order may still be required to process payment",
+     "cite": "Procurement Policy § 1-104"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Published books, maps, periodicals, and technical pamphlets.",
+   "cite": "Procurement Policy § 1-104",
+   "source": {
+    "label": "Town of Queen Creek Procurement Policy",
+    "url": "https://www.queencreekaz.gov/home/showpublisheddocument/40220/638833570838300000",
+    "dated": "June 1, 2024"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "qcrk-professional",
+   "state": "AZ",
+   "gov": "Town of Queen Creek",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Named professionals, Town of Queen Creek",
+   "covers": "Queen Creek doesn’t have to compete accountants, lawyers, doctors and other named professionals.",
+   "things": [
+    "attorney",
+    "accountant",
+    "actuary",
+    "physician",
+    "psychologist",
+    "insurance consultant"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "You may still need a purchase order.",
+     "quote": "A purchase order may still be required to process payment",
+     "cite": "Procurement Policy § 1-104"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Professional services for real estate, accounting, actuaries, personnel, financial, and insurance consultants; psychologist, physicians, and attorneys-at-law.",
+   "cite": "Procurement Policy § 1-104",
+   "source": {
+    "label": "Town of Queen Creek Procurement Policy",
+    "url": "https://www.queencreekaz.gov/home/showpublisheddocument/40220/638833570838300000",
+    "dated": "June 1, 2024"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "qcrk-sole",
+   "state": "AZ",
+   "gov": "Town of Queen Creek",
+   "entity": null,
+   "use": "rule",
+   "path": "sole_source",
+   "name": "Only one supplier, Town of Queen Creek",
+   "covers": "Queen Creek can award without competition when only one source exists.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "The purchasing agent decides in writing, after a good faith look at sources.",
+    "quote": "when the Purchasing Agent or designee determines in writing, after conducting a good faith review of available sources",
+    "cite": "Procurement Policy § 3-106"
+   },
+   "papers": [],
+   "quote": "that there is only one source available for the required supply, service, or construction item",
+   "cite": "Procurement Policy § 3-106",
+   "source": {
+    "label": "Town of Queen Creek Procurement Policy",
+    "url": "https://www.queencreekaz.gov/home/showpublisheddocument/40220/638833570838300000",
+    "dated": "June 1, 2024"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "qcrk-emergency",
+   "state": "AZ",
+   "gov": "Town of Queen Creek",
+   "entity": null,
+   "use": "rule",
+   "path": "emergency",
+   "name": "Emergencies, Town of Queen Creek",
+   "covers": "Queen Creek can buy fast when public health, welfare or safety is under threat.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Get what competition you can.",
+     "quote": "shall be made with such competition, as is practicable under circumstances",
+     "cite": "Procurement Policy § 3-109"
+    },
+    {
+     "text": "Over $75,000, the Town Council ratifies it afterward.",
+     "quote": "In the event that the cost of the emergency is greater than $75,000, the purchase shall be taken to Council for ratification after the fact.",
+     "cite": "Procurement Policy § 3-109"
+    }
+   ],
+   "limits": [],
+   "approver": {
+    "text": "The purchasing agent.",
+    "quote": "the Purchasing Agent may make or authorize others to make emergency procurements",
+    "cite": "Procurement Policy § 3-109"
+   },
+   "papers": [],
+   "quote": "when there exists a threat to public health, welfare, or safety",
+   "cite": "Procurement Policy § 3-109",
+   "source": {
+    "label": "Town of Queen Creek Procurement Policy",
+    "url": "https://www.queencreekaz.gov/home/showpublisheddocument/40220/638833570838300000",
+    "dated": "June 1, 2024"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "apjun-contracts",
+   "state": "AZ",
+   "gov": "City of Apache Junction",
+   "entity": null,
+   "use": "rule",
+   "path": "coop",
+   "name": "Co-op and other governments’ contracts, City of Apache Junction",
+   "covers": "Apache Junction can use contracts issued by other governments and the state’s bid lists.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The other agency’s bidding was as strict as the city’s, or stricter.",
+     "quote": "which have used procurement procedures that are equal to or stricter than the provisions set forth herein",
+     "cite": "City Code § 3-7-7(H)"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "may be purchased pursuant to specifications, solicitation or contracts issued by other local, state or federal governmental entities, or through the state bid procurement lists",
+   "cite": "City Code § 3-7-7(H)",
+   "source": {
+    "label": "Apache Junction City Code, article 3-7",
+    "url": "https://www.apachejunctionaz.gov/829/Procurement-Code",
+    "dated": "September 18, 2018"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "apjun-professional",
+   "state": "AZ",
+   "gov": "City of Apache Junction",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Professional services, City of Apache Junction",
+   "covers": "Apache Junction’s bidding rules don’t cover architects, engineers, lawyers, doctors and many other professionals.",
+   "things": [
+    "architect",
+    "engineer",
+    "attorney",
+    "accountant",
+    "surveyor",
+    "appraiser",
+    "physician",
+    "veterinarian"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Professional services. Administrative or appellate hearing officers, appraisal, architectural",
+   "cite": "City Code § 3-7-7(A)",
+   "source": {
+    "label": "Apache Junction City Code, article 3-7",
+    "url": "https://www.apachejunctionaz.gov/829/Procurement-Code",
+    "dated": "September 18, 2018"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "apjun-software",
+   "state": "AZ",
+   "gov": "City of Apache Junction",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Licenses and maintenance agreements, City of Apache Junction",
+   "covers": "Apache Junction’s bidding rules don’t cover license and maintenance agreements for software and equipment.",
+   "things": [
+    "software license",
+    "software maintenance",
+    "equipment maintenance agreement"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "License and maintenance agreements relating to software and tangible public property.",
+   "cite": "City Code § 3-7-7(B)",
+   "source": {
+    "label": "Apache Junction City Code, article 3-7",
+    "url": "https://www.apachejunctionaz.gov/829/Procurement-Code",
+    "dated": "September 18, 2018"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "apjun-library",
+   "state": "AZ",
+   "gov": "City of Apache Junction",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Library materials, City of Apache Junction",
+   "covers": "Apache Junction’s bidding rules don’t cover books, audiovisual materials, periodicals and subscriptions.",
+   "things": [
+    "library books",
+    "audiovisual materials",
+    "periodicals"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Purchases of audiovisual materials, books, periodicals and subscriptions.",
+   "cite": "City Code § 3-7-7(D)",
+   "source": {
+    "label": "Apache Junction City Code, article 3-7",
+    "url": "https://www.apachejunctionaz.gov/829/Procurement-Code",
+    "dated": "September 18, 2018"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "apjun-art",
+   "state": "AZ",
+   "gov": "City of Apache Junction",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Public art, City of Apache Junction",
+   "covers": "Apache Junction’s bidding rules don’t cover public art.",
+   "things": [
+    "mural",
+    "sculpture",
+    "public art",
+    "monument"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Any painting, sculpture, mural, monument, memorial, fountain, or civic statuary",
+   "cite": "City Code § 3-7-7(E)(3)",
+   "source": {
+    "label": "Apache Junction City Code, article 3-7",
+    "url": "https://www.apachejunctionaz.gov/829/Procurement-Code",
+    "dated": "September 18, 2018"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "apjun-sole",
+   "state": "AZ",
+   "gov": "City of Apache Junction",
+   "entity": null,
+   "use": "rule",
+   "path": "sole_source",
+   "name": "Only one supplier, City of Apache Junction",
+   "covers": "Apache Junction can buy without bids when only one source has it.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Staff show that the advantages matter most to the city.",
+     "quote": "only when proven by city staff that the advantages and overriding considerations are paramount to the city’s interests",
+     "cite": "City Code § 3-7-7(F)"
+    }
+   ],
+   "limits": [],
+   "approver": {
+    "text": "The city manager or a designee.",
+    "quote": "only if the City Manager or his or her designee determines",
+    "cite": "City Code § 3-7-7(F)"
+   },
+   "papers": [],
+   "quote": "services are available from only 1 source",
+   "cite": "City Code § 3-7-7(F)",
+   "source": {
+    "label": "Apache Junction City Code, article 3-7",
+    "url": "https://www.apachejunctionaz.gov/829/Procurement-Code",
+    "dated": "September 18, 2018"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "apjun-emergency",
+   "state": "AZ",
+   "gov": "City of Apache Junction",
+   "entity": null,
+   "use": "rule",
+   "path": "emergency",
+   "name": "Emergencies, City of Apache Junction",
+   "covers": "Apache Junction can buy without bids when public health, welfare or safety is under threat, or essential equipment breaks down.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "There exists a threat to public health, welfare or safety",
+   "cite": "City Code § 3-7-7(G)",
+   "source": {
+    "label": "Apache Junction City Code, article 3-7",
+    "url": "https://www.apachejunctionaz.gov/829/Procurement-Code",
+    "dated": "September 18, 2018"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
    "id": "cac-small-works",
    "state": "CA",
    "gov": null,
@@ -34402,6 +35731,448 @@
     "label": "Barrow County Purchasing and Procurement Policy",
     "url": "https://barrowga.org/251/Purchasing-Policy-PDF",
     "dated": "April 25, 2023"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "hadcg-coop",
+   "state": "GA",
+   "gov": "Housing Authority of DeKalb County",
+   "entity": null,
+   "use": "rule",
+   "path": "coop",
+   "name": "Co-op and government agreements, Housing Authority of DeKalb County",
+   "covers": "The authority can use state or local co-op agreements for common supplies, equipment or services.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": "Written for purchases without federal money",
+   "conditions": [
+    {
+     "text": "Choose it for economy and efficiency.",
+     "quote": "shall be based on economy and efficiency",
+     "cite": "Procurement Policy, Cooperative Purchasing"
+    },
+    {
+     "text": "The agreement says who may buy, and covers inspection, payment and ending it.",
+     "quote": "the interagency agreement shall stipulate who is authorized to purchase on behalf of the participating parties",
+     "cite": "Procurement Policy, Cooperative Purchasing"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "HADC may enter into State and/or local cooperative or intergovernmental agreements to purchase or use common supplies, equipment, or services.",
+   "cite": "Procurement Policy, Cooperative Purchasing",
+   "source": {
+    "label": "Housing Authority of DeKalb County Procurement Policy, non-federal funds, Resolution 4774",
+    "url": "http://www.dekalbhousing.org/pdfs/hadc_procurement_policy_nonfederal.pdf",
+    "dated": "September 27, 2013"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "hadcg-sole",
+   "state": "GA",
+   "gov": "Housing Authority of DeKalb County",
+   "entity": null,
+   "use": "rule",
+   "path": "sole_source",
+   "name": "Only one supplier, Housing Authority of DeKalb County",
+   "covers": "The authority can buy without competition when a good faith look finds only one source.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": "Written for purchases without federal money",
+   "conditions": [
+    {
+     "text": "Put the reasons in writing.",
+     "quote": "shall be supported by a written justification for the selection of this method",
+     "cite": "Procurement Policy, Noncompetitive Proposals"
+    }
+   ],
+   "limits": [],
+   "approver": {
+    "text": "The contracting officer, in writing.",
+    "quote": "The justification shall be approved in writing by the responsible Contracting Officer.",
+    "cite": "Procurement Policy, Noncompetitive Proposals"
+   },
+   "papers": [],
+   "quote": "The item is available only from a single source, based on a good faith review of available sources",
+   "cite": "Procurement Policy, Noncompetitive Proposals",
+   "source": {
+    "label": "Housing Authority of DeKalb County Procurement Policy, non-federal funds, Resolution 4774",
+    "url": "http://www.dekalbhousing.org/pdfs/hadc_procurement_policy_nonfederal.pdf",
+    "dated": "September 27, 2013"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "hadcg-emergency",
+   "state": "GA",
+   "gov": "Housing Authority of DeKalb County",
+   "entity": null,
+   "use": "rule",
+   "path": "emergency",
+   "name": "Emergencies, Housing Authority of DeKalb County",
+   "covers": "The authority can buy without competition when health, safety or property is seriously threatened.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": "Written for purchases without federal money",
+   "conditions": [
+    {
+     "text": "Buy only what the emergency needs.",
+     "quote": "necessary simply to meet the emergency",
+     "cite": "Procurement Policy, Noncompetitive Proposals"
+    },
+    {
+     "text": "Put the reasons in writing.",
+     "quote": "shall be supported by a written justification for the selection of this method",
+     "cite": "Procurement Policy, Noncompetitive Proposals"
+    }
+   ],
+   "limits": [],
+   "approver": {
+    "text": "The contracting officer, in writing.",
+    "quote": "The justification shall be approved in writing by the responsible Contracting Officer.",
+    "cite": "Procurement Policy, Noncompetitive Proposals"
+   },
+   "papers": [],
+   "quote": "An emergency exists that seriously threatens the public health, welfare, or safety, or endangers property",
+   "cite": "Procurement Policy, Noncompetitive Proposals",
+   "source": {
+    "label": "Housing Authority of DeKalb County Procurement Policy, non-federal funds, Resolution 4774",
+    "url": "http://www.dekalbhousing.org/pdfs/hadc_procurement_policy_nonfederal.pdf",
+    "dated": "September 27, 2013"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "dougg-state",
+   "state": "GA",
+   "gov": "Douglas County",
+   "entity": null,
+   "use": "rule",
+   "path": "state",
+   "name": "State and federal contracts, Douglas County",
+   "covers": "Douglas County can buy from an existing state or federal contract without its own bids, at any price.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Buy at that contract’s price, terms and conditions, with all of its benefits.",
+     "quote": "is made pursuant to the price, terms and conditions of said contract and if the county receives all the benefits of such contract",
+     "cite": "County Code § 9-25(f)"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "without utilizing the bid procedures established herein",
+   "cite": "County Code § 9-25(f)",
+   "source": {
+    "label": "Douglas County, revisions to the purchasing article of its code",
+    "url": "https://douglascountyga.gov/DocumentCenter/View/1958/01-06-2009-Adopted-Revisions-to-the-Purchasing-Section-of-the-Code-of-Ordinances-PDF",
+    "dated": null
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "dougg-professional",
+   "state": "GA",
+   "gov": "Douglas County",
+   "entity": null,
+   "use": "rule",
+   "path": "professional",
+   "name": "Professional services, Douglas County",
+   "covers": "Douglas County’s bidding rules don’t cover services that need particular knowledge or technical skill.",
+   "things": [
+    "architect",
+    "engineer",
+    "attorney",
+    "actuary",
+    "physician",
+    "dentist",
+    "insurance consultant"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "A majority of the commissioners.",
+    "quote": "shall be approved or denied by a majority of the commissioners",
+    "cite": "County Code § 9-25(d)"
+   },
+   "papers": [],
+   "quote": "The provisions of this article are not applicable to professional services",
+   "cite": "County Code § 9-28(i)",
+   "source": {
+    "label": "Douglas County, revisions to the purchasing article of its code",
+    "url": "https://douglascountyga.gov/DocumentCenter/View/1958/01-06-2009-Adopted-Revisions-to-the-Purchasing-Section-of-the-Code-of-Ordinances-PDF",
+    "dated": null
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "dougg-sole",
+   "state": "GA",
+   "gov": "Douglas County",
+   "entity": null,
+   "use": "rule",
+   "path": "sole_source",
+   "name": "Only one supplier, Douglas County",
+   "covers": "Douglas County can skip bids when only one source can supply it.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The county attorney gives an opinion that the purchase fits this rule.",
+     "quote": "shall be accompanied by an opinion of the county attorney",
+     "cite": "County Code § 9-25(e)"
+    }
+   ],
+   "limits": [],
+   "approver": {
+    "text": "The Board of Commissioners.",
+    "quote": "may be made by the board of commissioners",
+    "cite": "County Code § 9-25(e)"
+   },
+   "papers": [],
+   "quote": "equipment is available through only one (1) source or supplier",
+   "cite": "County Code § 9-25(e)",
+   "source": {
+    "label": "Douglas County, revisions to the purchasing article of its code",
+    "url": "https://douglascountyga.gov/DocumentCenter/View/1958/01-06-2009-Adopted-Revisions-to-the-Purchasing-Section-of-the-Code-of-Ordinances-PDF",
+    "dated": null
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "dougg-emergency",
+   "state": "GA",
+   "gov": "Douglas County",
+   "entity": null,
+   "use": "rule",
+   "path": "emergency",
+   "name": "Emergencies, Douglas County",
+   "covers": "Douglas County can buy in an emergency nobody could foresee, at any price.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Get an emergency order number first if time permits.",
+     "quote": "obtain an emergency purchase order number",
+     "cite": "County Code § 9-26(b)"
+    }
+   ],
+   "limits": [],
+   "approver": {
+    "text": "The county manager or administrator.",
+    "quote": "All emergency purchases shall be approved by the county manager/administrator.",
+    "cite": "County Code § 9-26(d)"
+   },
+   "papers": [],
+   "quote": "made necessary by situations which could not be anticipated by the department head",
+   "cite": "County Code § 9-26(a)",
+   "source": {
+    "label": "Douglas County, revisions to the purchasing article of its code",
+    "url": "https://douglascountyga.gov/DocumentCenter/View/1958/01-06-2009-Adopted-Revisions-to-the-Purchasing-Section-of-the-Code-of-Ordinances-PDF",
+    "dated": null
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "brkhv-contracts",
+   "state": "GA",
+   "gov": "City of Brookhaven",
+   "entity": null,
+   "use": "rule",
+   "path": "coop",
+   "name": "Co-op and other governments’ contracts, City of Brookhaven",
+   "covers": "Brookhaven can use federal, state, county and co-op contracts without its own bids.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The contract was competitively bid in the first place.",
+     "quote": "if the contracts were originally competitively bid",
+     "cite": "Purchasing Policy, Special Types of Purchase Transactions"
+    },
+    {
+     "text": "Put the co-op and contract number on the requisition.",
+     "quote": "the contract number must be included on the purchase requisition",
+     "cite": "Purchasing Policy, Special Types of Purchase Transactions"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Purchases under these contracts may be made without public advertisement or competitive bidding if the contracts were originally competitively bid.",
+   "cite": "Purchasing Policy, Special Types of Purchase Transactions",
+   "source": {
+    "label": "City of Brookhaven Purchasing Policy",
+    "url": "https://www.brookhavenga.gov/DocumentCenter/View/850/2023-Purchasing-Policy-PDF",
+    "dated": "February 2023"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "brkhv-vehicles",
+   "state": "GA",
+   "gov": "City of Brookhaven",
+   "entity": null,
+   "use": "rule",
+   "path": "state",
+   "name": "Vehicles, City of Brookhaven",
+   "covers": "Brookhaven buys all its vehicles from Georgia’s statewide contract.",
+   "things": [
+    "pickup truck",
+    "police car",
+    "sedan",
+    "van",
+    "SUV"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "The city manager, within the budget the council approved.",
+    "quote": "The City Manager has the authority to approve this particular purchase",
+    "cite": "Purchasing Policy, Special Types of Purchase Transactions"
+   },
+   "papers": [],
+   "quote": "All vehicles will be purchased using the Georgia Statewide Contract.",
+   "cite": "Purchasing Policy, Special Types of Purchase Transactions",
+   "source": {
+    "label": "City of Brookhaven Purchasing Policy",
+    "url": "https://www.brookhavenga.gov/DocumentCenter/View/850/2023-Purchasing-Policy-PDF",
+    "dated": "February 2023"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "brkhv-maker",
+   "state": "GA",
+   "gov": "City of Brookhaven",
+   "entity": null,
+   "use": "rule",
+   "path": "special",
+   "name": "From the original maker, City of Brookhaven",
+   "covers": "Brookhaven doesn’t need bids to buy from the original manufacturer when no other source has it.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": "Only where no other source has it",
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "Over $50,000, the mayor and council.",
+    "quote": "Approval is required by Mayor and Council for purchases over $50,000.",
+    "cite": "Purchasing Policy, Special Types of Purchase Transactions"
+   },
+   "papers": [],
+   "quote": "Competitive bids are not required for purchases when the purchase is made from the original equipment manufacturer (OEM) and other sources are not available.",
+   "cite": "Purchasing Policy, Special Types of Purchase Transactions",
+   "source": {
+    "label": "City of Brookhaven Purchasing Policy",
+    "url": "https://www.brookhavenga.gov/DocumentCenter/View/850/2023-Purchasing-Policy-PDF",
+    "dated": "February 2023"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "brkhv-sole",
+   "state": "GA",
+   "gov": "City of Brookhaven",
+   "entity": null,
+   "use": "rule",
+   "path": "sole_source",
+   "name": "Only one supplier, City of Brookhaven",
+   "covers": "Brookhaven can buy from the only source with a written statement.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "Over $100,000, the mayor and council.",
+    "quote": "Approval is required by Mayor and Council for all purchases over $100,000.00.",
+    "cite": "Purchasing Policy, Special Types of Purchase Transactions"
+   },
+   "papers": [],
+   "quote": "a written statement verifying the Supplier is the only source",
+   "cite": "Purchasing Policy, Special Types of Purchase Transactions",
+   "source": {
+    "label": "City of Brookhaven Purchasing Policy",
+    "url": "https://www.brookhavenga.gov/DocumentCenter/View/850/2023-Purchasing-Policy-PDF",
+    "dated": "February 2023"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "brkhv-emergency",
+   "state": "GA",
+   "gov": "City of Brookhaven",
+   "entity": null,
+   "use": "rule",
+   "path": "emergency",
+   "name": "Emergencies, City of Brookhaven",
+   "covers": "Brookhaven can buy up to $100,000 without bids when health, safety or an essential service is at risk.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Over $100,000, use another agency’s contract.",
+     "quote": "are authorized when an existing agency contract is available for use",
+     "cite": "Purchasing Policy, Special Types of Purchase Transactions"
+    },
+    {
+     "text": "Over $100,000, the City Council ratifies it at its next meeting.",
+     "quote": "require affirmation at the next available City Council meeting for ratification of the emergency action",
+     "cite": "Purchasing Policy, Special Types of Purchase Transactions"
+    }
+   ],
+   "limits": [],
+   "approver": {
+    "text": "The city manager, before you buy.",
+    "quote": "with pre-approval of the City Manager",
+    "cite": "Purchasing Policy, Special Types of Purchase Transactions"
+   },
+   "papers": [],
+   "quote": "shall have the authority to purchase necessary goods and services with values up to $100,000 without competitive bidding",
+   "cite": "Purchasing Policy, Special Types of Purchase Transactions",
+   "source": {
+    "label": "City of Brookhaven Purchasing Policy",
+    "url": "https://www.brookhavenga.gov/DocumentCenter/View/850/2023-Purchasing-Policy-PDF",
+    "dated": "February 2023"
    },
    "how": "official",
    "asks": null

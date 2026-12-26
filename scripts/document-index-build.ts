@@ -61,6 +61,59 @@ const filesIn = (folder: string): string[] =>
 /** Every document held, as the READMEs beside them list it. */
 export const heldDocuments = () => [RULES, AGENCIES].flatMap(rowsOf);
 
+/** One metro research file, as it was stored: whom it covers, whether or not it is loaded yet. */
+export interface Received {
+  name: string;
+  states: string[];
+  agencies: { name: string; type: string; quotes: number; documents: number }[];
+}
+/** What /data needs from the folders the deployed app leaves out. */
+export interface HeldSummary {
+  documents: { used: number; held: number; saved: number; open: number; person: number };
+  states: Record<string, number>;
+  received: Received[];
+}
+export const SUMMARY_FILE = join(process.cwd(), "seed/documents-held.json");
+const plain = (s: string) => s.toLowerCase().replace(/[^a-z]+/g, " ").trim();
+
+/** Metro research stored in research/received/. The fullest copy of each area. */
+function receivedMetros(): Received[] {
+  const top = `${RESEARCH}/received`;
+  if (!existsSync(join(process.cwd(), top))) return [];
+  const codes = new Map([...NAMES].map(([code, name]) => [name, code]));
+  const out = new Map<string, Received>();
+  for (const f of filesIn(top).filter((x) => /Buying Rules by Agency\.json$/.test(x))) {
+    const j = JSON.parse(readFileSync(join(process.cwd(), top, f), "utf8")) as { metro?: string; federal_and_state?: { layer?: string }[]; agencies?: { agency: string; type?: string; exact_quotes?: unknown[] }[]; documents?: { agency?: string }[] };
+    if (!j.metro || !j.agencies) continue;
+    const states = [...new Set((j.federal_and_state ?? []).flatMap(({ layer = "" }) => (layer === FEDERAL ? [] : codes.get(layer) ?? (/\bDistrict of Columbia\b|^DC\b/.test(layer) ? "DC" : []))))];
+    const had = out.get(plain(j.metro));
+    if (had && had.agencies.length >= j.agencies.length) continue;
+    out.set(plain(j.metro), {
+      name: j.metro, states,
+      agencies: j.agencies.map((a) => ({ name: a.agency, type: a.type ?? "", quotes: a.exact_quotes?.length ?? 0, documents: j.documents?.filter((d) => d.agency === a.agency).length ?? 0 })),
+    });
+  }
+  return [...out.values()];
+}
+
+/** The same counts DOCUMENTS.md rests on, small enough to ship with the app. */
+export function heldSummary(): HeldSummary {
+  const rows = heldDocuments();
+  const links = readTable(join(process.cwd(), RESEARCH, "document-links.csv"));
+  const missing = links.filter((l) => l.saved !== "yes");
+  const states: Record<string, number> = {};
+  for (const r of rows) states[r.state] = (states[r.state] ?? 0) + 1;
+  return {
+    documents: {
+      used: rows.filter((r) => r.read).length, held: rows.length,
+      saved: new Set(links.map((l) => l.kept_at).filter((p) => p.startsWith(`${FETCHED}/`))).size,
+      open: missing.filter((l) => l.sort === "file" || l.sort === "page").length, person: missing.filter((l) => l.sort === "person").length,
+    },
+    states, received: receivedMetros(),
+  };
+}
+export const summaryText = () => `${JSON.stringify(heldSummary(), null, 1)}\n`;
+
 export function documentIndex() {
   const rows = heldDocuments();
   const listed = new Set(rows.map((r) => r.path));

@@ -3,7 +3,7 @@
 // are real and the purchases are made up.
 
 import { existsSync, readFileSync } from "node:fs";
-import { INDEX_FILE, documentIndex } from "../scripts/document-index-build";
+import { INDEX_FILE, SUMMARY_FILE, documentIndex, summaryText } from "../scripts/document-index-build";
 import { allRoutes, PATHS, deepStates, fitRoutes, limitsFor, localGovs, missingFor, routesOf, waysFor } from "../lib/buy-routes";
 import { agencyRecord } from "../lib/agency-record";
 import { ceilingOf, rulesFor, stateFigure } from "../lib/buying-rules";
@@ -390,11 +390,12 @@ export const RULE_LIMIT_CASES: Case[] = [
     canned: {},
     run: async () => {
       const { text, problems } = documentIndex();
-      return { problems: problems.join("; "), current: String(readFileSync(INDEX_FILE, "utf8") === text) };
+      return { problems: problems.join("; "), current: String(readFileSync(INDEX_FILE, "utf8") === text), counts: String(readFileSync(SUMMARY_FILE, "utf8") === summaryText()) };
     },
     expect: [
       is<S>("no file left out of its README", (v) => v.problems === ""),
       is<S>("DOCUMENTS.md to be current (npm run index:documents)", (v) => v.current === "true"),
+      is<S>("seed/documents-held.json, which /data counts from, to be current (npm run index:documents)", (v) => v.counts === "true"),
     ],
   },
   {

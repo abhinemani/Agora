@@ -14602,6 +14602,177 @@
    "asks": null
   },
   {
+   "id": "cas-statewide",
+   "state": "CA",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "state",
+   "name": "Statewide contracts, California departments",
+   "covers": "A California state department orders from a statewide contract without more quotes. Most of them must be used.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The department has purchasing authority for this kind of contract.",
+     "quote": "Departments must have purchasing authority to use LPAs for goods and services.",
+     "cite": "SCM Vol. 2 § 1602"
+    },
+    {
+     "text": "Check whether the contract must be used.",
+     "quote": "Buyers must verify the mandatory or non-mandatory status of a contract by reviewing the user instructions for each contract.",
+     "cite": "SCM Vol. 2 § 1606.1"
+    }
+   ],
+   "limits": [
+    {
+     "text": "Not for architects, engineers, lawyers or building work.",
+     "quote": "Architectural, engineering, and environmental services, legal services, and public work activities are not available on LPAs.",
+     "cite": "SCM Vol. 2 § 1602"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "Therefore, no further competition is necessary when state agencies use these contracts.",
+   "cite": "SCM Vol. 2 § 1601",
+   "source": {
+    "label": "California State Contracting Manual, Volume 2, chapter 1600, Leveraged Procurements",
+    "url": "https://www.dgs.ca.gov/PD/Resources/SCM/TOC/16/Chapter-View",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": "What does your department’s Purchasing Authority Approval Letter allow?"
+  },
+  {
+   "id": "cas-cmas-small",
+   "state": "CA",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "state",
+   "name": "California Multiple Award Schedules, under $5,000",
+   "covers": "A California state department can place an order under $5,000 on a state schedule contract with one offer.",
+   "things": [],
+   "min": null,
+   "max": 4999.99,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The department has purchasing authority for this kind of contract.",
+     "quote": "Departments must have purchasing authority to use LPAs for goods and services.",
+     "cite": "SCM Vol. 2 § 1602"
+    }
+   ],
+   "limits": [
+    {
+     "text": "Not for architects, engineers, lawyers or building work.",
+     "quote": "Architectural, engineering, and environmental services, legal services, and public work activities are not available on LPAs.",
+     "cite": "SCM Vol. 2 § 1602"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "CMAS orders valued less than $5,000 may be executed without obtaining multiple offers if fair and reasonable pricing has been established",
+   "cite": "SCM Vol. 2 § 1607.2",
+   "source": {
+    "label": "California State Contracting Manual, Volume 2, chapter 1600, Leveraged Procurements",
+    "url": "https://www.dgs.ca.gov/PD/Resources/SCM/TOC/16/Chapter-View",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": "What does your department’s Purchasing Authority Approval Letter allow?"
+  },
+  {
+   "id": "cas-cmas",
+   "state": "CA",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "state",
+   "name": "California Multiple Award Schedules, $5,000 or more",
+   "covers": "A California state department gets three offers for an order on a state schedule contract.",
+   "things": [],
+   "min": 5000,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The department has purchasing authority for this kind of contract.",
+     "quote": "Departments must have purchasing authority to use LPAs for goods and services.",
+     "cite": "SCM Vol. 2 § 1602"
+    }
+   ],
+   "limits": [
+    {
+     "text": "Not for architects, engineers, lawyers or building work.",
+     "quote": "Architectural, engineering, and environmental services, legal services, and public work activities are not available on LPAs.",
+     "cite": "SCM Vol. 2 § 1602"
+    },
+    {
+     "text": "Other services over $50,000 need the state’s approval first.",
+     "quote": "for non-IT services over $50,000, departments need DGS/PD approval",
+     "cite": "SCM Vol. 2 § 1607.2"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "Obtain 3 offers, including one CA certified SB and/or DVBE (if available)",
+   "cite": "SCM Vol. 2 § 1607.2",
+   "source": {
+    "label": "California State Contracting Manual, Volume 2, chapter 1600, Leveraged Procurements",
+    "url": "https://www.dgs.ca.gov/PD/Resources/SCM/TOC/16/Chapter-View",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": "What does your department’s Purchasing Authority Approval Letter allow?"
+  },
+  {
+   "id": "cas-coop",
+   "state": "CA",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "coop",
+   "name": "Co-op contracts, California departments",
+   "covers": "A California state department can use a multistate co-op contract that the state has signed on to.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The department has purchasing authority for this kind of contract.",
+     "quote": "Departments must have purchasing authority to use LPAs for goods and services.",
+     "cite": "SCM Vol. 2 § 1602"
+    },
+    {
+     "text": "Follow the contract’s own instructions on getting offers.",
+     "quote": "Individual User Instructions direct users on how to obtain best value offers in accordance with state policy requirements.",
+     "cite": "SCM Vol. 2 § 1601"
+    }
+   ],
+   "limits": [
+    {
+     "text": "Not for architects, engineers, lawyers or building work.",
+     "quote": "Architectural, engineering, and environmental services, legal services, and public work activities are not available on LPAs.",
+     "cite": "SCM Vol. 2 § 1602"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "State agencies may only contract with suppliers that have a valid agreement with the State of CA and must use the terms and conditions offered under those agreements.",
+   "cite": "SCM Vol. 2 § 1601",
+   "source": {
+    "label": "California State Contracting Manual, Volume 2, chapter 1600, Leveraged Procurements",
+    "url": "https://www.dgs.ca.gov/PD/Resources/SCM/TOC/16/Chapter-View",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": "Has California signed an agreement with this supplier under the co-op contract? What does your department’s Purchasing Authority Approval Letter allow?"
+  },
+  {
    "id": "den-g-pcard",
    "state": "CO",
    "gov": "City and County of Denver",
@@ -30013,6 +30184,59 @@
    "asks": null
   },
   {
+   "id": "gas-coop",
+   "state": "GA",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "coop",
+   "name": "Co-op contracts, state agencies",
+   "covers": "A Georgia state agency can buy from a co-op’s competitively bid contract after posting a public notice.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Check that no other supplier offers the same or better value.",
+     "quote": "research must be conducted to determine if other goods or service providers exist and can satisfy procurement requirements at the same or better value",
+     "cite": "GPM § 1.3.4.4, Step 1"
+    },
+    {
+     "text": "Fill in form SPD-NI007.",
+     "quote": "The procurement professional must complete form SPD-NI007.",
+     "cite": "GPM § 1.3.4.4, Step 2"
+    },
+    {
+     "text": "Post a notice: 5 business days from $25,000, and 15 calendar days from $250,000.",
+     "quote": "If the estimated contract value is $25,000 - $249,999.99, the notice is to be posted for a minimum of five (5) business days. If the estimated contract value is $250,000 or greater, the notice is to be posted for a minimum of fifteen (15) calendar days.",
+     "cite": "GPM § 1.3.4.4, Step 4"
+    }
+   ],
+   "limits": [
+    {
+     "text": "Another supplier can protest before the notice closes.",
+     "quote": "the supplier must file a protest with the State Purchasing Division Deputy Commissioner prior to the close of the cooperative notice",
+     "cite": "GPM § 1.3.4.4, Step 6"
+    }
+   ],
+   "approver": {
+    "text": "Above the agency’s own limit, the State Purchasing Division approves or makes the purchase.",
+    "quote": "the state entity must either submit the cooperative purchase to SPD State Purchasing Division for processing or request SPD State Purchasing Division ’s approval",
+    "cite": "GPM § 1.3.4.4, Step 3"
+   },
+   "papers": [],
+   "quote": "DOAS Department of Administrative Services may enter into and/or authorize state entities to enter into contracts with sources of supply established pursuant to competitive bidding conducted by other governmental entities or cooperative purchasing groups.",
+   "cite": "GPM § 1.3.4.4",
+   "source": {
+    "label": "Georgia Procurement Manual, section 1.3.4.4",
+    "url": "https://pur.doas.ga.gov/gpm/MyWebHelp/content/georgia_procurement_manual/chapter_1/13/134/1344.htm",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
    "id": "hi-small-goods",
    "state": "HI",
    "gov": null,
@@ -41553,6 +41777,170 @@
     "url": "https://app.lla.la.gov/llala.nsf/27670DBD4E563BE986257AC2004F9253/$FILE/Louisiana%20Procurement%20Code.pdf",
     "dated": "August 2026"
    },
+   "asks": null
+  },
+  {
+   "id": "las-sole",
+   "state": "LA",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "sole_source",
+   "name": "Only one supplier, state agencies",
+   "covers": "A Louisiana state agency can skip bids when a single supplier sells what it needs.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Say what the item is, why nothing else will do, and that this is the only known source.",
+     "quote": "agency’s justification must state exact item(s) they are seeking to purchase as a sole source, why no other product will be suitable or acceptable to meet their needs",
+     "cite": "Procurement Handbook § 27"
+    },
+    {
+     "text": "Get a letter from the maker with a firm price.",
+     "quote": "a firm price quote",
+     "cite": "Procurement Handbook § 27"
+    }
+   ],
+   "limits": [
+    {
+     "text": "Not if several distributors sell it.",
+     "quote": "is sold through multiple distributors, then it is not a sole source",
+     "cite": "Procurement Handbook § 27"
+    }
+   ],
+   "approver": {
+    "text": "The chief procurement officer or the head of a purchasing agency approves it.",
+    "quote": "The agency justification letter is to be approved by the Chief Procurement Officer or designee or the head of a purchasing agency",
+    "cite": "Procurement Handbook § 27"
+   },
+   "papers": [],
+   "quote": "A sole source purchase is permissible only if a requirement is available from a single supplier.",
+   "cite": "Procurement Handbook § 27",
+   "source": {
+    "label": "Louisiana Office of State Procurement, Procurement Handbook",
+    "url": "https://www.doa.la.gov/media/q05pg2ym/procurement-handbook-revised-2024.pdf",
+    "dated": "July 2024"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "las-emergency",
+   "state": "LA",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "emergency",
+   "name": "Emergencies, state agencies",
+   "covers": "A Louisiana state agency can make an emergency purchase when normal methods can’t meet the need.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Get three quotes when there is time.",
+     "quote": "Obtain quotations from three (3) or more bona fide qualified vendors when time permits.",
+     "cite": "Procurement Handbook § 7"
+    },
+    {
+     "text": "Write down why it was an emergency.",
+     "quote": "Prepare written determination of emergency.",
+     "cite": "Procurement Handbook § 7"
+    }
+   ],
+   "limits": [],
+   "approver": {
+    "text": "At $10,000 or more, the chief procurement officer or the head of the agency approves first.",
+    "quote": "procurement of $10,000 or more, the Chief Procurement Officer, head of a State Agency, or either officer’s designee shall approve",
+    "cite": "Procurement Handbook § 31"
+   },
+   "papers": [],
+   "quote": "Any State Agency may make emergency procurement of up to $10,000 when an emergency condition arises and the need cannot be met through normal procurement methods",
+   "cite": "Procurement Handbook § 31",
+   "source": {
+    "label": "Louisiana Office of State Procurement, Procurement Handbook",
+    "url": "https://www.doa.la.gov/media/q05pg2ym/procurement-handbook-revised-2024.pdf",
+    "dated": "July 2024"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "las-used",
+   "state": "LA",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "exempt",
+   "name": "Used equipment, state agencies",
+   "covers": "A Louisiana state agency can buy used equipment without the usual bids when it shows the state saves money.",
+   "things": [
+    "used equipment",
+    "used vehicle"
+   ],
+   "min": null,
+   "max": null,
+   "only": "Only used equipment, with the state’s written approval of the price",
+   "conditions": [
+    {
+     "text": "The head of the agency certifies the price, the upkeep plan and the savings.",
+     "quote": "Savings that will accrue to the State by purchasing used equipment",
+     "cite": "Procurement Handbook § 7"
+    },
+    {
+     "text": "Bidding would lose the chance to buy it.",
+     "quote": "will result in the loss of the opportunity to purchase the equipment",
+     "cite": "Procurement Handbook § 7"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Must be purchased within price range set by Director of State Procurement or the Director of Purchasing at colleges and universities",
+   "cite": "Procurement Handbook § 7",
+   "source": {
+    "label": "Louisiana Office of State Procurement, Procurement Handbook",
+    "url": "https://www.doa.la.gov/media/q05pg2ym/procurement-handbook-revised-2024.pdf",
+    "dated": "July 2024"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "las-contract",
+   "state": "LA",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "state",
+   "name": "State contracts, Louisiana agencies",
+   "covers": "A Louisiana state agency uses a required state contract where it meets the need, and may use the optional ones.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "If a required contract doesn’t fit, ask the state to agree first.",
+     "quote": "they may submit a letter of justification with approvals",
+     "cite": "Procurement Handbook § 12"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "If usage is mandatory, non-exempt agencies must use established competitive contracts if minimum requirements are met.",
+   "cite": "Procurement Handbook § 12",
+   "source": {
+    "label": "Louisiana Office of State Procurement, Procurement Handbook",
+    "url": "https://www.doa.la.gov/media/q05pg2ym/procurement-handbook-revised-2024.pdf",
+    "dated": "July 2024"
+   },
+   "how": "official",
    "asks": null
   },
   {

@@ -1361,6 +1361,12 @@
   },
   "sac-pro-small": {
    "quotes": 0
+  },
+  "cas-cmas": {
+   "quotes": 3
+  },
+  "cas-cmas-small": {
+   "quotes": 0
   }
  },
  "only": {

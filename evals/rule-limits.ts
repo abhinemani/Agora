@@ -632,7 +632,7 @@ export const RULE_LIMIT_CASES: Case[] = [
             }
         for (const e of ["municipality", "county"] as const) leaked.push(...routesOf(code, null, e).filter((r) => r.entity === "school_district" || r.schools || r.only === UNPROVEN).map((r) => r.id));
       }
-      const unread = ["IL", "NH", "WI"];
+      const unread = ["NH", "WI"];
       return {
         lent: lent.join(),
         shown: shown.join(),

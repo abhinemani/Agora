@@ -25,6 +25,7 @@
   "tx-coop": ["tx-coop"],
   "co-coop": ["co-coop-local"],
   "az-formal-county": ["azco-small"],
+  "txx-construction": ["tx-construction"],
   "tar-two": ["tar-r-two"],
   "tar-four": ["tar-r-four"],
   "tar-coop": ["tar-r-coop", "tar-r-state"],

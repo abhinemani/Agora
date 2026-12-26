@@ -3,7 +3,8 @@
 
 import Link from "next/link";
 import type { ReactNode } from "react";
-import { LaneBars, LEVEL, Words } from "./RuleStack";
+import { RuleGrid } from "./RuleGrid";
+import { LEVEL, Words } from "./RuleStack";
 import { rungAmount, type Ladder } from "@/lib/rule-lanes";
 import type { RuleLine } from "@/lib/rule-map";
 
@@ -11,7 +12,7 @@ const h2 = "font-heading text-heading-lg font-bold text-ink";
 const tag = "bg-base-lighter px-1.5 py-0.5 text-ui-4xs font-bold text-ink";
 
 export function BuyLadder({ ladder, grant, coop, grantHref, coopHref, rulesHref, keep }: { ladder: Ladder; grant: boolean; coop: boolean; grantHref: string; coopHref: string; rulesHref: string; keep?: ReactNode }) {
-  const { asker, rungs, lanes, missing } = ladder;
+  const { asker, rungs, missing } = ladder;
   const pill = (on: boolean) => `inline-flex min-h-[44px] items-center border px-3 text-ui-2xs font-bold no-underline ${on ? "border-primary bg-primary text-white" : "border-base-light bg-white text-ink hover:border-primary"}`;
   return (
     <div className="space-y-9">
@@ -40,6 +41,7 @@ export function BuyLadder({ ladder, grant, coop, grantHref, coopHref, rulesHref,
             {ladder.doubt}
           </p>
         )}
+        <RuleGrid grid={ladder.grid} coop={coop} />
         <ol data-buy-ladder className="divide-y divide-base-lighter">
           {rungs.map((r) => (
             <li key={`${r.from}${r.above}`} data-need={r.need ?? "unread"} className="grid gap-x-6 gap-y-2 px-4 py-4 sm:grid-cols-[11rem_1fr] sm:px-6">
@@ -85,10 +87,8 @@ export function BuyLadder({ ladder, grant, coop, grantHref, coopHref, rulesHref,
       )}
 
       <section>
-        <h2 className={h2}>How the rules add up</h2>
-        <p className="mb-3 mt-1 max-w-[62ch] text-body-sm text-base-darker">All three can sit on one purchase, and the strictest usually decides. Bigger purchases are to the right.</p>
-        <LaneBars lanes={lanes} />
-        <p className="mt-4">
+        <h2 className={h2}>The rules behind the picture</h2>
+        <p className="mt-3">
           <Link href={rulesHref} data-every-rule className="inline-flex min-h-[48px] items-center border border-primary px-5 text-ui-xs font-bold text-primary no-underline hover:border-primary-dark hover:text-primary-dark">
             See every rule by subject
           </Link>

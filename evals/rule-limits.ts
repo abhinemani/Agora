@@ -103,9 +103,10 @@ export const RULE_LIMIT_CASES: Case[] = [
       const listed = (...keys: string[]) => DIFFERENCES.some((d) => keys.every((k) => d.rules.includes(k)));
       const off: string[] = [];
       for (const [line, ids] of Object.entries(SAME)) {
-        const a = at.get(`policy:${line}`);
+        const a = at.get(`policy:${line}`) ?? at.get(`extra:${line}`);
         const twins = ids.map((id) => at.get(`route:${id}`));
         if (!a || twins.some((t) => !t || t.reach.state !== a.reach.state || t.reach.gov !== a.reach.gov)) off.push(`${line} has no such record`);
+        else if (a.key.startsWith("extra:") && twins.every((t) => !t!.amount)) continue;
         else if (a.amount?.from && !twins.some((t) => t!.amount?.from === a.amount!.from || t!.amount?.to === a.amount!.from) && !ids.some((id) => listed(a.key, `route:${id}`))) off.push(`${line} and its record give different amounts`);
         else if (!a.amount && a.asks?.need === "none") {
           const next = Math.min(...book.filter((r) => r.reach.gov === a.reach.gov && r.reach.state === a.reach.state && r.key.startsWith("policy:") && r.asks?.need === "quotes" && !r.money).map((r) => r.amount!.from!));

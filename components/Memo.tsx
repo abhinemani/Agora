@@ -16,6 +16,7 @@ const TAG: Record<LineStatus, { mark: string; tone: string }> = {
   needed: { mark: "→", tone: "bg-primary-lighter text-primary-darker" },
   confirm: { mark: "?", tone: "bg-warning-lighter text-warning-darker" },
   info: { mark: "i", tone: "bg-base-lightest text-base-darker" },
+  blocked: { mark: "✕", tone: "bg-error-lighter text-error-darker" },
 };
 const ORDER: LayerId[] = ["agency", "state", "contract", "money", "approval", "paperwork"];
 const H = "font-heading text-heading-md font-bold text-ink";

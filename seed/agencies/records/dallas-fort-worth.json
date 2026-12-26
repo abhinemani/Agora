@@ -4828,6 +4828,19 @@
      "read": "checked"
     },
     {
+     "id": "route:arlp-professional",
+     "topic": "exempt",
+     "text": "Arlington hires licensed professionals on competence and qualifications, not bids.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "award must be based off demonstrated competence and qualifications to perform the services, at a fair and reasonable price",
+     "cite": "Procurement Policy § 5.8",
+     "url": "https://www.arlingtontx.gov/files/assets/city/v/3/finance/documents/financial-transparency/contracts-and-procurement/procurement-policy.pdf",
+     "read": "checked"
+    },
+    {
      "id": "policy:arl-quotes",
      "topic": "amount",
      "text": "Over $3,000 and up to $50,000, the department gets at least three quotes, rotating vendors and preferring Arlington's where practical.",
@@ -7747,6 +7760,8 @@
     "file": "seed/rules/found/gov_tx_arlington.json"
    },
    "notes": [
+    "A request for proposals expected to top $1,000,000 needs the city council's approval before it goes out.",
+    "Computer systems and software need the Information Technology Department's written authorization first.",
     "Two older pages on the city's site still give $50,000 as the bid limit: its purchasing questions and answers, and its 2024 Procurement Manual. Agora uses the policy, which is newer and matches the state's current figure."
    ],
    "missing": [
@@ -7866,6 +7881,84 @@
      "approver": null,
      "quote": "Procurement may garner competition within cooperatives to obtain the best value for the City.",
      "cite": null,
+     "url": "https://content.civicplus.com/api/assets/74e2899d-9052-43db-9f37-856b40cd9b25",
+     "read": "checked"
+    },
+    {
+     "id": "route:planp-sole",
+     "topic": "special",
+     "text": "Plano can buy without bids where only one source has it, such as patented items, utilities or captive replacement parts.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "Over $100,000, the City Council approves or ratifies it.",
+     "quote": "A procurement of items that are available from only one source",
+     "cite": "Policy 330.000, section VI(C)(g)",
+     "url": "https://content.civicplus.com/api/assets/74e2899d-9052-43db-9f37-856b40cd9b25",
+     "read": "checked"
+    },
+    {
+     "id": "route:planp-emergency",
+     "topic": "special",
+     "text": "Plano can skip bids after a public calamity, to protect health or safety, or after unforeseen damage.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "Over $100,000, the City Council approves or ratifies it.",
+     "quote": "A procurement necessary to preserve or protect the public health or safety of the municipality’s residents",
+     "cite": "Policy 330.000, section VI(C)(a) to (c)",
+     "url": "https://content.civicplus.com/api/assets/74e2899d-9052-43db-9f37-856b40cd9b25",
+     "read": "checked"
+    },
+    {
+     "id": "route:planp-professional",
+     "topic": "exempt",
+     "text": "Plano hires licensed professionals on competence and qualifications, not bids.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "Over $100,000, the City Council approves or ratifies it.",
+     "quote": "they must be awarded on the basis of demonstrated competence and qualifications",
+     "cite": "Policy 330.000, section XII",
+     "url": "https://content.civicplus.com/api/assets/74e2899d-9052-43db-9f37-856b40cd9b25",
+     "read": "checked"
+    },
+    {
+     "id": "route:planp-auction",
+     "topic": "exempt",
+     "text": "Plano can buy goods without bids at a licensed auction, or from another Texas government or a federal agency.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "Over $100,000, the City Council approves or ratifies it.",
+     "quote": "At an auction by a state licensed auctioneer",
+     "cite": "Policy 330.000, section VI(C)(l)",
+     "url": "https://content.civicplus.com/api/assets/74e2899d-9052-43db-9f37-856b40cd9b25",
+     "read": "checked"
+    },
+    {
+     "id": "route:planp-electricity",
+     "topic": "exempt",
+     "text": "Plano can buy electricity without bids.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "Over $100,000, the City Council approves or ratifies it.",
+     "quote": "Electricity; or",
+     "cite": "Policy 330.000, section VI(C)(o)",
+     "url": "https://content.civicplus.com/api/assets/74e2899d-9052-43db-9f37-856b40cd9b25",
+     "read": "checked"
+    },
+    {
+     "id": "route:planp-advertising",
+     "topic": "exempt",
+     "text": "Plano can buy advertising without bids, except legal notices.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "Over $100,000, the City Council approves or ratifies it.",
+     "quote": "Advertising, other than legal notices.",
+     "cite": "Policy 330.000, section VI(C)(p)",
      "url": "https://content.civicplus.com/api/assets/74e2899d-9052-43db-9f37-856b40cd9b25",
      "read": "checked"
     },
@@ -12364,6 +12457,19 @@
      "read": "checked"
     },
     {
+     "id": "route:mesqp-professional",
+     "topic": "exempt",
+     "text": "Mesquite hires licensed professionals on competence and qualifications, not bids.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "must be obtained based on demonstrated competence and qualification and not based on competitive bids",
+     "cite": "Procurement Procedures, professional services",
+     "url": "https://intranet.cityofmesquite.com/DocumentCenter/View/3652/Procurement-Procedures",
+     "read": "checked"
+    },
+    {
      "id": "policy:msq-quotes",
      "topic": "amount",
      "text": "Over $3,000 and up to $100,000, the department collects at least three bids on company letterhead.",
@@ -15935,6 +16041,7 @@
    ],
    "waiting": null,
    "notes": [
+    "Computer equipment and supplies need the technology department's approval first.",
     "This is the October 2023 policy, and the city changed it in March 2025. State law has asked for a bid only above $100,000 since September 1, 2025, so the city's $50,000 line may have moved. Ask purchasing.",
     "Purchases over $25,000 are reported to the city council each month."
    ],
@@ -22551,6 +22658,71 @@
      "read": "checked"
     },
     {
+     "id": "route:trwdp-emergency",
+     "topic": "special",
+     "text": "The district can negotiate short contracts for repairs when an emergency threatens health or a serious loss.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "TRWD may negotiate limited duration contracts to make the necessary repairs",
+     "cite": "Purchasing and Procurement Policy § 201.13",
+     "url": "https://www.trwd.com/wp-content/uploads/2025/12/201-Board-Approved-Purchasing-Policy.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:trwdp-electricity",
+     "topic": "exempt",
+     "text": "The district can buy electricity for its own use without bids.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The Construction and Operations Committee, if the contract’s term gets longer.",
+     "quote": "TRWD is not required to advertise or seek competitive bids for the purchase of electricity for use by the District.",
+     "cite": "Purchasing and Procurement Policy § 201.13",
+     "url": "https://www.trwd.com/wp-content/uploads/2025/12/201-Board-Approved-Purchasing-Policy.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:trwdp-stormwater",
+     "topic": "exempt",
+     "text": "The district doesn’t have to bid services for meeting construction storm water rules, such as erosion control and permits.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "contracts for services related to compliance with a state or federal construction storm water requirement",
+     "cite": "Purchasing and Procurement Policy § 201.13",
+     "url": "https://www.trwd.com/wp-content/uploads/2025/12/201-Board-Approved-Purchasing-Policy.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:trwdp-auction",
+     "topic": "exempt",
+     "text": "The district can buy equipment, materials or machinery at a public auction.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "TRWD may purchase equipment, materials, or machinery at an auction that is open to the public.",
+     "cite": "Purchasing and Procurement Policy § 201.13",
+     "url": "https://www.trwd.com/wp-content/uploads/2025/12/201-Board-Approved-Purchasing-Policy.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:trwdp-professional",
+     "topic": "exempt",
+     "text": "The district hires licensed professionals on competence and qualifications, not bids.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "award a contract on the basis of demonstrated competence and qualifications to perform the services and for a fair and reasonable price",
+     "cite": "Purchasing and Procurement Policy § 201.9.2",
+     "url": "https://www.trwd.com/wp-content/uploads/2025/12/201-Board-Approved-Purchasing-Policy.pdf",
+     "read": "checked"
+    },
+    {
      "id": "policy:trw-quotes",
      "topic": "amount",
      "text": "Over $25,000 and under $150,000, the district gets three bids, which don't have to be sealed.",
@@ -22715,6 +22887,7 @@
     "file": "seed/rules/found/gov_tx_tarrant-regional-water-district.json"
    },
    "notes": [
+    "Highly technical equipment, goods or services over $50,000 are bought through a co-op, a request for proposals or sealed bids.",
     "A water district follows Water Code chapter 49, not the $100,000 limit for cities and counties."
    ],
    "missing": [

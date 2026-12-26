@@ -126,7 +126,7 @@ interface Local {
   aurora: { fit: string; rule: boolean };
   phoenix: string;
 }
-interface Routes extends Record<"chair" | "dearChair" | "laptop" | "food" | "architect" | "bottles" | "trucks" | "massChair" | "massDear" | "dakotaLaptop" | "dakotaChair" | "nebraska" | "roof" | "grader" | "bamaChair" | "bamaSmall" | "bamaSoftware" | "nevadaSoftware" | "dallasChair" | "indianaRoof" | "wisPaving" | "wisRoof" | "wisChair" | "wisCounty" | "illinoisSoftware" | "newMexico" | "nmTruck" | "granite", Record<string, string>> {
+interface Routes extends Record<"chair" | "dearChair" | "laptop" | "food" | "architect" | "planoArchitect" | "bottles" | "trucks" | "massChair" | "massDear" | "dakotaLaptop" | "dakotaChair" | "nebraska" | "roof" | "grader" | "bamaChair" | "bamaSmall" | "bamaSoftware" | "nevadaSoftware" | "dallasChair" | "indianaRoof" | "wisPaving" | "wisRoof" | "wisChair" | "wisCounty" | "illinoisSoftware" | "newMexico" | "nmTruck" | "granite", Record<string, string>> {
   unread: ReturnType<typeof waysFor>;
   setAside: string[];
   shut: string[];
@@ -1828,7 +1828,8 @@ export const CASES: Case[] = [
         dearChair: ask(aurora, "office chairs", 80000),
         laptop: ask(aurora, "laptops", 5000),
         food: ask(aurora, "catering for a council meeting", 30000),
-        architect: ask(plano, "architect", 40000),
+        architect: ask({ ...plano, name: "City of Allen" }, "architect", 40000),
+        planoArchitect: ask(plano, "architect", 40000),
         bottles: ask({ ...plano, name: "Dallas County", entity: "county" }, "water bottles", 90000),
         trucks: ask({ ...plano, name: "Dallas County", entity: "county" }, "truck repair", 90000),
         massChair: ask({ state: "MA", name: "City of Worcester", entity: "municipality" }, "office chairs", 5000),
@@ -1865,6 +1866,7 @@ export const CASES: Case[] = [
       is<Routes>("Aurora's small-purchase rule leaves technology out at any price", (v) => v.laptop["aur-small"] === "closed" && v.laptop["aur-pcard"] === "closed"),
       is<Routes>("a thing the rules name is open by name, and only for that thing", (v) => v.food["aur-x-1g"] === "open" && !("aur-x-1g" in v.chair) && !("dc-utilities" in v.bottles) && v.trucks["dc-vehicle"] === "open"),
       is<Routes>("a Texas architect is chosen on qualifications, never opened by a price quote", (v) => v.architect["tx-prof"] === "open" && v.architect["txc-small"] === "if"),
+      is<Routes>("Plano's architect follows Plano's own rule on qualifications, and price quotes still don't open it", (v) => /^(if|open)$/.test(v.planoArchitect["planp-professional"]) && v.planoArchitect["txc-small"] === "if"),
       is<Routes>("a state's own limit opens a chair under it and closes it above, for a city Agora hasn't read", (v) => v.massChair["ma-small-1"] === "open" && v.massDear["ma-small-1"] === "closed" && v.massDear["ma-small-2"] === "closed"),
       is<Routes>("South Dakota exempts laptops at any price, and not chairs", (v) => v.dakotaLaptop["sd-tech"] === "open" && !("sd-tech" in v.dakotaChair) && v.dakotaChair["sd-small-1"] === "closed"),
       is<Routes>("engineering is a professional service where the law says engineers", (v) => v.nebraska["nek-professional"] === "open" && v.nebraska["nek-small-1"] !== "open"),

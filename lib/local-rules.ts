@@ -145,7 +145,7 @@ export const LOCAL_POLICIES: LocalPolicy[] = [
       { id: "arl-coop", kind: "coop", step: "Show the co-op agreement the city council approved.", from: null, above: false, text: "The city council approves each new co-op agreement. Over $100,000, the procurement office compares prices among co-ops first.", quote: "Before entering into any new agreement, the O.P. researches and recommends cooperatives to City Council for approval.", source: ARLINGTON },
     ],
     missing: ["Which co-ops the city council has approved. The city's contract list shows 89 contracts made through one."],
-    notes: ["Two older pages on the city's site still give $50,000 as the bid limit: its purchasing questions and answers, and its 2024 Procurement Manual. Agora uses the policy, which is newer and matches the state's current figure."],
+    notes: ["A request for proposals expected to top $1,000,000 needs the city council's approval before it goes out.", "Computer systems and software need the Information Technology Department's written authorization first.", "Two older pages on the city's site still give $50,000 as the bid limit: its purchasing questions and answers, and its 2024 Procurement Manual. Agora uses the policy, which is newer and matches the state's current figure."],
   },
   {
     agency: "City of Plano", state: "TX", entity: "municipality", metro: "Dallas", read_on: "2026-12-26", main: PLANO,

@@ -1495,7 +1495,7 @@
      "set_by": [
       "local"
      ],
-     "approver": "Office of Information Technology"
+     "approver": null
     },
     {
      "amount": "From $5,000, under $50,000",
@@ -1504,7 +1504,7 @@
      "set_by": [
       "local"
      ],
-     "approver": "Office of Information Technology"
+     "approver": null
     },
     {
      "amount": "From $50,000, up to $100,000",
@@ -1513,7 +1513,7 @@
      "set_by": [
       "local"
      ],
-     "approver": "Office of Information Technology"
+     "approver": null
     },
     {
      "amount": "Over $100,000",
@@ -1538,19 +1538,6 @@
      "quote": "No formal quotations are required.",
      "cite": null,
      "url": "https://www.galvestoncountytx.gov/home/showpublisheddocument/28733/638925102302300000",
-     "read": "checked"
-    },
-    {
-     "id": "policy:glv-tech",
-     "topic": "approve",
-     "text": "The county's Office of Information Technology approves every purchase of technology or technical services, grant money included.",
-     "from": null,
-     "above": false,
-     "quotes": null,
-     "approver": "Office of Information Technology",
-     "quote": "Purchases of all technology and technical services for Galveston County, including grant-funded items, must be approved and coordinated through the Galveston County Office of Information Technology (OIT).",
-     "cite": null,
-     "url": "https://galvestoncountytx.gov/home/showpublisheddocument/16732/638155052789700000",
      "read": "checked"
     },
     {
@@ -1698,20 +1685,15 @@
      "dated": null,
      "saved_as": "research/documents/houston/galveston-county-galveston-county-purchasing-policy.pdf",
      "read": "checked"
-    },
-    {
-     "label": "Galveston County Technology Procurement Policy",
-     "url": "https://galvestoncountytx.gov/home/showpublisheddocument/16732/638155052789700000",
-     "dated": "March 24, 2023",
-     "saved_as": "research/documents/houston/galveston-county-county-purchasing-document-16732.pdf",
-     "read": "checked"
     }
    ],
    "waiting": {
     "passages": 6,
     "file": "seed/rules/found/gov_tx_galveston-county.json"
    },
-   "notes": [],
+   "notes": [
+    "For technology or technical services only, the county's Office of Information Technology approves too, grant money included (Technology Procurement Policy, March 24, 2023): \"Purchases of all technology and technical services for Galveston County, including grant-funded items, must be approved and coordinated through the Galveston County Office of Information Technology (OIT).\""
+   ],
    "missing": [
     "The county's rule on co-ops.",
     "The date of the policy."

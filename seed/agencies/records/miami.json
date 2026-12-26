@@ -149,6 +149,19 @@
      "read": "checked"
     },
     {
+     "id": "route:miad-waiver",
+     "topic": "special",
+     "text": "Miami-Dade County can skip formal bids when a waiver is in its best interest.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The purchasing department up to $250,000. The Board of County Commissioners above that.",
+     "quote": "A bid waiver is a purchase of a good or service without formal competitive bidding when it is determined to be in the best interest of the County.",
+     "cite": "Implementing Order 3-38, Bid Waivers",
+     "url": "https://documents.miamidade.gov/ao-io/IO/IO-03-38.pdf",
+     "read": "checked"
+    },
+    {
      "id": "policy:mdc-informal",
      "topic": "amount",
      "text": "Over $25,000 and up to $250,000, the county follows its purchasing office's guidelines, which allow informal bids.",

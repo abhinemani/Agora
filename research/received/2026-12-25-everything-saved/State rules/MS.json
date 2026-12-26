@@ -1,0 +1,68 @@
+{
+ "rows": [
+  [
+   "Mississippi",
+   "Cities and counties",
+   "No quotes up to $5,000. Two written bids above $5,000 and up to $75,000. Advertised bids above $75,000.",
+   "Miss. Code 31-7-13; state manual in force September 8, 2026",
+   "https://www.dfa.ms.gov/sites/default/files/Office%20of%20Purchasing,%20Travel%20and%20Fleet%20Home/Resources%20Manuals%20Guidelines/Procurement%20Manual%20Effective%209.8.2026.pdf"
+  ],
+  [
+   "Mississippi",
+   "Cities and counties",
+   "May use state cooperative contracts opened to all without a bid.",
+   "Miss. Code 31-7-13(m)(i); read December 26, 2026",
+   "https://agora.ethoslabs.us/rules/ms"
+  ],
+  [
+   "Mississippi",
+   "Cities and counties with a certified purchasing office",
+   "May use other cooperative or government contracts that the state has approved.",
+   "Miss. Code 31-7-13(m); 12 Miss. Code R. 6-2.104",
+   "https://agora.ethoslabs.us/rules/ms"
+  ],
+  [
+   "Mississippi",
+   "Cities, counties, school districts, public water districts, port authorities, public hospitals and other local public bodies",
+   "All count as governing authorities under the purchase law, so the same limits apply: two written bids above $5,000 and advertised bids above $75,000.",
+   "Miss. Code 31-7-1(b) and 31-7-13; State Auditor purchase law summary",
+   "https://www.osa.ms.gov/sites/default/files/Resources/Purchasing/Purchase_Law_Update.pdf"
+  ]
+ ],
+ "types": {
+  "city": {
+   "text": "No quotes are needed up to $5,000. Two written bids are needed above $5,000 and up to $75,000. Advertised bids are required above $75,000. State co-op contracts open to all may be used without a bid. Other co-op contracts need a certified purchasing office and state approval.",
+   "formal": 75000
+  },
+  "county": {
+   "text": "No quotes are needed up to $5,000. Two written bids are needed above $5,000 and up to $75,000. Advertised bids are required above $75,000. State co-op contracts open to all may be used without a bid. Other co-op contracts need a certified purchasing office and state approval.",
+   "formal": 75000
+  },
+  "school district": {
+   "text": "No quotes are needed up to $5,000. Two written bids are needed above $5,000 and up to $75,000. Advertised bids are required above $75,000. State co-op contracts open to all may be used without a bid. Other co-op contracts need a certified purchasing office and state approval.",
+   "formal": 75000
+  },
+  "water": {
+   "text": "No quotes are needed up to $5,000. Two written bids are needed above $5,000 and up to $75,000. Advertised bids are required above $75,000. State co-op contracts open to all may be used without a bid. Other co-op contracts need a certified purchasing office and state approval.",
+   "formal": 75000
+  },
+  "port": {
+   "text": "No quotes are needed up to $5,000. Two written bids are needed above $5,000 and up to $75,000. Advertised bids are required above $75,000. State co-op contracts open to all may be used without a bid. Other co-op contracts need a certified purchasing office and state approval.",
+   "formal": 75000
+  },
+  "hospital": {
+   "text": "No quotes are needed up to $5,000. Two written bids are needed above $5,000 and up to $75,000. Advertised bids are required above $75,000. State co-op contracts open to all may be used without a bid. Other co-op contracts need a certified purchasing office and state approval.",
+   "formal": 75000
+  },
+  "special district": {
+   "text": "No quotes are needed up to $5,000. Two written bids are needed above $5,000 and up to $75,000. Advertised bids are required above $75,000. State co-op contracts open to all may be used without a bid. Other co-op contracts need a certified purchasing office and state approval.",
+   "formal": 75000
+  },
+  "default": {
+   "text": "The Mississippi rules page does not cover this kind of agency, so its state bid limit was not checked.",
+   "formal": null,
+   "nolimit": "The Mississippi limit for this kind of agency was not checked."
+  }
+ },
+ "flags": []
+}

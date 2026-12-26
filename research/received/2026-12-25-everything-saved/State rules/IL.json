@@ -1,0 +1,94 @@
+{
+ "rows": [
+  [
+   "Illinois",
+   "Cities under 500,000 people",
+   "No state dollar limit for supplies. City ordinance sets it. Public works above $25,000 must be bid.",
+   "65 ILCS 5/8-9-1 and 8-9-2; read December 25, 2026",
+   "https://agora.ethoslabs.us/rules/il"
+  ],
+  [
+   "Illinois",
+   "Counties under 2,000,000 people",
+   "Bids are required above $30,000 for services, materials, equipment and supplies, other than professional services. For computers, software and phones the limit is $35,000.",
+   "55 ILCS 5/5-1022; read December 25, 2026",
+   "https://agora.ethoslabs.us/rules/il"
+  ],
+  [
+   "Illinois",
+   "School districts",
+   "Bids are required above $35,000 for supplies, materials and work.",
+   "105 ILCS 5/10-20.21(a), as shown in House Bill 476, 104th General Assembly",
+   "https://my.ilga.gov/ftp/legislation/104/HB/10400HB0476eng.htm"
+  ],
+  [
+   "Illinois",
+   "Any governmental unit",
+   "May buy from state contracts without breaking its own bid rules.",
+   "30 ILCS 525/4.2; read December 26, 2026",
+   "https://agora.ethoslabs.us/rules/il"
+  ],
+  [
+   "Illinois",
+   "Any governmental unit",
+   "Governments may buy together on one advertised competitive solicitation.",
+   "30 ILCS 525/2 to 525/5; read December 26, 2026",
+   "https://agora.ethoslabs.us/rules/il"
+  ],
+  [
+   "Illinois",
+   "To check in the state record",
+   "Two 2026 bills (Senate Bills 3109 and 3428) would raise the $30,000 county limit to $40,000 or $60,000. The copies read were bill drafts, and whether either passed was not confirmed.",
+   "Read December 26, 2026",
+   "https://agora.ethoslabs.us/rules/il"
+  ],
+  [
+   "Illinois",
+   "To check in the state record",
+   "The school limit of $35,000 comes from a bill that prints the section, not from the official code page, which could not be opened.",
+   "Read December 26, 2026",
+   "https://agora.ethoslabs.us/rules/il"
+  ],
+  [
+   "Illinois",
+   "To check in the state record",
+   "Chicago and Cook County bid limits were not read.",
+   "Read December 26, 2026",
+   "https://agora.ethoslabs.us/rules/il"
+  ],
+  [
+   "Illinois",
+   "To check in the state record",
+   "The rules page shows no start date for any Illinois limit.",
+   "Read December 26, 2026",
+   "https://agora.ethoslabs.us/rules/il"
+  ]
+ ],
+ "types": {
+  "city": {
+   "text": "Illinois sets no dollar limit for city supplies. City ordinance decides. Public works above $25,000 must be bid in cities under 500,000 people. Cities may use state contracts and joint bids under 30 ILCS 525.",
+   "formal": null,
+   "nolimit": "Illinois sets no dollar limit for city supplies. City ordinance decides."
+  },
+  "county": {
+   "text": "In counties under 2,000,000 people, bids are required above $30,000 for goods and most services, and above $35,000 for computers and phones. Cook County has its own rules, which were not read. Counties may use state contracts and joint bids under 30 ILCS 525.",
+   "formal": null,
+   "nolimit": "Counties other than Cook must bid above $30,000. Cook County sets its own limit."
+  },
+  "school district": {
+   "text": "Bids are required above $35,000 for supplies, materials and work, or a lower limit set by the board. State law sets no quote tier. Districts may use state contracts and joint bids under 30 ILCS 525.",
+   "formal": 35000
+  },
+  "default": {
+   "text": "The Illinois rules page does not cover this kind of agency, so its state bid limit was not checked.",
+   "formal": null,
+   "nolimit": "The Illinois limit for this kind of agency was not checked."
+  }
+ },
+ "flags": [
+  "Two 2026 bills (Senate Bills 3109 and 3428) would raise the $30,000 county limit to $40,000 or $60,000. The copies read were bill drafts, and whether either passed was not confirmed.",
+  "The school limit of $35,000 comes from a bill that prints the section, not from the official code page, which could not be opened.",
+  "Chicago and Cook County bid limits were not read.",
+  "The rules page shows no start date for any Illinois limit."
+ ]
+}

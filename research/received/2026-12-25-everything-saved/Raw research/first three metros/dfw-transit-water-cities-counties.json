@@ -1,0 +1,1704 @@
+[
+ {
+  "metro": "Dallas-Fort Worth",
+  "agency": "DART (Dallas Area Rapid Transit)",
+  "type": "transit",
+  "county": "Dallas (also serves parts of Collin, Denton and Rockwall)",
+  "doc_title": "DART Procurement Regulations (located, not read)",
+  "doc_url": "https://www.dart.org/docs/default-source/procurement/dartprocurementregulations.pdf",
+  "doc_date": "not found",
+  "doc_number": "",
+  "read_date": "2026-12-25",
+  "no_quote_limit": "not found",
+  "quotes_rule": "not found",
+  "formal_rule": "not found",
+  "approver": "not found",
+  "coops": "not found",
+  "exceptions": "not found",
+  "local_preference": "not found",
+  "federal_rule": "not found",
+  "note": "The regulations are public, but DART's robots file bars automated readers from everything under /docs/, where the regulations sit. Copies of its board papers on DART's storage address (dartorgcmsblob.dart.org) come from the same library, so they were left alone too. A person can open and save the files in a browser. DART's procurement web pages were read and state no limits. Search results show board presentations on changes to Chapters 1, 2, 4, 6, 7 and 9 and Chapters 5 to 11, so check that the saved copy of the regulations includes them.",
+  "personal_info": false,
+  "quotes": [],
+  "not_found": [
+   "All rule fields: the regulations could not be read automatically"
+  ],
+  "blocked": [
+   {
+    "link": "https://www.dart.org/docs/default-source/procurement/dartprocurementregulations.pdf",
+    "reason": "Robots file disallows /docs/ for all automated readers; the main document to save by hand"
+   },
+   {
+    "link": "https://dartorgcmsblob.dart.org/prod/docs/default-source/about-dart/(item-13)-mod-to-dart-procurement-reg-1-2-4-6-7-9_board-presentation.pdf?sfvrsn=4b5fd71a_1",
+    "reason": "Same document library, not read; board presentation on changes to the regulations"
+   },
+   {
+    "link": "https://dartorgcmsblob.dart.org/prod/docs/default-source/about-dart/(item-16)-dpr-mods-chapters-5-11_board-presentation.pdf?sfvrsn=e60ffae1_1",
+    "reason": "Same document library, not read; board presentation on changes to the regulations"
+   },
+   {
+    "link": "https://dartorgcmsblob.dart.org/prod/docs/default-source/about-dart/(item-4)-contracting-officer-authority_cotw-presentation.pdf?sfvrsn=b508273b_1",
+    "reason": "Same document library, not read; presentation on contracting officer authority"
+   }
+  ]
+ },
+ {
+  "metro": "Dallas-Fort Worth",
+  "agency": "Trinity Metro",
+  "type": "transit",
+  "county": "Tarrant",
+  "doc_title": "Committee item POM2022-13, Proposed Changes to the Trinity Metro Procurement Policy (February 14, 2022 packet), with later board packets",
+  "doc_url": "https://ridetrinitymetro.org/wp-content/uploads/2022/02/Planning-Ops-Marketing-Packet-Feb-14-2022.pdf",
+  "doc_date": "February 14, 2022",
+  "doc_number": "POM2022-13",
+  "read_date": "2026-12-25",
+  "no_quote_limit": "not found",
+  "quotes_rule": "not found",
+  "formal_rule": "$50,000 or more: formal open competition under Transportation Code Chapter 452, as stated in February 2022.",
+  "approver": "As of February 2022 the Board approved contracts of $50,000 or more and the President/CEO awarded those below $50,000. Staff proposed raising both to $250,000. The vote was not found. The September 2022 budget item says the Board approves project or capital expenditures over $250,000.",
+  "coops": "Yes, in practice. October 2025 board items buy through TIPS and a Texas DIR contract 'in accordance with Trinity Metro's Procurement Policy'. The policy's own conditions were not found.",
+  "exceptions": "not found",
+  "local_preference": "not found",
+  "federal_rule": "The 2022 item notes the federal simplified-acquisition threshold rose from $150,000 to $250,000. The policy's own federal limits were not found.",
+  "note": "The procurement policy itself is not posted; searches found only board and committee packets. Everything here predates September 1, 2025 except the October 2025 items. The $50,000 figure is from state transit law (Chapter 452), so whether the later state change applies was not checked. Later quotes: September 26, 2022 packet (https://ridetrinitymetro.org/wp-content/uploads/2022/09/Board-Packet-September-26-2022.pdf) and October 20, 2025 packet (https://ridetrinitymetro.org/wp-content/uploads/2025/10/Board-Packet-October-20-2025_FINAL.pdf).",
+  "personal_info": true,
+  "quotes": [
+   {
+    "topic": "Formal bid",
+    "section": "POM2022-13",
+    "page": "49 of packet",
+    "text": "However, due to restrictions under state law, contracts and purchase orders involving expenditures of $50,000 or more will continue to follow the formal open competitive procurement requirements under Chapter 452 of the Texas Transportation Code."
+   },
+   {
+    "topic": "Who approves",
+    "section": "POM2022-13",
+    "page": "49 of packet",
+    "text": "The current Trinity Metro Procurement Policy requires Board approval to award contracts where the aggregate amount of the contract and or purchase order is $50,000 or greater."
+   },
+   {
+    "topic": "Who approves",
+    "section": "POM2022-13",
+    "page": "49 of packet",
+    "text": "Contracts and purchase orders less than $50,000 may be awarded by the President/CEO as long as they are within operating or capital budgeted amounts approved by the Board."
+   },
+   {
+    "topic": "Who approves",
+    "section": "POM2022-13",
+    "page": "49 of packet",
+    "text": "To align Trinity Metro's procurement and contracting practices with those of other federal-funded transit agencies, the Procurement Department recommends amending the Procurement Policy to increase the threshold amount for Board approval from $50,000 to $250,000, and that the President and Chief Executive Officer threshold amount for the execution of contracts, purchase orders, change orders and related documents be increased from $50,000 to $250,000."
+   },
+   {
+    "topic": "Who approves",
+    "section": "Board packet, Sept 26, 2022, BA2022-52, item 9",
+    "page": "24 of packet",
+    "text": "The Board will approve all project or capital expenditures before the amounts are committed [...] if the total for the project or expenditure exceeds $250,000"
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "Board packet, Oct 20, 2025, BA2026-1",
+    "page": "43 of packet",
+    "text": "In accordance with Trinity Metro's Procurement Policy, the quotation for Microsoft Office 365 was obtained using The lnterlocal Purchasing System (TIPS), a governmental cooperative purchasing program. The solicitation for TIPS Contract Number 210101 complies with the purchasing requirements of open and fair competition."
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "Board packet, Oct 20, 2025, BA2026-2",
+    "page": "44 of packet",
+    "text": "In accordance with Trinity Metro's Procurement Policy, the quotation for server replacement was obtained using a Texas Department of Information Resources Cooperative Contract. The solicitation for DIR-CPO-5371 complies with the purchasing requirements of open and fair competition."
+   },
+   {
+    "topic": "Federal money",
+    "section": "POM2022-13",
+    "page": "49 of packet",
+    "text": "Revisions included but were not limited to raising the federal simplified acquisition threshold [...] from $150,000 to $250,000."
+   }
+  ],
+  "not_found": [
+   "The procurement policy itself",
+   "No-quote limit",
+   "Quotes rule",
+   "Board vote on the 2022 change to $250,000",
+   "Exceptions",
+   "Local preference",
+   "Conditions for co-op use"
+  ],
+  "blocked": []
+ },
+ {
+  "metro": "Dallas-Fort Worth",
+  "agency": "Denton County Transportation Authority (DCTA)",
+  "type": "transit",
+  "county": "Denton",
+  "doc_title": "Denton County Transportation Authority Procurement Policy and Procedures Manual",
+  "doc_url": "https://www.dcta.net/sites/default/files/2022-01/Procurement%20Policy%20and%20Procedures%20Manual%2012-29-21.pdf",
+  "doc_date": "Revised December 2021",
+  "doc_number": "",
+  "read_date": "2026-12-25",
+  "no_quote_limit": "$10,000 or less is a micro-purchase. Competitive quotes may be skipped, but then purchases must be spread among qualified suppliers and the price documented as fair and reasonable.",
+  "quotes_rule": "$10,001 to $49,999: Procurement runs a request for quotes, using a process similar to sealed bids or proposals.",
+  "formal_rule": "Estimated cost of $50,000 or greater: competitive sealed bids, or competitive sealed proposals when Procurement finds in writing that bidding is not practicable or advantageous.",
+  "approver": "$75,000 or less and within the approved budget: CEO or designee. More than $75,000: Board of Directors. Personal or professional services of $50,000 or less: CEO or designee. Emergency purchases: CEO, with approval at a later Board meeting.",
+  "coops": "Yes. The manual says DCTA encourages use of existing state contracts and local intergovernmental agreements, allows use of another agency's contract options (terms must be substantially similar and the option price better than the market; if the lead agency never evaluated the options, it counts as sole source), and allows joint purchasing agreements that comply with the manual and with local, state and federal requirements. The manual text read names no co-ops. DCTA's October 23, 2025 board packet shows it buying through TIPS and through a Washington State bus contract.",
+  "exceptions": "State law list in Section 2-101: contracts of $50,000 or less, one source, emergencies, personal or professional services, borrowing, land, auctions, electricity and others. Sole source needs a written finding by the Manager of Contracts and Procurement; federally funded sole source needs added documentation.",
+  "local_preference": "The manual states that federal guidelines prohibit in-state or local geographic preferences in evaluating bids. Location may be a selection criterion for architectural and engineering services.",
+  "federal_rule": "The $10,000 micro-purchase limit does not apply to federally funded construction-related purchases of $2,000 or greater. An independent cost estimate is needed for any purchase over $250,000. No separate simplified-acquisition limit was found in the part read.",
+  "note": "The document predates September 1, 2025, when Texas raised its general bid limit from $50,000 to $100,000. DCTA is governed by Transportation Code Section 460.406, quoted in the manual at $50,000. No newer manual was found after two searches; DCTA's January 2023 'How to do Business' sheet repeats the same tiers. A March 2026 board packet refers to an existing CEO signature authority without stating the amount. The manual refers to Resolution R 19-03 'as amended' for additional CEO authority, which was not found. The last two quotes under co-ops come from the October 23, 2025 board packet (https://dcta.net/wp-content/uploads/2026/09/2025-10-23-DCTA-FINAL-Agenda-Packet-309pm.pdf), not the manual; that packet contains personal names, the manual does not.",
+  "personal_info": true,
+  "quotes": [
+   {
+    "topic": "No quotes",
+    "section": "2-108(2)",
+    "page": "20",
+    "text": "The Manager of Contracts and Procurement shall adopt operational procedures for making micro-purchases of $10,000 or less."
+   },
+   {
+    "topic": "No quotes",
+    "section": "2-108(2)",
+    "page": "20",
+    "text": "If competitive quotes are not obtained for the purchase an equitable distribution must be made to qualified suppliers."
+   },
+   {
+    "topic": "No quotes",
+    "section": "2-108(2)",
+    "page": "20",
+    "text": "The Department shall document the determination that the price is fair and reasonable and the methodology of the determination."
+   },
+   {
+    "topic": "Quotes",
+    "section": "2-108(1)",
+    "page": "20",
+    "text": "Any contract not exceeding $49,999 may be made in accordance with the small purchase procedures authorized in this Section."
+   },
+   {
+    "topic": "Quotes",
+    "section": "2-108(3)",
+    "page": "20-21",
+    "text": "Small Purchases $10,001 - $49,999 [...] Procurement shall conduct a request for quotes and include all required contract clauses, federal clauses and certifications as required. The process for small purchases shall follow a process similar to the sealed bid or proposal processes."
+   },
+   {
+    "topic": "Formal bid",
+    "section": "2-101(1)",
+    "page": "10",
+    "text": "Pursuant to Section 460.406 of the Texas Transportation Code, DCTA may not award a contract for construction, services, or property, other than real property, except through the solicitation of competitive sealed bids or proposals ensuring full and open competition."
+   },
+   {
+    "topic": "Formal bid",
+    "section": "2-102(1)",
+    "page": "11",
+    "text": "All procurements estimated at a cost of $50,000 or greater shall be awarded by competitive sealed bidding except as otherwise provided in Section 2-101."
+   },
+   {
+    "topic": "Formal bid",
+    "section": "2-103(1)",
+    "page": "12",
+    "text": "When Procurement determines in writing that the use of competitive sealed bidding is either not practicable or not advantageous to DCTA, a contract may be entered into by use of the competitive sealed proposals or request for proposal method."
+   },
+   {
+    "topic": "Who approves",
+    "section": "2-301 table",
+    "page": "28",
+    "text": "$75,000 or less and within approved budget limit [...] Chief Executive Officer or designee"
+   },
+   {
+    "topic": "Who approves",
+    "section": "2-301 table",
+    "page": "28",
+    "text": "More than $75,000 [...] Board of Directors"
+   },
+   {
+    "topic": "Who approves",
+    "section": "2-301 table",
+    "page": "28",
+    "text": "Personal or Professional services $50,000 or less [...] Chief Executive Officer or designee"
+   },
+   {
+    "topic": "Who approves",
+    "section": "2-301 table",
+    "page": "28",
+    "text": "Emergency Procurement [...] Chief Executive Officer with approval at subsequent Board meeting"
+   },
+   {
+    "topic": "Who approves",
+    "section": "2-301(1)",
+    "page": "28",
+    "text": "(Refer to Resolution No. R 19-03 as amended for additional authority of the Chief Executive Officer.)"
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "2-120",
+    "page": "25",
+    "text": "DCTA may find it advantageous to use existing contract rights and may use existing contracts if certain conditions are met. DCTA encourages the use of existing contracts with the state and other local intergovernmental agreements"
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "2-120(1)",
+    "page": "25-26",
+    "text": "DCTA may use contract options held by another agency with the following limitations: (a) DCTA shall ensure the terms and conditions of the options sought are substantially similar to the terms and conditions as stated in the original contract at the time it was awarded. (b) DCTA shall determine that the option price is better than pricing available in the marketplace. (c) Award shall be treated as sole source procurement if the awarding agency failed to evaluate the options at the time the original contract was awarded."
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "6-101",
+    "page": "36",
+    "text": "DCTA may enter into agreements with other businesses, state governments, federal governments, local and city governments for procurements made jointly, so long as purchases executed are in the best interest of DCTA. All such purchases shall comply with this policy, and all applicable local, state, and/or federal requirements."
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "Board packet, Oct 23, 2025 (Sept 24 minutes)",
+    "page": "16 of packet",
+    "text": "using The Interlocal Purchasing System (TIPS) Cooperative Contract #220105 with Vertosoft, LLC"
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "Board packet, Oct 23, 2025, Regular Agenda Item 2",
+    "page": "26 of packet",
+    "text": "The procurement method for these vehicles utilizes Washington State's Contract #06719-01."
+   },
+   {
+    "topic": "Exceptions",
+    "section": "2-101(1)",
+    "page": "10",
+    "text": "However, the Board may authorize the negotiation of a contract without competitive sealed bids or proposals if: (a) the aggregate amount involved in the contract is $50,000 or less; (b) the contract is for services or property for which there is only one source or for which it is otherwise impracticable to obtain competition; (c) the contract is to respond to an emergency for which the public exigency does not permit the delay incident to the competitive process; (d) the contract is for personal or professional services or services which competitive bidding is precluded by law;"
+   },
+   {
+    "topic": "Exceptions",
+    "section": "2-101(1)",
+    "page": "10",
+    "text": "(f) the contract is for the purchase of land or a right-of-way; [...] (j) the contract is for the purchase of electricity; or"
+   },
+   {
+    "topic": "Exceptions",
+    "section": "2-109",
+    "page": "21",
+    "text": "A contract may be awarded without competition when the Manager of Contracts and Procurement determines in writing, after conducting a good faith review of available sources, that there is only one source due to patents, copyright, secret processes, or natural monopolies for the required supply, service, or construction item."
+   },
+   {
+    "topic": "Exceptions",
+    "section": "2-113",
+    "page": "22",
+    "text": "Emergency procurements at or above Board approval shall be approved by the Board as soon as possible."
+   },
+   {
+    "topic": "Local preference",
+    "section": "2-115(6)",
+    "page": "23",
+    "text": "Federal guidelines prohibit the use of statutorily or administratively imposed in-state or local geographical preferences in the evaluation of bids or proposals unless federal statues expressly mandate or encourage preference."
+   },
+   {
+    "topic": "Local preference",
+    "section": "2-104(7)(d)",
+    "page": "16",
+    "text": "If the award is for architectural, engineering and related services a geographic location may be a selection criterion if an appropriate number of qualified firms are eligible to compete for the contract in view of the nature and size of the project."
+   },
+   {
+    "topic": "Federal money",
+    "section": "2-108(2)",
+    "page": "20",
+    "text": "The Micro-purchase limit does not apply to federally funded construction related purchases of $2,000 or greater."
+   },
+   {
+    "topic": "Federal money",
+    "section": "2-115(2)",
+    "page": "23",
+    "text": "Independent costs estimates must be developed and documented in the procurement file prior to the receipt of bids, pricing for sole source and based on the requirements of the guiding FTA Circulars and federal regulations for any purchase exceeding $250,000.00."
+   }
+  ],
+  "not_found": [
+   "Simplified-acquisition limit for federal money",
+   "Resolution R 19-03 and its amendments (CEO authority)",
+   "A manual newer than December 2021"
+  ],
+  "blocked": [
+   {
+    "link": "https://www.dcta.net/sites/default/files/2026-10/2026-10-22%20FINAL%20Board%20Agenda%20Meeting%20Packet%20804am.pdf",
+    "reason": "Site returned an error; may show newer procurement limits"
+   },
+   {
+    "link": "https://www.dcta.net/sites/default/files/2026-07/2026-07-23%20FINAL%20Board%20Meeting%20Agenda%20Packet%20151pm.pdf",
+    "reason": "Site returned an error; may show newer procurement limits"
+   }
+  ]
+ },
+ {
+  "metro": "Dallas-Fort Worth",
+  "agency": "North Texas Municipal Water District",
+  "type": "water",
+  "county": "Collin (headquarters; serves several counties)",
+  "doc_title": "NTMWD Finance Policies Manual, Section 6 Procurement Policy (with Board Policies Manual, Sections 8.4-8.5)",
+  "doc_url": "https://www.ntmwd.com/DocumentCenter/View/1844/Finance-Policies-Manual-PDF",
+  "doc_date": "Adopted September 2023; amended September 2024, September 2025 and September 2026",
+  "doc_number": "",
+  "read_date": "2026-12-25",
+  "no_quote_limit": "$0.01 to $2,999.99: quotes are encouraged but not required.",
+  "quotes_rule": "$3,000 to $99,999.99: written quotes from at least three sources unless exempt. Limits apply to combined spending with one supplier, or in one category, over a fiscal year.",
+  "formal_rule": "$100,000 or more: the Procurement Department runs the competitive process and awards by written contract or purchase order. Construction expenditures of $25,000 and above also go through the Procurement Department.",
+  "approver": "Signature authority for items in the Board-approved operating budget: $250,000 or more, Executive Director/General Manager or designee; up to $249,999.99, Assistant General Managers; up to $49,999.99, Directors. For expenditures not in the operating budget (Board Policies Manual 8.4): below $100,000, Executive Director; $100,000 to $500,000, Board consent agenda; above $500,000, individual Board item.",
+  "coops": "Yes. NTMWD takes part in local, state and national cooperatives. At $100,000 or more the Procurement Department must get competition within the co-ops; departments must also do so below that. Agreements must be reviewed by the Procurement Manager and entered through the Procurement Department, and a program not on the approved list needs review and authorization first. Co-op contracts may not be used for construction projects needing sealed plans and specifications. The approved list is on an internal page, so no co-op is named.",
+  "exceptions": "Emergency spending, personal, professional or planning services, land or right-of-way, utilities, advertising other than legal notices, and sole or single source. Other exceptions need written approval by an Assistant General Manager or the Executive Director/General Manager.",
+  "local_preference": "not found (no local preference language in the part read)",
+  "federal_rule": "No micro-purchase or simplified-acquisition limits stated. Departments follow NTMWD's and the grantor's procurement rules, and federal grants must meet the Uniform Grant Guidance.",
+  "note": "Current: the manual was amended September 2026 and already uses the $100,000 limit. The supplier guide from 2023 was not used because this manual is newer. The Board Policies Manual is dated September 2026: https://ntmwd.com/DocumentCenter/View/221/Board-Policies-Manual-PDF. Page numbers follow the manual's contents table; the read-out differed by one page in places.",
+  "personal_info": false,
+  "quotes": [
+   {
+    "topic": "No quotes",
+    "section": "6.6(5)",
+    "page": "28",
+    "text": "For Purchases between $0.01 and $2,999.99 a. User departments shall seek a source with fair and reasonable pricing, competitive quotations are encouraged, but are not required."
+   },
+   {
+    "topic": "Quotes",
+    "section": "6.6(4)",
+    "page": "27",
+    "text": "For Procurements between $3,000.00 and $99,999.99 a. User departments must receive price quotations in writing from a minimum of three sources unless subject to an exemption."
+   },
+   {
+    "topic": "Quotes",
+    "section": "6.6(2)",
+    "page": "27",
+    "text": "NTMWD has a cumulative spend competition threshold that applies to all expenditures. Purchases with any one supplier, or category of spend, regardless of general ledger accounts, are subject to the thresholds in Section 6.6 over a single fiscal year period."
+   },
+   {
+    "topic": "Formal bid",
+    "section": "6.6(3)",
+    "page": "27",
+    "text": "For Procurements of $100,000.00 or more a. The Procurement Department will facilitate the appropriate competitive process and award via written contract and/or purchase order."
+   },
+   {
+    "topic": "Formal bid",
+    "section": "6.6(3)(a)(i)",
+    "page": "27",
+    "text": "The standard duration for a contract without reissuing a competitive solicitation is five years. This includes renewal and/or extension periods."
+   },
+   {
+    "topic": "Formal bid",
+    "section": "6.5(1)(d)",
+    "page": "27",
+    "text": "Construction expenditures of $25,000.00 and above will be facilitated through the Procurement Department."
+   },
+   {
+    "topic": "Who approves",
+    "section": "6.4(1)(a)",
+    "page": "26",
+    "text": "Signature authority of $250,000 or more is granted to the Executive Director/General Manager, or their designee."
+   },
+   {
+    "topic": "Who approves",
+    "section": "6.4(1)(b)",
+    "page": "26",
+    "text": "Signature authority up to $ 249,999.99 is granted to Assistant General Managers for contracts that fall within their respective areas of oversight."
+   },
+   {
+    "topic": "Who approves",
+    "section": "6.4(1)(c)",
+    "page": "26",
+    "text": "Signature authority up to $49,999.99 is granted to Directors for contracts that fall within their respective areas of oversight."
+   },
+   {
+    "topic": "Who approves",
+    "section": "Board Policies Manual 8.4",
+    "page": "22",
+    "text": "Expenditures and contracts not funded in NTMWD's annual operating budget* shall be processed in accordance with the following table:"
+   },
+   {
+    "topic": "Who approves",
+    "section": "Board Policies Manual 8.4, ED/GM Limits",
+    "page": "22",
+    "text": "Expenditures or cumulative changes below $100,000 or changes that do not exceed 15 percent of the original contract or Board authorization may be approved by the ED/GM and will be included in the Capital Project Activity Report."
+   },
+   {
+    "topic": "Who approves",
+    "section": "Board Policies Manual 8.4, Consent Agenda",
+    "page": "22",
+    "text": "Expenditures of $100,000 - $500,000 or changes that exceed 15 percent of the original contract or Board authorization shall be included in the Modification of Capital Projects Request and included for approval by the Board on the Consent Agenda.**"
+   },
+   {
+    "topic": "Who approves",
+    "section": "Board Policies Manual 8.4, Items for Individual Consideration",
+    "page": "22",
+    "text": "Expenditures or all cumulative changes above $500,000 or above 25 percent over original contract or Board authorization shall be listed as individual action items on a Board agenda."
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "6.8",
+    "page": "28",
+    "text": "NTMWD participates in purchasing programs of various local, state and national cooperatives. The Procurement Department acts as the official representative for NTMWD in all matters relating to cooperative purchasing programs."
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "6.8(1)(a)",
+    "page": "28",
+    "text": "For purchases of $100,000.00 or more, the Procurement Department must garner competition within cooperatives to obtain the best value for NTMWD;"
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "6.8(1)(b)",
+    "page": "28-29",
+    "text": "All purchasing-related interlocal and cooperative agreements must be reviewed by the Procurement Manager and entered into through the Procurement Department;"
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "6.8(1)(c)",
+    "page": "29",
+    "text": "The Procurement Department will maintain a list of approved interlocal and cooperative purchasing programs that can be found on the Procurement Department's NTMWD intranet page; 1) For interlocal or cooperative purchasing programs that are not found on this list, the Procurement Department must first review, recommend approval, and obtain proper authorization before the agreement is used."
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "6.8(2)(b)-(c)",
+    "page": "29",
+    "text": "Departments must garner competition within cooperatives to obtain the best value for NTMWD. c. Cooperative contracts are prohibited from being used for construction projects when sealed plans and specifications are needed."
+   },
+   {
+    "topic": "Exceptions",
+    "section": "6.9",
+    "page": "29",
+    "text": "The following is an inclusive list of exemptions to this Policy: [...] The procurement process may be suspended if emergency needs are not covered under established active contracts. [...] A purchase for personal, professional, or planning services; [...] A purchase of land or right-of-way; [...] Utilities; [...] Advertising, other than legal notices; [...] Sole and Single Source Purchases"
+   },
+   {
+    "topic": "Exceptions",
+    "section": "6.18",
+    "page": "34",
+    "text": "Exceptions to this Policy must be approved by an Assistant General Manager and/or the Executive Director/General Manager and must be submitted in writing to the Procurement Manager."
+   },
+   {
+    "topic": "Federal money",
+    "section": "7.4",
+    "page": "37",
+    "text": "Federal grants must meet requirements set out in the Uniform Grant Guidance, as applicable."
+   },
+   {
+    "topic": "Federal money",
+    "section": "7.5",
+    "page": "37",
+    "text": "Departments should follow the NTMWD's and grantor's policies and procedures for all practices including procurement for the selection of contractors and vendors."
+   }
+  ],
+  "not_found": [
+   "Names of approved co-ops (list is on an internal page)",
+   "Local preference",
+   "Federal micro-purchase and simplified-acquisition limits"
+  ],
+  "blocked": []
+ },
+ {
+  "metro": "Dallas-Fort Worth",
+  "agency": "Tarrant Regional Water District",
+  "type": "water",
+  "county": "Tarrant",
+  "doc_title": "Purchasing and Procurement Policy",
+  "doc_url": "https://www.trwd.com/wp-content/uploads/2025/12/201-Board-Approved-Purchasing-Policy.pdf",
+  "doc_date": "Adopted 12/16/2025; effective 1/01/2026",
+  "doc_number": "Policy 201.0",
+  "read_date": "2026-12-25",
+  "no_quote_limit": "not stated. The bidding tier starts at purchases over $25,000; the policy says nothing about purchases of $25,000 or less.",
+  "quotes_rule": "Over $25,000 but less than $150,000: three bids on uniform specifications, which need not be sealed.",
+  "formal_rule": "Over $150,000: three sealed bids, advertised once a week for two consecutive weeks. High-technology items over $50,000: co-op programs, request for proposal or competitive sealed bidding.",
+  "approver": "Board approves contracts of $150,000 or greater. General Manager signs all contracts and may name designees at set amounts. The Board has delegated some larger items to the General Manager with notice to a committee: software maintenance renewals, manufacturer repairs of $150,000 or more, and interlocal renewals. New interlocal contracts of $25,000 or less: General Manager.",
+  "coops": "Yes. Local government cooperative purchasing programs created under state law may be used to satisfy competitive bidding requirements, handled by the Purchasing Department. No co-op is named.",
+  "exceptions": "Laboratory and environmental testing services, repairs whose scope cannot be readily ascertained, security systems (with a Board finding), electricity, storm water compliance services, public auctions, emergencies and sole source.",
+  "local_preference": "not found (no local preference language in the policy)",
+  "federal_rule": "No federal grant section and no micro-purchase or simplified-acquisition limits. The policy says only that TRWD complies with state and federal purchasing laws.",
+  "note": "Current: adopted after the September 1, 2025 state change. Water districts follow Water Code Chapter 49, so TRWD's limits are $25,000 and $150,000 rather than the $100,000 that applies to cities and counties. The policy's own section numbers are inconsistent (201.0 to 201.3 repeat after 201.5.6). Pages are not printed on the document and were inferred from page breaks. As written, a purchase of exactly $150,000 falls in neither tier.",
+  "personal_info": false,
+  "quotes": [
+   {
+    "topic": "Quotes",
+    "section": "201.9.1",
+    "page": "5",
+    "text": "For purchases over $25,000 but less than $150,000, TRWD shall solicit three formal bids on a uniform set of specifications as set forth in Texas Water Code § 49.273(e). Responses to the solicitation are not required to be sealed."
+   },
+   {
+    "topic": "Formal bid",
+    "section": "201.9.1",
+    "page": "5",
+    "text": "For purchases over $150,000, TRWD shall solicit three formal bids on a uniform set of specifications. Responses to this solicitation must be sealed. TRWD shall advertise the solicitation in a newspaper with general circulation in TRWD's geographical area once a week for two consecutive weeks before the bids are opened, and the first publication must be at least fourteen days prior to the date of the opening of the sealed bids as required by Texas Water Code § 49.273(d)."
+   },
+   {
+    "topic": "Formal bid",
+    "section": "201.9.3",
+    "page": "6",
+    "text": "TRWD shall procure equipment, goods, or services of a highly technical nature, as defined by Texas Local Government Code § 252.001(4), of more than $50,000 by using appropriate local government cooperative purchasing programs, a request for proposal, or competitive sealed bidding."
+   },
+   {
+    "topic": "Who approves",
+    "section": "201.5",
+    "page": "2",
+    "text": "Unless contracting authority is otherwise delegated by the Board, all contracts that have a value of $150,000 or greater must be approved by the Board. Change orders to existing contracts that would increase or decrease the contract by more than $150,000 must be approved by the Board."
+   },
+   {
+    "topic": "Who approves",
+    "section": "201.5",
+    "page": "2",
+    "text": "Except for documents required by law to have the Board President's signature, the Board delegates to the General Manager signature authority for all TRWD contracts. The General Manager may establish designees to sign contracts at specific amounts in a written Delegation of Signature Authority memorandum that is presented to the Board."
+   },
+   {
+    "topic": "Who approves",
+    "section": "201.5.1",
+    "page": "2",
+    "text": "The Board delegates authority to the General Manager or designee to approve renewal of annual hardware/software maintenance and support agreements."
+   },
+   {
+    "topic": "Who approves",
+    "section": "201.5.1",
+    "page": "2",
+    "text": "The General Manager or designee shall notify the Administration and Policy Committee regarding approval of any agreement for renewal of hardware/software maintenance and support over $150,000."
+   },
+   {
+    "topic": "Who approves",
+    "section": "201.5.2",
+    "page": "2",
+    "text": "The Board delegates authority to the General Manager or designee to approve contracts for pump station maintenance and large equipment repairs of $150,000 or more using original equipment manufacturers or their authorized dealers."
+   },
+   {
+    "topic": "Who approves",
+    "section": "201.5.5",
+    "page": "3",
+    "text": "The Board delegates authority to the General Manager or designee to approve interlocal contracts of $25,000 or less. The General Manager or designee shall notify the Board in writing of any such contracts prior to execution. The Board also delegates authority to the General Manager or designee to approve renewals of or amendments to interlocal contracts of $150,000 or more."
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "201.12",
+    "page": "7",
+    "text": "TRWD may use local government cooperative purchasing programs created in accordance with state law to satisfy its competitive bidding requirements. All matters relating to or purchases made through a cooperative purchasing program should be handled by the Purchasing Department."
+   },
+   {
+    "topic": "Exceptions",
+    "section": "201.13",
+    "page": "7",
+    "text": "TRWD is not required to utilize competitive bidding in the following circumstances: TRWD may contract with any person to provide laboratory or environment services related to the environment, health, or drinking water testing."
+   },
+   {
+    "topic": "Exceptions",
+    "section": "201.13",
+    "page": "7",
+    "text": "TRWD is not required to advertise or seek competitive bids for repairs and maintenance if the scope or extent of the repair work cannot be readily ascertained or if the nature of the repair work does not readily lend itself to competitive bidding."
+   },
+   {
+    "topic": "Exceptions",
+    "section": "201.13",
+    "page": "7",
+    "text": "TRWD is not required to advertise or seek competitive bids for the purchase of electricity for use by the District."
+   },
+   {
+    "topic": "Exceptions",
+    "section": "201.13",
+    "page": "7-8",
+    "text": "TRWD may purchase equipment, materials, or machinery at an auction that is open to the public. If TRWD experiences an emergency condition that may create a serious health hazard or unreasonable economic loss to TRWD that requires immediate corrective action, TRWD may negotiate limited duration contracts to make the necessary repairs."
+   },
+   {
+    "topic": "Exceptions",
+    "section": "201.13",
+    "page": "8",
+    "text": "If goods or services are available from only one source and unique to one vendor, to the best of TRWD's belief based upon thorough research, TRWD may purchase such sole source goods or services without competitive bidding."
+   },
+   {
+    "topic": "Federal money",
+    "section": "201.0 Development of Purchasing Procedures",
+    "page": "3",
+    "text": "TRWD shall comply fully with all state and federal purchasing laws, rules, and regulations."
+   }
+  ],
+  "not_found": [
+   "Rule for purchases of $25,000 or less",
+   "Local preference",
+   "Federal micro-purchase and simplified-acquisition limits",
+   "Names of co-ops"
+  ],
+  "blocked": []
+ },
+ {
+  "metro": "Dallas-Fort Worth",
+  "agency": "Trinity River Authority of Texas",
+  "type": "water",
+  "county": "Tarrant (headquarters in Arlington; serves the Trinity basin)",
+  "doc_title": "Purchasing web page",
+  "doc_url": "https://trinityra.org/doing_business_with_us/purchasing.php",
+  "doc_date": "Undated web page",
+  "doc_number": "",
+  "read_date": "2026-12-25",
+  "no_quote_limit": "$25,000 or less: no advertising or competitive bids required.",
+  "quotes_rule": "Over $25,000 to $150,000: written competitive bids on uniform written specifications from at least three bidders.",
+  "formal_rule": "Over $150,000: advertised sealed bids, unless the item is available through a co-op, where TRA compares the co-op price with other quotes.",
+  "approver": "Bid award recommendations go to the general manager and/or the board of directors. No dollar line is given.",
+  "coops": "Yes, as a price check. Over $150,000, where a co-op contract exists, the page (as summarised by the reading tool) has the manager obtain three additional quotes, and the co-op purchase goes ahead with general manager approval if the co-op price is lowest. TRA calls these 'consolidated (Cooperative) purchasing sources'. No co-op is named in the part read.",
+  "exceptions": "The page lists one no-bid contract, an enterprise software agreement, citing Water Code Section 49.278.",
+  "local_preference": "not found",
+  "federal_rule": "not found",
+  "note": "CHECK BEFORE USE: TRA's robots file could not be read because it redirects to a host (cms9files.revize.com) that refuses automated readers. This one page, a lead supplied with the task, had been read before that was weighed; nothing further was read on the site. If you prefer the strictest reading of the robots rule, drop this row and save the page by hand. Water districts follow Water Code Chapter 49, not the $100,000 city and county limit. The page prints '$75,00', apparently an old $75,000 figure, for its no-bid list. TRA's full purchasing policy was not found.",
+  "personal_info": false,
+  "quotes": [
+   {
+    "topic": "No quotes",
+    "section": "Purchasing",
+    "page": "web page",
+    "text": "For contracts not more than $25,000, TRA is not required to advertise or seek competitive bids."
+   },
+   {
+    "topic": "Quotes",
+    "section": "Purchasing",
+    "page": "web page",
+    "text": "For contracts over $25,000, but not more than $150,000, TRA will solicit written competitive bids on uniform written specifications from at least three bidders."
+   },
+   {
+    "topic": "Formal bid",
+    "section": "Purchasing (contracts over $150,000)",
+    "page": "web page",
+    "text": "The notice shall be published once a week for two consecutive weeks before the date that bids are opened."
+   },
+   {
+    "topic": "Who approves",
+    "section": "Purchasing",
+    "page": "web page",
+    "text": "Recommendations for bid awards will be made to the general manager and/or the board of directors."
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "Purchasing (contracts over $150,000)",
+    "page": "web page",
+    "text": "where purchases are available through the consolidated (Cooperative) purchasing sources,"
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "Purchasing",
+    "page": "web page",
+    "text": "If the consolidated purchasing source's price is the lowest price,"
+   },
+   {
+    "topic": "Exceptions",
+    "section": "Purchasing",
+    "page": "web page",
+    "text": "The Authority occasionally procures goods and services in excess of $75,00 without a bid solicitation"
+   }
+  ],
+  "not_found": [
+   "Full purchasing policy",
+   "Dollar limit for Board approval",
+   "Local preference",
+   "Federal limits",
+   "Names of co-ops"
+  ],
+  "blocked": [
+   {
+    "link": "https://trinityra.org/doing_business_with_us/purchasing.php",
+    "reason": "Robots file redirects to a host that refuses automated readers, so permission could not be confirmed; save by hand to quote the full co-op wording"
+   }
+  ]
+ },
+ {
+  "metro": "Dallas-Fort Worth",
+  "agency": "North Texas Tollway Authority",
+  "type": "toll road",
+  "county": "Collin (headquarters; serves Collin, Dallas, Denton and Tarrant counties)",
+  "doc_title": "Policy Regarding Procurement of Goods and Services and Disposition of Personal Property by the North Texas Tollway Authority",
+  "doc_url": "https://www.ntta.org/sites/default/files/2022-10/Procurement%20Policy.pdf",
+  "doc_date": "Revised 05/20/2020 (tiers confirmed in the November 2026 vendor guide)",
+  "doc_number": "",
+  "read_date": "2026-12-25",
+  "no_quote_limit": "Less than $10,000: no competitive quotes required.",
+  "quotes_rule": "$10,000 to less than $50,000: at least three competitive quotes. The 2020 policy also required two of them from disadvantaged, minority or women-owned firms; a November 19, 2025 notice says those requirements no longer have effect.",
+  "formal_rule": "$50,000 or more: formal procurement (sealed bids, sealed proposals or qualifications).",
+  "approver": "Department directors up to $25,000; Assistant Executive Directors up to $100,000; Executive Director below $300,000; Board at $300,000 or more. A single contract change of $300,000 or more also goes to the Board.",
+  "coops": "Yes. The policy exempts cooperative purchasing from the formal methods and allows it through interlocal agreements, state contracts and co-op programs when in NTTA's best interest and allowed by law. NTTA's procurement page lists BuyBoard, Omnia, TXMAS, DIR, Sourcewell, TxSmartBuy, GSA, State of Texas and TIPS, and says no further bidding is needed if the contracts were competitively advertised and awarded.",
+  "exceptions": "Sole source, single source (Executive Director's decision), cooperative purchases, emergencies, and Executive Director-approved items such as utilities, captive parts, non-PSPA professional services, travel, dues, subscriptions and advertising.",
+  "local_preference": "No local preference. The policy matches other states' resident-bidder preferences against bidders from those states.",
+  "federal_rule": "not found. The policy defines a federal-aid project but states no micro-purchase or simplified-acquisition limits.",
+  "note": "The policy predates September 1, 2025. NTTA has not moved to $100,000: its newest vendor guide (file dated 11.10.26, https://www.ntta.org/sites/default/files/2026-12/How%20to%20Do%20Business%20with%20NTTA%2011.10.26.pdf) still shows $10,000 and $50,000. The 2025 notice is at https://www.ntta.org/sites/default/files/2025-11/Notice%20to%20Vendors%20re%20DMWSBE%20and%20SB%20Program_11.19.25.pdf. The co-op list is from https://www.ntta.org/procurement/procurement.",
+  "personal_info": false,
+  "quotes": [
+   {
+    "topic": "No quotes",
+    "section": "4",
+    "page": "9",
+    "text": "Procurements costing, or anticipated to cost less than ten thousand dollars ($10,000) do not require competitive quotes."
+   },
+   {
+    "topic": "No quotes",
+    "section": "Vendor guide, Nov 2026",
+    "page": "2",
+    "text": "$0–$9,999: Purchases may be made directly by NTTA Departments."
+   },
+   {
+    "topic": "Quotes",
+    "section": "4",
+    "page": "9",
+    "text": "Procurements costing, or anticipated to cost ten thousand ($10,000) or more, but less than fifty thousand dollars ($50,000) are required to obtain at least three (3) competitive quotes, of which two (2) quotes are required to be from DBEs, MBE's or WBEs businesses."
+   },
+   {
+    "topic": "Quotes",
+    "section": "Vendor guide, Nov 2026",
+    "page": "2",
+    "text": "$10,000–$49,999: Purchases require a minimum of three written quotations, obtained through the NTTA Procurement Department."
+   },
+   {
+    "topic": "Quotes",
+    "section": "Notice to vendors, Nov 19, 2025",
+    "page": "1",
+    "text": "Effective immediately, the D/M/W/SBE Policy is discontinued and all requirements and references to D/M/W/SBE, including, but not limited to attainment goals in NTTA procurements and contracts, are of no force or effect."
+   },
+   {
+    "topic": "Formal bid",
+    "section": "4",
+    "page": "8",
+    "text": "Goods and services, professional services, consulting services, construction contracts, and maintenance contracts costing, or anticipated to cost, fifty thousand dollars ($50,000) or more, shall be procured utilizing the applicable formal procurement method as coordinated with and approved by Procurement Services."
+   },
+   {
+    "topic": "Formal bid",
+    "section": "Vendor guide, Nov 2026",
+    "page": "2",
+    "text": "$50,000 and above: Purchases require formal procurement of goods and services through a competitive bidding process, [...] unless specifically exempted by State law. [...] This threshold includes professional services."
+   },
+   {
+    "topic": "Who approves",
+    "section": "8",
+    "page": "12",
+    "text": "Each procurement governed by this Policy that costs or is anticipated to cost $300,000 or more shall require Board approval (even if the original contract did not require Board approval)."
+   },
+   {
+    "topic": "Who approves",
+    "section": "9",
+    "page": "12",
+    "text": "NTTA departmental directors and equivalent level staff may not enter into contracts or modify existing contracts where the contract value, in the aggregate, is above twenty five thousand dollars ($25,000)."
+   },
+   {
+    "topic": "Who approves",
+    "section": "9",
+    "page": "12",
+    "text": "Assistant Executive Director level staff may not enter into contracts or modify existing contracts where the contract value, in the aggregate, is above one hundred thousand dollars ($100,000)."
+   },
+   {
+    "topic": "Who approves",
+    "section": "9",
+    "page": "12",
+    "text": "The Executive Director may not enter into contracts or modify existing contracts where the contract value, in the aggregate, is three hundred thousand dollars ($300,000) or more, unless prior approval is given by the Board, in writing, authorizing the Executive Director to execute a specific contract in a greater amount."
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "6",
+    "page": "10",
+    "text": "Purchases made through the following procurement methods shall be exempted from the procurement requirements contained within Section 5 of this Policy."
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "6.3",
+    "page": "11",
+    "text": "Cooperative purchasing can occur through inter-local agreements, state contracts, cooperative purchasing programs, and purchases made under a program that by statute meets all state procurement requirements. The NTTA will undertake cooperative purchasing when it is in the NTTA's best interest and to the extent allowed by law."
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "Procurement web page, Cooperative Purchasing",
+    "page": "web page",
+    "text": "Allows organizations to order goods under established contracts without additional formal bidding. As a political subdivision of the State of Texas, NTTA is eligible to participate in many cooperative purchasing programs, including those listed below. Provided the contracts were competitively advertised and awarded, no additional justification or bidding is required."
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "Procurement web page, list",
+    "page": "web page",
+    "text": "BuyBoard [...] Omnia [...] TXMAS [...] DIR [...] Sourcewell [...] TxSmartBuy [...] GSA [...] State of Texas [...] TIPS"
+   },
+   {
+    "topic": "Exceptions",
+    "section": "6.2",
+    "page": "11",
+    "text": "The Executive Director may determine that a single-source can be utilized for the purchase of goods or services entered into after soliciting and negotiating only with one source, usually because of the technology required or uniqueness of the service provided."
+   },
+   {
+    "topic": "Exceptions",
+    "section": "6.1",
+    "page": "10",
+    "text": "Sole-source purchases are items that are available from only one source because of patents, copyrights, secret processes, or natural monopolies."
+   },
+   {
+    "topic": "Exceptions",
+    "section": "6.5",
+    "page": "11-12",
+    "text": "Contracts for the purchase of the following items are exempt from the formal procurement processes of Section 5 upon a determination by the Executive Director that the purchase falls within one of the following: [...] Personal or professional services, excluding professional services covered by the PSPA. [...] Electric power, gas, water, and other utility services. [...] Captive replacement parts or components for equipment. [...] Other services such as travel, entertainment, postage, dues, memberships and subscriptions, advertising and media-related buys."
+   },
+   {
+    "topic": "Exceptions",
+    "section": "10",
+    "page": "13",
+    "text": "Emergency procurements that would otherwise require Board approval under Section 8 must be approved by the Executive Director in writing, and Board ratification shall be sought at the next regularly scheduled Board meeting."
+   },
+   {
+    "topic": "Local preference",
+    "section": "16.1",
+    "page": "14",
+    "text": "The NTTA will respond in kind to preferences made by other states."
+   }
+  ],
+  "not_found": [
+   "Federal micro-purchase and simplified-acquisition limits",
+   "The new Small Business Program Policy in effect January 1, 2026 (not read)"
+  ],
+  "blocked": []
+ },
+ {
+  "metro": "Dallas-Fort Worth",
+  "agency": "Dallas Fort Worth International Airport",
+  "type": "airport",
+  "county": "Dallas and Tarrant",
+  "doc_title": "Procurement FAQs web page; delegation limits from the January 9, 2020 board packet (MWBE Program Policy citing Board Resolution 2007-11-306)",
+  "doc_url": "https://www.dfwairport.com/business/opportunities/procurement/proc-faqs/",
+  "doc_date": "Web page, copy of December 5, 2026; policy effective June 1, 2020",
+  "doc_number": "Board Resolution 2007-11-306 (cited, not read)",
+  "read_date": "2026-12-25",
+  "no_quote_limit": "not found. The older policy's contact rule starts at $3,000.",
+  "quotes_rule": "Between $3,000 and $50,000 under the policy effective June 2020: contact and solicit bids or quotes from at least two historically underutilized businesses. The current upper limit was not found.",
+  "formal_rule": "Goods or general services over $100,000 are advertised for sealed competition in Dallas and Fort Worth newspapers, once a week for two consecutive weeks (current web page).",
+  "approver": "CEO's delegated authority was up to $50,000 for all contracts under a 2007 Board resolution, and monthly reports in 2020 and 2022 still used $25,000 to $50,000 for staff-approved contracts. The current limit was not found. Job-order delivery orders over $500,000 go to the Board (November 2026).",
+  "coops": "Yes, used heavily. The November 5, 2026 board agenda alone shows purchases through Sourcewell, Omnia Partners, National Purchasing Partners and TIPS, and says Choice Partners was approved by resolution in September 2026. October 2025 items also use HGAC, DIR and Region 19 Allied States. The procurement page refers to suppliers with 'DFW Board-approved cooperative contracts'. No written policy on conditions was found.",
+  "exceptions": "Local Government Code Chapter 252 exemptions such as sole source and public health and safety, cited item by item in board resolutions.",
+  "local_preference": "not found",
+  "federal_rule": "not found",
+  "note": "The airport's full purchasing policy is not posted; several searches found only board items and web pages. The web page already shows $100,000, but the only written delegation found predates September 1, 2025. Older quotes are from https://apps.dfwairport.com/board/doc.php?docid=130962&date=Jan+9%2C+2020 and newer ones from https://apps.dfwairport.com/board/doc.php?docid=149016&date=Nov+5%2C+2026 and https://apps.dfwairport.com/board/doc.php?docid=148117&date=Oct+2%2C+2025.",
+  "personal_info": true,
+  "quotes": [
+   {
+    "topic": "Quotes",
+    "section": "MWBE Program Policy IV.B.1 (effective June 1, 2020)",
+    "page": "4 of policy",
+    "text": "Pursuant to Board Resolution #2007-11-306, titled as \"Delegation of Expenditure Authority,\" whereby the Board approved increasing the CEO's delegated contracting /expenditure authority up to $50,000 for all contracts, and raised the threshold at which biddable contracts must be competitively bid to those valued above $50,000, for all procurement contracts valued at between $3,000 and $50,000, the Airport shall contact and solicit bids or quotes from at least two Historically Under-utilized Businesses (HUB) as required by State law, and shall also contact and solicit bids from at least two HUB and/or MWBEs."
+   },
+   {
+    "topic": "Formal bid",
+    "section": "Procurement FAQs, Local Government Code 252",
+    "page": "web page",
+    "text": "The DFW Airport follows State of Texas procurement laws as they pertain to municipalities (primarily Local Government Code 252). Unless exempted under law, requirements for any goods or general services with an estimated cost in excess of $100,000 will be published in newspapers in both the cities of Dallas and Fort Worth, Texas. These advertisements will be published once a week for two consecutive weeks, typically on Sundays, in the “classified legal notice” sections of said newspapers."
+   },
+   {
+    "topic": "Who approves",
+    "section": "Board packet, Jan 9, 2020 (monthly report)",
+    "page": "unnumbered",
+    "text": "PURCHASE ORDERS BETWEEN $25,000.00 AND $50,000.00 (NOVEMBER 2019)"
+   },
+   {
+    "topic": "Who approves",
+    "section": "Board packet, April 7, 2022, Item 20 (monthly report)",
+    "page": "5",
+    "text": "Report to the Airport Board all Contracts and Purchase Orders valued between $25,000.00 and $50,000.00, and Contracts Increases/Decreases valued between $25,000.00 and $50,000.00, for the month of February 2022."
+   },
+   {
+    "topic": "Who approves",
+    "section": "Board agenda, Nov 5, 2026, Item I-3",
+    "page": "8",
+    "text": "Any delivery order exceeding $500,000 will be presented to the Airport Board for approval."
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "Procurement web page",
+    "page": "web page",
+    "text": "suppliers with DFW Board-approved cooperative contracts can offer goods and services to DFW Airport business units."
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "Board agenda, Nov 5, 2026, Item I-1",
+    "page": "6",
+    "text": "This purchase will be made through Sourcewell contract no. 111522-TEA."
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "Board agenda, Nov 5, 2026, Item I-2",
+    "page": "7",
+    "text": "DFW - 21302 purchase will be made through Omnia Partners contract no. R2480809."
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "Board agenda, Nov 5, 2026, Item O-2",
+    "page": "16",
+    "text": "This purchase will be made through National Purchasing Partners contract no. PS25680."
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "Board agenda, Nov 5, 2026, Item O-8",
+    "page": "22",
+    "text": "This contract will be made through TIPS contract no. 230901."
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "Board agenda, Nov 5, 2026, Item F-3",
+    "page": "25",
+    "text": "The Choice Partners cooperative, is a division of HCDE, and was approved by Resolution No. 2026-09-229, dated September 3, 2026."
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "Board agenda, Oct 2, 2025, Item O-9",
+    "page": "16",
+    "text": "This contract will be made through Regional 19 Allied States Cooperative contract no. 25-7518"
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "Board agenda, Oct 2, 2025, Item O-10",
+    "page": "17",
+    "text": "Purchase order no. DFW12679 was made through HGAC contract no. RA05-21,"
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "Board agenda, Oct 2, 2025, Item F-5",
+    "page": "23",
+    "text": "This contract will be through DIR contract no. DIR-CPO-5241 which is available to local Government agencies"
+   },
+   {
+    "topic": "Exceptions",
+    "section": "Board packet, Oct 13, 2022, Item 8",
+    "page": "2",
+    "text": "This Contract is exempt from public procurement in accordance to Local Government Code 252.022,"
+   }
+  ],
+  "not_found": [
+   "Full purchasing policy",
+   "No-quote limit",
+   "Current CEO approval limit",
+   "Local preference",
+   "Federal micro-purchase and simplified-acquisition limits",
+   "Conditions for co-op use"
+  ],
+  "blocked": []
+ },
+ {
+  "metro": "Dallas-Fort Worth",
+  "agency": "City of Grand Prairie",
+  "type": "city",
+  "county": "Dallas, Tarrant and Ellis",
+  "doc_title": "City of Grand Prairie Suppliers' Guide (2026), with Financial Management Policies, August 5, 2025",
+  "doc_url": "https://www.gptx.org/files/sharedassets/public/v/1/departments/purchasing/documents/purchasing-web-documents-09-22-26/city-of-grand-prairie-supplier-guide-2026.pdf",
+  "doc_date": "2026 (posted with the September 22, 2026 purchasing files; no date printed)",
+  "doc_number": "",
+  "read_date": "2026-12-25",
+  "no_quote_limit": "$0 up to $3,000: a single quotation is enough.",
+  "quotes_rule": "$3,000 up to $100,000: handled by the using department, with veteran-owned business (VetHUB) notice requirements. The number of quotes was not found.",
+  "formal_rule": "$100,000 and above: formal competition unless state law exempts the purchase.",
+  "approver": "Council approval is not required for contracts under $100,000. The City Manager may sign professional services contracts under $50,000 that have an appropriation. Contingency account spending of $50,000 or more needs Council approval.",
+  "coops": "Yes. The city has interlocal purchasing agreements with local entities and partners with national and regional co-ops. Its page lists 1GPA, 791Cooperative, Allied States, BuyBoard, Choice Partners, DIR, GoodBuy, HGAC, Omnia, PACE, Sourcewell, State of Texas, TIPS and TXShare. With grant money, the grantor agency must approve before a co-op is used.",
+  "exceptions": "Exemptions under state law (Local Government Code Chapter 252). No city list was found.",
+  "local_preference": "not found (the guide has no local preference language)",
+  "federal_rule": "City purchasing policy plus all federal and state grant rules apply, including 2 CFR Part 200, and the grantor agency must approve co-op use in advance. No micro-purchase or simplified-acquisition limits stated.",
+  "note": "The internal 'Purchasing Policy' cited by the financial policies was not found online after two searches. The supplier guide is current at $100,000. The August 2025 financial policies predate September 1, 2025 and still mention a $50,000 threshold in one passage while using $100,000 for Council approval. Approver, contingency and grant quotes are from https://www.gptx.org/files/sharedassets/public/v/2/departments/finance/documents/financial-management-policies-2025.pdf; the co-op list is from https://www.gptx.org/Departments/Purchasing/Cooperative-Purchasing.",
+  "personal_info": true,
+  "quotes": [
+   {
+    "topic": "No quotes",
+    "section": "Purchasing thresholds",
+    "page": "no page numbers",
+    "text": "$0 up to $3,000: Purchases may be made by the using department based on a single quotation."
+   },
+   {
+    "topic": "Quotes",
+    "section": "Purchasing thresholds",
+    "page": "no page numbers",
+    "text": "$3,000 up to $100,000: Procurements are coordinated through the using department, with consideration for applicable Texas state law, including Veteran-Owned Business (VetHUB) notification requirements."
+   },
+   {
+    "topic": "Formal bid",
+    "section": "Purchasing thresholds",
+    "page": "no page numbers",
+    "text": "$100,000 and above: Procurements are subject to formal competitive processes, unless otherwise exempted by the state law."
+   },
+   {
+    "topic": "Formal bid",
+    "section": "Supplier guide",
+    "page": "no page numbers",
+    "text": "Formal solicitations involving the expenditure of more than $100,000 require public notice of the time and place where sealed bids or proposals will be received."
+   },
+   {
+    "topic": "Formal bid",
+    "section": "Financial Management Policies, Purchasing",
+    "page": "14",
+    "text": "Operating departments are encouraged to bring to the attention of the Purchasing Division any items or services that are not on a price agreement contract and for which the anticipated usage will be near or exceed the $50,000 threshold."
+   },
+   {
+    "topic": "Who approves",
+    "section": "Financial Management Policies, Professional Services",
+    "page": "14",
+    "text": "While City Council approval of other contracts less than $100,000 is not required, the Budget Division will inform the City Manager and the City Council whenever a professional services contract of $5,000 or more is approved."
+   },
+   {
+    "topic": "Who approves",
+    "section": "Financial Management Policies, Professional Services",
+    "page": "14",
+    "text": "The City Manager may execute any professional services contract less than $50,000, provided there is an appropriation for the contract."
+   },
+   {
+    "topic": "Who approves",
+    "section": "Financial Management Policies, Expenditure Control",
+    "page": "11",
+    "text": "The City Council must approve all contingency account expenditures of $50,000 or more, as discussed under Purchasing."
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "Supplier guide",
+    "page": "no page numbers",
+    "text": "The City of Grand Prairie has executed Interlocal Purchasing Agreements with several local entities that do allow for Cooperative Purchasing of selected items."
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "Cooperative Purchasing web page",
+    "page": "web page",
+    "text": "The Interlocal Cooperation Act, Gov. Code §791.001 et seq., and § 271.102 of the Local Government Code allows cities to contract with other governmental entities, including state agencies, districts, counties, and municipalities."
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "Cooperative Purchasing web page",
+    "page": "web page",
+    "text": "The City of Grand Prairie partners with national and regional purchasing cooperatives."
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "Financial Management Policies, Grants",
+    "page": "23",
+    "text": "Prior approval of grantor agency required before using a cooperative for procurement of goods and services."
+   },
+   {
+    "topic": "Federal money",
+    "section": "Financial Management Policies, Grants",
+    "page": "23",
+    "text": "In addition to City procurement policies and guidelines outlined in the City's Purchasing Policy, all applicable procurement requirements of federal and state grant fund regulations, other applicable laws and regulations, and Office of Management and Budget (OMB) circulars apply to the use of grant funds."
+   },
+   {
+    "topic": "Federal money",
+    "section": "Financial Management Policies, Grants",
+    "page": "22",
+    "text": "Federal grants are governed by, and the City shall adhere to, Federal Register Title 2, Subtitle A, Chapter II, Part 200 - Uniform Administrative Requirements, Cost Principles, and Audit Requirements for Federal Awards (Uniform Grant Guidance)."
+   }
+  ],
+  "not_found": [
+   "The city's internal Purchasing Policy",
+   "Number of quotes between $3,000 and $100,000",
+   "City's own exceptions list",
+   "Local preference",
+   "Federal micro-purchase and simplified-acquisition limits"
+  ],
+  "blocked": []
+ },
+ {
+  "metro": "Dallas-Fort Worth",
+  "agency": "City of Mesquite",
+  "type": "city",
+  "county": "Dallas and Kaufman",
+  "doc_title": "City of Mesquite Procurement Procedures, with the Vendor's Guide",
+  "doc_url": "https://intranet.cityofmesquite.com/DocumentCenter/View/3652/Procurement-Procedures",
+  "doc_date": "Updated 09.12.2025",
+  "doc_number": "",
+  "read_date": "2026-12-25",
+  "no_quote_limit": "$3,000 or less: no three bids needed; quotes are encouraged.",
+  "quotes_rule": "$3,000 to $100,000: at least three bids collected by the department on company letterhead, contacting at least two historically underutilized businesses.",
+  "formal_rule": "Over $100,000: advertised competitive procurement unless state law exempts it.",
+  "approver": "Awards over $100,000 go on the City Council agenda. Emergency purchases over $10,000 and up to $100,000 need the Finance Director and City Manager or designee; over $100,000, City Council.",
+  "coops": "Yes. Co-op programs can be used in lieu of formal bidding, and the city may piggyback on other governments' contracts or approved co-ops. New interlocal agreements are drafted by the Purchasing Manager and approved by Legal. Named: Omnia Partners, BuyBoard, Texas SmartBuy, DIR, Houston-Galveston Area Council, TIBH, Sourcewell, Choice Partners, TIPS, TXShare, Equalis Group, Savvik Buying Group and Purchasing Cooperative of America. An earlier edition also lists more than 40 interlocal partners.",
+  "exceptions": "Sole source (Local Government Code 252.022), professional, personal and planning services, and emergencies.",
+  "local_preference": "not found (no local preference language)",
+  "federal_rule": "Departments must check that vendors are not on the federal excluded list and follow the granting agency's rules. No micro-purchase or simplified-acquisition limits stated.",
+  "note": "Current: updated for the September 1, 2025 change. The procedures are on the city's intranet address but are openly served, turn up in ordinary web search, and are allowed by its robots file. The public Vendor's Guide (https://www.cityofmesquite.com/DocumentCenter/View/29149/Vendor-Guide) gives the same tiers. The formal Purchasing Manual (https://www.cityofmesquite.com/DocumentCenter/View/9783) is a scan with no readable text. The professional services quote and the interlocal partner list come from the November 2024 edition (https://intranet.cityofmesquite.com/DocumentCenter/View/3230/Procurement-Procedures). Page numbers are counted, not printed.",
+  "personal_info": true,
+  "quotes": [
+   {
+    "topic": "No quotes",
+    "section": "Purchases under $3,000",
+    "page": "1",
+    "text": "Departments can make purchases without getting three bids if the total expenditure does not exceed $3,000. Quotes are encouraged in order to get the best value for the City."
+   },
+   {
+    "topic": "Quotes",
+    "section": "$3,000 – $100,000 (Informal Bids)",
+    "page": "1",
+    "text": "Expenditures may be made based on a minimum of three (3) bids by the department. Quotes must be obtained on company letterhead and departments should give vendors at least three days to respond."
+   },
+   {
+    "topic": "Quotes",
+    "section": "$3,000 – $100,000 (Informal Bids)",
+    "page": "1",
+    "text": "Texas Local Government Code (TLGC) 252.0215 requires that a municipality, in making an expenditure of more than $3,000 but less than $100,000, shall contact at least two Historically Underutilized Businesses (HUBs) on a rotating basis, based on information provided by the comptroller pursuant to Chapter 2161, Government Code."
+   },
+   {
+    "topic": "Formal bid",
+    "section": "More Than $100,000 (Formal Bids)",
+    "page": "2",
+    "text": "Expenditures over $100,000 are subject to requirements of the competitive procurement statutes, unless specifically exempted by Texas State Law."
+   },
+   {
+    "topic": "Formal bid",
+    "section": "More Than $100,000 (Formal Bids)",
+    "page": "2",
+    "text": "Formal bids must be advertised in the City's official newspaper for two consecutive weeks and may be opened the following week."
+   },
+   {
+    "topic": "Who approves",
+    "section": "More Than $100,000 (Formal Bids)",
+    "page": "2",
+    "text": "If the award is over $100,000, then the item must be placed on the City Council agenda."
+   },
+   {
+    "topic": "Who approves",
+    "section": "Emergency Purchases",
+    "page": "5",
+    "text": "Authorization for purchases over $10,000 and up to $100,000 will be subject to approval by the Finance Director and City Manager or designee. Any emergency purchase over $100,000 will have to be approved by City Council."
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "Cooperative Purchasing",
+    "page": "3",
+    "text": "The City participates in numerous cooperative-purchasing programs. These programs provide a unique opportunity to purchase goods and services. All contracts have been competitively bid and meet state bidding requirements."
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "Interlocal Cooperative Purchasing",
+    "page": "4",
+    "text": "Section 271.102 authorizes cooperative purchasing programs between local governmental entities through the use of interlocal contracts. These cooperative purchasing programs can be used in lieu of formal bidding for goods and services."
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "Vendor's Guide, cooperative purchasing",
+    "page": "2 of guide",
+    "text": "The City may “piggyback” on contracts established by governmental jurisdictions or approved cooperatives."
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "Exhibit A",
+    "page": "8",
+    "text": "Omnia Partners [...] BuyBoard [...] Texas SmartBuy [...] Texas Department of Information Resources (DIR) [...] Houston-Galveston Area Council [...] Texas Industries for the Blind and Handicapped (TIBH) [...] Sourcewell [...] Harris County Department of Education – Choice Partners [...] The Interlocal Purchasing System (TIPS) [...] North Texas Share (TXShare) (NCTCOG) [...] Equalis Group [...] Savvik Buying Group [...] Purchasing Cooperative of America"
+   },
+   {
+    "topic": "Exceptions",
+    "section": "Sole source",
+    "page": "4",
+    "text": "Sole Source purchases are exempted from bidding requirements as stated in TLGC 252.022(a)(7) (Exhibit “C”)."
+   },
+   {
+    "topic": "Exceptions",
+    "section": "Professional services (November 2024 edition)",
+    "page": "4",
+    "text": "Professional, personal and planning service contracts are exempt by state law from competitive bidding."
+   },
+   {
+    "topic": "Federal money",
+    "section": "Grant funds",
+    "page": "5",
+    "text": "Departments making any purchasing using Federal or State grant funds must check the GSA Excluded Parties List System website at www.sam.gov to verify that vendors are not on the excluded parties list prior to award."
+   },
+   {
+    "topic": "Federal money",
+    "section": "Grant funds",
+    "page": "5",
+    "text": "In addition, departments procuring items with grant funding must follow the acquisition compliance requirements of the granting agency, which can be extensive and often requires specialized training."
+   }
+  ],
+  "not_found": [
+   "Local preference",
+   "Federal micro-purchase and simplified-acquisition limits"
+  ],
+  "blocked": [
+   {
+    "link": "https://www.cityofmesquite.com/DocumentCenter/View/9783",
+    "reason": "Purchasing Manual is a scanned file with no readable text; needs a person or text recognition"
+   }
+  ]
+ },
+ {
+  "metro": "Dallas-Fort Worth",
+  "agency": "City of Carrollton",
+  "type": "city",
+  "county": "Dallas, Denton and Collin",
+  "doc_title": "Purchasing Policy Manual, City of Carrollton",
+  "doc_url": "https://cityofcarrollton.com/home/showpublisheddocument/37961/638513883946570000",
+  "doc_date": "March 2024",
+  "doc_number": "",
+  "read_date": "2026-12-25",
+  "no_quote_limit": "$3,000 or less: the vendor-contact rule applies only above $3,000.",
+  "quotes_rule": "$3,000 to $49,999: three vendor contacts, two of them historically underutilized businesses if the area has any. Purchasing approves purchases over $3,000.",
+  "formal_rule": "$50,000 or more in cumulative spending: competitive bids. This predates the 2025 state change (see note).",
+  "approver": "City Council for single or cumulative purchases over $50,000, including exempt and sole source purchases. Requisitions: supervisor to $5,000; manager to $49,999.99; director at $50,000 or more.",
+  "coops": "Yes. Approved co-op programs, interlocal agreements, state contracts (TXMAS, DIR), piggybacking and joint purchases are exempt from bidding. Piggybacking agreements should be in writing. The department must check that the co-op contract stays valid and that orders and invoices match its pricing. A 2024 council item uses the Collin County Governmental Purchaser's Forum. The manual does not name BuyBoard or TIPS.",
+  "exceptions": "Emergencies, personal, professional and planning services, sole source, library materials, co-op, interlocal and state program purchases, auctions, items for resale and advertising other than legal notices.",
+  "local_preference": "No bid preference. The manual encourages using local and minority vendors whenever possible.",
+  "federal_rule": "Program managers follow state and local procurement rules and check for suspended or debarred vendors. No micro-purchase or simplified-acquisition limits stated.",
+  "note": "Predates September 1, 2025, so its $50,000 figures may have been replaced by $100,000. No newer manual could be confirmed: the city's Purchasing Policies page returned an error. The forum quote is from Carrollton council file 6910, October 22, 2024 (https://carrolltontx.legistar.com/LegislationDetail.aspx?ID=6896631&GUID=1452F145-FF90-466A-B358-557214DEDB68).",
+  "personal_info": false,
+  "quotes": [
+   {
+    "topic": "No quotes",
+    "section": "VI, Purchase Orders",
+    "page": "10-16",
+    "text": "Requisitions from $3,000 - $49,999: State law mandates that purchases in this range must have three vendor contacts, with two of them from HUB (Historically Underutilized Businesses) vendors if there are any in our counties."
+   },
+   {
+    "topic": "Quotes",
+    "section": "IV",
+    "page": "3-6",
+    "text": "Cities making expenditures of more than $3,000, but less than $50,000, must contact at least two (2) disadvantaged businesses (HUB vendors) on a rotating basis."
+   },
+   {
+    "topic": "Quotes",
+    "section": "V, Informal Quote Requests",
+    "page": "7-10",
+    "text": "Informal process used for the purchase of goods or services not to exceed $50,000. [...] Award is made to the vendor providing the lowest bid or best value. Negotiations are not permitted."
+   },
+   {
+    "topic": "Quotes",
+    "section": "II",
+    "page": "1-2",
+    "text": "Also responsible for monitoring and approving all purchases over $3,000 to insure price competitiveness and state law compliance."
+   },
+   {
+    "topic": "Formal bid",
+    "section": "IV",
+    "page": "3-6",
+    "text": "Cities must competitively bid out any goods or services with a cumulative total spend equal to or greater than $50,000."
+   },
+   {
+    "topic": "Who approves",
+    "section": "II",
+    "page": "1-2",
+    "text": "Coordinate with each department the process to obtain City Council approval for all single or cumulative purchases over $50,000."
+   },
+   {
+    "topic": "Who approves",
+    "section": "IV",
+    "page": "3-6",
+    "text": "If an exempt process is used, and the total cost of services is greater than $50,000, Council approval is required to enter into a contract."
+   },
+   {
+    "topic": "Who approves",
+    "section": "VI, Approval Workflow Thresholds",
+    "page": "10-16",
+    "text": "Level 1 – Accounting Unit Supervisor: $0 - $5,000 [...] Level 2 – Accounting Unit Manager: $5,000.01 - $49,999.99 [...] Level 3 – Director: Greater than or equal to $50,000"
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "IV.2(g)",
+    "page": "5",
+    "text": "g. Cooperative Purchases: Supplies, equipment, or services utilizing an approved cooperative purchasing program which meets all applicable laws and regulations (see Section “TLGC 271: COOPERATIVE PURCHASES”)."
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "IV.3",
+    "page": "5",
+    "text": "Cooperative purchasing can occur through interlocal agreements, state contracts, piggybacking, and joint purchases."
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "IV.3(c)",
+    "page": "6",
+    "text": "Piggybacking occurs when one governmental agency purchases for itself and for others as a convenience to the others. Both governmental agencies should protect themselves by establishing an agreement in writing, even when the arrangement is informal."
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "IV.3",
+    "page": "6",
+    "text": "Purchasing will help locate cooperative options upon request, but the requesting department is responsible for verifying that a current cooperative remains available for use throughout the life of the purchase. The department is also responsible for verifying that any resulting purchase orders and invoices reflect the pricing and terms contained in the referenced cooperative and, in the case of negotiable cooperatives such as State of Texas DIR, the vendor, pricing, scope must be detailed prior to issuance of the Purchase order."
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "IV.2(i)",
+    "page": "5",
+    "text": "These programs include term contracts, Texas Multiple Award Schedule (TXMAS) purchases, and Department of Information Resources."
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "Council file 6910, Oct 22, 2024",
+    "page": "web page",
+    "text": "The City of Carrollton currently contracts City furniture purchases with Collin County College through the Collin County Governmental Purchaser's Forum (CCGPF)."
+   },
+   {
+    "topic": "Exceptions",
+    "section": "IV.2",
+    "page": "4-5",
+    "text": "Direct exemptions from the competitive bidding requirements as identified in the Texas Local Government Code Section 252.022, as amended, include but are not limited to: a. Emergency Purchases: [...] b. Personal Services: [...] c. Professional Services: [...] d. Planning Services: [...] e. Sole Source Purchases: [...] f. Library Purchases: [...] j. Personal Property: Property sold a) at an auction by a state licensed auctioneer; [...] k. Retail Sale: Goods purchased for subsequent retail sale by the City. l. Advertising: Advertisements, other than legal notices."
+   },
+   {
+    "topic": "Who approves",
+    "section": "V, Sole Source Purchases",
+    "page": "7-10",
+    "text": "The purchase must be approved before placing an order and all sole source purchases over $50,000 must be approved by City Council prior to a requisition being prepared."
+   },
+   {
+    "topic": "Local preference",
+    "section": "VIII(c)",
+    "page": "19",
+    "text": "Therefore, it is the policy of the City to encourage the use of local and/or minority vendors whenever possible."
+   },
+   {
+    "topic": "Federal money",
+    "section": "X",
+    "page": "20",
+    "text": "Program managers are required to follow State and local procurement guidelines when making purchases with grant funds. When a purchase is made with grant funds, the Program Manager must review the Excluded Parties Listing Service (EPLS) prior to the purchase to ensure that the vendor has not been suspended or debarred from Federal awards"
+   }
+  ],
+  "not_found": [
+   "A manual newer than March 2024",
+   "Federal micro-purchase and simplified-acquisition limits"
+  ],
+  "blocked": [
+   {
+    "link": "https://www.cityofcarrollton.com/departments/departments-a-f/finance/purchasing/purchasing-policies",
+    "reason": "Site returned an error; open by hand to check for a newer manual"
+   }
+  ]
+ },
+ {
+  "metro": "Dallas-Fort Worth",
+  "agency": "City of Lewisville",
+  "type": "city",
+  "county": "Denton and Dallas",
+  "doc_title": "How To Do Business web page (located, not read)",
+  "doc_url": "https://www.cityoflewisville.com/city-hall/city-departments/purchasing/how-to-do-business",
+  "doc_date": "not found",
+  "doc_number": "",
+  "read_date": "2026-12-25",
+  "no_quote_limit": "not found",
+  "quotes_rule": "not found",
+  "formal_rule": "not found",
+  "approver": "not found",
+  "coops": "not found",
+  "exceptions": "not found",
+  "local_preference": "not found",
+  "federal_rule": "not found",
+  "note": "The city's website returned an error for both purchasing pages. Four searches found no posted purchasing policy document. The one council agenda read (December 16, 2024) had no purchasing rules. The two purchasing pages are the ones to save by hand.",
+  "personal_info": false,
+  "quotes": [],
+  "not_found": [
+   "All rule fields: no purchasing document could be read"
+  ],
+  "blocked": [
+   {
+    "link": "https://www.cityoflewisville.com/city-hall/city-departments/purchasing/how-to-do-business",
+    "reason": "Site returned an error"
+   },
+   {
+    "link": "https://www.cityoflewisville.com/city-hall/city-departments/purchasing",
+    "reason": "Site returned an error"
+   }
+  ]
+ },
+ {
+  "metro": "Dallas-Fort Worth",
+  "agency": "City of Allen",
+  "type": "city",
+  "county": "Collin",
+  "doc_title": "Purchasing web page (located, not read)",
+  "doc_url": "https://www.cityofallen.org/departments/finance/purchasing/index.php",
+  "doc_date": "not found",
+  "doc_number": "",
+  "read_date": "2026-12-25",
+  "no_quote_limit": "not found",
+  "quotes_rule": "not found",
+  "formal_rule": "not found",
+  "approver": "not found",
+  "coops": "not found",
+  "exceptions": "not found",
+  "local_preference": "not found",
+  "federal_rule": "not found",
+  "note": "The robots files for cityofallen.org and allentx.gov redirect to a host that refuses automated readers, so no page there was read. The city's public records portal only returned a 'cookies must be enabled' error. Two searches found no other posted policy. Allen appears on Mesquite's list of interlocal purchasing partners.",
+  "personal_info": false,
+  "quotes": [],
+  "not_found": [
+   "All rule fields: no purchasing document could be read"
+  ],
+  "blocked": [
+   {
+    "link": "https://www.cityofallen.org/departments/finance/purchasing/index.php",
+    "reason": "Robots file could not be read; it redirects to a host that refuses automated readers"
+   },
+   {
+    "link": "https://publicrecords.cityofallen.org/WebLink/DocView.aspx?id=1100963&dbid=0&repo=Allen",
+    "reason": "Records portal needs a browser with cookies; ordinance O-4195-12-25 (December 2025) came up in the purchasing search, subject not confirmed"
+   }
+  ]
+ },
+ {
+  "metro": "Dallas-Fort Worth",
+  "agency": "Ellis County",
+  "type": "county",
+  "county": "Ellis",
+  "doc_title": "Ellis County, Texas Purchasing Policies and Procedures Manual, with the county's 'How to do Business' page",
+  "doc_url": "http://www.elliscountytx.gov/DocumentCenter/View/13816/Ellis-County-Purchasing-Manual",
+  "doc_date": "Adopted July 22, 2013; effective October 1, 2013 (web page is current)",
+  "doc_number": "",
+  "read_date": "2026-12-25",
+  "no_quote_limit": "None in the 2013 manual: even purchases from $1.00 to $999.99 call for one quote, or a purchase from a previously approved vendor.",
+  "quotes_rule": "2013 manual: $1,000 to $4,999.99, documented prices from two vendors; $5,000 to $9,999.99, two written quotes; $10,000 to $49,999.99, written quotations sent out by the Purchasing Department. The current web page says buying staff choose the method for anything under $100,000.",
+  "formal_rule": "Current web page: over $100,000, formal sealed bids. The 2013 manual says over $50,000 in a twelve-month period.",
+  "approver": "Commissioners Court awards contracts from formal sealed bids and approves all contracts over the statutory limit. The purchasing agent approves contracts under it.",
+  "coops": "Yes. The county may join a co-op with another local government or a local cooperative organization, and doing so satisfies state bidding law. The agreement must name a person to act for the county, provide for payments and make the county responsible for vendor compliance. No co-op is named.",
+  "exceptions": "Section 262.024 exemptions ordered by Commissioners Court, including utilities, captive replacement parts, and vehicle and equipment repairs. Emergency orders still need approval first.",
+  "local_preference": "Vendors operating in Ellis County may get a 5% local preference when all other criteria are equal.",
+  "federal_rule": "Purchases with federal or grant funds follow those funds' own regulations. No micro-purchase or simplified-acquisition limits stated.",
+  "note": "The posted manual predates September 1, 2025 by twelve years; the web page has moved to $100,000 (https://www.elliscountytx.gov/554/How-to-do-Business-with-Ellis-County, copy of November 16, 2026). That page links to another copy of the manual (https://www.elliscountytx.gov/DocumentCenter/View/4203), a scan with no readable text, so whether it is a newer edition is unknown.",
+  "personal_info": false,
+  "quotes": [
+   {
+    "topic": "No quotes",
+    "section": "Quotations, tier A",
+    "page": "11",
+    "text": "A. From $1.00 to $999.99 – If the County is purchasing items covered by this policy costing at least $1.00 but less than $1,000.00, the county shall obtain one (1) quote by informal telephone, email, fax, or internet quotes, or solicit previously approved vendors and purchase from that vendor."
+   },
+   {
+    "topic": "Quotes",
+    "section": "Quotations, tier B",
+    "page": "11",
+    "text": "B. From $1,000.00 to $4,999.99 – If the County is purchasing personal property costing at least $1,000.00 but less than $5,000.00, the county must solicit vendors by phone, fax, internet or email to supply the particular item(s). In the procurement of these item(s), the county must document price quoted from at least two (2) vendors."
+   },
+   {
+    "topic": "Quotes",
+    "section": "Quotations, tier C",
+    "page": "11",
+    "text": "C. From $5,000.00 to $9,999.99 – If the County is purchasing personal property costing at least $5,000.00 but less than $10,000.00, the county must solicit vendors through written quotations, to supply the particular item(s). In the procurement of these item(s), the county must obtain written price quotations from at least two (2) vendors."
+   },
+   {
+    "topic": "Quotes",
+    "section": "Quotations, tier D",
+    "page": "11",
+    "text": "D. From $10,000.00 to $49,999.99 – If the County is purchasing personal property costing at least $10,000.00 but less than $50,000.00, the county must solicit vendors through written quotations, to supply the particular item(s). The originator will send their request to the Purchasing Department, the Purchasing Department will send out Request for Quotation forms with the specifications, date needed, quantity, etc."
+   },
+   {
+    "topic": "Quotes",
+    "section": "How to do Business web page",
+    "page": "web page",
+    "text": "The determination of which procedure is utilized for each request under $100,000 is made by the buying staff in accordance with the policies and procedures established by the Purchasing Director and approved by the Ellis County Commissioners Court."
+   },
+   {
+    "topic": "Formal bid",
+    "section": "How to do Business web page",
+    "page": "web page",
+    "text": "All expenditures in excess of $100,000 must be handled by the formal sealed bid process in accordance with the State of Texas; County Purchasing Act."
+   },
+   {
+    "topic": "Formal bid",
+    "section": "Bids/Proposals",
+    "page": "10",
+    "text": "These regulations and procedures apply to all purchases as follows: The County as a whole if cost exceeds $50,000 in the aggregate for a twelve (12) month period."
+   },
+   {
+    "topic": "Who approves",
+    "section": "How to do Business web page",
+    "page": "web page",
+    "text": "Contracts resulting from the formal sealed bid process are awarded only by the Ellis Commissioners Court during their regularly scheduled meetings."
+   },
+   {
+    "topic": "Who approves",
+    "section": "Purchasing Acts",
+    "page": "8",
+    "text": "The commissioners court must approve all contracts exceeding the statutory limit for supplies, materials, and equipment required or used, and contract for all repairs, the purchasing agent must approve all contracts under the statutory limit."
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "Cooperative Purchasing",
+    "page": "9",
+    "text": "A local government may participate in a cooperative purchasing program with another local government or a local cooperative organization (§271.102). A local government that is participating in a cooperative purchasing program may sign an agreement with another participating local government or a local cooperative organization stating that the signing local government will: 1. designate a person to act in all matters relating to the program; 2. make payments provided in the agreement; and 3. be responsible for a vendor's compliance with provisions relating to the quality of items and terms of delivery."
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "Cooperative Purchasing",
+    "page": "9",
+    "text": "A local government that purchases goods or services under this subchapter satisfies any state law requiring the local government to seek competitive bids for the purchase of the goods or service."
+   },
+   {
+    "topic": "Exceptions",
+    "section": "Exemptions",
+    "page": "10",
+    "text": "Some goods and services can be exempt from competitive procurement process if the commissioners court orders the purchase exempt. Section 262.024 of the Texas Local Government Code lists all the circumstances when exemptions are available for purchases made out of current funds, bond funds, or through time warrants."
+   },
+   {
+    "topic": "Exceptions",
+    "section": "Exemptions",
+    "page": "10",
+    "text": "(C) electric power, gas, water, and other utility services; and (D) captive replacement parts or components for equipment; [...] (11) vehicle and equipment repairs, according to LGC,"
+   },
+   {
+    "topic": "Exceptions",
+    "section": "Emergency Purchases",
+    "page": "10",
+    "text": "If an \"EMERGENCY\" purchase order is needed, approval must be obtained first."
+   },
+   {
+    "topic": "Local preference",
+    "section": "Quotations",
+    "page": "10",
+    "text": "Vendors operating within Ellis County may be given a 5% local preference when all other criteria are equal."
+   },
+   {
+    "topic": "Federal money",
+    "section": "Inventory and Disposition",
+    "page": "13",
+    "text": "Items purchased by Federal Funds, Grant Funds or Asset Forfeitures shall be handled in accordance with their respective regulations."
+   },
+   {
+    "topic": "Federal money",
+    "section": "Purchasing Acts",
+    "page": "9",
+    "text": "Counties must comply with a host of procurement and financial requirements, including federal procurement requirements which flow through to states and localities receiving federal funds (grants)."
+   }
+  ],
+  "not_found": [
+   "A manual updated for the $100,000 limit",
+   "Names of co-ops",
+   "Federal micro-purchase and simplified-acquisition limits"
+  ],
+  "blocked": [
+   {
+    "link": "https://www.elliscountytx.gov/DocumentCenter/View/4203",
+    "reason": "Scanned file with no readable text; needs a person or text recognition"
+   }
+  ]
+ },
+ {
+  "metro": "Dallas-Fort Worth",
+  "agency": "Johnson County",
+  "type": "county",
+  "county": "Johnson",
+  "doc_title": "Bidding Procedures web page",
+  "doc_url": "https://www.johnsoncountytx.org/departments/purchasing/bidding-procedures",
+  "doc_date": "Undated web page",
+  "doc_number": "",
+  "read_date": "2026-12-25",
+  "no_quote_limit": "not found",
+  "quotes_rule": "not found",
+  "formal_rule": "Bids and requests for proposals are advertised in the local newspaper and run through the Bonfire system. No dollar limit is stated.",
+  "approver": "Commissioners Court awards contracts from bid solicitations.",
+  "coops": "not found",
+  "exceptions": "not found",
+  "local_preference": "not found",
+  "federal_rule": "not found",
+  "note": "No purchasing policy or manual is posted; three searches and four purchasing pages turned up no dollar limits. The county's purchasing page has a 'Purchasing Ethics Policy' heading but no readable text. A public records request or a call to the county would be the next step.",
+  "personal_info": false,
+  "quotes": [
+   {
+    "topic": "Formal bid",
+    "section": "Bidding Procedures",
+    "page": "web page",
+    "text": "Johnson County advertises all Bids and Request for Proposals in the Cleburne Times Review."
+   },
+   {
+    "topic": "Formal bid",
+    "section": "Bidding Procedures",
+    "page": "web page",
+    "text": "Bids and Request for Proposal may be obtained through the Johnson County on-line procurement system, Bonfire."
+   },
+   {
+    "topic": "Who approves",
+    "section": "Bidding Procedures",
+    "page": "web page",
+    "text": "Contracts resulting from bid solicitations are awarded by Commissioners Court during the regularly scheduled Monday meetings."
+   }
+  ],
+  "not_found": [
+   "Purchasing policy",
+   "No-quote limit",
+   "Quotes rule",
+   "Formal bid dollar limit",
+   "Co-ops",
+   "Exceptions",
+   "Local preference",
+   "Federal limits"
+  ],
+  "blocked": []
+ },
+ {
+  "metro": "Dallas-Fort Worth",
+  "agency": "Kaufman County",
+  "type": "county",
+  "county": "Kaufman",
+  "doc_title": "Purchasing web page (located, not read)",
+  "doc_url": "https://www.kaufmancounty.net/287/Purchasing",
+  "doc_date": "not found",
+  "doc_number": "",
+  "read_date": "2026-12-25",
+  "no_quote_limit": "not found",
+  "quotes_rule": "not found",
+  "formal_rule": "not found",
+  "approver": "not found",
+  "coops": "not found",
+  "exceptions": "not found",
+  "local_preference": "not found",
+  "federal_rule": "not found",
+  "note": "The county's site answered with a browser check and 'access denied', so nothing there was read. Two searches of the county's site showed the purchasing page, audits and court minutes but no purchasing policy by name.",
+  "personal_info": false,
+  "quotes": [],
+  "not_found": [
+   "All rule fields: the site could not be read"
+  ],
+  "blocked": [
+   {
+    "link": "https://www.kaufmancounty.net/287/Purchasing",
+    "reason": "Browser check, access denied; start here by hand"
+   },
+   {
+    "link": "https://www.kaufmancounty.net/AgendaCenter/ViewFile/Minutes/_08192025-17",
+    "reason": "Browser check, access denied; August 19, 2025 court minutes that came up in the purchasing search"
+   }
+  ]
+ },
+ {
+  "metro": "Dallas-Fort Worth",
+  "agency": "Parker County",
+  "type": "county",
+  "county": "Parker",
+  "doc_title": "Comptroller Model Purchasing Manual, 2010, as posted by the county (located, not read)",
+  "doc_url": "https://parkercountytx.gov/DocumentCenter/View/21/Comptroller-96-449_Model_Purchasing_Manual_11_10?bidId=",
+  "doc_date": "2010 (from the search listing)",
+  "doc_number": "",
+  "read_date": "2026-12-25",
+  "no_quote_limit": "not found",
+  "quotes_rule": "not found",
+  "formal_rule": "not found",
+  "approver": "not found",
+  "coops": "not found",
+  "exceptions": "not found",
+  "local_preference": "not found",
+  "federal_rule": "not found",
+  "note": "The county's site answered with a browser check and 'access denied', so nothing there was read. The document supplied as a lead is, by its title in the search listing, the Texas Comptroller's 2010 model manual rather than a policy the county wrote; whether the county adopted it is not known. It predates the September 1, 2025 change. Two searches found no other purchasing policy, only a 'Doing Business with the County' page.",
+  "personal_info": false,
+  "quotes": [],
+  "not_found": [
+   "All rule fields: the site could not be read",
+   "A county-written purchasing policy"
+  ],
+  "blocked": [
+   {
+    "link": "https://www.parkercountytx.gov/135/Doing-Business-with-the-County",
+    "reason": "Browser check on the site; start here by hand"
+   },
+   {
+    "link": "https://www.parkercountytx.gov/DocumentCenter/View/21",
+    "reason": "Browser check on the site; save by hand"
+   }
+  ]
+ },
+ {
+  "metro": "Dallas-Fort Worth",
+  "agency": "Rockwall County",
+  "type": "county",
+  "county": "Rockwall",
+  "doc_title": "Purchasing, Bids/Proposals web page",
+  "doc_url": "https://www.rockwallcountytexas.com/811/Requests-for-BidsProposals",
+  "doc_date": "Copy of December 21, 2026",
+  "doc_number": "",
+  "read_date": "2026-12-25",
+  "no_quote_limit": "not found",
+  "quotes_rule": "not found",
+  "formal_rule": "Bids, addenda and awards are posted through an online system (BidNet). No dollar limit is stated.",
+  "approver": "not found",
+  "coops": "not found",
+  "exceptions": "not found",
+  "local_preference": "not found",
+  "federal_rule": "not found",
+  "note": "No purchasing policy is posted: several searches, the purchasing page, the county's questions page and one set of 2025 court papers showed no dollar limits. A public records request would be the next step.",
+  "personal_info": false,
+  "quotes": [
+   {
+    "topic": "Formal bid",
+    "section": "Purchasing, Bids/Proposals",
+    "page": "web page",
+    "text": "we post all of our bids, addendums, and awards through this convenient online system."
+   }
+  ],
+  "not_found": [
+   "Purchasing policy",
+   "No-quote limit",
+   "Quotes rule",
+   "Formal bid dollar limit",
+   "Approver",
+   "Co-ops",
+   "Exceptions",
+   "Local preference",
+   "Federal limits"
+  ],
+  "blocked": []
+ }
+]

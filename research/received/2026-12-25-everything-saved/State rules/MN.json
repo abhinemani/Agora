@@ -1,0 +1,70 @@
+{
+ "rows": [
+  [
+   "Minnesota",
+   "Cities, counties, towns, school districts and other political subdivisions",
+   "Quotes or open market up to $25,000. Two or more quotes or sealed bids above $25,000 and up to $175,000. Sealed bids above $175,000.",
+   "Minn. Stat. 471.345, subds. 1 and 3 to 5, 2026 edition",
+   "https://www.revisor.mn.gov/statutes/cite/471.345"
+  ],
+  [
+   "Minnesota",
+   "Same",
+   "Above $25,000, the buyer must consider the state cooperative contracts first. National cooperative contracts for goods may be used without a bid.",
+   "Minn. Stat. 471.345, subd. 15, 2026 edition",
+   "https://www.revisor.mn.gov/statutes/cite/471.345"
+  ],
+  [
+   "Minnesota",
+   "Same",
+   "The bid law names goods, rentals, construction, repair and maintenance. It does not list professional or other services.",
+   "Rules page, read December 26, 2026",
+   "https://agora.ethoslabs.us/rules/mn"
+  ],
+  [
+   "Minnesota",
+   "To check in the state record",
+   "A separate rule allows county and town rentals up to $60,000 on two or more quotes, and the law does not reconcile it with the general limits.",
+   "Read December 26, 2026",
+   "https://agora.ethoslabs.us/rules/mn"
+  ],
+  [
+   "Minnesota",
+   "To check in the state record",
+   "The rules page says the limits have not changed since 2018, and no later change was found.",
+   "Read December 26, 2026",
+   "https://agora.ethoslabs.us/rules/mn"
+  ]
+ ],
+ "types": {
+  "city": {
+   "text": "Up to $25,000, quotes or an open market purchase are allowed. Above $25,000 and up to $175,000, use two or more quotes or sealed bids. Above $175,000, sealed bids are required. Above $25,000 the buyer must first consider the state's cooperative contracts, and may use a national co-op for goods. The law does not name services.",
+   "formal": 175000
+  },
+  "county": {
+   "text": "Up to $25,000, quotes or an open market purchase are allowed. Above $25,000 and up to $175,000, use two or more quotes or sealed bids. Above $175,000, sealed bids are required. Above $25,000 the buyer must first consider the state's cooperative contracts, and may use a national co-op for goods. The law does not name services.",
+   "formal": 175000
+  },
+  "city and county": {
+   "text": "Up to $25,000, quotes or an open market purchase are allowed. Above $25,000 and up to $175,000, use two or more quotes or sealed bids. Above $175,000, sealed bids are required. Above $25,000 the buyer must first consider the state's cooperative contracts, and may use a national co-op for goods. The law does not name services.",
+   "formal": 175000
+  },
+  "school district": {
+   "text": "Up to $25,000, quotes or an open market purchase are allowed. Above $25,000 and up to $175,000, use two or more quotes or sealed bids. Above $175,000, sealed bids are required. Above $25,000 the buyer must first consider the state's cooperative contracts, and may use a national co-op for goods. The law does not name services.",
+   "formal": 175000
+  },
+  "special district": {
+   "text": "The law covers any municipal corporation or political subdivision that may sign contracts. Up to $25,000, quotes or an open market purchase are allowed. Above $25,000 and up to $175,000, use two or more quotes or sealed bids. Above $175,000, sealed bids are required. Above $25,000 the buyer must first consider the state's cooperative contracts, and may use a national co-op for goods. The law does not name services.",
+   "formal": 175000
+  },
+  "default": {
+   "text": "The Minnesota rules page does not cover this kind of agency, so its state bid limit was not checked. The local bid law, 471.345, covers political subdivisions with a $175,000 bid limit, but some agencies have their own law.",
+   "formal": null,
+   "nolimit": "The Minnesota limit for this kind of agency was not checked."
+  }
+ },
+ "flags": [
+  "A separate rule allows county and town rentals up to $60,000 on two or more quotes, and the law does not reconcile it with the general limits.",
+  "The rules page says the limits have not changed since 2018, and no later change was found."
+ ]
+}

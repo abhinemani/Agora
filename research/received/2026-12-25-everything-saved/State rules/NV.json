@@ -1,0 +1,79 @@
+{
+ "rows": [
+  [
+   "Nevada",
+   "Cities, counties, school districts, health districts and most tax-funded districts",
+   "No state quotes step up to $50,000. Ask two or more vendors above $50,000 to $100,000. Formal advertised solicitation above $100,000.",
+   "NRS 332.015, 332.063 and 332.065, revised April 15, 2026",
+   "https://www.leg.state.nv.us/nrs/nrs-332.html"
+  ],
+  [
+   "Nevada",
+   "Public hospitals",
+   "Common medical goods, implants and drugs may be bought without a competitive solicitation at any price.",
+   "NRS 332.115(4)",
+   "https://www.leg.state.nv.us/nrs/nrs-332.html"
+  ],
+  [
+   "Nevada",
+   "All of these buyers: co-ops",
+   "Contracts of other governments in or outside Nevada, the state, other states or cooperative purchasing organizations may be used with the vendor's consent. This route is closed to work that needs a contractor's license.",
+   "NRS 332.195",
+   "https://www.leg.state.nv.us/nrs/nrs-332.html"
+  ],
+  [
+   "To check in the state record",
+   "Nevada",
+   "No 2025 change to the local limits was found. The 2025 bill that came up (SB 313) changed state agency buying only.",
+   "Checked December 26, 2026",
+   "https://agora.ethoslabs.us/rules/nv"
+  ],
+  [
+   "To check in the state record",
+   "Nevada",
+   "The Nevada Rural Housing Authority is outside chapter 332.",
+   "Checked December 26, 2026",
+   "https://agora.ethoslabs.us/rules/nv"
+  ]
+ ],
+ "types": {
+  "city": {
+   "text": "Nevada needs at least two quotes above $50,000 to $100,000 and formal advertising above $100,000. Contracts of other governments, the state, other states or co-ops may be used with the vendor's consent, but not for work that needs a contractor's license (NRS 332.195).",
+   "formal": 100000
+  },
+  "county": {
+   "text": "Nevada needs at least two quotes above $50,000 to $100,000 and formal advertising above $100,000. Contracts of other governments, the state, other states or co-ops may be used with the vendor's consent, but not for work that needs a contractor's license (NRS 332.195).",
+   "formal": 100000
+  },
+  "city and county": {
+   "text": "Nevada needs at least two quotes above $50,000 to $100,000 and formal advertising above $100,000. Contracts of other governments, the state, other states or co-ops may be used with the vendor's consent, but not for work that needs a contractor's license (NRS 332.195).",
+   "formal": 100000
+  },
+  "school district": {
+   "text": "Nevada needs at least two quotes above $50,000 to $100,000 and formal advertising above $100,000. Contracts of other governments, the state, other states or co-ops may be used with the vendor's consent, but not for work that needs a contractor's license (NRS 332.195).",
+   "formal": 100000
+  },
+  "special district": {
+   "text": "Nevada needs at least two quotes above $50,000 to $100,000 and formal advertising above $100,000. Contracts of other governments, the state, other states or co-ops may be used with the vendor's consent, but not for work that needs a contractor's license (NRS 332.195).",
+   "formal": 100000
+  },
+  "water": {
+   "text": "Nevada needs at least two quotes above $50,000 to $100,000 and formal advertising above $100,000. Contracts of other governments, the state, other states or co-ops may be used with the vendor's consent, but not for work that needs a contractor's license (NRS 332.195).",
+   "formal": 100000
+  },
+  "hospital": {
+   "text": "Nevada needs at least two quotes above $50,000 to $100,000 and formal advertising above $100,000. Public hospitals may buy common medical goods without a competitive solicitation at any price. Contracts of other governments, the state, other states or co-ops may be used with the vendor's consent, but not for work that needs a contractor's license (NRS 332.195).",
+   "formal": null,
+   "nolimit": "Nevada's general line is $100,000, but public hospitals may buy common medical goods without bids."
+  },
+  "default": {
+   "text": "Nevada state law for this kind of agency was not checked. The page covers cities, counties and school districts. Chapter 332 covers most tax-funded local governments, so $100,000 is likely.",
+   "formal": null,
+   "nolimit": "No Nevada state dollar limit for this kind of agency was checked."
+  }
+ },
+ "flags": [
+  "No 2025 change to the local limits was found. The 2025 bill that came up (SB 313) changed state agency buying only.",
+  "The Nevada Rural Housing Authority is outside chapter 332."
+ ]
+}

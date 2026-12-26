@@ -1,0 +1,85 @@
+{
+ "rows": [
+  [
+   "Georgia",
+   "Cities and counties",
+   "No state dollar limit for goods and services was found. Each local code sets its own.",
+   "Rules page, researched November 13, 2026",
+   "https://agora.ethoslabs.us/rules/ga"
+  ],
+  [
+   "Georgia",
+   "Cities and counties",
+   "Public works of $250,000 or more must be bid. The limit was $100,000 before July 1, 2025.",
+   "O.C.G.A. 36-91-22; House Bill 137 (2025)",
+   "https://www.legis.ga.gov/api/legislation/document/20252026/238483"
+  ],
+  [
+   "Georgia",
+   "Local governments",
+   "Bid opportunities of $100,000 or more must be posted on the state procurement registry.",
+   "O.C.G.A. 36-80-27; House Bill 322 (2019)",
+   "https://www.legis.ga.gov/legislation/54997"
+  ],
+  [
+   "Georgia",
+   "Local governments",
+   "State contracts are open to local governments.",
+   "Department of Administrative Services; read December 26, 2026",
+   "https://doas.ga.gov/state-purchasing/information-for-local-governments-and-municipalities"
+  ],
+  [
+   "Georgia",
+   "To check in the state record",
+   "The rules page marks the lack of a state goods limit as not confirmed.",
+   "Read December 26, 2026",
+   "https://agora.ethoslabs.us/rules/ga"
+  ],
+  [
+   "Georgia",
+   "To check in the state record",
+   "The July 1, 2025 start date for the $250,000 public works limit comes from law firm reports, not the official text.",
+   "Read December 26, 2026",
+   "https://agora.ethoslabs.us/rules/ga"
+  ],
+  [
+   "Georgia",
+   "To check in the state record",
+   "State Board of Education purchasing rules for schools were not read.",
+   "Read December 26, 2026",
+   "https://agora.ethoslabs.us/rules/ga"
+  ]
+ ],
+ "types": {
+  "city": {
+   "text": "No Georgia statute that sets a bid limit for local goods and services was found. The local code decides. Public works of $250,000 or more must be bid. Local governments may use state contracts. No express state law on using other governments' contracts was found.",
+   "formal": null,
+   "nolimit": "No Georgia statute that sets a bid limit for local goods and services was found. The local code decides."
+  },
+  "county": {
+   "text": "No Georgia statute that sets a bid limit for local goods and services was found. The local code decides. Public works of $250,000 or more must be bid. Local governments may use state contracts. No express state law on using other governments' contracts was found.",
+   "formal": null,
+   "nolimit": "No Georgia statute that sets a bid limit for local goods and services was found. The local code decides."
+  },
+  "city and county": {
+   "text": "No Georgia statute that sets a bid limit for local goods and services was found. The local code decides. Public works of $250,000 or more must be bid. Local governments may use state contracts. No express state law on using other governments' contracts was found.",
+   "formal": null,
+   "nolimit": "No Georgia statute that sets a bid limit for local goods and services was found. The local code decides."
+  },
+  "school district": {
+   "text": "No state dollar limit for school goods and services was found. Board policy decides. School construction must be advertised. State contracts are open to local governments.",
+   "formal": null,
+   "nolimit": "No Georgia dollar limit for school goods and services was found. Board policy decides."
+  },
+  "default": {
+   "text": "The Georgia rules page does not cover this kind of agency, so its state bid limit was not checked.",
+   "formal": null,
+   "nolimit": "The Georgia limit for this kind of agency was not checked."
+  }
+ },
+ "flags": [
+  "The rules page marks the lack of a state goods limit as not confirmed.",
+  "The July 1, 2025 start date for the $250,000 public works limit comes from law firm reports, not the official text.",
+  "State Board of Education purchasing rules for schools were not read."
+ ]
+}

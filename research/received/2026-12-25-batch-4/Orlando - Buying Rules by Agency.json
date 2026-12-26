@@ -1,0 +1,667 @@
+{
+ "metro": "Orlando",
+ "read_date": "2026-12-26",
+ "federal_and_state": [
+  {
+   "layer": "Federal",
+   "covers": "No quotes needed",
+   "rule": "$15,000 or less. An agency may certify its own limit up to $50,000 each year, in writing, if it meets the rule's conditions and state or local law allows it.",
+   "citation": "2 CFR 200.320(a)(1); amount from FAR 2.101, effective October 1, 2025",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.320"
+  },
+  {
+   "layer": "Federal",
+   "covers": "Quotes",
+   "rule": "Above $15,000 to $350,000: price or rate quotes from an adequate number of qualified sources",
+   "citation": "2 CFR 200.320(a)(2); amount from FAR 2.101",
+   "link": "https://www.federalregister.gov/documents/2025/08/27/2025-16412/"
+  },
+  {
+   "layer": "Federal",
+   "covers": "Formal",
+   "rule": "Above $350,000: public notice and formal competition",
+   "citation": "2 CFR 200.320(b)",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.320"
+  },
+  {
+   "layer": "Federal",
+   "covers": "Contracts already in place",
+   "rule": "Agencies are encouraged to use intergovernmental and inter-entity agreements, and documented use of them meets the federal competition rules",
+   "citation": "2 CFR 200.318(e)",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.318"
+  },
+  {
+   "layer": "Federal",
+   "covers": "When it applies",
+   "rule": "Only when the purchase uses federal grant money, including money passed through a state. The agency follows its own written rules and the federal ones, so the stricter line decides.",
+   "citation": "2 CFR 200.318(a)",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.318"
+  },
+  {
+   "layer": "Florida",
+   "covers": "Cities and counties",
+   "rule": "No state dollar limit for ordinary goods and services was found. Local rules decide.",
+   "citation": "Rules page, researched November 13, 2026",
+   "link": "https://agora.ethoslabs.us/rules/fl"
+  },
+  {
+   "layer": "Florida",
+   "covers": "City utilities",
+   "rule": "Materials and equipment for a city utility project above $10,000 must be advertised for bids.",
+   "citation": "s. 180.24(2), 2026 Florida Statutes",
+   "link": "https://agora.ethoslabs.us/rules/fl"
+  },
+  {
+   "layer": "Florida",
+   "covers": "School districts",
+   "rule": "Purchases above $50,000 need competitive solicitations from three or more sources. A board may set a lower limit.",
+   "citation": "Rule 6A-1.012(7), in force December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/fl"
+  },
+  {
+   "layer": "Florida",
+   "covers": "Cities, counties and special districts",
+   "rule": "Building work above $300,000 must be competitively awarded, or $75,000 for electrical work. Both figures are indexed and the current amounts are higher.",
+   "citation": "s. 255.20(1), 2026 Florida Statutes",
+   "link": "https://agora.ethoslabs.us/rules/fl"
+  },
+  {
+   "layer": "Florida",
+   "covers": "Special districts",
+   "rule": "May buy from contracts that other special districts, cities or counties bid.",
+   "citation": "s. 189.053; read December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/fl"
+  },
+  {
+   "layer": "Florida",
+   "covers": "School districts",
+   "rule": "May use other governments' contracts when the vendor extends the same terms.",
+   "citation": "Rule 6A-1.012(6); read December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/fl"
+  },
+  {
+   "layer": "Florida",
+   "covers": "Any buyer of voting equipment",
+   "rule": "Purchases above $35,000 must be bid, with single-source and emergency exceptions.",
+   "citation": "s. 101.293, 2026 Florida Statutes",
+   "link": "https://agora.ethoslabs.us/rules/fl"
+  },
+  {
+   "layer": "Florida",
+   "covers": "To check in the state record",
+   "rule": "The current indexed amounts for the $300,000 and $75,000 construction limits were not found.",
+   "citation": "Read December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/fl"
+  },
+  {
+   "layer": "Florida",
+   "covers": "To check in the state record",
+   "rule": "The special district contract law (s. 189.053) was read on a mirror site, not the official one.",
+   "citation": "Read December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/fl"
+  }
+ ],
+ "agencies": [
+  {
+   "metro": "Orlando",
+   "agency": "City of Orlando",
+   "type": "city",
+   "county": "Orange",
+   "completeness": "Rules not found",
+   "contracts_it_can_use": "Not found",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": null,
+   "no_quote_rule": "Not found",
+   "quote_rule": "Not found",
+   "formal_bid_starts_at": null,
+   "formal_rule": "Not found",
+   "elected_or_board_approval_above": null,
+   "who_approves": "Not found",
+   "exceptions": "Not found",
+   "local_preference": "Not found",
+   "local_document_on_federal_money": "Not found",
+   "state_rule": "Florida sets no dollar limit for ordinary city goods and services. The local code decides. City utility materials above $10,000 must be advertised for bids. No Florida law naming cooperative buying for cities and counties was found, so the local code decides. Purchases from state contracts are exempt from bidding (s. 287.042).",
+   "which_rule_decides_local_money": "Not settled: the local formal limit was not found, and it is the rule that decides.",
+   "with_federal_grant_money": "Can't be worked out until the local limits are found. Federal lines: quotes above $15,000, formal above $350,000.",
+   "document_title": "Procurement and Contracts Division page (not opened)",
+   "document_number": "",
+   "effective_or_revision_date": "",
+   "source_link": "https://www.orlando.gov/Our-Government/Departments-Offices/OBFS/Procurement",
+   "read_date": "2026-12-26",
+   "pages_cited": "",
+   "not_confirmed": [
+    "no-quote limit",
+    "quote rules",
+    "formal bid limit",
+    "who approves",
+    "co-op rules",
+    "governing document"
+   ],
+   "notes": "Three searches showed no purchasing policy or code page with limits. The division page was found but not opened before the call limit.",
+   "document_has_personal_details": false,
+   "exact_quotes": [],
+   "save_by_hand": []
+  },
+  {
+   "metro": "Orlando",
+   "agency": "Orange County FL",
+   "type": "county",
+   "county": "Orange",
+   "completeness": "Partial",
+   "contracts_it_can_use": "Copiers and printers must be bought from the State of Florida contract or another approved contract source, unless grant rules prevent it. No general rule was seen.",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": null,
+   "no_quote_rule": "No amount stated. Requisitions are required above $10,000, and purchase cards are encouraged below that.",
+   "quote_rule": "Departments may get quotes up to $100,000 from at least three vendors, one of them a minority or women-owned business.",
+   "formal_bid_starts_at": null,
+   "formal_rule": "Not found",
+   "elected_or_board_approval_above": null,
+   "who_approves": "The Board of County Commissioners approves awards above the Board approval limit set in the Procurement Ordinance. The manual does not give that amount in the part read.",
+   "exceptions": "Emergency purchases above the Board limit must be ratified by the Board.",
+   "local_preference": "If the lowest bidder's home county gives its own bidders a preference, Orange County may give the same to the next lowest Orange County bidder, unless the funding source bars it. Local bidders win ties.",
+   "local_document_on_federal_money": "Not found",
+   "state_rule": "Florida sets no dollar limit for ordinary county goods and services. The local code decides. No Florida law naming cooperative buying for cities and counties was found, so the local code decides. Purchases from state contracts are exempt from bidding (s. 287.042).",
+   "which_rule_decides_local_money": "Not settled: the local formal limit was not found, and it is the rule that decides.",
+   "with_federal_grant_money": "Can't be worked out until the local limits are found. Federal lines: quotes above $15,000, formal above $350,000.",
+   "document_title": "Procurement Procedures Manual",
+   "document_number": "",
+   "effective_or_revision_date": "2022-01-27",
+   "source_link": "https://www.ocfl.net/Portals/0/resource%20library/vendor%20services/ProceduresManualwExhibitsREV1120-Final-CERT.pdf",
+   "read_date": "2026-12-26",
+   "pages_cited": "2-1, 6-1, v",
+   "not_confirmed": [
+    "formal bid limit",
+    "mandatory bid limit amount",
+    "Board limit amount",
+    "federal money rules"
+   ],
+   "notes": "The manual says purchases at or above the mandatory bid limit must be formally solicited but gives no amount in the text read. The figures are in its exhibits 29 and 37 and in the ordinance. Two other copies of the manual would not open.",
+   "document_has_personal_details": false,
+   "exact_quotes": [
+    {
+     "topic": "No-quote limit",
+     "section": "2",
+     "page": "2-1",
+     "text": "Requisitions are required for procurements exceeding $10,000",
+     "link": "https://www.ocfl.net/Portals/0/resource%20library/vendor%20services/ProceduresManualwExhibitsREV1120-Final-CERT.pdf"
+    },
+    {
+     "topic": "Quotes",
+     "section": "2",
+     "page": "2-1",
+     "text": "up to $100,000, from at least three (3) vendors",
+     "link": "https://www.ocfl.net/Portals/0/resource%20library/vendor%20services/ProceduresManualwExhibitsREV1120-Final-CERT.pdf"
+    },
+    {
+     "topic": "Quotes",
+     "section": "6",
+     "page": "6-1",
+     "text": "Every effort will be made to obtain a minimum of three (3) written quotations",
+     "link": "https://www.ocfl.net/Portals/0/resource%20library/vendor%20services/ProceduresManualwExhibitsREV1120-Final-CERT.pdf"
+    },
+    {
+     "topic": "Formal bid",
+     "section": "Glossary",
+     "page": "v",
+     "text": "The dollar value at which purchases must be formally solicited",
+     "link": "https://www.ocfl.net/Portals/0/resource%20library/vendor%20services/ProceduresManualwExhibitsREV1120-Final-CERT.pdf"
+    },
+    {
+     "topic": "Who approves",
+     "section": "Glossary",
+     "page": "v",
+     "text": "The dollar value established in the Procurement Ordinance",
+     "link": "https://www.ocfl.net/Portals/0/resource%20library/vendor%20services/ProceduresManualwExhibitsREV1120-Final-CERT.pdf"
+    }
+   ],
+   "save_by_hand": [
+    {
+     "link": "https://www.ocfl.net/Portals/0/resource%20library/vendor%20services/Procurement%20Manual-CERT.pdf",
+     "reason": "download failed here, site answered with an error"
+    },
+    {
+     "link": "https://ocfl.net/Portals/0/resource%20library/vendor%20services/Procedures%20Manual%20Final%20with%20Exhibits%209-22_0.pdf",
+     "reason": "download failed here, site answered with an error"
+    }
+   ]
+  },
+  {
+   "metro": "Orlando",
+   "agency": "Osceola County",
+   "type": "county",
+   "county": "Osceola",
+   "completeness": "Partial",
+   "contracts_it_can_use": "Not found",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": 10000,
+   "no_quote_rule": "No competing quotes up to $10,000, but one quote is still needed: spoken up to $1,000, written from there to $10,000.",
+   "quote_rule": "Over $10,000 to $100,000: Procurement issues a request for quotation, advertised for at least two weeks.",
+   "formal_bid_starts_at": 100000,
+   "formal_rule": "Over $100,000: formal solicitation with sealed bids or proposals.",
+   "elected_or_board_approval_above": 150000,
+   "who_approves": "Procurement Director to $25,000, Deputy or Assistant County Manager to $50,000, Chief Operating Officer to $75,000, County Manager to $150,000, Board of County Commissioners above $150,000.",
+   "exceptions": "Not found",
+   "local_preference": "Not found",
+   "local_document_on_federal_money": "Not found",
+   "state_rule": "Florida sets no dollar limit for ordinary county goods and services. The local code decides. No Florida law naming cooperative buying for cities and counties was found, so the local code decides. Purchases from state contracts are exempt from bidding (s. 287.042).",
+   "which_rule_decides_local_money": "Local rule: formal at about $100,000. Florida sets no dollar limit for ordinary county goods and services. The local code decides.",
+   "with_federal_grant_money": "Quotes above $10,000: the local rule is stricter than the federal $15,000. Formal at about $100,000: stricter than the federal $350,000.",
+   "document_title": "Procurement Authority Thresholds and Guidelines",
+   "document_number": "",
+   "effective_or_revision_date": "2023-09-26",
+   "source_link": "https://osceola.org/files/assets/county/v/1/doing-business/bids-amp-solicitations/documents/092623_procurement-authority-thresholds-and-guidelines-signed-09-26-2023.pdf",
+   "read_date": "2026-12-26",
+   "pages_cited": "",
+   "not_confirmed": [
+    "co-op rules",
+    "local preference",
+    "federal money rules"
+   ],
+   "notes": "The table layout was hard to read as text, so check the $100,000 formal line against the PDF. The date is from the file name; the effective date field is blank. The Procurement Code (Chapter 3, 2024) was found and not opened; it should hold the co-op, federal and local rules.",
+   "document_has_personal_details": false,
+   "exact_quotes": [
+    {
+     "topic": "No-quote limit",
+     "section": "Threshold table",
+     "page": "",
+     "text": "one verbal quote",
+     "link": "https://osceola.org/files/assets/county/v/1/doing-business/bids-amp-solicitations/documents/092623_procurement-authority-thresholds-and-guidelines-signed-09-26-2023.pdf"
+    },
+    {
+     "topic": "Quotes",
+     "section": "Threshold table",
+     "page": "",
+     "text": "with an advertised period of at least 2 weeks.",
+     "link": "https://osceola.org/files/assets/county/v/1/doing-business/bids-amp-solicitations/documents/092623_procurement-authority-thresholds-and-guidelines-signed-09-26-2023.pdf"
+    },
+    {
+     "topic": "Formal bid",
+     "section": "Threshold table",
+     "page": "",
+     "text": "submittal of sealed bids/proposals",
+     "link": "https://osceola.org/files/assets/county/v/1/doing-business/bids-amp-solicitations/documents/092623_procurement-authority-thresholds-and-guidelines-signed-09-26-2023.pdf"
+    },
+    {
+     "topic": "Who approves",
+     "section": "Threshold table",
+     "page": "",
+     "text": "The County Manager has authority for all thresholds less than $150,000.",
+     "link": "https://osceola.org/files/assets/county/v/1/doing-business/bids-amp-solicitations/documents/092623_procurement-authority-thresholds-and-guidelines-signed-09-26-2023.pdf"
+    },
+    {
+     "topic": "Who approves",
+     "section": "Threshold table",
+     "page": "",
+     "text": "Must be approved by BOCC.",
+     "link": "https://osceola.org/files/assets/county/v/1/doing-business/bids-amp-solicitations/documents/092623_procurement-authority-thresholds-and-guidelines-signed-09-26-2023.pdf"
+    }
+   ],
+   "save_by_hand": []
+  },
+  {
+   "metro": "Orlando",
+   "agency": "Orange County Public Schools",
+   "type": "school district",
+   "county": "Orange",
+   "completeness": "Rules not found",
+   "contracts_it_can_use": "Not found",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": null,
+   "no_quote_rule": "Not found",
+   "quote_rule": "Not found",
+   "formal_bid_starts_at": null,
+   "formal_rule": "Not found",
+   "elected_or_board_approval_above": null,
+   "who_approves": "Not found",
+   "exceptions": "Not found",
+   "local_preference": "Not found",
+   "local_document_on_federal_money": "Not found",
+   "state_rule": "Purchases above $50,000 need competitive solicitations from three or more sources. At or below that, board policy decides. Districts may use other governments' contracts when the vendor extends the same terms (Rule 6A-1.012).",
+   "which_rule_decides_local_money": "Not settled: the local formal limit was not found. State law sets the line at $50,000, and the agency may be stricter.",
+   "with_federal_grant_money": "Can't be worked out until the local limits are found. Federal lines: quotes above $15,000, formal above $350,000.",
+   "document_title": "Procurement Services Procedures Manual (not read)",
+   "document_number": "",
+   "effective_or_revision_date": "2021-05-13",
+   "source_link": "https://apopkaes.ocps.net/UserFiles/Servers/Server_54619/Image/Departments/Procurement%20Services/Procurement%20&%20Contracting/Procurement%20Services%20Procedures%20Manual%20(5-13-2021).pdf",
+   "read_date": "2026-12-26",
+   "pages_cited": "",
+   "not_confirmed": [
+    "no-quote limit",
+    "quote rules",
+    "formal bid limit",
+    "who approves",
+    "co-op rules",
+    "all limits"
+   ],
+   "notes": "The 2021 manual was tried and would not open. The district's procurement FAQ page was found but not opened before the call limit.",
+   "document_has_personal_details": false,
+   "exact_quotes": [],
+   "save_by_hand": [
+    {
+     "link": "https://apopkaes.ocps.net/UserFiles/Servers/Server_54619/Image/Departments/Procurement%20Services/Procurement%20&%20Contracting/Procurement%20Services%20Procedures%20Manual%20(5-13-2021).pdf",
+     "reason": "download failed here, site answered with an error"
+    }
+   ]
+  },
+  {
+   "metro": "Orlando",
+   "agency": "LYNX (Central Florida Regional Transportation Authority)",
+   "type": "transit",
+   "county": "Orange",
+   "completeness": "Complete, older document",
+   "contracts_it_can_use": "Buying from existing government competitive contracts (piggyback) is exempt from bidding but still needs approval.",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": 3000,
+   "no_quote_rule": "Purchases of $3,000 or less need no quotes, but the price must be fair and buys should be spread across vendors.",
+   "quote_rule": "Over $3,000 to $50,000: two or more written quotes.",
+   "formal_bid_starts_at": 50000,
+   "formal_rule": "At $50,000 or more: sealed bids or proposals.",
+   "elected_or_board_approval_above": 150000,
+   "who_approves": "The CEO approves contracts of $150,000 or less. The Governing Board approves contracts above that.",
+   "exceptions": "Not found",
+   "local_preference": "Not allowed on FTA-funded buys. Some professional services may allow a geographic preference.",
+   "local_document_on_federal_money": "Must follow federal and state rules. Small purchase amounts can move with federal guidelines.",
+   "state_rule": "The Florida rules page does not cover this kind of agency, so its state bid limit was not checked.",
+   "which_rule_decides_local_money": "Local rule: formal at about $50,000. The Florida limit for this kind of agency was not checked. The local document is old, so confirm it.",
+   "with_federal_grant_money": "Quotes above $3,000: the local rule is stricter than the federal $15,000. Formal at about $50,000: stricter than the federal $350,000.",
+   "document_title": "Administrative Rule 4, Procurement and Contract Administration",
+   "document_number": "Administrative Rule 4",
+   "effective_or_revision_date": "2014-05-22",
+   "source_link": "https://www.golynx.com/core/fileparse.php/150273/urlt/AdminRule4_ProcurementContractAministration.pdf",
+   "read_date": "2026-12-26",
+   "pages_cited": "6, 29, 14, 15, 5, 31, 1",
+   "not_confirmed": [],
+   "notes": "Section 4.3.3 says above $50,000 and section 4.6.7 says equal to or above $50,000. A second copy of Rule 4 on the same site was not opened and may be newer.",
+   "document_has_personal_details": false,
+   "exact_quotes": [
+    {
+     "topic": "Quotes",
+     "section": "4.3.3",
+     "page": "6",
+     "text": "Generally a Request for Quotation which would require two or more quotes",
+     "link": "https://www.golynx.com/core/fileparse.php/150273/urlt/AdminRule4_ProcurementContractAministration.pdf"
+    },
+    {
+     "topic": "Formal bid",
+     "section": "4.6.7",
+     "page": "29",
+     "text": "equal to or in excess of $50,000.00 shall be competitively bid and awarded based on the submission of sealed Bids or Proposals.",
+     "link": "https://www.golynx.com/core/fileparse.php/150273/urlt/AdminRule4_ProcurementContractAministration.pdf"
+    },
+    {
+     "topic": "Who approves",
+     "section": "4.4.2",
+     "page": "14",
+     "text": "all Major Contracts must be approved by the Governing Board",
+     "link": "https://www.golynx.com/core/fileparse.php/150273/urlt/AdminRule4_ProcurementContractAministration.pdf"
+    },
+    {
+     "topic": "Who approves",
+     "section": "4.4.4",
+     "page": "15",
+     "text": "the CEO shall have the authority to approve and execute all Minor Contracts",
+     "link": "https://www.golynx.com/core/fileparse.php/150273/urlt/AdminRule4_ProcurementContractAministration.pdf"
+    },
+    {
+     "topic": "Co-ops and other governments' contracts",
+     "section": "4.3.2(G)",
+     "page": "5",
+     "text": "Purchases of goods and/or services through joint utilization of existing governmental competitive contracts",
+     "link": "https://www.golynx.com/core/fileparse.php/150273/urlt/AdminRule4_ProcurementContractAministration.pdf"
+    },
+    {
+     "topic": "Local preference",
+     "section": "4.12",
+     "page": "31",
+     "text": "prohibits the use of statutorily or administratively imposed in-state or local geographical vendor preferences",
+     "link": "https://www.golynx.com/core/fileparse.php/150273/urlt/AdminRule4_ProcurementContractAministration.pdf"
+    },
+    {
+     "topic": "Federal money",
+     "section": "4.2.3",
+     "page": "1",
+     "text": "Procurements must be conducted in accordance with all Federal and state regulations",
+     "link": "https://www.golynx.com/core/fileparse.php/150273/urlt/AdminRule4_ProcurementContractAministration.pdf"
+    }
+   ],
+   "save_by_hand": []
+  }
+ ],
+ "coop_memberships": [],
+ "documents": [
+  {
+   "agency": "City of Orlando",
+   "document": "Procurement and Contracts Division page (not opened)",
+   "date": "",
+   "link": "https://www.orlando.gov/Our-Government/Departments-Offices/OBFS/Procurement",
+   "kind": "Web page",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Orlando",
+   "document": "SBE Policy and Procedures",
+   "date": "",
+   "link": "https://www.orlando.gov/files/sharedassets/public/v/1/departments/edv/business-development/sbe-policy-and-procedures-final.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Save by hand. Found by search, not read. The site's reader rules were not checked",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Orlando",
+   "document": "Sustainable Procurement Policy page",
+   "date": "",
+   "link": "https://www.orlando.gov/Our-Government/Departments-Offices/Executive-Offices/CAO/Sustainability-Resilience/Initiatives/Sustainable-Procurement-Policy?lang_update=639115311925590755",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Found by search, not read. The site's reader rules were not checked",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Orlando",
+   "document": "Sole-source opportunities page",
+   "date": "",
+   "link": "https://www.orlando.gov/Our-Government/Do-Business-with-the-City/View-Sole-Source-Procurement-Opportunities",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Found by search, not read. The site's reader rules were not checked",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Orange County FL",
+   "document": "Procurement Procedures Manual",
+   "date": "2022-01-27",
+   "link": "https://www.ocfl.net/Portals/0/resource%20library/vendor%20services/ProceduresManualwExhibitsREV1120-Final-CERT.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Orange County FL",
+   "document": "Procurement Manual (CERT copy)",
+   "date": "",
+   "link": "https://www.ocfl.net/Portals/0/resource%20library/vendor%20services/Procurement%20Manual-CERT.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Save by hand. Download failed here, site answered with an error",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Orange County FL",
+   "document": "Procedures Manual with Exhibits, 9-22",
+   "date": "2022-09",
+   "link": "https://ocfl.net/Portals/0/resource%20library/vendor%20services/Procedures%20Manual%20Final%20with%20Exhibits%209-22_0.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Save by hand. Download failed here, site answered with an error",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Orange County FL",
+   "document": "Vendor Protest Procedures Ordinance",
+   "date": "",
+   "link": "https://ocfl.net/Portals/0/resource%20library/vendor%20services/Vendor%20Protest%20Procedures%20Ordinance-CERT.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Save by hand. Found by search, not read. The site limits automated reading in places",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Orange County FL",
+   "document": "SBE Policies",
+   "date": "2026-03",
+   "link": "https://www.ocfl.net/Portals/0/Library/Vendor%20Services/docs/OCBDD%20SBE%20Policies%20Approved%20March%202026.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Save by hand. Found by search, not read. The site limits automated reading in places",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Orange County FL",
+   "document": "Vendor Services page",
+   "date": "",
+   "link": "https://ocfl.net/VendorServices.aspx",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Found by search, not read. The site limits automated reading in places",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Osceola County",
+   "document": "Procurement Authority Thresholds and Guidelines",
+   "date": "2023-09-26",
+   "link": "https://osceola.org/files/assets/county/v/1/doing-business/bids-amp-solicitations/documents/092623_procurement-authority-thresholds-and-guidelines-signed-09-26-2023.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Osceola County",
+   "document": "Administrative Code Chapter 3, Procurement Code",
+   "date": "2024-06-12",
+   "link": "https://osceola.org/files/assets/county/v/1/government/policies/admin-code/2024-06-12_chapter-3-procurement-code.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Osceola County",
+   "document": "How to do Business with Osceola County",
+   "date": "2024-06-13",
+   "link": "https://osceola.org/files/assets/county/v/1/doing-business/bids-amp-solicitations/documents/2024-06-13_2a-how-to-do-business-with-osceoal-county-english.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Osceola County",
+   "document": "How to do Business presentation",
+   "date": "2026-03-06",
+   "link": "https://www.osceola.org/files/assets/county/v/1/doing-business/bids-amp-solicitations/documents/2026-03-06_htdb-presentation_accessible.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Osceola County",
+   "document": "Vendor Rally presentation",
+   "date": "2025-03-17",
+   "link": "https://www.osceola.org/files/assets/county/v/2/doing-business/bids-amp-solicitations/documents/2025-0317_htdb-vendor-rally-presentation.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Osceola County",
+   "document": "Procurement Frequent Questions",
+   "date": "",
+   "link": "https://www.osceola.org/Doing-Business/Bids-and-Solicitations/Procurement-Links/Procurement-Services-Frequent-Questions",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Orange County Public Schools",
+   "document": "Procurement Services Procedures Manual (not read)",
+   "date": "2021-05-13",
+   "link": "https://apopkaes.ocps.net/UserFiles/Servers/Server_54619/Image/Departments/Procurement%20Services/Procurement%20&%20Contracting/Procurement%20Services%20Procedures%20Manual%20(5-13-2021).pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Save by hand. Download failed here, site answered with an error",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Orange County Public Schools",
+   "document": "Procurement Services FAQs",
+   "date": "",
+   "link": "https://www.ocps.net/procurement-faqs",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Found by search, not read. The site's reader rules were not checked",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Orange County Public Schools",
+   "document": "Procurement and Contracting Home",
+   "date": "",
+   "link": "https://www.ocps.net/procurement-and-contracting-home",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Found by search, not read. The site's reader rules were not checked",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Orange County Public Schools",
+   "document": "Procurement Services Home",
+   "date": "",
+   "link": "https://www.ocps.net/procurement-services-home",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Found by search, not read. The site's reader rules were not checked",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Orange County Public Schools",
+   "document": "Forms and Contracts",
+   "date": "",
+   "link": "https://www.ocps.net/forms-and-contracts",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Found by search, not read. The site's reader rules were not checked",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "LYNX (Central Florida Regional Transportation Authority)",
+   "document": "Administrative Rule 4, Procurement and Contract Administration",
+   "date": "2014-05-22",
+   "link": "https://www.golynx.com/core/fileparse.php/150273/urlt/AdminRule4_ProcurementContractAministration.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "LYNX (Central Florida Regional Transportation Authority)",
+   "document": "Administrative Rule 4, second copy",
+   "date": "",
+   "link": "https://www.golynx.com/core/fileparse.php/143255/urlt/AdminRule4_ProcurementContractAministration.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "LYNX (Central Florida Regional Transportation Authority)",
+   "document": "Unsolicited Proposals",
+   "date": "",
+   "link": "https://www.golynx.com/core/fileparse.php/143255/urlt/UnsolicitedProposals.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "LYNX (Central Florida Regional Transportation Authority)",
+   "document": "Administrative Rules and Policies page",
+   "date": "",
+   "link": "https://golynx.com/corporate-info/administrative-rules-policies.stml",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "LYNX (Central Florida Regional Transportation Authority)",
+   "document": "Procurement page",
+   "date": "",
+   "link": "https://golynx.com/corporate-info/doing-business/procurement",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  }
+ ]
+}

@@ -1,0 +1,101 @@
+{
+ "rows": [
+  [
+   "Nebraska",
+   "Counties",
+   "Open market purchase under $15,000. Three informal bids, if practicable, from $15,000 to under $70,000. Sealed bids from $70,000. These figures run 2025 to 2028.",
+   "Neb. Rev. Stat. 23-3108",
+   "https://nebraskalegislature.gov/laws/statutes.php?statute=23-3108"
+  ],
+  [
+   "Nebraska",
+   "Cities of 5,001 to 100,000 people, smaller cities and villages",
+   "Contracts above $90,000 for improvements, and for equipment used in them, need advertised bids. The law does not mention everyday goods. City electric utilities have higher limits tied to their sales.",
+   "Neb. Rev. Stat. 16-321 and 17-568.01, effective July 18, 2026",
+   "https://nebraskalegislature.gov/laws/statutes.php?statute=16-321"
+  ],
+  [
+   "Nebraska",
+   "Omaha and Lincoln",
+   "No general state dollar limit was found. Their charters were not read.",
+   "Neb. Rev. Stat. ch. 14 and 15",
+   "https://agora.ethoslabs.us/rules/ne"
+  ],
+  [
+   "Nebraska",
+   "School districts",
+   "No state limit for goods and services was found, so board policy decides. Construction and repair above $136,000 needs advertised bids.",
+   "Neb. Rev. Stat. 73-106; state education notice, September 25, 2025",
+   "https://nebraskalegislature.gov/laws/statutes.php?statute=73-106"
+  ],
+  [
+   "Nebraska",
+   "Counties: co-ops",
+   "No bids are needed when a co-op agreement follows a contract another government set up under its own laws. State and GSA prices are also open.",
+   "Neb. Rev. Stat. 23-3109",
+   "https://nebraskalegislature.gov/laws/statutes.php?statute=23-3109"
+  ],
+  [
+   "Nebraska",
+   "Smaller cities and villages: state prices",
+   "The council may waive bids to buy the same item from the same seller at the state's bid price. No law was found that lets cities use other co-op contracts without bids.",
+   "Neb. Rev. Stat. 16-321.01 and 17-568.02",
+   "https://nebraskalegislature.gov/laws/statutes.php?statute=16-321.01"
+  ],
+  [
+   "To check in the state record",
+   "Nebraska",
+   "The $90,000 city limit is new from July 18, 2026 (LB 797), up from $30,000. Local documents may still show the old figure.",
+   "Checked December 26, 2026",
+   "https://agora.ethoslabs.us/rules/ne"
+  ],
+  [
+   "To check in the state record",
+   "Nebraska",
+   "The page reads the $90,000 limit as covering equipment in general. The state's text ties it to improvements and city electric systems.",
+   "Checked December 26, 2026",
+   "https://agora.ethoslabs.us/rules/ne"
+  ],
+  [
+   "To check in the state record",
+   "Nebraska",
+   "The page took the $70,000 county figure from an unofficial copy. The state's own text confirms it.",
+   "Checked December 26, 2026",
+   "https://agora.ethoslabs.us/rules/ne"
+  ],
+  [
+   "To check in the state record",
+   "Nebraska",
+   "Two road laws disagree. One names $100,000 for bridges and road work and the other names no limit.",
+   "Checked December 26, 2026",
+   "https://agora.ethoslabs.us/rules/ne"
+  ]
+ ],
+ "types": {
+  "city": {
+   "text": "Nebraska's $90,000 line for cities under 100,000 people covers improvements and the equipment used in them, from July 18, 2026. No state limit was found for everyday goods, or for Omaha and Lincoln. Cities may match state contract prices without bids, but no wider co-op law was found.",
+   "formal": null,
+   "nolimit": "Nebraska sets no dollar limit for everyday city goods; its $90,000 line is for improvements and related equipment."
+  },
+  "county": {
+   "text": "Nebraska counties need three informal bids from $15,000 and sealed bids from $70,000. The figures run 2025 to 2028. Co-op contracts set up under another government's laws can be used without bids.",
+   "formal": 70000
+  },
+  "school district": {
+   "text": "Nebraska sets no dollar limit for school goods and services that the page could find. Construction above $136,000 needs advertised bids. Board policy decides the rest.",
+   "formal": null,
+   "nolimit": "Nebraska sets no dollar limit for school goods and services."
+  },
+  "default": {
+   "text": "Nebraska state law for this kind of agency was not checked. The page covers cities, counties and school districts.",
+   "formal": null,
+   "nolimit": "No Nebraska state dollar limit for this kind of agency was checked."
+  }
+ },
+ "flags": [
+  "The $90,000 city limit is new from July 18, 2026 (LB 797), up from $30,000. Local documents may still show the old figure.",
+  "The page reads the $90,000 limit as covering equipment in general. The state's text ties it to improvements and city electric systems.",
+  "The page took the $70,000 county figure from an unofficial copy. The state's own text confirms it.",
+  "Two road laws disagree. One names $100,000 for bridges and road work and the other names no limit."
+ ]
+}

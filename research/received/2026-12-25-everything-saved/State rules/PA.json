@@ -1,0 +1,101 @@
+{
+ "rows": [
+  [
+   "Pennsylvania",
+   "Third class cities",
+   "Formal bids above $24,500 in 2026 and $25,200 from January 1, 2027. No quotes step.",
+   "11 Pa.C.S. 11901.4(a); base of $18,500, adjusted each January",
+   "https://agora.ethoslabs.us/rules/pa"
+  ],
+  [
+   "Pennsylvania",
+   "Boroughs",
+   "No quotes under $13,200. Three written or phone quotes from $13,200 to $24,500. Formal bids above $24,500. From January 1, 2027 the figures are $13,600 and $25,200.",
+   "8 Pa.C.S. 1402; 2026 amounts effective January 1, 2026",
+   "https://www.boroughs.org/fullnotice.php?id=979"
+  ],
+  [
+   "Pennsylvania",
+   "Counties, third to eighth class",
+   "No quotes under $13,200. Three quotes from $13,200 to $24,500. Formal bids above $24,500. From January 1, 2027 the figures are $13,600 and $25,200.",
+   "16 Pa.C.S. 15101; base of $18,500, adjusted each January",
+   "https://agora.ethoslabs.us/rules/pa"
+  ],
+  [
+   "Pennsylvania",
+   "School districts",
+   "Three quotes from $13,200. Formal bids from about $24,500 in 2026 (the state notice gives $24,494.80 before rounding). The amounts rise to $13,600 and $25,200 on January 1, 2027.",
+   "24 P.S. 7-751 and 8-807.1; 56 Pa.B. 7974",
+   "https://www.pacodeandbulletin.gov/secure/pabulletin/data/vol56/56-50/1830.html"
+  ],
+  [
+   "Pennsylvania",
+   "Local governments: 2027 amounts",
+   "From January 1, 2027, bids are needed at $25,200 and phone quotes at $13,600.",
+   "State notice of December 12, 2026, as reported by the state townships association",
+   "https://www.psats.org/2027-bid-thresholds-announced/"
+  ],
+  [
+   "Pennsylvania",
+   "Cities, boroughs, townships and counties: co-ops",
+   "A co-op purchase counts as meeting the buyer's own bid rules, under an agreement between the members. State contracts are open through COSTARS sign-up. A co-op can't be set up to dodge bid law.",
+   "62 Pa.C.S. 1902 and 1908",
+   "https://agora.ethoslabs.us/rules/pa"
+  ],
+  [
+   "To check in the state record",
+   "Pennsylvania",
+   "The amounts change on January 1, 2027 to $25,200 for bids and $13,600 for quotes. The state townships association confirms both.",
+   "Checked December 26, 2026",
+   "https://agora.ethoslabs.us/rules/pa"
+  ],
+  [
+   "To check in the state record",
+   "Pennsylvania",
+   "The state notice behind the 2027 change (56 Pa.B. 7974) could not be opened, because the site bars automated reading.",
+   "Checked December 26, 2026",
+   "https://agora.ethoslabs.us/rules/pa"
+  ],
+  [
+   "To check in the state record",
+   "Pennsylvania",
+   "The page gives the 2026 school figure as $24,494.80, which is the amount before rounding. The associations give $24,500.",
+   "Checked December 26, 2026",
+   "https://agora.ethoslabs.us/rules/pa"
+  ],
+  [
+   "To check in the state record",
+   "Pennsylvania",
+   "Philadelphia, Pittsburgh, Scranton, Allegheny County, townships and authorities were not checked on the page.",
+   "Checked December 26, 2026",
+   "https://agora.ethoslabs.us/rules/pa"
+  ]
+ ],
+ "types": {
+  "city": {
+   "text": "Third class cities must bid above $24,500 in 2026 and $25,200 from January 1, 2027, with no quotes step. First and second class cities (Philadelphia, Pittsburgh, Scranton) follow other laws that were not checked. Local governments may use co-op and state (COSTARS) contracts without their own bids (62 Pa.C.S. 1902 and 1908).",
+   "formal": null,
+   "nolimit": "For third class cities the state line is $24,500 in 2026 and $25,200 in 2027. Philadelphia, Pittsburgh and Scranton follow other laws."
+  },
+  "county": {
+   "text": "Counties of the third to eighth class need three quotes from $13,200 and formal bids above $24,500 in 2026. The figures are $13,600 and $25,200 from January 1, 2027. The largest counties (first and second class) were not checked. Local governments may use co-op and state (COSTARS) contracts without their own bids (62 Pa.C.S. 1902 and 1908).",
+   "formal": null,
+   "nolimit": "For third to eighth class counties the state line is $24,500 in 2026 and $25,200 in 2027. First and second class counties were not checked."
+  },
+  "school district": {
+   "text": "School districts need three quotes from $13,200 and formal bids from about $24,500 in 2026. The amounts rise to $13,600 and $25,200 on January 1, 2027.",
+   "formal": 24500
+  },
+  "default": {
+   "text": "Pennsylvania state law for this kind of agency was not checked. The page covers third class cities, boroughs, most counties and school districts. Many Pennsylvania authorities follow the same yearly notice, but that was not confirmed.",
+   "formal": null,
+   "nolimit": "No Pennsylvania state dollar limit for this kind of agency was checked."
+  }
+ },
+ "flags": [
+  "The amounts change on January 1, 2027 to $25,200 for bids and $13,600 for quotes. The state townships association confirms both.",
+  "The state notice behind the 2027 change (56 Pa.B. 7974) could not be opened, because the site bars automated reading.",
+  "The page gives the 2026 school figure as $24,494.80, which is the amount before rounding. The associations give $24,500.",
+  "Philadelphia, Pittsburgh, Scranton, Allegheny County, townships and authorities were not checked on the page."
+ ]
+}

@@ -1,0 +1,776 @@
+{
+ "metro": "Portland",
+ "read_date": "2026-12-26",
+ "federal_and_state": [
+  {
+   "layer": "Federal",
+   "covers": "No quotes needed",
+   "rule": "$15,000 or less. An agency may certify its own limit up to $50,000 each year, in writing, if it meets the rule's conditions and state or local law allows it.",
+   "citation": "2 CFR 200.320(a)(1); amount from FAR 2.101, effective October 1, 2025",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.320"
+  },
+  {
+   "layer": "Federal",
+   "covers": "Quotes",
+   "rule": "Above $15,000 to $350,000: price or rate quotes from an adequate number of qualified sources",
+   "citation": "2 CFR 200.320(a)(2); amount from FAR 2.101",
+   "link": "https://www.federalregister.gov/documents/2025/08/27/2025-16412/"
+  },
+  {
+   "layer": "Federal",
+   "covers": "Formal",
+   "rule": "Above $350,000: public notice and formal competition",
+   "citation": "2 CFR 200.320(b)",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.320"
+  },
+  {
+   "layer": "Federal",
+   "covers": "Contracts already in place",
+   "rule": "Agencies are encouraged to use intergovernmental and inter-entity agreements, and documented use of them meets the federal competition rules",
+   "citation": "2 CFR 200.318(e)",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.318"
+  },
+  {
+   "layer": "Federal",
+   "covers": "When it applies",
+   "rule": "Only when the purchase uses federal grant money, including money passed through a state. The agency follows its own written rules and the federal ones, so the stricter line decides.",
+   "citation": "2 CFR 200.318(a)",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.318"
+  },
+  {
+   "layer": "Oregon",
+   "covers": "Cities and counties",
+   "rule": "Any practical method up to $25,000. Three informal quotes above $25,000 to $250,000. Formal bids or proposals above $250,000.",
+   "citation": "ORS 279B.065 and 279B.070, 2025 edition",
+   "link": "https://www.oregonlegislature.gov/bills_laws/ors/ors279B.html"
+  },
+  {
+   "layer": "Oregon",
+   "covers": "Cities and counties: public improvements",
+   "rule": "No bids under $25,000. Quotes from $25,000 to $100,000. Formal bids above $100,000.",
+   "citation": "ORS 279C.335 and 279C.412, 2025 edition",
+   "link": "https://www.oregonlegislature.gov/bills_laws/ors/ors279C.html"
+  },
+  {
+   "layer": "Oregon",
+   "covers": "School districts",
+   "rule": "The page found no separate school law. It infers that the same code applies, but did not confirm it.",
+   "citation": "Page reading, December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/or"
+  },
+  {
+   "layer": "Oregon",
+   "covers": "Cities and counties: co-ops",
+   "rule": "Joint, permissive and interstate co-op contracts are allowed if the original contract came from an open competition much like Oregon's. A permissive co-op buy above $250,000 needs public notice. An interstate one needs a listing in the bid or at least seven days' notice, plus a written finding.",
+   "citation": "ORS 279A.205 to 279A.220",
+   "link": "https://www.oregonlegislature.gov/bills_laws/ors/ors279A.html"
+  },
+  {
+   "layer": "To check in the state record",
+   "covers": "Oregon",
+   "rule": "The page infers that school districts follow the same code. The code covers local governments and special government bodies in general, and does not name school districts in the part read.",
+   "citation": "Checked December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/or"
+  },
+  {
+   "layer": "To check in the state record",
+   "covers": "Oregon",
+   "rule": "The state's 2026 session report on business law lists no enacted change to these limits. The statute text read is the 2025 edition.",
+   "citation": "Checked December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/or"
+  }
+ ],
+ "agencies": [
+  {
+   "metro": "Portland",
+   "agency": "City of Portland",
+   "type": "city",
+   "county": "Multnomah County",
+   "completeness": "Partial",
+   "contracts_it_can_use": "Not found",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": 25000,
+   "no_quote_rule": "Up to $25,000, competition is encouraged but not required.",
+   "quote_rule": "More than $25,000 up to $250,000: emailed quotes or proposals, not publicly advertised. City Code 5.33.190 asks for at least three bids or proposals, or a written record if three are not reasonably available.",
+   "formal_bid_starts_at": 250000,
+   "formal_rule": "Over $250,000 for goods and services, the solicitation is publicly advertised.",
+   "elected_or_board_approval_above": null,
+   "who_approves": "Not found",
+   "exceptions": "City Code 5.33.190 bars splitting a purchase to stay under a limit.",
+   "local_preference": "Not found",
+   "local_document_on_federal_money": "Not found",
+   "state_rule": "Oregon allows direct purchase up to $25,000, asks for three informal quotes above $25,000 to $250,000, and needs formal bids or proposals above $250,000. Joint, permissive and interstate co-op contracts are allowed. A permissive co-op buy above $250,000 needs public notice (ORS 279A.200 to 279A.225).",
+   "which_rule_decides_local_money": "State and local rules match: formal at about $250,000. Below that, the local quote and approval rules decide.",
+   "with_federal_grant_money": "Quotes above $15,000, not $25,000, unless the agency has certified a higher federal limit in writing (up to $50,000). Formal at about $250,000: stricter than the federal $350,000.",
+   "document_title": "Vendor Handbook, Procurement Services",
+   "document_number": "",
+   "effective_or_revision_date": "2026 (page mentions a March 2026 system launch)",
+   "source_link": "https://www.portland.gov/businessopportunities/resources/vendor-handbook",
+   "read_date": "2026-12-26",
+   "pages_cited": "",
+   "not_confirmed": [
+    "who approves",
+    "co-op rules",
+    "council dollar line"
+   ],
+   "notes": "Two city pages disagree. City Code 5.33.190, as read here, caps the middle tier at $150,000 (Ordinance 189878, effective March 4, 2020). The newer Vendor Handbook says $250,000, so that is used. The code page may have been a stored older copy. Check the live code.",
+   "document_has_personal_details": false,
+   "exact_quotes": [
+    {
+     "topic": "No-quote limit",
+     "section": "Goods and Services",
+     "page": "",
+     "text": "$25K or less, competition is encouraged but not required.",
+     "link": "https://www.portland.gov/businessopportunities/resources/vendor-handbook"
+    },
+    {
+     "topic": "Quotes",
+     "section": "Goods and Services",
+     "page": "",
+     "text": "More than $25K to $250K.",
+     "link": "https://www.portland.gov/businessopportunities/resources/vendor-handbook"
+    },
+    {
+     "topic": "Formal bid",
+     "section": "Goods and Services",
+     "page": "",
+     "text": "More than $250K. Solicitation is publicly advertised.",
+     "link": "https://www.portland.gov/businessopportunities/resources/vendor-handbook"
+    },
+    {
+     "topic": "Quotes",
+     "section": "5.33.190",
+     "page": "",
+     "text": "not exceeding a Contract Amount of $150,000",
+     "link": "https://www.portland.gov/code/5/33/190"
+    }
+   ],
+   "save_by_hand": []
+  },
+  {
+   "metro": "Portland",
+   "agency": "Multnomah County",
+   "type": "county",
+   "county": "Multnomah County",
+   "completeness": "Complete",
+   "contracts_it_can_use": "Allowed under the county's contract review board rules. Public notice of intent is needed for a permissive cooperative contract over $250,000 (Rule 46-0430).",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": 25000,
+   "no_quote_rule": "Under $25,000, competition is encouraged but not required. Departments get informal quotes where practicable.",
+   "quote_rule": "$25,000 to $250,000: usually at least three informal quotes or proposals.",
+   "formal_bid_starts_at": 250000,
+   "formal_rule": "Over $250,000 needs a public competitive process, usually an Invitation to Bid or Request for Proposals.",
+   "elected_or_board_approval_above": 250000,
+   "who_approves": "The Board of Commissioners approves contracts over $250,000. The Purchasing Manager may delegate buying of goods and services up to $250,000 (Rule 15-0000).",
+   "exceptions": "Not found",
+   "local_preference": "Oregon goods or services win when offers are otherwise identical. Up to a 10% preference is allowed for goods made entirely in Oregon (Rule 46-0300).",
+   "local_document_on_federal_money": "Federal law governs when federal funds are involved (Rule 46-0100). No federal dollar limit was seen.",
+   "state_rule": "Oregon allows direct purchase up to $25,000, asks for three informal quotes above $25,000 to $250,000, and needs formal bids or proposals above $250,000. Joint, permissive and interstate co-op contracts are allowed. A permissive co-op buy above $250,000 needs public notice (ORS 279A.200 to 279A.225).",
+   "which_rule_decides_local_money": "State and local rules match: formal at about $250,000. Below that, the local quote and approval rules decide.",
+   "with_federal_grant_money": "Quotes above $15,000, not $25,000, unless the agency has certified a higher federal limit in writing (up to $50,000). Formal at about $250,000: stricter than the federal $350,000.",
+   "document_title": "How to Do Business With the County",
+   "document_number": "",
+   "effective_or_revision_date": "2026-01-26 (last reviewed)",
+   "source_link": "https://multco.us/info/how-do-business-county",
+   "read_date": "2026-12-26",
+   "pages_cited": "34, 22, 28",
+   "not_confirmed": [],
+   "notes": "The page lists newer contract review board rules effective May 21, 2026, not opened. The rule numbers here come from the July 1, 2024 rules. Personal services follow PUR-1 (January 1, 2025), which uses the same $25,000 and $250,000 lines.",
+   "document_has_personal_details": false,
+   "exact_quotes": [
+    {
+     "topic": "No-quote limit",
+     "section": "Goods and services",
+     "page": "",
+     "text": "Purchases less than $25,000.",
+     "link": "https://multco.us/info/how-do-business-county"
+    },
+    {
+     "topic": "No-quote limit",
+     "section": "Goods and services",
+     "page": "",
+     "text": "County departments shall, where practicable, obtain informal quotes.",
+     "link": "https://multco.us/info/how-do-business-county"
+    },
+    {
+     "topic": "Quotes",
+     "section": "Goods and services",
+     "page": "",
+     "text": "Purchases between $25,000 to $250,000.",
+     "link": "https://multco.us/info/how-do-business-county"
+    },
+    {
+     "topic": "Formal bid",
+     "section": "Goods and services",
+     "page": "",
+     "text": "Purchases over $250,000.",
+     "link": "https://multco.us/info/how-do-business-county"
+    },
+    {
+     "topic": "Co-ops and other governments' contracts",
+     "section": "46-0430(2)",
+     "page": "34",
+     "text": "if the estimated amount of the Procurement exceeds $250,000",
+     "link": "https://multco.us/file/resolution_adopting_revised_multnomah_county_public_contract_review_board_rules_effective_july_1%2C_2024.-0/download"
+    },
+    {
+     "topic": "Federal money",
+     "section": "46-0100(3)",
+     "page": "22",
+     "text": "applicable federal statutes and regulations govern when federal funds are involved.",
+     "link": "https://multco.us/file/resolution_adopting_revised_multnomah_county_public_contract_review_board_rules_effective_july_1%2C_2024.-0/download"
+    },
+    {
+     "topic": "Local preference",
+     "section": "46-0300(5)",
+     "page": "28",
+     "text": "a specified percentage preference of not more than 10%",
+     "link": "https://multco.us/file/resolution_adopting_revised_multnomah_county_public_contract_review_board_rules_effective_july_1%2C_2024.-0/download"
+    }
+   ],
+   "save_by_hand": []
+  },
+  {
+   "metro": "Portland",
+   "agency": "Washington County",
+   "type": "county",
+   "county": "Washington County",
+   "completeness": "Partial",
+   "contracts_it_can_use": "Not found",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": 25000,
+   "no_quote_rule": "Up to $25,000 for goods or services, the county gets competitive quotes when feasible and may award in any practical way (Rule 15-010).",
+   "quote_rule": "$25,000 to $250,000: at least three informal written quotes or proposals, or a written record if three are not available. At least two state-certified COBID suppliers must be contacted, with exceptions (Rule 15-020).",
+   "formal_bid_starts_at": 250000,
+   "formal_rule": "All goods or services purchases over $250,000 follow the full competitive rules (Rule 15-030).",
+   "elected_or_board_approval_above": 300000,
+   "who_approves": "The Board of County Commissioners awards expense contracts over $300,000. The County Administrator or designee may sign up to $300,000 (Rule 10-060).",
+   "exceptions": "Not found",
+   "local_preference": "Not found",
+   "local_document_on_federal_money": "Federally funded purchases over the federal micro-purchase limit need a competitive process and follow the three-quote rules (Rules 10-040 and 15-010).",
+   "state_rule": "Oregon allows direct purchase up to $25,000, asks for three informal quotes above $25,000 to $250,000, and needs formal bids or proposals above $250,000. Joint, permissive and interstate co-op contracts are allowed. A permissive co-op buy above $250,000 needs public notice (ORS 279A.200 to 279A.225).",
+   "which_rule_decides_local_money": "State and local rules match: formal at about $250,000. Below that, the local quote and approval rules decide.",
+   "with_federal_grant_money": "Quotes above $15,000, not $25,000, unless the agency has certified a higher federal limit in writing (up to $50,000). Formal at about $250,000: stricter than the federal $350,000.",
+   "document_title": "Rules of Procurement",
+   "document_number": "",
+   "effective_or_revision_date": "2024-01-23",
+   "source_link": "https://washingtoncountyor.gov/procurement/documents/2024-rules-procurement-approved-january-2024/download",
+   "read_date": "2026-12-26",
+   "pages_cited": "17, 18, 10",
+   "not_confirmed": [
+    "co-op rules",
+    "Rule 30-175 text on cooperative purchasing",
+    "local preference"
+   ],
+   "notes": "Cooperative purchasing is in Rule 30-175, which was past where the reader stopped. Personal services are handled apart from the $25,000 rule.",
+   "document_has_personal_details": false,
+   "exact_quotes": [
+    {
+     "topic": "No-quote limit",
+     "section": "15-010(2)",
+     "page": "17",
+     "text": "may be awarded in any manner deemed practical or convenient by the County.",
+     "link": "https://washingtoncountyor.gov/procurement/documents/2024-rules-procurement-approved-january-2024/download"
+    },
+    {
+     "topic": "Quotes",
+     "section": "15-020(1)",
+     "page": "18",
+     "text": "seek at least three (3) informally solicited, written competitive price quotes or proposals.",
+     "link": "https://washingtoncountyor.gov/procurement/documents/2024-rules-procurement-approved-january-2024/download"
+    },
+    {
+     "topic": "Formal bid",
+     "section": "15-030(1)",
+     "page": "18",
+     "text": "all purchases of goods or services exceeding $250,000 shall be awarded pursuant to the competitive requirements of these Rules.",
+     "link": "https://washingtoncountyor.gov/procurement/documents/2024-rules-procurement-approved-january-2024/download"
+    },
+    {
+     "topic": "Who approves",
+     "section": "10-060(1)",
+     "page": "10",
+     "text": "any expense contract more than $300,000 must be awarded by the Board.",
+     "link": "https://washingtoncountyor.gov/procurement/documents/2024-rules-procurement-approved-january-2024/download"
+    },
+    {
+     "topic": "Federal money",
+     "section": "10-040(2)(b)",
+     "page": "10",
+     "text": "A competitive process must be completed for any purchase in excess of the micro purchase limit.",
+     "link": "https://washingtoncountyor.gov/procurement/documents/2024-rules-procurement-approved-january-2024/download"
+    }
+   ],
+   "save_by_hand": []
+  },
+  {
+   "metro": "Portland",
+   "agency": "Portland Public Schools",
+   "type": "school district",
+   "county": "Multnomah County",
+   "completeness": "Partial",
+   "contracts_it_can_use": "Allowed under PPS 46-0400 to 46-0480. Public notice is needed for permissive cooperative purchases over $250,000 (PPS 46-0440).",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": null,
+   "no_quote_rule": "Not found",
+   "quote_rule": "Not found",
+   "formal_bid_starts_at": null,
+   "formal_rule": "Not found",
+   "elected_or_board_approval_above": 150000,
+   "who_approves": "The School Board approves all district contracts, except that the Superintendent may approve contracts of $150,000 or less.",
+   "exceptions": "Not found",
+   "local_preference": "Oregon-based offers win ties. Up to a 10% preference is allowed for goods or services performed entirely in Oregon (PPS 46-0300).",
+   "local_document_on_federal_money": "The federal Uniform Guidance applies to contracts paid in whole or part with a federal award. The dollar limits sit in PPS 46-0620 and 46-0625, not reached.",
+   "state_rule": "Oregon allows direct purchase up to $25,000, asks for three informal quotes above $25,000 to $250,000, and needs formal bids or proposals above $250,000. The page infers that school districts follow the same code. Joint, permissive and interstate co-op contracts are allowed. A permissive co-op buy above $250,000 needs public notice (ORS 279A.200 to 279A.225).",
+   "which_rule_decides_local_money": "Not settled: the local formal limit was not found. State law sets the line at $250,000, and the agency may be stricter.",
+   "with_federal_grant_money": "Can't be worked out until the local limits are found. Federal lines: quotes above $15,000, formal above $350,000.",
+   "document_title": "Portland Public Schools Public Contracting Rules, 2024",
+   "document_number": "PPS Divisions 45 to 49",
+   "effective_or_revision_date": "2024-01-01",
+   "source_link": "https://www.pps.net/cms/lib/OR01913224/Centricity/Domain/73/2024%20Portland%20Public%20Schools%20Public%20Contracting%20Rules.pdf",
+   "read_date": "2026-12-26",
+   "pages_cited": "9, 23, 29",
+   "not_confirmed": [
+    "no-quote limit",
+    "quote rules",
+    "formal bid limit",
+    "PPS 47-0265 and 47-0270 dollar limits"
+   ],
+   "notes": "The part of the rules that holds the goods and services limits (PPS 47-0265 and 47-0270) was past where the reader stopped. The contents page lists PPS 47-0252, Procurement of Service Contracts Over $250,000, but the limit itself was not read. The threshold chart was refused. Public improvement contracts under $25,000 may be bought by any method (PPS 49-155).",
+   "document_has_personal_details": false,
+   "exact_quotes": [
+    {
+     "topic": "Who approves",
+     "section": "PPS 45-0200(4)(b)(A)",
+     "page": "9",
+     "text": "The total amount payable by the District under the individual District Contract does not exceed $150,000",
+     "link": "https://www.pps.net/cms/lib/OR01913224/Centricity/Domain/73/2024%20Portland%20Public%20Schools%20Public%20Contracting%20Rules.pdf"
+    },
+    {
+     "topic": "Federal money",
+     "section": "PPS 46-0110(101)",
+     "page": "23",
+     "text": "The Uniform Guidance applies to all District Contracts funded in whole or in part by Federal award",
+     "link": "https://www.pps.net/cms/lib/OR01913224/Centricity/Domain/73/2024%20Portland%20Public%20Schools%20Public%20Contracting%20Rules.pdf"
+    },
+    {
+     "topic": "Local preference",
+     "section": "PPS 46-0300(5)",
+     "page": "29",
+     "text": "a specified percentage preference of not more than 10 percent",
+     "link": "https://www.pps.net/cms/lib/OR01913224/Centricity/Domain/73/2024%20Portland%20Public%20Schools%20Public%20Contracting%20Rules.pdf"
+    }
+   ],
+   "save_by_hand": [
+    {
+     "link": "https://www.pps.net/cms/lib/OR01913224/Centricity/Domain/73/Solicitation%20Dollar%20Threshold%20Chart%20020624.pdf",
+     "reason": "site refused the automatic reader"
+    }
+   ]
+  },
+  {
+   "metro": "Portland",
+   "agency": "TriMet",
+   "type": "transit",
+   "county": "",
+   "completeness": "Partial",
+   "contracts_it_can_use": "Not found",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": 25000,
+   "no_quote_rule": "Small procurement covers goods and services up to $25,000. The page's words on quotes at this level were not captured.",
+   "quote_rule": "Intermediate procurement covers contracts over $25,000 up to $250,000, and public improvement contracts up to $100,000.",
+   "formal_bid_starts_at": 250000,
+   "formal_rule": "Formal procurement applies over $250,000 for goods and services, and over $100,000 for public improvements.",
+   "elected_or_board_approval_above": null,
+   "who_approves": "Not found",
+   "exceptions": "The TriMet Contract Review Board may approve special procurements. The General Manager or designee decides sole source contracts and emergency purchases.",
+   "local_preference": "Not found",
+   "local_document_on_federal_money": "TriMet must follow federal rules on contracts paid with federal funds. No federal dollar limit was seen.",
+   "state_rule": "Oregon state law for this kind of agency was not checked. The page covers cities, counties and school districts. The public contracting code covers local contracting agencies in general, but this kind was not confirmed.",
+   "which_rule_decides_local_money": "Local rule: formal at about $250,000. No Oregon state dollar limit for this kind of agency was checked.",
+   "with_federal_grant_money": "Quotes above $15,000, not $25,000, unless the agency has certified a higher federal limit in writing (up to $50,000). Formal at about $250,000: stricter than the federal $350,000.",
+   "document_title": "Procurement and Contracts",
+   "document_number": "",
+   "effective_or_revision_date": "",
+   "source_link": "https://ko.trimet.org/procurement/index.htm",
+   "read_date": "2026-12-26",
+   "pages_cited": "13",
+   "not_confirmed": [
+    "who approves",
+    "co-op rules",
+    "board dollar line",
+    "local preference",
+    "number of quotes for the middle tier"
+   ],
+   "notes": "The current Contracting Rules and the 2026 Contract Review Board Rules were found but not opened. The review board rules read here were Exhibit B to Resolution 25-04-23, amended through October 22, 2014, and may be replaced.",
+   "document_has_personal_details": false,
+   "exact_quotes": [
+    {
+     "topic": "No-quote limit",
+     "section": "Small procurement",
+     "page": "",
+     "text": "Small procurement is used to purchase goods and services that do not exceed $25,000.",
+     "link": "https://ko.trimet.org/procurement/index.htm"
+    },
+    {
+     "topic": "Quotes",
+     "section": "Intermediate procurement",
+     "page": "",
+     "text": "contracts over $25,000 that do not to exceed $250,000",
+     "link": "https://ko.trimet.org/procurement/index.htm"
+    },
+    {
+     "topic": "Formal bid",
+     "section": "Formal procurement",
+     "page": "",
+     "text": "over $250,000",
+     "link": "https://ko.trimet.org/procurement/index.htm"
+    },
+    {
+     "topic": "Federal money",
+     "section": "Rule VI(G)",
+     "page": "13",
+     "text": "TriMet shall comply with applicable federal statutes and regulations for contracts funded with federal funds",
+     "link": "https://ko.trimet.org/meetings/board/pdfs/2025-04-23/Exhibit%20B%20to%20Resolution%2025-04-23.pdf"
+    }
+   ],
+   "save_by_hand": []
+  }
+ ],
+ "coop_memberships": [],
+ "documents": [
+  {
+   "agency": "City of Portland",
+   "document": "Vendor Handbook, Procurement Services",
+   "date": "2026 (page mentions a March 2026 system launch)",
+   "link": "https://www.portland.gov/businessopportunities/resources/vendor-handbook",
+   "kind": "Web page",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Portland",
+   "document": "City Code 5.33.190, Intermediate Procurements",
+   "date": "2020-03-04",
+   "link": "https://www.portland.gov/code/5/33/190",
+   "kind": "Web page",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Portland",
+   "document": "City Code 5.33.010",
+   "date": "",
+   "link": "https://www.portland.gov/code/5/33/010",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Portland",
+   "document": "City Code 5.33.220",
+   "date": "",
+   "link": "https://www.portland.gov/code/5/33/220",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Portland",
+   "document": "City Code chapter 5.10",
+   "date": "",
+   "link": "https://www.portland.gov/code/5/10",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Portland",
+   "document": "City records file 17340984 (title not confirmed)",
+   "date": "",
+   "link": "https://efiles.portlandoregon.gov/record/17340984/file/document",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Found by search, not read. The site's reader rules were not checked",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Portland",
+   "document": "City records file 15181491 (title not confirmed)",
+   "date": "",
+   "link": "https://efiles.portlandoregon.gov/record/15181491/file/document",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Found by search, not read. The site's reader rules were not checked",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Portland",
+   "document": "City records file 14900625 (title not confirmed)",
+   "date": "",
+   "link": "https://efiles.portlandoregon.gov/record/14900625/file/document",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Found by search, not read. The site's reader rules were not checked",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Portland",
+   "document": "City records file 13558613 (title not confirmed)",
+   "date": "",
+   "link": "https://efiles.portlandoregon.gov/record/13558613/file/document",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Found by search, not read. The site's reader rules were not checked",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Portland",
+   "document": "City records file 13558614 (title not confirmed)",
+   "date": "",
+   "link": "https://efiles.portlandoregon.gov/record/13558614/file/document",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Found by search, not read. The site's reader rules were not checked",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Multnomah County",
+   "document": "How to Do Business With the County",
+   "date": "2026-01-26 (last reviewed)",
+   "link": "https://multco.us/info/how-do-business-county",
+   "kind": "Web page",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Multnomah County",
+   "document": "Contract review board rules",
+   "date": "2024-07-01",
+   "link": "https://multco.us/file/resolution_adopting_revised_multnomah_county_public_contract_review_board_rules_effective_july_1%2C_2024.-0/download",
+   "kind": "PDF",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Multnomah County",
+   "document": "Contract review board rules, current",
+   "date": "2026-05-21",
+   "link": "https://multco.us/file/resolution_adopting_revised_multnomah_county_public_contract_review_board_rules_effective_may_21,_2026/download",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Multnomah County",
+   "document": "PUR-1, Procurement of Personal Services",
+   "date": "2025-01-01",
+   "link": "https://multco.us/file/pur-1_effective_1-01-25/download",
+   "kind": "PDF",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Multnomah County",
+   "document": "Mandated Laws and Regulations",
+   "date": "",
+   "link": "https://multco.us/info/mandated-laws-regulations",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Multnomah County",
+   "document": "Training definitions",
+   "date": "",
+   "link": "https://multco.us/info/training-definitions",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Multnomah County",
+   "document": "County file 27334 (title not confirmed)",
+   "date": "",
+   "link": "https://multco.us/file/27334/download",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Multnomah County",
+   "document": "County file 85437 (title not confirmed)",
+   "date": "",
+   "link": "https://multco.us/file/85437/download",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Multnomah County",
+   "document": "County file purchasing_decision (title not confirmed)",
+   "date": "",
+   "link": "https://multco.us/file/purchasing_decision/download",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Washington County",
+   "document": "Rules of Procurement",
+   "date": "2024-01-23",
+   "link": "https://washingtoncountyor.gov/procurement/documents/2024-rules-procurement-approved-january-2024/download",
+   "kind": "PDF",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Portland Public Schools",
+   "document": "Portland Public Schools Public Contracting Rules, 2024",
+   "date": "2024-01-01",
+   "link": "https://www.pps.net/cms/lib/OR01913224/Centricity/Domain/73/2024%20Portland%20Public%20Schools%20Public%20Contracting%20Rules.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Portland Public Schools",
+   "document": "Solicitation Dollar Threshold Chart",
+   "date": "2024-02-06",
+   "link": "https://www.pps.net/cms/lib/OR01913224/Centricity/Domain/73/Solicitation%20Dollar%20Threshold%20Chart%20020624.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Save by hand. Site refused the automatic reader",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Portland Public Schools",
+   "document": "Quick Guide to Buying 2025-2026",
+   "date": "2025",
+   "link": "https://www.pps.net/cms/lib/OR01913224/Centricity/Domain/73/Quick%20Guide%20to%20Buying%202025-2026.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Portland Public Schools",
+   "document": "Memo to Staff on 2024 Rules Updates",
+   "date": "2024",
+   "link": "https://www.pps.net/cms/lib/OR01913224/Centricity/Domain/73/Memo%20to%20Staff%20re%202024%20Rules%20Updates.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Portland Public Schools",
+   "document": "Updated Federal Grant Procurement Standards",
+   "date": "2024-09-18",
+   "link": "https://www.pps.net/cms/lib/OR01913224/Centricity/Domain/73/Updated%20Federal%20Grant%20Procurement%20Standards%20091824.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Portland Public Schools",
+   "document": "Administrative Directive 8.50.105-AD",
+   "date": "",
+   "link": "https://www.pps.net/cms/lib/OR01913224/Centricity/Domain/4814/8.50.105-AD.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Portland Public Schools",
+   "document": "Policy 8.50.090-P",
+   "date": "",
+   "link": "https://www.pps.net/cms/lib/OR01913224/Centricity/Domain/4814/8.50.090-P.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Portland Public Schools",
+   "document": "Policy 8.50.095-P",
+   "date": "",
+   "link": "https://www.pps.net/cms/lib/OR01913224/Centricity/Domain/4814/8.50.095-P.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Portland Public Schools",
+   "document": "Sale of Surplus Property",
+   "date": "2025-10-16",
+   "link": "https://www.pps.net/cms/lib/OR01913224/Centricity/Domain/73/Sale%20of%20Surplus%20Property%20101625.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Portland Public Schools",
+   "document": "Public Contracting Rules 2016",
+   "date": "2016",
+   "link": "https://www.pps.net/cms/lib/OR01913224/Centricity/Domain/219/2016%20PPS%20Public%20Contracting%20Rules%20FINAL.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "TriMet",
+   "document": "Procurement and Contracts",
+   "date": "",
+   "link": "https://ko.trimet.org/procurement/index.htm",
+   "kind": "Web page",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "TriMet",
+   "document": "Contracting Rules",
+   "date": "",
+   "link": "https://ko.trimet.org/procurement/pdf/contracting-rules.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "TriMet",
+   "document": "Contract Review Board Rules, 2026",
+   "date": "2026",
+   "link": "https://ko.trimet.org/procurement/pdf/trimet-review-board-rules-2026.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "TriMet",
+   "document": "Contract Review Board Rules, Exhibit B to Resolution 25-04-23",
+   "date": "2014-10-22",
+   "link": "https://ko.trimet.org/meetings/board/pdfs/2025-04-23/Exhibit%20B%20to%20Resolution%2025-04-23.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "TriMet",
+   "document": "Exhibit A to Resolution 25-04-23",
+   "date": "2025-04-23",
+   "link": "https://www.tri-met.org/meetings/board/pdfs/2025-04-23/Exhibit%20A%20to%20Resolution%2025-04-23.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Save by hand. Found by search, not read. The site's reader rules were not checked",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "TriMet",
+   "document": "Exhibit C to Resolution 25-04-23",
+   "date": "2025-04-23",
+   "link": "https://store.trimet.org/meetings/board/pdfs/2025-04-23/Exhibit%20C%20to%20Resolution%2025-04-23.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Save by hand. Found by search, not read. The site's reader rules were not checked",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "TriMet",
+   "document": "Resolution 25-04-23, adopting amended rules",
+   "date": "2025-04-23",
+   "link": "https://es.trimet.org/meetings/board/pdfs/2025-04-23/Resolution%2025-04-23%20TCRB%20Adoption%20of%20Amended%20TCRB%20Rules.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Save by hand. Found by search, not read. The site's reader rules were not checked",
+   "personal_details": "None seen in the parts read"
+  }
+ ]
+}

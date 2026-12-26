@@ -1,0 +1,73 @@
+{
+ "rows": [
+  [
+   "New York",
+   "Cities, towns, counties, school districts and districts within them",
+   "Sealed bids for purchases above $20,000, counted over 12 months. Public work above $35,000.",
+   "General Municipal Law 103(1), text of July 3, 2026",
+   "https://www.nysenate.gov/legislation/laws/GMU/103"
+  ],
+  [
+   "New York",
+   "The same buyers: quotes",
+   "The state sets no quote amounts. Each buyer must adopt its own written policy for purchases below the bid limit.",
+   "General Municipal Law 104-b",
+   "https://agora.ethoslabs.us/rules/ny"
+  ],
+  [
+   "New York",
+   "School districts: New York food",
+   "Orders of $150,000 or less of New York food can skip bids.",
+   "General Municipal Law 103(9)",
+   "https://www.nysenate.gov/legislation/laws/GMU/103"
+  ],
+  [
+   "New York",
+   "The same buyers: other governments' contracts",
+   "Goods and related installation or repair may be bought from a contract let by the federal government, any state or another local government, if it was awarded by low bid or best value and opened to others. This power ends June 30, 2027 unless renewed. State contracts are open for purchases above $500.",
+   "General Municipal Law 103(16) and 104",
+   "https://www.nysenate.gov/legislation/laws/GMU/103"
+  ],
+  [
+   "To check in the state record",
+   "New York",
+   "The power to use other governments' contracts (section 103(16)) ends June 30, 2027 unless it is renewed.",
+   "Checked December 26, 2026",
+   "https://agora.ethoslabs.us/rules/ny"
+  ],
+  [
+   "To check in the state record",
+   "New York",
+   "New York City follows its charter and Procurement Policy Board rules as well. The page did not read them.",
+   "Checked December 26, 2026",
+   "https://agora.ethoslabs.us/rules/ny"
+  ]
+ ],
+ "types": {
+  "city": {
+   "text": "New York requires sealed bids for purchases above $20,000 and public work above $35,000. Below that, the buyer's own written policy sets the quotes (General Municipal Law 104-b). Goods and some services may be bought from another government's contract that was open to others, through June 30, 2027 unless renewed. State and county contracts are open too.",
+   "formal": 20000
+  },
+  "county": {
+   "text": "New York requires sealed bids for purchases above $20,000 and public work above $35,000. Below that, the buyer's own written policy sets the quotes (General Municipal Law 104-b). Goods and some services may be bought from another government's contract that was open to others, through June 30, 2027 unless renewed. State and county contracts are open too.",
+   "formal": 20000
+  },
+  "school district": {
+   "text": "New York requires sealed bids for purchases above $20,000 and public work above $35,000. Below that, the buyer's own written policy sets the quotes (General Municipal Law 104-b). Goods and some services may be bought from another government's contract that was open to others, through June 30, 2027 unless renewed. State and county contracts are open too.",
+   "formal": 20000
+  },
+  "special district": {
+   "text": "New York's bid law covers any district within a local government: sealed bids for purchases above $20,000 and public work above $35,000. Below that, the buyer's own written policy sets the quotes. Goods and some services may be bought from another government's contract that was open to others, through June 30, 2027 unless renewed. State and county contracts are open too.",
+   "formal": 20000
+  },
+  "default": {
+   "text": "New York state law for this kind of agency was not checked. The bid law covers political subdivisions and districts within them, but transit and other state authorities follow other laws.",
+   "formal": null,
+   "nolimit": "No New York state dollar limit for this kind of agency was checked."
+  }
+ },
+ "flags": [
+  "The power to use other governments' contracts (section 103(16)) ends June 30, 2027 unless it is renewed.",
+  "New York City follows its charter and Procurement Policy Board rules as well. The page did not read them."
+ ]
+}

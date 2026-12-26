@@ -1,0 +1,558 @@
+{
+ "metro": "Charlotte",
+ "read_date": "2026-12-26",
+ "federal_and_state": [
+  {
+   "layer": "Federal",
+   "covers": "No quotes needed",
+   "rule": "$15,000 or less. An agency may certify its own limit up to $50,000 each year, in writing, if it meets the rule's conditions and state or local law allows it.",
+   "citation": "2 CFR 200.320(a)(1); amount from FAR 2.101, effective October 1, 2025",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.320"
+  },
+  {
+   "layer": "Federal",
+   "covers": "Quotes",
+   "rule": "Above $15,000 to $350,000: price or rate quotes from an adequate number of qualified sources",
+   "citation": "2 CFR 200.320(a)(2); amount from FAR 2.101",
+   "link": "https://www.federalregister.gov/documents/2025/08/27/2025-16412/"
+  },
+  {
+   "layer": "Federal",
+   "covers": "Formal",
+   "rule": "Above $350,000: public notice and formal competition",
+   "citation": "2 CFR 200.320(b)",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.320"
+  },
+  {
+   "layer": "Federal",
+   "covers": "Contracts already in place",
+   "rule": "Agencies are encouraged to use intergovernmental and inter-entity agreements, and documented use of them meets the federal competition rules",
+   "citation": "2 CFR 200.318(e)",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.318"
+  },
+  {
+   "layer": "Federal",
+   "covers": "When it applies",
+   "rule": "Only when the purchase uses federal grant money, including money passed through a state. The agency follows its own written rules and the federal ones, so the stricter line decides.",
+   "citation": "2 CFR 200.318(a)",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.318"
+  },
+  {
+   "layer": "North Carolina",
+   "covers": "Cities, counties, school districts and other political subdivisions",
+   "rule": "Goods under $30,000 need no state bids. From $30,000 to under $90,000, take informal bids. Formal bids from $90,000.",
+   "citation": "G.S. 143-129(a) and 143-131(a); history runs through S.L. 2026-9",
+   "link": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_143/GS_143-129.html"
+  },
+  {
+   "layer": "North Carolina",
+   "covers": "Same buyers: services",
+   "rule": "State bid law does not name service contracts, so no state bids are required. Local policy decides.",
+   "citation": "G.S. 143-129, read December 26, 2026",
+   "link": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_143/GS_143-129.html"
+  },
+  {
+   "layer": "North Carolina",
+   "covers": "Same buyers: construction and repair",
+   "rule": "Informal bids from $30,000 to under $500,000. Formal bids from $500,000.",
+   "citation": "G.S. 143-129(a) and 143-131(a)",
+   "link": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_143/GS_143-129.html"
+  },
+  {
+   "layer": "North Carolina",
+   "covers": "Same buyers: co-ops and other governments' contracts",
+   "rule": "Allowed through a formally organized group purchasing program with competitive prices. Another government's contract can be used for goods if it was formally bid within the last 12 months, with 10 days' published notice and board approval. State and federal contracts are open at the same or better terms.",
+   "citation": "G.S. 143-129(e)(3), (e)(9), (e)(9a) and (g)",
+   "link": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_143/GS_143-129.html"
+  },
+  {
+   "layer": "To check in the state record",
+   "covers": "North Carolina",
+   "rule": "The page says it did not confirm what two recent laws changed in G.S. 143-129. The state's own text, read December 26, 2026, still shows $90,000 for goods and $500,000 for construction.",
+   "citation": "Checked December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/nc"
+  },
+  {
+   "layer": "To check in the state record",
+   "covers": "North Carolina",
+   "rule": "The page gives no school figure. The statute covers all political subdivisions and names school superintendents, so the same $90,000 applies.",
+   "citation": "Checked December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/nc"
+  },
+  {
+   "layer": "To check in the state record",
+   "covers": "North Carolina",
+   "rule": "A 2026 law requires at least two bids on water and sewer construction contracts awarded from July 7, 2026 until 2031.",
+   "citation": "Checked December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/nc"
+  },
+  {
+   "layer": "South Carolina",
+   "covers": "Cities and counties",
+   "rule": "The state sets no dollar limits. Each local government must adopt its own purchasing ordinance, and that ordinance sets the figures.",
+   "citation": "S.C. Code 11-35-5320 and 11-35-50",
+   "link": "https://www.scstatehouse.gov/code/t11c035.php"
+  },
+  {
+   "layer": "South Carolina",
+   "covers": "School districts with budgets above $75 million a year",
+   "rule": "No quotes up to $10,000. Three written quotes up to $25,000. Advertised written solicitation up to $100,000. Formal bids above $100,000.",
+   "citation": "S.C. Code 11-35-5340 and 11-35-1550",
+   "link": "https://www.scstatehouse.gov/code/t11c035.php"
+  },
+  {
+   "layer": "South Carolina",
+   "covers": "School districts with smaller budgets",
+   "rule": "The district sets its own code.",
+   "citation": "S.C. Code 11-35-5340",
+   "link": "https://www.scstatehouse.gov/code/t11c035.php"
+  },
+  {
+   "layer": "South Carolina",
+   "covers": "Special purpose districts",
+   "rule": "The local purchasing ordinance or procedures set the figures.",
+   "citation": "S.C. Code 11-35-50",
+   "link": "https://agora.ethoslabs.us/rules/sc"
+  },
+  {
+   "layer": "South Carolina",
+   "covers": "All local buyers: co-ops",
+   "rule": "Any public procurement unit may join or run a cooperative purchasing agreement. Local units may buy from state contracts. Multistate contracts must come from full and open competition.",
+   "citation": "S.C. Code 11-35-4810 to 11-35-4880",
+   "link": "https://www.scstatehouse.gov/code/t11c035.php"
+  },
+  {
+   "layer": "To check in the state record",
+   "covers": "South Carolina",
+   "rule": "The page's summary says the state figures are mostly for cities and counties. Its research says the state sets none for them. The research reading fits the statute.",
+   "citation": "Checked December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/sc"
+  },
+  {
+   "layer": "To check in the state record",
+   "covers": "South Carolina",
+   "rule": "The $10,000, $25,000 and $100,000 tiers were read from an unofficial copy.",
+   "citation": "Checked December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/sc"
+  }
+ ],
+ "agencies": [
+  {
+   "metro": "Charlotte",
+   "agency": "City of Charlotte",
+   "type": "city",
+   "county": "Mecklenburg (NC)",
+   "completeness": "Partial",
+   "contracts_it_can_use": "Not found",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": 10000,
+   "no_quote_rule": "Goods under $10,000: any reasonable means.",
+   "quote_rule": "$10,000 to under $50,000: informal solicitation with multiple quotes. $50,000 to $100,000: written quotes from at least three sources.",
+   "formal_bid_starts_at": 100000,
+   "formal_rule": "Goods over $100,000: formal sealed bids. Professional services and technology over $100,000: formal sealed proposals.",
+   "elected_or_board_approval_above": 100000,
+   "who_approves": "City Council (or County Commissioners, for county contracts) approves formal contracts over $100,000. Staff can award informal ones.",
+   "exceptions": "Not found",
+   "local_preference": "Not found",
+   "local_document_on_federal_money": "Not found",
+   "state_rule": "North Carolina requires formal bids for goods from $90,000 and informal bids from $30,000 to under $90,000. State bid law does not cover service contracts. Goods may be bought through a competitively bid group purchasing program, or from another government's bid contract from the last 12 months with public notice and board approval (G.S. 143-129(e)(3) and (g)).",
+   "which_rule_decides_local_money": "Check this one: the local document says $100,000, above the state's $90,000. The state line decides unless a home-rule power or another law sets it aside.",
+   "with_federal_grant_money": "Quotes above $10,000: the local rule is stricter than the federal $15,000. Formal at about $100,000: stricter than the federal $350,000.",
+   "document_title": "Contracting FAQs",
+   "document_number": "",
+   "effective_or_revision_date": "",
+   "source_link": "https://www.charlottenc.gov/Growth-and-Development/Doing-Business/ContractingFAQs",
+   "read_date": "2026-12-26",
+   "pages_cited": "",
+   "not_confirmed": [
+    "co-op rules"
+   ],
+   "notes": "A vendor FAQ page with no date. It mentions a City Procurement Manual but gives no link. The city runs the transit system (CATS) and airport; their own manuals were not read. A 2018 city federal-grant procurement policy was found but not read.",
+   "document_has_personal_details": true,
+   "exact_quotes": [
+    {
+     "topic": "No-quote limit",
+     "section": "What are the Procurement bidding levels?",
+     "page": "",
+     "text": "Goods costing less than $10,000 may be handled by requesting agencies by any reasonable means.",
+     "link": "https://www.charlottenc.gov/Growth-and-Development/Doing-Business/ContractingFAQs"
+    },
+    {
+     "topic": "Formal bid",
+     "section": "What are the Procurement bidding levels?",
+     "page": "",
+     "text": "a formal sealed bid process",
+     "link": "https://www.charlottenc.gov/Growth-and-Development/Doing-Business/ContractingFAQs"
+    },
+    {
+     "topic": "Quotes",
+     "section": "What are the Procurement bidding levels?",
+     "page": "",
+     "text": "Goods costing $50,000 to $100,000 require written quotations from a minimum of three sources.",
+     "link": "https://www.charlottenc.gov/Growth-and-Development/Doing-Business/ContractingFAQs"
+    },
+    {
+     "topic": "Who approves",
+     "section": "When is a contract officially awarded?",
+     "page": "",
+     "text": "Formal contracts (more than $100,000) are officially awarded upon approval by the City Council or County Commissioners.",
+     "link": "https://www.charlottenc.gov/Growth-and-Development/Doing-Business/ContractingFAQs"
+    }
+   ],
+   "save_by_hand": []
+  },
+  {
+   "metro": "Charlotte",
+   "agency": "Mecklenburg County",
+   "type": "county",
+   "county": "Mecklenburg (NC)",
+   "completeness": "Rules not found",
+   "contracts_it_can_use": "Not found",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": null,
+   "no_quote_rule": "Not found",
+   "quote_rule": "Not found",
+   "formal_bid_starts_at": null,
+   "formal_rule": "Not found",
+   "elected_or_board_approval_above": null,
+   "who_approves": "Not found",
+   "exceptions": "Not found",
+   "local_preference": "Not found",
+   "local_document_on_federal_money": "Not found",
+   "state_rule": "North Carolina requires formal bids for goods from $90,000 and informal bids from $30,000 to under $90,000. State bid law does not cover service contracts. Goods may be bought through a competitively bid group purchasing program, or from another government's bid contract from the last 12 months with public notice and board approval (G.S. 143-129(e)(3) and (g)).",
+   "which_rule_decides_local_money": "Not settled: the local formal limit was not found. State law sets the line at $90,000, and the agency may be stricter.",
+   "with_federal_grant_money": "Can't be worked out until the local limits are found. Federal lines: quotes above $15,000, formal above $350,000.",
+   "document_title": "Mecklenburg County Procurement (not read)",
+   "document_number": "",
+   "effective_or_revision_date": "",
+   "source_link": "https://fin.mecknc.gov/procurement",
+   "read_date": "2026-12-26",
+   "pages_cited": "",
+   "not_confirmed": [
+    "no-quote limit",
+    "quote rules",
+    "formal bid limit",
+    "who approves",
+    "co-op rules",
+    "all dollar limits"
+   ],
+   "notes": "The county site bars automated reading. The City of Charlotte's FAQ says formal contracts over $100,000 are awarded by the City Council or County Commissioners, but the county's own limits were not confirmed.",
+   "document_has_personal_details": false,
+   "exact_quotes": [],
+   "save_by_hand": [
+    {
+     "link": "https://fin.mecknc.gov/procurement",
+     "reason": "site bars automated reading"
+    }
+   ]
+  },
+  {
+   "metro": "Charlotte",
+   "agency": "York County",
+   "type": "county",
+   "county": "York (SC)",
+   "completeness": "Rules not found",
+   "contracts_it_can_use": "Not found",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": null,
+   "no_quote_rule": "Not found",
+   "quote_rule": "Not found",
+   "formal_bid_starts_at": null,
+   "formal_rule": "Not found",
+   "elected_or_board_approval_above": null,
+   "who_approves": "Not found",
+   "exceptions": "Not found",
+   "local_preference": "Not found",
+   "local_document_on_federal_money": "Not found",
+   "state_rule": "South Carolina sets no dollar limit for counties. Each must adopt its own purchasing ordinance. Any public procurement unit may join a cooperative purchasing agreement or buy through the state (S.C. Code 11-35-4810 and 11-35-4820).",
+   "which_rule_decides_local_money": "Not settled: the local formal limit was not found, and it is the rule that decides.",
+   "with_federal_grant_money": "Can't be worked out until the local limits are found. Federal lines: quotes above $15,000, formal above $350,000.",
+   "document_title": "York County Code, procurement sections (not read)",
+   "document_number": "",
+   "effective_or_revision_date": "",
+   "source_link": "https://codelibrary.amlegal.com/codes/yorkcounty/latest/yorkco_sc/0-0-0-28824",
+   "read_date": "2026-12-26",
+   "pages_cited": "",
+   "not_confirmed": [
+    "no-quote limit",
+    "quote rules",
+    "formal bid limit",
+    "who approves",
+    "co-op rules",
+    "all dollar limits"
+   ],
+   "notes": "The rules are in the county code on a site that does not allow automated reading.",
+   "document_has_personal_details": false,
+   "exact_quotes": [],
+   "save_by_hand": [
+    {
+     "link": "https://codelibrary.amlegal.com/codes/yorkcounty/latest/yorkco_sc/0-0-0-28824",
+     "reason": "code site does not allow automated reading"
+    },
+    {
+     "link": "https://codelibrary.amlegal.com/codes/yorkcounty/latest/yorkco_sc/0-0-0-29044",
+     "reason": "code site does not allow automated reading"
+    },
+    {
+     "link": "https://codelibrary.amlegal.com/codes/yorkcounty/latest/yorkco_sc/0-0-0-29195",
+     "reason": "code site does not allow automated reading"
+    }
+   ]
+  },
+  {
+   "metro": "Charlotte",
+   "agency": "Union County",
+   "type": "county",
+   "county": "Union (NC)",
+   "completeness": "Complete",
+   "contracts_it_can_use": "Buying from other governments is an exception to bidding. Piggybacking on another agency's bid contract needs Board approval at a regular meeting after 10 days' public notice.",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": 30000,
+   "no_quote_rule": "Under $30,000: no multiple quotes needed, but the department must have a written quote from its chosen vendor.",
+   "quote_rule": "Goods $30,000 to under $90,000: informal bids. Services $50,000 to under $150,000: three written quotes or a request for proposals. Services under $50,000: one vendor, with a manager's approval.",
+   "formal_bid_starts_at": 90000,
+   "formal_rule": "Goods $90,000 and up: formal bids. Services $150,000 and up: request for proposals. Construction $500,000 and up: formal bids.",
+   "elected_or_board_approval_above": null,
+   "who_approves": "The Procurement Director signs contracts up to $30,000. Purchases above the County Manager's delegated authority go to the Board of County Commissioners.",
+   "exceptions": "Not found",
+   "local_preference": "Not found",
+   "local_document_on_federal_money": "Uses a yearly micro-purchase self-certification under 2 CFR 200.320. The strictest rule applies when rules conflict. Dollar amounts are in Appendix A, which did not come through.",
+   "state_rule": "North Carolina requires formal bids for goods from $90,000 and informal bids from $30,000 to under $90,000. State bid law does not cover service contracts. Goods may be bought through a competitively bid group purchasing program, or from another government's bid contract from the last 12 months with public notice and board approval (G.S. 143-129(e)(3) and (g)).",
+   "which_rule_decides_local_money": "State and local rules match: formal at about $90,000. Below that, the local quote and approval rules decide.",
+   "with_federal_grant_money": "Quotes above $15,000, not $30,000, unless the agency has certified a higher federal limit in writing (up to $50,000). Formal at about $90,000: stricter than the federal $350,000.",
+   "document_title": "Union County Procurement Policy",
+   "document_number": "",
+   "effective_or_revision_date": "Adopted June 5, 2023; amended December 8, 2025",
+   "source_link": "https://www.unioncountync.gov/home/showpublisheddocument/11606/639142734278070000",
+   "read_date": "2026-12-26",
+   "pages_cited": "10, 7, 9, 17, 42",
+   "not_confirmed": [
+    "board dollar line",
+    "federal grant dollar limits"
+   ],
+   "notes": "The Manager's delegated dollar limit was not captured. Requisitions of $50,000 or more ask for a Board meeting date.",
+   "document_has_personal_details": false,
+   "exact_quotes": [
+    {
+     "topic": "Formal bid",
+     "section": "Formal Bids",
+     "page": "10",
+     "text": "$90,000+",
+     "link": "https://www.unioncountync.gov/home/showpublisheddocument/11606/639142734278070000"
+    },
+    {
+     "topic": "No-quote limit",
+     "section": "Small Purchases",
+     "page": "7",
+     "text": "without soliciting multiple quotes or informal bids",
+     "link": "https://www.unioncountync.gov/home/showpublisheddocument/11606/639142734278070000"
+    },
+    {
+     "topic": "Quotes",
+     "section": "Informal Bids",
+     "page": "9",
+     "text": "Greater than or equal to $30,000, but less than $90,000",
+     "link": "https://www.unioncountync.gov/home/showpublisheddocument/11606/639142734278070000"
+    },
+    {
+     "topic": "Co-ops and other governments' contracts",
+     "section": "",
+     "page": "17",
+     "text": "at a regular meeting upon 10 days' public notice",
+     "link": "https://www.unioncountync.gov/home/showpublisheddocument/11606/639142734278070000"
+    },
+    {
+     "topic": "Federal money",
+     "section": "",
+     "page": "42",
+     "text": "the most restrictive purchasing requirement applies.",
+     "link": "https://www.unioncountync.gov/home/showpublisheddocument/11606/639142734278070000"
+    }
+   ],
+   "save_by_hand": []
+  },
+  {
+   "metro": "Charlotte",
+   "agency": "Charlotte-Mecklenburg Schools",
+   "type": "school district",
+   "county": "Mecklenburg (NC)",
+   "completeness": "Rules not found",
+   "contracts_it_can_use": "Not found",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": null,
+   "no_quote_rule": "Not found",
+   "quote_rule": "Not found",
+   "formal_bid_starts_at": null,
+   "formal_rule": "Not found",
+   "elected_or_board_approval_above": null,
+   "who_approves": "Not found",
+   "exceptions": "Not found",
+   "local_preference": "Not found",
+   "local_document_on_federal_money": "Not found",
+   "state_rule": "North Carolina requires formal bids for goods from $90,000 and informal bids from $30,000 to under $90,000. State bid law does not cover service contracts. Goods may be bought through a competitively bid group purchasing program, or from another government's bid contract from the last 12 months with public notice and board approval (G.S. 143-129(e)(3) and (g)).",
+   "which_rule_decides_local_money": "Not settled: the local formal limit was not found. State law sets the line at $90,000, and the agency may be stricter.",
+   "with_federal_grant_money": "Can't be worked out until the local limits are found. Federal lines: quotes above $15,000, formal above $350,000.",
+   "document_title": "Doing Business with CMS: A Guide for Vendors (not read)",
+   "document_number": "",
+   "effective_or_revision_date": "August 2023",
+   "source_link": "https://www.cmsk12.org/cms/lib/NC50000755/Centricity/Domain/392/Doing Business with CMS - A Guide for Vendors JRaug23.pdf",
+   "read_date": "2026-12-26",
+   "pages_cited": "",
+   "not_confirmed": [
+    "no-quote limit",
+    "quote rules",
+    "formal bid limit",
+    "who approves",
+    "co-op rules",
+    "all dollar limits"
+   ],
+   "notes": "The file refused to open here. No limits recorded.",
+   "document_has_personal_details": false,
+   "exact_quotes": [],
+   "save_by_hand": [
+    {
+     "link": "https://www.cmsk12.org/cms/lib/NC50000755/Centricity/Domain/392/Doing Business with CMS - A Guide for Vendors JRaug23.pdf",
+     "reason": "link gave an error here; may have moved"
+    }
+   ]
+  }
+ ],
+ "coop_memberships": [],
+ "documents": [
+  {
+   "agency": "City of Charlotte",
+   "document": "Contracting FAQs",
+   "date": "",
+   "link": "https://www.charlottenc.gov/Growth-and-Development/Doing-Business/ContractingFAQs",
+   "kind": "Web page",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "Yes: check before posting"
+  },
+  {
+   "agency": "City of Charlotte",
+   "document": "Charlotte Uniform Guidance (federal grant) Procurement Policy",
+   "date": "6/12/2018",
+   "link": "https://www.sog.unc.edu/sites/default/files/general_media/Charlotte%20UG%20Procurement%20Policy%202018-6-12_0.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Save by hand. Found by search, not read. The site's reader rules were not checked",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Charlotte",
+   "document": "CATS bid protest procedures",
+   "date": "",
+   "link": "https://www.charlottenc.gov/files/sharedassets/city/v/1/growth-and-development/doing-business-with-the-city/documents/cats-protest-procedures_per-cats-procurement-manual.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Charlotte",
+   "document": "Waiver of Competitive Process for Services",
+   "date": "",
+   "link": "https://procurementwaiver.charlottenc.gov",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Found by search, not read. The site's reader rules were not checked",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Mecklenburg County",
+   "document": "Mecklenburg County Procurement (not read)",
+   "date": "",
+   "link": "https://fin.mecknc.gov/procurement",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Site bars automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "York County",
+   "document": "York County Code, procurement sections (not read)",
+   "date": "",
+   "link": "https://codelibrary.amlegal.com/codes/yorkcounty/latest/yorkco_sc/0-0-0-28824",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Code site does not allow automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "York County",
+   "document": "York County Code, procurement (2)",
+   "date": "",
+   "link": "https://codelibrary.amlegal.com/codes/yorkcounty/latest/yorkco_sc/0-0-0-29044",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Code site does not allow automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "York County",
+   "document": "York County Code, procurement (3)",
+   "date": "",
+   "link": "https://codelibrary.amlegal.com/codes/yorkcounty/latest/yorkco_sc/0-0-0-29195",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Code site does not allow automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "York County",
+   "document": "York County solicitations page",
+   "date": "",
+   "link": "https://yorkcounty.gov/598/Solicitations",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Found by search, not read. The site's reader rules were not checked",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Union County",
+   "document": "Union County Procurement Policy",
+   "date": "Adopted June 5, 2023; amended December 8, 2025",
+   "link": "https://www.unioncountync.gov/home/showpublisheddocument/11606/639142734278070000",
+   "kind": "PDF",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Union County",
+   "document": "Union County purchasing document 2148",
+   "date": "2025",
+   "link": "https://www.unioncountync.gov/home/showpublisheddocument/2148/638993145903900000",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Union County",
+   "document": "Union County purchasing document 2148, earlier version",
+   "date": "2023",
+   "link": "https://unioncountync.gov/home/showpublisheddocument/2148/638380786167700000",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Union County",
+   "document": "Procurement Limits Overview",
+   "date": "6/30/2023",
+   "link": "https://content.govdelivery.com/attachments/NCUNION/2023/06/30/file_attachments/2542974/Procurement%20Limits%20Overview.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Union County",
+   "document": "Procurement and Contract Management department",
+   "date": "",
+   "link": "https://www.unioncountync.gov/government/departments-f-p/procurement-contract-management",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Charlotte-Mecklenburg Schools",
+   "document": "Doing Business with CMS: A Guide for Vendors (not read)",
+   "date": "August 2023",
+   "link": "https://www.cmsk12.org/cms/lib/NC50000755/Centricity/Domain/392/Doing Business with CMS - A Guide for Vendors JRaug23.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Save by hand. Link gave an error here; may have moved",
+   "personal_details": "None seen in the parts read"
+  }
+ ]
+}

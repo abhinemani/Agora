@@ -1,0 +1,71 @@
+{
+ "rows": [
+  [
+   "New Mexico",
+   "Cities, counties and school districts",
+   "Direct purchase at the best obtainable price up to $20,000. Small purchase with quotes from $20,000 to $60,000. Formal bids or proposals above $60,000. Local rules can set lower figures.",
+   "NMSA 1978, 13-1-125, read December 25, 2026",
+   "https://nmonesource.com/nmos/nmsa-unanno/en/item/18513/index.do"
+  ],
+  [
+   "New Mexico",
+   "Home rule cities with their own purchasing ordinance",
+   "They follow their ordinance instead. The page lists 12, among them Albuquerque, Las Cruces, Rio Rancho and Santa Fe.",
+   "NMSA 1978, 13-1-98(K)",
+   "https://www.nmlegis.gov/Publications/handbook/home_rule_municipalities_24.pdf"
+  ],
+  [
+   "New Mexico",
+   "All local buyers: other contracts",
+   "State price agreements and other New Mexico governments' price agreements may be used within their quantity. GSA prices are allowed if the seller agrees in writing. Co-op buying needs a signed agreement approved by each governing body. No law treats a national co-op contract as a stand-in for local bids.",
+   "NMSA 1978, 13-1-129 and 13-1-135",
+   "https://nmonesource.com/nmos/nmsa-unanno/en/item/18513/index.do"
+  ],
+  [
+   "To check in the state record",
+   "New Mexico",
+   "Bills to raise the $60,000 limit to $100,000 failed in 2025 and 2026.",
+   "Checked December 26, 2026",
+   "https://agora.ethoslabs.us/rules/nm"
+  ],
+  [
+   "To check in the state record",
+   "New Mexico",
+   "The number of quotes needed from $20,000 to $60,000 was not confirmed.",
+   "Checked December 26, 2026",
+   "https://agora.ethoslabs.us/rules/nm"
+  ],
+  [
+   "To check in the state record",
+   "New Mexico",
+   "Whether a co-op run by a nonprofit counts under the co-op law was not confirmed.",
+   "Checked December 26, 2026",
+   "https://agora.ethoslabs.us/rules/nm"
+  ]
+ ],
+ "types": {
+  "city": {
+   "text": "New Mexico allows direct purchase up to $20,000, small purchase quotes from $20,000 to $60,000, and formal bids or proposals above $60,000. Home rule cities with their own ordinance, such as Albuquerque, Las Cruces and Santa Fe, follow that instead. State price agreements and other New Mexico governments' price agreements may be used (NMSA 13-1-129).",
+   "formal": null,
+   "nolimit": "New Mexico's general line is $60,000, but home rule cities with their own purchasing ordinance follow that ordinance."
+  },
+  "county": {
+   "text": "New Mexico allows direct purchase up to $20,000, small purchase quotes from $20,000 to $60,000, and formal bids or proposals above $60,000. State price agreements and other New Mexico governments' price agreements may be used (NMSA 13-1-129).",
+   "formal": 60000
+  },
+  "school district": {
+   "text": "New Mexico allows direct purchase up to $20,000, small purchase quotes from $20,000 to $60,000, and formal bids or proposals above $60,000. State price agreements and other New Mexico governments' price agreements may be used (NMSA 13-1-129).",
+   "formal": 60000
+  },
+  "default": {
+   "text": "New Mexico state law for this kind of agency was not checked. The page covers cities, counties and school districts. The code covers local public bodies in general, so $60,000 is likely.",
+   "formal": null,
+   "nolimit": "No New Mexico state dollar limit for this kind of agency was checked."
+  }
+ },
+ "flags": [
+  "Bills to raise the $60,000 limit to $100,000 failed in 2025 and 2026.",
+  "The number of quotes needed from $20,000 to $60,000 was not confirmed.",
+  "Whether a co-op run by a nonprofit counts under the co-op law was not confirmed."
+ ]
+}

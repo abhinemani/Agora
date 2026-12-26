@@ -1,0 +1,707 @@
+{
+ "metro": "Jacksonville",
+ "read_date": "2026-12-26",
+ "federal_and_state": [
+  {
+   "layer": "Federal",
+   "covers": "No quotes needed",
+   "rule": "$15,000 or less. An agency may certify its own limit up to $50,000 each year, in writing, if it meets the rule's conditions and state or local law allows it.",
+   "citation": "2 CFR 200.320(a)(1); amount from FAR 2.101, effective October 1, 2025",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.320"
+  },
+  {
+   "layer": "Federal",
+   "covers": "Quotes",
+   "rule": "Above $15,000 to $350,000: price or rate quotes from an adequate number of qualified sources",
+   "citation": "2 CFR 200.320(a)(2); amount from FAR 2.101",
+   "link": "https://www.federalregister.gov/documents/2025/08/27/2025-16412/"
+  },
+  {
+   "layer": "Federal",
+   "covers": "Formal",
+   "rule": "Above $350,000: public notice and formal competition",
+   "citation": "2 CFR 200.320(b)",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.320"
+  },
+  {
+   "layer": "Federal",
+   "covers": "Contracts already in place",
+   "rule": "Agencies are encouraged to use intergovernmental and inter-entity agreements, and documented use of them meets the federal competition rules",
+   "citation": "2 CFR 200.318(e)",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.318"
+  },
+  {
+   "layer": "Federal",
+   "covers": "When it applies",
+   "rule": "Only when the purchase uses federal grant money, including money passed through a state. The agency follows its own written rules and the federal ones, so the stricter line decides.",
+   "citation": "2 CFR 200.318(a)",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.318"
+  },
+  {
+   "layer": "Florida",
+   "covers": "Cities and counties",
+   "rule": "No state dollar limit for ordinary goods and services was found. Local rules decide.",
+   "citation": "Rules page, researched November 13, 2026",
+   "link": "https://agora.ethoslabs.us/rules/fl"
+  },
+  {
+   "layer": "Florida",
+   "covers": "City utilities",
+   "rule": "Materials and equipment for a city utility project above $10,000 must be advertised for bids.",
+   "citation": "s. 180.24(2), 2026 Florida Statutes",
+   "link": "https://agora.ethoslabs.us/rules/fl"
+  },
+  {
+   "layer": "Florida",
+   "covers": "School districts",
+   "rule": "Purchases above $50,000 need competitive solicitations from three or more sources. A board may set a lower limit.",
+   "citation": "Rule 6A-1.012(7), in force December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/fl"
+  },
+  {
+   "layer": "Florida",
+   "covers": "Cities, counties and special districts",
+   "rule": "Building work above $300,000 must be competitively awarded, or $75,000 for electrical work. Both figures are indexed and the current amounts are higher.",
+   "citation": "s. 255.20(1), 2026 Florida Statutes",
+   "link": "https://agora.ethoslabs.us/rules/fl"
+  },
+  {
+   "layer": "Florida",
+   "covers": "Special districts",
+   "rule": "May buy from contracts that other special districts, cities or counties bid.",
+   "citation": "s. 189.053; read December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/fl"
+  },
+  {
+   "layer": "Florida",
+   "covers": "School districts",
+   "rule": "May use other governments' contracts when the vendor extends the same terms.",
+   "citation": "Rule 6A-1.012(6); read December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/fl"
+  },
+  {
+   "layer": "Florida",
+   "covers": "Any buyer of voting equipment",
+   "rule": "Purchases above $35,000 must be bid, with single-source and emergency exceptions.",
+   "citation": "s. 101.293, 2026 Florida Statutes",
+   "link": "https://agora.ethoslabs.us/rules/fl"
+  },
+  {
+   "layer": "Florida",
+   "covers": "To check in the state record",
+   "rule": "The current indexed amounts for the $300,000 and $75,000 construction limits were not found.",
+   "citation": "Read December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/fl"
+  },
+  {
+   "layer": "Florida",
+   "covers": "To check in the state record",
+   "rule": "The special district contract law (s. 189.053) was read on a mirror site, not the official one.",
+   "citation": "Read December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/fl"
+  }
+ ],
+ "agencies": [
+  {
+   "metro": "Jacksonville",
+   "agency": "City of Jacksonville and Duval County",
+   "type": "city and county",
+   "county": "Duval",
+   "completeness": "Partial",
+   "contracts_it_can_use": "Piggybacking on another government's contract is allowed. Above the formal limit it needs a formal contract from the Office of General Counsel. Purchases over $150,000 where the city is lead agency need awards committee approval.",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": null,
+   "no_quote_rule": "Not found",
+   "quote_rule": "Not found",
+   "formal_bid_starts_at": 150000,
+   "formal_rule": "Supplies, professional services and contractual services go through the formal process above $150,000. The city's web page also lists $200,000 for capital improvements and $325,000 for construction design.",
+   "elected_or_board_approval_above": null,
+   "who_approves": "The Chief of Procurement awards informal purchases. Above the limit the Jacksonville Procurement Awards Committee recommends and the Mayor approves. No council line was seen.",
+   "exceptions": "Single-source awards must be posted online for at least seven calendar days first.",
+   "local_preference": "On capital projects of $7,000,000 or more won by a non-local business, at least 40% of the work must go to local businesses. The Chief may lower this to 20%.",
+   "local_document_on_federal_money": "Not found",
+   "state_rule": "Florida sets no dollar limit for ordinary city or county goods and services. The local code decides. No Florida law naming cooperative buying for cities and counties was found, so the local code decides. Purchases from state contracts are exempt from bidding (s. 287.042).",
+   "which_rule_decides_local_money": "Local rule: formal at about $150,000. Florida sets no dollar limit for ordinary city or county goods and services. The local code decides.",
+   "with_federal_grant_money": "Quotes: local start not found; needed above $15,000 at the latest. Formal at about $150,000: stricter than the federal $350,000.",
+   "document_title": "Procurement Operating Manual, Version 1.0",
+   "document_number": "2023-0020-E",
+   "effective_or_revision_date": "July 2024",
+   "source_link": "https://www.jacksonville.gov/departments/finance/docs/procurement/procurement-manual-07-01-2024.aspx",
+   "read_date": "2026-12-26",
+   "pages_cited": "6, 3, 16, 22",
+   "not_confirmed": [
+    "no-quote limit",
+    "quote rules",
+    "quote rules for informal purchases were not seen in the part read"
+   ],
+   "notes": "The manual and the city's current web page both give $150,000. The web page links a Chapter 126 code dated 11-4-2026, newer than the manual, which was not opened. The last sixth of the manual was not read.",
+   "document_has_personal_details": false,
+   "exact_quotes": [
+    {
+     "topic": "Formal bid",
+     "section": "Formal Purchase",
+     "page": "6",
+     "text": "Per 126.301 (1), $150,000.",
+     "link": "https://www.jacksonville.gov/departments/finance/docs/procurement/procurement-manual-07-01-2024.aspx"
+    },
+    {
+     "topic": "Who approves",
+     "section": "Awarding Authority",
+     "page": "3",
+     "text": "For procurements under the informal thresholds, the Chief of Procurement is the awarding authority.",
+     "link": "https://www.jacksonville.gov/departments/finance/docs/procurement/procurement-manual-07-01-2024.aspx"
+    },
+    {
+     "topic": "Co-ops and other governments' contracts",
+     "section": "4.0(D)",
+     "page": "16",
+     "text": "a formal contract drafted and executed by the Office of General Counsel is required",
+     "link": "https://www.jacksonville.gov/departments/finance/docs/procurement/procurement-manual-07-01-2024.aspx"
+    },
+    {
+     "topic": "Co-ops and other governments' contracts",
+     "section": "4.0(K)",
+     "page": "22",
+     "text": "Purchases over $150,000 in which the city is the lead agency require approval by the JPAC.",
+     "link": "https://www.jacksonville.gov/departments/finance/docs/procurement/procurement-manual-07-01-2024.aspx"
+    }
+   ],
+   "save_by_hand": []
+  },
+  {
+   "metro": "Jacksonville",
+   "agency": "St. Johns County",
+   "type": "county",
+   "county": "St. Johns",
+   "completeness": "Complete",
+   "contracts_it_can_use": "Piggybacking is defined as using a competitively awarded contract whose wording lets other entities use it. Joint cooperative solicitations are also defined.",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": null,
+   "no_quote_rule": "Micro purchases are $10,000 or less. The ordinance does not say whether they need quotes.",
+   "quote_rule": "Small purchases run from above $10,000 to $250,000 and use informal solicitations. The number of quotes is not in the part read.",
+   "formal_bid_starts_at": 250000,
+   "formal_rule": "Formal solicitations are used above $250,000. Responses stay sealed until the deadline and results are announced at a public meeting.",
+   "elected_or_board_approval_above": null,
+   "who_approves": "The Purchasing Department approves formal solicitations. The County Administrator, Purchasing Director, Purchasing Manager or a designee may sign contracts. No board dollar line was seen.",
+   "exceptions": "Not found",
+   "local_preference": "Extra consideration for local businesses in informal solicitations awarded on price. The amount is not in the part read.",
+   "local_document_on_federal_money": "Grantor requirements are mentioned in section 6.5 with no dollar limits.",
+   "state_rule": "Florida sets no dollar limit for ordinary county goods and services. The local code decides. No Florida law naming cooperative buying for cities and counties was found, so the local code decides. Purchases from state contracts are exempt from bidding (s. 287.042).",
+   "which_rule_decides_local_money": "Local rule: formal at about $250,000. Florida sets no dollar limit for ordinary county goods and services. The local code decides.",
+   "with_federal_grant_money": "Quotes: local start not found; needed above $15,000 at the latest. Formal at about $250,000: stricter than the federal $350,000.",
+   "document_title": "Ordinance 2025-50 amending the Purchasing Policy (Ordinance 2022-22)",
+   "document_number": "2025-50",
+   "effective_or_revision_date": "December 16, 2025",
+   "source_link": "https://www.sjcfl.us/wp-content/uploads/2026/01/ORD2025-50.pdf",
+   "read_date": "2026-12-26",
+   "pages_cited": "5, 8, 10, 6",
+   "not_confirmed": [
+    "board approval amount",
+    "number of quotes"
+   ],
+   "notes": "This ordinance only amends the policy. The full policy page was found but not opened, and it may hold the board amount and quote counts.",
+   "document_has_personal_details": false,
+   "exact_quotes": [
+    {
+     "topic": "No-quote limit",
+     "section": "Definition 46",
+     "page": "5",
+     "text": "equal to or less than $10,000",
+     "link": "https://www.sjcfl.us/wp-content/uploads/2026/01/ORD2025-50.pdf"
+    },
+    {
+     "topic": "Quotes",
+     "section": "Definition 79",
+     "page": "8",
+     "text": "more than $10,000 and less than or equal to $250,000",
+     "link": "https://www.sjcfl.us/wp-content/uploads/2026/01/ORD2025-50.pdf"
+    },
+    {
+     "topic": "Formal bid",
+     "section": "6.1",
+     "page": "10",
+     "text": "more than $250,000",
+     "link": "https://www.sjcfl.us/wp-content/uploads/2026/01/ORD2025-50.pdf"
+    },
+    {
+     "topic": "Co-ops and other governments' contracts",
+     "section": "Definition 54",
+     "page": "6",
+     "text": "that has competitively awarded a contract that includes language allowing other entities to utilize the contract",
+     "link": "https://www.sjcfl.us/wp-content/uploads/2026/01/ORD2025-50.pdf"
+    }
+   ],
+   "save_by_hand": []
+  },
+  {
+   "metro": "Jacksonville",
+   "agency": "Duval County Public Schools",
+   "type": "school district",
+   "county": "Duval",
+   "completeness": "Rules not found",
+   "contracts_it_can_use": "Not found",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": null,
+   "no_quote_rule": "Not found",
+   "quote_rule": "Not found",
+   "formal_bid_starts_at": null,
+   "formal_rule": "Not found",
+   "elected_or_board_approval_above": null,
+   "who_approves": "Not found",
+   "exceptions": "Not found",
+   "local_preference": "Not found",
+   "local_document_on_federal_money": "Not found",
+   "state_rule": "Purchases above $50,000 need competitive solicitations from three or more sources. At or below that, board policy decides. Districts may use other governments' contracts when the vendor extends the same terms (Rule 6A-1.012).",
+   "which_rule_decides_local_money": "Not settled: the local formal limit was not found. State law sets the line at $50,000, and the agency may be stricter.",
+   "with_federal_grant_money": "Can't be worked out until the local limits are found. Federal lines: quotes above $15,000, formal above $350,000.",
+   "document_title": "Purchasing page",
+   "document_number": "",
+   "effective_or_revision_date": "",
+   "source_link": "https://www.duvalschools.org/page/purchasing/",
+   "read_date": "2026-12-26",
+   "pages_cited": "",
+   "not_confirmed": [
+    "no-quote limit",
+    "quote rules",
+    "formal bid limit",
+    "who approves",
+    "co-op rules"
+   ],
+   "notes": "Not read. Two searches showed no purchasing policy with dollar limits, and the pages listed here were not opened.",
+   "document_has_personal_details": false,
+   "exact_quotes": [],
+   "save_by_hand": []
+  },
+  {
+   "metro": "Jacksonville",
+   "agency": "Jacksonville Transportation Authority",
+   "type": "transit",
+   "county": "Duval",
+   "completeness": "Complete, older document",
+   "contracts_it_can_use": "Cooperative contracts are allowed with approval from the Director of Procurement and the user department's Vice President. The contract must have been bought in line with Florida law.",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": 35000,
+   "no_quote_rule": "Up to $35,000, or $10,000 with federal money, is a micro-purchase. The price must be fair and reasonable.",
+   "quote_rule": "Above that and up to $250,000, a three quote process.",
+   "formal_bid_starts_at": 250000,
+   "formal_rule": "Sealed bids or proposals apply above $250,000. The rule states this as the cap on the quote process, not as a separate line.",
+   "elected_or_board_approval_above": 325000,
+   "who_approves": "The Chief Executive Officer or a designee approves from $200,000 to $325,000. The Board, or someone it delegates to, approves above $325,000.",
+   "exceptions": "Not found",
+   "local_preference": "For contracts paid with local option gas tax: 5 percent price preference on sealed bids and up to 5 points on proposals. Ties go to the local business.",
+   "local_document_on_federal_money": "Federal micro-purchase limit is $10,000. Davis-Bacon applies to construction above $2,000. Federally funded construction above the simplified limit needs a bid bond of at least 5%.",
+   "state_rule": "The Florida rules page does not cover this kind of agency, so its state bid limit was not checked.",
+   "which_rule_decides_local_money": "Local rule: formal at about $250,000. The Florida limit for this kind of agency was not checked. The local document is old, so confirm it.",
+   "with_federal_grant_money": "Quotes above $15,000, not $35,000, unless the agency has certified a higher federal limit in writing (up to $50,000). Formal at about $250,000: stricter than the federal $350,000.",
+   "document_title": "Procurement Rule (Rule No. 002)",
+   "document_number": "002",
+   "effective_or_revision_date": "September 1, 2022 (last revised)",
+   "source_link": "https://sustainability.jtafla.com/media/y1xptpos/procurement-rule-no-002-final-082322.pdf",
+   "read_date": "2026-12-26",
+   "pages_cited": "18, 11, 26-27, 17",
+   "not_confirmed": [],
+   "notes": "",
+   "document_has_personal_details": false,
+   "exact_quotes": [
+    {
+     "topic": "No-quote limit",
+     "section": "3.7",
+     "page": "18",
+     "text": "$10,000 or less for Federal funded or $35,000 or less for Non-Federal funded purchases.",
+     "link": "https://sustainability.jtafla.com/media/y1xptpos/procurement-rule-no-002-final-082322.pdf"
+    },
+    {
+     "topic": "Quotes",
+     "section": "2.47",
+     "page": "11",
+     "text": "three (3) quote process",
+     "link": "https://sustainability.jtafla.com/media/y1xptpos/procurement-rule-no-002-final-082322.pdf"
+    },
+    {
+     "topic": "Formal bid",
+     "section": "3.8",
+     "page": "18",
+     "text": "purchases over $10,000 for Federal funded or $35,000 for Non-Federal funded and up to $250,000.",
+     "link": "https://sustainability.jtafla.com/media/y1xptpos/procurement-rule-no-002-final-082322.pdf"
+    },
+    {
+     "topic": "Who approves",
+     "section": "4",
+     "page": "26-27",
+     "text": "Procurements over $325,000 require approval by the Board or as delegated by the Board.",
+     "link": "https://sustainability.jtafla.com/media/y1xptpos/procurement-rule-no-002-final-082322.pdf"
+    },
+    {
+     "topic": "Co-ops and other governments' contracts",
+     "section": "3.5",
+     "page": "17",
+     "text": "Upon approval by the Director of Procurement and User Department Vice President",
+     "link": "https://sustainability.jtafla.com/media/y1xptpos/procurement-rule-no-002-final-082322.pdf"
+    }
+   ],
+   "save_by_hand": []
+  },
+  {
+   "metro": "Jacksonville",
+   "agency": "JEA",
+   "type": "other",
+   "county": "Duval",
+   "completeness": "Rules not found",
+   "contracts_it_can_use": "Not found",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": null,
+   "no_quote_rule": "Not found",
+   "quote_rule": "Not found",
+   "formal_bid_starts_at": null,
+   "formal_rule": "Not found",
+   "elected_or_board_approval_above": null,
+   "who_approves": "Not found",
+   "exceptions": "Not found",
+   "local_preference": "Not found",
+   "local_document_on_federal_money": "Not found",
+   "state_rule": "The Florida rules page does not cover this kind of agency, so its state bid limit was not checked.",
+   "which_rule_decides_local_money": "Not settled: the local formal limit was not found, and it is the rule that decides.",
+   "with_federal_grant_money": "Can't be worked out until the local limits are found. Federal lines: quotes above $15,000, formal above $350,000.",
+   "document_title": "JEA Procurement Code 2025 with Resolution",
+   "document_number": "",
+   "effective_or_revision_date": "May 27, 2025",
+   "source_link": "https://www.jea.com/About/Procurement/Procurement_Code_2025_w_Resolution_5_27_25",
+   "read_date": "2026-12-26",
+   "pages_cited": "",
+   "not_confirmed": [
+    "no-quote limit",
+    "quote rules",
+    "formal bid limit",
+    "who approves",
+    "co-op rules"
+   ],
+   "notes": "Not read. The JEA site showed a human check, so its pages were not opened. Open and save by hand.",
+   "document_has_personal_details": false,
+   "exact_quotes": [],
+   "save_by_hand": [
+    {
+     "link": "https://www.jea.com/About/Procurement/Procurement_Code_2025_w_Resolution_5_27_25",
+     "reason": "site showed a human check"
+    },
+    {
+     "link": "https://www.jea.com/About/Procurement/2026_Operational_Procedures_1_9_26__v_1_Final",
+     "reason": "site showed a human check"
+    },
+    {
+     "link": "https://jea.com/JEA_Procurement_Code",
+     "reason": "site showed a human check"
+    },
+    {
+     "link": "https://www.jea.com/About/Procurement/Informal_Procurement_Opportunities/What_is_an_Informal_Bid_/",
+     "reason": "site showed a human check"
+    },
+    {
+     "link": "https://www.jea.com/Pdf/Download/12884931957",
+     "reason": "site showed a human check"
+    },
+    {
+     "link": "https://www.jea.com/Pdf/Download/12884938710",
+     "reason": "site showed a human check"
+    },
+    {
+     "link": "https://www.jea.com/Pdf/Download/12884937171",
+     "reason": "site showed a human check"
+    },
+    {
+     "link": "https://www.jea.com/Pdf/Download/12884937172",
+     "reason": "site showed a human check"
+    },
+    {
+     "link": "https://www.jea.com/Pdf/Download/12884939272",
+     "reason": "site showed a human check"
+    },
+    {
+     "link": "https://www.jea.com/Pdf/Download/12884938508",
+     "reason": "site showed a human check"
+    }
+   ]
+  }
+ ],
+ "coop_memberships": [],
+ "documents": [
+  {
+   "agency": "City of Jacksonville and Duval County",
+   "document": "Procurement Operating Manual, Version 1.0",
+   "date": "July 2024",
+   "link": "https://www.jacksonville.gov/departments/finance/docs/procurement/procurement-manual-07-01-2024.aspx",
+   "kind": "Web page",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Jacksonville and Duval County",
+   "document": "Doing Business with the City page",
+   "date": "",
+   "link": "https://www.jacksonville.gov/departments/finance/procurement/doing-business-with-the-city",
+   "kind": "Web page",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Jacksonville and Duval County",
+   "document": "Chapter 126 Procurement Code",
+   "date": "April 2023",
+   "link": "https://jacksonville.gov/departments/finance/docs/procurement/chapter-126-procurement-code-04-2023.aspx",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Jacksonville and Duval County",
+   "document": "Procurement Manual",
+   "date": "April 2023",
+   "link": "https://www.jacksonville.gov/departments/finance/docs/procurement/procurement-manual-04-2023.aspx",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Jacksonville and Duval County",
+   "document": "Procurement Manual (older)",
+   "date": "January 2014",
+   "link": "https://jacksonville.gov/City-Council/Docs/Consolidation-Task-Force/2014-01-08-ProcurementManual.aspx",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Jacksonville and Duval County",
+   "document": "Transparency in procurement processes",
+   "date": "",
+   "link": "https://COJ.net/departments/finance/procurement/transparency-in-procurement-processes",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Found by search, not read. The site's reader rules were not checked",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "St. Johns County",
+   "document": "Ordinance 2025-50 amending the Purchasing Policy (Ordinance 2022-22)",
+   "date": "December 16, 2025",
+   "link": "https://www.sjcfl.us/wp-content/uploads/2026/01/ORD2025-50.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "St. Johns County",
+   "document": "Purchasing Policy page",
+   "date": "",
+   "link": "https://www.sjcfl.us/purchasing-policy/",
+   "kind": "Web page",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "St. Johns County",
+   "document": "Full Purchasing Policy",
+   "date": "",
+   "link": "https://www.sjcfl.us/resource_library/purchasing-policy",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "St. Johns County",
+   "document": "SJC Purchasing Policy (PDF)",
+   "date": "2023",
+   "link": "https://sjcfl.us/wp-content/uploads/2023/08/SJC-Purchasing-Policy.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "St. Johns County",
+   "document": "Ordinance 2024-21",
+   "date": "2024",
+   "link": "https://stjohnsclerk.com/minrec/OrdinanceBooks/2024/ORD2024-21.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Save by hand. Found by search, not read. The site's reader rules were not checked",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "St. Johns County",
+   "document": "Ordinance 2022-22",
+   "date": "2022",
+   "link": "https://stjohnsclerk.com/minrec/OrdinanceBooks/2022/ORD2022-22.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Save by hand. Found by search, not read. The site's reader rules were not checked",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "St. Johns County",
+   "document": "Public-Private Partnership Procedures",
+   "date": "June 16, 2025",
+   "link": "https://www.sjcfl.us/resource_library/public-private-partnerships-p3-unsolicited-proposal-procedures/",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Duval County Public Schools",
+   "document": "Purchasing page",
+   "date": "",
+   "link": "https://www.duvalschools.org/page/purchasing/",
+   "kind": "Web page",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Duval County Public Schools",
+   "document": "Policy and Compliance page",
+   "date": "",
+   "link": "https://www.duvalschools.org/page/policy-and-compliance",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Found by search, not read. The site's reader rules were not checked",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Duval County Public Schools",
+   "document": "Purchase Order Special Conditions",
+   "date": "",
+   "link": "https://dcps.duvalschools.org/page/purchase-order-special-conditions/",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Found by search, not read. The site's reader rules were not checked",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Duval County Public Schools",
+   "document": "Contractor Prequalification Q and A",
+   "date": "",
+   "link": "https://www.duvalschools.org/page/contractor-prequalification-q-a/",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Found by search, not read. The site's reader rules were not checked",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Duval County Public Schools",
+   "document": "Older purchasing page",
+   "date": "",
+   "link": "https://dcps.duvalschools.org/Domain/4449",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Found by search, not read. The site's reader rules were not checked",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Jacksonville Transportation Authority",
+   "document": "Procurement Rule (Rule No. 002)",
+   "date": "September 1, 2022 (last revised)",
+   "link": "https://sustainability.jtafla.com/media/y1xptpos/procurement-rule-no-002-final-082322.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Jacksonville Transportation Authority",
+   "document": "Procurement Rule No. 002 (earlier)",
+   "date": "February 2021",
+   "link": "https://www.jtafla.com/media/szjp5gwt/rule-002-procurement-rule_022521.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Jacksonville Transportation Authority",
+   "document": "Procurement page",
+   "date": "",
+   "link": "https://jtafla.com/work-with-jta/procurement",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "JEA",
+   "document": "JEA Procurement Code 2025 with Resolution",
+   "date": "May 27, 2025",
+   "link": "https://www.jea.com/About/Procurement/Procurement_Code_2025_w_Resolution_5_27_25",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Site showed a human check",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "JEA",
+   "document": "2026 Operational Procedures",
+   "date": "January 9, 2026",
+   "link": "https://www.jea.com/About/Procurement/2026_Operational_Procedures_1_9_26__v_1_Final",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Site showed a human check",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "JEA",
+   "document": "JEA Procurement Code page",
+   "date": "",
+   "link": "https://jea.com/JEA_Procurement_Code",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Site showed a human check",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "JEA",
+   "document": "What is an Informal Bid?",
+   "date": "",
+   "link": "https://www.jea.com/About/Procurement/Informal_Procurement_Opportunities/What_is_an_Informal_Bid_/",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Site showed a human check",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "JEA",
+   "document": "Operational Procedures (older)",
+   "date": "",
+   "link": "https://www.jea.com/Pdf/Download/12884931957",
+   "kind": "PDF",
+   "how_to_get_it": "Save by hand. Site showed a human check",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "JEA",
+   "document": "JEA document 12884938710 (title not shown)",
+   "date": "",
+   "link": "https://www.jea.com/Pdf/Download/12884938710",
+   "kind": "PDF",
+   "how_to_get_it": "Save by hand. Site showed a human check",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "JEA",
+   "document": "JEA document 12884937171 (title not shown)",
+   "date": "",
+   "link": "https://www.jea.com/Pdf/Download/12884937171",
+   "kind": "PDF",
+   "how_to_get_it": "Save by hand. Site showed a human check",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "JEA",
+   "document": "JEA document 12884937172 (title not shown)",
+   "date": "",
+   "link": "https://www.jea.com/Pdf/Download/12884937172",
+   "kind": "PDF",
+   "how_to_get_it": "Save by hand. Site showed a human check",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "JEA",
+   "document": "JEA document 12884939272 (title not shown)",
+   "date": "",
+   "link": "https://www.jea.com/Pdf/Download/12884939272",
+   "kind": "PDF",
+   "how_to_get_it": "Save by hand. Site showed a human check",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "JEA",
+   "document": "JEA document 12884938508 (title not shown)",
+   "date": "",
+   "link": "https://www.jea.com/Pdf/Download/12884938508",
+   "kind": "PDF",
+   "how_to_get_it": "Save by hand. Site showed a human check",
+   "personal_details": "None seen in the parts read"
+  }
+ ]
+}

@@ -1,0 +1,102 @@
+{
+ "rows": [
+  [
+   "Florida",
+   "Cities and counties",
+   "No state dollar limit for ordinary goods and services was found. Local rules decide.",
+   "Rules page, researched November 13, 2026",
+   "https://agora.ethoslabs.us/rules/fl"
+  ],
+  [
+   "Florida",
+   "City utilities",
+   "Materials and equipment for a city utility project above $10,000 must be advertised for bids.",
+   "s. 180.24(2), 2026 Florida Statutes",
+   "https://agora.ethoslabs.us/rules/fl"
+  ],
+  [
+   "Florida",
+   "School districts",
+   "Purchases above $50,000 need competitive solicitations from three or more sources. A board may set a lower limit.",
+   "Rule 6A-1.012(7), in force December 26, 2026",
+   "https://agora.ethoslabs.us/rules/fl"
+  ],
+  [
+   "Florida",
+   "Cities, counties and special districts",
+   "Building work above $300,000 must be competitively awarded, or $75,000 for electrical work. Both figures are indexed and the current amounts are higher.",
+   "s. 255.20(1), 2026 Florida Statutes",
+   "https://agora.ethoslabs.us/rules/fl"
+  ],
+  [
+   "Florida",
+   "Special districts",
+   "May buy from contracts that other special districts, cities or counties bid.",
+   "s. 189.053; read December 26, 2026",
+   "https://agora.ethoslabs.us/rules/fl"
+  ],
+  [
+   "Florida",
+   "School districts",
+   "May use other governments' contracts when the vendor extends the same terms.",
+   "Rule 6A-1.012(6); read December 26, 2026",
+   "https://agora.ethoslabs.us/rules/fl"
+  ],
+  [
+   "Florida",
+   "Any buyer of voting equipment",
+   "Purchases above $35,000 must be bid, with single-source and emergency exceptions.",
+   "s. 101.293, 2026 Florida Statutes",
+   "https://agora.ethoslabs.us/rules/fl"
+  ],
+  [
+   "Florida",
+   "To check in the state record",
+   "The current indexed amounts for the $300,000 and $75,000 construction limits were not found.",
+   "Read December 26, 2026",
+   "https://agora.ethoslabs.us/rules/fl"
+  ],
+  [
+   "Florida",
+   "To check in the state record",
+   "The special district contract law (s. 189.053) was read on a mirror site, not the official one.",
+   "Read December 26, 2026",
+   "https://agora.ethoslabs.us/rules/fl"
+  ]
+ ],
+ "types": {
+  "city": {
+   "text": "Florida sets no dollar limit for ordinary city goods and services. The local code decides. City utility materials above $10,000 must be advertised for bids. No Florida law naming cooperative buying for cities and counties was found, so the local code decides. Purchases from state contracts are exempt from bidding (s. 287.042).",
+   "formal": null,
+   "nolimit": "Florida sets no dollar limit for ordinary city goods and services. The local code decides."
+  },
+  "county": {
+   "text": "Florida sets no dollar limit for ordinary county goods and services. The local code decides. No Florida law naming cooperative buying for cities and counties was found, so the local code decides. Purchases from state contracts are exempt from bidding (s. 287.042).",
+   "formal": null,
+   "nolimit": "Florida sets no dollar limit for ordinary county goods and services. The local code decides."
+  },
+  "city and county": {
+   "text": "Florida sets no dollar limit for ordinary city or county goods and services. The local code decides. No Florida law naming cooperative buying for cities and counties was found, so the local code decides. Purchases from state contracts are exempt from bidding (s. 287.042).",
+   "formal": null,
+   "nolimit": "Florida sets no dollar limit for ordinary city or county goods and services. The local code decides."
+  },
+  "school district": {
+   "text": "Purchases above $50,000 need competitive solicitations from three or more sources. At or below that, board policy decides. Districts may use other governments' contracts when the vendor extends the same terms (Rule 6A-1.012).",
+   "formal": 50000
+  },
+  "special district": {
+   "text": "The rules page found no separate state limit for special district goods. Building work above an indexed $300,000 must be bid. Special districts may buy from contracts bid by other special districts, cities or counties (s. 189.053).",
+   "formal": null,
+   "nolimit": "No Florida dollar limit for special district goods was found. The district's own policy decides."
+  },
+  "default": {
+   "text": "The Florida rules page does not cover this kind of agency, so its state bid limit was not checked.",
+   "formal": null,
+   "nolimit": "The Florida limit for this kind of agency was not checked."
+  }
+ },
+ "flags": [
+  "The current indexed amounts for the $300,000 and $75,000 construction limits were not found.",
+  "The special district contract law (s. 189.053) was read on a mirror site, not the official one."
+ ]
+}

@@ -1,0 +1,79 @@
+{
+ "rows": [
+  [
+   "Utah",
+   "Cities",
+   "The state sets no dollar limit for goods and services. The city ordinance decides.",
+   "Utah Code 10-6-122",
+   "https://agora.ethoslabs.us/rules/ut"
+  ],
+  [
+   "Utah",
+   "Counties",
+   "The state sets no dollar limit for goods and services. The county ordinance, or the parts of the state code it adopted, decides.",
+   "Utah Code 17-63-506 and 63G-6a-107.4",
+   "https://agora.ethoslabs.us/rules/ut"
+  ],
+  [
+   "Utah",
+   "School districts",
+   "They follow the state procurement code, which leaves the small purchase limit to rules. The state rule allows direct award up to $5,000 an item, $10,000 a purchase and $50,000 a year from one source. Whether that rule or the district's own applies was not confirmed.",
+   "Utah Code 63G-6a-506, read December 26, 2026",
+   "https://le.utah.gov/xcode/Title63G/Chapter6A/63G-6a-S506.html"
+  ],
+  [
+   "Utah",
+   "Buyers under the state purchasing rules",
+   "Direct award up to $5,000 an item, $10,000 a purchase and $50,000 a year from one source.",
+   "Utah Admin. Code R33-105-102, effective October 22, 2024",
+   "https://www.law.cornell.edu/regulations/utah/Utah-Admin-Code-R33-105-102"
+  ],
+  [
+   "Utah",
+   "All public bodies: co-ops",
+   "Any Utah public body may use state cooperative contracts. Other co-op contracts need the buyer named in the solicitation and a signed participating addendum. Buying from another public body does not open its vendor contracts.",
+   "Utah Code 63G-6a-2103 and 63G-6a-2105",
+   "https://le.utah.gov/xcode/Title63G/Chapter6A/63G-6a.html"
+  ],
+  [
+   "To check in the state record",
+   "Utah",
+   "The page did not read the state small purchase rule (R33-105-102). It sets $5,000 an item, $10,000 a purchase and $50,000 a year. Whether it binds school districts was not confirmed.",
+   "Checked December 26, 2026",
+   "https://agora.ethoslabs.us/rules/ut"
+  ],
+  [
+   "To check in the state record",
+   "Utah",
+   "The 2026 construction bid limits, which are indexed each year, were not found.",
+   "Checked December 26, 2026",
+   "https://agora.ethoslabs.us/rules/ut"
+  ]
+ ],
+ "types": {
+  "city": {
+   "text": "Utah sets no dollar limit for city goods and services. The city ordinance decides. State cooperative contracts are open to any Utah public body, and co-op contracts can be used with a participating addendum (Utah Code 63G-6a-2105).",
+   "formal": null,
+   "nolimit": "Utah sets no dollar limit for city goods and services."
+  },
+  "county": {
+   "text": "Utah sets no dollar limit for county goods and services. The county ordinance decides. State cooperative contracts are open to any Utah public body, and co-op contracts can be used with a participating addendum (Utah Code 63G-6a-2105).",
+   "formal": null,
+   "nolimit": "Utah sets no dollar limit for county goods and services."
+  },
+  "school district": {
+   "text": "Utah school districts follow the state procurement code, which leaves small purchase limits to rules. The state rule allows direct award up to $5,000 an item, $10,000 a purchase and $50,000 a year from one source, but whether it binds districts was not confirmed. State cooperative contracts are open to any Utah public body, and co-op contracts can be used with a participating addendum (Utah Code 63G-6a-2105).",
+   "formal": null,
+   "nolimit": "Utah sets school small purchase limits by rule, not statute."
+  },
+  "default": {
+   "text": "Utah state law for this kind of agency was not checked. The page covers cities, counties and school districts. The state procurement code covers many local districts, with limits set by rule.",
+   "formal": null,
+   "nolimit": "No Utah state dollar limit for this kind of agency was checked."
+  }
+ },
+ "flags": [
+  "The page did not read the state small purchase rule (R33-105-102). It sets $5,000 an item, $10,000 a purchase and $50,000 a year. Whether it binds school districts was not confirmed.",
+  "The 2026 construction bid limits, which are indexed each year, were not found."
+ ]
+}

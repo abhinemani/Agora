@@ -1,0 +1,70 @@
+{
+ "rows": [
+  [
+   "West Virginia",
+   "Counties",
+   "Goods and printing can be bought on the open market up to $15,000. Competitive bids above $15,000. The law does not name services.",
+   "W. Va. Code 7-1-11(a), read December 25, 2026",
+   "https://code.wvlegislature.gov/7-1-11/"
+  ],
+  [
+   "West Virginia",
+   "Cities",
+   "The city's own ordinance sets the limits. No state dollar limit for goods was found.",
+   "W. Va. Code 8-12-10(b)",
+   "https://code.wvlegislature.gov/8-12-10/"
+  ],
+  [
+   "West Virginia",
+   "School districts",
+   "No bids under $5,000. Three verbal quotes from $5,000 and three written bids from $10,000. Advertised bids from $25,000. Sealed bids from $50,000.",
+   "State Board of Education Policy 8200, 7.11, version effective August 13, 2012",
+   "https://wvde.us/sites/default/files/2017/10/Policy8200_with_Cover.pdf"
+  ],
+  [
+   "West Virginia",
+   "All local buyers: construction",
+   "Bids above $50,000.",
+   "W. Va. Code 5-22-1(c)",
+   "https://code.wvlegislature.gov/5-22-1/"
+  ],
+  [
+   "West Virginia",
+   "Co-ops and state contracts",
+   "Schools may use co-op and state contracts that met the policy's bid rules, and GSA prices. Cities may join central purchasing with other governments. No law was found that lets counties use another government's contract.",
+   "Policy 8200, 8.1; W. Va. Code 8-12-10(a) and 5A-3-8",
+   "https://agora.ethoslabs.us/rules/wv"
+  ],
+  [
+   "To check in the state record",
+   "West Virginia",
+   "The school tiers come from the 2012 policy, which is still the version on record. A proposed revision would set one $10,000 bid limit and drop verbal quotes. The state asked districts to start using it before adoption, so check each district.",
+   "Checked December 26, 2026",
+   "https://agora.ethoslabs.us/rules/wv"
+  ]
+ ],
+ "types": {
+  "city": {
+   "text": "West Virginia sets no dollar limit for city goods and services that the page could find. The city ordinance decides. Cities may join central purchasing with other governments (W. Va. Code 8-12-10).",
+   "formal": null,
+   "nolimit": "West Virginia sets no dollar limit for city goods and services."
+  },
+  "county": {
+   "text": "West Virginia counties need competitive bids for goods above $15,000. The law does not name services. No law was found that lets counties use another government's contract.",
+   "formal": 15000
+  },
+  "school district": {
+   "text": "West Virginia's state school policy asks for three verbal quotes from $5,000, three written bids from $10,000, advertised bids from $25,000 and sealed bids from $50,000. A proposed revision would set one $10,000 limit. Co-op contracts that met the policy's bid rules are allowed.",
+   "formal": null,
+   "nolimit": "The 2012 state school policy asks for advertised bids from $25,000 and sealed bids from $50,000. A proposed revision would set one $10,000 limit."
+  },
+  "default": {
+   "text": "West Virginia state law for this kind of agency was not checked. The page covers cities, counties and school districts.",
+   "formal": null,
+   "nolimit": "No West Virginia state dollar limit for this kind of agency was checked."
+  }
+ },
+ "flags": [
+  "The school tiers come from the 2012 policy, which is still the version on record. A proposed revision would set one $10,000 bid limit and drop verbal quotes. The state asked districts to start using it before adoption, so check each district."
+ ]
+}

@@ -1,0 +1,63 @@
+{
+ "rows": [
+  [
+   "North Dakota",
+   "Cities",
+   "No state dollar limit for goods and services was found. The local ordinance decides. City park districts must advertise contracts above $50,000. Public improvements need bids above $250,000.",
+   "N.D.C.C. 40-05-01(52), 40-49-14 and 48-01.2-02.1",
+   "https://ndlegis.gov/cencode/t40c05.pdf"
+  ],
+  [
+   "North Dakota",
+   "Counties",
+   "No general state limit for goods and services was found. Road machinery needs bids above $100,000. Fuel above $4,000 needs bids by phone from two suppliers or by notice.",
+   "N.D.C.C. 24-05-04 and 11-11-26",
+   "https://ndlegis.gov/cencode/t24c05.pdf"
+  ],
+  [
+   "North Dakota",
+   "School districts",
+   "Contracts above $50,000 in total need ten days' notice and sealed bids. No state quotes step.",
+   "N.D.C.C. 15.1-09-34",
+   "https://ndlegis.gov/cencode/t15-1c09.pdf"
+  ],
+  [
+   "North Dakota",
+   "All local buyers: co-ops",
+   "Cities, counties and school districts may join co-op agreements through a joint powers agreement approved by the governing body. School purchases made that way skip sealed bids.",
+   "N.D.C.C. 40-05-25, 11-11-69 and 15.1-09-34(1)",
+   "https://ndlegis.gov/cencode/t54c40-3.pdf"
+  ],
+  [
+   "To check in the state record",
+   "North Dakota",
+   "The page took the $50,000 school figure from an unofficial copy. The state's own current text confirms it.",
+   "Checked December 26, 2026",
+   "https://agora.ethoslabs.us/rules/nd"
+  ]
+ ],
+ "types": {
+  "city": {
+   "text": "North Dakota sets no general dollar limit for city goods and services that the page could find. The local ordinance decides. Cities may join co-ops through a joint powers agreement (N.D.C.C. 40-05-25).",
+   "formal": null,
+   "nolimit": "North Dakota sets no general dollar limit for city goods and services."
+  },
+  "county": {
+   "text": "North Dakota sets no general dollar limit for county goods and services that the page could find. Road machinery needs bids above $100,000. Counties may join co-ops through a joint powers agreement (N.D.C.C. 11-11-69).",
+   "formal": null,
+   "nolimit": "North Dakota sets no general dollar limit for county goods and services."
+  },
+  "school district": {
+   "text": "North Dakota school districts need notice and sealed bids above $50,000 in total. The state sets no quotes step. Joint powers co-op purchases and state contracts are exempt.",
+   "formal": 50000
+  },
+  "default": {
+   "text": "North Dakota state law for this kind of agency was not checked. The page covers cities, counties, school districts and city park districts.",
+   "formal": null,
+   "nolimit": "No North Dakota state dollar limit for this kind of agency was checked."
+  }
+ },
+ "flags": [
+  "The page took the $50,000 school figure from an unofficial copy. The state's own current text confirms it."
+ ]
+}

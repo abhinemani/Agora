@@ -1,0 +1,90 @@
+{
+ "rows": [
+  [
+   "Wyoming",
+   "Cities and towns",
+   "No general state limit for goods and services was found. Public improvements need advertised bids above $75,000. New cars and trucks must be advertised at any price.",
+   "W.S. 15-1-113, 2026 edition",
+   "https://wyoleg.gov/statutes/compress/title15.pdf"
+  ],
+  [
+   "Wyoming",
+   "Counties",
+   "No state limit for goods and services was found. Road work above $75,000 and bridge work above $25,000 need competitive bids.",
+   "W.S. 24-2-110(a) and 24-1-132(c), 2026 edition",
+   "https://wyoleg.gov/statutes/compress/title24.pdf"
+  ],
+  [
+   "Wyoming",
+   "School districts",
+   "Supplies, materials and insurance up to $25,000 need no bids. Competitive bids from $25,000 to $50,000. A published call for bids is needed from $50,000.",
+   "W.S. 21-3-110(a)(viii), 2026 edition",
+   "https://wyoleg.gov/statutes/compress/title21.pdf"
+  ],
+  [
+   "Wyoming",
+   "Water and sewer districts",
+   "Supplies, materials, equipment and improvements above $75,000 need bids, up from $30,000. Irrigation districts need sealed bids for works, materials and machinery above $20,000, up from $1,000.",
+   "W.S. 41-10-113(a)(xi) and 41-7-813, as amended by SF 46, effective July 1, 2025",
+   "https://www.wyoleg.gov/2025/Enroll/SF0046.pdf"
+  ],
+  [
+   "Wyoming",
+   "All local buyers: co-ops",
+   "No law was found that lets a city, county or school district use a co-op or state contract in place of its own bids.",
+   "W.S. 16-1-101; Legislative Service Office memo, August 2025",
+   "https://wyoleg.gov/InterimCommittee/2025/SSF-2025082009-01_SchoolFacilitiesProcurementRequirements.pdf"
+  ],
+  [
+   "To check in the state record",
+   "Wyoming",
+   "The page doubts that the $50,000 published call covers school supplies. A state legislative staff memo from August 2025 confirms that it does.",
+   "Checked December 26, 2026",
+   "https://agora.ethoslabs.us/rules/wy"
+  ],
+  [
+   "To check in the state record",
+   "Wyoming",
+   "The page leaves out water and sewer districts, whose limit rose to $75,000 on July 1, 2025.",
+   "Checked December 26, 2026",
+   "https://agora.ethoslabs.us/rules/wy"
+  ],
+  [
+   "To check in the state record",
+   "Wyoming",
+   "The page did not check changes from the 2026 session.",
+   "Checked December 26, 2026",
+   "https://agora.ethoslabs.us/rules/wy"
+  ]
+ ],
+ "types": {
+  "city": {
+   "text": "Wyoming sets no general dollar limit for city goods and services that the page could find. Public improvements need bids above $75,000, and new cars and trucks at any price. No law was found that lets a co-op contract replace bids.",
+   "formal": null,
+   "nolimit": "Wyoming sets no general dollar limit for city goods and services."
+  },
+  "county": {
+   "text": "Wyoming sets no dollar limit for county goods and services that the page could find. Road work needs bids above $75,000. No law was found that lets a co-op contract replace bids.",
+   "formal": null,
+   "nolimit": "Wyoming sets no dollar limit for county goods and services."
+  },
+  "school district": {
+   "text": "Wyoming school districts need competitive bids for supplies from $25,000, and a published call for bids from $50,000. A co-op contract does not replace the district's own bids.",
+   "formal": 25000
+  },
+  "water": {
+   "text": "Wyoming water and sewer districts need bids for supplies, equipment and improvements above $75,000, up from $30,000 on July 1, 2025. Irrigation districts need sealed bids for materials and machinery above $20,000. No law was found that lets a co-op contract replace bids.",
+   "formal": 75000
+  },
+  "default": {
+   "text": "Wyoming state law for this kind of agency was not checked. The page covers cities, counties and school districts.",
+   "formal": null,
+   "nolimit": "No Wyoming state dollar limit for this kind of agency was checked."
+  }
+ },
+ "flags": [
+  "The page doubts that the $50,000 published call covers school supplies. A state legislative staff memo from August 2025 confirms that it does.",
+  "The page leaves out water and sewer districts, whose limit rose to $75,000 on July 1, 2025.",
+  "The page did not check changes from the 2026 session."
+ ]
+}

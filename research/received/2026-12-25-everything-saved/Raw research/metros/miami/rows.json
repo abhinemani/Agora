@@ -1,0 +1,4003 @@
+[
+ {
+  "metro": "Miami",
+  "agency": "Miami-Dade County",
+  "type": "county",
+  "county": "Miami-Dade",
+  "state": "FL",
+  "doc_title": "Implementing Order 3-38, Master Procurement Implementing Order",
+  "doc_url": "https://documents.miamidade.gov/ao-io/IO/IO-03-38.pdf",
+  "doc_date": "2025-04-11",
+  "doc_number": "IO 3-38",
+  "read_date": "2026-12-26",
+  "limits": {
+   "no_quote_max": null,
+   "formal_from": 250000,
+   "board_above": 5000000,
+   "old": false
+  },
+  "no_quote_limit": "No separate no-quote limit is stated. A small purchase order covers up to $25,000 and is made by the department. The 2025 manual has departments run a \"Spot Market Competition\" from $.01 up, unless the buy meets the rules for a noncompetitive purchase.",
+  "quotes_rule": "Up to $25,000: department small purchase order by spot market competition. Over $25,000 and up to $250,000: informal bid run under the Strategic Procurement Department guidelines, sent to \"an adequate number of known suppliers\", usually open one week. No fixed number of quotes is stated.",
+  "formal_rule": "Formal sealed written bids are required for purchases over $250,000.",
+  "approver": "The County Mayor or designee awards up to $5,000,000. The Board of County Commissioners awards all contracts greater than $5,000,000. Sole source, bid waiver, emergency and confirmation awards stop at $250,000 for the designee.",
+  "coops": "The procurement director may use a contract competitively awarded by another governmental or quasi-governmental entity if the goods or services are not already on a county contract at the same or lower price. If that contract is a pool of vendors, the county must compete the buy among the pool. Over $5,000,000 it goes to the Mayor, who may send it to the Board.",
+  "exceptions": "Bid waiver up to $250,000 by the procurement department. Sole source by the procurement director, with a recommendation to the Mayor above $250,000. Emergency buys at any amount, with the post-award requisition due in five working days.",
+  "local_preference": "A local preference applies under Section 2-8.5 of the County Code. The percentages are in the code, which could not be opened. The 2025 manual says small business, local and veteran preferences do not apply to federally funded purchases.",
+  "federal_rule": "The manual points to the federal Uniform Administrative Requirements (2 CFR Part 200) and says prequalified pools may not be used for federally funded purchases.",
+  "note": "Read twice, and the $5,000,000 line matches Resolution R-363-25 of April 1, 2025, which replaced $1,000,000. That resolution credits Ordinance 24-122 with raising the limit. Two items dated September 1, 2026 (26-61 on bid protests, 26-62 on small business and local preference) change nearby rules. The copies opened do not show a vote. Manual: https://miamidade.gov/procurement/library/procurement-guidance-and-best-practices-manual.pdf",
+  "personal_info": false,
+  "copyright": "",
+  "quotes": [
+   {
+    "topic": "No-quote limit",
+    "section": "Purchases Up to $25,000 (Small Purchase Orders)",
+    "page": "",
+    "text": "Small purchase orders may not exceed $25,000 per purchase",
+    "link": "https://documents.miamidade.gov/ao-io/IO/IO-03-38.pdf"
+   },
+   {
+    "topic": "Quotes",
+    "section": "3.7.4",
+    "page": "34",
+    "text": "A competitive SPO is accomplished through a Spot Market Competition.",
+    "link": "https://miamidade.gov/procurement/library/procurement-guidance-and-best-practices-manual.pdf"
+   },
+   {
+    "topic": "Quotes",
+    "section": "3.7.5",
+    "page": "36",
+    "text": "bids will be solicited from an adequate number of known suppliers",
+    "link": "https://miamidade.gov/procurement/library/procurement-guidance-and-best-practices-manual.pdf"
+   },
+   {
+    "topic": "Formal bid",
+    "section": "Purchases Over $250,000",
+    "page": "",
+    "text": "Formal sealed written bids shall be solicited from vendors for purchases over $250,000",
+    "link": "https://documents.miamidade.gov/ao-io/IO/IO-03-38.pdf"
+   },
+   {
+    "topic": "Who approves",
+    "section": "Authority to Award Contracts",
+    "page": "",
+    "text": "Award contracts and/or reject bids/proposals up to $5,000,000",
+    "link": "https://documents.miamidade.gov/ao-io/IO/IO-03-38.pdf"
+   },
+   {
+    "topic": "Who approves",
+    "section": "Authority to Award Contracts",
+    "page": "",
+    "text": "the Board of County Commissioners shall award all contracts greater than $5,000,000",
+    "link": "https://documents.miamidade.gov/ao-io/IO/IO-03-38.pdf"
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "Accessing Contracts from Other Government Entities",
+    "page": "",
+    "text": "the goods or services are not available through an existing Miami-Dade County contract at same or lower price",
+    "link": "https://documents.miamidade.gov/ao-io/IO/IO-03-38.pdf"
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "3.7.1",
+    "page": "33",
+    "text": "Accessing another entity’s contract that meets the County standards for competition is considered a competitive award.",
+    "link": "https://miamidade.gov/procurement/library/procurement-guidance-and-best-practices-manual.pdf"
+   },
+   {
+    "topic": "Exceptions",
+    "section": "Bid Waivers",
+    "page": "",
+    "text": "Formal competition may be waived by the SPD for expenditures up to $250,000",
+    "link": "https://documents.miamidade.gov/ao-io/IO/IO-03-38.pdf"
+   },
+   {
+    "topic": "Exceptions",
+    "section": "Emergency Purchases",
+    "page": "",
+    "text": "a contract may be awarded without utilizing the competitive bid procedures regardless of the amount of expenditure",
+    "link": "https://documents.miamidade.gov/ao-io/IO/IO-03-38.pdf"
+   },
+   {
+    "topic": "Federal money",
+    "section": "3.7.6",
+    "page": "37",
+    "text": "These Pools shall not be used for federally funded purchases",
+    "link": "https://miamidade.gov/procurement/library/procurement-guidance-and-best-practices-manual.pdf"
+   }
+  ],
+  "not_found": [
+   "Local preference percentages",
+   "A stated number of quotes",
+   "A dollar limit under which no competition is needed"
+  ],
+  "documents": [
+   {
+    "title": "Implementing Order 3-38, Master Procurement Implementing Order",
+    "date": "2025-04-11",
+    "link": "https://documents.miamidade.gov/ao-io/IO/IO-03-38.pdf",
+    "how": "Read here; opens for anyone"
+   },
+   {
+    "title": "Procurement Guidance Document and Best Practices Manual",
+    "date": "2025-07-02",
+    "link": "https://miamidade.gov/procurement/library/procurement-guidance-and-best-practices-manual.pdf",
+    "how": "Read here; opens for anyone"
+   },
+   {
+    "title": "Procurement Guidance Document and Best Practices Manual (second address)",
+    "date": "",
+    "link": "https://www.miamidade.gov/resources/strategic-procurement/documents/procurement-guidance-and-best-practices-manual.pdf",
+    "how": "Found by search, not opened"
+   },
+   {
+    "title": "Policy and Legislation page",
+    "date": "",
+    "link": "https://www.miamidade.gov/global/business/procurement/procedures-legislation.page",
+    "how": "Read here; opens for anyone"
+   },
+   {
+    "title": "Resolution R-363-25, amends Implementing Order 3-38",
+    "date": "2025-04-01",
+    "link": "https://www.miamidade.gov/govaction/legistarfiles/MinMatters/Y2025/250658min.pdf",
+    "how": "Read here; opens for anyone"
+   },
+   {
+    "title": "Agenda item 5(F), Ordinance 26-62, small business and local preference changes",
+    "date": "2026-09-01",
+    "link": "https://www.miamidade.gov/govaction/legistarfiles/MinMatters/Y2026/261777min.pdf",
+    "how": "Read here; opens for anyone"
+   },
+   {
+    "title": "Agenda item 5(E), Ordinance 26-61, bid protest changes",
+    "date": "2026-09-01",
+    "link": "https://www.miamidade.gov/govaction/legistarfiles/MinMatters/Y2026/261725min.pdf",
+    "how": "Read here; opens for anyone"
+   },
+   {
+    "title": "Goods and Services Acquisition page",
+    "date": "",
+    "link": "https://www.miamidade.gov/global/strategic-procurement/goods-and-services-acquisition.page",
+    "how": "Found by search, not opened"
+   },
+   {
+    "title": "AO 3-39 Architectural and Engineering Services",
+    "date": "",
+    "link": "https://documents.miamidade.gov/ao-io/IO/IO-03-39.pdf",
+    "how": "Found by search, not opened"
+   },
+   {
+    "title": "AO 3-49 Capital Improvements Expedite Procedure",
+    "date": "",
+    "link": "https://documents.miamidade.gov/ao-io/AO/AO-03-49.pdf",
+    "how": "Found by search, not opened"
+   },
+   {
+    "title": "AO 3-23 Discrimination in Contracting",
+    "date": "",
+    "link": "https://documents.miamidade.gov/ao-io/AO/AO-03-23.pdf",
+    "how": "Found by search, not opened"
+   },
+   {
+    "title": "AO 3-63 Employ Miami-Dade",
+    "date": "",
+    "link": "https://documents.miamidade.gov/ao-io/AO/AO-03-63.pdf",
+    "how": "Found by search, not opened"
+   },
+   {
+    "title": "AO 3-30 Living Wage",
+    "date": "",
+    "link": "https://documents.miamidade.gov/ao-io/IO/IO-03-30.pdf",
+    "how": "Found by search, not opened"
+   },
+   {
+    "title": "AO 3-53 Miscellaneous Construction Contracts Program",
+    "date": "",
+    "link": "https://documents.miamidade.gov/ao-io/IO/IO-03-53.pdf",
+    "how": "Found by search, not opened"
+   },
+   {
+    "title": "AO 3-29 Contracting with Entities in Arrears",
+    "date": "",
+    "link": "https://documents.miamidade.gov/ao-io/AO/AO-03-29.pdf",
+    "how": "Found by search, not opened"
+   },
+   {
+    "title": "AO 3-19 Prompt Payment",
+    "date": "",
+    "link": "https://documents.miamidade.gov/ao-io/AO/AO-03-19.pdf",
+    "how": "Found by search, not opened"
+   },
+   {
+    "title": "AO 3-65 Unsolicited Proposals",
+    "date": "",
+    "link": "https://documents.miamidade.gov/ao-io/AO/AO-03-65.pdf",
+    "how": "Found by search, not opened"
+   },
+   {
+    "title": "IO 3-21 Bid Protest Procedures",
+    "date": "",
+    "link": "https://documents.miamidade.gov/ao-io/IO/IO-03-21.pdf",
+    "how": "Found by search, not opened"
+   },
+   {
+    "title": "IO 3-22 Community Small Business Enterprise, Construction",
+    "date": "",
+    "link": "https://documents.miamidade.gov/ao-io/IO/IO-03-22.pdf",
+    "how": "Found by search, not opened"
+   },
+   {
+    "title": "IO 3-09 Delinquent Accounts",
+    "date": "",
+    "link": "https://documents.miamidade.gov/ao-io/IO/IO-03-09.pdf",
+    "how": "Found by search, not opened"
+   },
+   {
+    "title": "IO 3-42 Evaluation and Suspension of Contractors",
+    "date": "",
+    "link": "https://documents.miamidade.gov/ao-io/AO/AO-03-42.pdf",
+    "how": "Found by search, not opened"
+   },
+   {
+    "title": "IO 3-58",
+    "date": "",
+    "link": "https://documents.miamidade.gov/ao-io/IO/IO-03-58.pdf",
+    "how": "Found by search, not opened"
+   },
+   {
+    "title": "IO 3-24 Responsible Wages",
+    "date": "",
+    "link": "https://documents.miamidade.gov/ao-io/IO/IO-03-24.pdf",
+    "how": "Found by search, not opened"
+   },
+   {
+    "title": "IO 3-34 Selection Committees",
+    "date": "",
+    "link": "https://documents.miamidade.gov/ao-io/IO/IO-03-34.pdf",
+    "how": "Found by search, not opened"
+   },
+   {
+    "title": "IO 3-41 Small Business Enterprise Program",
+    "date": "",
+    "link": "https://documents.miamidade.gov/ao-io/IO/IO-03-41.pdf",
+    "how": "Found by search, not opened"
+   },
+   {
+    "title": "County Code Sec. 2-8.1 Contracts and purchases generally",
+    "date": "",
+    "link": "https://www.municode.com/library/fl/miami_-_dade_county/codes/code_of_ordinances?nodeId=PTIIICOOR_CH2AD_ARTIINGE_S2-8.1COPUGE",
+    "how": "Save by hand: the code host bars AI readers"
+   },
+   {
+    "title": "County Code Sec. 2-8.5 Local preference",
+    "date": "",
+    "link": "https://www.municode.com/library/fl/miami_-_dade_county/codes/code_of_ordinances?nodeId=PTIIICOOR_CH2AD_ARTIINGE_S2-8.5PRPRPRLOBUCOCO",
+    "how": "Save by hand: the code host bars AI readers"
+   },
+   {
+    "title": "County Code Sec. 2-8.1.6 Expedited Purchasing Program",
+    "date": "",
+    "link": "https://www.municode.com/library/fl/miami_-_dade_county/codes/code_of_ordinances?nodeId=PTIIICOOR_CH2AD_ARTIINGE_S2-8.1.6PREXPU",
+    "how": "Save by hand: the code host bars AI readers"
+   },
+   {
+    "title": "County Code Sec. 2-8.4 Bid protests",
+    "date": "",
+    "link": "https://www.municode.com/library/fl/miami_-_dade_county/codes/code_of_ordinances?nodeId=PTIIICOOR_CH2AD_ARTIINGE_S2-8.4PRPR",
+    "how": "Save by hand: the code host bars AI readers"
+   },
+   {
+    "title": "County Code Sec. 2-8.10 User Access Program",
+    "date": "",
+    "link": "https://library.municode.com/fl/miami_-_dade_county/codes/code_of_ordinances?nodeId=PTIIICOOR_CH2AD_ARTIINGE_S2-8.10USACPRCOPU",
+    "how": "Save by hand: the code host bars AI readers"
+   }
+  ],
+  "blocked": [
+   {
+    "link": "https://library.municode.com/fl/miami_-_dade_county/codes/code_of_ordinances",
+    "reason": "code host bars AI readers"
+   }
+  ]
+ },
+ {
+  "metro": "Miami",
+  "agency": "Broward County",
+  "type": "county",
+  "county": "Broward",
+  "state": "FL",
+  "doc_title": "",
+  "doc_url": "",
+  "doc_date": "",
+  "doc_number": "",
+  "read_date": "2026-12-26",
+  "limits": {
+   "no_quote_max": null,
+   "formal_from": null,
+   "board_above": null,
+   "old": false
+  },
+  "no_quote_limit": "not found. The county site and its agenda site both name ClaudeBot as barred, so no county document was opened.",
+  "quotes_rule": "not found. The county site and its agenda site both name ClaudeBot as barred, so no county document was opened.",
+  "formal_rule": "not found. The county site and its agenda site both name ClaudeBot as barred, so no county document was opened.",
+  "approver": "not found. The county site and its agenda site both name ClaudeBot as barred, so no county document was opened.",
+  "coops": "not found. The county site and its agenda site both name ClaudeBot as barred, so no county document was opened.",
+  "exceptions": "not found. The county site and its agenda site both name ClaudeBot as barred, so no county document was opened.",
+  "local_preference": "not found. The county site and its agenda site both name ClaudeBot as barred, so no county document was opened.",
+  "federal_rule": "not found. The county site and its agenda site both name ClaudeBot as barred, so no county document was opened.",
+  "note": "A search listed the 2018 Procurement Administrative Code resolution and the current Purchasing Division pages. None could be opened.",
+  "personal_info": false,
+  "copyright": "",
+  "quotes": [],
+  "not_found": [
+   "All limits: the county site bars reading"
+  ],
+  "documents": [
+   {
+    "title": "Broward County Purchasing Division",
+    "date": "",
+    "link": "https://www.broward.org/Purchasing/Pages/default.aspx",
+    "how": "Save by hand: the site bars AI readers"
+   },
+   {
+    "title": "Procurement Administrative Code Resolution, Exhibit 2",
+    "date": "2018-06-05",
+    "link": "https://cragenda.broward.org/docs/2018/CCCM/20180605_565/27034%5FExhibit%202%20%2D%20Procurement%20Administrative%20Code%20Resolution%2Epdf",
+    "how": "Save by hand: the site bars AI readers"
+   },
+   {
+    "title": "Procurement code public hearing, additional material item 69",
+    "date": "2018-06-12",
+    "link": "https://cragenda.broward.org/docs/2018/CCCM/20180612_566/27061%5FAdditional%20Material%20Item%20%2369%20061218%20Public%20Hearing%2Epdf",
+    "how": "Save by hand: the site bars AI readers"
+   },
+   {
+    "title": "Procurement Process Improvement Options",
+    "date": "",
+    "link": "https://www.broward.org/Budget/Archives/Documents/ProcurementProcessImprovementOptions.pdf",
+    "how": "Save by hand: the site bars AI readers"
+   },
+   {
+    "title": "Cone of Silence",
+    "date": "",
+    "link": "https://www.broward.org/PURCHASING/Documents/ConeOfSilence.pdf",
+    "how": "Save by hand: the site bars AI readers"
+   },
+   {
+    "title": "Standard Terms",
+    "date": "",
+    "link": "https://www.broward.org/purchasing/StandardTerms",
+    "how": "Save by hand: the site bars AI readers"
+   },
+   {
+    "title": "User Request Memorandum, Exhibit 3 (use of a cooperative contract)",
+    "date": "2019-04-03",
+    "link": "https://cragenda.broward.org/docs/2019/CCCM/20190604_591/29017%5FExhibit%203%20%2D%20User%20Request%20Memorandum%20dated%20April%203%2C%202019%2Epdf",
+    "how": "Save by hand: the site bars AI readers"
+   }
+  ],
+  "blocked": [
+   {
+    "link": "https://www.broward.org",
+    "reason": "robots.txt names ClaudeBot as barred"
+   },
+   {
+    "link": "https://cragenda.broward.org",
+    "reason": "robots.txt names ClaudeBot as barred"
+   }
+  ]
+ },
+ {
+  "metro": "Miami",
+  "agency": "City of Miami",
+  "type": "city",
+  "county": "Miami-Dade",
+  "state": "FL",
+  "doc_title": "Guide to Doing Business With the City of Miami",
+  "doc_url": "https://www.miami.gov/Business-Licenses/Doing-Business-with-the-City/Guide-to-Doing-Business-With-the-City-of-Miami",
+  "doc_date": "no date shown",
+  "doc_number": "",
+  "read_date": "2026-12-26",
+  "limits": {
+   "no_quote_max": null,
+   "formal_from": 25000,
+   "board_above": 50000,
+   "old": true
+  },
+  "no_quote_limit": "not found. The guide gives no amount below which quotes are not needed.",
+  "quotes_rule": "Informal quotes cover purchases up to $25,000 and are requested through the GovQuote system.",
+  "formal_rule": "Over $25,000 for goods and services: competitive sealed bids with public notice and public opening. Requests for proposals or qualifications are used over $50,000. Construction bids are also formal over $25,000.",
+  "approver": "Goods and services: City Manager awards $25,001 to $50,000 and the City Commission awards above $50,000. Construction: City Manager $25,001 to $100,000, Commission above $100,000.",
+  "coops": "not found. The city guide does not cover it and the code host bars reading.",
+  "exceptions": "not found. The city guide does not cover it and the code host bars reading.",
+  "local_preference": "not found. The city guide does not cover it and the code host bars reading.",
+  "federal_rule": "not found. The city guide does not cover it and the code host bars reading.",
+  "note": "The city guide has no date and its newest statistic is for fiscal 2018-2019, so the figures may be out of date. The city procurement code itself is on a host that bars reading.",
+  "personal_info": false,
+  "copyright": "",
+  "quotes": [
+   {
+    "topic": "Quotes",
+    "section": "Section 4",
+    "page": "",
+    "text": "Responses to Informal solicitations (up to $25,000)",
+    "link": "https://www.miami.gov/Business-Licenses/Doing-Business-with-the-City/Guide-to-Doing-Business-With-the-City-of-Miami"
+   },
+   {
+    "topic": "Formal bid",
+    "section": "Invitation for Bids",
+    "page": "",
+    "text": "Over $25,000 - Competitive sealed bids, public notice and public opening.",
+    "link": "https://www.miami.gov/Business-Licenses/Doing-Business-with-the-City/Guide-to-Doing-Business-With-the-City-of-Miami"
+   },
+   {
+    "topic": "Formal bid",
+    "section": "Requests for Proposals",
+    "page": "",
+    "text": "Over $50,000 - Competitive sealed Proposals, public notice and receipt of Proposals recorded by City Clerk.",
+    "link": "https://www.miami.gov/Business-Licenses/Doing-Business-with-the-City/Guide-to-Doing-Business-With-the-City-of-Miami"
+   }
+  ],
+  "not_found": [
+   "Piggyback and co-op rule",
+   "Local preference",
+   "Exceptions",
+   "Federal grant rule",
+   "A dated document for the limits"
+  ],
+  "documents": [
+   {
+    "title": "Guide to Doing Business With the City of Miami",
+    "date": "",
+    "link": "https://www.miami.gov/Business-Licenses/Doing-Business-with-the-City/Guide-to-Doing-Business-With-the-City-of-Miami",
+    "how": "Read here; opens for anyone"
+   },
+   {
+    "title": "City Code Sec. 18-88 Small purchases",
+    "date": "",
+    "link": "https://library.municode.com/fl/miami/codes/code_of_ordinances?nodeId=PTIITHCO_CH18FI_ARTIIICIMIPROR_S18-88SMPU",
+    "how": "Save by hand: the code host bars AI readers"
+   },
+   {
+    "title": "Department of Procurement page",
+    "date": "",
+    "link": "https://www.miami.gov/My-Government/Departments/Procurement",
+    "how": "Found by search, not opened"
+   },
+   {
+    "title": "Current procurement contracts",
+    "date": "",
+    "link": "https://www.miami.gov/Business-Licenses/Doing-Business-with-the-City/Access-Current-City-Procurement-Contracts",
+    "how": "Found by search, not opened"
+   }
+  ],
+  "blocked": [
+   {
+    "link": "https://library.municode.com/fl/miami/codes/code_of_ordinances?nodeId=PTIITHCO_CH18FI_ARTIIICIMIPROR_S18-88SMPU",
+    "reason": "code host bars AI readers"
+   }
+  ]
+ },
+ {
+  "metro": "Miami",
+  "agency": "City of Fort Lauderdale",
+  "type": "city",
+  "county": "Broward",
+  "state": "FL",
+  "doc_title": "Procurement Manual, Rev. 13",
+  "doc_url": "https://fortlauderdale.gov/home/showpublisheddocument/85960/638677760880770000",
+  "doc_date": "2024-08-13",
+  "doc_number": "Rev. 13",
+  "read_date": "2026-12-26",
+  "limits": {
+   "no_quote_max": 5000,
+   "formal_from": 100000,
+   "board_above": 100000,
+   "old": false
+  },
+  "no_quote_limit": "Small purchases up to $5,000 may be made by city purchasing card or requisition without quotes.",
+  "quotes_rule": "Over $5,000 and up to $50,000: try for three written quotes on the Informal Quotation Form. Telephone quotes are not accepted at $5,000 and above. The Procurement Services Division handles requests over $100,000.",
+  "formal_rule": "Formal competitive solicitation at $100,000 and over: sealed bids, proposals or another competitive method chosen by the Chief Procurement Officer.",
+  "approver": "The Chief Procurement Officer approves purchases and signs agreements up to $100,000. Awards of $100,000 and above go to the City Commission.",
+  "coops": "Staff are told to check first for a state or co-op contract and to piggyback when a suitable competitive contract exists (Section M.2). Section S, page 66, holds the detailed rule and was past the readable part.",
+  "exceptions": "Buys exempt by state law, city ordinance or the manual are not bid. The list is in Section V, page 72, past the readable part.",
+  "local_preference": "Tied bids go first to a local business with the highest class designation (Class A to D). The full rule is in Section DD, page 87, past the readable part.",
+  "federal_rule": "not found. Section Z, Grants, page 81, was past the readable part of the manual.",
+  "note": "The tool reads only the first 120,000 characters of the manual, about page 62. Sections S, V, Z and DD need to be read by hand.",
+  "personal_info": true,
+  "copyright": "",
+  "quotes": [
+   {
+    "topic": "No-quote limit",
+    "section": "D.1",
+    "page": "6",
+    "text": "small purchases up to $5,000.00 by use of the City's Procurement Card (P-Card) or requisition",
+    "link": "https://fortlauderdale.gov/home/showpublisheddocument/85960/638677760880770000"
+   },
+   {
+    "topic": "Quotes",
+    "section": "I.4.b.2",
+    "page": "19",
+    "text": "Telephone (verbal) quotes are NOT acceptable for purchases $5,000 and above.",
+    "link": "https://fortlauderdale.gov/home/showpublisheddocument/85960/638677760880770000"
+   },
+   {
+    "topic": "Formal bid",
+    "section": "Table of competition levels",
+    "page": "12",
+    "text": "Competitive sealed bids or proposals, or other competitive method, as determined by the CPO.",
+    "link": "https://fortlauderdale.gov/home/showpublisheddocument/85960/638677760880770000"
+   },
+   {
+    "topic": "Who approves",
+    "section": "Table of competition levels",
+    "page": "12",
+    "text": "Awards $100,000.00 and above must be approved by the City Commission",
+    "link": "https://fortlauderdale.gov/home/showpublisheddocument/85960/638677760880770000"
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "M.2",
+    "page": "34",
+    "text": "Perform due diligence to determine if there is a State or Co-op contract that can be utilized.",
+    "link": "https://fortlauderdale.gov/home/showpublisheddocument/85960/638677760880770000"
+   },
+   {
+    "topic": "Exceptions",
+    "section": "H.2.a.1",
+    "page": "11",
+    "text": "Exception: When by State Law, City Ordinance, or this Purchasing Manual, commodities or services are bid exempt.",
+    "link": "https://fortlauderdale.gov/home/showpublisheddocument/85960/638677760880770000"
+   },
+   {
+    "topic": "Local preference",
+    "section": "M.15.a",
+    "page": "40",
+    "text": "Local business with the highest-class designation (i.e. Class A, Class B, Class C, or Class D)",
+    "link": "https://fortlauderdale.gov/home/showpublisheddocument/85960/638677760880770000"
+   }
+  ],
+  "not_found": [
+   "Full piggyback text (Section S)",
+   "Grant rules (Section Z)"
+  ],
+  "documents": [
+   {
+    "title": "Procurement Manual, Rev. 13",
+    "date": "2024-08-13",
+    "link": "https://fortlauderdale.gov/home/showpublisheddocument/85960/638677760880770000",
+    "how": "Read here; opens for anyone"
+   }
+  ],
+  "blocked": []
+ },
+ {
+  "metro": "Miami",
+  "agency": "Palm Beach County",
+  "type": "county",
+  "county": "Palm Beach",
+  "state": "FL",
+  "doc_title": "Revisions to the County's Purchasing Code (presentation)",
+  "doc_url": "https://discover.pbc.gov/onecountyonepenny/PDF/FDO_Purchasing_Ordinance_Revisions-February_2024.pdf",
+  "doc_date": "2024-02-15",
+  "doc_number": "",
+  "read_date": "2026-12-26",
+  "limits": {
+   "no_quote_max": null,
+   "formal_from": 150000,
+   "board_above": 300000,
+   "old": false
+  },
+  "no_quote_limit": "No no-quote limit was found. Departments buy goods and services under $10,000 themselves. The Procurement Department buys non-construction items of $10,000 or more.",
+  "quotes_rule": "not found. The documents opened do not say.",
+  "formal_rule": "The mandatory bid or proposal amount rose from $100,000 to $150,000 in the 2024 rewrite of the procurement code. Contracts below that are informal solicitations. April 2026 agenda items also advertise projects of $150,000 or more.",
+  "approver": "The Procurement Director awards below $300,000. The Board of County Commissioners approves $300,000 and over. Departments that buy construction directly have the same $300,000 line.",
+  "coops": "Piggyback contracts are allowed. The 2024 rewrite \"simplified the requirements\". Older Inspector General guidance says the first agency must have used a competitive process similar to the county's.",
+  "exceptions": "The code has an exempt list, which now includes subscriptions, copyrighted material and grant payments under the federal micro-purchase level. Exempt purchases above the mandatory bid amount need the Purchasing Director or the Board. Emergency purchases of $300,000 or more need Board approval or ratification.",
+  "local_preference": "not found. The presentation removes the Glades Business term and points to small business rules. The county code text could not be opened.",
+  "federal_rule": "Grant payments under the federal micro-purchase level are exempt from competition. The county also posts Federal Terms and Conditions for its contracts.",
+  "note": "The figures come from the February 2024 staff presentation of the changes. An agenda of September 10, 2024 says the Procurement Code changes take effect November 16, 2024 (https://discover.pbc.gov/countycommissioners/Agenda_Master_HTML/20240910.htm). The April 21, 2026 agenda uses the same $150,000 and $300,000 lines for construction (https://discover.pbc.gov/countycommissioners/Agenda_Master/20260421.pdf). The adopted code text itself was not opened.",
+  "personal_info": true,
+  "copyright": "",
+  "quotes": [
+   {
+    "topic": "Formal bid",
+    "section": "Presentation",
+    "page": "11",
+    "text": "Mandatory Bid or Proposal Amount to raise amount from $100,000 to $150,000",
+    "link": "https://discover.pbc.gov/onecountyonepenny/PDF/FDO_Purchasing_Ordinance_Revisions-February_2024.pdf"
+   },
+   {
+    "topic": "Who approves",
+    "section": "Presentation",
+    "page": "15",
+    "text": "from less than $200,000 to less than $300,000",
+    "link": "https://discover.pbc.gov/onecountyonepenny/PDF/FDO_Purchasing_Ordinance_Revisions-February_2024.pdf"
+   },
+   {
+    "topic": "Exceptions",
+    "section": "Presentation",
+    "page": "5",
+    "text": "exempt purchases above the Mandatory Bid Amount must be approved by the Purchasing Director or BCC, as applicable",
+    "link": "https://discover.pbc.gov/onecountyonepenny/PDF/FDO_Purchasing_Ordinance_Revisions-February_2024.pdf"
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "Presentation",
+    "page": "17",
+    "text": "simplified the requirements for Piggyback Contracts",
+    "link": "https://discover.pbc.gov/onecountyonepenny/PDF/FDO_Purchasing_Ordinance_Revisions-February_2024.pdf"
+   },
+   {
+    "topic": "Federal money",
+    "section": "Presentation",
+    "page": "6",
+    "text": "grant funded payments under the federal micro purchase",
+    "link": "https://discover.pbc.gov/onecountyonepenny/PDF/FDO_Purchasing_Ordinance_Revisions-February_2024.pdf"
+   },
+   {
+    "topic": "No-quote limit",
+    "section": "Procurement Department page",
+    "page": "",
+    "text": "County Departments have the authority to procure goods and services valued less than $10,000",
+    "link": "https://discover.pbc.gov/procurement/Pages/default.aspx"
+   },
+   {
+    "topic": "Formal bid",
+    "section": "Item 3H-1",
+    "page": "",
+    "text": "Projects $150,000 or greater are advertised on the vendor self-service (VSS) website",
+    "link": "https://discover.pbc.gov/countycommissioners/Agenda_Master/20260421.pdf"
+   },
+   {
+    "topic": "Exceptions",
+    "section": "Section 305.01",
+    "page": "",
+    "text": "All purchases of goods or services shall conform to the requirements of the County’s Procurement Ordinance.",
+    "link": "https://discover.pbc.gov/PDF/CodeManual/ADMNCODE.pdf"
+   }
+  ],
+  "not_found": [
+   "Quote count under $150,000",
+   "Text of the adopted procurement code (Sections 2-51 to 2-58)",
+   "Local preference"
+  ],
+  "documents": [
+   {
+    "title": "Revisions to the County Purchasing Code, presentation",
+    "date": "2024-02-15",
+    "link": "https://discover.pbc.gov/onecountyonepenny/PDF/FDO_Purchasing_Ordinance_Revisions-February_2024.pdf",
+    "how": "Read here; opens for anyone"
+   },
+   {
+    "title": "Procurement Department page",
+    "date": "",
+    "link": "https://discover.pbc.gov/procurement/Pages/default.aspx",
+    "how": "Read here; opens for anyone"
+   },
+   {
+    "title": "Board agenda, September 10, 2024",
+    "date": "2024-09-10",
+    "link": "https://discover.pbc.gov/countycommissioners/Agenda_Master_HTML/20240910.htm",
+    "how": "Read here; opens for anyone"
+   },
+   {
+    "title": "Board agenda, April 21, 2026",
+    "date": "2026-04-21",
+    "link": "https://discover.pbc.gov/countycommissioners/Agenda_Master/20260421.pdf",
+    "how": "Read here; opens for anyone"
+   },
+   {
+    "title": "Board agenda, April 9, 2024 (item 5B-1, first reading of the new code)",
+    "date": "2024-04-09",
+    "link": "https://discover.pbc.gov/countycommissioners/Agenda_Master/20240409.pdf",
+    "how": "Read here; opens for anyone"
+   },
+   {
+    "title": "County Administrative Code",
+    "date": "2026-03-10",
+    "link": "https://discover.pbc.gov/PDF/CodeManual/ADMNCODE.pdf",
+    "how": "Read here; opens for anyone"
+   },
+   {
+    "title": "Standard Terms and Conditions",
+    "date": "",
+    "link": "https://discover.pbc.gov/procurement/PDF/MISCELLANEOUS/Standard-Terms-Conditions.pdf",
+    "how": "Found by search, not opened"
+   },
+   {
+    "title": "Federal Terms and Conditions",
+    "date": "",
+    "link": "https://discover.pbc.gov/procurement/PDF/MISCELLANEOUS/Federal_Terms_Conditions.pdf",
+    "how": "Found by search, not opened"
+   },
+   {
+    "title": "Federal terms (April 2024)",
+    "date": "",
+    "link": "https://discover.pbc.gov/purchasing/PDF/043024fedtermandcond.pdf",
+    "how": "Found by search, not opened"
+   },
+   {
+    "title": "e-Procurement and vendor guide page",
+    "date": "",
+    "link": "https://discover.pbc.gov/procurement/Pages/e-Procurement.aspx",
+    "how": "Found by search, not opened"
+   },
+   {
+    "title": "Small Business Development Ordinance 2025-030",
+    "date": "",
+    "link": "https://discover.pbc.gov/HED/osbd/PDF/Ordinances/SMALL_BUSINESS_DEVELOPMENT_ORDINANCE_2025.pdf",
+    "how": "Found by search, not opened"
+   },
+   {
+    "title": "Emergency Ordinance 2025-014",
+    "date": "",
+    "link": "https://discover.pbc.gov/HED/osbd/PDF/2025/Emergency_Ordinance_2025-014.pdf",
+    "how": "Found by search, not opened"
+   },
+   {
+    "title": "Inspector General: Piggyback Contracting presentation",
+    "date": "",
+    "link": "https://pbc.gov/oig/docs/Guidance/Piggyback_Contracting_Presentation.pdf",
+    "how": "Read here; opens for anyone"
+   },
+   {
+    "title": "Inspector General: Municipality Procurement Review 2015-R-0001",
+    "date": "2015",
+    "link": "https://pbc.gov/oig/docs/reports/2015-R-0001-Municipality_Procurement_Review.pdf",
+    "how": "Found by search, not opened"
+   },
+   {
+    "title": "Inspector General: Exempt Purchases tips",
+    "date": "2024",
+    "link": "https://pbc.gov/oig/docs/advisories/Tips_And_Trends-2024-0007-Exempt_Purchases.pdf",
+    "how": "Read here; opens for anyone"
+   },
+   {
+    "title": "Inspector General: Uniform Procurement Guidance",
+    "date": "2018-09-14",
+    "link": "https://pbc.gov/OIG/docs/training/Uniform_Procurement_Guidance-9-14-18.pdf",
+    "how": "Found by search, not opened"
+   },
+   {
+    "title": "Inspector General: Uniform Procurement tips 2018-0003",
+    "date": "2018",
+    "link": "https://pbc.gov/oig/docs/advisories/Tips_and_Trends-Uniform_Procurement-2018-0003.pdf",
+    "how": "Found by search, not opened"
+   }
+  ],
+  "blocked": []
+ },
+ {
+  "metro": "Miami",
+  "agency": "School District of Palm Beach County",
+  "type": "school district",
+  "county": "Palm Beach",
+  "state": "FL",
+  "doc_title": "Purchasing Manual, Chapter 3, Purchasing Requirements and Thresholds",
+  "doc_url": "https://resources.finalsite.net/images/v1782902760/palmbeachschoolsorg/ur5iuclqusjvxnzsyeph/Chapter3requirementsthresholds.pdf",
+  "doc_date": "2026-06-29",
+  "doc_number": "",
+  "read_date": "2026-12-26",
+  "limits": {
+   "no_quote_max": 5000,
+   "formal_from": 50000,
+   "board_above": null,
+   "old": false
+  },
+  "no_quote_limit": "Under $2,500: purchasing card, employee reimbursement or internal account. Over $2,500 but under $5,000: no quote needed, but a requisition goes to Purchasing for a purchase order.",
+  "quotes_rule": "$5,000 to $10,000: three competitive quotes attached to the purchase order. $10,000 to $50,000: a formal request for quotes on Bidnet Direct to at least three vendors, including a small business enterprise when available. The Director of Purchasing may waive the Bidnet step.",
+  "formal_rule": "Over $50,000: a sealed competitive solicitation released by the Purchasing Department.",
+  "approver": "The principal, department head or chief who holds the budget approves before any purchase. The Board approval line is not in the chapters read.",
+  "coops": "Purchasing staff may use another contract (piggyback) in place of a district solicitation when it is in the district's best interest. State of Florida contracts may be used. The other contract must have been awarded competitively, and the vendor must agree to give the same terms.",
+  "exceptions": "Exempt from bidding: buys below $50,000, educational services from a recognized institution, professional services, emergency buys, information technology when in the district's best interest, regulated utilities and single source items.",
+  "local_preference": "not found. The documents opened do not say.",
+  "federal_rule": "not found. The documents opened do not say.",
+  "note": "Chapter 3 is dated June 29, 2026. Chapter 4 on exemptions is dated May 16, 2025. Chapter 20 on cooperative purchasing carries 2008 and 2013 page dates.",
+  "personal_info": false,
+  "copyright": "",
+  "quotes": [
+   {
+    "topic": "No-quote limit",
+    "section": "3-2 B",
+    "page": "3-2",
+    "text": "does not require a quote",
+    "link": "https://resources.finalsite.net/images/v1782902760/palmbeachschoolsorg/ur5iuclqusjvxnzsyeph/Chapter3requirementsthresholds.pdf"
+   },
+   {
+    "topic": "Quotes",
+    "section": "3-2 C",
+    "page": "3-2",
+    "text": "must have three (3) competitive quotes secured, and attached to the Purchase Order",
+    "link": "https://resources.finalsite.net/images/v1782902760/palmbeachschoolsorg/ur5iuclqusjvxnzsyeph/Chapter3requirementsthresholds.pdf"
+   },
+   {
+    "topic": "Formal bid",
+    "section": "3-2 E",
+    "page": "3-2",
+    "text": "a sealed competitive solicitation to be released by the Purchasing Department",
+    "link": "https://resources.finalsite.net/images/v1782902760/palmbeachschoolsorg/ur5iuclqusjvxnzsyeph/Chapter3requirementsthresholds.pdf"
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "3-2 E",
+    "page": "3-2",
+    "text": "Purchasing staff may determine availability of an alternate source contract (piggyback)",
+    "link": "https://resources.finalsite.net/images/v1782902760/palmbeachschoolsorg/ur5iuclqusjvxnzsyeph/Chapter3requirementsthresholds.pdf"
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "20-3(B)",
+    "page": "20-1",
+    "text": "The vendor must agree to offer the commodities to the \"riding\" jurisdiction at the same terms",
+    "link": "https://resources.finalsite.net/images/v1726077901/palmbeachschoolsorg/uyhbuwpz9ssrsttnzpu9/chapter-cooperativepurchasing.pdf"
+   },
+   {
+    "topic": "Exceptions",
+    "section": "4-1 A",
+    "page": "4-1",
+    "text": "Any purchase below the bid threshold, currently $50,000 for formal competition",
+    "link": "https://resources.finalsite.net/images/v1747422537/palmbeachschoolsorg/umrdjdsylw7l66tpbdmx/chapter4-exemptpurchases-51625.pdf"
+   },
+   {
+    "topic": "Exceptions",
+    "section": "4-1 M",
+    "page": "4-1",
+    "text": "Purchases of goods or services available only from a single source",
+    "link": "https://resources.finalsite.net/images/v1747422537/palmbeachschoolsorg/umrdjdsylw7l66tpbdmx/chapter4-exemptpurchases-51625.pdf"
+   }
+  ],
+  "not_found": [
+   "Board approval line",
+   "Local preference",
+   "Federal grant thresholds"
+  ],
+  "documents": [
+   {
+    "title": "Purchasing Manual page",
+    "date": "",
+    "link": "https://www.palmbeachschools.org/doing-business-with-the-district/goods-and-services-vendorssuppliers/purchasing-manual",
+    "how": "Read here; opens for anyone"
+   },
+   {
+    "title": "Chapter 3, Requirements and Thresholds",
+    "date": "2026-06-29",
+    "link": "https://resources.finalsite.net/images/v1782902760/palmbeachschoolsorg/ur5iuclqusjvxnzsyeph/Chapter3requirementsthresholds.pdf",
+    "how": "Read here; opens for anyone"
+   },
+   {
+    "title": "Chapter 4, Exempt Purchases",
+    "date": "2025-05-16",
+    "link": "https://resources.finalsite.net/images/v1747422537/palmbeachschoolsorg/umrdjdsylw7l66tpbdmx/chapter4-exemptpurchases-51625.pdf",
+    "how": "Read here; opens for anyone"
+   },
+   {
+    "title": "Chapter 20, Cooperative Purchasing",
+    "date": "2013-06",
+    "link": "https://resources.finalsite.net/images/v1726077901/palmbeachschoolsorg/uyhbuwpz9ssrsttnzpu9/chapter-cooperativepurchasing.pdf",
+    "how": "Read here; opens for anyone"
+   },
+   {
+    "title": "Purchasing Manual, Foreword and Table of Contents",
+    "date": "",
+    "link": "https://www.palmbeachschools.org/fs/resource-manager/view/93617acf-ec91-4475-944d-76453a793eee",
+    "how": "Found by search, not opened"
+   },
+   {
+    "title": "Purchasing Manual, Chapter 2, Duties and Responsibilities",
+    "date": "",
+    "link": "https://www.palmbeachschools.org/fs/resource-manager/view/5015c3c1-1af7-400e-afde-5992cf784de2",
+    "how": "Found by search, not opened"
+   },
+   {
+    "title": "Purchasing Manual, Chapter 5, Special Handling",
+    "date": "",
+    "link": "https://www.palmbeachschools.org/fs/resource-manager/view/b03851db-1d27-4563-9e8c-5e564136d8ad",
+    "how": "Found by search, not opened"
+   },
+   {
+    "title": "Purchasing Manual, Chapter 6, Requisitions",
+    "date": "",
+    "link": "https://www.palmbeachschools.org/fs/resource-manager/view/af1ec6cf-3a34-4ee5-868b-3d49e5ad71c0",
+    "how": "Found by search, not opened"
+   },
+   {
+    "title": "Purchasing Manual, Chapter 7, Specifications",
+    "date": "",
+    "link": "https://www.palmbeachschools.org/fs/resource-manager/view/77478e6e-9233-49f3-b1d1-22c0d1e47990",
+    "how": "Found by search, not opened"
+   },
+   {
+    "title": "Purchasing Manual, Chapter 8, Sole Source and Emergencies",
+    "date": "",
+    "link": "https://www.palmbeachschools.org/fs/resource-manager/view/be7d247a-6aca-4a61-a781-5259fd636316",
+    "how": "Found by search, not opened"
+   },
+   {
+    "title": "Purchasing Manual, Chapter 11, Purchase Orders",
+    "date": "",
+    "link": "https://www.palmbeachschools.org/fs/resource-manager/view/06be5881-acf4-4be7-989a-637730811d69",
+    "how": "Found by search, not opened"
+   },
+   {
+    "title": "Purchasing Manual, Chapter 13, Consultant Agreement",
+    "date": "",
+    "link": "https://www.palmbeachschools.org/fs/resource-manager/view/962ab1d7-73f2-41d4-acb2-828b4949e5df",
+    "how": "Found by search, not opened"
+   },
+   {
+    "title": "Purchasing Manual, Chapter 14, Contracts",
+    "date": "",
+    "link": "https://www.palmbeachschools.org/fs/resource-manager/view/2a5ccd06-4ad4-4003-af65-1dfa4ba79bae",
+    "how": "Found by search, not opened"
+   },
+   {
+    "title": "Purchasing Manual, Chapter 15, Competitive Sealed Bids",
+    "date": "",
+    "link": "https://www.palmbeachschools.org/fs/resource-manager/view/023306dd-73af-48eb-a068-702931c11669",
+    "how": "Found by search, not opened"
+   },
+   {
+    "title": "Purchasing Manual, Chapter 16, Request for Proposal",
+    "date": "",
+    "link": "https://www.palmbeachschools.org/fs/resource-manager/view/9c585198-b2db-4d83-b0f0-5cc0341f0bad",
+    "how": "Found by search, not opened"
+   },
+   {
+    "title": "Purchasing Manual, Chapter 17, Blanket Purchase Orders",
+    "date": "",
+    "link": "https://www.palmbeachschools.org/fs/resource-manager/view/c578bb09-0f3e-462b-8882-85afff695774",
+    "how": "Found by search, not opened"
+   },
+   {
+    "title": "Purchasing Manual, Chapter 21, Disposition of Surplus",
+    "date": "",
+    "link": "https://www.palmbeachschools.org/fs/resource-manager/view/f6bb6f67-ad4f-478e-a199-e182a241b215",
+    "how": "Found by search, not opened"
+   },
+   {
+    "title": "Purchasing Manual, Chapter 22, Purchasing Forms",
+    "date": "",
+    "link": "https://www.palmbeachschools.org/fs/resource-manager/view/94172bff-318f-4f71-a971-3bb99655eded",
+    "how": "Found by search, not opened"
+   },
+   {
+    "title": "Purchasing Manual, Chapter 24, P-Card",
+    "date": "",
+    "link": "https://www.palmbeachschools.org/fs/resource-manager/view/580d70b5-c8ee-4afa-8735-fa970730cbb0",
+    "how": "Found by search, not opened"
+   },
+   {
+    "title": "Purchasing Manual, Chapter 25, Construction Purchasing",
+    "date": "",
+    "link": "https://www.palmbeachschools.org/fs/resource-manager/view/6d89b32a-d5e7-4a9a-b29d-909a8435b449",
+    "how": "Found by search, not opened"
+   },
+   {
+    "title": "SBE/MWBE Procedures Manual",
+    "date": "",
+    "link": "https://www.palmbeachschools.org:443/cms/lib/FL50010848/Centricity/Domain/421/SBE-MWBE-Procedures-Manual.pdf",
+    "how": "Found by search, not opened"
+   }
+  ],
+  "blocked": []
+ },
+ {
+  "metro": "Miami",
+  "agency": "South Florida Water Management District",
+  "type": "water",
+  "county": "Multi-county",
+  "state": "FL",
+  "doc_title": "Doing Business with the District",
+  "doc_url": "https://www.sfwmd.gov/sites/default/files/documents/doing_business_with_the_district.pdf",
+  "doc_date": "2024-06",
+  "doc_number": "",
+  "read_date": "2026-12-26",
+  "limits": {
+   "no_quote_max": 50000,
+   "formal_from": 150000,
+   "board_above": 250000,
+   "old": false
+  },
+  "no_quote_limit": "Standard purchases up to $50,000 and construction up to $100,000 need no competition. Office leases under 5,000 square feet also need none.",
+  "quotes_rule": "Standard purchases from $50,000 to $150,000, and construction from $100,000 to $300,000, need three written quotes.",
+  "formal_rule": "Standard buys over $150,000 require a formal solicitation. Construction over $300,000 does too.",
+  "approver": "The Governing Board approves awards above $250,000 for standard buys and above $1,000,000 for construction.",
+  "coops": "not found. The documents opened do not say.",
+  "exceptions": "not found. The documents opened do not say.",
+  "local_preference": "No local price preference is described. The District runs a Small Business Enterprise program under Rule Chapter 40E-7.",
+  "federal_rule": "not found. The documents opened do not say.",
+  "note": "Read once, in a June 2024 guide for vendors. A 2001 audit of small purchases is on the same site and is out of date.",
+  "personal_info": false,
+  "copyright": "",
+  "quotes": [
+   {
+    "topic": "Quotes",
+    "section": "Procurement Thresholds and Categories",
+    "page": "",
+    "text": "Three written quotes required",
+    "link": "https://www.sfwmd.gov/sites/default/files/documents/doing_business_with_the_district.pdf"
+   },
+   {
+    "topic": "Formal bid",
+    "section": "Awarding Contracts through Competition",
+    "page": "",
+    "text": "All standard procurements greater than $150,000 require formal solicitation.",
+    "link": "https://www.sfwmd.gov/sites/default/files/documents/doing_business_with_the_district.pdf"
+   },
+   {
+    "topic": "Who approves",
+    "section": "Awarding Contracts through Competition",
+    "page": "",
+    "text": "construction procurements greater than $1,000,000 require Governing Board approval of the final award",
+    "link": "https://www.sfwmd.gov/sites/default/files/documents/doing_business_with_the_district.pdf"
+   }
+  ],
+  "not_found": [
+   "Piggyback and state contract rule",
+   "Exceptions",
+   "Federal grant rule"
+  ],
+  "documents": [
+   {
+    "title": "Doing Business with the District",
+    "date": "2024-06",
+    "link": "https://www.sfwmd.gov/sites/default/files/documents/doing_business_with_the_district.pdf",
+    "how": "Read here; opens for anyone"
+   },
+   {
+    "title": "Procurement page",
+    "date": "",
+    "link": "https://www.sfwmd.gov/procurement",
+    "how": "Found by search, not opened"
+   },
+   {
+    "title": "Doing business presentation",
+    "date": "",
+    "link": "https://www.sfwmd.gov/sites/default/files/documents/bts_doing_business.pdf",
+    "how": "Found by search, not opened"
+   },
+   {
+    "title": "How to do business",
+    "date": "",
+    "link": "https://www.sfwmd.gov/sites/default/files/documents/vm_how_to_do_business.pdf",
+    "how": "Found by search, not opened"
+   },
+   {
+    "title": "Small Business Enterprise Rule Chapter 40E-7.668",
+    "date": "2025-06-26",
+    "link": "https://www.sfwmd.gov/sites/default/files/documents/Small_Business_Enterprise_Rule_Chapter_40E-7_668_FAC_06262025.pdf",
+    "how": "Found by search, not opened"
+   },
+   {
+    "title": "Notice of proposed SBE rule",
+    "date": "2025-03-21",
+    "link": "https://www.sfwmd.gov/sites/default/files/documents/40E-7_SBE_Notice_Proposed_Rule_FINAL_2025-03-21.pdf",
+    "how": "Found by search, not opened"
+   },
+   {
+    "title": "Audit of Small Purchasing Practices, Report 00-04 (old)",
+    "date": "2001-02-01",
+    "link": "https://www.sfwmd.gov/sites/default/files/documents/smalprch.pdf",
+    "how": "Read here; opens for anyone"
+   },
+   {
+    "title": "Audit of procurement (old)",
+    "date": "",
+    "link": "https://www.sfwmd.gov/sites/default/files/documents/prordsgn.pdf",
+    "how": "Found by search, not opened"
+   }
+  ],
+  "blocked": []
+ },
+ {
+  "metro": "Miami",
+  "agency": "Jackson Health System (Public Health Trust of Miami-Dade County)",
+  "type": "hospital",
+  "county": "Miami-Dade",
+  "state": "FL",
+  "doc_title": "Procurement Regulation, Policy No. 248",
+  "doc_url": "https://storage.googleapis.com/jackson-library/procurement/procurement-regulation.pdf",
+  "doc_date": "2026-02-19",
+  "doc_number": "Policy 248",
+  "read_date": "2026-12-26",
+  "limits": {
+   "no_quote_max": 10000,
+   "formal_from": 250000,
+   "board_above": 5000000,
+   "old": false
+  },
+  "no_quote_limit": "Under $10,000, competition is up to the procurement officer.",
+  "quotes_rule": "$10,000 to $25,000: ask at least three vendors for verbal or written quotes. Over $25,000 and up to $250,000: ask at least three vendors for written quotes.",
+  "formal_rule": "An Invitation to Bid is used when the estimate is over $250,000.",
+  "approver": "The Trust Board awards contracts of $5,000,000 or more. The Chief Procurement Officer awards below that. Waived or noncompetitive contracts of $250,000 or more go to the Board, and a waiver needs a two-thirds vote.",
+  "coops": "The Trust may join or run cooperative purchasing agreements, and this does not count as waiving competition. It may use group purchasing organizations: contracts of $5,000,000 or more go to the Board, smaller ones to the Chief Procurement Officer. It may also use contracts awarded by Miami-Dade County. State contracts are not named in the part read.",
+  "exceptions": "Sole source, a physician request for a specific item, and emergencies. Emergency buys of $250,000 or more go to the Board to ratify. Utilities and one-time buys under $10,000 fall outside the regulation.",
+  "local_preference": "Local businesses get preference under Section 2-8.5 of the Miami-Dade County Code, and win ties. Small businesses get a 10 percent bid preference on contracts of $100,000.01 to $1,000,000 and 5 percent above $1,000,000.",
+  "federal_rule": "The regulation applies whatever the source of funds \"except as otherwise provided by law\". No separate federal section was found in the text read.",
+  "note": "The regulation was last revised February 19, 2026 and replaces the May 23, 2025 version. The public page calls the regulation advisory for staff.",
+  "personal_info": false,
+  "copyright": "",
+  "quotes": [
+   {
+    "topic": "No-quote limit",
+    "section": "V.B.1",
+    "page": "9",
+    "text": "Any procurement of goods and services, including professional services, not exceeding an aggregate total of $250,000",
+    "link": "https://storage.googleapis.com/jackson-library/procurement/procurement-regulation.pdf"
+   },
+   {
+    "topic": "Formal bid",
+    "section": "V.C.1",
+    "page": "10",
+    "text": "the estimated amount of the procurement exceeds $250,000",
+    "link": "https://storage.googleapis.com/jackson-library/procurement/procurement-regulation.pdf"
+   },
+   {
+    "topic": "Who approves",
+    "section": "VII.A.3",
+    "page": "14",
+    "text": "All non-competitive contracts of $250,000 or more shall be submitted to the Board for approval",
+    "link": "https://storage.googleapis.com/jackson-library/procurement/procurement-regulation.pdf"
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "V.F.1",
+    "page": "11",
+    "text": "The Trust may participate in, sponsor, conduct, or administer a cooperative purchasing agreement",
+    "link": "https://storage.googleapis.com/jackson-library/procurement/procurement-regulation.pdf"
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "V.G.2",
+    "page": "12",
+    "text": "The Trust may participate in one or more Group Purchasing Organizations",
+    "link": "https://storage.googleapis.com/jackson-library/procurement/procurement-regulation.pdf"
+   },
+   {
+    "topic": "Exceptions",
+    "section": "VII.A.1.a",
+    "page": "13",
+    "text": "There is only one source for the required supply, good, service or construction item",
+    "link": "https://storage.googleapis.com/jackson-library/procurement/procurement-regulation.pdf"
+   },
+   {
+    "topic": "Local preference",
+    "section": "XVI.D.1.a",
+    "page": "29",
+    "text": "preference shall be given to local businesses in accordance with Section 2-8.5 of the Code of Miami-Dade County.",
+    "link": "https://storage.googleapis.com/jackson-library/procurement/procurement-regulation.pdf"
+   }
+  ],
+  "not_found": [
+   "Federal grant rule",
+   "State contract use"
+  ],
+  "documents": [
+   {
+    "title": "Procurement Regulation, Policy 248",
+    "date": "2026-02-19",
+    "link": "https://storage.googleapis.com/jackson-library/procurement/procurement-regulation.pdf",
+    "how": "Read here; opens for anyone"
+   },
+   {
+    "title": "Vendors and Procurement page",
+    "date": "",
+    "link": "https://jacksonhealth.org/administrative/vendors-procurement/",
+    "how": "Read here; opens for anyone"
+   },
+   {
+    "title": "User Access Program Policy",
+    "date": "",
+    "link": "https://jacksonhealth.org/library/procurement/user-access-policy.pdf",
+    "how": "Found by search, not opened"
+   },
+   {
+    "title": "Gifts and Gratuities Policy",
+    "date": "",
+    "link": "https://jacksonhealth.org/library/procurement/gift-policy.pdf",
+    "how": "Found by search, not opened"
+   },
+   {
+    "title": "Vendor Access Policy",
+    "date": "",
+    "link": "https://jacksonhealth.org/library/procurement/vendor-access-policy.pdf",
+    "how": "Found by search, not opened"
+   },
+   {
+    "title": "Solicitation Notices",
+    "date": "",
+    "link": "https://jacksonhealth.org/library/procurement/solicitation-notices.pdf",
+    "how": "Found by search, not opened"
+   },
+   {
+    "title": "Standard Terms and Conditions",
+    "date": "",
+    "link": "https://storage.googleapis.com/jackson-library/procurement/JHS-Standard-Terms-Conditions.pdf",
+    "how": "Found by search, not opened"
+   },
+   {
+    "title": "Sourcing for Resiliency and Lower Total Cost of Ownership",
+    "date": "",
+    "link": "https://storage.googleapis.com/jackson-library/procurement/Sourcing-for-Resiliency-and-Lower-Total-Cost-of-Ownership.pdf",
+    "how": "Found by search, not opened"
+   }
+  ],
+  "blocked": []
+ },
+ {
+  "metro": "Miami",
+  "agency": "City of West Palm Beach",
+  "type": "city",
+  "county": "Palm Beach",
+  "state": "FL",
+  "doc_title": "Procurement FAQs",
+  "doc_url": "https://www.wpb.org/Departments/Procurement/Procurement-FAQs",
+  "doc_date": "no date shown",
+  "doc_number": "",
+  "read_date": "2026-12-26",
+  "limits": {
+   "no_quote_max": null,
+   "formal_from": 50000,
+   "board_above": null,
+   "old": false
+  },
+  "no_quote_limit": "not found. The FAQ page does not cover it, and City Code Chapter 66 is on a host that bars reading.",
+  "quotes_rule": "Below $50,000 for goods and services and $100,000 for construction, multiple quotes are used. The number of quotes is not stated.",
+  "formal_rule": "Formal bids start at $50,000 for goods and services and $100,000 for construction.",
+  "approver": "not found. The FAQ page does not cover it, and City Code Chapter 66 is on a host that bars reading.",
+  "coops": "not found. The FAQ page does not cover it, and City Code Chapter 66 is on a host that bars reading.",
+  "exceptions": "not found. The FAQ page does not cover it, and City Code Chapter 66 is on a host that bars reading.",
+  "local_preference": "Impact on the local economy is one best-value factor under City Code Section 66-71(b)(13). Section 66-76 covers local workforce.",
+  "federal_rule": "not found. The FAQ page does not cover it, and City Code Chapter 66 is on a host that bars reading.",
+  "note": "The figures come from an undated city FAQ page. The city code is on a host that bars reading.",
+  "personal_info": false,
+  "copyright": "",
+  "quotes": [
+   {
+    "topic": "Formal bid",
+    "section": "What is the threshold for needing multiple quotes vs. formal bids?",
+    "page": "",
+    "text": "$50,000 for goods and services and $100,000 for construction.",
+    "link": "https://www.wpb.org/Departments/Procurement/Procurement-FAQs"
+   },
+   {
+    "topic": "Local preference",
+    "section": "Sec. 66-71(b)(13), as cited on the FAQ page",
+    "page": "",
+    "text": "Impact to the local economy in comparison to other respondents",
+    "link": "https://www.wpb.org/Departments/Procurement/Procurement-FAQs"
+   }
+  ],
+  "not_found": [
+   "No-quote limit",
+   "City Commission approval line",
+   "Piggyback rule",
+   "Exceptions",
+   "Federal grant rule"
+  ],
+  "documents": [
+   {
+    "title": "Procurement FAQs",
+    "date": "",
+    "link": "https://www.wpb.org/Departments/Procurement/Procurement-FAQs",
+    "how": "Read here; opens for anyone"
+   },
+   {
+    "title": "Codes and Directory",
+    "date": "",
+    "link": "https://wpb.org/Departments/Procurement/Codes-and-Directory",
+    "how": "Read here; opens for anyone"
+   },
+   {
+    "title": "Procurement page",
+    "date": "",
+    "link": "https://www.wpb.org/Departments/Procurement",
+    "how": "Found by search, not opened"
+   },
+   {
+    "title": "CCNA page",
+    "date": "",
+    "link": "https://www.wpb.org/Departments/Procurement/CCNA",
+    "how": "Found by search, not opened"
+   },
+   {
+    "title": "City Code Chapter 66, Procurement",
+    "date": "",
+    "link": "https://library.municode.com/fl/west_palm_beach/codes/code_of_ordinances?nodeId=PTIICOOR_CH66PR",
+    "how": "Save by hand: the code host bars AI readers"
+   },
+   {
+    "title": "City Code Sec. 66-71, best value",
+    "date": "",
+    "link": "https://library.municode.com/fl/west_palm_beach/codes/code_of_ordinances?nodeId=PTIICOOR_CH66PR_ARTIVPRME_S66-71SEREBEVA",
+    "how": "Save by hand: the code host bars AI readers"
+   },
+   {
+    "title": "City Code Article VII, Protests",
+    "date": "",
+    "link": "https://library.municode.com/fl/west_palm_beach/codes/code_of_ordinances?nodeId=PTIICOOR_CH66PR_ARTVIIPRPR",
+    "how": "Save by hand: the code host bars AI readers"
+   }
+  ],
+  "blocked": [
+   {
+    "link": "https://library.municode.com/fl/west_palm_beach/codes/code_of_ordinances?nodeId=PTIICOOR_CH66PR",
+    "reason": "code host bars AI readers"
+   }
+  ]
+ },
+ {
+  "metro": "Miami",
+  "agency": "City of Hialeah",
+  "type": "city",
+  "county": "Miami-Dade",
+  "state": "FL",
+  "doc_title": "Bidding Guidelines",
+  "doc_url": "https://www.hialeahfl.gov/310/Bidding-Guidelines",
+  "doc_date": "no date shown",
+  "doc_number": "",
+  "read_date": "2026-12-26",
+  "limits": {
+   "no_quote_max": null,
+   "formal_from": 65000,
+   "board_above": null,
+   "old": false
+  },
+  "no_quote_limit": "not found. The page sends smaller buys to Section 2-812.1 of the city code, which could not be opened.",
+  "quotes_rule": "When there is no bid and advertisement, the mayor or purchasing director must get at least three price quotations.",
+  "formal_rule": "The bid thresholds are $65,000 for goods, supplies, equipment, materials and services, and $100,000 for construction.",
+  "approver": "Approval levels are set by Section 1.04 of the City Charter, which could not be opened. Contracts that need council approval go to the lowest responsible and responsive bidder or the best value offer.",
+  "coops": "not found. The Bidding Guidelines page does not address it, and the city code is on a host that bars reading.",
+  "exceptions": "Professional services such as consultants, accountants and attorneys, sole source providers, emergencies, utilities and legal support services are not bid.",
+  "local_preference": "not found. The Bidding Guidelines page does not address it, and the city code is on a host that bars reading.",
+  "federal_rule": "not found. The Bidding Guidelines page does not address it, and the city code is on a host that bars reading.",
+  "note": "The page has no date.",
+  "personal_info": false,
+  "copyright": "",
+  "quotes": [
+   {
+    "topic": "Formal bid",
+    "section": "Bidding Guidelines",
+    "page": "",
+    "text": "are established at $65,000.00 for goods, supplies, equipment, materials, and/or services",
+    "link": "https://www.hialeahfl.gov/310/Bidding-Guidelines"
+   },
+   {
+    "topic": "Formal bid",
+    "section": "Bidding Guidelines",
+    "page": "",
+    "text": "at $100,000.00 for construction, including, without limitation, public works",
+    "link": "https://www.hialeahfl.gov/310/Bidding-Guidelines"
+   },
+   {
+    "topic": "Quotes",
+    "section": "Bidding Guidelines",
+    "page": "",
+    "text": "a minimum of three price quotations in the absence of competitive bidding and advertisement.",
+    "link": "https://www.hialeahfl.gov/310/Bidding-Guidelines"
+   },
+   {
+    "topic": "Exceptions",
+    "section": "Bidding Guidelines",
+    "page": "",
+    "text": "competitive bidding is excepted for professional services in the nature of consultants, accountants, and attorneys.",
+    "link": "https://www.hialeahfl.gov/310/Bidding-Guidelines"
+   }
+  ],
+  "not_found": [
+   "Council approval dollar line",
+   "Piggyback rule",
+   "Local preference",
+   "Federal grant rule"
+  ],
+  "documents": [
+   {
+    "title": "Bidding Guidelines",
+    "date": "",
+    "link": "https://www.hialeahfl.gov/310/Bidding-Guidelines",
+    "how": "Read here; opens for anyone"
+   },
+   {
+    "title": "Doing Business With The City",
+    "date": "",
+    "link": "https://www.hialeahfl.gov/960/Doing-Business-With-The-City",
+    "how": "Found by search, not opened"
+   },
+   {
+    "title": "Contracts",
+    "date": "",
+    "link": "https://www.hialeahfl.gov/818/Contracts",
+    "how": "Found by search, not opened"
+   },
+   {
+    "title": "Vendor Application",
+    "date": "",
+    "link": "https://www.hialeahfl.gov/DocumentCenter/View/9138/Vendor-Application",
+    "how": "Found by search, not opened"
+   },
+   {
+    "title": "City Charter Sec. 1.04",
+    "date": "",
+    "link": "https://library.municode.com/fl/hialeah/codes/code_of_ordinances?nodeId=PTICH_ARTICOEXFOGOBOPO_S1.04POCI",
+    "how": "Save by hand: the code host bars AI readers"
+   },
+   {
+    "title": "City Code Sec. 2-812",
+    "date": "",
+    "link": "https://library.municode.com/fl/hialeah/codes/code_of_ordinances?nodeId=PTIICOOR_CH2AD_ARTIVPUCOBI_DIV2COBIPR_S2-812COBIRE",
+    "how": "Save by hand: the code host bars AI readers"
+   },
+   {
+    "title": "City Code Sec. 2-812.1 Small purchases",
+    "date": "",
+    "link": "https://library.municode.com/fl/hialeah/codes/code_of_ordinances?nodeId=PTIICOOR_CH2AD_ARTIVPUCOBI_DIV2COBIPR_S2-812.1SMPU",
+    "how": "Save by hand: the code host bars AI readers"
+   }
+  ],
+  "blocked": [
+   {
+    "link": "https://library.municode.com/fl/hialeah/codes/code_of_ordinances?nodeId=PTIICOOR_CH2AD_ARTIVPUCOBI_DIV2COBIPR_S2-812COBIRE",
+    "reason": "code host bars AI readers"
+   }
+  ]
+ },
+ {
+  "metro": "Miami",
+  "agency": "City of Boca Raton",
+  "type": "city",
+  "county": "Palm Beach",
+  "state": "FL",
+  "doc_title": "How to Do Business with the City Guide",
+  "doc_url": "https://myboca.us/DocumentCenter/View/23732/How-to-do-Business-with-the-City-Guide---Updated-June-2026-PDF?bidId=",
+  "doc_date": "2026-06",
+  "doc_number": "Rev. 06/2026",
+  "read_date": "2026-12-26",
+  "limits": {
+   "no_quote_max": null,
+   "formal_from": 65000,
+   "board_above": null,
+   "old": false
+  },
+  "no_quote_limit": "No no-quote limit is stated. Most purchasing card holders have a $999 limit per transaction.",
+  "quotes_rule": "Non-construction buys under $65,000 and construction under $150,000 follow the city Procurement Code. The guide does not give a number of quotes.",
+  "formal_rule": "Formal solicitation applies at $65,000 or more for non-construction and $150,000 or more for construction. Construction of $200,000 or more is publicly advertised.",
+  "approver": "Awards need City Manager or Council approval based on the amount. The guide does not give the dollar line.",
+  "coops": "not found. The June 2026 vendor guide does not cover it and points to the city Procurement Code.",
+  "exceptions": "not found. The June 2026 vendor guide does not cover it and points to the city Procurement Code.",
+  "local_preference": "not found. The June 2026 vendor guide does not cover it and points to the city Procurement Code.",
+  "federal_rule": "not found. The June 2026 vendor guide does not cover it and points to the city Procurement Code.",
+  "note": "",
+  "personal_info": true,
+  "copyright": "",
+  "quotes": [
+   {
+    "topic": "Quotes",
+    "section": "Guide",
+    "page": "5",
+    "text": "These purchases shall be procured in accordance with the City of Boca Raton Procurement Code.",
+    "link": "https://myboca.us/DocumentCenter/View/23732/How-to-do-Business-with-the-City-Guide---Updated-June-2026-PDF?bidId="
+   },
+   {
+    "topic": "Who approves",
+    "section": "Guide",
+    "page": "5",
+    "text": "the procurement award requires City Manager or Council approval based on the award amount.",
+    "link": "https://myboca.us/DocumentCenter/View/23732/How-to-do-Business-with-the-City-Guide---Updated-June-2026-PDF?bidId="
+   }
+  ],
+  "not_found": [
+   "City Council approval line",
+   "Piggyback rule",
+   "Exceptions",
+   "Local preference",
+   "Federal grant rule"
+  ],
+  "documents": [
+   {
+    "title": "How to Do Business with the City Guide",
+    "date": "2026-06",
+    "link": "https://myboca.us/DocumentCenter/View/23732/How-to-do-Business-with-the-City-Guide---Updated-June-2026-PDF?bidId=",
+    "how": "Read here; opens for anyone"
+   },
+   {
+    "title": "Purchase Order Terms and Conditions",
+    "date": "",
+    "link": "https://www.myboca.us/1706/Purchase-Order-Terms-Conditions",
+    "how": "Found by search, not opened"
+   },
+   {
+    "title": "Purchasing Division FAQs",
+    "date": "",
+    "link": "https://myboca.us/faq.aspx?TID=19",
+    "how": "Save by hand: the FAQ path is barred to AI readers"
+   }
+  ],
+  "blocked": []
+ },
+ {
+  "metro": "Miami",
+  "agency": "Town of Davie",
+  "type": "city",
+  "county": "Broward",
+  "state": "FL",
+  "doc_title": "Procurement Policies and Procedures Manual",
+  "doc_url": "https://www.davie-fl.gov/DocumentCenter/View/19226/Town-of-Davie-Procurement-Policies-and-Procedures-Manual",
+  "doc_date": "2022-12-05",
+  "doc_number": "",
+  "read_date": "2026-12-26",
+  "limits": {
+   "no_quote_max": null,
+   "formal_from": 35000,
+   "board_above": 65000,
+   "old": true
+  },
+  "no_quote_limit": "Up to $5,000 needs at least one quote, verbal or written, when reasonable. Some items need no written quote, such as groceries, major retailers, utilities and telecom.",
+  "quotes_rule": "$5,000.01 to $35,000: informal bid process, or a piggyback or cooperative purchase.",
+  "formal_rule": "Formal solicitation starts at $35,000.01. One heading in the manual says $35,000 or more.",
+  "approver": "Procurement Manager up to $35,000. Town Administrator above that up to $65,000. Town Council for any single transaction over $65,000.",
+  "coops": "Piggyback and cooperative purchases are allowed. The requisition must carry the bid number and supporting papers. The full section is on page 37, past the readable part.",
+  "exceptions": "Pages 35 to 39 list exclusions, sole and single source, emergency, professional services and waivers. The text was past the readable part.",
+  "local_preference": "No price preference. The town welcomes local businesses and lists local buying as a factor under its sustainable procurement policy.",
+  "federal_rule": "not found. The documents opened do not say.",
+  "note": "The manual is dated December 5, 2022, so a newer one may exist. The Town Code Section 2-319 also applies.",
+  "personal_info": false,
+  "copyright": "",
+  "quotes": [
+   {
+    "topic": "No-quote limit",
+    "section": "Threshold table",
+    "page": "16",
+    "text": "$0 – 5,000 Minimum of One (1) Quote Required",
+    "link": "https://www.davie-fl.gov/DocumentCenter/View/19226/Town-of-Davie-Procurement-Policies-and-Procedures-Manual"
+   },
+   {
+    "topic": "No-quote limit",
+    "section": "Category One",
+    "page": "17",
+    "text": "A minimum of one quote either verbal or written is required when reasonable",
+    "link": "https://www.davie-fl.gov/DocumentCenter/View/19226/Town-of-Davie-Procurement-Policies-and-Procedures-Manual"
+   },
+   {
+    "topic": "Formal bid",
+    "section": "Threshold table",
+    "page": "16",
+    "text": "$35,000.01 - $65,000 Formal solicitation w/Town Administrator Approval",
+    "link": "https://www.davie-fl.gov/DocumentCenter/View/19226/Town-of-Davie-Procurement-Policies-and-Procedures-Manual"
+   },
+   {
+    "topic": "Who approves",
+    "section": "Threshold table",
+    "page": "16",
+    "text": "Formal solicitation requires Town Council Approval",
+    "link": "https://www.davie-fl.gov/DocumentCenter/View/19226/Town-of-Davie-Procurement-Policies-and-Procedures-Manual"
+   }
+  ],
+  "not_found": [
+   "Federal grant rule",
+   "Full piggyback text"
+  ],
+  "documents": [
+   {
+    "title": "Procurement Policies and Procedures Manual",
+    "date": "2022-12-05",
+    "link": "https://www.davie-fl.gov/DocumentCenter/View/19226/Town-of-Davie-Procurement-Policies-and-Procedures-Manual",
+    "how": "Read here; opens for anyone"
+   },
+   {
+    "title": "Davie Procurement Code of Ordinances",
+    "date": "",
+    "link": "https://www.davie-fl.gov/DocumentCenter/View/19093/Davie-Procurement-Code-of-Ordinances",
+    "how": "Found by search, not opened"
+   },
+   {
+    "title": "Purchasing Manual, May 2020 (older)",
+    "date": "2020-05",
+    "link": "https://www.davie-fl.gov/DocumentCenter/View/12248/Purchasing-Manual-Revised-May-9th-2020",
+    "how": "Found by search, not opened"
+   },
+   {
+    "title": "Purchasing Manual, August 2019 (older)",
+    "date": "2019-08-28",
+    "link": "https://www.davie-fl.gov/DocumentCenter/View/9367/Purchasing-Manual-Final-Version-8-28-19",
+    "how": "Found by search, not opened"
+   },
+   {
+    "title": "How to do Business with the Town of Davie",
+    "date": "",
+    "link": "https://davie-fl.gov/DocumentCenter/View/5302/How-To-Do-Business-With-The-Town-of-Davie?bidId=",
+    "how": "Found by search, not opened"
+   }
+  ],
+  "blocked": []
+ },
+ {
+  "metro": "Miami",
+  "agency": "City of Coral Springs",
+  "type": "city",
+  "county": "Broward",
+  "state": "FL",
+  "doc_title": "Vendor Handbook",
+  "doc_url": "https://www.coralsprings.gov/Government/Departments/Purchasing/Vendor-Handbook",
+  "doc_date": "no date shown",
+  "doc_number": "",
+  "read_date": "2026-12-26",
+  "limits": {
+   "no_quote_max": null,
+   "formal_from": 75000,
+   "board_above": 75000,
+   "old": false
+  },
+  "no_quote_limit": "No no-quote limit is stated. Buys under $1,000 are made with city purchasing cards.",
+  "quotes_rule": "$1,000 to $5,000: emailed quotes. $5,000 to $30,000: at least three informal quotes. The handbook answer did not show a separate rule for $30,000 to $75,000.",
+  "formal_rule": "Over $75,000: competitive sealed bids or competitive sealed proposals.",
+  "approver": "The City Commission approves awards over $75,000.",
+  "coops": "not found. The Vendor Handbook does not address it.",
+  "exceptions": "not found. The Vendor Handbook does not address it.",
+  "local_preference": "not found. The Vendor Handbook does not address it.",
+  "federal_rule": "not found. The Vendor Handbook does not address it.",
+  "note": "The handbook has no date.",
+  "personal_info": false,
+  "copyright": "",
+  "quotes": [
+   {
+    "topic": "No-quote limit",
+    "section": "Procurement Cards",
+    "page": "",
+    "text": "Procurements of less than $1,000 are made through Visa Procurement Cards issued to individual City employees.",
+    "link": "https://www.coralsprings.gov/Government/Departments/Purchasing/Vendor-Handbook"
+   },
+   {
+    "topic": "Quotes",
+    "section": "Email Quotes",
+    "page": "",
+    "text": "In Informal Quotation situations, the Purchasing Division obtains quotes by email for small purchases below $5,000.",
+    "link": "https://www.coralsprings.gov/Government/Departments/Purchasing/Vendor-Handbook"
+   },
+   {
+    "topic": "Formal bid",
+    "section": "Purchases Over $75,000",
+    "page": "",
+    "text": "For purchases over $75,000, the competitive sealed bidding or competitive sealed proposals method is used.",
+    "link": "https://www.coralsprings.gov/Government/Departments/Purchasing/Vendor-Handbook"
+   },
+   {
+    "topic": "Who approves",
+    "section": "Purchases Over $75,000",
+    "page": "",
+    "text": "Award of all bids or proposals over $75,000 must be approved by the City Commission.",
+    "link": "https://www.coralsprings.gov/Government/Departments/Purchasing/Vendor-Handbook"
+   }
+  ],
+  "not_found": [
+   "Piggyback rule",
+   "Exceptions",
+   "Local preference",
+   "Federal grant rule"
+  ],
+  "documents": [
+   {
+    "title": "Vendor Handbook",
+    "date": "",
+    "link": "https://www.coralsprings.gov/Government/Departments/Purchasing/Vendor-Handbook",
+    "how": "Read here; opens for anyone"
+   },
+   {
+    "title": "Purchasing page",
+    "date": "",
+    "link": "https://www.coralsprings.gov/Government/Departments/Purchasing",
+    "how": "Found by search, not opened"
+   }
+  ],
+  "blocked": []
+ },
+ {
+  "metro": "Miami",
+  "agency": "City of Miramar",
+  "type": "city",
+  "county": "Broward",
+  "state": "FL",
+  "doc_title": "",
+  "doc_url": "",
+  "doc_date": "",
+  "doc_number": "",
+  "read_date": "2026-12-26",
+  "limits": {
+   "no_quote_max": null,
+   "formal_from": null,
+   "board_above": null,
+   "old": false
+  },
+  "no_quote_limit": "not found. The Procurement page and the City Code and Policies page give no figures, and the city code is on a host that bars reading.",
+  "quotes_rule": "not found. The Procurement page and the City Code and Policies page give no figures, and the city code is on a host that bars reading.",
+  "formal_rule": "not found. The Procurement page and the City Code and Policies page give no figures, and the city code is on a host that bars reading.",
+  "approver": "not found. The Procurement page and the City Code and Policies page give no figures, and the city code is on a host that bars reading.",
+  "coops": "not found. The Procurement page and the City Code and Policies page give no figures, and the city code is on a host that bars reading.",
+  "exceptions": "not found. The Procurement page and the City Code and Policies page give no figures, and the city code is on a host that bars reading.",
+  "local_preference": "not found. The Procurement page and the City Code and Policies page give no figures, and the city code is on a host that bars reading.",
+  "federal_rule": "not found. The Procurement page and the City Code and Policies page give no figures, and the city code is on a host that bars reading.",
+  "note": "The Procurement Department says it buys under the city code, the Broward County code, state statutes and federal law.",
+  "personal_info": false,
+  "copyright": "",
+  "quotes": [],
+  "not_found": [
+   "All limits: only in the city code, which could not be opened"
+  ],
+  "documents": [
+   {
+    "title": "Procurement Department page",
+    "date": "",
+    "link": "https://www.miramarfl.gov/Departments/Procurement",
+    "how": "Read here; opens for anyone"
+   },
+   {
+    "title": "City Code and Policies page",
+    "date": "",
+    "link": "https://www.miramarfl.gov/Departments/Procurement/City-Code-Policies",
+    "how": "Read here; opens for anyone"
+   },
+   {
+    "title": "City Code Chapter 2, Article XII, Procurement",
+    "date": "",
+    "link": "https://library.municode.com/fl/miramar/codes/code_of_ordinances?nodeId=SPAADRE_CH2AD_ARTXIIPR",
+    "how": "Save by hand: the code host bars AI readers"
+   }
+  ],
+  "blocked": [
+   {
+    "link": "https://library.municode.com/fl/miramar/codes/code_of_ordinances?nodeId=SPAADRE_CH2AD_ARTXIIPR",
+    "reason": "code host bars AI readers"
+   }
+  ]
+ },
+ {
+  "metro": "Miami",
+  "agency": "Miami Dade College",
+  "type": "college district",
+  "county": "Miami-Dade",
+  "state": "FL",
+  "doc_title": "Procedure 6000, Procurement of Goods and Services",
+  "doc_url": "https://www.mdc.edu/procedures/Chapter6/6000.pdf",
+  "doc_date": "2023-01-18",
+  "doc_number": "6000",
+  "read_date": "2026-12-26",
+  "limits": {
+   "no_quote_max": null,
+   "formal_from": null,
+   "board_above": null,
+   "old": false
+  },
+  "no_quote_limit": "One quote is needed for any buy up to Category One. The procedure names the state category, not a dollar amount. Staff may use a purchasing card under $1,000.",
+  "quotes_rule": "Three quotes above Category One and up to Category Three.",
+  "formal_rule": "Competitive solicitation above Category Three. The dollar amount is the one in state law, Section 287.017, and is not printed in the procedure.",
+  "approver": "The College President or designee approves buys over Category Three, with monthly reports to the Board. The District Board of Trustees approves awards over Category Five.",
+  "coops": "Purchasing may use state contracts and contracts of other Florida community colleges and universities, school boards and counties without its own bid.",
+  "exceptions": "Competitive solicitation does not apply where the law gives an exception. The Purchasing Department decides exceptions to the three-quote rule.",
+  "local_preference": "not found. The documents opened do not say.",
+  "federal_rule": "Federal buys follow 2 CFR Part 200. Above the micro-purchase threshold and up to the simplified acquisition threshold: two or more quotes. Above that: a formal competitive process, advertised in a newspaper or on the college website.",
+  "note": "The limits are set by reference to the category amounts in Section 287.017, Florida Statutes, so they move with state law.",
+  "personal_info": false,
+  "copyright": "",
+  "quotes": [
+   {
+    "topic": "No-quote limit",
+    "section": "II.D.1.i",
+    "page": "3",
+    "text": "One quote is required for all purchases that do not exceed Category One.",
+    "link": "https://www.mdc.edu/procedures/Chapter6/6000.pdf"
+   },
+   {
+    "topic": "Formal bid",
+    "section": "II.D.1",
+    "page": "3",
+    "text": "competitive solicitations are required when purchasing services and commodities which exceed Category Three.",
+    "link": "https://www.mdc.edu/procedures/Chapter6/6000.pdf"
+   },
+   {
+    "topic": "Who approves",
+    "section": "II.D.1.iii",
+    "page": "3",
+    "text": "The College President or designee must approve all purchases which exceed Category Three.",
+    "link": "https://www.mdc.edu/procedures/Chapter6/6000.pdf"
+   },
+   {
+    "topic": "Federal money",
+    "section": "II.D.2.ii",
+    "page": "4",
+    "text": "Purchases that exceed the simplified acquisition threshold require a formal competitive selection process.",
+    "link": "https://www.mdc.edu/procedures/Chapter6/6000.pdf"
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "Procurement process page",
+    "page": "",
+    "text": "State contracts, other Florida Community College or University contracts, School Board contracts, and County contracts.",
+    "link": "https://mdc.edu/purchasing/procurement-process/"
+   }
+  ],
+  "not_found": [
+   "Dollar amounts in the college's own words",
+   "Local preference"
+  ],
+  "documents": [
+   {
+    "title": "Procedure 6000, Procurement of Goods and Services",
+    "date": "2023-01-18",
+    "link": "https://www.mdc.edu/procedures/Chapter6/6000.pdf",
+    "how": "Read here; opens for anyone"
+   },
+   {
+    "title": "Procurement process page",
+    "date": "",
+    "link": "https://mdc.edu/purchasing/procurement-process/",
+    "how": "Read here; opens for anyone"
+   },
+   {
+    "title": "Procedure 6010",
+    "date": "",
+    "link": "https://www.mdc.edu/procedures/Chapter6/6010.pdf",
+    "how": "Found by search, not opened"
+   },
+   {
+    "title": "Procedure 6300",
+    "date": "",
+    "link": "https://www.mdc.edu/procedures/Chapter6/6300.pdf",
+    "how": "Found by search, not opened"
+   },
+   {
+    "title": "Procedure 6520",
+    "date": "",
+    "link": "https://www.mdc.edu/procedures/Chapter6/6520.pdf",
+    "how": "Found by search, not opened"
+   },
+   {
+    "title": "Purchase Order Terms and Conditions 2022",
+    "date": "",
+    "link": "https://mdc.edu/media/miami-dade-college/purchasing/documents/PO_Terms_and_Conditions_2022.pdf",
+    "how": "Found by search, not opened"
+   }
+  ],
+  "blocked": []
+ },
+ {
+  "metro": "Miami",
+  "agency": "Memorial Healthcare System (South Broward Hospital District)",
+  "type": "hospital",
+  "county": "Broward",
+  "state": "FL",
+  "doc_title": "Business and Procurement Code",
+  "doc_url": "https://www.mhs.net/-/media/mhs/files/about-us/rfps/vendor/memorial-business-and-procurement-code.pdf",
+  "doc_date": "no date seen",
+  "doc_number": "",
+  "read_date": "2026-12-26",
+  "limits": {
+   "no_quote_max": null,
+   "formal_from": null,
+   "board_above": null,
+   "old": false
+  },
+  "no_quote_limit": "not found. The code sets one procurement threshold, not a small purchase limit, in the part read.",
+  "quotes_rule": "not found. The part read sets no quote count below the procurement threshold.",
+  "formal_rule": "The competitive solicitation process applies at or above the Procurement Threshold, which is 0.1 percent of the prior fiscal year's net patient revenue as set by the Board. Totals are counted over five-year contract periods. No dollar figure is printed.",
+  "approver": "The Chief Procurement Officer approves purchases under the code. Some waivers at or above the threshold (impracticality, legacy, sole source or brand, standardization) need Board approval. Emergency buys at or above it are reported to and ratified by the Board.",
+  "coops": "Cooperative purchasing programs, including state term contracts, are allowed with Chief Procurement Officer approval. Group purchasing organizations and piggybacking on a competitively awarded government contract are also allowed.",
+  "exceptions": "Twenty-two categories are exempt, including legal, physician and utility services. The Board may waive the process when it finds that is in Memorial's best interest.",
+  "local_preference": "Applies preferences the law requires, including the Florida business preference in Section 287.084, Florida Statutes. No separate local preference was seen.",
+  "federal_rule": "Bid waivers may be used with federal money only when the grant terms allow. Federal awards must follow 45 CFR Part 75 and the award terms.",
+  "note": "The dollar value of the threshold changes each year and is not in the code.",
+  "personal_info": false,
+  "copyright": "",
+  "quotes": [
+   {
+    "topic": "Formal bid",
+    "section": "II.51",
+    "page": "4",
+    "text": "equal to 0.1% of the previous fiscal year's net patient revenue",
+    "link": "https://www.mhs.net/-/media/mhs/files/about-us/rfps/vendor/memorial-business-and-procurement-code.pdf"
+   },
+   {
+    "topic": "Formal bid",
+    "section": "V.B",
+    "page": "7",
+    "text": "Contracts may only be let after engaging in the Competitive Solicitation Process",
+    "link": "https://www.mhs.net/-/media/mhs/files/about-us/rfps/vendor/memorial-business-and-procurement-code.pdf"
+   },
+   {
+    "topic": "Who approves",
+    "section": "III",
+    "page": "6",
+    "text": "the authority to approve all Procurements for Commodities or Services subject to this Code is hereby vested in the CPO",
+    "link": "https://www.mhs.net/-/media/mhs/files/about-us/rfps/vendor/memorial-business-and-procurement-code.pdf"
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "VI.B.1(f)",
+    "page": "16",
+    "text": "utilizing an existing and competitively awarded Contract of a Government Entity",
+    "link": "https://www.mhs.net/-/media/mhs/files/about-us/rfps/vendor/memorial-business-and-procurement-code.pdf"
+   },
+   {
+    "topic": "Local preference",
+    "section": "V.D.6",
+    "page": "9",
+    "text": "preference to Florida businesses under § 287.084, Fla. Stat.",
+    "link": "https://www.mhs.net/-/media/mhs/files/about-us/rfps/vendor/memorial-business-and-procurement-code.pdf"
+   },
+   {
+    "topic": "Federal money",
+    "section": "VI.B",
+    "page": "14",
+    "text": "may be used only when such federal grant or conditions to use federal funds permit such use",
+    "link": "https://www.mhs.net/-/media/mhs/files/about-us/rfps/vendor/memorial-business-and-procurement-code.pdf"
+   }
+  ],
+  "not_found": [
+   "Dollar value of the procurement threshold",
+   "Quote rule below the threshold"
+  ],
+  "documents": [
+   {
+    "title": "Business and Procurement Code",
+    "date": "",
+    "link": "https://www.mhs.net/-/media/mhs/files/about-us/rfps/vendor/memorial-business-and-procurement-code.pdf",
+    "how": "Read here; opens for anyone"
+   },
+   {
+    "title": "Board Policy Manual",
+    "date": "",
+    "link": "https://www.mhs.net/-/media/mhs/files/about-us/board-policy-manual.pdf",
+    "how": "Found by search, not opened"
+   },
+   {
+    "title": "Vendor Information page",
+    "date": "",
+    "link": "https://www.mhs.net/about/vendors",
+    "how": "Found by search, not opened"
+   },
+   {
+    "title": "RFP forms",
+    "date": "",
+    "link": "https://www.mhs.net/-/media/mhs/files/about-us/rfps/vendor/all-rfp-forms-12325.pdf",
+    "how": "Found by search, not opened"
+   }
+  ],
+  "blocked": []
+ },
+ {
+  "metro": "Miami",
+  "agency": "Broward Metropolitan Planning Organization",
+  "type": "regional council",
+  "county": "Broward",
+  "state": "FL",
+  "doc_title": "Procurement Rules",
+  "doc_url": "https://www.browardmpo.org/images/WorkingWithMPO/BMPO_Board_Approved_Procurement_Rules_3.14.24.pdf",
+  "doc_date": "2024-03-14",
+  "doc_number": "",
+  "read_date": "2026-12-26",
+  "limits": {
+   "no_quote_max": 5000,
+   "formal_from": 35000,
+   "board_above": 250000,
+   "old": false
+  },
+  "no_quote_limit": "Micro purchases up to $5,000 may be authorized by the Executive Director without multiple quotes, if the price is fair and reasonable.",
+  "quotes_rule": "$5,001 to $35,000: at least two written quotes.",
+  "formal_rule": "Formal competitive procurement above $35,000.",
+  "approver": "Executive Director up to $35,000. Executive Committee above $35,000. MPO Board above $250,000. The Executive Director may not go over $100,000 a year with one vendor without the Committee or Board.",
+  "coops": "May use bids awarded by other governments or cooperatives while that contract is in force, if the first award was openly bid. May also buy from State of Florida contracts and schedules.",
+  "exceptions": "Sole source, emergency, piggyback, software renewals, postage, real property, borrowing, existing maintenance agreements and task orders under continuing contracts.",
+  "local_preference": "No local preference appears in the rules read.",
+  "federal_rule": "The rules cover all money, federal included. Federal rules control in a conflict unless the state or local rule is stricter. Contracts with FTA or FHWA money must follow federal law and the MPO's DBE, Title VI and language access plans.",
+  "note": "",
+  "personal_info": false,
+  "copyright": "",
+  "quotes": [
+   {
+    "topic": "No-quote limit",
+    "section": "Ch. 4, (4)(a)",
+    "page": "12",
+    "text": "Micro Purchases may be authorized by the Executive Director for Supplies and Services",
+    "link": "https://www.browardmpo.org/images/WorkingWithMPO/BMPO_Board_Approved_Procurement_Rules_3.14.24.pdf"
+   },
+   {
+    "topic": "Quotes",
+    "section": "Ch. 4, (5)(b)",
+    "page": "13",
+    "text": "Small Purchases shall require, at a minimum, two written quotations from prospective vendors.",
+    "link": "https://www.browardmpo.org/images/WorkingWithMPO/BMPO_Board_Approved_Procurement_Rules_3.14.24.pdf"
+   },
+   {
+    "topic": "Formal bid",
+    "section": "Ch. 4, (6)",
+    "page": "13",
+    "text": "Formal competitive Procurement procedures are used for the Procurement of Supplies or Services",
+    "link": "https://www.browardmpo.org/images/WorkingWithMPO/BMPO_Board_Approved_Procurement_Rules_3.14.24.pdf"
+   },
+   {
+    "topic": "Who approves",
+    "section": "Ch. 3, (1)(a)",
+    "page": "9",
+    "text": "The MPO Board shall approve Contracts exceeding $250,000.",
+    "link": "https://www.browardmpo.org/images/WorkingWithMPO/BMPO_Board_Approved_Procurement_Rules_3.14.24.pdf"
+   },
+   {
+    "topic": "Who approves",
+    "section": "Ch. 3, (1)(b)",
+    "page": "9",
+    "text": "The MPO Executive Committee shall approve Contracts exceeding $35,000.",
+    "link": "https://www.browardmpo.org/images/WorkingWithMPO/BMPO_Board_Approved_Procurement_Rules_3.14.24.pdf"
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "Ch. 3, (3)(e)",
+    "page": "11",
+    "text": "an open and free competitive Bid system",
+    "link": "https://www.browardmpo.org/images/WorkingWithMPO/BMPO_Board_Approved_Procurement_Rules_3.14.24.pdf"
+   }
+  ],
+  "not_found": [],
+  "documents": [
+   {
+    "title": "Procurement Rules, March 14, 2024",
+    "date": "2024-03-14",
+    "link": "https://www.browardmpo.org/images/WorkingWithMPO/BMPO_Board_Approved_Procurement_Rules_3.14.24.pdf",
+    "how": "Read here; opens for anyone"
+   },
+   {
+    "title": "Procurement Rules, final board approved copy",
+    "date": "2024-03-14",
+    "link": "https://browardmpo.org/images/WorkingWithMPO/BMPO_Final_Board_Approved_Procurement_Rules_cb_3.14.24_1.pdf",
+    "how": "Found by search, not opened"
+   },
+   {
+    "title": "Procurement Rules, July 2021 (older)",
+    "date": "2021-07-08",
+    "link": "https://www.browardmpo.org/images/WorkingWithMPO/20210708-procurementrules.pdf",
+    "how": "Found by search, not opened"
+   },
+   {
+    "title": "Procurement Rules page",
+    "date": "",
+    "link": "https://browardmpo.org/procurement/procurement-code",
+    "how": "Found by search, not opened"
+   },
+   {
+    "title": "Amendment authorizing member services, November 2017",
+    "date": "2017-11-07",
+    "link": "https://browardmpo.org/images/BMPO_Procurement_Amd._-_Authorize_Members_Services_FNL_-_11.7.17.pdf",
+    "how": "Found by search, not opened"
+   }
+  ],
+  "blocked": []
+ },
+ {
+  "metro": "Miami",
+  "agency": "Palm Beach Transportation Planning Agency",
+  "type": "regional council",
+  "county": "Palm Beach",
+  "state": "FL",
+  "doc_title": "Procurement Policy",
+  "doc_url": "https://palmbeachtpa.org/wp-content/uploads/2024/04/2024.03.21-TPA-Procurement-Policy.pdf",
+  "doc_date": "2024-03-21",
+  "doc_number": "",
+  "read_date": "2026-12-26",
+  "limits": {
+   "no_quote_max": null,
+   "formal_from": 35000,
+   "board_above": 35000,
+   "old": false
+  },
+  "no_quote_limit": "No no-quote limit. Buys up to $1,000 still need two published or solicited quotes, though the Executive Director may waive this.",
+  "quotes_rule": "$1,000 to $10,000: three solicited quotes. The rule between $10,000 and $35,000 was not in the answer read.",
+  "formal_rule": "Competitive solicitation above an estimated $35,000.",
+  "approver": "Executive Director below $35,000. TPA Governing Board above $35,000.",
+  "coops": "May piggyback on or buy from existing contracts held by other governments or associations (Section 4).",
+  "exceptions": "Items listed in Appendix A, page 28, may be bought without the competitive process.",
+  "local_preference": "No local preference. A certified minority business wins a tie.",
+  "federal_rule": "Federal requirements come first when federal money is used, unless the state or local rule is stricter.",
+  "note": "The agency web address now sends readers to palmbeachmpo.org. The policy still opened at the older address.",
+  "personal_info": false,
+  "copyright": "",
+  "quotes": [
+   {
+    "topic": "No-quote limit",
+    "section": "3.I",
+    "page": "9",
+    "text": "Purchases not exceeding one thousand dollars ($1,000) require two (2) published or solicited quotes.",
+    "link": "https://palmbeachtpa.org/wp-content/uploads/2024/04/2024.03.21-TPA-Procurement-Policy.pdf"
+   },
+   {
+    "topic": "Quotes",
+    "section": "3.I",
+    "page": "9",
+    "text": "require three (3) solicited quotes",
+    "link": "https://palmbeachtpa.org/wp-content/uploads/2024/04/2024.03.21-TPA-Procurement-Policy.pdf"
+   },
+   {
+    "topic": "Formal bid",
+    "section": "3.K.1",
+    "page": "11",
+    "text": "with an estimated price exceeding thirty-five thousand dollars ($35,000)",
+    "link": "https://palmbeachtpa.org/wp-content/uploads/2024/04/2024.03.21-TPA-Procurement-Policy.pdf"
+   },
+   {
+    "topic": "Who approves",
+    "section": "1, Table 1",
+    "page": "3",
+    "text": "Greater than $35,000 TPA Governing Board.",
+    "link": "https://palmbeachtpa.org/wp-content/uploads/2024/04/2024.03.21-TPA-Procurement-Policy.pdf"
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "4",
+    "page": "20",
+    "text": "Goods and/or services that may be piggybacked or purchased using an existing contract.",
+    "link": "https://palmbeachtpa.org/wp-content/uploads/2024/04/2024.03.21-TPA-Procurement-Policy.pdf"
+   },
+   {
+    "topic": "Federal money",
+    "section": "1",
+    "page": "3",
+    "text": "federal requirements take precedence unless state or local requirements are more stringent",
+    "link": "https://palmbeachtpa.org/wp-content/uploads/2024/04/2024.03.21-TPA-Procurement-Policy.pdf"
+   }
+  ],
+  "not_found": [
+   "Quote rule from $10,000 to $35,000"
+  ],
+  "documents": [
+   {
+    "title": "Procurement Policy, March 21, 2024",
+    "date": "2024-03-21",
+    "link": "https://palmbeachtpa.org/wp-content/uploads/2024/04/2024.03.21-TPA-Procurement-Policy.pdf",
+    "how": "Read here; opens for anyone"
+   },
+   {
+    "title": "Procurement Policy, 2022 (older)",
+    "date": "2022-08",
+    "link": "https://palmbeachtpa.org/wp-content/uploads/2022/08/TPA_Procurement_Policy.pdf",
+    "how": "Found by search, not opened"
+   }
+  ],
+  "blocked": []
+ },
+ {
+  "metro": "Miami",
+  "agency": "City of Palm Beach Gardens",
+  "type": "city",
+  "county": "Palm Beach",
+  "state": "FL",
+  "doc_title": "Procurement Policy and Procedures Manual",
+  "doc_url": "https://www.pbgfl.gov/DocumentCenter/View/22084/Procurement-Policy-and-Procedures-Manual--082025",
+  "doc_date": "2025-08",
+  "doc_number": "",
+  "read_date": "2026-12-26",
+  "limits": {
+   "no_quote_max": 25000,
+   "formal_from": 65000,
+   "board_above": null,
+   "old": false
+  },
+  "no_quote_limit": "Buys of $25,000 or less should generally go on the city purchasing card. No quote is stated for them.",
+  "quotes_rule": "Over $25,000 and up to $65,000: a requisition and a documented effort to get three written quotes, asking at least four vendors.",
+  "formal_rule": "Over $65,000: formal bids or proposals.",
+  "approver": "The City Manager signs within the authority set by Ordinance 13, 2022. The City Council approves above it. The manual does not print the dollar figure.",
+  "coops": "May piggyback on state, county or other municipal bids within the approval limits. The requisition names the vendor, contract number and contracting body. Allowed when an existing city contract does not already offer a lower price.",
+  "exceptions": "Exempt items include legal services, training and management services, some technology bought straight from the maker, purchases from other governments or nonprofits, and specialized staffing.",
+  "local_preference": "No price preference. The city encourages local, minority and small businesses to bid.",
+  "federal_rule": "Federally funded buys follow 2 CFR 200.318 through 200.326.",
+  "note": "",
+  "personal_info": false,
+  "copyright": "",
+  "quotes": [
+   {
+    "topic": "Formal bid",
+    "section": "Purchases over $65,000",
+    "page": "21",
+    "text": "For all purchases greater than $65,000, formal bids or proposals shall be obtained.",
+    "link": "https://www.pbgfl.gov/DocumentCenter/View/22084/Procurement-Policy-and-Procedures-Manual--082025"
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "Access contracts",
+    "page": "34",
+    "text": "provided the goods or services are not available through an existing City contract at a lower price",
+    "link": "https://www.pbgfl.gov/DocumentCenter/View/22084/Procurement-Policy-and-Procedures-Manual--082025"
+   },
+   {
+    "topic": "Exceptions",
+    "section": "Exemptions",
+    "page": "12-13",
+    "text": "Certain purchases made by the City are exempt from the competitive processes outlined in this Manual.",
+    "link": "https://www.pbgfl.gov/DocumentCenter/View/22084/Procurement-Policy-and-Procedures-Manual--082025"
+   },
+   {
+    "topic": "Federal money",
+    "section": "Federal funds",
+    "page": "13",
+    "text": "shall be procured in accordance with the current guidelines and procedures in 2 CFR §200.318 through §200.326.",
+    "link": "https://www.pbgfl.gov/DocumentCenter/View/22084/Procurement-Policy-and-Procedures-Manual--082025"
+   }
+  ],
+  "not_found": [
+   "Dollar line for City Council approval"
+  ],
+  "documents": [
+   {
+    "title": "Procurement Policy and Procedures Manual",
+    "date": "2025-08",
+    "link": "https://www.pbgfl.gov/DocumentCenter/View/22084/Procurement-Policy-and-Procedures-Manual--082025",
+    "how": "Read here; opens for anyone"
+   }
+  ],
+  "blocked": []
+ },
+ {
+  "metro": "Miami",
+  "agency": "Broward County Housing Authority",
+  "type": "housing",
+  "county": "Broward",
+  "state": "FL",
+  "doc_title": "Procurement Policy",
+  "doc_url": "https://bchafl.org/wp-content/uploads/2024/06/BCHA-Procurement-Policy-rev-2-21-23-Final.pdf",
+  "doc_date": "2023-02-21",
+  "doc_number": "",
+  "read_date": "2026-12-26",
+  "limits": {
+   "no_quote_max": 10000,
+   "formal_from": 100000,
+   "board_above": 100000,
+   "old": false
+  },
+  "no_quote_limit": "Micro purchases up to $10,000 use the simple micro purchase procedure.",
+  "quotes_rule": "Above $10,000 and up to $100,000: at least three quotes.",
+  "formal_rule": "Sealed bidding above the $100,000 small purchase limit.",
+  "approver": "The Chief Executive Officer is the contracting officer. The Board approves contracts where the base amount or any option is over $100,000, and sealed bid contracts.",
+  "coops": "May enter state or local cooperative or intergovernmental agreements to buy common supplies.",
+  "exceptions": "Sole source only when a competitive award is not feasible. Section 8 voucher administrative fees are outside the policy.",
+  "local_preference": "No local preference. Geographic limits are to be avoided unless federal law requires or encourages them.",
+  "federal_rule": "The whole policy is written to HUD rules, including HUD Handbook 7460.8. The authority certifies its own policy as meeting federal rules.",
+  "note": "",
+  "personal_info": false,
+  "copyright": "",
+  "quotes": [
+   {
+    "topic": "No-quote limit",
+    "section": "IV, Micro Purchase Procedures",
+    "page": "",
+    "text": "For any purchase not exceeding $10,000, BCHA will use the micro purchase procedure.",
+    "link": "https://bchafl.org/wp-content/uploads/2024/06/BCHA-Procurement-Policy-rev-2-21-23-Final.pdf"
+   },
+   {
+    "topic": "Quotes",
+    "section": "IV, Small Purchase Procedures",
+    "page": "",
+    "text": "BCHA shall obtain a minimum of three (3) quotes.",
+    "link": "https://bchafl.org/wp-content/uploads/2024/06/BCHA-Procurement-Policy-rev-2-21-23-Final.pdf"
+   },
+   {
+    "topic": "Formal bid",
+    "section": "IV, Sealed Bids",
+    "page": "",
+    "text": "Sealed bidding shall be used for all contracts that exceed the small purchase threshold.",
+    "link": "https://bchafl.org/wp-content/uploads/2024/06/BCHA-Procurement-Policy-rev-2-21-23-Final.pdf"
+   },
+   {
+    "topic": "Who approves",
+    "section": "XIII",
+    "page": "",
+    "text": "All contracts where the base contract amount or any option exceeds One Hundred Thousand Dollars ($100,000)",
+    "link": "https://bchafl.org/wp-content/uploads/2024/06/BCHA-Procurement-Policy-rev-2-21-23-Final.pdf"
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "IV, Cooperative Purchasing",
+    "page": "",
+    "text": "BCHA may enter into State and/or local cooperative or intergovernmental agreements to purchase or use common supplies.",
+    "link": "https://bchafl.org/wp-content/uploads/2024/06/BCHA-Procurement-Policy-rev-2-21-23-Final.pdf"
+   }
+  ],
+  "not_found": [],
+  "documents": [
+   {
+    "title": "Procurement Policy, revised February 21, 2023",
+    "date": "2023-02-21",
+    "link": "https://bchafl.org/wp-content/uploads/2024/06/BCHA-Procurement-Policy-rev-2-21-23-Final.pdf",
+    "how": "Read here; opens for anyone"
+   },
+   {
+    "title": "Doing Business with BCHA",
+    "date": "",
+    "link": "https://bchafl.org/doing-business-with-bchafl/",
+    "how": "Found by search, not opened"
+   }
+  ],
+  "blocked": []
+ },
+ {
+  "metro": "Miami",
+  "agency": "Palm Beach County Housing Authority",
+  "type": "housing",
+  "county": "Palm Beach",
+  "state": "FL",
+  "doc_title": "Procurement Policy, Policy No. 2",
+  "doc_url": "https://www.pbchafl.org/wp-content/uploads/PBCHA-Procurement-Policy-1.16.24.pdf",
+  "doc_date": "2021-01-14",
+  "doc_number": "Resolution 1015",
+  "read_date": "2026-12-26",
+  "limits": {
+   "no_quote_max": 10000,
+   "formal_from": 250000,
+   "board_above": 100000,
+   "old": true
+  },
+  "no_quote_limit": "Micro purchases up to $10,000. The cap is $2,000 for construction under Davis-Bacon.",
+  "quotes_rule": "Above that, quotes from an adequate number of sources, normally at least three. The small purchase limit is $250,000, or $60,000 for professional services.",
+  "formal_rule": "Sealed bidding above the small purchase limit: $250,000 for goods and other services.",
+  "approver": "The Executive Director handles procurement. The Board of Commissioners approves contracts over $100,000.",
+  "coops": "Encouraged to use state, local and shared agreements. Goods bought that way must have been procured under the 2 CFR 200 rules.",
+  "exceptions": "Section 8 administrative fees and some other income are outside the policy.",
+  "local_preference": "No strict local preference. The authority makes feasible efforts to use small, minority-owned and project-area businesses.",
+  "federal_rule": "Built on 2 CFR 200 and HUD Handbook 7460.8 Rev 2. Contracts carry the federal clauses.",
+  "note": "The file name says January 16, 2024, but the policy inside is dated January 14, 2021.",
+  "personal_info": false,
+  "copyright": "",
+  "quotes": [
+   {
+    "topic": "No-quote limit",
+    "section": "D.1.b",
+    "page": "8",
+    "text": "$10,000 or less for all other contracts, goods, and services.",
+    "link": "https://www.pbchafl.org/wp-content/uploads/PBCHA-Procurement-Policy-1.16.24.pdf"
+   },
+   {
+    "topic": "Quotes",
+    "section": "D.1.c.i",
+    "page": "8",
+    "text": "obtain price or rate quotes from an adequate number (normally at least 3) of qualified sources",
+    "link": "https://www.pbchafl.org/wp-content/uploads/PBCHA-Procurement-Policy-1.16.24.pdf"
+   },
+   {
+    "topic": "Formal bid",
+    "section": "D.2.a",
+    "page": "9",
+    "text": "Sealed bidding shall be used for all contracts that exceed the Small Purchase Threshold",
+    "link": "https://www.pbchafl.org/wp-content/uploads/PBCHA-Procurement-Policy-1.16.24.pdf"
+   },
+   {
+    "topic": "Who approves",
+    "section": "P.1",
+    "page": "25",
+    "text": "approval by the Board of Commissioners is needed for contracts in excess of $100,000",
+    "link": "https://www.pbchafl.org/wp-content/uploads/PBCHA-Procurement-Policy-1.16.24.pdf"
+   },
+   {
+    "topic": "Federal money",
+    "section": "K.2",
+    "page": "21",
+    "text": "All contracts will include mandatory contract clauses as required by 2 CFR 200",
+    "link": "https://www.pbchafl.org/wp-content/uploads/PBCHA-Procurement-Policy-1.16.24.pdf"
+   }
+  ],
+  "not_found": [],
+  "documents": [
+   {
+    "title": "Procurement Policy",
+    "date": "2021-01-14",
+    "link": "https://www.pbchafl.org/wp-content/uploads/PBCHA-Procurement-Policy-1.16.24.pdf",
+    "how": "Read here; opens for anyone"
+   },
+   {
+    "title": "Procurement Policy (other copy)",
+    "date": "",
+    "link": "https://www.pbchafl.org/wp-content/uploads/PBCHA-Procurement-Policy.pdf",
+    "how": "Found by search, not opened"
+   },
+   {
+    "title": "Business page",
+    "date": "",
+    "link": "https://www.pbchafl.org/partnering-with-us/business/",
+    "how": "Found by search, not opened"
+   }
+  ],
+  "blocked": []
+ },
+ {
+  "metro": "Miami",
+  "agency": "City of Sunrise",
+  "type": "city",
+  "county": "Broward",
+  "state": "FL",
+  "doc_title": "The Procurement Process",
+  "doc_url": "https://www.sunrisefl.gov/departments-services/purchasing/the-procurement-process",
+  "doc_date": "no date shown",
+  "doc_number": "",
+  "read_date": "2026-12-26",
+  "limits": {
+   "no_quote_max": null,
+   "formal_from": 25000,
+   "board_above": 25000,
+   "old": true
+  },
+  "no_quote_limit": "No no-quote limit. The department asks for written quotes even up to $2,499.99.",
+  "quotes_rule": "Up to $2,499.99: the department gets written quotes and the Purchasing Director approves. $2,500 to $24,999.99: the Purchasing Division issues the request for quotes and the Purchasing Director authorizes the best offer.",
+  "formal_rule": "Over $24,999.99: advertised sealed bids or proposals.",
+  "approver": "Purchasing Director up to $24,999.99. City Commission above that.",
+  "coops": "not found. The Procurement Process page does not cover it.",
+  "exceptions": "not found. The Procurement Process page does not cover it.",
+  "local_preference": "not found. The Procurement Process page does not cover it.",
+  "federal_rule": "not found. The Procurement Process page does not cover it.",
+  "note": "The page has no date, so the figures may be out of date.",
+  "personal_info": false,
+  "copyright": "",
+  "quotes": [
+   {
+    "topic": "Who approves",
+    "section": "Formal bids and proposals",
+    "page": "",
+    "text": "The best offer is determined and authorized by the City Commission.",
+    "link": "https://www.sunrisefl.gov/departments-services/purchasing/the-procurement-process"
+   },
+   {
+    "topic": "Quotes",
+    "section": "Quotations",
+    "page": "",
+    "text": "The best offer is determined and authorized by the Purchasing Director.",
+    "link": "https://www.sunrisefl.gov/departments-services/purchasing/the-procurement-process"
+   }
+  ],
+  "not_found": [
+   "Piggyback rule",
+   "Exceptions",
+   "Local preference",
+   "Federal grant rule"
+  ],
+  "documents": [
+   {
+    "title": "The Procurement Process",
+    "date": "",
+    "link": "https://www.sunrisefl.gov/departments-services/purchasing/the-procurement-process",
+    "how": "Read here; opens for anyone"
+   },
+   {
+    "title": "Solicitation Process Procedure",
+    "date": "",
+    "link": "https://www.sunrisefl.gov/departments-services/purchasing/solicitation-process-procedure",
+    "how": "Found by search, not opened"
+   },
+   {
+    "title": "Purchasing page",
+    "date": "",
+    "link": "https://www.sunrisefl.gov/departments-services/purchasing",
+    "how": "Found by search, not opened"
+   },
+   {
+    "title": "Requests for Quotation",
+    "date": "",
+    "link": "https://www.sunrisefl.gov/departments-services/purchasing/requests-for-quotation",
+    "how": "Found by search, not opened"
+   },
+   {
+    "title": "Vendor Information",
+    "date": "",
+    "link": "https://www.sunrisefl.gov/departments-services/finance-administrative-services/purchasing/vendor-information",
+    "how": "Found by search, not opened"
+   }
+  ],
+  "blocked": []
+ },
+ {
+  "metro": "Miami",
+  "agency": "City of Coral Gables",
+  "type": "city",
+  "county": "Miami-Dade",
+  "state": "FL",
+  "doc_title": "Vendor Information Guide",
+  "doc_url": "https://www.coralgables.com/department/procurement/vendor-information-guide",
+  "doc_date": "no date shown",
+  "doc_number": "",
+  "read_date": "2026-12-26",
+  "limits": {
+   "no_quote_max": 1000,
+   "formal_from": 25000,
+   "board_above": null,
+   "old": false
+  },
+  "no_quote_limit": "Under $1,000 the department may buy without competition.",
+  "quotes_rule": "Over $1,000 and under $10,000: three verbal quotes. Over $10,000 and under $25,000: at least three written quotes.",
+  "formal_rule": "$25,000 or more: bids and proposals prepared by Procurement and posted online.",
+  "approver": "not found. The Vendor Information Guide does not cover it.",
+  "coops": "not found. The Vendor Information Guide does not cover it.",
+  "exceptions": "not found. The Vendor Information Guide does not cover it.",
+  "local_preference": "not found. The Vendor Information Guide does not cover it.",
+  "federal_rule": "not found. The Vendor Information Guide does not cover it.",
+  "note": "The guide has no date.",
+  "personal_info": false,
+  "copyright": "",
+  "quotes": [
+   {
+    "topic": "No-quote limit",
+    "section": "Vendor Information Guide",
+    "page": "",
+    "text": "Purchases that can be secured by the user department without competition for under $1,000.",
+    "link": "https://www.coralgables.com/department/procurement/vendor-information-guide"
+   },
+   {
+    "topic": "Quotes",
+    "section": "Vendor Information Guide",
+    "page": "",
+    "text": "Over $10,000 and under $25,000, these bids require at least three quotes.",
+    "link": "https://www.coralgables.com/department/procurement/vendor-information-guide"
+   },
+   {
+    "topic": "Formal bid",
+    "section": "Vendor Information Guide",
+    "page": "",
+    "text": "valued at $25,000 or more are prepared by the Procurement Department.",
+    "link": "https://www.coralgables.com/department/procurement/vendor-information-guide"
+   }
+  ],
+  "not_found": [
+   "City Commission approval line",
+   "Piggyback rule",
+   "Exceptions",
+   "Local preference",
+   "Federal grant rule"
+  ],
+  "documents": [
+   {
+    "title": "Vendor Information Guide",
+    "date": "",
+    "link": "https://www.coralgables.com/department/procurement/vendor-information-guide",
+    "how": "Read here; opens for anyone"
+   },
+   {
+    "title": "How to do Business Brochure",
+    "date": "",
+    "link": "https://www.coralgables.com/sites/default/files/mediaexport/Procurement/Supplier%20Services/How%20to%20do%20Business%20Brochure.pdf",
+    "how": "Found by search, not opened"
+   },
+   {
+    "title": "Buy American Ordinance 2016-30",
+    "date": "2016",
+    "link": "https://www.coralgables.com/sites/default/files/mediaexport/Procurement/Supplier%20Services/Buy%20American%20Ordinance%202016-30.pdf",
+    "how": "Found by search, not opened"
+   },
+   {
+    "title": "Procurement and Purchasing Card Internal Audit",
+    "date": "",
+    "link": "https://www.coralgables.com/sites/default/files/mediaexport/Finance/Management%20Budget%20%20Compliance/Procurement%20and%20Purchasing%20Card%20Internal%20Audit%20Final%20Report.pdf",
+    "how": "Found by search, not opened"
+   },
+   {
+    "title": "Supplier Services",
+    "date": "",
+    "link": "https://www.coralgables.com/department/procurement/services/supplier-services",
+    "how": "Found by search, not opened"
+   }
+  ],
+  "blocked": []
+ },
+ {
+  "metro": "Miami",
+  "agency": "City of Doral",
+  "type": "city",
+  "county": "Miami-Dade",
+  "state": "FL",
+  "doc_title": "How to do Business with City of Doral",
+  "doc_url": "https://www.cityofdoral.com/Departments/Procurement-and-Asset-Management-Department/How-to-do-Business-with-City-of-Doral",
+  "doc_date": "no date shown",
+  "doc_number": "",
+  "read_date": "2026-12-26",
+  "limits": {
+   "no_quote_max": null,
+   "formal_from": 50000,
+   "board_above": null,
+   "old": false
+  },
+  "no_quote_limit": "No no-quote limit. The city seeks at least one quote up to $30,000.",
+  "quotes_rule": "Up to $30,000: at least one quote. $30,000 to $50,000: three written quotes.",
+  "formal_rule": "Over $50,000: sealed formal bid.",
+  "approver": "not found. The How to do Business page does not cover it.",
+  "coops": "not found. The How to do Business page does not cover it.",
+  "exceptions": "The page says exemptions in the code, time, and sole or single source items may change the limits. It gives no detail.",
+  "local_preference": "not found. The How to do Business page does not cover it.",
+  "federal_rule": "not found. The How to do Business page does not cover it.",
+  "note": "The page has no date.",
+  "personal_info": false,
+  "copyright": "",
+  "quotes": [
+   {
+    "topic": "Quotes",
+    "section": "How to do Business",
+    "page": "",
+    "text": "we will seek to obtain at least one quotation for goods or services up to $30,000.00.",
+    "link": "https://www.cityofdoral.com/Departments/Procurement-and-Asset-Management-Department/How-to-do-Business-with-City-of-Doral"
+   },
+   {
+    "topic": "Quotes",
+    "section": "How to do Business",
+    "page": "",
+    "text": "we will obtain three written quotations for goods or services priced from $30,000.00-$50,000.00.",
+    "link": "https://www.cityofdoral.com/Departments/Procurement-and-Asset-Management-Department/How-to-do-Business-with-City-of-Doral"
+   },
+   {
+    "topic": "Formal bid",
+    "section": "How to do Business",
+    "page": "",
+    "text": "Anything in excess of $50,000 must be through the sealed formal bid process.",
+    "link": "https://www.cityofdoral.com/Departments/Procurement-and-Asset-Management-Department/How-to-do-Business-with-City-of-Doral"
+   }
+  ],
+  "not_found": [
+   "City Council approval line",
+   "Piggyback rule",
+   "Local preference",
+   "Federal grant rule"
+  ],
+  "documents": [
+   {
+    "title": "How to do Business with City of Doral",
+    "date": "",
+    "link": "https://www.cityofdoral.com/Departments/Procurement-and-Asset-Management-Department/How-to-do-Business-with-City-of-Doral",
+    "how": "Read here; opens for anyone"
+   },
+   {
+    "title": "Formal Bid Process",
+    "date": "",
+    "link": "https://www.cityofdoral.com/Departments/Procurement-and-Asset-Management-Department/Formal-Bid-Process",
+    "how": "Found by search, not opened"
+   },
+   {
+    "title": "Cone of Silence",
+    "date": "",
+    "link": "https://www.cityofdoral.com/Departments/Procurement-and-Asset-Management-Department/Cone-of-Silence",
+    "how": "Found by search, not opened"
+   }
+  ],
+  "blocked": []
+ },
+ {
+  "metro": "Miami",
+  "agency": "City of Delray Beach",
+  "type": "city",
+  "county": "Palm Beach",
+  "state": "FL",
+  "doc_title": "Purchasing FAQs",
+  "doc_url": "https://www.delraybeachfl.gov/government/city-departments/purchasing/faqs",
+  "doc_date": "no date shown",
+  "doc_number": "",
+  "read_date": "2026-12-26",
+  "limits": {
+   "no_quote_max": 5000,
+   "formal_from": 65000,
+   "board_above": null,
+   "old": false
+  },
+  "no_quote_limit": "Under $5,000 the department may buy by any reasonable means.",
+  "quotes_rule": "$5,000 to under $65,000: informal solicitation with at least three written quotes.",
+  "formal_rule": "Over $65,000: formal sealed solicitation.",
+  "approver": "not found. The Purchasing FAQ page does not cover it.",
+  "coops": "not found. The Purchasing FAQ page does not cover it.",
+  "exceptions": "Professional engineering services need a formal request for qualifications or proposals. Purchasing does not handle real estate deals. No list of exemptions was found.",
+  "local_preference": "None. The city says it is unable to grant preferences.",
+  "federal_rule": "not found. The Purchasing FAQ page does not cover it.",
+  "note": "The page has no date.",
+  "personal_info": false,
+  "copyright": "",
+  "quotes": [
+   {
+    "topic": "No-quote limit",
+    "section": "FAQs",
+    "page": "",
+    "text": "Goods and services costing less than $5,000 may be handled by requesting agencies by any reasonable means.",
+    "link": "https://www.delraybeachfl.gov/government/city-departments/purchasing/faqs"
+   },
+   {
+    "topic": "Quotes",
+    "section": "FAQs",
+    "page": "",
+    "text": "with a minimum of three written quotes",
+    "link": "https://www.delraybeachfl.gov/government/city-departments/purchasing/faqs"
+   },
+   {
+    "topic": "Formal bid",
+    "section": "FAQs",
+    "page": "",
+    "text": "Goods and services with estimated costs of more than $65,000 require a formal sealed solicitation process.",
+    "link": "https://www.delraybeachfl.gov/government/city-departments/purchasing/faqs"
+   },
+   {
+    "topic": "Local preference",
+    "section": "FAQs",
+    "page": "",
+    "text": "In accordance with the Procurement Statutes, the City of Delray Beach is unable to grant preferences.",
+    "link": "https://www.delraybeachfl.gov/government/city-departments/purchasing/faqs"
+   }
+  ],
+  "not_found": [
+   "City Commission approval line",
+   "Piggyback rule",
+   "Federal grant rule"
+  ],
+  "documents": [
+   {
+    "title": "Purchasing FAQs",
+    "date": "",
+    "link": "https://www.delraybeachfl.gov/government/city-departments/purchasing/faqs",
+    "how": "Read here; opens for anyone"
+   },
+   {
+    "title": "Purchasing page",
+    "date": "",
+    "link": "https://www.delraybeachfl.gov/government/city-departments/purchasing",
+    "how": "Found by search, not opened"
+   }
+  ],
+  "blocked": []
+ },
+ {
+  "metro": "Miami",
+  "agency": "Miami International Airport (Miami-Dade Aviation Department)",
+  "type": "airport",
+  "county": "Miami-Dade",
+  "state": "FL",
+  "doc_title": "Implementing Order 3-38, Master Procurement Implementing Order",
+  "doc_url": "https://documents.miamidade.gov/ao-io/IO/IO-03-38.pdf",
+  "doc_date": "2025-04-11",
+  "doc_number": "IO 3-38",
+  "read_date": "2026-12-26",
+  "limits": {
+   "no_quote_max": null,
+   "formal_from": 250000,
+   "board_above": 5000000,
+   "old": false
+  },
+  "no_quote_limit": "No separate no-quote limit is stated. A small purchase order covers up to $25,000 and is made by the department. The 2025 manual has departments run a \"Spot Market Competition\" from $.01 up, unless the buy meets the rules for a noncompetitive purchase.",
+  "quotes_rule": "Up to $25,000: department small purchase order by spot market competition. Over $25,000 and up to $250,000: informal bid run under the Strategic Procurement Department guidelines, sent to \"an adequate number of known suppliers\", usually open one week. No fixed number of quotes is stated.",
+  "formal_rule": "Formal sealed written bids are required for purchases over $250,000.",
+  "approver": "The County Mayor or designee awards up to $5,000,000. The Board of County Commissioners awards all contracts greater than $5,000,000. Sole source, bid waiver, emergency and confirmation awards stop at $250,000 for the designee.",
+  "coops": "The procurement director may use a contract competitively awarded by another governmental or quasi-governmental entity if the goods or services are not already on a county contract at the same or lower price. If that contract is a pool of vendors, the county must compete the buy among the pool. Over $5,000,000 it goes to the Mayor, who may send it to the Board.",
+  "exceptions": "Bid waiver up to $250,000 by the procurement department. Sole source by the procurement director, with a recommendation to the Mayor above $250,000. Emergency buys at any amount, with the post-award requisition due in five working days.",
+  "local_preference": "A local preference applies under Section 2-8.5 of the County Code. The percentages are in the code, which could not be opened. The 2025 manual says small business, local and veteran preferences do not apply to federally funded purchases.",
+  "federal_rule": "The manual points to the federal Uniform Administrative Requirements (2 CFR Part 200) and says prequalified pools may not be used for federally funded purchases.",
+  "note": "The airport is a county department and its March 2026 guide points sellers to the county process, so the county rules are shown here. The guide has a misprint for the bid level (\"over $24,00\"), which the county order does not support. The guide lists piggybacking, noncompetitive buys, pilot projects and small purchase orders as methods. Guide: https://www.miami-airport.com/library/pdfdoc/Contracts/How%20to%20Do%20Business%20with%20Miami-Dade%20County%20-%20Contracting%20with%20County%20and%20MDAD.pdf",
+  "personal_info": true,
+  "copyright": "",
+  "quotes": [
+   {
+    "topic": "No-quote limit",
+    "section": "Purchases Up to $25,000 (Small Purchase Orders)",
+    "page": "",
+    "text": "Small purchase orders may not exceed $25,000 per purchase",
+    "link": "https://documents.miamidade.gov/ao-io/IO/IO-03-38.pdf"
+   },
+   {
+    "topic": "Quotes",
+    "section": "3.7.4",
+    "page": "34",
+    "text": "A competitive SPO is accomplished through a Spot Market Competition.",
+    "link": "https://miamidade.gov/procurement/library/procurement-guidance-and-best-practices-manual.pdf"
+   },
+   {
+    "topic": "Quotes",
+    "section": "3.7.5",
+    "page": "36",
+    "text": "bids will be solicited from an adequate number of known suppliers",
+    "link": "https://miamidade.gov/procurement/library/procurement-guidance-and-best-practices-manual.pdf"
+   },
+   {
+    "topic": "Formal bid",
+    "section": "Purchases Over $250,000",
+    "page": "",
+    "text": "Formal sealed written bids shall be solicited from vendors for purchases over $250,000",
+    "link": "https://documents.miamidade.gov/ao-io/IO/IO-03-38.pdf"
+   },
+   {
+    "topic": "Who approves",
+    "section": "Authority to Award Contracts",
+    "page": "",
+    "text": "Award contracts and/or reject bids/proposals up to $5,000,000",
+    "link": "https://documents.miamidade.gov/ao-io/IO/IO-03-38.pdf"
+   },
+   {
+    "topic": "Who approves",
+    "section": "Authority to Award Contracts",
+    "page": "",
+    "text": "the Board of County Commissioners shall award all contracts greater than $5,000,000",
+    "link": "https://documents.miamidade.gov/ao-io/IO/IO-03-38.pdf"
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "Accessing Contracts from Other Government Entities",
+    "page": "",
+    "text": "the goods or services are not available through an existing Miami-Dade County contract at same or lower price",
+    "link": "https://documents.miamidade.gov/ao-io/IO/IO-03-38.pdf"
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "3.7.1",
+    "page": "33",
+    "text": "Accessing another entity’s contract that meets the County standards for competition is considered a competitive award.",
+    "link": "https://miamidade.gov/procurement/library/procurement-guidance-and-best-practices-manual.pdf"
+   },
+   {
+    "topic": "Exceptions",
+    "section": "Bid Waivers",
+    "page": "",
+    "text": "Formal competition may be waived by the SPD for expenditures up to $250,000",
+    "link": "https://documents.miamidade.gov/ao-io/IO/IO-03-38.pdf"
+   },
+   {
+    "topic": "Exceptions",
+    "section": "Emergency Purchases",
+    "page": "",
+    "text": "a contract may be awarded without utilizing the competitive bid procedures regardless of the amount of expenditure",
+    "link": "https://documents.miamidade.gov/ao-io/IO/IO-03-38.pdf"
+   },
+   {
+    "topic": "Federal money",
+    "section": "3.7.6",
+    "page": "37",
+    "text": "These Pools shall not be used for federally funded purchases",
+    "link": "https://miamidade.gov/procurement/library/procurement-guidance-and-best-practices-manual.pdf"
+   }
+  ],
+  "not_found": [
+   "Any separate buying authority for the airport"
+  ],
+  "documents": [
+   {
+    "title": "5 Steps to Do Business with the County (Aviation Department)",
+    "date": "2026-03",
+    "link": "https://www.miami-airport.com/library/pdfdoc/Contracts/How%20to%20Do%20Business%20with%20Miami-Dade%20County%20-%20Contracting%20with%20County%20and%20MDAD.pdf",
+    "how": "Read here; opens for anyone"
+   },
+   {
+    "title": "Implementing Order 3-38",
+    "date": "2025-04-11",
+    "link": "https://documents.miamidade.gov/ao-io/IO/IO-03-38.pdf",
+    "how": "Read here; opens for anyone"
+   },
+   {
+    "title": "Procurement and Materials Management Division",
+    "date": "",
+    "link": "https://www.miami-airport.com/contracts_division.asp",
+    "how": "Found by search, not opened"
+   },
+   {
+    "title": "Doing Business with MIA Concessions",
+    "date": "",
+    "link": "https://www.miami-airport.com/business_mia_concessions.asp",
+    "how": "Found by search, not opened"
+   }
+  ],
+  "blocked": []
+ },
+ {
+  "metro": "Miami",
+  "agency": "Miami-Dade Transit (Department of Transportation and Public Works)",
+  "type": "transit",
+  "county": "Miami-Dade",
+  "state": "FL",
+  "doc_title": "Implementing Order 3-38, Master Procurement Implementing Order",
+  "doc_url": "https://documents.miamidade.gov/ao-io/IO/IO-03-38.pdf",
+  "doc_date": "2025-04-11",
+  "doc_number": "IO 3-38",
+  "read_date": "2026-12-26",
+  "limits": {
+   "no_quote_max": null,
+   "formal_from": 250000,
+   "board_above": 5000000,
+   "old": false
+  },
+  "no_quote_limit": "No separate no-quote limit is stated. A small purchase order covers up to $25,000 and is made by the department. The 2025 manual has departments run a \"Spot Market Competition\" from $.01 up, unless the buy meets the rules for a noncompetitive purchase.",
+  "quotes_rule": "Up to $25,000: department small purchase order by spot market competition. Over $25,000 and up to $250,000: informal bid run under the Strategic Procurement Department guidelines, sent to \"an adequate number of known suppliers\", usually open one week. No fixed number of quotes is stated.",
+  "formal_rule": "Formal sealed written bids are required for purchases over $250,000.",
+  "approver": "The County Mayor or designee awards up to $5,000,000. The Board of County Commissioners awards all contracts greater than $5,000,000. Sole source, bid waiver, emergency and confirmation awards stop at $250,000 for the designee.",
+  "coops": "The procurement director may use a contract competitively awarded by another governmental or quasi-governmental entity if the goods or services are not already on a county contract at the same or lower price. If that contract is a pool of vendors, the county must compete the buy among the pool. Over $5,000,000 it goes to the Mayor, who may send it to the Board.",
+  "exceptions": "Bid waiver up to $250,000 by the procurement department. Sole source by the procurement director, with a recommendation to the Mayor above $250,000. Emergency buys at any amount, with the post-award requisition due in five working days.",
+  "local_preference": "A local preference applies under Section 2-8.5 of the County Code. The percentages are in the code, which could not be opened. The 2025 manual says small business, local and veteran preferences do not apply to federally funded purchases.",
+  "federal_rule": "For federal transit money, the department's 2011 transit procedure asks for a price or cost analysis and a Buy America certification before buying. It set micro-purchases at under $2,500 and small purchases at up to $10,000. Those amounts are old. The 2025 county manual points to 2 CFR Part 200.",
+  "note": "The transit system is a county department, so the county rules are shown here. The transit procedure POL-MM-001 of May 10, 2011 is out of date on dollar limits: https://www.miamidade.gov/transit/library/fta/Attachment_L_Policies_and_Procedures.pdf",
+  "personal_info": false,
+  "copyright": "",
+  "quotes": [
+   {
+    "topic": "No-quote limit",
+    "section": "Purchases Up to $25,000 (Small Purchase Orders)",
+    "page": "",
+    "text": "Small purchase orders may not exceed $25,000 per purchase",
+    "link": "https://documents.miamidade.gov/ao-io/IO/IO-03-38.pdf"
+   },
+   {
+    "topic": "Quotes",
+    "section": "3.7.4",
+    "page": "34",
+    "text": "A competitive SPO is accomplished through a Spot Market Competition.",
+    "link": "https://miamidade.gov/procurement/library/procurement-guidance-and-best-practices-manual.pdf"
+   },
+   {
+    "topic": "Quotes",
+    "section": "3.7.5",
+    "page": "36",
+    "text": "bids will be solicited from an adequate number of known suppliers",
+    "link": "https://miamidade.gov/procurement/library/procurement-guidance-and-best-practices-manual.pdf"
+   },
+   {
+    "topic": "Formal bid",
+    "section": "Purchases Over $250,000",
+    "page": "",
+    "text": "Formal sealed written bids shall be solicited from vendors for purchases over $250,000",
+    "link": "https://documents.miamidade.gov/ao-io/IO/IO-03-38.pdf"
+   },
+   {
+    "topic": "Who approves",
+    "section": "Authority to Award Contracts",
+    "page": "",
+    "text": "Award contracts and/or reject bids/proposals up to $5,000,000",
+    "link": "https://documents.miamidade.gov/ao-io/IO/IO-03-38.pdf"
+   },
+   {
+    "topic": "Who approves",
+    "section": "Authority to Award Contracts",
+    "page": "",
+    "text": "the Board of County Commissioners shall award all contracts greater than $5,000,000",
+    "link": "https://documents.miamidade.gov/ao-io/IO/IO-03-38.pdf"
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "Accessing Contracts from Other Government Entities",
+    "page": "",
+    "text": "the goods or services are not available through an existing Miami-Dade County contract at same or lower price",
+    "link": "https://documents.miamidade.gov/ao-io/IO/IO-03-38.pdf"
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "3.7.1",
+    "page": "33",
+    "text": "Accessing another entity’s contract that meets the County standards for competition is considered a competitive award.",
+    "link": "https://miamidade.gov/procurement/library/procurement-guidance-and-best-practices-manual.pdf"
+   },
+   {
+    "topic": "Exceptions",
+    "section": "Bid Waivers",
+    "page": "",
+    "text": "Formal competition may be waived by the SPD for expenditures up to $250,000",
+    "link": "https://documents.miamidade.gov/ao-io/IO/IO-03-38.pdf"
+   },
+   {
+    "topic": "Exceptions",
+    "section": "Emergency Purchases",
+    "page": "",
+    "text": "a contract may be awarded without utilizing the competitive bid procedures regardless of the amount of expenditure",
+    "link": "https://documents.miamidade.gov/ao-io/IO/IO-03-38.pdf"
+   },
+   {
+    "topic": "Federal money",
+    "section": "8.1(D)",
+    "page": "12",
+    "text": "the Buyer shall ensure that the End User conducts and submits a price analysis or cost analysis",
+    "link": "https://www.miamidade.gov/transit/library/fta/Attachment_L_Policies_and_Procedures.pdf"
+   },
+   {
+    "topic": "Federal money",
+    "section": "9.0",
+    "page": "13",
+    "text": "a purchase under $2,500 made without obtaining competitive quotations",
+    "link": "https://www.miamidade.gov/transit/library/fta/Attachment_L_Policies_and_Procedures.pdf"
+   }
+  ],
+  "not_found": [
+   "A current federal transit buying procedure"
+  ],
+  "documents": [
+   {
+    "title": "Implementing Order 3-38",
+    "date": "2025-04-11",
+    "link": "https://documents.miamidade.gov/ao-io/IO/IO-03-38.pdf",
+    "how": "Read here; opens for anyone"
+   },
+   {
+    "title": "Procurement, Contracts Administration and Monitoring, POL-MM-001 (old)",
+    "date": "2011-05-10",
+    "link": "https://www.miamidade.gov/transit/library/fta/Attachment_L_Policies_and_Procedures.pdf",
+    "how": "Read here; opens for anyone"
+   }
+  ],
+  "blocked": []
+ },
+ {
+  "metro": "Miami",
+  "agency": "Miami-Dade County Public Schools",
+  "type": "school district",
+  "county": "Miami-Dade",
+  "state": "FL",
+  "doc_title": "",
+  "doc_url": "",
+  "doc_date": "",
+  "doc_number": "",
+  "read_date": "2026-12-26",
+  "limits": {
+   "no_quote_max": null,
+   "formal_from": null,
+   "board_above": null,
+   "old": false
+  },
+  "no_quote_limit": "not found. The board document site refuses automated reading, and the procurement site could not be reached.",
+  "quotes_rule": "not found. The board document site refuses automated reading, and the procurement site could not be reached.",
+  "formal_rule": "not found. The board document site refuses automated reading, and the procurement site could not be reached.",
+  "approver": "not found. The board document site refuses automated reading, and the procurement site could not be reached.",
+  "coops": "not found. The board document site refuses automated reading, and the procurement site could not be reached.",
+  "exceptions": "not found. The board document site refuses automated reading, and the procurement site could not be reached.",
+  "local_preference": "not found. The board document site refuses automated reading, and the procurement site could not be reached.",
+  "federal_rule": "not found. The board document site refuses automated reading, and the procurement site could not be reached.",
+  "note": "The largest school district in the metro has no open source for its limits here. The best document to read by hand is the procurement procedures manual (revised March 2019) and Board Policy 6320.",
+  "personal_info": false,
+  "copyright": "",
+  "quotes": [],
+  "not_found": [
+   "All limits: the documents could not be opened"
+  ],
+  "documents": [
+   {
+    "title": "Procurement Management Services Procedures Manual (revised March 2019)",
+    "date": "2019-03",
+    "link": "http://procurement.dadeschools.net/PDF/procurement_procedure_manual.pdf",
+    "how": "Save by hand: the site could not be reached by the reader"
+   },
+   {
+    "title": "How to do business",
+    "date": "",
+    "link": "http://procurement.dadeschools.net/pdf/howto.pdf",
+    "how": "Save by hand: the site could not be reached by the reader"
+   },
+   {
+    "title": "Board agenda item G-5, September 9, 2026",
+    "date": "2026-09-09",
+    "link": "https://pdfs.dadeschools.net/Bdarch/2026/Bd090926/agenda/g5.pdf",
+    "how": "Save by hand: the site refuses automated reading"
+   },
+   {
+    "title": "Board agenda item G-1 (old revision), March 11, 2026",
+    "date": "2026-03-11",
+    "link": "https://pdfs.dadeschools.net/Bdarch/2026/Bd031126/agenda/g1rev2-old.pdf",
+    "how": "Save by hand: the site refuses automated reading"
+   },
+   {
+    "title": "Board agenda item G-6, October 11, 2023",
+    "date": "2023-10-11",
+    "link": "https://pdfs.dadeschools.net/Bdarch/2023/Bd101123/agenda/g6.pdf",
+    "how": "Save by hand: the site refuses automated reading"
+   },
+   {
+    "title": "Board agenda item G-3, April 19, 2023",
+    "date": "2023-04-19",
+    "link": "https://pdfs.dadeschools.net/Bdarch/2023/Bd041923/agenda/g3.pdf",
+    "how": "Save by hand: the site refuses automated reading"
+   },
+   {
+    "title": "Board agenda item G-1, March 15, 2023",
+    "date": "2023-03-15",
+    "link": "https://pdfs.dadeschools.net/Bdarch/2023/Bd031523/agenda/g1.pdf",
+    "how": "Save by hand: the site refuses automated reading"
+   },
+   {
+    "title": "USDA rules for getting price quotes, Procedure C-24",
+    "date": "",
+    "link": "https://api.dadeschools.net/WMSFiles/17/24-25%20Procedures/C/C-24%20%20USDA%20COMPLIANCE%20REGULATIONS%20FOR%20OBTAINING%20PRICE%20QUOTES.pdf",
+    "how": "Found by search, not opened"
+   },
+   {
+    "title": "Purchasing Card Program Policies and Procedures",
+    "date": "",
+    "link": "https://ehandbooks.dadeschools.net/policies/72.pdf",
+    "how": "Found by search, not opened"
+   }
+  ],
+  "blocked": [
+   {
+    "link": "https://pdfs.dadeschools.net",
+    "reason": "site rules refuse automated reading"
+   },
+   {
+    "link": "http://procurement.dadeschools.net",
+    "reason": "robots.txt could not be read"
+   }
+  ]
+ },
+ {
+  "metro": "Miami",
+  "agency": "Broward County Public Schools",
+  "type": "school district",
+  "county": "Broward",
+  "state": "FL",
+  "doc_title": "",
+  "doc_url": "",
+  "doc_date": "",
+  "doc_number": "",
+  "read_date": "2026-12-26",
+  "limits": {
+   "no_quote_max": null,
+   "formal_from": null,
+   "board_above": null,
+   "old": false
+  },
+  "no_quote_limit": "not found. Policy 3800 failed to open and the board agenda site could not be reached.",
+  "quotes_rule": "not found. Policy 3800 failed to open and the board agenda site could not be reached.",
+  "formal_rule": "not found. Policy 3800 failed to open and the board agenda site could not be reached.",
+  "approver": "not found. Policy 3800 failed to open and the board agenda site could not be reached.",
+  "coops": "not found. Policy 3800 failed to open and the board agenda site could not be reached.",
+  "exceptions": "not found. Policy 3800 failed to open and the board agenda site could not be reached.",
+  "local_preference": "not found. Policy 3800 failed to open and the board agenda site could not be reached.",
+  "federal_rule": "not found. Policy 3800 failed to open and the board agenda site could not be reached.",
+  "note": "Search listed both Policy 3800, Purchasing, and Policy 3320, Purchasing Policies. A 2024 agenda item covers revisions to Policy 3320.",
+  "personal_info": false,
+  "copyright": "",
+  "quotes": [],
+  "not_found": [
+   "All limits: the policy files could not be opened"
+  ],
+  "documents": [
+   {
+    "title": "Policy 3800, Purchasing",
+    "date": "",
+    "link": "https://www.browardschools.com/cms/lib/FL01803656/Centricity/Domain/12708/Policy 3800 Purchasing.pdf",
+    "how": "Save by hand: the file failed to open"
+   },
+   {
+    "title": "Policy 3320, Purchasing Policies",
+    "date": "",
+    "link": "https://www.browardschools.com/cms/lib/FL01803656/Centricity/domain/19315/compliance/Purchasing Policies 3320.pdf",
+    "how": "Save by hand: same file host failed to open"
+   },
+   {
+    "title": "Policy 3810, P-Card Program",
+    "date": "",
+    "link": "https://www.browardschools.com/cms/lib/FL01803656/Centricity/Domain/12708/POLICY 3810 PCARD PROGRAM.pdf",
+    "how": "Save by hand: same file host failed to open"
+   },
+   {
+    "title": "Standard Practice Bulletin I-314, Internal Funds Purchases",
+    "date": "",
+    "link": "https://www.browardschools.com/cms/lib/FL01803656/Centricity/domain/13449/standard practice bulletins/I-314 INTERNAL FUNDS PURCHASES .pdf",
+    "how": "Save by hand: same file host failed to open"
+   },
+   {
+    "title": "Business Practice Bulletin O-100",
+    "date": "",
+    "link": "https://www.browardschools.com/cms/lib/FL01803656/Centricity/Domain/13472/BPB%20O-100.pdf",
+    "how": "Save by hand: same file host failed to open"
+   },
+   {
+    "title": "Revisions to Policy 3320, board item CC-1",
+    "date": "2024",
+    "link": "http://bcpsagenda.browardschools.com/agenda/2024H/57371/index.html",
+    "how": "Save by hand: the site could not be reached by the reader"
+   },
+   {
+    "title": "Policy 3320 marked copy",
+    "date": "2014-04-01",
+    "link": "http://bcpsagenda.browardschools.com/agenda/2021h/57225/files/040114cc0801_rev2_policy_3320_marked_copy.pdf",
+    "how": "Save by hand: the site could not be reached by the reader"
+   }
+  ],
+  "blocked": [
+   {
+    "link": "https://www.browardschools.com/cms/lib/FL01803656/Centricity/Domain/12708/Policy 3800 Purchasing.pdf",
+    "reason": "the site returned an error"
+   },
+   {
+    "link": "http://bcpsagenda.browardschools.com",
+    "reason": "robots.txt could not be read"
+   }
+  ]
+ },
+ {
+  "metro": "Miami",
+  "agency": "Broward College",
+  "type": "college district",
+  "county": "Broward",
+  "state": "FL",
+  "doc_title": "",
+  "doc_url": "",
+  "doc_date": "",
+  "doc_number": "",
+  "read_date": "2026-12-26",
+  "limits": {
+   "no_quote_max": null,
+   "formal_from": null,
+   "board_above": null,
+   "old": false
+  },
+  "no_quote_limit": "not found. The college site rules could not be read, so its documents were not opened.",
+  "quotes_rule": "not found. The college site rules could not be read, so its documents were not opened.",
+  "formal_rule": "not found. The college site rules could not be read, so its documents were not opened.",
+  "approver": "not found. The college site rules could not be read, so its documents were not opened.",
+  "coops": "not found. The college site rules could not be read, so its documents were not opened.",
+  "exceptions": "not found. The college site rules could not be read, so its documents were not opened.",
+  "local_preference": "not found. The college site rules could not be read, so its documents were not opened.",
+  "federal_rule": "not found. The college site rules could not be read, so its documents were not opened.",
+  "note": "",
+  "personal_info": false,
+  "copyright": "",
+  "quotes": [],
+  "not_found": [
+   "All limits: the site could not be opened"
+  ],
+  "documents": [
+   {
+    "title": "Procedure A6Hx2-6.34, purchasing",
+    "date": "",
+    "link": "https://www.broward.edu/legal/policies-and-procedures/_docs/procedure/a6hx2-6.34.pdf",
+    "how": "Save by hand: the site could not be reached by the reader"
+   },
+   {
+    "title": "Policy 6Hx2-6.34",
+    "date": "",
+    "link": "https://www.broward.edu/legal/policies-and-procedures/_docs/policy/6hx2-6.34.pdf",
+    "how": "Save by hand: the site could not be reached by the reader"
+   },
+   {
+    "title": "Purchasing bid limits, December 2024",
+    "date": "2024-12",
+    "link": "https://broward.edu/about/community/facilities/_docs/purchasing-bid-limits-12-2024.pdf",
+    "how": "Save by hand: the site could not be reached by the reader"
+   },
+   {
+    "title": "Purchasing bid limits, November 2020 (older)",
+    "date": "2020-11-18",
+    "link": "https://www.broward.edu/about/community/facilities/_docs/purchasing-bid-limits-2020-11-18.pdf",
+    "how": "Save by hand: the site could not be reached by the reader"
+   },
+   {
+    "title": "Procedure A6Hx2-6.36",
+    "date": "",
+    "link": "https://www.broward.edu/legal/policies-and-procedures/_docs/procedure/a6hx2-6.36.pdf",
+    "how": "Save by hand: the site could not be reached by the reader"
+   },
+   {
+    "title": "Policy 6Hx2-6.40",
+    "date": "",
+    "link": "https://www.broward.edu/legal/policies-and-procedures/_docs/policy/6hx2-6.40.pdf",
+    "how": "Save by hand: the site could not be reached by the reader"
+   },
+   {
+    "title": "Policy 6Hx2-6.41",
+    "date": "",
+    "link": "https://www.broward.edu/legal/policies-and-procedures/_docs/policy/6hx2-6.41.pdf",
+    "how": "Save by hand: the site could not be reached by the reader"
+   }
+  ],
+  "blocked": [
+   {
+    "link": "https://www.broward.edu",
+    "reason": "robots.txt could not be read"
+   }
+  ]
+ },
+ {
+  "metro": "Miami",
+  "agency": "Palm Beach State College",
+  "type": "college district",
+  "county": "Palm Beach",
+  "state": "FL",
+  "doc_title": "",
+  "doc_url": "",
+  "doc_date": "",
+  "doc_number": "",
+  "read_date": "2026-12-26",
+  "limits": {
+   "no_quote_max": null,
+   "formal_from": null,
+   "board_above": null,
+   "old": false
+  },
+  "no_quote_limit": "not found. The policy site refuses automated reading and the purchasing tools page now needs a college sign-in.",
+  "quotes_rule": "not found. The policy site refuses automated reading and the purchasing tools page now needs a college sign-in.",
+  "formal_rule": "not found. The policy site refuses automated reading and the purchasing tools page now needs a college sign-in.",
+  "approver": "not found. The policy site refuses automated reading and the purchasing tools page now needs a college sign-in.",
+  "coops": "not found. The policy site refuses automated reading and the purchasing tools page now needs a college sign-in.",
+  "exceptions": "not found. The policy site refuses automated reading and the purchasing tools page now needs a college sign-in.",
+  "local_preference": "not found. The policy site refuses automated reading and the purchasing tools page now needs a college sign-in.",
+  "federal_rule": "not found. The policy site refuses automated reading and the purchasing tools page now needs a college sign-in.",
+  "note": "",
+  "personal_info": false,
+  "copyright": "",
+  "quotes": [],
+  "not_found": [
+   "All limits: no readable document"
+  ],
+  "documents": [
+   {
+    "title": "Board policy 6Hx-18-4.11",
+    "date": "",
+    "link": "https://www.pbsc.edu/about/district-board-of-trustees/policies/section-4/4.11.php",
+    "how": "Save by hand: the site refuses automated reading"
+   },
+   {
+    "title": "Board policy 6Hx-18-4.75",
+    "date": "",
+    "link": "https://www.pbsc.edu/about/district-board-of-trustees/policies/section-4/4.75.php",
+    "how": "Save by hand: the site refuses automated reading"
+   },
+   {
+    "title": "Purchasing 101, requisition and buying guide",
+    "date": "",
+    "link": "https://www.palmbeachstate.edu/purchasing/documents/purchasing-101-requisition-buying-guide.pdf",
+    "how": "Save by hand: the documents folder is barred to readers"
+   },
+   {
+    "title": "Corporate Card Manual, June 2026",
+    "date": "2026-06",
+    "link": "https://www.palmbeachstate.edu/purchasing/documents/corporate-card-manual.pdf",
+    "how": "Save by hand: the documents folder is barred to readers"
+   },
+   {
+    "title": "Vendor information page",
+    "date": "",
+    "link": "https://www.palmbeachstate.edu/purchasing/vendor-information.aspx",
+    "how": "Found by search, not opened"
+   },
+   {
+    "title": "Purchasing page",
+    "date": "",
+    "link": "https://www.palmbeachstate.edu/purchasing/",
+    "how": "Found by search, not opened"
+   }
+  ],
+  "blocked": [
+   {
+    "link": "https://employees.pbsc.edu/procurement/purchasing/index.php",
+    "reason": "needs a college sign-in"
+   },
+   {
+    "link": "https://www.pbsc.edu",
+    "reason": "site rules refuse automated reading"
+   }
+  ]
+ },
+ {
+  "metro": "Miami",
+  "agency": "South Florida Regional Transportation Authority (Tri-Rail)",
+  "type": "transit",
+  "county": "Multi-county",
+  "state": "FL",
+  "doc_title": "",
+  "doc_url": "",
+  "doc_date": "",
+  "doc_number": "",
+  "read_date": "2026-12-26",
+  "limits": {
+   "no_quote_max": null,
+   "formal_from": null,
+   "board_above": null,
+   "old": false
+  },
+  "no_quote_limit": "not found. The document site names ClaudeBot as barred and the older site could not be reached. No procurement policy showed up in search.",
+  "quotes_rule": "not found. The document site names ClaudeBot as barred and the older site could not be reached. No procurement policy showed up in search.",
+  "formal_rule": "not found. The document site names ClaudeBot as barred and the older site could not be reached. No procurement policy showed up in search.",
+  "approver": "not found. The document site names ClaudeBot as barred and the older site could not be reached. No procurement policy showed up in search.",
+  "coops": "not found. The document site names ClaudeBot as barred and the older site could not be reached. No procurement policy showed up in search.",
+  "exceptions": "not found. The document site names ClaudeBot as barred and the older site could not be reached. No procurement policy showed up in search.",
+  "local_preference": "not found. The document site names ClaudeBot as barred and the older site could not be reached. No procurement policy showed up in search.",
+  "federal_rule": "not found. The document site names ClaudeBot as barred and the older site could not be reached. No procurement policy showed up in search.",
+  "note": "",
+  "personal_info": false,
+  "copyright": "",
+  "quotes": [],
+  "not_found": [
+   "All limits: no readable document"
+  ],
+  "documents": [
+   {
+    "title": "How to do business (older site)",
+    "date": "",
+    "link": "http://www.sfrta.fl.gov/Procurement/How-todo-business.aspx",
+    "how": "Save by hand: the site could not be reached by the reader"
+   },
+   {
+    "title": "By-Laws, amended December 13, 2024",
+    "date": "2024-12-13",
+    "link": "https://media.tri-rail.com/connector?_t=1737043388&cmd=file&target=v1_XEhvbWUgUGFnZVxCeWxhd3MgQW1lbmRlZCAxMi0xMy0yMDI0X0ZJTkFMLnBkZg2",
+    "how": "Save by hand: the site bars AI readers"
+   },
+   {
+    "title": "Governing Board agenda summary, February 27, 2026",
+    "date": "2026-02-27",
+    "link": "https://media.tri-rail.com/Files/About/SFRTA/Meetings/Board%20Meetings/2026/Agenda%20Summary%202.27.2026.pdf",
+    "how": "Save by hand: the site bars AI readers"
+   }
+  ],
+  "blocked": [
+   {
+    "link": "https://media.tri-rail.com",
+    "reason": "robots.txt names ClaudeBot as barred"
+   }
+  ]
+ },
+ {
+  "metro": "Miami",
+  "agency": "City of Hollywood",
+  "type": "city",
+  "county": "Broward",
+  "state": "FL",
+  "doc_title": "",
+  "doc_url": "",
+  "doc_date": "",
+  "doc_number": "",
+  "read_date": "2026-12-26",
+  "limits": {
+   "no_quote_max": null,
+   "formal_from": null,
+   "board_above": null,
+   "old": false
+  },
+  "no_quote_limit": "not found. The city site turned the reader away with an access denied page, and the city code host bars reading.",
+  "quotes_rule": "not found. The city site turned the reader away with an access denied page, and the city code host bars reading.",
+  "formal_rule": "not found. The city site turned the reader away with an access denied page, and the city code host bars reading.",
+  "approver": "not found. The city site turned the reader away with an access denied page, and the city code host bars reading.",
+  "coops": "not found. The city site turned the reader away with an access denied page, and the city code host bars reading.",
+  "exceptions": "not found. The city site turned the reader away with an access denied page, and the city code host bars reading.",
+  "local_preference": "not found. The city site turned the reader away with an access denied page, and the city code host bars reading.",
+  "federal_rule": "not found. The city site turned the reader away with an access denied page, and the city code host bars reading.",
+  "note": "A 2026 Procurement Manual is published. It should answer every question here.",
+  "personal_info": false,
+  "copyright": "",
+  "quotes": [],
+  "not_found": [
+   "All limits: the 2026 Procurement Manual could not be opened"
+  ],
+  "documents": [
+   {
+    "title": "2026 Procurement Manual",
+    "date": "2026",
+    "link": "https://hollywoodfl.org/DocumentCenter/View/18539/2026-Procurement-Manual?bidId=",
+    "how": "Save by hand: the site turned the reader away"
+   },
+   {
+    "title": "Procurement Manual page",
+    "date": "",
+    "link": "https://www.hollywoodfl.org/1306/Procurement-Manual",
+    "how": "Save by hand: the site turned the reader away"
+   },
+   {
+    "title": "Vendor Handbook",
+    "date": "",
+    "link": "https://www.hollywoodfl.org/231/Vendor-Handbook",
+    "how": "Save by hand: the site turned the reader away"
+   },
+   {
+    "title": "Terms and Conditions",
+    "date": "",
+    "link": "https://hollywoodfl.org/DocumentCenter/View/6612/Terms-and-Conditions?bidId=",
+    "how": "Save by hand: the site turned the reader away"
+   },
+   {
+    "title": "City Code, purchasing",
+    "date": "",
+    "link": "https://codelibrary.amlegal.com/codes/hollywood/latest/hollywood_fl/0-0-0-48481",
+    "how": "Save by hand: the code host bars AI readers"
+   }
+  ],
+  "blocked": [
+   {
+    "link": "https://hollywoodfl.org/",
+    "reason": "access denied page"
+   },
+   {
+    "link": "https://codelibrary.amlegal.com/codes/hollywood/latest/hollywood_fl/0-0-0-48481",
+    "reason": "code host bars AI readers"
+   }
+  ]
+ },
+ {
+  "metro": "Miami",
+  "agency": "City of Pembroke Pines",
+  "type": "city",
+  "county": "Broward",
+  "state": "FL",
+  "doc_title": "",
+  "doc_url": "",
+  "doc_date": "",
+  "doc_number": "",
+  "read_date": "2026-12-26",
+  "limits": {
+   "no_quote_max": null,
+   "formal_from": null,
+   "board_above": null,
+   "old": false
+  },
+  "no_quote_limit": "not found. The city site turned the reader away with an access denied page, and the city code host bars reading.",
+  "quotes_rule": "not found. The city site turned the reader away with an access denied page, and the city code host bars reading.",
+  "formal_rule": "not found. The city site turned the reader away with an access denied page, and the city code host bars reading.",
+  "approver": "not found. The city site turned the reader away with an access denied page, and the city code host bars reading.",
+  "coops": "not found. The city site turned the reader away with an access denied page, and the city code host bars reading.",
+  "exceptions": "not found. The city site turned the reader away with an access denied page, and the city code host bars reading.",
+  "local_preference": "not found. The city site turned the reader away with an access denied page, and the city code host bars reading.",
+  "federal_rule": "not found. The city site turned the reader away with an access denied page, and the city code host bars reading.",
+  "note": "",
+  "personal_info": false,
+  "copyright": "",
+  "quotes": [],
+  "not_found": [
+   "All limits: no readable document"
+  ],
+  "documents": [
+   {
+    "title": "Purchasing document 342",
+    "date": "",
+    "link": "https://ppines.com/DocumentCenter/View/342",
+    "how": "Save by hand: the site turned the reader away"
+   },
+   {
+    "title": "Purchasing page",
+    "date": "",
+    "link": "https://www.ppines.com/index.aspx?nid=784",
+    "how": "Save by hand: the site turned the reader away"
+   },
+   {
+    "title": "Purchase Order General Terms and Conditions",
+    "date": "2024-12-10",
+    "link": "https://www.ppines.com/DocumentCenter/View/10761/PO-General-Terms-and-Conditions-2024-12-10",
+    "how": "Save by hand: the site turned the reader away"
+   },
+   {
+    "title": "Vendor Preference page",
+    "date": "",
+    "link": "https://fl-pembrokepines2.civicplus.com/783/Vendor-Preference",
+    "how": "Found by search, not opened"
+   },
+   {
+    "title": "City Code, procurement (0-0-0-64845)",
+    "date": "",
+    "link": "https://codelibrary.amlegal.com/codes/pembrokepines/latest/pembrokepines_fl/0-0-0-64845",
+    "how": "Save by hand: the code host bars AI readers"
+   },
+   {
+    "title": "City Code, procurement (0-0-0-64699)",
+    "date": "",
+    "link": "https://codelibrary.amlegal.com/codes/pembrokepines/latest/pembrokepines_fl/0-0-0-64699",
+    "how": "Save by hand: the code host bars AI readers"
+   },
+   {
+    "title": "City Code, procurement (0-0-0-64866)",
+    "date": "",
+    "link": "https://codelibrary.amlegal.com/codes/pembrokepines/latest/pembrokepines_fl/0-0-0-64866",
+    "how": "Save by hand: the code host bars AI readers"
+   },
+   {
+    "title": "City Code, procurement (0-0-0-64905)",
+    "date": "",
+    "link": "https://codelibrary.amlegal.com/codes/pembrokepines/latest/pembrokepines_fl/0-0-0-64905",
+    "how": "Save by hand: the code host bars AI readers"
+   },
+   {
+    "title": "City Code, procurement (0-0-0-64724)",
+    "date": "",
+    "link": "https://codelibrary.amlegal.com/codes/pembrokepines/latest/pembrokepines_fl/0-0-0-64724",
+    "how": "Save by hand: the code host bars AI readers"
+   }
+  ],
+  "blocked": [
+   {
+    "link": "https://www.ppines.com",
+    "reason": "access denied page"
+   },
+   {
+    "link": "https://codelibrary.amlegal.com/codes/pembrokepines/latest/pembrokepines_fl/0-0-0-64845",
+    "reason": "code host bars AI readers"
+   }
+  ]
+ },
+ {
+  "metro": "Miami",
+  "agency": "City of Miami Beach",
+  "type": "city",
+  "county": "Miami-Dade",
+  "state": "FL",
+  "doc_title": "",
+  "doc_url": "",
+  "doc_date": "",
+  "doc_number": "",
+  "read_date": "2026-12-26",
+  "limits": {
+   "no_quote_max": null,
+   "formal_from": null,
+   "board_above": null,
+   "old": false
+  },
+  "no_quote_limit": "not found. The city site bars PDF files for all readers, and the procurement rules are published there as PDFs.",
+  "quotes_rule": "not found. The city site bars PDF files for all readers, and the procurement rules are published there as PDFs.",
+  "formal_rule": "not found. The city site bars PDF files for all readers, and the procurement rules are published there as PDFs.",
+  "approver": "not found. The city site bars PDF files for all readers, and the procurement rules are published there as PDFs.",
+  "coops": "not found. The city site bars PDF files for all readers, and the procurement rules are published there as PDFs.",
+  "exceptions": "not found. The city site bars PDF files for all readers, and the procurement rules are published there as PDFs.",
+  "local_preference": "not found. The city site bars PDF files for all readers, and the procurement rules are published there as PDFs.",
+  "federal_rule": "not found. The city site bars PDF files for all readers, and the procurement rules are published there as PDFs.",
+  "note": "",
+  "personal_info": false,
+  "copyright": "",
+  "quotes": [],
+  "not_found": [
+   "All limits: only in PDFs that are barred"
+  ],
+  "documents": [
+   {
+    "title": "Procurement (December 2024)",
+    "date": "2024-12",
+    "link": "https://miamibeachfl.gov/wp-content/uploads/2024/12/Procurement.pdf",
+    "how": "Save by hand: PDFs on this site are barred to readers"
+   },
+   {
+    "title": "Resolution 2022-32047",
+    "date": "2022",
+    "link": "https://www.miamibeachfl.gov/wp-content/uploads/2022/03/2022-32047-2.pdf",
+    "how": "Save by hand: PDFs on this site are barred to readers"
+   },
+   {
+    "title": "Formal Solicitations Terms and Conditions, Goods and Services",
+    "date": "2022-07-07",
+    "link": "https://www.miamibeachfl.gov/wp-content/uploads/2022/07/Formal-Solicitations-Terms-Conditions-Goods-and-Services-General-7.7.2022.pdf",
+    "how": "Save by hand: PDFs on this site are barred to readers"
+   },
+   {
+    "title": "Procurement Department mission statement",
+    "date": "",
+    "link": "https://www.miamibeachfl.gov/wp-content/uploads/2017/08/07-Procurement.pdf",
+    "how": "Save by hand: PDFs on this site are barred to readers"
+   },
+   {
+    "title": "Audit of the Procurement Division",
+    "date": "2012-12-20",
+    "link": "https://www.miamibeachfl.gov/wp-content/uploads/2017/08/Procurement-Division-Operational-12-20-12.pdf",
+    "how": "Save by hand: PDFs on this site are barred to readers"
+   }
+  ],
+  "blocked": [
+   {
+    "link": "https://www.miamibeachfl.gov",
+    "reason": "PDF files barred for everyone"
+   }
+  ]
+ },
+ {
+  "metro": "Miami",
+  "agency": "City of Miami Gardens",
+  "type": "city",
+  "county": "Miami-Dade",
+  "state": "FL",
+  "doc_title": "",
+  "doc_url": "",
+  "doc_date": "",
+  "doc_number": "",
+  "read_date": "2026-12-26",
+  "limits": {
+   "no_quote_max": null,
+   "formal_from": null,
+   "board_above": null,
+   "old": false
+  },
+  "no_quote_limit": "not found. A search of the city site found solicitations and agenda memos but no purchasing rule or manual.",
+  "quotes_rule": "not found. A search of the city site found solicitations and agenda memos but no purchasing rule or manual.",
+  "formal_rule": "not found. A search of the city site found solicitations and agenda memos but no purchasing rule or manual.",
+  "approver": "not found. A search of the city site found solicitations and agenda memos but no purchasing rule or manual.",
+  "coops": "not found. A search of the city site found solicitations and agenda memos but no purchasing rule or manual.",
+  "exceptions": "not found. A search of the city site found solicitations and agenda memos but no purchasing rule or manual.",
+  "local_preference": "not found. A search of the city site found solicitations and agenda memos but no purchasing rule or manual.",
+  "federal_rule": "not found. A search of the city site found solicitations and agenda memos but no purchasing rule or manual.",
+  "note": "",
+  "personal_info": false,
+  "copyright": "",
+  "quotes": [],
+  "not_found": [
+   "All limits"
+  ],
+  "documents": [
+   {
+    "title": "Agenda cover memo",
+    "date": "",
+    "link": "https://edocs.miamigardens-fl.gov/WebLink/ElectronicFile.aspx?docid=189444&dbid=0&repo=Laserfiche",
+    "how": "Found by search, not opened"
+   },
+   {
+    "title": "Business Incentive Program Policies",
+    "date": "",
+    "link": "https://miamigardens-fl.gov/DocumentCenter/View/81/Business-Incentive-Program-Policies-PDF?bidId=",
+    "how": "Found by search, not opened"
+   },
+   {
+    "title": "Section 3 Plan",
+    "date": "",
+    "link": "https://miamigardens-fl.gov/DocumentCenter/View/85/Section-3-Plan-PDF?bidId=",
+    "how": "Found by search, not opened"
+   }
+  ],
+  "blocked": []
+ },
+ {
+  "metro": "Miami",
+  "agency": "Port Everglades (Broward County)",
+  "type": "port",
+  "county": "Broward",
+  "state": "FL",
+  "doc_title": "",
+  "doc_url": "",
+  "doc_date": "",
+  "doc_number": "",
+  "read_date": "2026-12-26",
+  "limits": {
+   "no_quote_max": null,
+   "formal_from": null,
+   "board_above": null,
+   "old": false
+  },
+  "no_quote_limit": "not found. The rules are kept by Broward County, whose site names ClaudeBot as barred.",
+  "quotes_rule": "not found. The rules are kept by Broward County, whose site names ClaudeBot as barred.",
+  "formal_rule": "not found. The rules are kept by Broward County, whose site names ClaudeBot as barred.",
+  "approver": "not found. The rules are kept by Broward County, whose site names ClaudeBot as barred.",
+  "coops": "not found. The rules are kept by Broward County, whose site names ClaudeBot as barred.",
+  "exceptions": "not found. The rules are kept by Broward County, whose site names ClaudeBot as barred.",
+  "local_preference": "not found. The rules are kept by Broward County, whose site names ClaudeBot as barred.",
+  "federal_rule": "not found. The rules are kept by Broward County, whose site names ClaudeBot as barred.",
+  "note": "A Broward County department. See the Broward County row for the documents to read by hand.",
+  "personal_info": false,
+  "copyright": "",
+  "quotes": [],
+  "not_found": [
+   "All limits: the county site bars reading"
+  ],
+  "documents": [
+   {
+    "title": "Business opportunities",
+    "date": "",
+    "link": "https://www.porteverglades.net/business/business-opportunties/",
+    "how": "Found by search, not opened"
+   },
+   {
+    "title": "Broward County Purchasing Division",
+    "date": "",
+    "link": "https://www.broward.org/Purchasing/Pages/default.aspx",
+    "how": "Save by hand: the site bars AI readers"
+   }
+  ],
+  "blocked": [
+   {
+    "link": "https://www.broward.org",
+    "reason": "robots.txt names ClaudeBot as barred"
+   }
+  ]
+ },
+ {
+  "metro": "Miami",
+  "agency": "Fort Lauderdale-Hollywood International Airport (Broward County)",
+  "type": "airport",
+  "county": "Broward",
+  "state": "FL",
+  "doc_title": "",
+  "doc_url": "",
+  "doc_date": "",
+  "doc_number": "",
+  "read_date": "2026-12-26",
+  "limits": {
+   "no_quote_max": null,
+   "formal_from": null,
+   "board_above": null,
+   "old": false
+  },
+  "no_quote_limit": "not found. The rules are kept by Broward County, whose site names ClaudeBot as barred.",
+  "quotes_rule": "not found. The rules are kept by Broward County, whose site names ClaudeBot as barred.",
+  "formal_rule": "not found. The rules are kept by Broward County, whose site names ClaudeBot as barred.",
+  "approver": "not found. The rules are kept by Broward County, whose site names ClaudeBot as barred.",
+  "coops": "not found. The rules are kept by Broward County, whose site names ClaudeBot as barred.",
+  "exceptions": "not found. The rules are kept by Broward County, whose site names ClaudeBot as barred.",
+  "local_preference": "not found. The rules are kept by Broward County, whose site names ClaudeBot as barred.",
+  "federal_rule": "not found. The rules are kept by Broward County, whose site names ClaudeBot as barred.",
+  "note": "A Broward County department. See the Broward County row for the documents to read by hand.",
+  "personal_info": false,
+  "copyright": "",
+  "quotes": [],
+  "not_found": [
+   "All limits: the county site bars reading"
+  ],
+  "documents": [
+   {
+    "title": "Doing Business with FLL",
+    "date": "",
+    "link": "https://www.broward.org/airport/Business/DoingBusinesswithFLL",
+    "how": "Save by hand: the site bars AI readers"
+   },
+   {
+    "title": "Broward County Purchasing Division",
+    "date": "",
+    "link": "https://www.broward.org/Purchasing/Pages/default.aspx",
+    "how": "Save by hand: the site bars AI readers"
+   }
+  ],
+  "blocked": [
+   {
+    "link": "https://www.broward.org",
+    "reason": "robots.txt names ClaudeBot as barred"
+   }
+  ]
+ },
+ {
+  "metro": "Miami",
+  "agency": "Solid Waste Authority of Palm Beach County",
+  "type": "special district",
+  "county": "Palm Beach",
+  "state": "FL",
+  "doc_title": "",
+  "doc_url": "",
+  "doc_date": "",
+  "doc_number": "",
+  "read_date": "2026-12-26",
+  "limits": {
+   "no_quote_max": null,
+   "formal_from": null,
+   "board_above": null,
+   "old": false
+  },
+  "no_quote_limit": "not found. A search of the authority site found bid packages but no purchasing policy.",
+  "quotes_rule": "not found. A search of the authority site found bid packages but no purchasing policy.",
+  "formal_rule": "not found. A search of the authority site found bid packages but no purchasing policy.",
+  "approver": "not found. A search of the authority site found bid packages but no purchasing policy.",
+  "coops": "not found. A search of the authority site found bid packages but no purchasing policy.",
+  "exceptions": "not found. A search of the authority site found bid packages but no purchasing policy.",
+  "local_preference": "not found. A search of the authority site found bid packages but no purchasing policy.",
+  "federal_rule": "not found. A search of the authority site found bid packages but no purchasing policy.",
+  "note": "",
+  "personal_info": false,
+  "copyright": "",
+  "quotes": [],
+  "not_found": [
+   "All limits"
+  ],
+  "documents": [
+   {
+    "title": "Bid 16-08 package",
+    "date": "",
+    "link": "https://www.swa.org/DocumentCenter/View/1660/16-08-BID",
+    "how": "Found by search, not opened"
+   },
+   {
+    "title": "Inspector General audit of tipping fees, 2026-A-0001",
+    "date": "2025-10-23",
+    "link": "https://pbc.gov/oig/docs/reports/10-23-25-Solid_Waste_Authority-Tipping_Fee_Revenue_and_Cash_Intake_Audit-2026-A-0001.pdf",
+    "how": "Found by search, not opened"
+   }
+  ],
+  "blocked": []
+ },
+ {
+  "metro": "Miami",
+  "agency": "Treasure Coast Regional Planning Council",
+  "type": "regional council",
+  "county": "Palm Beach, Martin, St. Lucie, Indian River",
+  "state": "FL",
+  "doc_title": "",
+  "doc_url": "",
+  "doc_date": "",
+  "doc_number": "",
+  "read_date": "2026-12-26",
+  "limits": {
+   "no_quote_max": null,
+   "formal_from": null,
+   "board_above": null,
+   "old": false
+  },
+  "no_quote_limit": "not found. The council file site refuses automated reading. No purchasing policy showed up in search.",
+  "quotes_rule": "not found. The council file site refuses automated reading. No purchasing policy showed up in search.",
+  "formal_rule": "not found. The council file site refuses automated reading. No purchasing policy showed up in search.",
+  "approver": "not found. The council file site refuses automated reading. No purchasing policy showed up in search.",
+  "coops": "not found. The council file site refuses automated reading. No purchasing policy showed up in search.",
+  "exceptions": "not found. The council file site refuses automated reading. No purchasing policy showed up in search.",
+  "local_preference": "not found. The council file site refuses automated reading. No purchasing policy showed up in search.",
+  "federal_rule": "not found. The council file site refuses automated reading. No purchasing policy showed up in search.",
+  "note": "",
+  "personal_info": false,
+  "copyright": "",
+  "quotes": [],
+  "not_found": [
+   "All limits"
+  ],
+  "documents": [
+   {
+    "title": "Orientation Materials 2024",
+    "date": "2024",
+    "link": "https://files.tcrpc.org/council/2024%20COUNCIL%20MEETINGS/Orientation%20Materials%202024%20-%20Treasure%20Coast%20RPC.pdf?t=202411180951280",
+    "how": "Save by hand: the site refuses automated reading"
+   }
+  ],
+  "blocked": [
+   {
+    "link": "https://files.tcrpc.org/",
+    "reason": "site rules refuse automated reading"
+   }
+  ]
+ },
+ {
+  "metro": "Miami",
+  "agency": "Health Care District of Palm Beach County",
+  "type": "hospital",
+  "county": "Palm Beach",
+  "state": "FL",
+  "doc_title": "",
+  "doc_url": "",
+  "doc_date": "",
+  "doc_number": "",
+  "read_date": "2026-12-26",
+  "limits": {
+   "no_quote_max": null,
+   "formal_from": null,
+   "board_above": null,
+   "old": false
+  },
+  "no_quote_limit": "not found. Two searches, one limited to the district site, found a 2025 request for proposals but no purchasing policy.",
+  "quotes_rule": "not found. Two searches, one limited to the district site, found a 2025 request for proposals but no purchasing policy.",
+  "formal_rule": "not found. Two searches, one limited to the district site, found a 2025 request for proposals but no purchasing policy.",
+  "approver": "not found. Two searches, one limited to the district site, found a 2025 request for proposals but no purchasing policy.",
+  "coops": "not found. Two searches, one limited to the district site, found a 2025 request for proposals but no purchasing policy.",
+  "exceptions": "not found. Two searches, one limited to the district site, found a 2025 request for proposals but no purchasing policy.",
+  "local_preference": "not found. Two searches, one limited to the district site, found a 2025 request for proposals but no purchasing policy.",
+  "federal_rule": "not found. Two searches, one limited to the district site, found a 2025 request for proposals but no purchasing policy.",
+  "note": "",
+  "personal_info": false,
+  "copyright": "",
+  "quotes": [],
+  "not_found": [
+   "All limits"
+  ],
+  "documents": [
+   {
+    "title": "Request for Proposals 2025PM01",
+    "date": "2025",
+    "link": "https://www.hcdpbc.org/ArticleDocuments/129/RFP%202025PM01.pdf.aspx",
+    "how": "Found by search, not opened"
+   }
+  ],
+  "blocked": []
+ },
+ {
+  "metro": "Miami",
+  "agency": "Miami Parking Authority",
+  "type": "special district",
+  "county": "Miami-Dade",
+  "state": "FL",
+  "doc_title": "",
+  "doc_url": "",
+  "doc_date": "",
+  "doc_number": "",
+  "read_date": "2026-12-26",
+  "limits": {
+   "no_quote_max": null,
+   "formal_from": null,
+   "board_above": null,
+   "old": false
+  },
+  "no_quote_limit": "not found. A search of the authority and city sites found board agendas and financial reports but no purchasing policy.",
+  "quotes_rule": "not found. A search of the authority and city sites found board agendas and financial reports but no purchasing policy.",
+  "formal_rule": "not found. A search of the authority and city sites found board agendas and financial reports but no purchasing policy.",
+  "approver": "not found. A search of the authority and city sites found board agendas and financial reports but no purchasing policy.",
+  "coops": "not found. A search of the authority and city sites found board agendas and financial reports but no purchasing policy.",
+  "exceptions": "not found. A search of the authority and city sites found board agendas and financial reports but no purchasing policy.",
+  "local_preference": "not found. A search of the authority and city sites found board agendas and financial reports but no purchasing policy.",
+  "federal_rule": "not found. A search of the authority and city sites found board agendas and financial reports but no purchasing policy.",
+  "note": "",
+  "personal_info": false,
+  "copyright": "",
+  "quotes": [],
+  "not_found": [
+   "All limits"
+  ],
+  "documents": [
+   {
+    "title": "Board agenda, July 10, 2024",
+    "date": "2024-07-10",
+    "link": "https://www.miamiparking.com/wp-content/uploads/2024/07/Agenda-MPA-BOD-7-10-2024.pdf",
+    "how": "Found by search, not opened"
+   }
+  ],
+  "blocked": []
+ }
+]

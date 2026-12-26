@@ -1,0 +1,499 @@
+{
+ "metro": "Las Vegas",
+ "read_date": "2026-12-26",
+ "federal_and_state": [
+  {
+   "layer": "Federal",
+   "covers": "No quotes needed",
+   "rule": "$15,000 or less. An agency may certify its own limit up to $50,000 each year, in writing, if it meets the rule's conditions and state or local law allows it.",
+   "citation": "2 CFR 200.320(a)(1); amount from FAR 2.101, effective October 1, 2025",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.320"
+  },
+  {
+   "layer": "Federal",
+   "covers": "Quotes",
+   "rule": "Above $15,000 to $350,000: price or rate quotes from an adequate number of qualified sources",
+   "citation": "2 CFR 200.320(a)(2); amount from FAR 2.101",
+   "link": "https://www.federalregister.gov/documents/2025/08/27/2025-16412/"
+  },
+  {
+   "layer": "Federal",
+   "covers": "Formal",
+   "rule": "Above $350,000: public notice and formal competition",
+   "citation": "2 CFR 200.320(b)",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.320"
+  },
+  {
+   "layer": "Federal",
+   "covers": "Contracts already in place",
+   "rule": "Agencies are encouraged to use intergovernmental and inter-entity agreements, and documented use of them meets the federal competition rules",
+   "citation": "2 CFR 200.318(e)",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.318"
+  },
+  {
+   "layer": "Federal",
+   "covers": "When it applies",
+   "rule": "Only when the purchase uses federal grant money, including money passed through a state. The agency follows its own written rules and the federal ones, so the stricter line decides.",
+   "citation": "2 CFR 200.318(a)",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.318"
+  },
+  {
+   "layer": "Nevada",
+   "covers": "Cities, counties, school districts, health districts and most tax-funded districts",
+   "rule": "No state quotes step up to $50,000. Ask two or more vendors above $50,000 to $100,000. Formal advertised solicitation above $100,000.",
+   "citation": "NRS 332.015, 332.063 and 332.065, revised April 15, 2026",
+   "link": "https://www.leg.state.nv.us/nrs/nrs-332.html"
+  },
+  {
+   "layer": "Nevada",
+   "covers": "Public hospitals",
+   "rule": "Common medical goods, implants and drugs may be bought without a competitive solicitation at any price.",
+   "citation": "NRS 332.115(4)",
+   "link": "https://www.leg.state.nv.us/nrs/nrs-332.html"
+  },
+  {
+   "layer": "Nevada",
+   "covers": "All of these buyers: co-ops",
+   "rule": "Contracts of other governments in or outside Nevada, the state, other states or cooperative purchasing organizations may be used with the vendor's consent. This route is closed to work that needs a contractor's license.",
+   "citation": "NRS 332.195",
+   "link": "https://www.leg.state.nv.us/nrs/nrs-332.html"
+  },
+  {
+   "layer": "To check in the state record",
+   "covers": "Nevada",
+   "rule": "No 2025 change to the local limits was found. The 2025 bill that came up (SB 313) changed state agency buying only.",
+   "citation": "Checked December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/nv"
+  },
+  {
+   "layer": "To check in the state record",
+   "covers": "Nevada",
+   "rule": "The Nevada Rural Housing Authority is outside chapter 332.",
+   "citation": "Checked December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/nv"
+  }
+ ],
+ "agencies": [
+  {
+   "metro": "Las Vegas",
+   "agency": "City of Las Vegas",
+   "type": "city",
+   "county": "Clark County",
+   "completeness": "Rules not found",
+   "contracts_it_can_use": "Not found",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": null,
+   "no_quote_rule": "Not found",
+   "quote_rule": "Not found",
+   "formal_bid_starts_at": null,
+   "formal_rule": "Not found",
+   "elected_or_board_approval_above": null,
+   "who_approves": "Not found",
+   "exceptions": "Not found",
+   "local_preference": "Not found",
+   "local_document_on_federal_money": "Not found",
+   "state_rule": "Nevada needs at least two quotes above $50,000 to $100,000 and formal advertising above $100,000. Contracts of other governments, the state, other states or co-ops may be used with the vendor's consent, but not for work that needs a contractor's license (NRS 332.195).",
+   "which_rule_decides_local_money": "Not settled: the local formal limit was not found. State law sets the line at $100,000, and the agency may be stricter.",
+   "with_federal_grant_money": "Can't be worked out until the local limits are found. Federal lines: quotes above $15,000, formal above $350,000.",
+   "document_title": "Purchasing Business Guide: How to Do Business with the City of Las Vegas",
+   "document_number": "",
+   "effective_or_revision_date": "",
+   "source_link": "https://files.lasvegasnevada.gov/purchasing/Purchasing-Business-Guide.pdf",
+   "read_date": "2026-12-26",
+   "pages_cited": "",
+   "not_confirmed": [
+    "no-quote limit",
+    "quote rules",
+    "formal bid limit",
+    "who approves",
+    "co-op rules",
+    "federal money",
+    "local preference"
+   ],
+   "notes": "The guide has no date and no dollar limits. It says the city follows state law, NRS 332 for goods and services and NRS 338 for construction, plus city policies. The site's robots.txt returned an error; the guide itself opened.",
+   "document_has_personal_details": false,
+   "exact_quotes": [],
+   "save_by_hand": []
+  },
+  {
+   "metro": "Las Vegas",
+   "agency": "City of Henderson",
+   "type": "city",
+   "county": "Clark County",
+   "completeness": "Rules not found",
+   "contracts_it_can_use": "Not found",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": null,
+   "no_quote_rule": "Not found",
+   "quote_rule": "Not found",
+   "formal_bid_starts_at": null,
+   "formal_rule": "Not found",
+   "elected_or_board_approval_above": null,
+   "who_approves": "Not found",
+   "exceptions": "Not found",
+   "local_preference": "Not found",
+   "local_document_on_federal_money": "Not found",
+   "state_rule": "Nevada needs at least two quotes above $50,000 to $100,000 and formal advertising above $100,000. Contracts of other governments, the state, other states or co-ops may be used with the vendor's consent, but not for work that needs a contractor's license (NRS 332.195).",
+   "which_rule_decides_local_money": "Not settled: the local formal limit was not found. State law sets the line at $100,000, and the agency may be stricter.",
+   "with_federal_grant_money": "Can't be worked out until the local limits are found. Federal lines: quotes above $15,000, formal above $350,000.",
+   "document_title": "Purchasing (department page)",
+   "document_number": "",
+   "effective_or_revision_date": "",
+   "source_link": "https://www.cityofhenderson.com/government/departments/finance/purchasing",
+   "read_date": "2026-12-26",
+   "pages_cited": "",
+   "not_confirmed": [
+    "no-quote limit",
+    "quote rules",
+    "formal bid limit",
+    "who approves",
+    "co-op rules",
+    "federal money",
+    "local preference"
+   ],
+   "notes": "The page gives no dollar limits. It points to state purchasing laws and city policies but links to none. The site's robots.txt returned an error; the page itself opened.",
+   "document_has_personal_details": false,
+   "exact_quotes": [],
+   "save_by_hand": []
+  },
+  {
+   "metro": "Las Vegas",
+   "agency": "Clark County",
+   "type": "county",
+   "county": "Clark County",
+   "completeness": "Partial",
+   "contracts_it_can_use": "Not found",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": null,
+   "no_quote_rule": "Not found",
+   "quote_rule": "Informal quotes are used below the formal bid amount. No tiers are given.",
+   "formal_bid_starts_at": 100000,
+   "formal_rule": "Goods worth more than $100,000 a year go to a formal bid. Construction uses the same amount.",
+   "elected_or_board_approval_above": null,
+   "who_approves": "Not found",
+   "exceptions": "Professional services are exempt from competitive bidding, but the county uses an RFP whenever possible.",
+   "local_preference": "Not found",
+   "local_document_on_federal_money": "Not found",
+   "state_rule": "Nevada needs at least two quotes above $50,000 to $100,000 and formal advertising above $100,000. Contracts of other governments, the state, other states or co-ops may be used with the vendor's consent, but not for work that needs a contractor's license (NRS 332.195).",
+   "which_rule_decides_local_money": "State and local rules match: formal at about $100,000. Below that, the local quote and approval rules decide.",
+   "with_federal_grant_money": "Quotes: local start not found; needed above $15,000 at the latest. Formal at about $100,000: stricter than the federal $350,000.",
+   "document_title": "Doing Business with Clark County (Purchasing and Contracts Division)",
+   "document_number": "",
+   "effective_or_revision_date": "No date inside; file name says 1-22-25",
+   "source_link": "https://www.clarkcountynv.gov/assets/documents/business/business_opportunities/r-doing-business-with-clark-county-presentation-1-22-25-3.pdf",
+   "read_date": "2026-12-26",
+   "pages_cited": "no page numbers",
+   "not_confirmed": [
+    "no-quote limit",
+    "who approves",
+    "co-op rules",
+    "federal money",
+    "local preference"
+   ],
+   "notes": "This is a vendor presentation. The county's own rule is Fiscal Directive 6, which was not found as a document; only audit reports on it showed up. The Water Reclamation District, Harry Reid Airport and University Medical Center do their own purchasing.",
+   "document_has_personal_details": false,
+   "exact_quotes": [
+    {
+     "topic": "Formal bid",
+     "section": "Goods",
+     "page": "no page numbers",
+     "text": "Goods valued at an annual usage greater than $100,000 are solicited using a formal bid process.",
+     "link": "https://www.clarkcountynv.gov/assets/documents/business/business_opportunities/r-doing-business-with-clark-county-presentation-1-22-25-3.pdf"
+    }
+   ],
+   "save_by_hand": [
+    {
+     "link": "https://files.clarkcountynv.gov/Doing Business with Clark County 6.6.24.pdf",
+     "reason": "robots.txt could not be read, so the site was not opened"
+    },
+    {
+     "link": "https://files.clarkcountynv.gov/Doing Business with Clark County.pdf",
+     "reason": "robots.txt could not be read, so the site was not opened"
+    },
+    {
+     "link": "https://files.clarkcountynv.gov/CC COH Procurement Guidelines 12-23-24.pdf",
+     "reason": "robots.txt could not be read, so the site was not opened"
+    },
+    {
+     "link": "https://files.clarkcountynv.gov/Purchasing and Contracts Fiscal Directive 6 Compliance_Audit Report.pdf",
+     "reason": "robots.txt could not be read, so the site was not opened"
+    }
+   ]
+  },
+  {
+   "metro": "Las Vegas",
+   "agency": "Clark County School District",
+   "type": "school district",
+   "county": "Clark County",
+   "completeness": "Partial",
+   "contracts_it_can_use": "Not found",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": null,
+   "no_quote_rule": "Not found",
+   "quote_rule": "Under $100,000: Purchasing uses quotes, informal bids, or formal bids or proposals. Purchases over $3,000 must go to the Purchasing Department.",
+   "formal_bid_starts_at": 100000,
+   "formal_rule": "$100,000 or more: a formal bid or proposal process.",
+   "elected_or_board_approval_above": 100000,
+   "who_approves": "Purchasing approves purchases under $100,000. The Board approves all purchases of $100,000 or more. A Purchasing administrator signs contracts other than construction and real estate.",
+   "exceptions": "Not found",
+   "local_preference": "Not found",
+   "local_document_on_federal_money": "Purchasing follows state law and federal law as applicable. No federal dollar limits are given.",
+   "state_rule": "Nevada needs at least two quotes above $50,000 to $100,000 and formal advertising above $100,000. Contracts of other governments, the state, other states or co-ops may be used with the vendor's consent, but not for work that needs a contractor's license (NRS 332.195).",
+   "which_rule_decides_local_money": "State and local rules match: formal at about $100,000. Below that, the local quote and approval rules decide.",
+   "with_federal_grant_money": "Quotes: local start not found; needed above $15,000 at the latest. Formal at about $100,000: stricter than the federal $350,000.",
+   "document_title": "Regulation R-3312, Purchasing Authorization and Nepotism, All Funds",
+   "document_number": "R-3312",
+   "effective_or_revision_date": "Revised 2025-08-14",
+   "source_link": "https://ccsd.net:443/district/policies-regulations/pdf/3312_R.pdf",
+   "read_date": "2026-12-26",
+   "pages_cited": "1",
+   "not_confirmed": [
+    "no-quote limit",
+    "co-op rules",
+    "local preference"
+   ],
+   "notes": "A proposed change dated August 2022 had $50,000 for both the formal and Board lines. The newer 2025 text is used here. The district link sends you to a copy on its file host.",
+   "document_has_personal_details": false,
+   "exact_quotes": [
+    {
+     "topic": "Quotes",
+     "section": "I.B.1",
+     "page": "1",
+     "text": "quotes, informal bids, or formal bids/proposals",
+     "link": "https://ccsd.net:443/district/policies-regulations/pdf/3312_R.pdf"
+    },
+    {
+     "topic": "Formal bid",
+     "section": "I.B.2",
+     "page": "1",
+     "text": "formal bid or proposal process",
+     "link": "https://ccsd.net:443/district/policies-regulations/pdf/3312_R.pdf"
+    },
+    {
+     "topic": "Who approves",
+     "section": "I.B.2",
+     "page": "1",
+     "text": "Board approval will be obtained for all purchases of $100,000 or more",
+     "link": "https://ccsd.net:443/district/policies-regulations/pdf/3312_R.pdf"
+    }
+   ],
+   "save_by_hand": []
+  },
+  {
+   "metro": "Las Vegas",
+   "agency": "Regional Transportation Commission of Southern Nevada",
+   "type": "transit",
+   "county": "Clark County",
+   "completeness": "Rules not found",
+   "contracts_it_can_use": "Not found",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": null,
+   "no_quote_rule": "Not found",
+   "quote_rule": "Not found",
+   "formal_bid_starts_at": null,
+   "formal_rule": "Not found",
+   "elected_or_board_approval_above": null,
+   "who_approves": "Not found",
+   "exceptions": "Not found",
+   "local_preference": "Not found",
+   "local_document_on_federal_money": "Not found",
+   "state_rule": "Nevada state law for this kind of agency was not checked. The page covers cities, counties and school districts. Chapter 332 covers most tax-funded local governments, so $100,000 is likely.",
+   "which_rule_decides_local_money": "Not settled: the local formal limit was not found, and it is the rule that decides.",
+   "with_federal_grant_money": "Can't be worked out until the local limits are found. Federal lines: quotes above $15,000, formal above $350,000.",
+   "document_title": "",
+   "document_number": "",
+   "effective_or_revision_date": "",
+   "source_link": "",
+   "read_date": "2026-12-26",
+   "pages_cited": "",
+   "not_confirmed": [
+    "no-quote limit",
+    "quote rules",
+    "formal bid limit",
+    "who approves",
+    "co-op rules",
+    "governing document",
+    "federal money",
+    "local preference"
+   ],
+   "notes": "Two searches showed no page or document of this agency. Nothing was opened.",
+   "document_has_personal_details": false,
+   "exact_quotes": [],
+   "save_by_hand": []
+  }
+ ],
+ "coop_memberships": [],
+ "documents": [
+  {
+   "agency": "City of Las Vegas",
+   "document": "Purchasing Business Guide: How to Do Business with the City of Las Vegas",
+   "date": "",
+   "link": "https://files.lasvegasnevada.gov/purchasing/Purchasing-Business-Guide.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Las Vegas",
+   "document": "Purchasing Resources",
+   "date": "",
+   "link": "https://www.lasvegasnevada.gov/Business/Purchasing-Resources",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Found by search, not read. The site's reader rules were not checked",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Las Vegas",
+   "document": "Purchasing",
+   "date": "",
+   "link": "https://www.lasvegasnevada.gov/Business/Purchasing",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Found by search, not read. The site's reader rules were not checked",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Henderson",
+   "document": "Purchasing (department page)",
+   "date": "",
+   "link": "https://www.cityofhenderson.com/government/departments/finance/purchasing",
+   "kind": "Web page",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Clark County",
+   "document": "Doing Business with Clark County (Purchasing and Contracts Division)",
+   "date": "No date inside; file name says 1-22-25",
+   "link": "https://www.clarkcountynv.gov/assets/documents/business/business_opportunities/r-doing-business-with-clark-county-presentation-1-22-25-3.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Clark County",
+   "document": "Doing Business with Clark County",
+   "date": "2024-06-06",
+   "link": "https://files.clarkcountynv.gov/Doing Business with Clark County 6.6.24.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Save by hand. Robots.txt could not be read, so the site was not opened",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Clark County",
+   "document": "Doing Business with Clark County",
+   "date": "",
+   "link": "https://files.clarkcountynv.gov/Doing Business with Clark County.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Save by hand. Robots.txt could not be read, so the site was not opened",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Clark County",
+   "document": "CC COH Procurement Guidelines",
+   "date": "2024-12-23",
+   "link": "https://files.clarkcountynv.gov/CC COH Procurement Guidelines 12-23-24.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Save by hand. Robots.txt could not be read, so the site was not opened",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Clark County",
+   "document": "Fiscal Directive 6 Compliance Audit Report",
+   "date": "",
+   "link": "https://files.clarkcountynv.gov/Purchasing and Contracts Fiscal Directive 6 Compliance_Audit Report.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Save by hand. Robots.txt could not be read, so the site was not opened",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Clark County",
+   "document": "Purchasing Fiscal Directive 6 Follow Up",
+   "date": "",
+   "link": "https://www.clarkcountynv.gov/adobe/assets/urn:aaid:aem:9d2479d6-f557-48c6-bc96-41d821194752/original/as/Purchasing-Fiscal-Directive-6-Follow-Up.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Clark County School District",
+   "document": "Regulation R-3312, Purchasing Authorization and Nepotism, All Funds",
+   "date": "Revised 2025-08-14",
+   "link": "https://ccsd.net:443/district/policies-regulations/pdf/3312_R.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Clark County School District",
+   "document": "R-3312, proposed change",
+   "date": "2022-08-11",
+   "link": "https://ccsd.net/district/policies-regulations/notices/r-3312-purchasing-authori.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Clark County School District",
+   "document": "Regulation 3310",
+   "date": "",
+   "link": "https://ccsd.net:443/district/policies-regulations/pdf/3310_R.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Clark County School District",
+   "document": "Regulation 3311",
+   "date": "",
+   "link": "https://ccsd.net:443/district/policies-regulations/pdf/3311_R.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Clark County School District",
+   "document": "Regulation 3313",
+   "date": "",
+   "link": "https://ccsd.net:443/district/policies-regulations/pdf/3313_R.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Clark County School District",
+   "document": "Regulation 3315",
+   "date": "",
+   "link": "https://ccsd.net:443/district/policies-regulations/pdf/3315_R.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Clark County School District",
+   "document": "R-3311 notice",
+   "date": "",
+   "link": "https://ccsd.net/district/policies-regulations/notices/r-3311-purchasing-authori.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Clark County School District",
+   "document": "Goods and commodities",
+   "date": "",
+   "link": "https://ccsd.net/departments/purchasing-warehousing/goods-and-commodities",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Clark County School District",
+   "document": "Doing business with CCSD",
+   "date": "",
+   "link": "https://ccsd.net/departments/purchasing-warehousing/doing-business-with-ccsd",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  }
+ ]
+}

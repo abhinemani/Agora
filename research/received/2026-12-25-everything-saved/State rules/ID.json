@@ -1,0 +1,75 @@
+{
+ "rows": [
+  [
+   "Idaho",
+   "Cities and counties",
+   "No state bidding steps below $100,000 for goods, services and public works.",
+   "Idaho Code 67-2803(2), as changed July 1, 2025",
+   "https://legislature.idaho.gov/statutesrules/idstat/title67/t67ch28/SECT67-2803/"
+  ],
+  [
+   "Idaho",
+   "Cities and counties",
+   "From $100,000 to $250,000, ask at least three vendors in writing and allow three business days. Above $250,000, use formal sealed bids.",
+   "Idaho Code 67-2806, as changed July 1, 2025",
+   "https://legislature.idaho.gov/statutesrules/idstat/title67/t67ch28/SECT67-2806/"
+  ],
+  [
+   "Idaho",
+   "Cities, counties and school districts",
+   "May use cooperative contracts that were competitively bid, with board approval.",
+   "Idaho Code 67-2807 and 33-601; read December 26, 2026",
+   "https://legislature.idaho.gov/statutesrules/idstat/Title67/T67CH28/SECT67-2807"
+  ],
+  [
+   "Idaho",
+   "Cities and counties",
+   "May buy goods at the same price and terms as a contract bid by the state, another Idaho government or a federal agency.",
+   "Idaho Code 67-2803(1); read December 26, 2026",
+   "https://agora.ethoslabs.us/rules/id"
+  ],
+  [
+   "Idaho",
+   "To check in the state record",
+   "The rules page took the $250,000 formal limit partly from its own research notes rather than a direct quote of the statute.",
+   "Read December 26, 2026",
+   "https://agora.ethoslabs.us/rules/id"
+  ],
+  [
+   "Idaho",
+   "To check in the state record",
+   "The 2025 law raised these limits, so any local policy written before July 1, 2025 may show older figures.",
+   "Read December 26, 2026",
+   "https://agora.ethoslabs.us/rules/id"
+  ]
+ ],
+ "types": {
+  "city": {
+   "text": "No state steps apply below $100,000. From $100,000 to $250,000, ask at least three vendors in writing. Above $250,000, formal bids are required. A co-op contract counts as compliant if it was competitively bid and the board approves (67-2807).",
+   "formal": 250000
+  },
+  "county": {
+   "text": "No state steps apply below $100,000. From $100,000 to $250,000, ask at least three vendors in writing. Above $250,000, formal bids are required. A co-op contract counts as compliant if it was competitively bid and the board approves (67-2807).",
+   "formal": 250000
+  },
+  "school district": {
+   "text": "Idaho lets districts use cooperative contracts (33-601). The rules page gives no school dollar limit. The general local purchasing law sets formal bids above $250,000, but whether it applies in full to schools was not confirmed.",
+   "formal": null,
+   "nolimit": "The Idaho school bid limit was not confirmed."
+  },
+  "special district": {
+   "text": "Idaho's local purchasing law is written for political subdivisions and sets formal bids above $250,000. Whether it covers this district was not confirmed.",
+   "formal": null,
+   "nolimit": "The Idaho limit for this district was not confirmed."
+  },
+  "default": {
+   "text": "The Idaho rules page does not cover this kind of agency, so its state bid limit was not checked. The general local purchasing law (title 67, chapter 28) covers political subdivisions.",
+   "formal": null,
+   "nolimit": "The Idaho limit for this kind of agency was not checked."
+  }
+ },
+ "flags": [
+  "The rules page took the $250,000 formal limit partly from its own research notes rather than a direct quote of the statute.",
+  "The 2025 law raised these limits, so any local policy written before July 1, 2025 may show older figures."
+ ]
+}

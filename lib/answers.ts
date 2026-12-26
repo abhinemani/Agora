@@ -62,8 +62,9 @@ export function answerOf(f: RuleFacts, map: RuleMap, a: AnswerFacts): Answer {
 
   if (a.law_unread) missing.push({ fact: `Which law ${a.said} buys under, and what it asks. Agora hasn't read it`, who: "the agency's attorney or purchasing office" });
   if (borrowed && shared && !shared.named) missing.push({ fact: "Whose contract it is", who: "whoever proposed the purchase" });
-  if (borrowed && f.funding === "yes") missing.push({ fact: "Whether this contract's own papers carry the federal terms", who: "the program, or whoever ran the bid" });
-  for (const l of extras) if (l.status === "confirm" && l.layer === "money" && l.source?.quote) missing.push({ fact: shared?.lead ? "Whether the grant allows this contract from another state" : "Which state's agency ran the bid. A federal transit grant generally can't use another state's contract, except for vehicles", who: "the program" });
+  // A transit grant lets the parties add the federal terms to the order, so there it is a step and not an open question.
+  if (borrowed && f.funding === "yes" && !line("also-fedx-transit-terms")) missing.push({ fact: "Whether this contract's own papers carry the federal terms", who: "the program, or whoever ran the bid" });
+  if (line("also-fedx-transit")?.status === "confirm") missing.push({ fact: shared?.lead ? `Whether ${f.item ?? "this"} is something the vehicle needs to run. A transit grant can buy that from another state's contract, but not an accessory` : "Which state's agency ran the bid. A federal transit grant generally can't use another state's contract, except for vehicles", who: "the program" });
   const ban = extras.find((l) => l.id === "also-txx-design" && l.status === "confirm");
   if (ban) missing.push({ fact: "Whether the ban on buying design work through a co-op reaches this program", who: "the agency's attorney" });
   const gate = line("coop-condition");
@@ -86,7 +87,7 @@ export function answerOf(f: RuleFacts, map: RuleMap, a: AnswerFacts): Answer {
     needs.push("Put the contract number on the quote and the order.");
     if (shared?.public_bid) needs.push("Show that the original bid said others could use it, and that the supplier agrees.");
   }
-  for (const l of extras) if (l.status === "needed" || (l.status === "confirm" && l !== ban && l.layer === "state")) needs.push(`${l.status === "confirm" ? "Check whether this applies. " : ""}${l.label}` + (l.proof ? `: ${l.proof.charAt(0).toLowerCase()}${l.proof.slice(1)}.` : "."));
+  for (const l of extras) if (l.status === "needed" || (l.status === "confirm" && l !== ban && l.id !== "also-fedx-transit" && (l.layer === "state" || l.source?.quote))) needs.push(`${l.status === "confirm" ? "Check whether this applies. " : ""}${l.label}` + (l.proof ? `: ${l.proof.charAt(0).toLowerCase()}${l.proof.slice(1)}.` : "."));
   if (f.funding === "yes" && total !== null && line("money-micro")?.status === "needed" && !borrowed) needs.push("Follow the federal grant's own buying rules.");
   if (f.funding !== "yes" && f.funding !== "no") needs.push("Say whether a grant or federal money pays for it.");
   if (borrowed && rules.basis === "typical") needs.push(`Check ${own} own rules on co-ops and who approves. Agora hasn't read them.`);

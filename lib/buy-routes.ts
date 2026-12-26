@@ -311,6 +311,11 @@ function coopLimit(fits: FittedRoute[]): ItemLimits["coop"] {
   return { why: f.name, text, cite: f.cite, quote: f.quote, label: f.source.label, url: f.source.url, head: f.doubt ? (factsOf(f).head ?? null) : null };
 }
 
+const COVERED: EntityType[] = ["municipality", "county", "school_district"];
+
+/** Whether a law written for this kind of agency has been read. A city's or a county's is never lent to another kind. */
+export const lawRead = (who: Who): boolean => COVERED.includes(who.entity) || Boolean(limitsFor(who, "")?.sure);
+
 /** What the rules say about the size of a purchase of this thing: the government's own where they treat it apart from
  * everything else, or its state's where its own haven't been read. The verdict follows these before any typical figure.
  * Null when nothing on file bears on it. */

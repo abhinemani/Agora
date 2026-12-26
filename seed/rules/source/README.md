@@ -93,10 +93,15 @@ The repository is public, so read each document for personal details, such as a 
 | `tx-gov-code-2262.pdf` | Texas Government Code, chapter 2262 (Statewide contract management) | https://statutes.capitol.texas.gov/Docs/GV/htm/GV.2262.htm |
 | `tx-gov-code-2269.pdf` | Texas Government Code, chapter 2269. Rests on it: TX-WORKS-01 | https://tcss.legis.texas.gov/resources/GV/htm/GV.2269.htm |
 | `tx-gov-code-791.pdf` | Texas Government Code, chapter 791. Rests on it: TX-INTER-01 to 04 | https://tcss.legis.texas.gov/resources/GV/htm/GV.791.htm |
+| `tx-gov-code-2054.pdf` | Texas Government Code, chapter 2054 (Information resources). Rests on it: route F, the state's technology contracts, by section 2054.0565 | https://tcss.legis.texas.gov/resources/GV/pdf/GV.2054.pdf |
+| `tx-hb-2223-analysis-2011.pdf` | Texas Senate Research Center, analysis of H.B. 2223 (2011). It names Dallas Area Rapid Transit and the Fort Worth Transportation Authority as buying under chapter 452 | https://capitol.texas.gov/tlodocs/82R/analysis/pdf/HB02223E.pdf |
+| `tx-sb-948-analysis-2013.pdf` | Texas Senate Research Center, analysis of S.B. 948 (2013). It names the Denton County Transportation Authority as working under chapter 460 | https://capitol.texas.gov/tlodocs/83R/analysis/pdf/SB00948I.pdf |
 | `tx-local-gov-code-252.pdf` | Texas Local Government Code, chapter 252. Rests on it: TX-CITY-01 to 07 | https://tcss.legis.texas.gov/resources/LG/htm/LG.252.htm |
 | `tx-local-gov-code-262.pdf` | Texas Local Government Code, chapter 262. Rests on it: TX-COUNTY-01 to 03 | https://tcss.legis.texas.gov/resources/LG/htm/LG.262.htm |
 | `tx-local-gov-code-271.pdf` | Texas Local Government Code, chapter 271. Rests on it: TX-COOP-01 to 04 | https://tcss.legis.texas.gov/resources/LG/htm/LG.271.htm |
 | `tx-procurement-contract-guide-v4.txt` | Texas Comptroller, Procurement and Contract Management Guide, version 4.0, for state agencies. A text copy of the official PDF, not the PDF itself. Rests on it: TX-STATE-01 and 02 | https://comptroller.texas.gov/purchasing/publications/procurement-contract.php |
+| `tx-transportation-code-452.pdf` | Texas Transportation Code, chapter 452 (Regional transportation authorities) | https://tcss.legis.texas.gov/resources/TN/pdf/TN.452.pdf |
+| `tx-transportation-code-460.pdf` | Texas Transportation Code, chapter 460 (Coordinated county transportation authorities) | https://tcss.legis.texas.gov/resources/TN/pdf/TN.460.pdf |
 | `tx-water-code-49.txt` | Texas Water Code, chapter 49 (Water districts). A text copy of the official PDF, not the PDF itself. Rests on it: TX-WATER-01 to 03 | https://statutes.capitol.texas.gov/Docs/WA/htm/WA.49.htm |
 | `wi-stat-59-52-29.pdf` | Wisconsin Statutes § 59.52(29) | https://docs.legis.wisconsin.gov/statutes/statutes/59/V/52/29/a |
 | `wi-stat-60-47.pdf` | Wisconsin Statutes § 60.47 | https://docs.legis.wisconsin.gov/statutes/statutes/60/vi/47 |
@@ -237,6 +242,8 @@ These were downloaded on December 25 and 26, 2026, from sites whose robots rules
 | `phoenix-transit-procurement-policy.pdf` | Phoenix Public Transit Department, procurement policy for third-party contracting | https://www.phoenix.gov/content/dam/phoenix/publictransitsite/documents/City_of_Phoenix_Procurement_Policy_for_Third-Party_Contracting.pdf |
 | `us-2-cfr-200-318-2025.xml` | 2 CFR 200.318, general procurement standards, 2025 annual edition | https://www.govinfo.gov/content/pkg/CFR-2025-title2-vol1/xml/CFR-2025-title2-vol1-sec200-318.xml |
 | `us-2-cfr-200-320-2025.xml` | 2 CFR 200.320, procurement methods, 2025 annual edition | https://www.govinfo.gov/content/pkg/CFR-2025-title2-vol1/xml/CFR-2025-title2-vol1-sec200-320.xml |
+| `us-fta-circular-4220-1g-2025.pdf` | Federal Transit Administration, Circular 4220.1G, Third Party Contracting Guidance (January 17, 2025). Saved by a person: the site turns automated readers away. Rests on it: US-FTA-01 | https://www.transit.dot.gov/regulations-and-guidance/fta-circulars/third-party-contracting-guidance |
+| `us-fta-circular-delay-2025.pdf` | Federal Transit Administration, notice moving the circular's start to March 20, 2025, 90 Fed. Reg. 9492 (February 12, 2025) | https://www.govinfo.gov/content/pkg/FR-2025-02-12/pdf/2025-02519.pdf |
 | `us-fta-circulars-notice-2025.pdf` | Federal Transit Administration, notice on its procurement circular, 90 Fed. Reg. 4845 (January 16, 2025); that page only | https://www.govinfo.gov/content/pkg/FR-2025-01-16/pdf/2025-00992.pdf |
 | `ut-code-63g-6a-103.pdf` | Utah Code § 63G-6a-103, the version replaced on October 14, 2025 | https://le.utah.gov/xcode/Title63g/Chapter6a/C63G-6a-S103_2025050720250507.pdf |
 | `ut-sb-164-2026.pdf` | Utah Senate Bill 164 (2026), enrolled | https://le.utah.gov/Session/2026/bills/enrolled/SB0164.pdf |

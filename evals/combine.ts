@@ -30,8 +30,17 @@ const line = (b: Bought, id: string) => b.map.lines.some((l) => l.id === `also-$
 const BID = /^Run a formal bid/;
 
 /** Where Agora and the method the purchases came with give different answers, and why. A new one is a finding, not a fix. */
+const LAW = "The method hadn't read the authority's own law. Agora now has (Transportation Code chapters 452 and 460), so it says what is left to do.";
 const DIFFER: Record<string, string> = {
+  P34: LAW,
+  P35: LAW,
+  P36: LAW,
+  P44: "The method hadn't read the authority's law or the federal transit circular. The circular lets a transit grant buy buses from another state's contract, with the federal terms added to the order.",
+  P45: LAW,
+  P46: LAW,
   P61: "The method can't tell without knowing whether inspectors count as a professional service. At $72,000 no state bid is required either way, so Agora says what is left to do.",
+  P63: LAW,
+  P64: LAW,
 };
 
 export const COMBINE_CASES: Case[] = [
@@ -112,6 +121,53 @@ export const COMBINE_CASES: Case[] = [
       is<B>("bonds only on building work, and the camera rule only on cameras", (v) => line(v.roof, "fedx-bonds") && !line(v.large, "fedx-bonds") && line(v.camera, "fedx-telecom") && !line(v.small, "fedx-telecom")),
       is<B>("none of them without federal money", (v) => !v.local.map.lines.some((l) => l.id.startsWith("also-fed"))),
       is<B>("Phoenix's own council vote still stands beside them", (v) => v.large.map.lines.some((l) => l.id === "phx-council" && l.status === "needed")),
+    ],
+  },
+  {
+    id: "combine.guard.transit",
+    task: "rules_read",
+    title: "A federal transit grant follows its own circular on shared contracts, on top of every other rule",
+    canned: {},
+    run: async () => {
+      const at = (item: string, lead: string | null, x: Partial<Purchase> = {}) => buy(who("Denton County Transportation Authority", "special_district"), item, 300000, { money: "transit", by: { programs: ["omnia"], facts: { lead } }, ...x });
+      return {
+        buses: at("buses", "WA"), charger: at("electric bus chargers", "WA"), farebox: at("fareboxes for buses", "WA"), shelter: at("bus shelters", "WA"),
+        radios: at("radios", "WA"), texas: at("radios", "TX"), unnamed: at("radios", null), local: at("radios", "WA", { money: "local" }), federal: at("radios", "WA", { money: "federal" }),
+        taken: at("radios", "TX", { by: { programs: ["local-contract"] } }), alone: at("buses", null, { by: "open" }),
+      } as B;
+    },
+    expect: [
+      is<B>("buses and their chargers can come from another state's contract", (v) => v.buses.answer.word === "Yes, if" && v.charger.answer.word === "Yes, if" && line(v.buses, "ftax-rolling")),
+      is<B>("radios and fareboxes can't", (v) => v.radios.answer.word === "No" && v.farebox.answer.word === "No"),
+      is<B>("a part nobody has placed is an open question", (v) => v.shelter.answer.word === "Can't tell yet" && /runs?\b|needs to run/.test(v.shelter.answer.missing[0].fact)),
+      is<B>("a Texas agency's contract is open, and one nobody has named isn't settled", (v) => v.texas.answer.word === "Yes, if" && v.unnamed.answer.word === "Can't tell yet"),
+      is<B>("the federal terms are a step, since the order can carry them", (v) => has(v.texas, /^Federal terms on a transit order/) && !v.texas.answer.missing.length),
+      is<B>("without a transit grant none of it applies", (v) => ![v.local, v.federal].some((b) => b.map.lines.some((l) => /^also-(ftax|fedx-transit)/.test(l.id)))),
+      is<B>("the general federal rules stay beside it", (v) => line(v.texas, "fedx-procedures") && line(v.texas, "fedx-domestic")),
+      is<B>("another agency's own contract asks whether quantities are being taken over", (v) => line(v.taken, "ftax-piggyback") && !line(v.texas, "ftax-piggyback")),
+      is<B>("fewer than five buses on its own bid may need explaining", (v) => line(v.alone, "ftax-five") && !line(v.buses, "ftax-five")),
+    ],
+  },
+  {
+    id: "combine.guard.transit-law",
+    task: "rules_read",
+    title: "Each Texas transit authority is answered by its own chapter, on each side of its limit, and never by a water district's law",
+    canned: {},
+    run: async () => {
+      const at = (name: string, amount: number, x: Partial<Purchase> = {}) => buy(who(name, "special_district"), "office chairs", amount, x);
+      return {
+        dart: at("Dallas Area Rapid Transit (DART)", 50000), dartOver: at("Dallas Area Rapid Transit (DART)", 50000.01), dartBig: at("Dallas Area Rapid Transit", 200000),
+        dcta: at("Denton County Transportation Authority", 99999), dctaOver: at("Denton County Transportation Authority", 100000), fort: at("Fort Worth Transportation Authority", 60000),
+        coop: at("Dallas Area Rapid Transit", 200000, through("buyboard")), water: buy(WATER, "office chairs", 200000), other: at("Capital Metropolitan Transportation Authority", 200000),
+      } as B;
+    },
+    expect: [
+      is<B>("Dallas's authority needs no state bid at $50,000 and a bid a cent above", (v) => !v.dart.answer.missing.length && !has(v.dart, BID) && has(v.dartOver, BID)),
+      is<B>("state law asks Denton County's authority for a bid from $100,000, and its own manual from $50,000", (v) => has(v.dcta, BID) && !v.dcta.map.lines.some((l) => l.layer === "state" && l.label === "Competitive bids" && l.status === "needed") && v.dctaOver.map.lines.some((l) => l.layer === "state" && l.status === "needed")),
+      is<B>("Trinity Metro is found by its legal name, with its own approver", (v) => has(v.fort, /^Board of directors votes/)),
+      is<B>("a co-op contract stands in for the bid", (v) => v.coop.answer.word === "Yes, if" && !has(v.coop, BID)),
+      is<B>("a water district's notice stays with water districts", (v) => line(v.water, "txwx-notice") && !line(v.dartBig, "txwx-notice")),
+      is<B>("an authority under a chapter nobody has read still can't be told", (v) => v.other.answer.word === "Can't tell yet"),
     ],
   },
   {

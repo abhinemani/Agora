@@ -68995,7 +68995,7 @@
    "things": [],
    "min": null,
    "max": null,
-   "only": null,
+   "only": "Only water districts under Water Code chapter 49",
    "conditions": [],
    "limits": [
     {
@@ -69036,7 +69036,7 @@
    ],
    "min": null,
    "max": null,
-   "only": null,
+   "only": "Only water districts under Water Code chapter 49",
    "conditions": [],
    "limits": [],
    "approver": null,
@@ -69069,7 +69069,7 @@
    ],
    "min": null,
    "max": null,
-   "only": null,
+   "only": "Only water districts under Water Code chapter 49",
    "conditions": [],
    "limits": [],
    "approver": null,
@@ -69096,7 +69096,7 @@
    "things": [],
    "min": null,
    "max": null,
-   "only": null,
+   "only": "Only water districts under Water Code chapter 49",
    "conditions": [],
    "limits": [],
    "approver": null,
@@ -69125,7 +69125,7 @@
    ],
    "min": null,
    "max": null,
-   "only": null,
+   "only": "Only water districts under Water Code chapter 49",
    "conditions": [],
    "limits": [],
    "approver": null,
@@ -69155,7 +69155,7 @@
    ],
    "min": null,
    "max": null,
-   "only": null,
+   "only": "Only water districts under Water Code chapter 49",
    "conditions": [],
    "limits": [],
    "approver": null,
@@ -69219,6 +69219,352 @@
    "source": {
     "label": "Texas Government Code, chapter 2155, as published by the state",
     "url": "https://tcss.legis.texas.gov/resources/GV/htm/GV.2155.htm",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "txt-small",
+   "state": "TX",
+   "gov": null,
+   "entity": "special_district",
+   "use": "rule",
+   "path": "small",
+   "name": "No bids at $50,000 or less",
+   "covers": "A regional transit authority can negotiate a contract of $50,000 or less without sealed bids.",
+   "things": [],
+   "min": null,
+   "max": 50000,
+   "only": "Only Dallas Area Rapid Transit and Trinity Metro, under chapter 452",
+   "conditions": [],
+   "limits": [
+    {
+     "text": "Anything else takes sealed bids or proposals in full and open competition.",
+     "quote": "except through the solicitation of competitive sealed bids or proposals, including the reverse auction procedure, ensuring full and open competition",
+     "cite": "452.107(a)"
+    },
+    {
+     "text": "The state's analysis of the bill that set this figure names the two authorities it covers.",
+     "quote": "Dallas Area Rapid Transit (DART) and the Fort Worth Transportation Authority (The T) have statutory authority to negotiate a contract without competitive sealed bids or proposals",
+     "cite": "H.B. 2223 (2011), bill analysis",
+     "url": "https://capitol.texas.gov/tlodocs/82R/analysis/pdf/HB02223E.pdf"
+    }
+   ],
+   "approver": {
+    "text": "The executive committee authorizes a contract made without bids, and it can delegate the power to contract within its budget.",
+    "quote": "The executive committee may authorize the negotiation of a contract without competitive sealed bids or proposals if",
+    "cite": "452.107(c)"
+   },
+   "papers": [],
+   "quote": "the aggregate amount involved in the contract is $50,000 or less",
+   "cite": "Transportation Code 452.107(c)(1)",
+   "source": {
+    "label": "Texas Transportation Code, chapter 452, as published by the state",
+    "url": "https://tcss.legis.texas.gov/resources/TN/pdf/TN.452.pdf",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "txt-source",
+   "state": "TX",
+   "gov": null,
+   "entity": "special_district",
+   "use": "rule",
+   "path": "sole_source",
+   "name": "Only one source, for a regional transit authority",
+   "covers": "A regional transit authority can negotiate where only one source exists or competition can't practically be had.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": "Only Dallas Area Rapid Transit and Trinity Metro, under chapter 452",
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "The executive committee authorizes a contract made without bids, and it can delegate the power to contract within its budget.",
+    "quote": "The executive committee may authorize the negotiation of a contract without competitive sealed bids or proposals if",
+    "cite": "452.107(c)"
+   },
+   "papers": [],
+   "quote": "the contract is for services or property for which there is only one source or for which it is otherwise impracticable to obtain competition",
+   "cite": "Transportation Code 452.107(c)(3)",
+   "source": {
+    "label": "Texas Transportation Code, chapter 452, as published by the state",
+    "url": "https://tcss.legis.texas.gov/resources/TN/pdf/TN.452.pdf",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "txt-emergency",
+   "state": "TX",
+   "gov": null,
+   "entity": "special_district",
+   "use": "rule",
+   "path": "emergency",
+   "name": "An emergency at a regional transit authority",
+   "covers": "A regional transit authority can negotiate a contract to answer an emergency that can't wait for bids.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": "Only Dallas Area Rapid Transit and Trinity Metro, under chapter 452",
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "The executive committee authorizes a contract made without bids, and it can delegate the power to contract within its budget.",
+    "quote": "The executive committee may authorize the negotiation of a contract without competitive sealed bids or proposals if",
+    "cite": "452.107(c)"
+   },
+   "papers": [],
+   "quote": "the contract is to respond to an emergency for which the public exigency does not permit the delay incident to the competitive process",
+   "cite": "Transportation Code 452.107(c)(4)",
+   "source": {
+    "label": "Texas Transportation Code, chapter 452, as published by the state",
+    "url": "https://tcss.legis.texas.gov/resources/TN/pdf/TN.452.pdf",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "txt-services",
+   "state": "TX",
+   "gov": null,
+   "entity": "special_district",
+   "use": "rule",
+   "path": "professional",
+   "name": "Personal and professional services, for a regional transit authority",
+   "covers": "A regional transit authority can negotiate personal or professional services without sealed bids.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": "Only Dallas Area Rapid Transit and Trinity Metro, under chapter 452",
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "The executive committee authorizes a contract made without bids, and it can delegate the power to contract within its budget.",
+    "quote": "The executive committee may authorize the negotiation of a contract without competitive sealed bids or proposals if",
+    "cite": "452.107(c)"
+   },
+   "papers": [],
+   "quote": "the contract is for personal or professional services or services for which competitive bidding is precluded by law",
+   "cite": "Transportation Code 452.107(c)(5)",
+   "source": {
+    "label": "Texas Transportation Code, chapter 452, as published by the state",
+    "url": "https://tcss.legis.texas.gov/resources/TN/pdf/TN.452.pdf",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "txt-county-small",
+   "state": "TX",
+   "gov": null,
+   "entity": "special_district",
+   "use": "rule",
+   "path": "small",
+   "name": "No bids under $100,000",
+   "covers": "A county transit authority can negotiate a contract under $100,000 without sealed bids.",
+   "things": [],
+   "min": null,
+   "max": 99999.99,
+   "only": "Only Denton County Transportation Authority, under chapter 460",
+   "conditions": [],
+   "limits": [
+    {
+     "text": "The limit is $50,000 or the amount where a city must take bids, whichever is greater. A city's is $100,000.",
+     "quote": "the amount of an expenditure under a contract that would require a municipality to comply with Section 252.021(a), Local Government Code",
+     "cite": "460.406(c)(1)(B)"
+    },
+    {
+     "text": "Anything else takes sealed bids or proposals in full and open competition.",
+     "quote": "except through the solicitation of competitive sealed bids or proposals ensuring full and open competition",
+     "cite": "460.406(a)"
+    },
+    {
+     "text": "The state's analysis of a later bill names the authority that buys under this chapter.",
+     "quote": "The Denton County Transportation Authority (authority) is a coordinated county transportation authority operating under Chapter 460",
+     "cite": "S.B. 948 (2013), bill analysis",
+     "url": "https://capitol.texas.gov/tlodocs/83R/analysis/pdf/SB00948I.pdf"
+    }
+   ],
+   "approver": {
+    "text": "The board of directors authorizes a contract made without bids.",
+    "quote": "The board of directors may authorize the negotiation of a contract without competitive sealed bids or proposals if",
+    "cite": "460.406(c)"
+   },
+   "papers": [],
+   "quote": "the aggregate amount involved in the contract is less than the greater of",
+   "cite": "Transportation Code 460.406(c)(1)",
+   "source": {
+    "label": "Texas Transportation Code, chapter 460, as published by the state",
+    "url": "https://tcss.legis.texas.gov/resources/TN/pdf/TN.460.pdf",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "txt-county-source",
+   "state": "TX",
+   "gov": null,
+   "entity": "special_district",
+   "use": "rule",
+   "path": "sole_source",
+   "name": "Only one source, for a county transit authority",
+   "covers": "A county transit authority can negotiate where only one source exists or competition can't practically be had.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": "Only Denton County Transportation Authority, under chapter 460",
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "The board of directors authorizes a contract made without bids.",
+    "quote": "The board of directors may authorize the negotiation of a contract without competitive sealed bids or proposals if",
+    "cite": "460.406(c)"
+   },
+   "papers": [],
+   "quote": "the contract is for services or property for which there is only one source or for which it is otherwise impracticable to obtain competition",
+   "cite": "Transportation Code 460.406(c)(3)",
+   "source": {
+    "label": "Texas Transportation Code, chapter 460, as published by the state",
+    "url": "https://tcss.legis.texas.gov/resources/TN/pdf/TN.460.pdf",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "txt-county-emergency",
+   "state": "TX",
+   "gov": null,
+   "entity": "special_district",
+   "use": "rule",
+   "path": "emergency",
+   "name": "An emergency at a county transit authority",
+   "covers": "A county transit authority can negotiate a contract to answer an emergency that can't wait for bids.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": "Only Denton County Transportation Authority, under chapter 460",
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "The board of directors authorizes a contract made without bids.",
+    "quote": "The board of directors may authorize the negotiation of a contract without competitive sealed bids or proposals if",
+    "cite": "460.406(c)"
+   },
+   "papers": [],
+   "quote": "the contract is to respond to an emergency for which the public exigency does not permit the delay incident to the competitive process",
+   "cite": "Transportation Code 460.406(c)(4)",
+   "source": {
+    "label": "Texas Transportation Code, chapter 460, as published by the state",
+    "url": "https://tcss.legis.texas.gov/resources/TN/pdf/TN.460.pdf",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "txt-county-services",
+   "state": "TX",
+   "gov": null,
+   "entity": "special_district",
+   "use": "rule",
+   "path": "professional",
+   "name": "Personal, professional and planning services, for a county transit authority",
+   "covers": "A county transit authority can negotiate personal, professional or planning services without sealed bids.",
+   "things": [
+    "planning services"
+   ],
+   "min": null,
+   "max": null,
+   "only": "Only Denton County Transportation Authority, under chapter 460",
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "The board of directors authorizes a contract made without bids.",
+    "quote": "The board of directors may authorize the negotiation of a contract without competitive sealed bids or proposals if",
+    "cite": "460.406(c)"
+   },
+   "papers": [],
+   "quote": "the contract is for personal, professional, or planning services",
+   "cite": "Transportation Code 460.406(c)(5)",
+   "source": {
+    "label": "Texas Transportation Code, chapter 460, as published by the state",
+    "url": "https://tcss.legis.texas.gov/resources/TN/pdf/TN.460.pdf",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "txt-county-power",
+   "state": "TX",
+   "gov": null,
+   "entity": "special_district",
+   "use": "rule",
+   "path": "exempt",
+   "name": "Electricity, for a county transit authority",
+   "covers": "A county transit authority can buy electricity without sealed bids.",
+   "things": [
+    "electricity"
+   ],
+   "min": null,
+   "max": null,
+   "only": "Only Denton County Transportation Authority, under chapter 460",
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "The board of directors authorizes a contract made without bids.",
+    "quote": "The board of directors may authorize the negotiation of a contract without competitive sealed bids or proposals if",
+    "cite": "460.406(c)"
+   },
+   "papers": [],
+   "quote": "the contract is for the purchase of electricity",
+   "cite": "Transportation Code 460.406(c)(11)",
+   "source": {
+    "label": "Texas Transportation Code, chapter 460, as published by the state",
+    "url": "https://tcss.legis.texas.gov/resources/TN/pdf/TN.460.pdf",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "txt-county-auction",
+   "state": "TX",
+   "gov": null,
+   "entity": "special_district",
+   "use": "rule",
+   "path": "exempt",
+   "name": "Auctions and other governments' property, for a county transit authority",
+   "covers": "A county transit authority can buy goods at a licensed auction or from another government without sealed bids.",
+   "things": [
+    "auction",
+    "surplus property"
+   ],
+   "min": null,
+   "max": null,
+   "only": "Only Denton County Transportation Authority, under chapter 460",
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "The board of directors authorizes a contract made without bids.",
+    "quote": "The board of directors may authorize the negotiation of a contract without competitive sealed bids or proposals if",
+    "cite": "460.406(c)"
+   },
+   "papers": [],
+   "quote": "by a political subdivision of this state, a state agency, or an entity of the federal government",
+   "cite": "Transportation Code 460.406(c)(9)(C)",
+   "source": {
+    "label": "Texas Transportation Code, chapter 460, as published by the state",
+    "url": "https://tcss.legis.texas.gov/resources/TN/pdf/TN.460.pdf",
     "dated": "Read December 26, 2026"
    },
    "how": "official",

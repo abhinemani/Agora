@@ -1,5 +1,5 @@
 {
- "about": "The laws that let an agency use a contract somebody else bid, by state. Each is a legal route with its own words, and the route decides which steps and bans in extra.json apply. `programs` says which routes each co-op rests on: from the arrangements the owner's research read, once each, so `settled` false means nobody has shown which one applies. `fee` says whether a member or a vendor pays the program one, which matters to Government Code 791.011(j). `records` says which route each record in routes.json opens. `lead` is the state of the body that runs the bid, or null where it changes by contract. scripts/import-routes.ts checks the quotes. Read by lib/shared-routes.ts.",
+ "about": "The laws that let an agency use a contract somebody else bid, by state. Each is a legal route with its own words, and the route decides which steps and bans in extra.json apply. `programs` says which routes each co-op rests on: from the arrangements the owner's research read, once each, so `settled` false means nobody has shown which one applies. `fee` says whether a member or a vendor pays the program one, which matters to Government Code 791.011(j). `records` says which route each record in routes.json opens. `lead` is the state of the body that runs the bid, or null where it changes by contract. `districts` holds the words that bring special districts in, for a district whose own law has been read. scripts/import-routes.ts checks the quotes. Read by lib/shared-routes.ts.",
  "read_on": "2026-12-26",
  "records": {
   "tx-coop": "B",
@@ -36,7 +36,12 @@
      "entities": null,
      "things": [],
      "status": "confirmed",
-     "open": null
+     "open": null,
+     "districts": {
+      "quote": "county, municipality, special district, junior college district, or other political subdivision of this state",
+      "cite": "Government Code 791.003(4)",
+      "file": "tx-gov-code-791.pdf"
+     }
     },
     {
      "id": "B",
@@ -57,7 +62,12 @@
      "entities": null,
      "things": [],
      "status": "confirmed",
-     "open": "Whether a privately run co-op counts as an organization of governments is a question for a lawyer."
+     "open": "Whether a privately run co-op counts as an organization of governments is a question for a lawyer.",
+     "districts": {
+      "quote": "\"Local government\" means a county, municipality, special district, school district, junior college district, regional planning commission, or other political subdivision of the state.",
+      "cite": "Local Government Code 271.101(2)",
+      "file": "tx-local-gov-code-271.pdf"
+     }
     },
     {
      "id": "C",
@@ -101,7 +111,12 @@
      "entities": null,
      "things": [],
      "status": "confirmed",
-     "open": "The law says “item”. Whether that covers a service on its own is a question for a lawyer."
+     "open": "The law says “item”. Whether that covers a service on its own is a question for a lawyer.",
+     "districts": {
+      "quote": "\"local government\" means a county, municipality, special district, school district",
+      "cite": "Local Government Code 271.081",
+      "file": "tx-local-gov-code-271.pdf"
+     }
     },
     {
      "id": "E",
@@ -122,12 +137,17 @@
      "entities": null,
      "things": [],
      "status": "confirmed",
-     "open": "Outside an emergency, federal law is reported to open only the technology and security schedules. Agora hasn't read that first-hand."
+     "open": "Outside a disaster, federal law opens the technology and security schedules to local governments, as the federal transit circular describes it (page V-33). Agora hasn't read that law first-hand.",
+     "districts": {
+      "quote": "\"Local government\" means a county, municipality, special district, school district, junior college district, regional planning commission, or other political subdivision of the state.",
+      "cite": "Local Government Code 271.101(2)",
+      "file": "tx-local-gov-code-271.pdf"
+     }
     },
     {
      "id": "F",
      "name": "The state's technology contracts",
-     "law": "Government Code 2157.006 and 2157.068",
+     "law": "Government Code 2054.0565, 2157.006 and 2157.068",
      "use": "Technology through the Department of Information Resources (DIR)",
      "needs": "No membership found",
      "satisfies": "The state's bidding rule, for an item bought this way.",
@@ -148,7 +168,12 @@
       "information systems"
      ],
      "status": "confirmed",
-     "open": "A second law, Government Code 2054.0565, says much the same. Agora hasn't read its official text."
+     "open": null,
+     "districts": {
+      "quote": "A political subdivision that purchases an item or service using a contract under this section satisfies any other law requiring the political subdivision to seek competitive bids for that item or service.",
+      "cite": "Government Code 2054.0565(b)",
+      "file": "tx-gov-code-2054.pdf"
+     }
     },
     {
      "id": "G",

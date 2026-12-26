@@ -181,7 +181,7 @@ const schoolRules = (): Rule[] => SCHOOL_LAWS.map((l, i) => ({ ...NOTHING, id: `
 const EXTRA_TOPIC: Record<ExtraRule["does"], Topic> = { requires: "amount", adds: "paper", forbids: "contract", replaces: "contract", exempts: "exempt", conflict: "fit" };
 const ruleOfExtra = (r: ExtraRule): Rule => ({
   ...NOTHING,
-  id: r.id, key: `extra:${r.id}`, layer: r.gov ? "local" : r.state ? "state" : "federal", reach: { state: r.state, gov: r.gov ?? null, entity: r.entity, only: null },
+  id: r.id, key: `extra:${r.id}`, layer: r.gov ? "local" : r.state ? "state" : "federal", reach: { state: r.state, gov: r.gov ?? null, entity: r.entity, only: r.only ?? null },
   topic: r.route ? "contract" : EXTRA_TOPIC[r.does], name: r.name, text: r.text, things: r.things, amount: r.amount, money: r.money === "transit" ? "federal" : r.money, check: r.check,
   quote: r.quote, cite: r.cite, source: r.source, how: r.status === "lead" ? "excerpt" : "official", fit: r.does === "exempts" || r.does === "replaces" ? "allows" : "adds",
   does: r.does, counts: r.counts, proof: r.proof, since: r.since, status: r.status,

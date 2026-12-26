@@ -340,7 +340,7 @@
     "fedx-transit",
     "fedx-transit-terms"
    ],
-   "note": "The transit agency's own circular couldn't be opened, so the terms a contract must carry are still a lead. Its notice in the Federal Register was read."
+   "note": "The transit agency's own circular (FTA C 4220.1G) is now read. It settles the terms a contract must carry: they can be added to the order. The `ftax-` records in extra.json hold the rest of it."
   }
  ]
 }

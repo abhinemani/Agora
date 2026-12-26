@@ -30,6 +30,8 @@ export interface RuleSet extends BuyingRules {
   bid_by?: string;
   /** What the rules on file say about this very purchase (limitsFor in lib/buy-routes.ts), already worked into the figures. */
   limits?: ItemLimits;
+  /** What the law asks for, beside a government's own rules, where Agora has read both. */
+  law?: ItemLimits;
   /** Steps, bans and conditions that hold whoever's limits decide. */
   also?: ExtraLine[];
 }
@@ -73,6 +75,8 @@ export interface ExtraLine {
   check: string | null;
   /** Nobody has read it, so it is only something to ask about. */
   lead: boolean;
+  vehicles?: boolean;
+  assigned?: boolean;
   cite: string;
   quote: string | null;
   source: string;
@@ -170,7 +174,8 @@ export function ruleSetOf(policy: Policy, basis: RulesBasis): RuleSet {
 /** The agency's rules, and with `limits` what they or its state's law say about the thing being bought. */
 export function rulesFor(db: Pick<Db, "agency_settings">, buyer: (Pick<Buyer, "name"> & Partial<Pick<Buyer, "state">>) | null | undefined, limits?: ItemLimits | null): RuleSet {
   const rules = withLimits(baseRules(db, buyer), limits ?? null);
-  return limits?.also?.length && rules.basis !== "demo" ? { ...rules, also: limits.also } : rules;
+  const law = rules.basis === "read" && limits?.whose === "law" && limits.sure ? limits : null;
+  return { ...rules, ...(limits?.also?.length && rules.basis !== "demo" ? { also: limits.also } : {}), ...(law ? { law } : {}) };
 }
 
 /** Where a purchase stops being free of quotes, by the steps, and whether that figure itself is still free. */

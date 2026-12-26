@@ -3,7 +3,7 @@
 // ruleMap, answerOf); this only turns a purchase into its inputs. The test purchases go through here. Server only.
 
 import { answerOf, type Answer, type Claim } from "./answers";
-import { limitsFor, waysFor } from "./buy-routes";
+import { lawRead, limitsFor, waysFor } from "./buy-routes";
 import { rulesFor } from "./buying-rules";
 import { today, type Who } from "./route-facts";
 import { theGov } from "./route-words";
@@ -47,12 +47,6 @@ export interface Bought {
 }
 
 const CLAIM_PATH: Record<Claim, string | null> = { sole_source: "sole_source", emergency: "emergency", qualifications: "professional", own_bid: null };
-const COVERED = ["municipality", "county", "school_district"];
-
-/** Whether a law written for this kind of agency has been read. A city's or a county's is never lent to another kind. */
-export function lawRead(who: Who): boolean {
-  return COVERED.includes(who.entity) || Boolean(limitsFor(who, "")?.sure);
-}
 
 export function canBuy(p: Purchase): Bought {
   const { who, item, on = today() } = p;

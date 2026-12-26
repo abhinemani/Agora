@@ -10,6 +10,7 @@ import legal from "@/seed/rules/shared-routes.json";
 import { allRoutes, routesOf, type BuyRoute, type RouteLine, type RoutePath } from "./buy-routes";
 import { FEDERAL_MICRO_PURCHASE, FEDERAL_NOTE, fromPhrase } from "./buying-rules";
 import { EXTRA_RULES, type ExtraRule } from "./extra-rules";
+import { acceptedIn, foundFiles, foundFor, samePassage, type FoundFile, type FoundRule } from "./found-rules";
 import { homeRuleIn, homeRuleOf, type HomeRule } from "./home-rule";
 import { heldPolicy, LOCAL_POLICIES, STATE_LAW, stateLaw, type StateLaw } from "./local-rules";
 import { endedOn, factsOf, onDay, reaches, today, type Who } from "./route-facts";
@@ -187,6 +188,19 @@ const ruleOfExtra = (r: ExtraRule): Rule => ({
   does: r.does, counts: r.counts, proof: r.proof, since: r.since, status: r.status,
 });
 
+/** A rule the reader found in an agency's own document, once a person has accepted it (lib/found-rules.ts). */
+export function ruleOfFound(r: FoundRule, f: FoundFile): Rule {
+  const doc = f.docs.find((d) => d.id === r.doc);
+  const need = r.review?.as ? KIND_ASKS[r.review.as] : undefined;
+  return {
+    ...NOTHING,
+    id: r.id, key: `found:${f.id}:${r.id}`, layer: "local", reach: { state: f.state, gov: f.agency, entity: [f.entity], only: null },
+    topic: r.about, name: r.name, text: r.says ?? r.quote, things: r.things, amount: r.amount, asks: need ? { need, quotes: r.quotes } : null,
+    approver: r.approver ? { who: r.approver, vote: false, quote: r.lead ?? r.quote, cite: r.cite } : null, money: r.federal ? "federal" : null,
+    quote: r.lead ? `${r.lead} […] ${r.quote}` : r.quote, cite: r.cite, source: { label: doc?.label ?? "Its own document", url: doc?.url ?? null, dated: doc?.dated ?? null }, how: "official", fit: "adds", does: r.does,
+  };
+}
+
 let BOOK: Rule[] | null = null;
 /** Everything on file, for every state. */
 export const rulebook = (): Rule[] =>
@@ -199,6 +213,7 @@ export const rulebook = (): Rule[] =>
     ...homeRules(),
     ...schoolRules(),
     ...EXTRA_RULES.map(ruleOfExtra),
+    ...foundFiles().flatMap((f) => acceptedIn(f).map((r) => ruleOfFound(r, f))),
   ]);
 
 // ------------------------------------------------------------------ one agency's rules
@@ -248,9 +263,17 @@ export function rulesReaching(who: Who, on = today()): RuleStackOf {
     ...(held?.rules ?? []).map((r) => ruleOfLine(r, { state: who.state, gov: held!.agency, entity: [held!.entity] })),
   ].map((r): StackedRule => ({ ...r, reaches: "yes", also: (SAME[r.id] ?? []).flatMap((id) => byKey.get(`route:${id}`) ?? []) }));
   const rest = rulebook().filter((r) => /^(federal|research|home|school|extra):/.test(r.key) && mine(r)).map((r): StackedRule => ({ ...r, reaches: "yes", also: (SAME[r.id] ?? []).flatMap((id) => byKey.get(`route:${id}`) ?? []) }));
+  // One found in its own document joins the line that says the same, and otherwise stands by itself.
+  const file = who.name ? foundFor(who.state, held?.agency ?? who.name) : null;
+  const more = acceptedIn(file).flatMap((x): StackedRule[] => {
+    const r = ruleOfFound(x, file!);
+    const twin = [...lines, ...routes].find((l) => l.layer === "local" && l.quote && samePassage(l.quote, x.quote));
+    if (twin) twin.also.push(r);
+    return twin ? [] : [{ ...r, reaches: "yes", also: [] }];
+  });
   const paired = new Set([...lines, ...rest].flatMap((l) => l.also.map((r) => r.key)));
   const order: Layer[] = ["federal", "state", "local"];
-  const rules = [...rest.filter((r) => r.how !== "research"), ...lines, ...routes.filter((r) => !paired.has(r.key)), ...rest.filter((r) => r.how === "research")]
+  const rules = [...rest.filter((r) => r.how !== "research"), ...lines, ...routes.filter((r) => !paired.has(r.key)), ...more, ...rest.filter((r) => r.how === "research")]
     .map((r) => (r.layer === "state" && r.fit === "floor" ? { ...r, fit: state } : r))
     .sort((a, b) => order.indexOf(a.layer) - order.indexOf(b.layer) || Number(a.fit === "example") - Number(b.fit === "example") || (a.amount?.from ?? 0) - (b.amount?.from ?? 0));
   const differences = DIFFERENCES.filter((d) => d.state === who.state && d.entity === who.entity && (d.gov === null || d.gov === held?.agency));

@@ -19,7 +19,8 @@ import { aiRecords } from "../lib/ai-log";
 import { getGovernment } from "../lib/directory";
 import { readBuffer } from "../lib/doc-fetch";
 import { compare, foundPath, heldLines, mergeFound, type FoundDoc, type FoundFile, type FoundRule } from "../lib/found-rules";
-import { flat, readAllRules } from "../lib/rule-reader";
+import { flat } from "../lib/quote-text";
+import { readAllRules } from "../lib/rule-reader";
 
 const args = process.argv.slice(2);
 const all = (name: string) => args.flatMap((a, i) => (a === `--${name}` ? [args[i + 1] ?? ""] : []));
@@ -111,7 +112,7 @@ async function textOf(path: string): Promise<string> {
   const path = foundPath(gov.id);
   const had = existsSync(path) ? (JSON.parse(readFileSync(path, "utf8")) as FoundFile) : null;
   const read = [...(had?.docs ?? []), ...docs];
-  const now: FoundFile = { id: gov.id, agency: gov.name, state: gov.state, entity: gov.entity_type, read_on: today(), docs, rules, wanted: wantedNow(gov.entity_type, read, gathered?.leads ?? []) };
+  const now: FoundFile = { id: gov.id, agency: gov.name, state: gov.state, entity: gov.entity_type, read_on: today(), docs, rules, wanted: wantedNow(gov.entity_type, read, gathered?.leads ?? null) };
   const out = mergeFound(had, now);
   mkdirSync(dirname(path), { recursive: true });
   writeFileSync(path, `${JSON.stringify(out, null, 1)}\n`);

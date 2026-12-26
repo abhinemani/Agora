@@ -89,11 +89,12 @@ export async function gatherDocs(who: Pick<Buyer, "name" | "state" | "domain"> &
 
 const whyShut = (code: string) => (code === "url_not_allowed" ? "The site doesn't let a program read it, so a person has to save it." : code === "content_too_large" ? "The file is too long to open this way." : "It didn't open.");
 
-/** Every document on the list, read, found or missing. */
-export function wantedNow(entity: EntityType, docs: Pick<FoundDoc, "kind" | "url">[], leads: Gathered["leads"]): Wanted[] {
+/** Every document on the list, read, found or missing. `leads` is null when nobody has searched. */
+export function wantedNow(entity: EntityType, docs: Pick<FoundDoc, "kind" | "url">[], leads: Gathered["leads"] | null): Wanted[] {
   return wantedFor(entity).map((k): Wanted => {
     const read = docs.find((d) => d.kind === k.kind);
     if (read) return { kind: k.kind, name: k.name, status: "read", url: read.url, why: null };
+    if (!leads) return { kind: k.kind, name: k.name, status: "unsearched", url: null, why: "Nobody has looked for it yet." };
     // One a site barred is the surest lead: the search chose to open it.
     const lead = [...leads].sort((a, b) => Number(/turned up/.test(a.why)) - Number(/turned up/.test(b.why))).find((l) => l.kind === k.kind);
     return lead ? { kind: k.kind, name: k.name, status: "found", url: lead.url, why: lead.why } : { kind: k.kind, name: k.name, status: "missing", url: null, why: "Nothing turned up on the agency's own site or in its published code." };

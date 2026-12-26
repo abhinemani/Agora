@@ -6,6 +6,7 @@
 // A new government goes here only with its document read and quoted. Anyone else's rules are read on /rules
 // (lib/policy-read.ts) and kept with the agency's settings. Client-safe.
 
+import accepted from "@/seed/rules/accepted.json";
 import type { Buyer, EntityType, Policy, PolicyRule, RuleSource } from "./types";
 
 const READ_ON = "2026-12-25";
@@ -34,12 +35,14 @@ const DALLAS_CODE = doc("Dallas City Code, chapter 2, article IV", "https://code
 
 export interface LocalPolicy extends Policy {
   entity: EntityType;
-  metro: "Dallas" | "Denver" | "Phoenix";
+  /** Null for one outside the three metro areas. */
+  metro: "Dallas" | "Denver" | "Phoenix" | null;
   /** The document that carries most of it. */
   main: RuleSource;
 }
 
-/** The seven, in the order the page lists them. */
+/** The seven read by hand, in the order the page lists them, then any whose rules the reader found and a person accepted
+ * (scripts/review-rules.ts writes seed/rules/accepted.json). */
 export const LOCAL_POLICIES: LocalPolicy[] = [
   {
     agency: "City of Dallas", state: "TX", entity: "municipality", metro: "Dallas", read_on: READ_ON, main: DALLAS,
@@ -136,6 +139,7 @@ export const LOCAL_POLICIES: LocalPolicy[] = [
     missing: ["Which co-op agreements the Board has approved."],
     notes: ["The code's own text starts quotes at $10,000. The county's web page calls $10,000 itself exempt. Agora follows the code."],
   },
+  ...(accepted as unknown as LocalPolicy[]),
 ];
 
 /** A state rule, for the governments it covers. */

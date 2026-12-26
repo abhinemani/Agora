@@ -2261,9 +2261,9 @@
   {
    "kind": "manual",
    "name": "Purchasing policy or manual",
-   "status": "missing",
+   "status": "unsearched",
    "url": null,
-   "why": "Nothing turned up on the agency's own site or in its published code."
+   "why": "Nobody has looked for it yet."
   },
   {
    "kind": "code",
@@ -2275,30 +2275,30 @@
   {
    "kind": "signers",
    "name": "Who can sign and approve, by amount",
-   "status": "missing",
+   "status": "unsearched",
    "url": null,
-   "why": "Nothing turned up on the agency's own site or in its published code."
+   "why": "Nobody has looked for it yet."
   },
   {
    "kind": "coop",
    "name": "The vote or agreement to use each co-op",
-   "status": "missing",
+   "status": "unsearched",
    "url": null,
-   "why": "Nothing turned up on the agency's own site or in its published code."
+   "why": "Nobody has looked for it yet."
   },
   {
    "kind": "grants",
    "name": "Rules for spending federal grants",
-   "status": "missing",
+   "status": "unsearched",
    "url": null,
-   "why": "Nothing turned up on the agency's own site or in its published code."
+   "why": "Nobody has looked for it yet."
   },
   {
    "kind": "card",
    "name": "Purchasing card policy",
-   "status": "missing",
+   "status": "unsearched",
    "url": null,
-   "why": "Nothing turned up on the agency's own site or in its published code."
+   "why": "Nobody has looked for it yet."
   }
  ]
 }

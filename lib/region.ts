@@ -12,6 +12,7 @@ import { heldPolicy, stateLaw } from "./local-rules";
 import { membershipsOf, shownToBelong } from "./memberships";
 import { agenciesIn, METROS, readIn, type Metro } from "./metros";
 import { askerOf, stackOf, type LaneId } from "./rule-lanes";
+import { rulesReaching, type StackedRule } from "./rulebook";
 import type { EntityType, PolicyRule } from "./types";
 
 /** Kinds of agency whose state buying law has been read. */
@@ -48,6 +49,8 @@ export interface Outcome {
   key: string;
   name: string;
   takes: string;
+  /** Yes, Yes if, No or Can't tell yet. */
+  word: string;
   who: string | null;
   vote: boolean;
   why: string;
@@ -144,12 +147,12 @@ export function regionOf(id: string): Region | null {
 }
 
 /** The same purchase in each agency whose own rules are read. */
-export function outcomesIn(m: Metro, total: number, grant: boolean): Outcome[] {
+export function outcomesIn(m: Metro, total: number, grant: boolean, coop = false): Outcome[] {
   return readIn(m).flatMap((p) => {
     const asker = askerOf(`${m.state.toLowerCase()}.${govSlug(p.agency)}`);
     if (!asker) return [];
-    const s = stackOf({ asker, item: "", total, grant, coop: false });
-    return [{ key: asker.key, name: asker.name, takes: s.takes.title, who: s.map.approver_known ? s.map.approver : null, vote: s.map.approver_known && s.map.vote, why: s.winner, decides: s.decides }];
+    const s = stackOf({ asker, item: "", total, grant, coop });
+    return [{ key: asker.key, name: asker.name, takes: s.takes.title, word: s.answer.word, who: s.map.approver_known ? s.map.approver : null, vote: s.map.approver_known && s.map.vote, why: s.winner.replace(/, so see the note below\./, "."), decides: s.decides }];
   });
 }
 
@@ -169,11 +172,20 @@ export const stateLines = (m: Metro) =>
     return r?.from ? [{ who: e === "county" ? "a county" : "a city", from: r.from, above: r.above }] : [];
   });
 
-/** What the comparison shows, in a sentence. */
+/** Every rule on file in a region: the federal ones, the state's for each kind of agency, and each read agency's own. A rule
+ * that reaches cities and counties alike is there once. */
+export function rulesIn(m: Metro): StackedRule[] {
+  const out = new Map<string, StackedRule>();
+  for (const entity of ["municipality", "county", "school_district"] as const) for (const r of rulesReaching({ state: m.state, name: null, entity, population: null }).rules) if (!out.has(r.key)) out.set(r.key, r);
+  for (const p of readIn(m)) for (const r of rulesReaching({ state: m.state, name: p.agency, entity: p.entity, population: null }).rules) if (r.layer === "local" && !out.has(r.key)) out.set(r.key, r);
+  return [...out.values()];
+}
+
+/** What the comparison shows, in a sentence: the step first, then who says yes. */
 export function spread(xs: Outcome[], amount: string): string {
   if (!xs.length) return "Agora hasn't read any agency's own rules here yet, so there is nothing to compare.";
   const by = new Map<string, string[]>();
   for (const x of xs) by.set(x.takes, [...(by.get(x.takes) ?? []), x.name]);
-  if (by.size === 1) return xs.length === 1 ? `Only ${xs[0].name}'s own rules are read here.` : `At ${amount}, all ${xs.length} agencies read so far ask for the same thing.`;
-  return `At ${amount}, the same purchase takes ${by.size} different steps, depending on which agency is buying.`;
+  if (by.size === 1) return xs.length === 1 ? `Only ${xs[0].name}'s own rules are read here.` : `At ${amount}, ${xs.length === 2 ? "both" : `all ${xs.length}`} agencies read so far ask for the same step.${new Set(xs.map((x) => x.vote)).size > 1 ? ` It goes to a vote only in ${xs.filter((x) => x.vote).map((x) => x.name).join(" and ")}.` : ""}`;
+  return `At ${amount}, the same purchase takes ${by.size === 2 ? "two" : "three or more"} different steps, depending on which agency is buying.`;
 }

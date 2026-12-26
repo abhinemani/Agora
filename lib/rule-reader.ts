@@ -13,6 +13,7 @@ import * as z from "zod/v4";
 import { quantitiesIn } from "./brief-ai";
 import { discarded, kept, pieces, structured } from "./llm";
 import { edgeOf } from "./policy-read";
+import { flat, share } from "./quote-text";
 import type { Buyer } from "./types";
 import { stateName } from "./vehicles";
 
@@ -99,7 +100,6 @@ const LAP = 1_200;
 const AT_ONCE = 9;
 const MAX_PARTS = 50;
 
-export const flat = (s: string) => s.toLowerCase().replace(/\u00ad/g, "").replace(/[\u2018\u2019]/g, "'").replace(/[\u201c\u201d]/g, '"').replace(/[\u2010-\u2015]/g, "-").replace(/\s+/g, " ").trim();
 export const ruleId = (quote: string, does: string) => createHash("sha256").update(`${does}\n${flat(quote).replace(/[^a-z0-9$ ]/g, "")}`).digest("hex").slice(0, 10);
 
 /** A long document in parts that overlap a little, cut between lines so that no sentence is lost at a seam. */
@@ -196,17 +196,6 @@ export function unturnedIn(text: string, rules: Pick<ReadRule, "quote" | "lead">
   return [...out.values()];
 }
 
-/** How much of the shorter passage is in the longer one, by runs of four words. */
-export function share(a: string, b: string): number {
-  const runs = (s: string) => {
-    const w = flat(s).replace(/[^a-z0-9$, ]/g, "").split(" ").filter(Boolean);
-    return new Set(w.slice(0, Math.max(1, w.length - 3)).map((_, i) => w.slice(i, i + 4).join(" ")));
-  };
-  const [x, y] = [runs(a), runs(b)].sort((p, q) => p.size - q.size);
-  let n = 0;
-  for (const r of x) if (y.has(r)) n++;
-  return x.size ? n / x.size : 0;
-}
 
 interface Taken {
   rules: ReadRule[];

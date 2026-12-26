@@ -6,8 +6,9 @@ import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import { routesOf } from "./buy-routes";
 import { heldPolicy } from "./local-rules";
-import { flat, share, type ReadRule } from "./rule-reader";
-import type { EntityType } from "./types";
+import { flat, share } from "./quote-text";
+import type { ReadRule } from "./rule-reader";
+import type { EntityType, RuleKind } from "./types";
 
 export interface FoundDoc {
   id: string;
@@ -29,16 +30,16 @@ export interface FoundDoc {
 }
 export interface FoundRule extends ReadRule {
   doc: string;
-  /** A person's answer. Null until somebody has looked. */
-  review: { ok: boolean; on: string; why: string | null } | null;
+  /** A person's answer, with the kind of line it is where it sets an amount or an approver. Null until somebody has looked. */
+  review: { ok: boolean; on: string; why: string | null; as: RuleKind | null } | null;
   /** The last reading that gave it. A rule an old reading found is kept, and this says how old it is. */
   seen_on: string;
 }
 export interface Wanted {
   kind: string;
   name: string;
-  /** Read, found but not read, or not found. */
-  status: "read" | "found" | "missing";
+  /** Read, found but not read, looked for and not found, or never looked for. */
+  status: "read" | "found" | "missing" | "unsearched";
   url: string | null;
   why: string | null;
 }
@@ -61,8 +62,11 @@ export function foundFiles(): FoundFile[] {
   const at = join(process.cwd(), DIR);
   return (all ??= existsSync(at) ? readdirSync(at).filter((f) => f.endsWith(".json")).sort().map((f) => JSON.parse(readFileSync(join(at, f), "utf8")) as FoundFile) : []);
 }
+/** The rules a person has accepted. Nothing else found here reaches a page as a rule. */
+export const acceptedIn = (f: FoundFile | null) => f?.rules.filter((r) => r.review?.ok) ?? [];
 export const foundFor = (state: string, agency: string): FoundFile | null => foundFiles().find((f) => f.state === state && f.agency === agency) ?? null;
 
+const RANK: Wanted["status"][] = ["read", "found", "missing", "unsearched"];
 /** Put a new reading into what is on file. Rules only ever join: one that this reading didn't give again stays, with the
  * day it was last seen, and a person's answer stays with the rule it was given to. */
 export function mergeFound(had: FoundFile | null, now: FoundFile): FoundFile {
@@ -71,8 +75,8 @@ export function mergeFound(had: FoundFile | null, now: FoundFile): FoundFile {
   const fresh = new Set(now.rules.map((r) => r.id));
   const docs = new Map([...had.docs, ...now.docs].map((d) => [d.id, d]));
   const wanted = new Map([...had.wanted, ...now.wanted].map((w) => [w.kind, w]));
-  // Something read once stays read, whatever a later search turns up.
-  for (const w of had.wanted) if (w.status === "read" && wanted.get(w.kind)!.status !== "read") wanted.set(w.kind, w);
+  // Something read or found once stays so, whatever a later search turns up.
+  for (const w of had.wanted) if (RANK.indexOf(w.status) < RANK.indexOf(wanted.get(w.kind)!.status)) wanted.set(w.kind, w);
   return {
     ...now,
     docs: [...docs.values()],

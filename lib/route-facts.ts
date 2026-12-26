@@ -82,9 +82,10 @@ const plain = (s: string) => s.toLowerCase().replace(/^(city|town|village|boroug
 const isPlace = (who: Who, place: string) => plain(who.name ?? "") === plain(place);
 
 /** Whether a rule reaches this government: "yes", "no", or "unknown" when it turns on something Agora can't see. */
-export function reaches(r: Pick<BuyRoute, "only" | "gov" | "entity">, who: Who | null): "yes" | "no" | "unknown" {
-  // The state records were read for cities and counties. A school district, a university or a state agency often has a law of its own.
-  if (who && !r.gov && who.entity !== "municipality" && who.entity !== "county") {
+export function reaches(r: Pick<BuyRoute, "only" | "gov" | "entity" | "schools">, who: Who | null): "yes" | "no" | "unknown" {
+  // The state records were read for cities and counties. A school district, a university or a state agency often has a law of its own,
+  // so a record reaches one only if it was written for it or its law says so.
+  if (who && !r.gov && !r.schools && r.entity !== who.entity && who.entity !== "municipality" && who.entity !== "county") {
     const kinds = r.only ? ONLY[r.only]?.kinds : null;
     if (!kinds?.includes(kindOfGov(who)!)) return "unknown";
   }
@@ -103,7 +104,8 @@ export function reaches(r: Pick<BuyRoute, "only" | "gov" | "entity">, who: Who |
     const has = homeRuleOf(who);
     answers.push(has === "yes" ? false : has === "no" ? true : null);
   }
-  const { population: n } = who;
+  // The laws count the people who live there, not the students.
+  const n = who.entity === "school_district" ? null : who.population;
   // Laws count people by the last census, and Agora's figure may be a later estimate: close to the line, a person checks.
   const near = (line: number) => Boolean(n) && Math.abs(n! - line) < line * 0.05;
   if (f.min !== undefined) answers.push(!n || near(f.min) ? null : n >= f.min);
@@ -115,7 +117,7 @@ export function reaches(r: Pick<BuyRoute, "only" | "gov" | "entity">, who: Who |
 export const forOneUse = (r: Pick<BuyRoute, "only">) => Boolean(r.only && ONLY[r.only]?.purpose);
 
 /** What a condition only explains, rather than something a person has to confirm before relying on the route. */
-const EXPLAINS = /\b(meets|satisfies) (the )?(state |city's |county's )?bidding|stands in for|^Any dollar amount|counts? as|^The law names|^Bids are not needed|^If federal money pays|still apply|^The terms are|^The same goes for|count(s)? too|^Cities, boroughs and other|^Governments can also|^A body created|^The public body can be|deals with the supplier itself|serve the city's best interests/i;
+const EXPLAINS = /\b(meets|satisfies) (the )?(state |city's |county's )?bidding|stands in for|^Any dollar amount|counts? as|^The law names|^Bids are not needed|^If federal money pays|still apply|^The terms are|^The same goes for|count(s)? too|^Cities, boroughs and other|^The law counts|^School law sends|^Governments can also|^A body created|^The public body can be|deals with the supplier itself|serve the city's best interests/i;
 const GATE = /\bmust (first )?(have|adopt|be certified|be set up)\b|\bfirst (adopt|accept)|\bhave authorized\b/i;
 /** The conditions a person has to confirm before a route is open. On a shared contract that is every one that isn't an
  * explanation; on a small purchase, only one that has to be in place beforehand, since the rest are its ordinary steps. */

@@ -2,10 +2,11 @@
 // figures that change on a date, which governments a rule reaches, and conditions still to be confirmed. The governments
 // are real and the purchases are made up.
 
-import { deepStates, fitRoutes, limitsFor, localGovs, routesOf, waysFor } from "../lib/buy-routes";
+import { deepStates, fitRoutes, limitsFor, localGovs, missingFor, routesOf, waysFor } from "../lib/buy-routes";
 import { ceilingOf, rulesFor } from "../lib/buying-rules";
 import { homeRuleDoubt, homeRuleIn, homeRuleOf, homeRuleStates } from "../lib/home-rule";
 import { factIds } from "../lib/route-facts";
+import { SCHOOL_LAWS, UNPROVEN } from "../lib/school-reach";
 import type { Who } from "../lib/route-facts";
 import { ruleMap } from "../lib/rule-map";
 import { allStateRules } from "../lib/state-rules";
@@ -65,7 +66,7 @@ export const RULE_LIMIT_CASES: Case[] = [
       const bad: string[] = [];
       let seen = 0;
       for (const { code } of allStateRules())
-        for (const [entity, name, people] of [["municipality", "City of Sampleville", 60_000], ["county", "Sample County", 150_000]] as const)
+        for (const [entity, name, people] of [["municipality", "City of Sampleville", 60_000], ["county", "Sample County", 150_000], ["school_district", "Sample School District", null]] as const)
           for (const item of ["office chairs", "roof replacement", "janitorial services", "laptops"]) {
             const who = gov(name, code, entity, people);
             const limits = limitsFor(who, item, DAY);
@@ -85,7 +86,7 @@ export const RULE_LIMIT_CASES: Case[] = [
           }
       return { bad, seen };
     },
-    expect: [is<{ bad: string[]; seen: number }>("no state answered against its own records", (v) => !v.bad.length && v.seen > 150)],
+    expect: [is<{ bad: string[]; seen: number }>("no state answered against its own records", (v) => !v.bad.length && v.seen > 250)],
   },
   {
     id: "limits.guard.what-is-bought",
@@ -156,7 +157,7 @@ export const RULE_LIMIT_CASES: Case[] = [
         town: chair(gov("Town of Sampleville", "WI"), 5_000, "wi-t-small-1"),
         city: chair(gov("City of Madison", "WI"), 5_000, "wi-t-small-1"),
         unnamed: chair(gov("Madison", "WI"), 5_000, "wi-t-small-1"),
-        board: chair(board, 20_000, "al-small"),
+        board: `${chair(board, 20_000, "al-small")} ${chair(board, 20_000, "al-sch-small")}`,
         boardAnswer: `${ask(board, "office chairs", 35_000).kind} ${ask(board, "office chairs", 45_000).answer}`,
         home: ask(gov("City of Albuquerque", "NM"), "office chairs", 90_000).answer,
         homeNote: ask(gov("City of Albuquerque", "NM"), "office chairs", 90_000).notes.join(" "),
@@ -172,7 +173,7 @@ export const RULE_LIMIT_CASES: Case[] = [
     expect: [
       is<S>("Will County is in, Cook County is out, and a county of unknown or borderline size is to check", (v) => v.will === "open" && v.cook === "closed" && v.unsaid === "if" && v.near === "if"),
       is<S>("a Wisconsin town's limit isn't a city's", (v) => v.town === "open" && v.city === "closed" && v.unnamed === "if"),
-      is<S>("an Alabama school board isn't held to the cities' $30,000, and its $40,000 is to check", (v) => v.board === "if" && v.boardAnswer === "quotes Probably not without a bid"),
+      is<S>("an Alabama school board is held to its own $40,000, not the cities' $30,000", (v) => v.board === "undefined open" && v.boardAnswer === "quotes Not without a bid, unless an exemption fits"),
       is<S>("Pennsylvania's figures go by class of county, and one whose class isn't settled is to check", (v) => v.third === "open" && v.second === "closed" && v.lancaster === "if" && v.boro === "Probably, with three quotes"),
       is<S>("Dayton's $5,000 is a probably, and a Tennessee city past the most its ordinance can set needs a bid", (v) => v.dayton === "Probably, if its own rules allow it" && /^(Not|Probably not) without a bid/.test(v.franklin!)),
       is<S>("a city that could have home rule gets no firm no, and a county the caution doesn't name does", (v) => v.home === "Probably not without a bid" && /home rule/.test(v.homeNote!) && v.county!.startsWith("Not without a bid")),
@@ -248,6 +249,88 @@ export const RULE_LIMIT_CASES: Case[] = [
       is<S>("Dallas's co-op waits for its council's resolution, and is closed for janitorial services", (v) => /^if: First: The council must have authorized it/.test(v.chairs!) && v.janitors === "closed"),
       is<S>("the ordinary steps of a small purchase don't close it", (v) => v.plain === "open"),
       is<S>("nothing open has a condition to confirm", (v) => v.loose === ""),
+    ],
+  },
+  {
+    id: "limits.guard.schools-own-law",
+    task: "rules_read",
+    title: "A school district is answered from the law written for schools, state by state, on each side of its limit",
+    canned: {},
+    run: async () => {
+      const at = (state: string, item: string, total: number, entity: EntityType = "school_district") => ask(gov(entity === "school_district" ? "Sample School District" : "City of Sampleville", state, entity, entity === "school_district" ? null : 60_000), item, total);
+      // The state, the thing, the most it can cost without a bid, the first amount that needs one, and the section.
+      const LINES: [string, string, number, number, RegExp][] = [
+        ["AL", "office chairs", 39_999, 40_000, /16-13B-1/],
+        ["AZ", "office chairs", 100_000, 100_001, /15-213/],
+        ["GA", "roof replacement", 250_000, 250_001, /20-2-520/],
+        ["KS", "office chairs", 20_000, 20_001, /72-1151/],
+        ["ME", "roof replacement", 250_000, 250_001, /1743-A/],
+        ["MD", "office chairs", 100_000, 100_001, /5-112/],
+        ["MA", "office chairs", 100_000, 100_001, /30B, s\. 4/],
+        ["MO", "roof replacement", 50_000, 50_001, /177\.086/],
+        ["MT", "office chairs", 80_000, 80_001, /20-9-204/],
+        ["ND", "office chairs", 50_000, 50_001, /15\.1-09-34/],
+        ["OK", "roof replacement", 99_999, 100_000, /61 O\.S\. 103\(E\)/],
+        ["TX", "office chairs", 99_999, 100_000, /44\.031/],
+        ["VT", "janitorial services", 40_000, 40_001, /559/],
+        ["WA", "office chairs", 75_000, 75_001, /28A\.335\.190/],
+        ["WY", "office chairs", 49_999, 50_000, /21-3-110/],
+      ];
+      const wrong = LINES.flatMap(([state, item, under, over, cite]) => {
+        const [a, b] = [at(state, item, under), at(state, item, over)];
+        return a.kind === "quotes" && b.kind === "purchasing" && b.answer.startsWith("Not without a bid") && cite.test(b.rule) ? [] : [`${state} ${item}: ${a.kind} at $${under}, ${b.answer} at $${over}, ${b.rule}`];
+      });
+      return {
+        wrong: wrong.join("; "),
+        mass: `${at("MA", "office chairs", 80_000).kind} ${at("MA", "office chairs", 80_000, "municipality").kind}`,
+        // The base in the law has been raised, so a price a little over it is never a firm no.
+        moving: ["CA", "MI", "NJ"].map((s) => at(s, "office chairs", s === "MI" ? 25_000 : s === "NJ" ? 20_000 : 60_000).answer).join("; "),
+        bus: at("TX", "school buses", 60_000).kind,
+        books: `${at("MD", "textbooks", 300_000).answer}; ${at("KS", "janitorial services", 90_000).answer}`,
+      };
+    },
+    expect: [
+      is<S>("fifteen states' school limits hold on both sides, with their own section", (v) => v.wrong === ""),
+      is<S>("a Massachusetts school district takes quotes at $80,000 where a city needs bids", (v) => v.mass === "quotes purchasing"),
+      is<S>("an adjusted base gives no firm no", (v) => v.moving!.split("; ").every((a) => a.startsWith("Probably"))),
+      is<S>("a Texas school bus follows its own $20,000 line", (v) => v.bus === "purchasing"),
+      is<S>("what a school law exempts by name isn't sent to bid", (v) => v.books!.split("; ").every((a) => a.startsWith("Yes"))),
+    ],
+  },
+  {
+    id: "limits.guard.schools-proof",
+    task: "rules_read",
+    title: "A city's or county's rule is never lent to a school district: it is open only where a law's own words reach schools, and a state nobody could read says so",
+    canned: {},
+    run: async () => {
+      const lent: string[] = [];
+      const shown: string[] = [];
+      const leaked: string[] = [];
+      for (const { code } of allStateRules()) {
+        const board: Who = gov("Sample School District", code, "school_district");
+        for (const item of ["office chairs", "roof replacement", "janitorial services", "textbooks", "engineer"])
+          for (const total of [5_000, 60_000, 400_000])
+            for (const f of waysFor(board, item, total, DAY).fits) {
+              if (f.entity !== "school_district" && !f.schools && (f.fit === "open" || (f.fit === "if" && !f.doubt))) lent.push(`${f.id} ${item}`);
+              if (f.schools && !SCHOOL_LAWS.some((l) => l.state === code && l.quote === f.conditions[0]?.quote)) shown.push(f.id);
+            }
+        for (const e of ["municipality", "county"] as const) leaked.push(...routesOf(code, null, e).filter((r) => r.entity === "school_district" || r.schools || r.only === UNPROVEN).map((r) => r.id));
+      }
+      const unread = ["AR", "IL", "NH", "PA", "WI"];
+      return {
+        lent: lent.join(),
+        shown: shown.join(),
+        leaked: leaked.join(),
+        firm: unread.filter((s) => [5_000, 30_000, 300_000].some((n) => !ask(gov("Sample School District", s, "school_district"), "office chairs", n).answer.startsWith("Probably"))).join(),
+        silent: unread.filter((s) => !missingFor(s, null).some((m) => /school/i.test(m))).join(),
+        reach: String(SCHOOL_LAWS.every((l) => l.quote && l.cite && l.source.url)),
+      };
+    },
+    expect: [
+      is<S>("nothing is open to a school district on a rule written for cities", (v) => v.lent === ""),
+      is<S>("each rule that does reach schools shows the words that say so", (v) => v.shown === "" && v.reach === "true"),
+      is<S>("cities and counties never see a school rule", (v) => v.leaked === ""),
+      is<S>("a state whose school law wasn't read gives no firm answer and names what is missing", (v) => v.firm === "" && v.silent === ""),
     ],
   },
   {

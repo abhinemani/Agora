@@ -324,6 +324,117 @@
   },
   "arc-small-first": {
    "moves": "2030-01-01"
+  },
+  "al-sch-small": {
+   "quotes": 0,
+   "moves": "2027-10-01"
+  },
+  "az-sch-small": {
+   "quotes": "some"
+  },
+  "az-sch-works": {
+   "quotes": "some"
+  },
+  "ca-sch-small": {
+   "quotes": 0,
+   "moves": true
+  },
+  "ca-sch-piggyback": {
+   "buys": "goods"
+  },
+  "ia-sch-build-1": {
+   "quotes": 0,
+   "moves": true
+  },
+  "ia-sch-build-2": {
+   "quotes": 2,
+   "moves": true
+  },
+  "ks-sch-small": {
+   "quotes": 0,
+   "buys": "goods"
+  },
+  "ks-sch-state": {
+   "buys": "goods"
+  },
+  "ks-sch-coop": {
+   "buys": "goods"
+  },
+  "ky-sch-below": {
+   "buys": "goods"
+  },
+  "la-sch-group": {
+   "buys": "goods"
+  },
+  "md-sch-small": {
+   "quotes": 0,
+   "buys": "goods"
+  },
+  "md-sch-coop": {
+   "buys": "goods"
+  },
+  "ma-sch-small-2": {
+   "quotes": 3
+  },
+  "mi-sch-small": {
+   "quotes": 0,
+   "moves": true,
+   "buys": "goods"
+  },
+  "mi-sch-works": {
+   "quotes": 0,
+   "moves": true
+  },
+  "mi-sch-state": {
+   "buys": "goods"
+  },
+  "ne-sch-works": {
+   "quotes": 0,
+   "moves": true
+  },
+  "nj-sch-small-1": {
+   "quotes": 0,
+   "moves": true
+  },
+  "nj-sch-small-2": {
+   "quotes": 2,
+   "moves": true
+  },
+  "nj-sch-small-3": {
+   "quotes": 2,
+   "moves": true
+  },
+  "nc-sch-state": {
+   "buys": "goods"
+  },
+  "oh-sch-works": {
+   "quotes": 0,
+   "moves": "2027-01-01"
+  },
+  "ok-sch-works-2": {
+   "quotes": "some"
+  },
+  "ok-sch-works-3": {
+   "quotes": "some"
+  },
+  "vt-sch-state": {
+   "buys": "goods"
+  },
+  "wa-sch-small-1": {
+   "quotes": 0,
+   "buys": "goods"
+  },
+  "wa-sch-small-2": {
+   "quotes": 3,
+   "buys": "goods"
+  },
+  "wy-sch-small-1": {
+   "quotes": 0,
+   "buys": "goods"
+  },
+  "wy-sch-small-2": {
+   "quotes": "some",
+   "buys": "goods"
   }
  },
  "only": {

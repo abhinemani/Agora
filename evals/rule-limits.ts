@@ -1152,6 +1152,27 @@ export const RULE_LIMIT_CASES: Case[] = [
     ],
   },
   {
+    id: "limits.guard.state-laws-2026",
+    task: "rules_read",
+    title: "Nebraska's power districts, a Florida county's lawyer and an Alaska school's building work answer from the law, and only there",
+    canned: {},
+    run: async () => {
+      const at = (name: string, st: string, entity: Who["entity"], item: string, total: number, id: string) => fitOf(gov(name, st, entity), item, total, id)?.fit ?? "none";
+      return {
+        power: [750_000, 750_001].map((n) => at("Example Public Power District", "NE", "special_district", "transformers", n, "ned-power-small")).join(),
+        water: at("Example Water District", "NE", "special_district", "transformers", 100_000, "ned-power-small"),
+        lawyer: [at("Example County", "FL", "county", "legal services", 100_000, "flc-attorney"), at("Example County", "FL", "county", "office chairs", 100_000, "flc-attorney")].join(),
+        alaska: [100_000, 100_001].map((n) => at("Example School District", "AK", "school_district", "roof replacement", n, "ak-sch-works")).join(),
+      };
+    },
+    expect: [
+      is<S>("a Nebraska power district buys up to $750,000 without sealed bids", (v) => /^(if|open),closed$/.test(v.power!)),
+      is<S>("a Nebraska water district doesn't get that figure", (v) => /^(none|closed)$/.test(v.water!)),
+      is<S>("a Florida county's lawyer may need no bids, and its chairs aren't lawyers", (v) => /^if,(none|closed)$/.test(v.lawyer!)),
+      is<S>("an Alaska school's building work stops at $100,000", (v) => /^(if|open),closed$/.test(v.alaska!)),
+    ],
+  },
+  {
     id: "limits.guard.saved-documents-five",
     task: "rules_read",
     title: "Osceola County's exceptions hold, and Brookhaven answers from its 2023 policy, not its 2020 one",

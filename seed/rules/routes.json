@@ -475,6 +475,46 @@
    "asks": null
   },
   {
+   "id": "ak-sch-works",
+   "state": "AK",
+   "gov": null,
+   "entity": "school_district",
+   "use": "rule",
+   "path": "small",
+   "name": "School building work up to $100,000",
+   "covers": "An Alaska school district can pick any competitive method that is practical for building work on a school estimated at $100,000 or less.",
+   "things": [
+    "construction",
+    "school construction",
+    "renovation",
+    "roof replacement",
+    "remodeling",
+    "building repairs"
+   ],
+   "min": null,
+   "max": 100000,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "The work can’t be split to stay under the limit.",
+     "quote": "A school district may not artificially divide or fragment a procurement so as to constitute a purchase under this subsection",
+     "cite": "4 AAC 31.080(h)"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "practicable under the circumstances to procure construction services that are estimated not to exceed $100,000, inclusive of labor and materials.",
+   "cite": "4 AAC 31.080(h)",
+   "source": {
+    "label": "Alaska Administrative Code, 4 AAC 31.080, Cornell’s copy",
+    "url": "https://www.law.cornell.edu/regulations/alaska/4-AAC-31.080",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": "This rule is for schools built with state grants or repaid by the state. Check the district’s own policy for other work."
+  },
+  {
    "id": "al-small",
    "state": "AL",
    "gov": null,
@@ -31814,6 +31854,38 @@
    "asks": null
   },
   {
+   "id": "flc-attorney",
+   "state": "FL",
+   "gov": null,
+   "entity": "county",
+   "use": "rule",
+   "path": "professional",
+   "name": "The county’s lawyer",
+   "covers": "A Florida county without a charter can hire its county attorney without bids, unless a special law or its own ordinance asks for them.",
+   "things": [
+    "lawyers",
+    "attorneys",
+    "legal services",
+    "county attorney"
+   ],
+   "min": null,
+   "max": null,
+   "only": "Only counties without a charter",
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "a noncharter county is not required to take competitive bids prior to hiring the county attorney.",
+   "cite": "AGO 84-29",
+   "source": {
+    "label": "Florida Attorney General, Opinion AGO 84-29",
+    "url": "https://www.myfloridalegal.com/node/3934",
+    "dated": "March 26, 1984"
+   },
+   "how": "official",
+   "asks": "Check the county’s own ordinance: it can ask for bids."
+  },
+  {
    "id": "ga-change",
    "state": "GA",
    "gov": null,
@@ -52121,6 +52193,50 @@
    "asks": null
   },
   {
+   "id": "mo-coop-nonprofit",
+   "state": "MO",
+   "gov": null,
+   "entity": null,
+   "use": "rule",
+   "path": "coop",
+   "name": "Co-ops run by governments’ own nonprofits",
+   "covers": "Missouri’s 2026 law lets the state join co-op contracts set up by a nonprofit made up only of governments, and lets local governments take part.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Only governments belong to the nonprofit and sit on its board.",
+     "quote": "nonprofit entities whose membership and governing body are exclusively composed of governmental entities",
+     "cite": "RSMo 34.046, as changed by HB 2474 (2026)"
+    },
+    {
+     "text": "The contract was set up under laws that apply to governments.",
+     "quote": "provided the contracts were established in accordance with laws and regulations applicable to governmental entities.",
+     "cite": "RSMo 34.046, as changed by HB 2474 (2026)"
+    }
+   ],
+   "limits": [
+    {
+     "text": "It covers supplies, and upkeep of buildings and roads.",
+     "quote": "used for the purchase of supplies, including upkeep and maintenance of physical infrastructure",
+     "cite": "RSMo 34.046, as changed by HB 2474 (2026)"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "authorizes political subdivisions to participate in such cooperative purchasing agreements.",
+   "cite": "RSMo 34.046, as changed by HB 2474 (2026)",
+   "source": {
+    "label": "Missouri House, summary of HB 2474 (2026)",
+    "url": "https://documents.house.mo.gov/billtracking/bills261/sumpdf/HB2474T.pdf",
+    "dated": "In effect August 28, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
    "id": "ms-small-1",
    "state": "MS",
    "gov": null,
@@ -59471,6 +59587,149 @@
     "label": "Nebraska Department of Administrative Services, exceptions to competitive bidding policy",
     "url": "https://das.nebraska.gov/materiel/docs/NE_DAS_Materiel_SPB_Policy-Exceptions_to_Competitive_Bidding.pdf",
     "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "ned-power-small",
+   "state": "NE",
+   "gov": null,
+   "entity": "special_district",
+   "use": "rule",
+   "path": "small",
+   "name": "Public power district work and materials up to $750,000",
+   "covers": "A public power district can build, repair or buy materials for its system up to $750,000 without sealed bids.",
+   "things": [
+    "construction",
+    "power plant",
+    "substation",
+    "transformer",
+    "transformers",
+    "power line",
+    "transmission line",
+    "distribution line",
+    "utility poles",
+    "irrigation works"
+   ],
+   "min": null,
+   "max": 750000,
+   "only": "Only public power districts",
+   "conditions": [
+    {
+     "text": "An engineer estimates the cost first.",
+     "quote": "A district shall cause estimates of the costs to be made by some competent engineer or engineers before the district enters into any contract",
+     "cite": "Neb. Rev. Stat. 70-637(1)"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "If the estimated cost exceeds the sum of seven hundred fifty thousand dollars, for those districts with a gross revenue of less than five hundred million dollars",
+   "cite": "Neb. Rev. Stat. 70-637(2)",
+   "source": {
+    "label": "Nebraska Laws of 2026, LB 1108",
+    "url": "https://nebraskalegislature.gov/FloorDocs/109/PDF/Slip/LB1108.pdf",
+    "dated": "Approved April 14, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "ned-power-large",
+   "state": "NE",
+   "gov": null,
+   "entity": "special_district",
+   "use": "rule",
+   "path": "small",
+   "name": "The largest power districts, up to $1,500,000",
+   "covers": "A public power district with $500 million or more in yearly revenue can build, repair or buy materials for its system up to $1,500,000 without sealed bids.",
+   "things": [
+    "construction",
+    "power plant",
+    "substation",
+    "transformer",
+    "transformers",
+    "power line",
+    "transmission line",
+    "distribution line",
+    "utility poles",
+    "irrigation works"
+   ],
+   "min": null,
+   "max": 1500000,
+   "only": "Only public power districts with $500 million or more in yearly revenue",
+   "conditions": [
+    {
+     "text": "An engineer estimates the cost first.",
+     "quote": "A district shall cause estimates of the costs to be made by some competent engineer or engineers before the district enters into any contract",
+     "cite": "Neb. Rev. Stat. 70-637(1)"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "one million five hundred thousand dollars, for those districts with a gross revenue of five hundred million dollars or more, no such contract shall be entered into without advertising for sealed bids.",
+   "cite": "Neb. Rev. Stat. 70-637(2)",
+   "source": {
+    "label": "Nebraska Laws of 2026, LB 1108",
+    "url": "https://nebraskalegislature.gov/FloorDocs/109/PDF/Slip/LB1108.pdf",
+    "dated": "Approved April 14, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "ned-power-complex",
+   "state": "NE",
+   "gov": null,
+   "entity": "special_district",
+   "use": "rule",
+   "path": "exempt",
+   "name": "Complex equipment and repairs, public power districts",
+   "covers": "A public power district can skip sealed bids for technologically complex or unique equipment, or for maintenance and repair, when its engineer certifies that bids would be impractical.",
+   "things": [
+    "construction",
+    "power plant",
+    "substation",
+    "transformer",
+    "transformers",
+    "power line",
+    "transmission line",
+    "distribution line",
+    "utility poles",
+    "irrigation works",
+    "equipment maintenance",
+    "equipment repair"
+   ],
+   "min": null,
+   "max": null,
+   "only": "Only public power districts",
+   "conditions": [
+    {
+     "text": "The engineer certifies why bids won’t work.",
+     "quote": "compliance with subsection (2) of this section would be impractical or not in the public interest",
+     "cite": "Neb. Rev. Stat. 70-637(4)(b)(i)"
+    },
+    {
+     "text": "The district advertises that it plans to sign, and waits 20 days after the last notice.",
+     "quote": "any such contract shall not be entered into prior to twenty days after the last advertisement.",
+     "cite": "Neb. Rev. Stat. 70-637(4)(c)"
+    }
+   ],
+   "limits": [],
+   "approver": {
+    "text": "Two-thirds of the board approves the engineer’s certificate.",
+    "quote": "approved by a two-thirds vote of the board",
+    "cite": "Neb. Rev. Stat. 70-637(4)(b)(ii)"
+   },
+   "papers": [],
+   "quote": "(ii) any technologically complex or unique equipment",
+   "cite": "Neb. Rev. Stat. 70-637(4)(a)",
+   "source": {
+    "label": "Nebraska Laws of 2026, LB 1108",
+    "url": "https://nebraskalegislature.gov/FloorDocs/109/PDF/Slip/LB1108.pdf",
+    "dated": "Approved April 14, 2026"
    },
    "how": "official",
    "asks": null

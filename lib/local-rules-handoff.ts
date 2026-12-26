@@ -1,9 +1,9 @@
 // Governments around Dallas, Denver and Phoenix whose buying rules came with the owner's second rules handoff of December 26,
 // 2026, in the shape lib/local-rules.ts describes. The research read each page once and nobody has opened it again, since these
-// sites refuse Agora's tools, so every line says so. A rule it gave without the page's own words has no quote, and is shown as
-// one to confirm. Client-safe.
+// sites refuse Agora's tools, so every line says so. A figure it gave without the page's own words isn't a
+// rule here: it is in `missing`, as something to confirm. Client-safe.
 
-import type { LocalPolicy } from "./local-rules";
+import type { LocalGap, LocalPolicy } from "./local-rules";
 import type { RuleSource } from "./types";
 
 const once = (label: string, url: string, dated: string | null): RuleSource => ({ label, url, dated, how: "once" });
@@ -12,7 +12,6 @@ const READ = "2026-12-26";
 const IRVING = once("Doing Business with Irving", "https://irvingtx.gov/doing-business-with-irving", null);
 const IRVING_CODE = once("Irving City Code, chapter 16, § 16-27(2)", "https://ecode360.com/45598597", null);
 const RICHARDSON = once("Doing Business with the City of Richardson", "https://www.cor.net/departments/purchasing/doing-business-with-the-city", null);
-const BURLESON = once("City of Burleson Council Policy 36, Purchasing", "https://burlesontx.com/DocumentCenter/View/35754/Policy-36---Purchasing-Policy-rev-10-16-2023", "October 16, 2023");
 const NCTCOG = once("NCTCOG Purchasing page", "https://nctcog.org/Agency-Administration/Purchasing", "December 13, 2026");
 const DART = once("DART board presentation on its Procurement Regulations, chapters 5 to 11", "https://dartorgcmsblob.dart.org/prod/docs/default-source/about-dart/(item-16)-dpr-mods-chapters-5-11_board-presentation.pdf?sfvrsn=e60ffae1_1", "August 27, 2024");
 const LONGMONT = once("City of Longmont, Procurement Process", "https://longmontcolorado.gov/purchasing-and-contracts/procurement-process/", null);
@@ -21,7 +20,6 @@ const AVONDALE = once("City of Avondale, Solicitation Types Explained", "https:/
 const MARICOPA_30 = once("Maricopa City Code, section 3.65.030", "https://maricopa.municipal.codes/MCC/3.65.030", "November 17, 2026");
 const MARICOPA_50 = once("Maricopa City Code, section 3.65.050", "https://maricopa.municipal.codes/MCC/3.65.050", "November 17, 2026");
 const MARICOPA_150 = once("Maricopa City Code, section 3.65.150", "https://maricopa.municipal.codes/MCC/3.65.150", "November 17, 2026");
-const DEER_VALLEY = once("Deer Valley Unified School District administrative guideline, Purchasing and Requisitions", "https://portal.dvusd.org/cms/browser/file/secure/45022", "March 7, 2023");
 
 export const HANDOFF_POLICIES: LocalPolicy[] = [
   {
@@ -50,23 +48,11 @@ export const HANDOFF_POLICIES: LocalPolicy[] = [
     notes: ["The page has no date, so confirm it with the city before relying on it."],
   },
   {
-    agency: "City of Burleson", state: "TX", entity: "municipality", metro: "Dallas", read_on: READ, main: BURLESON,
-    rules: [
-      { id: "brl-coop", kind: "coop", step: "Over $50,000, show in writing that the co-op's price is competitive.", from: null, above: false, text: "Over $50,000, a co-op purchase needs written proof that the price is competitive (section 5.12(d)).", quote: null, source: BURLESON },
-    ],
-    missing: ["Where the city's quotes and formal bids start, and who approves. Only its rule on co-op prices was read."],
-    notes: ["The policy is from October 2023, before the state raised its bid limit, so it may have changed."],
-  },
-  {
     agency: "North Central Texas Council of Governments", state: "TX", entity: "special_district", aka: ["NCTCOG"], metro: "Dallas", read_on: READ, main: NCTCOG,
     rules: [
-      { id: "ntc-small", kind: "discretion", from: 0, above: false, text: "Up to $2,999, staff make a good-faith effort to get the best price.", quote: null, source: NCTCOG },
-      { id: "ntc-quotes", kind: "quotes", from: 3_000, above: false, quotes: 3, text: "From $3,000 to $49,999, staff get three quotes, in writing or by phone.", quote: null, source: NCTCOG },
       { id: "ntc-formal", kind: "formal", from: 50_000, above: false, text: "At $50,000 or more, the council takes sealed bids with a newspaper notice.", quote: "Some exceptions may apply to the above bidding thresholds.", source: NCTCOG },
-      { id: "ntc-board", kind: "approval", from: 50_000, above: false, who: "Executive board", elected: true, text: "The executive board approves at $50,000 or more.", quote: null, source: NCTCOG },
-      { id: "ntc-coop", kind: "coop", from: null, above: false, text: "State and co-op contracts can be used at any amount, without a bid of the council's own.", quote: null, source: NCTCOG },
     ],
-    missing: ["The council's purchasing policy itself. The figures are from its web page."],
+    missing: ["Its own words on smaller purchases. The research read its page as asking for three quotes from $3,000 to $49,999, a good-faith effort to find the best price below that, and the executive board's approval from $50,000. Follow those until the council says otherwise.", "Its own words on co-ops. The research read the page as letting state and co-op contracts be used at any amount without a bid.", "The council's purchasing policy itself."],
     notes: ["The page still says $50,000. State law has asked for a bid only above $100,000 since September 1, 2025. The council's lower figure decides until it changes it."],
   },
   {
@@ -82,7 +68,7 @@ export const HANDOFF_POLICIES: LocalPolicy[] = [
     agency: "City of Longmont", state: "CO", entity: "municipality", metro: "Denver", read_on: READ, main: LONGMONT,
     rules: [
       { id: "lgm-small", kind: "discretion", from: 0, above: false, text: "Up to $10,000, the department buys directly, by card or purchase order.", quote: "Purchases totaling $10,000 or less are processed directly by the requesting department/division", source: LONGMONT },
-      { id: "lgm-middle", kind: "quotes", from: 10_000, above: true, quotes: null, text: "The page says nothing about a purchase over $10,000 and up to $50,000. Ask purchasing.", quote: null, source: LONGMONT },
+      { id: "lgm-middle", kind: "quotes", from: 10_000, above: true, quotes: null, text: "The page says nothing about a purchase over $10,000 and up to $50,000. Ask purchasing.", quote: "Purchases totaling $10,000 or less are processed directly by the requesting department/division", source: LONGMONT },
       { id: "lgm-quotes", kind: "quotes", from: 50_000, above: true, quotes: 3, text: "Over $50,000 and under $250,000, Longmont gets informal quotes from at least three vendors.", quote: "at least three vendors known to provide the required good(s) and/or service(s)", source: LONGMONT },
       { id: "lgm-formal", kind: "formal", from: 250_000, above: true, text: "Over $250,000, Longmont takes formal bids or proposals.", quote: "For purchases of goods and/or services costing over $250,000, formal competition is sought", source: LONGMONT },
     ],
@@ -92,14 +78,13 @@ export const HANDOFF_POLICIES: LocalPolicy[] = [
   {
     agency: "Town of Castle Rock", state: "CO", entity: "municipality", metro: "Denver", read_on: READ, main: CASTLE_ROCK,
     rules: [
-      { id: "csr-small", kind: "discretion", from: 0, above: false, text: "Up to $1,000, no bids are required.", quote: null, source: CASTLE_ROCK },
       { id: "csr-verbal", kind: "quotes", from: 1_000, above: true, quotes: 3, text: "Over $1,000 and up to $5,000, the town gets three spoken bids, unless the town manager agrees otherwise.", quote: "require three (3) verbal bids unless approved by the Town Manager.", source: CASTLE_ROCK },
       { id: "csr-written", kind: "quotes", from: 5_000, above: true, quotes: 3, text: "Over $5,000 and up to $75,000, it gets three informal written bids, unless the town manager agrees otherwise.", quote: "require three (3) informal written bids unless approved by the Town Manager.", source: CASTLE_ROCK },
       { id: "csr-formal", kind: "formal", from: 75_000, above: true, text: "Over $75,000, it takes formal sealed bids. The town manager can waive them up to $250,000, and the council above that.", quote: "unless waived by the TOWN MANAGER.", source: CASTLE_ROCK },
       { id: "csr-manager", kind: "approval", from: 0, above: false, who: "Town manager", text: "The town manager approves contracts up to $250,000.", quote: "up to and including $250,000", source: CASTLE_ROCK },
-      { id: "csr-council", kind: "approval", from: 250_000, above: true, who: "Town council", elected: true, text: "The town council approves larger contracts. The ordinance says so for waivers; for every contract it follows from the manager's limit.", quote: null, source: CASTLE_ROCK },
+      { id: "csr-council", kind: "approval", from: 250_000, above: true, who: "Town council", elected: true, text: "The town council approves larger contracts. The ordinance says so for waivers; for every contract it follows from the manager's limit.", quote: "up to and including $250,000", source: CASTLE_ROCK },
     ],
-    missing: ["The town's rule on co-ops."],
+    missing: ["Its own words on purchases up to $1,000. The research read the ordinance as asking for no bids.", "The town's rule on co-ops."],
     notes: ["The ordinance is from 2022, so check for a later change."],
   },
   {
@@ -116,21 +101,17 @@ export const HANDOFF_POLICIES: LocalPolicy[] = [
     rules: [
       { id: "mcp-small", kind: "discretion", from: 0, above: false, text: "Under $10,000, the purchasing director orders directly.", quote: "without further formality", source: MARICOPA_50 },
       { id: "mcp-quotes", kind: "quotes", from: 10_000, above: false, quotes: 3, text: "From $10,000 to $50,000, the city gets three written quotes.", quote: "on vendor letterhead, if possible", source: MARICOPA_50 },
-      { id: "mcp-formal", kind: "formal", from: 50_000, above: true, text: "Over $50,000, the city takes formal bids.", quote: null, source: MARICOPA_50 },
-      { id: "mcp-manager", kind: "approval", from: 0, above: false, who: "City manager", text: "The city manager may buy up to $50,000 without the council.", quote: null, source: MARICOPA_30 },
+      { id: "mcp-formal", kind: "formal", from: 50_000, above: true, text: "Over $50,000, the three-quote step ends and the city uses its formal bidding process.", quote: "The city may make purchases or award contracts for services without a formal bidding process", source: MARICOPA_150 },
       { id: "mcp-council", kind: "approval", from: 50_000, above: true, who: "City council", elected: true, text: "Over $50,000, the council approves first, in the yearly budget or as its own item.", quote: "In all other instances, council approval must be obtained prior to the purchase being made.", source: MARICOPA_30 },
       { id: "mcp-coop", kind: "coop", step: "Have the purchasing director find that a new bid wouldn't get a lower price.", from: null, above: false, text: "No formal bid is needed when another government already bid the same thing and the purchasing director thinks a new bid wouldn't get a lower price.", quote: "The city may make purchases or award contracts for services without a formal bidding process", source: MARICOPA_150 },
     ],
-    missing: ["Whether the council's vote over $50,000 also covers a co-op purchase. Agora reads the code as saying it does."],
+    missing: ["Who approves at $50,000 or less. The research read the code as leaving it to the city manager.", "Whether the council's vote over $50,000 also covers a co-op purchase. Agora reads the code as saying it does."],
     notes: [],
   },
-  {
-    agency: "Deer Valley Unified School District 97", state: "AZ", entity: "school_district", aka: ["Deer Valley Unified School District", "Deer Valley USD 97"], metro: "Phoenix", read_on: READ, main: DEER_VALLEY,
-    rules: [
-      { id: "dvs-quotes", kind: "quotes", from: 10_000, above: false, quotes: 3, text: "From $10,000 and under $100,000, the district gets three written quotes, and gives a reason if it doesn't pick the lowest.", quote: null, source: DEER_VALLEY },
-      { id: "dvs-formal", kind: "formal", from: 100_000, above: false, text: "At $100,000 or more, Purchasing Services takes sealed bids or proposals.", quote: null, source: DEER_VALLEY },
-    ],
-    missing: ["Who approves, and what the district asks below $10,000."],
-    notes: ["The state's own start for three quotes rose to $15,000 on July 1, 2026. The district's guideline is from 2023 and says $10,000, so the lower figure stands until the district changes it."],
-  },
+];
+
+/** Read once by the research, which gave the figures and not the page's own words, so neither is a rule yet. */
+export const HANDOFF_GAPS: LocalGap[] = [
+  { agency: "City of Burleson", state: "TX", looked_on: "2026-12-26", found: "The research read the city's October 2023 policy as asking for written proof, on a co-op purchase over $50,000, that the price is competitive (section 5.12(d)). Its words weren't copied, and the policy was changed in March 2025.", url: "https://burlesontx.com/DocumentCenter/View/35754/Policy-36---Purchasing-Policy-rev-10-16-2023" },
+  { agency: "Deer Valley Unified School District", state: "AZ", looked_on: "2026-12-26", found: "The research read the district's March 2023 guideline as asking for three written quotes from $10,000 and sealed bids from $100,000. Its words weren't copied. The state's own start for three quotes rose to $15,000 on July 1, 2026, so ask which figure the district uses.", url: "https://portal.dvusd.org/cms/browser/file/secure/45022" },
 ];

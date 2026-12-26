@@ -13,7 +13,22 @@ The package is `research/received/2026-12-25-coops-limits-contracts-v2/`. This f
 | Co-op memberships | 932 | 511 facts added, for 57 more agencies around Denver and Phoenix. 17 were already on file at least as strongly, and "not checked" or "not found" for an agreement or a purchase isn't stored, because it proves nothing |
 | Contract lists found | 22 added | 10 with contracts loaded and 12 that name a list a person has to open |
 
-No state or federal rule record and no contract was removed. Two Arizona school records were replaced with the 2026 figures. The five lines that said "nothing found" for Irving, Dallas Area Rapid Transit, Castle Rock, Avondale and Deer Valley were taken out, because each now has rules.
+No state or federal rule record and no contract was removed. Two Arizona school records were replaced with the 2026 figures. The four lines that said "nothing found" for Irving, Dallas Area Rapid Transit, Castle Rock and Avondale were taken out, because each now has rules. Deer Valley's was rewritten with the new figures.
+
+## Figures without the page's own words
+
+Every rule in Agora needs an exact quotation. The package gives these figures without one, and the sites are closed to Agora's tools, so none of them counts as a rule. Each is on the agency's page as something to confirm.
+
+| Agency | What the research read | Where |
+|---|---|---|
+| North Central Texas Council of Governments | Three quotes from $3,000 to $49,999, a good-faith effort below that, the executive board from $50,000, and co-op contracts at any amount without a bid | nctcog.org, Purchasing |
+| Deer Valley Unified School District | Three written quotes from $10,000 and sealed bids from $100,000 | Guideline of March 7, 2023 |
+| Burleson | Written proof that a co-op price is competitive, over $50,000 | Council Policy 36, section 5.12(d) |
+| Castle Rock | No bids up to $1,000 | Ordinance 2022-015 |
+| City of Maricopa | The city manager buys up to $50,000 | City Code 3.65.030 |
+| Queen Creek | The town manager signs up to $75,000 | Procurement Policy |
+
+Saving any of those pages by hand turns its figures into rules.
 
 ## Contracts: what may be offered
 
@@ -38,7 +53,7 @@ Other answers that move:
 
 - **Arizona school districts** need three written quotes from $15,000. Agora said $10,000, from 2019 pages. The state changed it on July 1, 2026.
 - **Co-op purchases in Colorado** say "Can't tell yet" where the agency's own rule on co-ops hasn't been found, because Colorado law leaves it to that rule.
-- **A local approval for a co-op purchase now shows as a step**, for 30 agencies. Fort Worth's waiver over $3,000 is one.
+- **A local approval for a co-op purchase now shows as a step** for 34 agencies. Fort Worth's waiver over $3,000 is one.
 - **Texas councils of governments, hospital districts, toll authorities and airports** are answered by the chapter written for each.
 - **A hospital's private buying group** (Vizient) leaves the answer open until someone shows a public body ran the bid.
 
@@ -51,7 +66,7 @@ Marked "shown" where the page itself says so (`seed/rules/same.json`).
 | Buckeye | Web page: no quotes under $10,000 | 2017 policy: phone quotes from $5,000, written from $15,000 | Uses the web page. Shown |
 | Garland ISD | 2023 manual: board at $75,000 | 2026 bid papers: $150,000 | Uses $75,000. Shown |
 | North Texas Municipal Water District | 2023 board policies: a vote over $100,000 | 2026 finance manual: staff sign what is budgeted | Uses the manual. Shown |
-| Deer Valley Unified | District guideline: three quotes from $10,000 | State manual: from $15,000 | Asks for the district's. Shown |
+| Deer Valley Unified | District guideline: three quotes from $10,000 | State manual: from $15,000 | Uses the state's, and says the district may ask for more. The guideline's words weren't copied |
 | Dallas County, Maricopa County, Denver | Listed earlier | | Shown |
 | Tarrant County, Denton County Transportation Authority, the regional council | Own bid line of $50,000 | State line of $100,000 | Not a conflict: the lower one is followed and both show |
 | Arlington | Undated questions page: council over $50,000 | Current policy: over $100,000 | Uses the policy |

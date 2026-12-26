@@ -2,6 +2,7 @@
 // their metro, then their agency: one Agora hasn't read still gets federal and state law, and is marked as not read. A
 // government moves to the read list by itself once its rules are in lib/local-rules.ts. Server only, for the directory.
 
+import { govSlug } from "./buy-routes";
 import { directoryRows } from "./directory";
 import { heldPolicy, LOCAL_POLICIES, type LocalPolicy } from "./local-rules";
 import type { EntityType } from "./types";
@@ -37,12 +38,15 @@ export interface MetroAgency {
 const KINDS: EntityType[] = ["county", "municipality", "school_district"];
 const kept = new Map<string, MetroAgency[]>();
 
+const held = (m: Metro, name: string) => heldPolicy({ name, state: m.state });
+
 /** A metro's cities, counties and school districts, largest first. A record needs a Census id, which leaves out charter
  * schools and city departments the co-op rosters name. Water, transit and college districts are in it once they are read. */
 export function agenciesIn(m: Metro): MetroAgency[] {
   const had = kept.get(m.id);
   if (had) return had;
-  const out = directoryRows(m.state)
+  const rows = directoryRows(m.state);
+  const out = rows
     .filter((r) => (KINDS.includes(r.entity_type) && r.ids?.census) || heldPolicy({ name: r.name, state: m.state }))
     .filter((r) => {
       if (heldPolicy({ name: r.name, state: m.state })?.metro === m.policy) return true;
@@ -51,6 +55,10 @@ export function agenciesIn(m: Metro): MetroAgency[] {
       return (r.county ?? "").split("/").some((c) => m.counties.includes(c.trim()));
     })
     .map((r) => ({ id: r.id, name: r.name, entity: r.entity_type, size: r.population ?? r.enrollment ?? 0, read: Boolean(heldPolicy({ name: r.name, state: m.state })) }))
+    // A read government the directory has no record of, such as a council of governments, is still in the list.
+    .concat(readIn(m).filter((p) => !rows.some((r) => heldPolicy({ name: r.name, state: m.state }) === p)).map((p) => ({ id: `${m.state.toLowerCase()}.${govSlug(p.agency)}`, name: p.agency, entity: p.entity, size: 0, read: true })))
+    // Two records for one read government show once.
+    .filter((r, i, all) => !r.read || all.findIndex((x) => x.read && held(m, x.name) === held(m, r.name)) === i)
     .sort((a, b) => b.size - a.size || a.name.localeCompare(b.name));
   kept.set(m.id, out);
   return out;

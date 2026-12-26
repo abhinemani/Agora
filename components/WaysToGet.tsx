@@ -111,7 +111,7 @@ export function WaysToGet({ ways, said, named }: { ways: Ways; said: string; nam
     <section data-ways-to-get>
       <h2 className={h2}>Ways to get it</h2>
       <p className="mt-1 max-w-[62ch] text-body-sm text-base-darker">
-        {own.length + shared.length === 0 ? "Agora has no contract on file that fits. That doesn't mean there isn't one, so ask purchasing." : "A contract somebody already bid can save the agency its own bid. Read what each one still needs."}
+        {own.length + shared.length === 0 ? "Agora found no contract by that name. It may be filed under another one, so try other words or ask purchasing." : "A contract somebody already bid can save the agency its own bid. Read what each one still needs."}
       </p>
       <div className="mt-3 space-y-2">
         {own.length > 0 && (

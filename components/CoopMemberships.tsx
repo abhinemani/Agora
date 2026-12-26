@@ -41,7 +41,7 @@ export function CoopMemberships({ onChange }: { onChange?: () => void }) {
   return (
     <div className="flex flex-wrap items-center gap-2 text-xs">
       <span className="font-semibold text-navy">{buyer.name}'s co-ops:</span>
-      <a href="/data#evidence" className="text-ui-4xs text-slate underline">how we know</a>
+      <a href="/data/coops#evidence" className="text-ui-4xs text-slate underline">how we know</a>
       {!mine.length && (
         <span className="text-slate">
           none found on the rosters Agora holds{buyer.domain ? ` (${buyer.domain})` : ""}. That isn't proof it's not a member: TIPS, OMNIA and others don't publish full rosters.

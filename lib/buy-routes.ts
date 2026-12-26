@@ -370,7 +370,7 @@ export function limitsFor(who: Who, item: string, on = today()): ItemLimits | nu
     const bid = stateFigure(rule.formal_bid, who.entity);
     if (bid !== null) {
       const quotes = stateFigure(rule.quotes, who.entity);
-      const from = { cite: plainFlags(rule.threshold_source), quote: null, label: "Agora's 50-state research", url: "/data" };
+      const from = { cite: plainFlags(rule.threshold_source), quote: null, label: "Agora's 50-state research", url: "/data/coops#states" };
       const at = (n: number) => n - 0.01;
       const line = `Agora's 50-state research on ${rule.state} gives, for formal bids: ${plainFlags(rule.formal_bid)}.`;
       out.steps = quotes !== null && quotes < bid ? [{ from: null, max: at(quotes), quotes: 0, text: line, ...from }, { from: quotes, max: at(bid), quotes: "some", text: line, ...from }] : [{ from: null, max: at(bid), quotes: 0, text: line, ...from }];

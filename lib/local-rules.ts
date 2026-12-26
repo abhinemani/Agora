@@ -420,12 +420,19 @@ const plain = (s: string) => s.toLowerCase().replace(/ *\([^)]*\)/g, "").replace
 /** "Dallas County", and not "Denton County Transportation Authority". */
 const isCounty = (name: string) => /\bcounty\b/i.test(name) && !/^city and county/i.test(name) && !/\b(districts?|authority|college|hospital|library|department|office|isd|mud|schools?|education|health)\b/i.test(name);
 
+const keyOf = (state: string, county: boolean, name: string) => `${state}|${county}|${plain(name)}`;
+let byName: Map<string, LocalPolicy> | null = null;
 /** The held policy for a government, by its name and state together: there is a Dallas County in five states. */
 export function heldPolicy(b: Partial<Pick<Buyer, "name" | "state">> | null | undefined): LocalPolicy | null {
   if (!b?.name || !b.state) return null;
   // Alaska's boroughs are its counties. A borough in New Jersey, Pennsylvania or Connecticut is a town.
   const county = isCounty(b.name) || (b.state === "AK" && /\bborough$/i.test(b.name.trim()));
-  return LOCAL_POLICIES.find((p) => p.state === b.state && (p.entity === "county") === county && [p.agency, ...(p.aka ?? [])].some((n) => plain(n) === plain(b.name!))) ?? null;
+  if (!byName) {
+    byName = new Map();
+    // The first policy under a name keeps it.
+    for (const p of LOCAL_POLICIES) for (const n of [p.agency, ...(p.aka ?? [])]) if (!byName.has(keyOf(p.state, p.entity === "county", n))) byName.set(keyOf(p.state, p.entity === "county", n), p);
+  }
+  return byName.get(keyOf(b.state, county, b.name)) ?? null;
 }
 
 /** What Agora tried for a government whose rules it hasn't read, or null where nobody has looked. */

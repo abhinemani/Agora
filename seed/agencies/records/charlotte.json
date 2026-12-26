@@ -626,6 +626,123 @@
      "read": "checked"
     },
     {
+     "id": "route:unionx-services",
+     "topic": "special",
+     "text": "Union County can hire one company for a service under $50,000 without quotes.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The county manager or an assistant county manager approves it.",
+     "quote": "Department may award to one vendor/company without soliciting via RFP or",
+     "cite": "Procurement Policy and Procedure Manual, § 3.5.1",
+     "url": "https://www.unioncountync.gov/home/showpublisheddocument/11606/639142734278070000",
+     "read": "checked"
+    },
+    {
+     "id": "route:unionx-exempt",
+     "topic": "special",
+     "text": "Union County’s managers can excuse a service from quotes or proposals for good cause.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "for good cause and when in the best interests of Union County",
+     "cite": "Procurement Policy and Procedure Manual, § 3.5.2",
+     "url": "https://www.unioncountync.gov/home/showpublisheddocument/11606/639142734278070000",
+     "read": "checked"
+    },
+    {
+     "id": "route:unionx-design",
+     "topic": "exempt",
+     "text": "The county manager can excuse a design or survey job from the usual selection when the fee is under $50,000.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "estimated professional fee is in an amount less than $50,000",
+     "cite": "Procurement Policy and Procedure Manual, § 3.4",
+     "url": "https://www.unioncountync.gov/home/showpublisheddocument/11606/639142734278070000",
+     "read": "checked"
+    },
+    {
+     "id": "route:unionx-fuel",
+     "topic": "special",
+     "text": "Union County can buy fuel with informal bids at any amount.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Purchase of gasoline, diesel fuel, alcohol fuel, motor oil, fuel oil, or natural",
+     "cite": "Procurement Policy and Procedure Manual, § 3.7.1",
+     "url": "https://www.unioncountync.gov/home/showpublisheddocument/11606/639142734278070000",
+     "read": "checked"
+    },
+    {
+     "id": "route:unionx-used",
+     "topic": "exempt",
+     "text": "Union County can buy used equipment without formal bids.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Purchase of used apparatus, supplies, materials, or equipment",
+     "cite": "Procurement Policy and Procedure Manual, § 3.7.1",
+     "url": "https://www.unioncountync.gov/home/showpublisheddocument/11606/639142734278070000",
+     "read": "checked"
+    },
+    {
+     "id": "route:unionx-state",
+     "topic": "contract",
+     "text": "Union County can buy from a state contract when the vendor gives it the same or better terms.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Purchases from contracts established by the State or any agency of the State",
+     "cite": "Procurement Policy and Procedure Manual, § 3.7.1",
+     "url": "https://www.unioncountync.gov/home/showpublisheddocument/11606/639142734278070000",
+     "read": "checked"
+    },
+    {
+     "id": "route:unionx-group",
+     "topic": "contract",
+     "text": "Union County can buy through a competitive group purchasing program without formal bids.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Competitive group procurement",
+     "cite": "Procurement Policy and Procedure Manual, § 3.7.1",
+     "url": "https://www.unioncountync.gov/home/showpublisheddocument/11606/639142734278070000",
+     "read": "checked"
+    },
+    {
+     "id": "route:unionx-government",
+     "topic": "contract",
+     "text": "Union County can buy from another government agency without formal bids.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Purchases from other governmental agencies",
+     "cite": "Procurement Policy and Procedure Manual, § 3.7.1",
+     "url": "https://www.unioncountync.gov/home/showpublisheddocument/11606/639142734278070000",
+     "read": "checked"
+    },
+    {
+     "id": "route:unionx-gsa",
+     "topic": "contract",
+     "text": "Union County can buy supplies and materials from a federal contract on the same or better terms.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Purchases of apparatus, supplies, or materials from contracts established by the",
+     "cite": "Procurement Policy and Procedure Manual, § 3.7.1",
+     "url": "https://www.unioncountync.gov/home/showpublisheddocument/11606/639142734278070000",
+     "read": "checked"
+    },
+    {
      "id": "policy:unc-informal",
      "topic": "amount",
      "text": "Goods from $30,000 to $90,000 go through informal bids. Services from $50,000 to $150,000 need three written quotes or a request for proposals.",
@@ -703,7 +820,12 @@
     }
    ],
    "waiting": null,
-   "notes": [],
+   "notes": [
+    "Lobbying and management consulting always need a request for proposals, at any amount.",
+    "The Board of County Commissioners approves every sole source and every piggyback.",
+    "Purchase orders of $30,000 or more need the county manager.",
+    "With federal money, the grantor approves in writing before the county uses a co-op or state contract."
+   ],
    "missing": [
     "The county manager's approval limit. Above it, the Board of County Commissioners approves."
    ],

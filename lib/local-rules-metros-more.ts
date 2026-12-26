@@ -97,7 +97,12 @@ export const METRO_MORE_POLICIES: LocalPolicy[] = [
       { id: "unc-federal", kind: "federal", from: 0, above: false, text: "With federal money, the strictest of the rules applies.", quote: "the most restrictive purchasing requirement applies.", source: read("Union County Procurement Policy", "https://www.unioncountync.gov/home/showpublisheddocument/11606/639142734278070000", "December 8, 2025") },
     ],
     missing: ["The county manager's approval limit. Above it, the Board of County Commissioners approves."],
-    notes: [],
+    notes: [
+      "Lobbying and management consulting always need a request for proposals, at any amount.",
+      "The Board of County Commissioners approves every sole source and every piggyback.",
+      "Purchase orders of $30,000 or more need the county manager.",
+      "With federal money, the grantor approves in writing before the county uses a co-op or state contract.",
+    ],
   },
   // Detroit
   {

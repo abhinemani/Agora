@@ -304,7 +304,9 @@ export const DFW_POLICIES: LocalPolicy[] = [
       { id: "pkl-coop", kind: "coop", from: null, above: false, text: "Group purchasing, state contracts and agreements with other governments are exceptions to sealed bids.", quote: "(g) Group Purchasing, TXMAS, DIR; (h) Shared Government Services; (i) Interlocal Agreements; or", source: doc("Dallas County Hospital District Purchasing Practices and Procedures Manual", "https://www.parklandhealth.org/Uploads/public/documents/PDFs/Dallas%20County%20Hospital%20District%20Purchasing%20Practices%20Manual%20V2%202023.pdf", "May 17, 2023", "official") },
     ],
     missing: ["Whether Parkland has raised its $50,000 limit since the state’s limit for other governments rose to $100,000 on September 1, 2025. Its manual is from May 2023."],
-    notes: ["When Parkland can’t get the number of quotes, it writes down why (section 3-204.02).", "A group purchasing organization has to award its contracts by competition, be among the ten largest and have at least 100 member hospitals (section 3-208.02)."],
+    notes: [
+      "The board gets a list of single-source purchases every quarter (section 3-205.04).",
+      "When Parkland can’t get the number of quotes, it writes down why (section 3-204.02).", "A group purchasing organization has to award its contracts by competition, be among the ten largest and have at least 100 member hospitals (section 3-208.02)."],
   },
   {
     agency: "Dallas Fort Worth International Airport", state: "TX", entity: "special_district", metro: "Dallas", read_on: "2026-12-25", main: doc("Dallas Fort Worth International Airport procurement questions and answers", "https://www.dfwairport.com/business/opportunities/procurement/proc-faqs/", "December 5, 2026", "once"),

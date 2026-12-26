@@ -283,6 +283,58 @@
      "read": "checked"
     },
     {
+     "id": "route:collgx-electric",
+     "topic": "special",
+     "text": "College Station’s electric utility can buy outside the bidding rules for a compelling business reason.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The city manager authorizes it.",
+     "quote": "notwithstanding anything to the contrary herein, the City Manager may authorize the procurement of",
+     "cite": "Purchasing Manual, § 12.05",
+     "url": "https://www.cstx.gov/media/g24eth3y/purchasing-manual.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:collgx-land",
+     "topic": "exempt",
+     "text": "College Station can buy land or a right-of-way without bids.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "a purchase of land or right-of-way",
+     "cite": "Purchasing Manual, § 8.07",
+     "url": "https://www.cstx.gov/media/g24eth3y/purchasing-manual.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:collgx-resale",
+     "topic": "exempt",
+     "text": "College Station can buy goods it will resell at retail without bids.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Goods purchased by the City for subsequent retail sale by the City",
+     "cite": "Purchasing Manual, § 8.07",
+     "url": "https://www.cstx.gov/media/g24eth3y/purchasing-manual.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:collgx-gsa",
+     "topic": "contract",
+     "text": "College Station can buy technology and safety equipment from federal supply schedules without bids.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "The GSA allows state and local governments to purchase from GSA Federal Supply Schedule 70 which",
+     "cite": "Purchasing Manual, § 18.02",
+     "url": "https://www.cstx.gov/media/g24eth3y/purchasing-manual.pdf",
+     "read": "checked"
+    },
+    {
      "id": "policy:cst-three",
      "topic": "amount",
      "text": "From $3,000 to $100,000, the department and the purchasing division get three or more written quotes where they can.",
@@ -409,6 +461,10 @@
    ],
    "waiting": null,
    "notes": [
+    "Technology purchases go through the IT department first, and vehicles through Fleet Services.",
+    "Personal services, planning and studies of $50,000 or more need a request for proposals.",
+    "A local bidder within 3% on goods, or 5% on smaller contracts, may win if the council finds it best.",
+    "A renewal can’t raise unit prices more than 10%.",
     "The manual names OMNIA Partners, Texas SmartBuy, TXMAS, Texas DIR, BuyBoard, HGACBuy and Choice Partners among the city's co-op agreements."
    ],
    "missing": [],

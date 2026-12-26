@@ -1424,4 +1424,29 @@ export const RULE_LIMIT_CASES: Case[] = [
       is<S>("catering at Buffalo's transit authority", (v) => /^(if|open)$/.test(v.buffalo!)),
     ],
   },
+  {
+    id: "limits.guard.own-exceptions-last-manuals",
+    task: "rules_read",
+    title: "The last and longest manuals answer for their own agency, thing and amount",
+    canned: {},
+    run: async () => {
+      const at = (name: string, st: string, item: string, total: number, id: string, entity: Who["entity"] = "municipality") => fitOf(gov(name, st, entity), item, total, id)?.fit ?? "none";
+      return {
+        used: [60_000, 150_000].map((n) => at("Orange County", "CA", "used truck", n, "ocox-used", "county")).join(),
+        usedFlorida: at("Orange County", "FL", "used truck", 60_000, "ocox-used", "county"),
+        implants: at("Parkland Health & Hospital System", "TX", "heart valves", 120_000, "parkhx-devices", "special_district"),
+        art: [at("Chicago Transit Authority", "IL", "mural", 60_000, "ctax-art", "special_district"), at("Chicago Transit Authority", "IL", "office chairs", 60_000, "ctax-art", "special_district")].join(),
+        tarrant: [at("Tarrant County", "TX", "postage", 6_000, "tarrx-check", "county"), at("Tarrant County", "TX", "training class", 6_000, "tarrx-check", "county")].join(),
+        port: ruleMap({ rules: rulesFor({ agency_settings: [] }, { name: "Port of Houston Authority", state: "TX" }), state: "TX", entity: "special_district", row: null, total: 60_000, route: "open_market", funding: "no" }).lines.map((l) => l.text).join(" "),
+      };
+    },
+    expect: [
+      is<S>("a used truck in Orange County, California, and only under $100,000", (v) => /^(if|open),(none|closed|no|over)/.test(v.used!)),
+      is<S>("Orange County, Florida never gets California's rule", (v) => v.usedFlorida === "none"),
+      is<S>("heart valves at Parkland", (v) => /^(if|open)$/.test(v.implants!)),
+      is<S>("art at the CTA, and never chairs", (v) => /^(if|open),none$/.test(v.art!)),
+      is<S>("postage by check request in Tarrant County, and never a training class", (v) => /^(if|open),none$/.test(v.tarrant!)),
+      is<S>("Port Houston asks three suppliers over $25,000", (v) => /three suppliers/.test(v.port!)),
+    ],
+  },
 ];

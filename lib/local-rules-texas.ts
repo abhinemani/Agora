@@ -30,7 +30,11 @@ export const TEXAS_POLICIES: LocalPolicy[] = [
       { id: "pot-coop", kind: "coop", from: null, above: false, text: "The court lets the purchasing agent sign purchases on state contracts.", quote: "The Commissioners Court authorizes the Purchasing Agent to execute all contracts for state contract purchases", source: read("Potter County Purchasing Policy and Procedures Manual", "https://newtools.cira.state.tx.us/upload/page/7483/docs/Purchasing/PU-policy.pdf", "April 2014") },
     ],
     missing: ["The manual's chapter 12, on co-ops.", "Whether any purchase needs no quotes."],
-    notes: ["The manual is from April 2014, so its amounts may be out of date.", "The state's own bidding line rose to $100,000 on September 1, 2025. Ask whether this one has."],
+    notes: [
+      "A supplier has to be current on its county taxes.",
+      "The county’s information technology department reviews every technology purchase.",
+      "The purchasing agent can set aside the steps for purchases under $50,000.",
+      "The manual is from April 2014, so its amounts may be out of date.", "The state's own bidding line rose to $100,000 on September 1, 2025. Ask whether this one has."],
   },
   {
     agency: "City of Beaumont", state: "TX", entity: "municipality", metro: "Beaumont-Port Arthur", read_on: "2026-12-26", main: once("City of Beaumont Purchasing FAQs page", "https://www.beaumonttexas.gov/m/faq?cat=48#question-265", null),

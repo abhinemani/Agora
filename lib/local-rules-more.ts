@@ -304,7 +304,11 @@ export const MORE_POLICIES: LocalPolicy[] = [
       { id: "ful-coop", kind: "coop", from: null, above: false, text: "The county may use state contracts, and other governments' contracts that were bid. Over $100,000, the Board of Commissioners votes on their use.", quote: "The Chief Purchasing Agent must ensure that the contract was competitively procured; is in the best interest of the County", source: FULTON },
     ],
     missing: ["Who approves goods at each amount."],
-    notes: ["The county posted this in May 2024. The procedures themselves were last revised July 12, 2022.", "County purchasing cards stop at $2,500."],
+    notes: [
+      "Every single-source purchase goes to the Board of Commissioners, after five business days’ public notice.",
+      "The county’s technology department approves technology, and a vehicle needs both Finance and Fleet.",
+      "The board confirms every emergency purchase afterward.",
+      "The county posted this in May 2024. The procedures themselves were last revised July 12, 2022.", "County purchasing cards stop at $2,500."],
   },
   {
     agency: "City of Oklahoma City", state: "OK", entity: "municipality", metro: "Oklahoma City", read_on: "2026-12-26", main: OKLAHOMA_CITY,
@@ -344,7 +348,12 @@ export const MORE_POLICIES: LocalPolicy[] = [
       { id: "aac-funds", kind: "paperwork", from: 10_000, above: true, text: "Over $10,000, the controller certifies the money first.", quote: "Before making any Small Procurement in excess of $10,000, the Controller must certify the availability of funds.", source: ANNE_ARUNDEL },
     ],
     missing: ["Who approves over $100,000."],
-    notes: [],
+    notes: [
+      "The purchasing agent can waive the three quotes in writing.",
+      "The county tries for one quote from a minority, small, women-owned or veteran-owned business.",
+      "A small purchase award lasts only for the fiscal year.",
+      "Technology follows the Office of Information Technology’s rules as well.",
+    ],
   },
   {
     agency: "Wayne County", state: "MI", entity: "county", metro: "Detroit", read_on: "2026-12-26", main: WAYNE,
@@ -357,7 +366,13 @@ export const MORE_POLICIES: LocalPolicy[] = [
       { id: "way-coop", kind: "coop", from: null, above: false, text: "The purchasing director may use co-op contracts, such as Michigan's own and GSA's.", quote: "Examples of such cooperative purchasing is State of Michigan contracts, U.S. General Services Administration (GSA) contracts", source: WAYNE },
     ],
     missing: [],
-    notes: ["Co-op purchases over $10,000 are reported to the County Commission every quarter."],
+    notes: [
+      "CHECK FIRST: the ordinance says these raised dollar limits end on September 30, 2026 unless the County Commission acts (§ 120-263). Agora hasn’t seen whether it did.",
+      "The Department of Technology must recommend every technology purchase in writing (§ 120-41.1).",
+      "The limits count everything bought from one business for the same kind of thing in a fiscal year (§ 120-125).",
+      "Contracts over five years, and agreements with other governments, always need the County Commission.",
+      "A co-op must be on the Commission’s approved list, and more than $150,000 a year through one co-op by one department needs the Commission.",
+      "Co-op purchases over $10,000 are reported to the County Commission every quarter."],
   },
   {
     agency: "Greenville County", state: "SC", entity: "county", metro: "Greenville", read_on: "2026-12-26", main: GREENVILLE,
@@ -403,7 +418,12 @@ export const MORE_POLICIES: LocalPolicy[] = [
       { id: "mem-coop", kind: "coop", from: null, above: false, text: "The city may use Tennessee's statewide contracts, and join other Tennessee governments' purchases.", quote: "The City may purchase goods or services under a statewide contract entered into by the state of Tennessee Department of General Services.", source: MEMPHIS },
     ],
     missing: ["A newer edition. This one was last revised in March 2020.", "Who approves from $5,000 to $50,000."],
-    notes: ["The city's office of business diversity reviews a purchase over $5,000 before it goes out."],
+    notes: [
+      "The chief information officer approves every technology purchase.",
+      "Construction of $10,000 or more is advertised.",
+      "The city buys from the state’s prison industries (TRICOR) and work centers for the blind and disabled when they have the item.",
+      "With federal money, a single-source purchase over $150,000 needs the federal agency’s approval.",
+      "The city's office of business diversity reviews a purchase over $5,000 before it goes out."],
   },
   {
     agency: "Metropolitan Government of Nashville & Davidson County", aka: ["Metropolitan Government of Nashville & Davidson County, Tennessee", "Metro Government of Nashville and Davidson County", "Metropolitan Government of Nashville and Davidson County"], state: "TN", entity: "county", metro: "Nashville", read_on: "2026-12-26", main: NASHVILLE,
@@ -449,7 +469,13 @@ export const MORE_POLICIES: LocalPolicy[] = [
       { id: "chy-po", kind: "paperwork", from: 10_000, above: false, text: "From $10,000, the city issues a purchase order.", quote: "The award of goods or services from $10,000.00 to $74,999.99 shall be encumbered via a City of Cheyenne issued Purchase Order.", source: CHEYENNE },
     ],
     missing: ["Who approves under $75,000.", "Any rule on co-ops."],
-    notes: ["New motor vehicles need the Governing Body's approval at any amount."],
+    notes: [
+      "The city’s information technology department approves computers and software.",
+      "No repair over $75,000 goes ahead without the Governing Body.",
+      "A single-source purchase over $75,000 is advertised twice and approved by the Governing Body.",
+      "Construction below the bid limit goes to Wyoming contractors.",
+      "A purchasing card stops at $2,500.",
+      "New motor vehicles need the Governing Body's approval at any amount."],
   },
   {
     agency: "Allegheny County", state: "PA", entity: "county", metro: "Pittsburgh", read_on: "2026-12-26", main: ALLEGHENY,
@@ -502,7 +528,11 @@ export const MORE_POLICIES: LocalPolicy[] = [
       { id: "lac-ppe", kind: "paperwork", from: 5_000, above: true, text: "From $5,001 to $24,999, a department can buy straight from certified local small, social or disabled veteran businesses with two bids.", quote: "A Minimum of two quotes are required from a PPE.", source: LOS_ANGELES_COUNTY },
     ],
     missing: ["A newer edition of the policy, which took effect November 22, 2016. The manual is from March 2019.", "Which co-op contracts the purchasing agent has approved."],
-    notes: ["County agreements come first. Buying the same thing elsewhere is allowed only at a lower price (page 2).", "Orders on a county agreement have limits of their own: $250,000 for copiers, and $100,000 for computers and for furniture (page 1).", "The county’s manual of March 2019 takes formal bids over $10,000. The 2016 policy lets a department cleared for $15,000 get three quotes up to that amount. Ask the Purchasing Division which one applies between the two."],
+    notes: [
+      "A new lease of equipment needs the Chief Executive Office and the purchasing agent (§ 16.4).",
+      "New software, upgrades and software support over $5,000 need the county’s technology office first (§ 16.10).",
+      "Work the county could do itself but contracts out (Proposition A) goes to the Board at $25,000 or more (§ 10.1).",
+      "County agreements come first. Buying the same thing elsewhere is allowed only at a lower price (page 2).", "Orders on a county agreement have limits of their own: $250,000 for copiers, and $100,000 for computers and for furniture (page 1).", "The county’s manual of March 2019 takes formal bids over $10,000. The 2016 policy lets a department cleared for $15,000 get three quotes up to that amount. Ask the Purchasing Division which one applies between the two."],
   },
   {
     agency: "Albuquerque Bernalillo County Water Utility Authority", state: "NM", entity: "special_district", metro: null, read_on: "2026-12-26", main: ABQ_WATER,
@@ -516,6 +546,12 @@ export const MORE_POLICIES: LocalPolicy[] = [
       { id: "abw-pro", kind: "paperwork", from: 80_000, above: true, text: "Professional services can be bought at the best price up to $80,000. Engineers and architects follow their own steps.", quote: "may procure Professional Services having a value not exceeding $80,000", source: ABQ_WATER },
     ],
     missing: ["A newer edition. This one took effect July 1, 2018."],
-    notes: ["It can also buy at or below a supplier’s federal schedule price if the supplier agrees in writing (section 2-371)."],
+    notes: [
+      "A sole source notice is posted 15 days before the award, and an emergency notice within three business days.",
+      "Heavy road equipment never counts as an emergency.",
+      "Cars and light trucks must be assembled in North America, except hybrids and police vehicles.",
+      "Used items over $20,000 need quotes, and can’t cost more than book value.",
+      "Preferences add up to no more than 15%, and don’t apply to federal money.",
+      "It can also buy at or below a supplier’s federal schedule price if the supplier agrees in writing (section 2-371)."],
   },
 ];

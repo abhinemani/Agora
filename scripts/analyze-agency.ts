@@ -23,7 +23,7 @@ import { namedIn, namedWanted, standingOf, withDoubts } from "../lib/found-check
 import { compare, foundPath, heldLines, mergeFound, type FoundDoc, type FoundFile, type FoundRule } from "../lib/found-rules";
 import { heldPolicy } from "../lib/local-rules";
 import { flat } from "../lib/quote-text";
-import { readAllRules } from "../lib/rule-reader";
+import { readAllRules, unturnedIn } from "../lib/rule-reader";
 
 const args = process.argv.slice(2);
 const all = (name: string) => args.flatMap((a, i) => (a === `--${name}` ? [args[i + 1] ?? ""] : []));
@@ -37,7 +37,9 @@ const PER_THOUSAND = 0.0047;
 const ORDER = ["manual", "code", "signers", "coop", "grants", "card", "other"];
 const order = (kind: string) => ORDER.indexOf(kind);
 const today = () => new Date().toISOString().slice(0, 10);
-const spent = () => aiRecords().reduce((n, r) => n + (r.tokens ? (Object.keys(PRICE) as (keyof typeof PRICE)[]).reduce((m, k) => m + (r.tokens![k] * PRICE[k]) / 1e6, 0) : 0), 0);
+/** A search is billed at a cent, on top of the words. */
+let searched = 0;
+const spent = () => searched * 0.01 + aiRecords().reduce((n, r) => n + (r.tokens ? (Object.keys(PRICE) as (keyof typeof PRICE)[]).reduce((m, k) => m + (r.tokens![k] * PRICE[k]) / 1e6, 0) : 0), 0);
 
 interface Source {
   kind: string;
@@ -47,9 +49,9 @@ interface Source {
   text: string;
 }
 const PAGE_LINE = /^\f?\s*((Page )?\d+|.*\bPage \d+ of \d+)\s*$/gm;
-const tidy = (s: string) => s.replace(PAGE_LINE, "").replace(/\f/g, "\n").replace(/[ \t]+/g, " ").replace(/\n{3,}/g, "\n\n");
-async function textOf(path: string): Promise<string> {
-  if (path.endsWith(".pdf")) return tidy(execFileSync("pdftotext", ["-layout", path, "-"], { encoding: "utf8", maxBuffer: 1 << 27, stdio: ["ignore", "pipe", "ignore"] }));
+const tidy = (s: string, page = "\n") => s.replace(PAGE_LINE, (l) => (l.startsWith("\f") ? "\f" : "")).replace(/\f/g, page).replace(/[ \t]+/g, " ").replace(/\n{3,}/g, "\n\n");
+async function textOf(path: string, page = "\n"): Promise<string> {
+  if (path.endsWith(".pdf")) return tidy(execFileSync("pdftotext", ["-layout", path, "-"], { encoding: "utf8", maxBuffer: 1 << 27, stdio: ["ignore", "pipe", "ignore"] }), page);
   if (/\.(txt|md)$/.test(path)) return tidy(readFileSync(path, "utf8"));
   return tidy((await readBuffer(readFileSync(path), basename(path))).map((p) => p.text).join("\n"));
 }
@@ -98,19 +100,26 @@ async function textOf(path: string): Promise<string> {
   if (has("find") && !has("dry")) {
     gathered = await gatherDocs(who, had?.wanted, had?.docs.flatMap((d) => (d.url && d.sha ? [d.url] : [])), sites);
     if (!gathered) throw new Error("The search didn't finish. Nothing was written.");
-    // The search is paid for, so what it opened elsewhere is named rather than lost.
-    for (const u of gathered.elsewhere) console.log(`Opened, and not read, because the site isn't known to be the agency's: ${u}  (add --site <host> if it is)`);
+    // The search is paid for, so what turned up elsewhere is named rather than lost.
+    for (const u of gathered.passed) console.log(`Opened, with no amounts for buying: ${u}`);
+    for (const l of gathered.leads) console.log(`${l.why} ${l.url}`);
+    for (const u of gathered.elsewhere) console.log(`Not opened, because the site isn't known to be the agency's: ${u}  (add --site <host> if it is)`);
     const pages = join("seed/rules/found/pages", gov.id);
     mkdirSync(pages, { recursive: true });
     for (const p of gathered.pages) {
       const name = createHash("sha256").update(p.url).digest("hex").slice(0, 10);
       const path = join(pages, `${name}.${p.pdf ? "pdf" : "txt"}`);
       writeFileSync(path, p.pdf ? Buffer.from(p.pdf, "base64") : (p.text ?? ""));
-      const text = await textOf(path).catch(() => "");
+      const whole = await textOf(path, "\f").catch(() => "");
+      // A packet of memos or minutes runs long, and only its pages on buying are worth paying to read.
+      const about = (standingOf(p.title, whole) || p.kind === "other") && whole.length > 40_000 ? whole.split("\f").filter((x) => unturnedIn(x, []).length || namedIn(x).length) : null;
+      const text = (about ?? whole.split("\f")).join("\n");
+      if (about) console.log(`Reading ${about.length} of its ${whole.split("\f").length} pages, the ones on buying: ${p.title}`);
       if (text.trim().length < 400) gathered.leads.push({ url: p.url, title: p.title, kind: p.kind, why: "It opened with no text to read. It may be a scan." });
       else sources.push({ kind: p.kind, label: p.title.trim() || p.url, url: p.url, file: null, text });
     }
-    console.log(`Opened ${gathered.pages.length} pages. The search cost $${spent().toFixed(2)}.`);
+    searched = gathered.searches;
+    console.log(`${gathered.searches} searches turned up ${gathered.pages.length} pages worth reading, ${gathered.passed.length} with no amounts for buying, and ${gathered.leads.length} that didn't open. The search cost $${spent().toFixed(2)}.`);
   }
   // A document read before, and the same since, isn't paid for twice. Name it with --doc to read it again.
   if (gathered) {
@@ -127,7 +136,8 @@ async function textOf(path: string): Promise<string> {
   console.log(`Reading them should cost about $${guess.toFixed(2)}.`);
   if (has("dry")) return;
   // The most telling documents are read first. One that would go over the limit is left, with its address, for another run.
-  sources.sort((a, b) => order(a.kind) - order(b.kind));
+  const last = (s: Source) => order(s.kind) + (standingOf(s.label, s.text) ? ORDER.length : 0);
+  sources.sort((a, b) => last(a) - last(b));
   while (sources.length && spent() + (sources.reduce((n, s) => n + s.text.length, 0) / 1000) * PER_THOUSAND > max) {
     const s = sources.pop()!;
     if (!gathered || !s.url) throw new Error(`That is over the $${max} limit. Pass --max with a larger one, or fewer documents. Nothing was written.`);

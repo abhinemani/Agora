@@ -75,31 +75,39 @@ export const RULE_READER_CASES: Case[] = [
     id: "reader.guard.barred-site",
     task: "rules_gather",
     title: "A document a site bars from programs is named with its link, for a person to save",
-    canned: { pages: [], seen: [{ url: "https://www.example.gov/purchasing-policy.pdf", title: "Purchasing policy" }], refused: [{ url: "https://www.example.gov/purchasing-policy.pdf", why: "url_not_allowed" }] },
+    canned: { seen: [{ url: "https://www.example.gov/purchasing-policy.pdf", title: "Purchasing policy" }] },
     run: async () => {
-      const g = await gatherDocs({ name: "Town of Example", state: "CO", domain: "example.gov", entity: "municipality" });
+      const g = await gatherDocs({ name: "Town of Example", state: "CO", domain: "example.gov", entity: "municipality" }, [], [], undefined, async () => ({ state: "person", why: "Its robots.txt bars this page." }));
       return wantedNow("municipality", [], g!.leads);
     },
-    expect: [is<FoundFile["wanted"]>("the manual found, with why it is shut, and the rest missing", (v) => v[0].status === "found" && /a person has to save it/.test(v[0].why ?? "") && v[0].url !== null && v.slice(1).every((w) => w.status === "missing"))],
+    expect: [is<FoundFile["wanted"]>("the manual found, with why it is shut, and the rest missing", (v) => v[0].status === "found" && /person has to save it/.test(v[0].why ?? "") && v[0].url !== null && v.slice(1).every((w) => w.status === "missing"))],
   },
   {
     id: "reader.guard.own-site",
     task: "rules_gather",
-    title: "A page on the site an agency's own documents came from is read, one elsewhere is named, and another government's is never a lead",
+    title: "What turns up on an agency's real site is opened and read if it states amounts for buying; a page elsewhere is only named",
     canned: {
-      pages: [{ url: "https://examplecityhall.com/purchasing-policy.pdf", title: "Purchasing policy", text: "x" }, { url: "https://vendor-blog.com/example-purchasing", title: "Example purchasing", text: "x" }],
-      seen: [{ url: "https://www.congress.gov/grants.html", title: "Federal grants in brief" }, { url: "https://files.examplecityhall.com/p-card.pdf", title: "Purchasing card policy" }],
-      refused: [],
+      seen: [
+        { url: "https://examplecityhall.com/docs/Purchasing%20Policy.pdf", title: "Memorandum" },
+        { url: "https://examplecityhall.com/procurement/default.aspx", title: "Procurement" },
+        { url: "https://examplecityhall.com/held.pdf", title: "Purchasing manual, 2019" },
+        { url: "https://vendor-blog.com/example-purchasing", title: "Example purchasing" },
+        { url: "https://www.congress.gov/grants.html", title: "Federal grants in brief" },
+      ],
     },
     run: async () => {
       const sites = sitesOf(["example.gov"], ["https://examplecityhall.com/council/briefing.pdf", "https://library.municode.com/co/example", "https://statutes.capitol.texas.gov/x"]);
-      const g = await gatherDocs({ name: "Town of Example", state: "CO", domain: "example.gov", entity: "municipality" }, [], [], sites);
-      return { sites: sites.join(), pages: g!.pages.map((p) => p.url).join(), elsewhere: g!.elsewhere.join(), leads: g!.leads.map((l) => l.kind).join() };
+      const opened: string[] = [];
+      const g = await gatherDocs({ name: "Town of Example", state: "CO", domain: "example.gov", entity: "municipality" }, [], ["https://www.examplecityhall.com/held.pdf"], sites, async (u) => {
+        opened.push(u);
+        return { state: "open", body: Buffer.from(""), pdf: false, text: /Policy/.test(u) ? `${TOWN}\n${"More of the policy. ".repeat(20)}` : "Office hours and staff. ".repeat(30) };
+      });
+      return { sites: sites.join(), opened: opened.length, pages: g!.pages.map((p) => `${p.kind}: ${p.title}`).join(), passed: g!.passed.length, elsewhere: g!.elsewhere.join(), leads: g!.leads.length };
     },
     expect: [
       is<Record<string, string>>("its second site known from its own documents", (v) => v.sites === "example.gov,examplecityhall.com"),
-      is<Record<string, string>>("its page read, and the blog's named", (v) => v.pages === "https://examplecityhall.com/purchasing-policy.pdf" && v.elsewhere === "https://vendor-blog.com/example-purchasing"),
-      is<Record<string, string>>("only its own card policy a lead", (v) => v.leads === "card"),
+      is<Record<string, unknown>>("its policy taken under the file's own name, and its menu page left", (v) => v.pages === "manual: Purchasing Policy (Memorandum)" && v.passed === 1),
+      is<Record<string, unknown>>("one already read, one elsewhere and another government's not opened", (v) => v.opened === 2 && v.elsewhere === "https://vendor-blog.com/example-purchasing" && v.leads === 0),
     ],
   },
   {

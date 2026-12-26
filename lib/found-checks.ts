@@ -8,12 +8,14 @@ import { flat } from "./quote-text";
 import type { PolicyRule } from "./types";
 
 export type Standing = NonNullable<FoundDoc["standing"]>;
-const ABOUT_IT = /\b(audit|briefing|presentation|memo|memorandum|accountability report|report|study|staff report)\b/i;
+const ABOUT_IT = /\b(audit|briefing|presentation|memos?|memorandum|accountability report|report|study|staff report)\b/i;
 
 /** Whether a document is a draft, or describes the rules without being one of them. Null when it is the rule itself. */
 export function standingOf(label: string, text = ""): Standing | null {
   if (/\bdraft\b/i.test(label) || /\badopted:?\s*(date\b|_{3,})/i.test(text) || /^\W*draft\b/im.test(text.slice(0, 1500))) return "draft";
-  return ABOUT_IT.test(label) ? "describes" : null;
+  if (ABOUT_IT.test(label)) return "describes";
+  // A slide deck's or a memo's title often doesn't say it is one, and its first lines do.
+  return !/policy|manual|directive|regulation|ordinance|resolution|code|handbook/i.test(label) && /\b(briefing|memorandum|final report|city auditor)\b/i.test(text.slice(0, 1200)) ? "describes" : null;
 }
 export const DRAFT = "The document is a draft. Find out whether it was adopted.";
 export const DESCRIBES = "The document describes this rule and isn't the rule itself, so it may be out of date.";

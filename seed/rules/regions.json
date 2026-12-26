@@ -454,6 +454,922 @@
      "kind": "Hospital"
     }
    ]
+  },
+  "austin": {
+   "groups": [
+    {
+     "id": null,
+     "name": "Central Texas Purchasing Alliance",
+     "run_by": "Its member school districts",
+     "says": "Austin ISD says it belongs. Agora hasn't seen the group's own page or member list.",
+     "source": null
+    }
+   ],
+   "bodies": [
+    {
+     "directory": "gov_tx_capital-metropolitan-transportation-authority",
+     "name": "Capital Metro",
+     "kind": "Transit"
+    },
+    {
+     "directory": "gov_tx_capital-area-council-of-governments",
+     "name": "Capital Area Council of Governments",
+     "kind": "Council of governments"
+    },
+    {
+     "directory": "gov_tx_lower-colorado-river-authority",
+     "name": "Lower Colorado River Authority",
+     "kind": "Water"
+    },
+    {
+     "directory": "gov_tx_austin-community-college",
+     "name": "Austin Community College",
+     "kind": "College"
+    }
+   ]
+  },
+  "san-antonio": {
+   "groups": [],
+   "bodies": [
+    {
+     "directory": "gov_tx_via-metropolitan-transit",
+     "name": "VIA Metropolitan Transit",
+     "kind": "Transit"
+    },
+    {
+     "directory": "gov_tx_alamo-area-council-of-governments",
+     "name": "Alamo Area Council of Governments",
+     "kind": "Council of governments"
+    },
+    {
+     "directory": "gov_tx_san-antonio-water-system",
+     "name": "San Antonio Water System",
+     "kind": "Water"
+    },
+    {
+     "directory": "gov_tx_san-antonio-river-authority",
+     "name": "San Antonio River Authority",
+     "kind": "Water"
+    },
+    {
+     "directory": "gov_tx_cps-energy",
+     "name": "CPS Energy",
+     "kind": "Power"
+    },
+    {
+     "directory": "gov_tx_alamo-colleges-district",
+     "name": "Alamo Colleges District",
+     "kind": "College"
+    }
+   ]
+  },
+  "new-york": {
+   "groups": [],
+   "bodies": [
+    {
+     "directory": "gov_ny_metropolitan-transportation-authority",
+     "name": "Metropolitan Transportation Authority",
+     "kind": "Transit"
+    },
+    {
+     "directory": "gov_ny_port-authority-of-new-york-and-new-jersey",
+     "name": "Port Authority of New York and New Jersey",
+     "kind": "Port"
+    },
+    {
+     "directory": "gov_ny_new-york-city-housing-authority",
+     "name": "New York City Housing Authority",
+     "kind": "Housing"
+    },
+    {
+     "directory": "gov_nj_nj-transit",
+     "name": "NJ Transit",
+     "kind": "Transit"
+    },
+    {
+     "directory": "gov_nj_passaic-valley-sewerage-commission",
+     "name": "Passaic Valley Sewerage Commission",
+     "kind": "Water"
+    }
+   ]
+  },
+  "washington-dc": {
+   "groups": [],
+   "bodies": [
+    {
+     "directory": "gov_dc_washington-metropolitan-area-transit-authority",
+     "name": "WMATA",
+     "kind": "Transit"
+    },
+    {
+     "directory": "gov_dc_metropolitan-washington-airports-authority",
+     "name": "Metropolitan Washington Airports Authority",
+     "kind": "Airport"
+    },
+    {
+     "directory": "gov_md_washington-suburban-sanitary-commission",
+     "name": "Washington Suburban Sanitary Commission",
+     "kind": "Water"
+    },
+    {
+     "directory": "gov_md_maryland-national-capital-park-and-planning-commission",
+     "name": "Maryland-National Capital Park and Planning Commission",
+     "kind": "Regional planning"
+    },
+    {
+     "directory": "gov_va_northern-virginia-regional-commission",
+     "name": "Northern Virginia Regional Commission",
+     "kind": "Council of governments"
+    },
+    {
+     "directory": "gov_va_northern-virginia-transportation-commission",
+     "name": "Northern Virginia Transportation Commission",
+     "kind": "Transit"
+    }
+   ]
+  },
+  "philadelphia": {
+   "groups": [],
+   "bodies": [
+    {
+     "directory": "gov_pa_southeastern-pennsylvania-transportation-authority",
+     "name": "SEPTA",
+     "kind": "Transit"
+    },
+    {
+     "directory": "gov_pa_delaware-valley-regional-planning-commission",
+     "name": "Delaware Valley Regional Planning Commission",
+     "kind": "Regional planning"
+    },
+    {
+     "directory": "gov_pa_philadelphia-housing-authority",
+     "name": "Philadelphia Housing Authority",
+     "kind": "Housing"
+    },
+    {
+     "directory": "gov_nj_delaware-river-port-authority",
+     "name": "Delaware River Port Authority",
+     "kind": "Port"
+    }
+   ]
+  },
+  "boston": {
+   "groups": [],
+   "bodies": [
+    {
+     "directory": "gov_ma_massachusetts-bay-transportation-authority",
+     "name": "MBTA",
+     "kind": "Transit"
+    },
+    {
+     "directory": "gov_ma_metropolitan-area-planning-council",
+     "name": "Metropolitan Area Planning Council",
+     "kind": "Regional planning"
+    },
+    {
+     "directory": "gov_ma_massachusetts-port-authority",
+     "name": "Massport",
+     "kind": "Port"
+    },
+    {
+     "directory": "gov_ma_massachusetts-water-resources-authority",
+     "name": "Massachusetts Water Resources Authority",
+     "kind": "Water"
+    },
+    {
+     "directory": "gov_ma_boston-housing-authority",
+     "name": "Boston Housing Authority",
+     "kind": "Housing"
+    }
+   ]
+  },
+  "san-francisco": {
+   "groups": [],
+   "bodies": [
+    {
+     "directory": "gov_ca_san-francisco-bay-area-rapid-transit-district",
+     "name": "BART",
+     "kind": "Transit"
+    },
+    {
+     "directory": "gov_ca_alameda-contra-costa-transit-district",
+     "name": "AC Transit",
+     "kind": "Transit"
+    },
+    {
+     "directory": "gov_ca_metropolitan-transportation-commission",
+     "name": "Metropolitan Transportation Commission",
+     "kind": "Regional planning"
+    },
+    {
+     "directory": "gov_ca_association-of-bay-area-governments",
+     "name": "Association of Bay Area Governments",
+     "kind": "Council of governments"
+    },
+    {
+     "directory": "gov_ca_east-bay-mud",
+     "name": "East Bay Municipal Utility District",
+     "kind": "Water"
+    }
+   ]
+  },
+  "detroit": {
+   "groups": [],
+   "bodies": [
+    {
+     "directory": "gov_mi_wayne-county-airport-authority",
+     "name": "Wayne County Airport Authority",
+     "kind": "Airport"
+    },
+    {
+     "directory": "gov_mi_southeast-michigan-council-of-governments",
+     "name": "SEMCOG",
+     "kind": "Council of governments"
+    },
+    {
+     "directory": "gov_mi_suburban-mobility-authority-for-regional-transportation",
+     "name": "SMART",
+     "kind": "Transit"
+    },
+    {
+     "directory": "gov_mi_great-lakes-water-authority",
+     "name": "Great Lakes Water Authority",
+     "kind": "Water"
+    },
+    {
+     "directory": "gov_mi_huron-clinton-metropolitan-authority",
+     "name": "Huron-Clinton Metroparks",
+     "kind": "Parks"
+    }
+   ]
+  },
+  "seattle": {
+   "groups": [],
+   "bodies": [
+    {
+     "directory": "gov_wa_central-puget-sound-regional-transit-authority",
+     "name": "Sound Transit",
+     "kind": "Transit"
+    },
+    {
+     "directory": "gov_wa_port-of-seattle",
+     "name": "Port of Seattle",
+     "kind": "Port"
+    },
+    {
+     "directory": "gov_wa_port-of-tacoma",
+     "name": "Port of Tacoma",
+     "kind": "Port"
+    }
+   ]
+  },
+  "minneapolis-st-paul": {
+   "groups": [],
+   "bodies": [
+    {
+     "directory": "gov_mn_metropolitan-council",
+     "name": "Metropolitan Council",
+     "kind": "Regional planning"
+    },
+    {
+     "directory": "gov_mn_metropolitan-airports-commission",
+     "name": "Metropolitan Airports Commission",
+     "kind": "Airport"
+    },
+    {
+     "directory": "gov_mn_three-rivers-park-district",
+     "name": "Three Rivers Park District",
+     "kind": "Parks"
+    }
+   ]
+  },
+  "tampa": {
+   "groups": [],
+   "bodies": [
+    {
+     "directory": "gov_fl_hillsborough-area-regional-transit-authority",
+     "name": "Hillsborough Area Regional Transit",
+     "kind": "Transit"
+    },
+    {
+     "directory": "gov_fl_pinellas-suncoast-transit-authority",
+     "name": "Pinellas Suncoast Transit Authority",
+     "kind": "Transit"
+    },
+    {
+     "directory": "gov_fl_tampa-bay-water",
+     "name": "Tampa Bay Water",
+     "kind": "Water"
+    },
+    {
+     "directory": "gov_fl_tampa-bay-regional-planning-council",
+     "name": "Tampa Bay Regional Planning Council",
+     "kind": "Regional planning"
+    },
+    {
+     "directory": "gov_fl_hillsborough-county-aviation-authority",
+     "name": "Hillsborough County Aviation Authority",
+     "kind": "Airport"
+    },
+    {
+     "directory": "gov_fl_tampa-port-authority",
+     "name": "Port Tampa Bay",
+     "kind": "Port"
+    }
+   ]
+  },
+  "charlotte": {
+   "groups": [],
+   "bodies": [
+    {
+     "directory": "gov_nc_charlotte-mecklenburg-library",
+     "name": "Charlotte Mecklenburg Library",
+     "kind": "Library"
+    },
+    {
+     "directory": "gov_nc_charlotte-mecklenburg-hospital-authority",
+     "name": "Charlotte-Mecklenburg Hospital Authority",
+     "kind": "Hospital"
+    },
+    {
+     "directory": "gov_nc_charlotte-regional-visitors-authority",
+     "name": "Charlotte Regional Visitors Authority",
+     "kind": "Tourism"
+    }
+   ]
+  },
+  "baltimore": {
+   "groups": [
+    {
+     "id": null,
+     "name": "Baltimore Regional Cooperative Purchasing Committee",
+     "run_by": "Its member governments",
+     "says": "Baltimore County's purchasing division says it belongs. Agora hasn't seen the group's own page or member list.",
+     "source": null
+    }
+   ],
+   "bodies": [
+    {
+     "directory": "gov_md_baltimore-metropolitan-council",
+     "name": "Baltimore Metropolitan Council",
+     "kind": "Regional planning"
+    }
+   ]
+  },
+  "st-louis": {
+   "groups": [],
+   "bodies": [
+    {
+     "directory": "gov_mo_bi-state-development",
+     "name": "Bi-State Development",
+     "kind": "Transit"
+    },
+    {
+     "directory": "gov_mo_east-west-gateway-council-of-governments",
+     "name": "East-West Gateway Council of Governments",
+     "kind": "Council of governments"
+    },
+    {
+     "directory": "gov_mo_metropolitan-st-louis-sewer-district",
+     "name": "Metropolitan St. Louis Sewer District",
+     "kind": "Water"
+    }
+   ]
+  },
+  "orlando": {
+   "groups": [],
+   "bodies": [
+    {
+     "directory": "gov_fl_central-florida-regional-transportation-authority-dba-lynx",
+     "name": "LYNX",
+     "kind": "Transit"
+    },
+    {
+     "directory": "gov_fl_greater-orlando-aviation-authority",
+     "name": "Greater Orlando Aviation Authority",
+     "kind": "Airport"
+    },
+    {
+     "directory": "gov_fl_central-florida-expressway-authority",
+     "name": "Central Florida Expressway Authority",
+     "kind": "Roads"
+    },
+    {
+     "directory": "gov_fl_orlando-utilities-commission",
+     "name": "Orlando Utilities Commission",
+     "kind": "Power and water"
+    },
+    {
+     "directory": "gov_fl_metroplan-orlando",
+     "name": "MetroPlan Orlando",
+     "kind": "Regional planning"
+    }
+   ]
+  },
+  "san-diego": {
+   "groups": [],
+   "bodies": [
+    {
+     "directory": "gov_ca_san-diego-metropolitan-transit",
+     "name": "San Diego Metropolitan Transit System",
+     "kind": "Transit"
+    },
+    {
+     "directory": "gov_ca_san-diego-association-of-governments",
+     "name": "SANDAG",
+     "kind": "Regional planning"
+    },
+    {
+     "directory": "gov_ca_north-county-transit-district-san-diego",
+     "name": "North County Transit District",
+     "kind": "Transit"
+    },
+    {
+     "directory": "gov_ca_port-of-san-diego",
+     "name": "Port of San Diego",
+     "kind": "Port"
+    },
+    {
+     "directory": "gov_ca_san-diego-county-regional-airport-authority",
+     "name": "San Diego County Regional Airport Authority",
+     "kind": "Airport"
+    },
+    {
+     "directory": "gov_ca_san-diego-county-water-authority",
+     "name": "San Diego County Water Authority",
+     "kind": "Water"
+    }
+   ]
+  },
+  "riverside-san-bernardino": {
+   "groups": [],
+   "bodies": [
+    {
+     "directory": "gov_ca_omnitrans",
+     "name": "Omnitrans",
+     "kind": "Transit"
+    },
+    {
+     "directory": "gov_ca_riverside-transit-agency",
+     "name": "Riverside Transit Agency",
+     "kind": "Transit"
+    },
+    {
+     "directory": "gov_ca_riverside-county-transportation-commission",
+     "name": "Riverside County Transportation Commission",
+     "kind": "Regional planning"
+    },
+    {
+     "directory": "gov_ca_san-bernardino-county-transportation-authority",
+     "name": "San Bernardino County Transportation Authority",
+     "kind": "Regional planning"
+    },
+    {
+     "directory": "gov_ca_western-riverside-council-of-governments",
+     "name": "Western Riverside Council of Governments",
+     "kind": "Council of governments"
+    },
+    {
+     "directory": "gov_ca_inland-empire-utilities-agency",
+     "name": "Inland Empire Utilities Agency",
+     "kind": "Water"
+    }
+   ]
+  },
+  "sacramento": {
+   "groups": [],
+   "bodies": [
+    {
+     "directory": "gov_ca_sacramento-regional-transit-district",
+     "name": "Sacramento Regional Transit District",
+     "kind": "Transit"
+    },
+    {
+     "directory": "gov_ca_sacramento-area-council-of-governments",
+     "name": "Sacramento Area Council of Governments",
+     "kind": "Council of governments"
+    },
+    {
+     "directory": "gov_ca_sacramento-mud",
+     "name": "Sacramento Municipal Utility District",
+     "kind": "Power"
+    },
+    {
+     "directory": "gov_ca_sacramento-regional-county-sanitation-district",
+     "name": "Sacramento Regional County Sanitation District",
+     "kind": "Water"
+    },
+    {
+     "directory": "gov_ca_los-rios-community-college-district",
+     "name": "Los Rios Community College District",
+     "kind": "College"
+    }
+   ]
+  },
+  "san-jose": {
+   "groups": [],
+   "bodies": [
+    {
+     "directory": "gov_ca_santa-clara-valley-transportation-authority",
+     "name": "Santa Clara Valley Transportation Authority",
+     "kind": "Transit"
+    },
+    {
+     "directory": "gov_ca_santa-clara-valley-water-district",
+     "name": "Santa Clara Valley Water District",
+     "kind": "Water"
+    }
+   ]
+  },
+  "portland": {
+   "groups": [],
+   "bodies": [
+    {
+     "directory": "gov_or_tri-county-metropolitan-transportation-district-of-oregon",
+     "name": "TriMet",
+     "kind": "Transit"
+    },
+    {
+     "directory": "gov_or_metro-regional-government",
+     "name": "Metro",
+     "kind": "Regional planning"
+    },
+    {
+     "directory": "gov_or_port-of-portland",
+     "name": "Port of Portland",
+     "kind": "Port"
+    },
+    {
+     "directory": "gov_or_clean-water-services",
+     "name": "Clean Water Services",
+     "kind": "Water"
+    },
+    {
+     "directory": "gov_wa_c-tran",
+     "name": "C-TRAN",
+     "kind": "Transit"
+    }
+   ]
+  },
+  "las-vegas": {
+   "groups": [],
+   "bodies": [
+    {
+     "directory": "gov_nv_regional-transportation-commission-of-southern-nevada",
+     "name": "Regional Transportation Commission of Southern Nevada",
+     "kind": "Transit"
+    },
+    {
+     "directory": "gov_nv_southern-nevada-water-authority",
+     "name": "Southern Nevada Water Authority",
+     "kind": "Water"
+    },
+    {
+     "directory": "gov_nv_las-vegas-valley-water-district",
+     "name": "Las Vegas Valley Water District",
+     "kind": "Water"
+    },
+    {
+     "directory": "gov_nv_clark-county-water-reclamation-district",
+     "name": "Clark County Water Reclamation District",
+     "kind": "Water"
+    },
+    {
+     "directory": "gov_nv_las-vegas-metropolitan-police-department",
+     "name": "Las Vegas Metropolitan Police Department",
+     "kind": "Police"
+    }
+   ]
+  },
+  "nashville": {
+   "groups": [],
+   "bodies": [
+    {
+     "directory": "gov_tn_metropolitan-nashville-airport-authority",
+     "name": "Metropolitan Nashville Airport Authority",
+     "kind": "Airport"
+    },
+    {
+     "directory": "gov_tn_greater-nashville-regional-council",
+     "name": "Greater Nashville Regional Council",
+     "kind": "Council of governments"
+    }
+   ]
+  },
+  "indianapolis": {
+   "groups": [],
+   "bodies": [
+    {
+     "directory": "gov_in_indianapolis-airport-authority",
+     "name": "Indianapolis Airport Authority",
+     "kind": "Airport"
+    },
+    {
+     "directory": "gov_in_indianapolis-metropolitan-planning-organization",
+     "name": "Indianapolis Metropolitan Planning Organization",
+     "kind": "Regional planning"
+    },
+    {
+     "directory": "gov_in_citizens-energy-group",
+     "name": "Citizens Energy Group",
+     "kind": "Power and water"
+    },
+    {
+     "directory": null,
+     "name": "Indianapolis Public Transportation Corporation",
+     "kind": "Transit"
+    }
+   ]
+  },
+  "columbus": {
+   "groups": [],
+   "bodies": [
+    {
+     "directory": "gov_oh_central-ohio-transit-authority",
+     "name": "Central Ohio Transit Authority",
+     "kind": "Transit"
+    },
+    {
+     "directory": "gov_oh_columbus-regional-airport-authority",
+     "name": "Columbus Regional Airport Authority",
+     "kind": "Airport"
+    },
+    {
+     "directory": "gov_oh_columbus-metropolitan-housing-authority",
+     "name": "Columbus Metropolitan Housing Authority",
+     "kind": "Housing"
+    }
+   ]
+  },
+  "cleveland": {
+   "groups": [],
+   "bodies": [
+    {
+     "directory": "gov_oh_greater-cleveland-regional-transit-authority",
+     "name": "Greater Cleveland RTA",
+     "kind": "Transit"
+    },
+    {
+     "directory": "gov_oh_northeast-ohio-regional-sewer-district",
+     "name": "Northeast Ohio Regional Sewer District",
+     "kind": "Water"
+    },
+    {
+     "directory": "gov_oh_northeast-ohio-areawide-coordinating-agency",
+     "name": "Northeast Ohio Areawide Coordinating Agency",
+     "kind": "Regional planning"
+    },
+    {
+     "directory": "gov_oh_cleveland-cuyahoga-county-port-authority",
+     "name": "Cleveland-Cuyahoga County Port Authority",
+     "kind": "Port"
+    },
+    {
+     "directory": "gov_oh_cleveland-metroparks",
+     "name": "Cleveland Metroparks",
+     "kind": "Parks"
+    }
+   ]
+  },
+  "cincinnati": {
+   "groups": [],
+   "bodies": [
+    {
+     "directory": "gov_oh_southwest-ohio-regional-transit-authority",
+     "name": "Southwest Ohio Regional Transit Authority",
+     "kind": "Transit"
+    },
+    {
+     "directory": "gov_ky_transit-authority-of-northern-kentucky",
+     "name": "Transit Authority of Northern Kentucky",
+     "kind": "Transit"
+    },
+    {
+     "directory": "gov_ky_northern-kentucky-water-district",
+     "name": "Northern Kentucky Water District",
+     "kind": "Water"
+    }
+   ]
+  },
+  "pittsburgh": {
+   "groups": [],
+   "bodies": [
+    {
+     "directory": "gov_pa_allegheny-county-port-authority",
+     "name": "Pittsburgh Regional Transit",
+     "kind": "Transit"
+    },
+    {
+     "directory": "gov_pa_allegheny-county-airport-authority",
+     "name": "Allegheny County Airport Authority",
+     "kind": "Airport"
+    },
+    {
+     "directory": "gov_pa_allegheny-county-sanitary-authority",
+     "name": "Allegheny County Sanitary Authority",
+     "kind": "Water"
+    },
+    {
+     "directory": "gov_pa_pittsburgh-water-and-sewer-authority",
+     "name": "Pittsburgh Water",
+     "kind": "Water"
+    },
+    {
+     "directory": "gov_pa_southwestern-pennsylvania-commission",
+     "name": "Southwestern Pennsylvania Commission",
+     "kind": "Regional planning"
+    }
+   ]
+  },
+  "kansas-city": {
+   "groups": [],
+   "bodies": [
+    {
+     "directory": "gov_mo_kansas-city-area-transportation-authority",
+     "name": "Kansas City Area Transportation Authority",
+     "kind": "Transit"
+    },
+    {
+     "directory": "gov_mo_mid-america-regional-council",
+     "name": "Mid-America Regional Council",
+     "kind": "Council of governments"
+    },
+    {
+     "directory": "gov_mo_metropolitan-community-college-kansas-city",
+     "name": "Metropolitan Community College",
+     "kind": "College"
+    }
+   ]
+  },
+  "milwaukee": {
+   "groups": [],
+   "bodies": [
+    {
+     "directory": "gov_wi_milwaukee-metropolitan-sewerage-district",
+     "name": "Milwaukee Metropolitan Sewerage District",
+     "kind": "Water"
+    },
+    {
+     "directory": "gov_wi_milwaukee-area-technical-college",
+     "name": "Milwaukee Area Technical College",
+     "kind": "College"
+    }
+   ]
+  },
+  "jacksonville": {
+   "groups": [],
+   "bodies": [
+    {
+     "directory": "gov_fl_jacksonville-transportation-authority",
+     "name": "Jacksonville Transportation Authority",
+     "kind": "Transit"
+    },
+    {
+     "directory": "gov_fl_jacksonville-electric-authority",
+     "name": "JEA",
+     "kind": "Power and water"
+    },
+    {
+     "directory": "gov_fl_jacksonville-port-authority",
+     "name": "Jacksonville Port Authority",
+     "kind": "Port"
+    },
+    {
+     "directory": "gov_fl_jacksonville-aviation-authority",
+     "name": "Jacksonville Aviation Authority",
+     "kind": "Airport"
+    }
+   ]
+  },
+  "raleigh": {
+   "groups": [],
+   "bodies": [
+    {
+     "directory": "gov_nc_raleigh-durham-airport-authority",
+     "name": "Raleigh-Durham Airport Authority",
+     "kind": "Airport"
+    },
+    {
+     "directory": "gov_nc_research-triangle-regional-public-transportation-authority",
+     "name": "GoTriangle",
+     "kind": "Transit"
+    },
+    {
+     "directory": "gov_nc_central-pines-regional-council",
+     "name": "Central Pines Regional Council",
+     "kind": "Council of governments"
+    }
+   ]
+  },
+  "oklahoma-city": {
+   "groups": [],
+   "bodies": [
+    {
+     "directory": "gov_ok_central-oklahoma-transportation-and-parking-authority",
+     "name": "EMBARK",
+     "kind": "Transit"
+    },
+    {
+     "directory": "gov_ok_association-of-central-oklahoma-governments",
+     "name": "Association of Central Oklahoma Governments",
+     "kind": "Council of governments"
+    },
+    {
+     "directory": "gov_ok_oklahoma-city-airport-trust",
+     "name": "Oklahoma City Airport Trust",
+     "kind": "Airport"
+    }
+   ]
+  },
+  "virginia-beach-norfolk": {
+   "groups": [],
+   "bodies": [
+    {
+     "directory": "gov_va_hampton-roads-transit",
+     "name": "Hampton Roads Transit",
+     "kind": "Transit"
+    },
+    {
+     "directory": "gov_va_hampton-roads-planning-district-commission",
+     "name": "Hampton Roads Planning District Commission",
+     "kind": "Regional planning"
+    },
+    {
+     "directory": "gov_va_hampton-roads-sanitation-district",
+     "name": "Hampton Roads Sanitation District",
+     "kind": "Water"
+    },
+    {
+     "directory": "gov_va_virginia-port-authority",
+     "name": "Virginia Port Authority",
+     "kind": "Port"
+    }
+   ]
+  },
+  "providence": {
+   "groups": [],
+   "bodies": [
+    {
+     "directory": "gov_ri_rhode-island-public-transit-authority",
+     "name": "Rhode Island Public Transit Authority",
+     "kind": "Transit"
+    },
+    {
+     "directory": "gov_ri_narragansett-bay-commission",
+     "name": "Narragansett Bay Commission",
+     "kind": "Water"
+    },
+    {
+     "directory": "gov_ri_providence-water",
+     "name": "Providence Water",
+     "kind": "Water"
+    }
+   ]
+  },
+  "new-orleans": {
+   "groups": [],
+   "bodies": [
+    {
+     "directory": "gov_la_sewerage-and-water-board-of-new-orleans",
+     "name": "Sewerage and Water Board of New Orleans",
+     "kind": "Water"
+    },
+    {
+     "directory": "gov_la_new-orleans-regional-transit-authority",
+     "name": "New Orleans Regional Transit Authority",
+     "kind": "Transit"
+    },
+    {
+     "directory": "gov_la_new-orleans-regional-planning-commission",
+     "name": "New Orleans Regional Planning Commission",
+     "kind": "Regional planning"
+    },
+    {
+     "directory": "gov_la_housing-authority-of-new-orleans",
+     "name": "Housing Authority of New Orleans",
+     "kind": "Housing"
+    }
+   ]
+  },
+  "buffalo": {
+   "groups": [],
+   "bodies": [
+    {
+     "directory": "gov_ny_niagara-frontier-transportation-authority",
+     "name": "Niagara Frontier Transportation Authority",
+     "kind": "Transit"
+    },
+    {
+     "directory": "gov_ny_erie-county-water-authority",
+     "name": "Erie County Water Authority",
+     "kind": "Water"
+    },
+    {
+     "directory": "gov_ny_buffalo-sewer-authority",
+     "name": "Buffalo Sewer Authority",
+     "kind": "Water"
+    }
+   ]
   }
  }
 }

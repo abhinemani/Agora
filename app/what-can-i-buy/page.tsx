@@ -4,6 +4,7 @@
 
 import type { Metadata } from "next";
 import Link from "next/link";
+import { MetroPicker } from "@/components/MetroPicker";
 import { AgencyShared } from "@/components/AgencyShared";
 import { AgencyBox, KeepAgency } from "@/components/AgencyBox";
 import { AskBox, ReadOnce } from "@/components/AskBox";
@@ -197,15 +198,9 @@ export default async function BuyPage({ searchParams }: { searchParams: Search }
 
       <section id="browse" className="scroll-mt-20">
         <h2 className={h2}>{asker ? "Other agencies" : "Or look around"}</h2>
-        <ul className="mt-3 flex flex-wrap gap-2">
-          {METROS.map((m) => (
-            <li key={m.id}>
-              <Link href={`${href({ who, metro: m.id, ...flags })}#browse`} scroll={false} data-metro={m.id} aria-current={m === metro || undefined} className={pick(m === metro)}>
-                {m.name}
-              </Link>
-            </li>
-          ))}
-        </ul>
+        <div className="mt-3">
+          <MetroPicker metros={METROS} at={metro.id} name="metro" action={`${PATH}#browse`} keep={{ ...(who ? { who } : {}), ...flags }} />
+        </div>
         <Metro id={metro.id} at={asker?.key ?? ""} />
         <p className="mt-3">
           <Link href={`/what-can-i-buy/rules?region=${metro.id}`} data-region-link className="inline-flex min-h-[44px] items-center text-ui-sm font-bold text-primary underline">
@@ -290,9 +285,10 @@ function Metro({ id, at }: { id: string; at: string }) {
   return (
     <div className="mt-4">
       <h3 className="text-ui-xs font-bold text-ink">Local rules read</h3>
+      {read.length === 0 && <p className="text-ui-2xs text-base-darker">None yet. Agora looked for the largest agencies' rules here and didn't find limits it could use.</p>}
       <ul className="mt-2 flex flex-wrap gap-2">
         {read.map((p) => {
-          const key = `${m.state.toLowerCase()}.${govSlug(p.agency)}`;
+          const key = `${p.state.toLowerCase()}.${govSlug(p.agency)}`;
           return (
             <li key={key}>
               <Link href={href({ who: key })} aria-current={key === at || undefined} className={pick(key === at)}>

@@ -63,7 +63,7 @@ export const MORE_POLICIES: LocalPolicy[] = [
     notes: ["The policy lists its own exceptions: critical technology, one supplier, repairs that start with a diagnosis, emergencies, and repairs only the maker's shops may do. Each needs its own memo.", "The town's link still names the January 2022 edition. The policy it opens was adopted December 9, 2024."],
   },
   {
-    agency: "Town of Londonderry", state: "NH", entity: "municipality", metro: null, read_on: "2026-12-26", main: LONDONDERRY,
+    agency: "Town of Londonderry", state: "NH", entity: "municipality", metro: "Boston", read_on: "2026-12-26", main: LONDONDERRY,
     rules: [
       { id: "lond-small", kind: "discretion", from: 0, above: false, text: "Up to $2,500, the town doesn't ask for competing prices.", quote: "competitive purchasing is required only for purchases over $2,500", source: LONDONDERRY },
       { id: "lond-verbal", kind: "quotes", from: 2_500, above: true, quotes: 3, text: "Over $2,500, it gets three quotes. They can be spoken up to $5,000.", quote: "Verbal quotations from at least three (3) qualified vendors are required for individual purchases from $2,500 - $5,000.", source: LONDONDERRY },
@@ -89,7 +89,7 @@ export const MORE_POLICIES: LocalPolicy[] = [
     notes: ["The guide is from December 2017, and amounts may have gone up since.", "Bids within $2,000 or 5% of each other, whichever is less, can go to a local bidder, depending on where the money comes from."],
   },
   {
-    agency: "Clark County School District", state: "NV", entity: "school_district", metro: null, read_on: "2026-12-26", main: CLARK_SCHOOLS,
+    agency: "Clark County School District", state: "NV", entity: "school_district", metro: "Las Vegas", read_on: "2026-12-26", main: CLARK_SCHOOLS,
     rules: [
       { id: "ccsd-office", kind: "paperwork", from: 3_000, above: true, text: "Over $3,000, the request goes to the Purchasing Department.", quote: "All requests for purchases over $3,000 for goods and services including professional and technical services must be submitted to the Purchasing Department", source: CLARK_SCHOOLS },
       { id: "ccsd-quotes", kind: "quotes", from: 3_000, above: true, quotes: null, text: "Under $100,000, the Purchasing Department uses quotes, informal bids or formal ones. The rule sets no number.", quote: "processed and approved by the Purchasing Department using quotes, informal bids, or formal bids/proposals", source: CLARK_SCHOOLS },
@@ -114,7 +114,7 @@ export const MORE_POLICIES: LocalPolicy[] = [
     notes: ["The two approval amounts are printed in the guide's section on Dell computers. The guide gives no others.", "The guide's own table starts formal bids for goods and services at $50,000, while its text says $25,000. Agora uses the lower one.", "Professional services go through a request for qualifications from $5,000."],
   },
   {
-    agency: "City of Newark", state: "DE", entity: "municipality", metro: null, read_on: "2026-12-26", main: NEWARK,
+    agency: "City of Newark", state: "DE", entity: "municipality", metro: "Philadelphia", read_on: "2026-12-26", main: NEWARK,
     rules: [
       { id: "nwk-small", kind: "discretion", from: 0, above: false, text: "Under $10,000, the department buys on the open market.", quote: "Less than $10,000: Open Market purchase", source: NEWARK },
       { id: "nwk-two", kind: "quotes", from: 10_000, above: false, quotes: 2, text: "From $10,000 and under $25,000, it gets two written quotes.", quote: "$10,000 to $24,999.99: 2 written quotes required", source: NEWARK },
@@ -216,7 +216,7 @@ export const MORE_POLICIES: LocalPolicy[] = [
     notes: ["The sentence on the Governing Body sits in the manual's section on emergencies. Its section on contracts sets the same $60,000 line."],
   },
   {
-    agency: "City of Portland", state: "OR", entity: "municipality", metro: null, read_on: "2026-12-26", main: PORTLAND,
+    agency: "City of Portland", state: "OR", entity: "municipality", metro: "Portland", read_on: "2026-12-26", main: PORTLAND,
     rules: [
       { id: "pdx-small", kind: "discretion", from: 0, above: false, text: "Up to $25,000 for goods and services, competing prices are encouraged and not required.", quote: "encouraged but not required.", source: PORTLAND },
       { id: "pdx-informal", kind: "quotes", from: 25_000, above: true, quotes: null, text: "Over $25,000 and up to $250,000, the city asks for quotes or proposals by email. Nothing is advertised.", quote: "conducted and includes emailed", source: PORTLAND },
@@ -227,7 +227,7 @@ export const MORE_POLICIES: LocalPolicy[] = [
     notes: ["These figures are for goods and services. Design and personal services turn formal over $150,000, and construction goes to the city's purchasing office over $25,000.", "They come from slides the city uses to train staff, not from its code."],
   },
   {
-    agency: "Multnomah County", state: "OR", entity: "county", metro: null, read_on: "2026-12-26", main: MULTNOMAH,
+    agency: "Multnomah County", state: "OR", entity: "county", metro: "Portland", read_on: "2026-12-26", main: MULTNOMAH,
     rules: [
       { id: "mlt-quotes", kind: "quotes", from: 0, above: false, quotes: null, text: "Up to $250,000, the county asks for quotes. The smallest purchases are exempt, up to an amount kept in another county rule.", quote: "Small Procurements are exempt from Competitive Solicitation; however, Departments shall where practicable, obtain Quotes as provided in Rule 47-0270.", source: MULTNOMAH },
       { id: "mlt-formal", kind: "formal", from: 250_000, above: true, text: "Over $250,000, the county takes sealed bids or proposals.", quote: "less than or equal to $250,000, a Department may Award a Contract as an Intermediate Procurement", source: MULTNOMAH },
@@ -276,7 +276,7 @@ export const MORE_POLICIES: LocalPolicy[] = [
     notes: ["The county posted this in May 2024. The procedures themselves were last revised July 12, 2022.", "County purchasing cards stop at $2,500."],
   },
   {
-    agency: "City of Oklahoma City", state: "OK", entity: "municipality", metro: null, read_on: "2026-12-26", main: OKLAHOMA_CITY,
+    agency: "City of Oklahoma City", state: "OK", entity: "municipality", metro: "Oklahoma City", read_on: "2026-12-26", main: OKLAHOMA_CITY,
     rules: [
       { id: "okc-small", kind: "discretion", from: 0, above: false, text: "Under $5,000, the department compares prices and decides.", quote: "will be made at the discretion of departments based on reasonable and informed price comparisons", source: OKLAHOMA_CITY },
       { id: "okc-quotes", kind: "quotes", from: 5000, above: false, quotes: 3, text: "From $5,000 up to $50,000, it gets at least three informal quotes.", quote: "based on the documentation of at least three informal competitive price quotations", source: OKLAHOMA_CITY },
@@ -290,7 +290,7 @@ export const MORE_POLICIES: LocalPolicy[] = [
     notes: ["The $50,000 counts everything the city buys of one kind in a year, not one order."],
   },
   {
-    agency: "City of San Diego", state: "CA", entity: "municipality", metro: null, read_on: "2026-12-26", main: SAN_DIEGO,
+    agency: "City of San Diego", state: "CA", entity: "municipality", metro: "San Diego", read_on: "2026-12-26", main: SAN_DIEGO,
     rules: [
       { id: "sdg-one", kind: "quotes", from: 0, above: false, quotes: 1, text: "Up to $25,000, the department gets one quote.", quote: "Up to $25,000 1 quote", source: SAN_DIEGO },
       { id: "sdg-two", kind: "quotes", from: 25_000, above: true, quotes: 2, text: "Over $25,000 and up to $50,000, it gets two quotes.", quote: "$25,000.01 - 2 quotes", source: SAN_DIEGO },
@@ -303,7 +303,7 @@ export const MORE_POLICIES: LocalPolicy[] = [
     notes: ["A contract longer than five years also goes to the City Council."],
   },
   {
-    agency: "Anne Arundel County", state: "MD", entity: "county", metro: null, read_on: "2026-12-26", main: ANNE_ARUNDEL,
+    agency: "Anne Arundel County", state: "MD", entity: "county", metro: "Baltimore", read_on: "2026-12-26", main: ANNE_ARUNDEL,
     rules: [
       { id: "aac-small", kind: "discretion", from: 0, above: false, text: "Up to $10,000, the department can buy at the point of sale.", quote: "If the procurement is $10,000 or less, the procurement can be made as a point of sale transaction by the Using Agency or by the Purchasing Division.", source: ANNE_ARUNDEL },
       { id: "aac-quotes", kind: "quotes", from: 10_000, above: true, quotes: 3, text: "Over $10,000 and up to $100,000, the county tries for three written quotes.", quote: "If the Small Procurement is more than $10,000, and if practical, attempts must be made to obtain at least three (3) written price Quotations.", source: ANNE_ARUNDEL },
@@ -316,7 +316,7 @@ export const MORE_POLICIES: LocalPolicy[] = [
     notes: [],
   },
   {
-    agency: "Wayne County", state: "MI", entity: "county", metro: null, read_on: "2026-12-26", main: WAYNE,
+    agency: "Wayne County", state: "MI", entity: "county", metro: "Detroit", read_on: "2026-12-26", main: WAYNE,
     rules: [
       { id: "way-small", kind: "discretion", from: 0, above: false, text: "Up to $5,000, the county needs no quotes if the price is fair.", quote: "Any purchase not exceeding $5,000 may be accomplished without securing competitive quotations if the prices are considered to be fair and reasonable.", source: WAYNE },
       { id: "way-quotes", kind: "quotes", from: 5000, above: true, quotes: 3, text: "Over $5,000 and up to $50,000, it asks at least three suppliers for quotes.", quote: "solicitations of verbal or written quotes from a minimum of three qualified sources of supply shall be made", source: WAYNE },
@@ -366,7 +366,7 @@ export const MORE_POLICIES: LocalPolicy[] = [
     notes: ["The city's office of business diversity reviews a purchase over $5,000 before it goes out."],
   },
   {
-    agency: "Metropolitan Government of Nashville & Davidson County", aka: ["Metropolitan Government of Nashville & Davidson County, Tennessee", "Metro Government of Nashville and Davidson County", "Metropolitan Government of Nashville and Davidson County"], state: "TN", entity: "county", metro: null, read_on: "2026-12-26", main: NASHVILLE,
+    agency: "Metropolitan Government of Nashville & Davidson County", aka: ["Metropolitan Government of Nashville & Davidson County, Tennessee", "Metro Government of Nashville and Davidson County", "Metropolitan Government of Nashville and Davidson County"], state: "TN", entity: "county", metro: "Nashville", read_on: "2026-12-26", main: NASHVILLE,
     rules: [
       { id: "nsh-one", kind: "quotes", from: 0, above: false, quotes: 1, text: "Under $1,000, one quote is enough.", quote: "No more than one quote is required on small purchases of less than $1,000 in value.", source: NASHVILLE },
       { id: "nsh-other", kind: "quotes", from: 1000, above: false, quotes: null, text: "From $1,000, the other methods in the regulations apply. Agora hasn't found their number of quotes.", quote: "If these methods are not used, the other methods of", source: NASHVILLE },
@@ -377,7 +377,7 @@ export const MORE_POLICIES: LocalPolicy[] = [
     notes: ["A purchase can't be split to stay under $25,000, the regulations say."],
   },
   {
-    agency: "Fairfax County", aka: ["Fairfax County Government"], state: "VA", entity: "county", metro: null, read_on: "2026-12-26", main: FAIRFAX,
+    agency: "Fairfax County", aka: ["Fairfax County Government"], state: "VA", entity: "county", metro: "Washington DC", read_on: "2026-12-26", main: FAIRFAX,
     rules: [
       { id: "ffx-small", kind: "discretion", from: 0, above: false, text: "Under $10,000, a purchase is small and free of the bidding rules.", quote: "when the estimated cost is less than $10,000, shall be deemed a small purchase and shall not be subject to the rules governing the competitive bidding process", source: FAIRFAX },
       { id: "ffx-quiet", kind: "quotes", from: 10_000, above: false, quotes: null, text: "From $10,000 and under $200,000, the county still competes a service, without having to announce it.", quote: "Requirements where the compensation for non-professional services is estimated to be less than $200,000 may be accomplished without public announcement.", source: FAIRFAX },
@@ -388,7 +388,7 @@ export const MORE_POLICIES: LocalPolicy[] = [
     notes: ["Professional services over $80,000 go through a selection committee."],
   },
   {
-    agency: "City of Seattle", state: "WA", entity: "municipality", metro: null, read_on: "2026-12-26", main: SEATTLE,
+    agency: "City of Seattle", state: "WA", entity: "municipality", metro: "Seattle", read_on: "2026-12-26", main: SEATTLE,
     rules: [
       { id: "sea-small", kind: "discretion", from: 0, above: false, text: "Up to $10,000 before tax, the department buys without competition.", quote: "Direct Voucher: $10,000 or less (excluding sales tax) without", source: SEATTLE },
       { id: "sea-quotes", kind: "quotes", from: 10_000, above: true, quotes: 3, text: "Over $10,000 and under $71,000, it gets three quotes.", quote: "For acquisitions above $10,000 (excluding sales tax) with a total anticipated spend under $71,000, obtain 3 quotes.", source: SEATTLE },
@@ -412,7 +412,7 @@ export const MORE_POLICIES: LocalPolicy[] = [
     notes: ["New motor vehicles need the Governing Body's approval at any amount."],
   },
   {
-    agency: "Allegheny County", state: "PA", entity: "county", metro: null, read_on: "2026-12-26", main: ALLEGHENY,
+    agency: "Allegheny County", state: "PA", entity: "county", metro: "Pittsburgh", read_on: "2026-12-26", main: ALLEGHENY,
     rules: [
       { id: "alg-informal", kind: "quotes", from: 0, above: false, quotes: null, text: "Under $10,000 a year, the purchasing division gets spoken or written quotes informally.", quote: "to issue a purchase order based on verbal or written quotations obtained through an informal process", source: ALLEGHENY },
       { id: "alg-three", kind: "quotes", from: 10_000, above: false, quotes: 3, text: "From $10,000 and under $30,000 a year, it asks for at least three quotes where it can.", quote: "Whenever possible there should be at least three (3) written or electronic quotes", source: ALLEGHENY },
@@ -432,7 +432,7 @@ export const MORE_POLICIES: LocalPolicy[] = [
     notes: [],
   },
   {
-    agency: "City of New Orleans", state: "LA", entity: "municipality", metro: null, read_on: "2026-12-26", main: NEW_ORLEANS,
+    agency: "City of New Orleans", state: "LA", entity: "municipality", metro: "New Orleans", read_on: "2026-12-26", main: NEW_ORLEANS,
     rules: [
       { id: "nola-small", kind: "quotes", from: 0, above: false, quotes: 3, text: "Up to $10,000, the department asks for quotes on goods and ordinary services, and should seek three or more.", quote: "Departments should seek to obtain three (3) or more quotes to demonstrate that the purchase is fair and reasonable.", source: NEW_ORLEANS },
       { id: "nola-itq", kind: "quotes", from: 10_000, above: true, quotes: 3, text: "Over $10,000 and under $60,000, Purchasing posts an invitation to quote. The city needs at least three answers.", quote: "the City must receive no less than three quotes in response to an ITQ", source: NEW_ORLEANS },

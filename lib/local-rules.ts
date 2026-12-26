@@ -10,6 +10,7 @@
 import accepted from "@/seed/rules/accepted.json";
 import { DFW_GAPS, DFW_POLICIES } from "./local-rules-dfw";
 import { METRO_GAPS, METRO_POLICIES } from "./local-rules-metros";
+import { METRO_MORE_GAPS, METRO_MORE_POLICIES } from "./local-rules-metros-more";
 import { MORE_POLICIES } from "./local-rules-more";
 import { DENVER_POLICIES, PHOENIX_POLICIES, WEST_GAPS } from "./local-rules-west";
 import type { Buyer, EntityType, Policy, PolicyRule, RuleSource } from "./types";
@@ -56,7 +57,7 @@ const MESA = doc("City of Mesa Management Policy 200, Procurement", "https://www
 const SCOTTSDALE = doc("City of Scottsdale Procurement Code", "https://ww2.scottsdaleaz.gov/Assets/ScottsdaleAZ/Purchasing/Procurement+Code.pdf", "May 10, 2023");
 
 /** The metro areas, in the order the pages list them. */
-export const METRO_NAMES = ["Dallas", "Denver", "Phoenix", "Houston", "Los Angeles", "Chicago", "Atlanta", "Miami"] as const;
+export const METRO_NAMES = ["Dallas", "Denver", "Phoenix", "Houston", "Los Angeles", "Chicago", "Atlanta", "Miami", "Austin", "San Antonio", "New York", "Washington DC", "Philadelphia", "Boston", "San Francisco", "Detroit", "Seattle", "Minneapolis-St. Paul", "Tampa", "Charlotte", "Baltimore", "St. Louis", "Orlando", "San Diego", "Riverside-San Bernardino", "Sacramento", "San Jose", "Portland", "Las Vegas", "Nashville", "Indianapolis", "Columbus", "Cleveland", "Cincinnati", "Pittsburgh", "Kansas City", "Milwaukee", "Jacksonville", "Raleigh", "Oklahoma City", "Virginia Beach-Norfolk", "Providence", "New Orleans", "Buffalo"] as const;
 export type MetroName = (typeof METRO_NAMES)[number];
 
 export interface LocalPolicy extends Policy {
@@ -75,7 +76,8 @@ export interface LocalGap {
   state: string;
   looked_on: string;
   found: string;
-  url: string;
+  /** Null where the research kept no page that shows it. */
+  url: string | null;
 }
 
 /** The ones read by hand, in the order the page lists them, then any whose rules the reader found and a person accepted
@@ -386,6 +388,7 @@ export const LOCAL_POLICIES: LocalPolicy[] = [
   },
   ...PHOENIX_POLICIES,
   ...METRO_POLICIES,
+  ...METRO_MORE_POLICIES,
   ...MORE_POLICIES,
   ...(accepted as unknown as LocalPolicy[]),
 ];
@@ -423,13 +426,13 @@ const isCounty = (name: string) => /\bcounty\b/i.test(name) && !/^city and count
 /** The held policy for a government, by its name and state together: there is a Dallas County in five states. */
 export function heldPolicy(b: Partial<Pick<Buyer, "name" | "state">> | null | undefined): LocalPolicy | null {
   if (!b?.name || !b.state) return null;
-  // Alaska's boroughs are its counties. A borough in New Jersey, Pennsylvania or Connecticut is a town.
-  const county = isCounty(b.name) || (b.state === "AK" && /\bborough$/i.test(b.name.trim()));
+  // Louisiana's parishes and Alaska's boroughs are their counties. A borough in New Jersey, Pennsylvania or Connecticut is a town.
+  const county = isCounty(b.name) || (b.state === "LA" && /\bparish$/i.test(b.name.trim())) || (b.state === "AK" && /\bborough$/i.test(b.name.trim()));
   return LOCAL_POLICIES.find((p) => p.state === b.state && (p.entity === "county") === county && [p.agency, ...(p.aka ?? [])].some((n) => plain(n) === plain(b.name!))) ?? null;
 }
 
 /** What Agora tried for a government whose rules it hasn't read, or null where nobody has looked. */
-export const localGap = (state: string, name: string): LocalGap | null => [...DFW_GAPS, ...WEST_GAPS, ...METRO_GAPS].find((g) => g.state === state && plain(g.agency) === plain(name)) ?? null;
+export const localGap = (state: string, name: string): LocalGap | null => [...DFW_GAPS, ...WEST_GAPS, ...METRO_GAPS, ...METRO_MORE_GAPS].find((g) => g.state === state && plain(g.agency) === plain(name)) ?? null;
 
 /** One state's lines for one kind of government, as they stood on a day when one is given. */
 export const stateLaw = (state: string | null | undefined, entity: EntityType, on?: string): StateLaw[] =>

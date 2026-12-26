@@ -2,7 +2,7 @@
 
 The laws, codes, manuals, policies and contract papers Agora has collected, and the research done on them. Written by `npm run index:documents` from the README beside each set, so change those and run it again.
 
-**694 documents**, 603 of them read for a rule or a contract, and **221 research files**. **49 more** were saved from the research's links and [nobody has read them yet](#saved-and-not-read-yet).
+**764 documents**, 673 of them read for a rule or a contract, and **222 research files**. **49 more** were saved from the research's links and [nobody has read them yet](#saved-and-not-read-yet).
 
 What couldn't be stored, with its link and the reason, is under [Not kept here](seed/rules/source/README.md#not-kept-here).
 
@@ -13,53 +13,53 @@ What couldn't be stored, with its link and the reason, is under [Not kept here](
 | [Alaska](#alaska) | 10 | 4 | 0 |
 | [Arizona](#arizona) | 36 | 31 | 9 |
 | [Arkansas](#arkansas) | 19 | 18 | 1 |
-| [California](#california) | 27 | 26 | 13 |
+| [California](#california) | 43 | 42 | 20 |
 | [Colorado](#colorado) | 53 | 50 | 8 |
 | [Connecticut](#connecticut) | 6 | 3 | 0 |
 | [Delaware](#delaware) | 7 | 6 | 1 |
-| [District of Columbia](#district-of-columbia) | 4 | 1 | 0 |
-| [Florida](#florida) | 23 | 22 | 6 |
+| [District of Columbia](#district-of-columbia) | 5 | 2 | 0 |
+| [Florida](#florida) | 29 | 28 | 9 |
 | [Georgia](#georgia) | 18 | 16 | 8 |
 | [Hawaii](#hawaii) | 8 | 6 | 0 |
 | [Idaho](#idaho) | 5 | 5 | 1 |
 | [Illinois](#illinois) | 26 | 24 | 6 |
-| [Indiana](#indiana) | 9 | 8 | 0 |
+| [Indiana](#indiana) | 10 | 9 | 0 |
 | [Iowa](#iowa) | 19 | 19 | 1 |
 | [Kansas](#kansas) | 12 | 12 | 1 |
 | [Kentucky](#kentucky) | 7 | 6 | 0 |
-| [Louisiana](#louisiana) | 6 | 4 | 1 |
+| [Louisiana](#louisiana) | 10 | 8 | 1 |
 | [Maine](#maine) | 3 | 3 | 0 |
-| [Maryland](#maryland) | 11 | 8 | 1 |
-| [Massachusetts](#massachusetts) | 4 | 2 | 0 |
-| [Michigan](#michigan) | 6 | 5 | 1 |
-| [Minnesota](#minnesota) | 7 | 4 | 0 |
+| [Maryland](#maryland) | 13 | 10 | 3 |
+| [Massachusetts](#massachusetts) | 6 | 4 | 2 |
+| [Michigan](#michigan) | 8 | 7 | 1 |
+| [Minnesota](#minnesota) | 11 | 8 | 3 |
 | [Mississippi](#mississippi) | 9 | 8 | 0 |
-| [Missouri](#missouri) | 5 | 5 | 0 |
+| [Missouri](#missouri) | 7 | 7 | 1 |
 | [Montana](#montana) | 5 | 4 | 3 |
 | [Nebraska](#nebraska) | 3 | 3 | 0 |
-| [Nevada](#nevada) | 4 | 2 | 2 |
+| [Nevada](#nevada) | 5 | 3 | 2 |
 | [New Hampshire](#new-hampshire) | 4 | 4 | 2 |
 | [New Jersey](#new-jersey) | 11 | 7 | 0 |
 | [New Mexico](#new-mexico) | 11 | 6 | 3 |
-| [New York](#new-york) | 6 | 2 | 0 |
+| [New York](#new-york) | 10 | 6 | 1 |
 | [North Carolina](#north-carolina) | 3 | 3 | 0 |
 | [North Dakota](#north-dakota) | 18 | 18 | 0 |
-| [Ohio](#ohio) | 18 | 18 | 0 |
-| [Oklahoma](#oklahoma) | 16 | 14 | 2 |
-| [Oregon](#oregon) | 8 | 7 | 2 |
-| [Pennsylvania](#pennsylvania) | 13 | 9 | 1 |
+| [Ohio](#ohio) | 24 | 24 | 2 |
+| [Oklahoma](#oklahoma) | 17 | 15 | 2 |
+| [Oregon](#oregon) | 12 | 11 | 2 |
+| [Pennsylvania](#pennsylvania) | 14 | 10 | 1 |
 | [Puerto Rico](#puerto-rico) | 4 | 3 | 0 |
-| [Rhode Island](#rhode-island) | 3 | 2 | 0 |
+| [Rhode Island](#rhode-island) | 5 | 4 | 1 |
 | [South Carolina](#south-carolina) | 6 | 5 | 2 |
 | [South Dakota](#south-dakota) | 2 | 2 | 0 |
-| [Tennessee](#tennessee) | 9 | 9 | 1 |
-| [Texas](#texas) | 121 | 111 | 32 |
+| [Tennessee](#tennessee) | 11 | 11 | 1 |
+| [Texas](#texas) | 122 | 112 | 33 |
 | [Utah](#utah) | 9 | 7 | 1 |
 | [Vermont](#vermont) | 2 | 2 | 0 |
-| [Virginia](#virginia) | 5 | 4 | 1 |
-| [Washington](#washington) | 13 | 10 | 1 |
+| [Virginia](#virginia) | 7 | 6 | 2 |
+| [Washington](#washington) | 17 | 14 | 2 |
 | [West Virginia](#west-virginia) | 11 | 11 | 0 |
-| [Wisconsin](#wisconsin) | 12 | 11 | 0 |
+| [Wisconsin](#wisconsin) | 14 | 13 | 2 |
 | [Wyoming](#wyoming) | 13 | 12 | 1 |
 
 ## Research and analysis
@@ -76,6 +76,7 @@ What each file is, who made it and how far to trust it: [research/README.md](res
 - [agora-notes/state-files-compared.md](research/agora-notes/state-files-compared.md)
 - [agora-notes/txshare-pages.md](research/agora-notes/txshare-pages.md)
 - [document-links.csv](research/document-links.csv)
+- [download-results/2026-12-26-36-metros.csv](research/download-results/2026-12-26-36-metros.csv)
 - [download-results/2026-12-26-five-metros.csv](research/download-results/2026-12-26-five-metros.csv)
 - [download-results/2026-12-26-states-and-coops.csv](research/download-results/2026-12-26-states-and-coops.csv)
 - [handoff-2026-12-26/agencies.csv](research/handoff-2026-12-26/agencies.csv)
@@ -428,6 +429,7 @@ What each file is, who made it and how far to trust it: [research/README.md](res
 
 ## California
 
+- [California, San Francisco: BART Procurement Manual, June 2010.](seed/rules/source/ca-bart-procurement-manual.pdf) ([official source](https://www.bart.gov/sites/default/files/docs/Procurement_Manual_2010.pdf))
 - [**OLD: dated 2016, so check for a newer one.** California, Los Angeles: County of Los Angeles, Purchasing Policy A-0300 Departmental Authority and dollar limits (2016)](seed/rules/source/ca-county-los-angeles-purchasing-policy-a-0300-departmental-authority-and-dollar-2016.pdf) ([official source](https://doingbusiness.lacounty.gov/wp-content/uploads/2018/01/A-0300.pdf))
 - [**OLD: dated 2004, so check for a newer one.** California, Los Angeles: County of Los Angeles, Purchasing Policy M-1100 Bid Protest (2004)](seed/rules/source/ca-county-los-angeles-purchasing-policy-m-1100-bid-protest-2004.pdf) ([official source](https://doingbusiness.lacounty.gov/wp-content/uploads/2018/01/M-1100.pdf)). Not yet used by a rule
 - [California Department of Education, school bid threshold letter, December 3, 2026](seed/rules/source/ca-education-school-bid-threshold-letter-2026-12-03.pdf) ([official source](https://www.cde.ca.gov/fg/ac/co/bidthreshold2026.asp))
@@ -437,7 +439,14 @@ What each file is, who made it and how far to trust it: [research/README.md](res
 - [California, Los Angeles: LACDA board letter on building materials and supplies, July 12, 2022.](seed/rules/source/ca-lacda-board-letter-on-building-materials-and-supplies.pdf) ([official source](https://file.lacounty.gov/SDSInter/bos/supdocs/170483.pdf))
 - [California, Los Angeles: County of Los Angeles, Report on the Simplified Acquisition Program, September 2025. No rule rests on it yet](seed/rules/source/ca-los-angeles-report-on-the-simplified-acquisition-program-september-2025.pdf) ([official source](https://file.lacounty.gov/SDSInter/bos/bc/1192916_ISD-4thQuarterlyReportIncreasedDelegatedAuthoritySimplifiedAcquisitionProgram-September2025.pdf))
 - [California, Los Angeles: Metrolink Procurement and Contracting Policies, April 1, 2026.](seed/rules/source/ca-metrolink-procurement-and-contracting-policies.pdf) ([official source](https://metrolinktrains.com/globalassets/about/dbe/contract-documents/procurement-and-contracting-policies-rev-2026-04-01.pdf))
+- [California, Riverside-San Bernardino: Omnitrans Policy 2000, Purchasing Thresholds, October 7, 2020.](seed/rules/source/ca-omnitrans-policy-2000-purchasing-thresholds.pdf) ([official source](https://intranet.omnitrans.org/sites/default/files/policies-procedures/2000%20Purchasing%20Thresholds.pdf))
 - [California, Los Angeles: County of Orange, Contract paragraph 74A, Cooperative Contract. No rule rests on it yet](seed/rules/source/ca-orange-contract-paragraph-74a-cooperative-contract.pdf) ([official source](https://cpo.oc.gov/sites/cpo/files/2022-03/74A%20-%20Cooperative%20Contract.pdf))
+- [California, Sacramento: Sacramento Regional Transit District Procurement Ordinance, December 12, 2022.](seed/rules/source/ca-sacramento-regional-transit-district-procurement-ordinance.pdf) ([official source](https://www.sacrt.com/wp-content/uploads/ORD_2022-12-001.pdf))
+- [California, San Diego: County of San Diego Procurement Manual, April 2026.](seed/rules/source/ca-san-diego-county-procurement-manual.pdf) ([official source](https://www.sandiegocounty.gov/content/dam/sdc/purchasing/docs/dpc_procurement_manual.pdf))
+- [California, San Diego: County of San Diego, Doing Business with the County. The web page, saved as a PDF](seed/rules/source/ca-san-diego-doing-business-with-the-county.pdf) ([official source](https://www.sandiegocounty.gov/content/sdc/purchasing/DoingBusiness.html))
+- [California, San Diego: San Diego Metropolitan Transit System Policy 52, Procurement, January 1, 2018.](seed/rules/source/ca-san-diego-metropolitan-transit-system-policy-52-procurement.pdf) ([official source](https://www.sdmts.com/sites/default/files/policy.52.procurement_of_goods_and_services_0.pdf))
+- [California, San Diego: SANDAG Board Policy 016, Procurement and Contracting, April 2025.](seed/rules/source/ca-sandag-board-policy-016-procurement-and-contracting.pdf) ([official source](https://www.sandag.org/-/media/SANDAG/Documents/PDF/about/about-SANDAG/bylaws-and-policies/board-policy-no-016.pdf))
+- [California, San Jose: Santa Clara Valley Transportation Authority, Policy: Procurement, 2025-08-01.](seed/rules/source/ca-santa-clara-valley-transportation-authority-policy-procurement.pdf) ([official source](https://www.vta.org/media/41736))
 - [California, Los Angeles: SCAG Contracts Manual, July 2021.](seed/rules/source/ca-scag-contracts-manual.pdf) ([official source](https://sp.scag.ca.gov/sites/default/files/2024-09/contracts_manual.pdf))
 - [California: State Controller CUCCAC, Uniform Construction Cost Accounting Manual for local agencies, 2025 edition, copy on City of Ojai site (2025)](seed/rules/source/ca-state-controller-cuccac-uniform-construction-cost-accounting-manual-for-local-agencies-2025.pdf) ([official source](https://ojai.ca.gov/DocumentCenter/View/2715/cuccac-manual-2025-edition))
 
@@ -459,13 +468,26 @@ What each file is, who made it and how far to trust it: [research/README.md](res
 
 - [California, Los Angeles: City of Los Angeles Contractor's Handbook.](seed/rules/source/ca-los-angeles-contractor-s-handbook.pdf) ([official source](https://bca.lacity.gov/sites/default/files/Uploads/cca/Contractors%20Handbook.pdf))
 
+### City of Oakland
+
+- [California, San Francisco: City of Oakland, Selling to the City of Oakland, 2020.](seed/rules/source/ca-oakland-selling-to-the-city-of-oakland.pdf) ([official source](https://oaklandca.prelive.opencities.com/files/assets/city/v/1/workplace-employment-standards/documents/selling-to-the-city-of-oakland-2020-final.pdf))
+
 ### City of Pasadena Ordinance
 
 - [California, Los Angeles: City of Pasadena Ordinance 7428, July 15, 2024.](seed/rules/source/ca-pasadena-ordinance-7428.pdf) ([official source](https://www.cityofpasadena.net/public-notices/wp-content/uploads/sites/16/2024-07-15-ORDINANCE-7428.pdf))
 
+### City of Riverside Resolution
+
+- [California, Riverside-San Bernardino: City of Riverside Resolution 24101, Purchasing Resolution, March 19, 2024.](seed/rules/source/ca-riverside-resolution-24101-purchasing-resolution.pdf) ([official source](https://www.RiversideCa.gov/finance/investor/pdf/otherreports/Purchasing%20Resolution%2024101%20Searchable%20%281%29.pdf))
+
+### City of Sacramento
+
+- [California, Sacramento: City of Sacramento Procurement of Goods Policy, September 1, 2026.](seed/rules/source/ca-sacramento-procurement-of-goods-policy.pdf) ([official source](https://www.cityofsacramento.gov/content/dam/portal/city-government/policies-procedures/ProcurementOfGoodsPolicy.pdf))
+
 ### City of San Diego
 
 - [California, San Diego: City of San Diego, Procurement Manual (no date seen)](seed/rules/source/ca-san-diego-procurement-manual.pdf) ([official source](https://www.sandiego.gov/sites/default/files/sd_procurement_manual.pdf))
+- [California, San Diego: City of San Diego, San Diego Municipal Code, Chapter 2, Article 2, Division 32, Contracts for Goods, Services, and Consultants, 2022-11.](seed/rules/source/ca-san-diego-san-diego-municipal-code-chapter-2-article-2-division.pdf) ([official source](https://docs.sandiego.gov/municode/MuniCodeChapter02/Ch02Art02Division32.pdf))
 
 ### City of Santa Monica Competitive Bidding Thresholds
 
@@ -474,6 +496,10 @@ What each file is, who made it and how far to trust it: [research/README.md](res
 ### City of West Covina
 
 - [California, Los Angeles: City of West Covina, Let's Do Business. The web page, saved as a PDF](seed/rules/source/ca-west-covina-let-s-do-business.pdf) ([official source](https://www.westcovina.gov/262/Lets-Do-Business))
+
+### East Side Union High School District
+
+- [California, San Jose: East Side Union High School District, General Purchasing page. The web page, saved as a PDF](seed/rules/source/ca-east-side-union-high-school-district-general-purchasing-page.pdf) ([official source](https://www.esuhsd.org/Community/Purchasing/General-Purchasing/index.html))
 
 ### Long Beach Unified School District
 
@@ -486,6 +512,18 @@ What each file is, who made it and how far to trust it: [research/README.md](res
 ### Orange County
 
 - [California, Los Angeles: Orange County 2026 Contract Policy Manual, July 24, 2026.](seed/rules/source/ca-orange-county-2026-contract-policy-manual.pdf) ([official source](https://cpo.oc.gov/sites/cpo/files/2026-07/2026-Contract-Policy-Manual_July.pdf))
+
+### Sacramento County
+
+- [California, Sacramento: Sacramento County Administrative Policy 8-2101, County Purchasing, March 2022. The web page, saved as a PDF](seed/rules/source/ca-sacramento-county-administrative-policy-8-2101-county-purchasing.pdf) ([official source](https://oce.saccounty.gov/us/en/policies/general-services/county-purchasing.html))
+
+### San Bernardino County
+
+- [California, Riverside-San Bernardino: San Bernardino County Policy 11-04, Procurement, June 28, 2022.](seed/rules/source/ca-san-bernardino-county-policy-11-04-procurement.pdf) ([official source](https://wp.sbcounty.gov/purchasing/wp-content/uploads/sites/3/2017/04/11-04-Remediated_01142026.pdf))
+
+### San Francisco Unified School District
+
+- [California, San Francisco: San Francisco Unified School District, Policy for Contracts, September 5, 2025. The web page, saved as a PDF](seed/rules/source/ca-san-francisco-unified-school-district-policy-for-contracts.pdf) ([official source](https://www.sfusd.edu/ar/node/20729))
 
 ### Santa Ana Unified School District
 
@@ -602,11 +640,14 @@ What each file is, who made it and how far to trust it: [research/README.md](res
 - [**OUT OF DATE: the 1988 base edition.** District of Columbia: 27 DCMR, Contracts and procurement regulations 1988 base edition (1988). A scan, with no text to search](seed/rules/source/dc-27-dcmr-contracts-and-procurement-regulations-1988-base-edition.pdf) ([official source](https://ocp.dc.gov/sites/default/files/dc/sites/ocp/publication/attachments/dcmr27All.pdf)). Not yet used by a rule
 - [District of Columbia: Office of Contracting and Procurement, Procurement authority chart (2019)](seed/rules/source/dc-contracting-procurement-procurement-authority-chart-2019.pdf) ([official source](https://ocp.dc.gov/sites/default/files/dc/sites/ocp/page_content/attachments/Procurement%20Authority%20Chart%20%28May%206%2C%202019%29.pdf)). Not yet used by a rule
 - [**OLD: dated 2011, so check for a newer one.** District of Columbia: Office of Contracting and Procurement, Procurement Practices Reform Act of 2010 as enacted (2011)](seed/rules/source/dc-contracting-procurement-procurement-practices-reform-act-of-2010-as-enacted-2011.pdf) ([official source](https://ocp.dc.gov/sites/default/files/dc/sites/ocp/publication/attachments/PPRA.pdf))
+- [District of Columbia, Washington DC: District of Columbia (Office of Contracting and Procurement), Micro- and Small Purchase Procurement Methods for Child Nutrition Program Spon.](seed/rules/source/dc-district-of-columbia-micro-and-small-purchase-procurement-methods-for-child.pdf) ([official source](https://osse.dc.gov/sites/default/files/dc/sites/osse/publication/attachments/Micro%20Purchase%20and%20Small%20Purchase%20two%20pager%20%28PDF%29.pdf))
 - [**NOT IN FORCE: a bill, as proposed in 2026.** District of Columbia: Mayor, Procurement Reform Amendment Act of 2026 proposed bill (2026)](seed/rules/source/dc-mayor-procurement-reform-amendment-act-of-2026-proposed-bill.pdf) ([official source](https://mayor.dc.gov/sites/default/files/dc/sites/mayormb/release_content/attachments/Procurement_Reform_Amendment_Act_of_2026.pdf)). Not yet used by a rule
 
 ## Florida
 
 - [Florida: Florida Department of Financial Services, Reference guide for state expenditures (no date seen)](seed/rules/source/fl-financial-services-reference-guide-for-state-expenditures.pdf) ([official source](https://www.myfloridacfo.com/docs-sf/accounting-and-auditing-libraries/manuals/agencies/reference-guide-for-state-expenditures.pdf)). Not yet used by a rule
+- [Florida, Jacksonville: Jacksonville Transportation Authority Procurement Rule 002, September 1, 2022.](seed/rules/source/fl-jacksonville-transportation-authority-procurement-rule-002.pdf) ([official source](https://sustainability.jtafla.com/media/y1xptpos/procurement-rule-no-002-final-082322.pdf))
+- [Florida, Orlando: LYNX Administrative Rule 4, Procurement and Contract Administration, May 22, 2014.](seed/rules/source/fl-lynx-administrative-rule-4-procurement-and-contract-administration.pdf) ([official source](https://www.golynx.com/core/fileparse.php/150273/urlt/AdminRule4_ProcurementContractAministration.pdf))
 - [Florida, Miami: Memorial Healthcare System Business and Procurement Code.](seed/rules/source/fl-memorial-healthcare-system-business-and-procurement-code.pdf) ([official source](https://www.mhs.net/-/media/mhs/files/about-us/rfps/vendor/memorial-business-and-procurement-code.pdf))
 - [Florida, Miami: Miami Dade College Procurement Process page. The web page, saved as a PDF](seed/rules/source/fl-miami-dade-college-procurement-process-page.pdf) ([official source](https://mdc.edu/purchasing/procurement-process/))
 - [Florida, Miami: Miami-Dade County, Implementing Order 3-38 procurement procedures (no date seen)](seed/rules/source/fl-miami-dade-county-implementing-order-3-38-procurement-procedures.pdf) ([official source](https://documents.miamidade.gov/ao-io/IO/IO-03-38.pdf))
@@ -637,9 +678,18 @@ What each file is, who made it and how far to trust it: [research/README.md](res
 
 - [Florida, Miami: City of Hialeah Bidding Guidelines. The web page, saved as a PDF](seed/rules/source/fl-hialeah-bidding-guidelines.pdf) ([official source](https://www.hialeahfl.gov/310/Bidding-Guidelines))
 
+### City of Orlando
+
+- [Florida, Orlando: City of Orlando, Procurement and Contracts Division page. The web page, saved as a PDF](seed/rules/source/fl-orlando-procurement-and-contracts-division-page.pdf) ([official source](https://www.orlando.gov/Our-Government/Departments-Offices/OBFS/Procurement))
+
 ### City of Palm Beach Gardens
 
 - [Florida, Miami: City of Palm Beach Gardens Procurement Policy and Procedures Manual, August 2025.](seed/rules/source/fl-palm-beach-gardens-procurement-policy-and-procedures-manual.pdf) ([official source](https://www.pbgfl.gov/DocumentCenter/View/22084/Procurement-Policy-and-Procedures-Manual--082025))
+
+### Hillsborough County
+
+- [Florida, Tampa: Hillsborough County Procurement Policy, chapter 13, July 29, 2025. The web page, saved as a PDF](seed/rules/source/fl-hillsborough-county-procurement-policy-chapter-13.pdf) ([official source](https://hcfl.gov/businesses/doing-business-with-hillsborough/vendors/procurement-policy/chapter-13-award-authority))
+- [Florida, Tampa: Hillsborough County Procurement Procedures, chapter 5, October 14, 2026. The web page, saved as a PDF](seed/rules/source/fl-hillsborough-county-procurement-procedures-chapter-5.pdf) ([official source](https://hcfl.gov/businesses/doing-business-with-hillsborough/vendors/procurement-procedures/procurement-procedures-chapter-5-price-based-procurement))
 
 ### Palm Beach County
 
@@ -647,6 +697,10 @@ What each file is, who made it and how far to trust it: [research/README.md](res
 - [Florida, Miami: Palm Beach County, County Administrative Code. No rule rests on it yet](seed/rules/source/fl-palm-beach-county-county-administrative-code.pdf) ([official source](https://discover.pbc.gov/PDF/CodeManual/ADMNCODE.pdf))
 - [Florida, Miami: Palm Beach County Procurement Department page. The web page, saved as a PDF](seed/rules/source/fl-palm-beach-county-procurement-department-page.pdf) ([official source](https://discover.pbc.gov/procurement/Pages/default.aspx))
 - [Florida, Miami: Palm Beach County, Revisions to the County's Purchasing Code, February 15, 2024.](seed/rules/source/fl-palm-beach-county-revisions-to-the-county-s-purchasing-code.pdf) ([official source](https://discover.pbc.gov/onecountyonepenny/PDF/FDO_Purchasing_Ordinance_Revisions-February_2024.pdf))
+
+### Pinellas County
+
+- [Florida, Tampa: Pinellas County Purchasing Procedure Manual, March 2025.](seed/rules/source/fl-pinellas-county-purchasing-procedure-manual.pdf) ([official source](https://pinellas.gov/wp-content/uploads/2025/04/Purchasing-Manual_03-2025-1.pdf))
 
 ## Georgia
 
@@ -768,6 +822,7 @@ What each file is, who made it and how far to trust it: [research/README.md](res
 - [Indiana Code, Title 5, Article 22 (Public Purchasing)](seed/rules/source/in-code-5-22.pdf) ([official source](https://iga.in.gov/ic/2026/Title_5.html))
 - [Indiana: Indiana Code Title 5, State and local administration (2026). Article 22, on public purchasing, is also kept by itself as `in-code-5-22.pdf`](seed/rules/source/in-code-title-5-2026.pdf) ([official source](https://iga.in.gov/ic/2026/Title_5.pdf))
 - [Indiana: Indiana Code Title 5, State and local administration (2026). Article 22, on public purchasing, is also kept by itself as `in-code-5-22.pdf`](seed/rules/source/in-code-title-5-2026.pdf) ([official source](https://iga.in.gov/ic/2026/Title_5.pdf))
+- [Indiana, Indianapolis: IndyGo (Indianapolis Public Transportation Corporation), Procurement page, 2026-03-17. The web page, saved as a PDF](seed/rules/source/in-indygo-procurement-page.pdf) ([official source](https://www.indygo.net/?p=379075))
 - [Indiana State Board of Accounts, Cities and Towns Bulletin, September 2025](seed/rules/source/in-sboa-cities-towns-bulletin-2025-09.pdf) ([official source](https://www.in.gov/sboa/files/September-2025_Cities-and-Towns.pdf))
 - [Indiana State Board of Accounts, Special District Bulletin, June 2026](seed/rules/source/in-sboa-special-districts-bulletin-2026-06.pdf) ([official source](https://www.in.gov/sboa/files/Special%20Districts%20June%202026%20Bulletin_final.pdf))
 - [Indiana: State Board of Accounts, Purchasing rules presentation for local governments (2024)](seed/rules/source/in-state-board-accounts-purchasing-rules-presentation-for-local-governments-2024.pdf) ([official source](https://www.in.gov/dA/b6c44dac96/2024-IDOA-Procurement-Conference-SBOA-WEBSITE.pdf?language_id=1)). Not yet used by a rule
@@ -833,11 +888,15 @@ What each file is, who made it and how far to trust it: [research/README.md](res
 - [Louisiana: Louisiana Legislative Auditor, Procurement Code summary chart (no date seen)](seed/rules/source/la-legislative-auditor-procurement-code-summary-chart.pdf) ([official source](https://app.lla.la.gov/llala.nsf/33FA3CD101D59493862588AD0058C6A7/$FILE/Louisiana%20Procurement%20Code%20Summary%20Chart.pdf))
 - [Louisiana: Louisiana Legislative Auditor, Public bid flow charts (no date seen)](seed/rules/source/la-legislative-auditor-public-bid-flow-charts.pdf) ([official source](https://app.lla.la.gov/llala.nsf/124B7252A7BF539186258485004DF3F6/$FILE/Public%20Bid%20Flow%20Charts.pdf)). Not yet used by a rule
 - [Louisiana: Louisiana Legislature Act 665 of 2026, Local government group purchasing organization law (2026)](seed/rules/source/la-legislature-act-665-2026-local-government-group-purchasing-organization-law.pdf) ([official source](https://www.legis.la.gov/Legis/ViewDocument.aspx?d=1480598)). Not yet used by a rule
+- [Louisiana, New Orleans: Orleans Parish School Board (NOLA Public Schools), DJED Bids and Quotations, 2017-01-19. The web page, saved as a PDF](seed/rules/source/la-orleans-parish-school-board-djed-bids-and-quotations.pdf) ([official source](https://nolapublicschools.com/CAPS/Policies/DJED.htm))
+- [Louisiana, New Orleans: Orleans Parish School Board Policy DJED, Bids and Quotations, December 17, 2020. The web page, saved as a PDF](seed/rules/source/la-orleans-parish-school-board-policy-djed-bids-and-quotations.pdf) ([official source](https://www.nolapublicschools.com/CAPS/Policies/DJED_-_Bids_and_Quotations_%28Amended_12_17_20%29.htm))
 - [Louisiana Legislative Auditor, Public Bid Law FAQ, revised August 2026](seed/rules/source/la-public-bid-law-faq-2026.pdf) ([official source](https://app.lla.state.la.us/llala.nsf/87BD5C74CB17E03686257AB8006F37DE/$FILE/Public%20Bid%20Law%20FAQ.pdf))
+- [Louisiana, New Orleans: Sewerage and Water Board of New Orleans Procurement Procedures Manual.](seed/rules/source/la-sewerage-and-water-board-of-new-orleans-procurement-procedures-manual.pdf) ([official source](https://council.nola.gov/getattachment/Committees/Public-Works-Sanitation-and-Environment-Committee/Procurement-Procedures-Manual.pdf/?lang=en-US))
 
 ### City of New Orleans
 
 - [Louisiana, New Orleans: City of New Orleans, Federal grant purchasing procedures (2024)](seed/rules/source/la-new-orleans-federal-grant-purchasing-procedures-2024.pdf) ([official source](https://www.nola.gov/getattachment/NEXT/Purchasing/Topics/Policies,-Procedures,-Forms-and-Templates/CNO-Federal-Purchasing-Procedures_v-10-3-26-24-FINAL.pdf/?lang=en-US))
+- [Louisiana, New Orleans: City of New Orleans, The Procurement Process (Bureau of Purchasing web page), 2026-02-09. The web page, saved as a PDF](seed/rules/source/la-new-orleans-the-procurement-process.pdf) ([official source](https://nola.gov/next/purchasing/resources/procurement-process/))
 
 ## Maine
 
@@ -862,6 +921,14 @@ What each file is, who made it and how far to trust it: [research/README.md](res
 
 - [Maryland, Baltimore: Anne Arundel County, Purchasing Regulations (2026)](seed/rules/source/md-anne-arundel-county-purchasing-regulations-2026.pdf) ([official source](https://www.aacounty.org/sites/default/files/2023-03/purchasing-regulations.pdf))
 
+### City of Baltimore
+
+- [Maryland, Baltimore: City of Baltimore, Bid Process and Latest Results (Board of Estimates page). The web page, saved as a PDF](seed/rules/source/md-baltimore-bid-process-and-latest-results.pdf) ([official source](https://www.baltimorecity.gov/comptroller/our-work/board-of-estimates/bids))
+
+### Howard County
+
+- [Maryland, Baltimore: Howard County Vendor Guide. The web page, saved as a PDF](seed/rules/source/md-howard-county-vendor-guide.pdf) ([official source](https://www.howardcountymd.gov/procurement-contract-administration/resource/vendor-guide))
+
 ## Massachusetts
 
 - [Massachusetts: 801 CMR 21.00, State procurement regulation for commodities and services (no date seen)](seed/rules/source/ma-801-cmr-21-00-state-procurement-regulation-for-commodities-and-services.pdf) ([official source](https://www.mass.gov/doc/801-cmr-21-procurement-of-commodities-or-services-including-human-and-social-services/download))
@@ -869,27 +936,50 @@ What each file is, who made it and how far to trust it: [research/README.md](res
 - [Massachusetts: Office of the Inspector General, Procurement charts dollar thresholds (no date seen)](seed/rules/source/ma-inspector-general-procurement-charts-dollar-thresholds.pdf) ([official source](https://maoig.gov/wp-content/uploads/Procurement-Charts-1.pdf)). Not yet used by a rule
 - [Massachusetts: Department of Revenue Division of Local Services, Intermunicipal agreements guide (no date seen)](seed/rules/source/ma-revenue-local-services-intermunicipal-agreements-guide.pdf) ([official source](https://www.mass.gov/doc/intermunicipalagreementspdf/download)). Not yet used by a rule
 
+### City of Boston
+
+- [Massachusetts, Boston: City of Boston, How Boston's Bidding Process Works, October 30, 2025. The web page, saved as a PDF](seed/rules/source/ma-boston-how-boston-s-bidding-process-works.pdf) ([official source](https://www.boston.gov/departments/procurement/how-bostons-bidding-process-works))
+
+### City of Cambridge Guide
+
+- [Massachusetts, Boston: City of Cambridge Guide to Procurement Practices, September 2024. The web page, saved as a PDF](seed/rules/source/ma-cambridge-guide-to-procurement-practices.pdf) ([official source](https://cambridgema.gov/Departments/communitydevelopment/supplierdiversityprogram/guidetoprocurementpractices2024))
+
 ## Michigan
 
 - [Michigan: Act 431 of 1984, Management and Budget Act including state purchasing (2026)](seed/rules/source/mi-act-431-1984-management-and-budget-act-including-state-purchasing-2026.pdf) ([official source](https://www.legislature.mi.gov/documents/mcl/archive/2026/June/mcl-Act-431-of-1984.pdf)). Not yet used by a rule
 - [Michigan: Act 7 of 1967, Urban Cooperation Act (no date seen)](seed/rules/source/mi-act-7-1967-urban-cooperation-act.pdf) ([official source](https://www.legislature.mi.gov/documents/mcl/pdf/mcl-act-7-of-1967-ex-sess-.pdf))
 - [Michigan: Chapter 124, Municipal law including intergovernmental contracts and cooperation (no date seen)](seed/rules/source/mi-chapter-124-municipal-law-including-intergovernmental-contracts-and-cooperation.pdf) ([official source](https://www.legislature.mi.gov/documents/mcl/pdf/mcl-chap124.pdf))
+- [Michigan, Detroit: Detroit Public Schools Community District, Policy 6320, Purchasing, February 2, 2018.](seed/rules/source/mi-detroit-public-schools-community-district-policy-6320-purchasing.pdf) ([official source](https://resources.finalsite.net/images/v1727223153/detroitk12org/efjbksyjh5foughldpav/po6320_purchasing.pdf))
 - [Michigan Compiled Laws § 18.1263](seed/rules/source/mi-mcl-18-1263.pdf) ([official source](https://www.legislature.mi.gov/documents/mcl/pdf/mcl-18-1263.pdf))
 - [Michigan Compiled Laws § 380.1274](seed/rules/source/mi-mcl-380-1274.pdf) ([official source](https://www.legislature.mi.gov/documents/mcl/pdf/MCL-380-1274.pdf))
 
 ### Wayne County
 
+- [Michigan, Detroit: Wayne County Airport Authority Procurement and Contracting Ordinance, July 15, 2026.](seed/rules/source/mi-wayne-county-airport-authority-procurement-and-contracting-ordinance.pdf) ([official source](https://cdn.metroairport.com/uploads/Procurement%20and%20Contracting%20Ordinance%20Revisions%20RES%2026-93.pdf))
 - [Michigan, Detroit: Wayne County, Procurement ordinance (2026)](seed/rules/source/mi-wayne-county-procurement-ordinance-2026.pdf) ([official source](https://www.waynecountymi.gov/files/content/mainsite/v/12/government/departments/management-budget/procurement/procurement-ordinance.pdf))
 
 ## Minnesota
 
 - [Minnesota: Chapter 16C, State Procurement statute (no date seen)](seed/rules/source/mn-chapter-16c-state-procurement-statute.pdf) ([official source](https://www.revisor.mn.gov/statutes/cite/16C/pdf)). Not yet used by a rule
 - [Minnesota: Chapter 471, Municipal rights powers duties including municipal contracting law 471.345 (no date seen)](seed/rules/source/mn-chapter-471-municipal-rights-powers-duties-including-municipal-contracting-law.pdf) ([official source](https://www.revisor.mn.gov/statutes/cite/471/pdf))
+- [Minnesota, Minneapolis-St. Paul: Metropolitan Council Procurement Matrix, January 2024.](seed/rules/source/mn-metropolitan-council-procurement-matrix.pdf) ([official source](https://content.govdelivery.com/attachments/MNORGMETC/2024/01/09/file_attachments/2740417/How_to_Purchase_Matrix_2024.pdf))
 - [Minnesota: Section 471.59, Joint exercise of powers law (no date seen)](seed/rules/source/mn-section-471-59-joint-exercise-of-powers-law.pdf) ([official source](https://www.revisor.mn.gov/statutes/cite/471.59/pdf))
 - [Minnesota Statutes § 471.345 (Uniform Municipal Contracting Law), 2026](seed/rules/source/mn-stat-471-345.pdf) ([official source](https://www.revisor.mn.gov/statutes/cite/471.345/pdf))
 - [Minnesota: Office of the State Auditor, City bidding and contract requirements with dollar limits (2025)](seed/rules/source/mn-state-auditor-city-bidding-and-contract-requirements-with-dollar-limits-2025.pdf) ([official source](https://www.auditor.state.mn.us/media/jgpleuza/city-bidding-and-contract-requirements.pdf)). Not yet used by a rule
 - [Minnesota: Office of the State Auditor, Legal compliance audit guide for school districts including bid laws (2025)](seed/rules/source/mn-state-auditor-legal-compliance-audit-guide-for-school-districts-including-2025.pdf) ([official source](https://www.auditor.state.mn.us/media/ntaaebvs/2025guideschooldistricts.pdf)). Not yet used by a rule
 - [Minnesota: Office of State Procurement, Authority for Local Purchase manual (no date seen)](seed/rules/source/mn-state-procurement-authority-for-local-purchase-manual.pdf) ([official source](https://osp.admin.mn.gov/sites/osp/files/pdf/alpmanual.pdf))
+
+### City of Minneapolis
+
+- [Minnesota, Minneapolis-St. Paul: City of Minneapolis, A Guide to Doing Business with the City, July 2024.](seed/rules/source/mn-minneapolis-a-guide-to-doing-business-with-the-city.pdf) ([official source](https://www.minneapolismn.gov/media/-www-content-assets/documents/Doing-Business-with-the-City-Guide_July-2024_Final.pdf))
+
+### City of Saint Paul Bidding
+
+- [Minnesota, Minneapolis-St. Paul: City of Saint Paul Bidding page, January 5, 2026. The web page, saved as a PDF](seed/rules/source/mn-saint-paul-bidding-page.pdf) ([official source](https://www.stpaul.gov/departments/human-rights-equal-economic-opportunity/procurement/bidding))
+
+### Hennepin County
+
+- [Minnesota, Minneapolis-St. Paul: Hennepin County, Minnesota Statutes 383B.145, Competitive Bidding (Hennepin County's own purchasing statute), 2025.](seed/rules/source/mn-hennepin-county-minnesota-statutes-383b-145-competitive-bidding.pdf) ([official source](https://www.revisor.mn.gov/statutes/2025/2025-10-19%2013:31:46+00:00/cite/383B.145/pdf))
 
 ## Mississippi
 
@@ -906,10 +996,15 @@ What each file is, who made it and how far to trust it: [research/README.md](res
 ## Missouri
 
 - [**OLD: dated 2018, so check for a newer one.** Missouri: Office of Administration, Cooperative procurement program manual for local governments (2018)](seed/rules/source/mo-administration-cooperative-procurement-program-manual-for-local-governments-2018.pdf) ([official source](https://oa.mo.gov/sites/default/files/cooperative-procurement-program-manual.pdf))
+- [Missouri, St. Louis: Bi-State Development Board Policies, chapter 50, Purchasing, June 24, 2022.](seed/rules/source/mo-bi-state-development-board-policies-chapter-50-purchasing.pdf) ([official source](https://www.bistatedev.org/wp-content/uploads/Chapter-50-Purchasing-REVISED-CLEAN-06-24-22.pdf))
 - [Revised Statutes of Missouri, § 34.040](seed/rules/source/mo-rsmo-34-040.pdf) ([official source](https://revisor.mo.gov/main/OneSection.aspx?section=34.040))
 - [Revised Statutes of Missouri, § 34.044](seed/rules/source/mo-rsmo-34-044.pdf) ([official source](https://revisor.mo.gov/main/OneSection.aspx?section=34.044))
 - [Revised Statutes of Missouri, § 34.045](seed/rules/source/mo-rsmo-34-045.pdf) ([official source](https://revisor.mo.gov/main/OneSection.aspx?section=34.045))
 - [Revised Statutes of Missouri, § 34.046](seed/rules/source/mo-rsmo-34-046.pdf) ([official source](https://revisor.mo.gov/main/OneSection.aspx?section=34.046))
+
+### City of St. Louis
+
+- [Missouri, St. Louis: City of St. Louis, About the Office of the Supply Commissioner. The web page, saved as a PDF](seed/rules/source/mo-st-louis-about-the-office-of-the-supply-commissioner.pdf) ([official source](https://www.stlouis-mo.gov/government/departments/supply/Office-of-the-Supply-Commissioner.cfm))
 
 ## Montana
 
@@ -936,6 +1031,7 @@ What each file is, who made it and how far to trust it: [research/README.md](res
 
 ## Nevada
 
+- [Nevada, Las Vegas: Doing Business with Clark County, January 22, 2025.](seed/rules/source/nv-doing-business-with-clark-county.pdf) ([official source](https://www.clarkcountynv.gov/assets/documents/business/business_opportunities/r-doing-business-with-clark-county-presentation-1-22-25-3.pdf))
 - [Nevada: State Purchasing Division, Solicitation Flow Chart (no date seen)](seed/rules/source/nv-state-purchasing-division-solicitation-flow-chart.pdf) ([official source](https://www.purchasing.nv.gov/siteassets/content/toolbox/Solicitation-flow-chart.pdf))
 
 ### City of Las Vegas
@@ -1001,10 +1097,17 @@ What each file is, who made it and how far to trust it: [research/README.md](res
 
 - [New York State Comptroller, on the piggybacking law](seed/rules/source/ny-comptroller-piggybacking.pdf) ([official source](https://www.osc.ny.gov/localgov/pubs/piggybackinglaw.pdf))
 - [New York: Office of General Services, New York State Procurement Guidelines (2025)](seed/rules/source/ny-general-services-new-york-state-procurement-guidelines-2025.pdf) ([official source](https://ogs.ny.gov/system/files/documents/2025/01/february-2025-nys-procurement-guidelines.pdf)). Not yet used by a rule
+- [New York, New York: New York City Procurement Policy Board Rules, section 3-08, 2023.](seed/rules/source/ny-new-york-city-procurement-policy-board-rules-section-3-08.pdf) ([official source](https://www.nyc.gov/assets/mocs/downloads/Regulations/PPB/PPBRule3-08.pdf))
+- [New York, Buffalo: Niagara Frontier Transportation Authority Procurement Guidelines, April 24, 2024.](seed/rules/source/ny-niagara-frontier-transportation-authority-procurement-guidelines.pdf) ([official source](https://elements.nfta.com/media/stpatulz/procurement-guidelines-of-nfta-and-nftm-effective-4-24-24.pdf))
+- [New York, New York: Port Authority of New York and New Jersey, A Guide to Procurement at the Port Authority of New York and New Jersey, no date shown.](seed/rules/source/ny-port-authority-of-new-york-and-new-jersey-a-guide-to.pdf) ([official source](https://www.panynj.gov/content/dam/port-authority/pdfs/become-a-vendor/guide-to-procurement.pdf))
 - [New York: State Comptroller, Professional Service Procurement guide (no date seen)](seed/rules/source/ny-state-comptroller-professional-service-procurement-guide.pdf) ([official source](https://www.osc.ny.gov/files/local-government/publications/pdf/professional-service-procurement.pdf)). Not yet used by a rule
 - [New York: State Comptroller, Seeking Competition in Procurement local government guide (no date seen)](seed/rules/source/ny-state-comptroller-seeking-competition-in-procurement-local-government-guide.pdf) ([official source](https://www.osc.ny.gov/files/local-government/publications/pdf/seeking-competition-in-procurement.pdf)). Not yet used by a rule
 - [New York: State Comptroller, Shared Services in Local Government cooperation guide (no date seen)](seed/rules/source/ny-state-comptroller-shared-services-in-local-government-cooperation-guide.pdf) ([official source](https://www.osc.ny.gov/files/local-government/publications/pdf/shared-services-in-local-government.pdf)). Not yet used by a rule
 - [New York: State Education Department, Piggybacking memorandum for school districts July 2026 (2026)](seed/rules/source/ny-state-education-department-piggybacking-memorandum-for-school-districts-july-2026.pdf) ([official source](https://www.nysed.gov/sites/default/files/piggybacking-memorandum-7-17-2026.pdf))
+
+### Erie County
+
+- [New York, Buffalo: Erie County Division of Purchase, Our Process. The web page, saved as a PDF](seed/rules/source/ny-erie-county-division-of-purchase-our-process.pdf) ([official source](https://www3.erie.gov/purchasing/our-process))
 
 ## North Carolina
 
@@ -1035,6 +1138,10 @@ What each file is, who made it and how far to trust it: [research/README.md](res
 
 ## Ohio
 
+- [Ohio, Cincinnati: Cincinnati Public Schools, Purchasing Of Goods and Services, Procedure 6320-00-01, Effective 12/21/2009, last reviewed 11/5/2014.](seed/rules/source/oh-cincinnati-public-schools-purchasing-of-goods-and-services-procedure-6320-00.pdf) ([official source](https://mycps.cps-k12.org/wp-content/uploads/2024/09/6320-00-01_Policy_Purchasing_Of_Goods_and_Services_Steps.pdf))
+- [Ohio, Cleveland: Greater Cleveland RTA board policy presentation, November 14, 2017.](seed/rules/source/oh-greater-cleveland-rta-board-policy-presentation.pdf) ([official source](https://www.riderta.com/sites/default/files/pdf/presentations/2017-11-14BoardPolicyUpdate.pdf))
+- [Ohio, Cleveland: Greater Cleveland RTA Procurement page. The web page, saved as a PDF](seed/rules/source/oh-greater-cleveland-rta-procurement-page.pdf) ([official source](https://www.riderta.com/node/3317))
+- [Ohio, Cleveland: Northeast Ohio Regional Sewer District Procurement page. The web page, saved as a PDF](seed/rules/source/oh-northeast-ohio-regional-sewer-district-procurement-page.pdf) ([official source](https://www.neorsd.org/business-home/procurement/))
 - [Ohio Revised Code § 125.04](seed/rules/source/oh-rc-125-04.pdf) ([official source](https://codes.ohio.gov/ohio-revised-code/section-125.04))
 - [Ohio Revised Code § 307.86](seed/rules/source/oh-rc-307-86.pdf) ([official source](https://codes.ohio.gov/ohio-revised-code/section-307.86))
 - [Ohio Revised Code § 307.861](seed/rules/source/oh-rc-307-861.pdf) ([official source](https://codes.ohio.gov/ohio-revised-code/section-307.861))
@@ -1053,6 +1160,14 @@ What each file is, who made it and how far to trust it: [research/README.md](res
 - [Ohio Revised Code § 9.48](seed/rules/source/oh-rc-9-48.pdf) ([official source](https://codes.ohio.gov/ohio-revised-code/section-9.48))
 - [Ohio: Section 125.05, State competitive selection law (2023)](seed/rules/source/oh-section-125-05-state-competitive-selection-law-2023.pdf) ([official source](https://codes.ohio.gov/assets/laws/revised-code/authenticated/1/125/125.05/10-3-2023/125.05-10-3-2023.pdf))
 - [Ohio: Section 3313.46, School district bidding law (2025)](seed/rules/source/oh-section-3313-46-school-district-bidding-law-2025.pdf) ([official source](https://codes.ohio.gov/assets/laws/revised-code/authenticated/33/3313/3313.46/9-30-2025/3313.46-9-30-2025.pdf))
+
+### City of Cincinnati
+
+- [Ohio, Cincinnati: City of Cincinnati Procurement Manual, February 16, 2016.](seed/rules/source/oh-cincinnati-procurement-manual.pdf) ([official source](https://www.cincinnati-oh.gov/purchasing/purchasing-resources/procurement-manual/))
+
+### City of Cleveland Bidding Process
+
+- [Ohio, Cleveland: City of Cleveland Bidding Process page. The web page, saved as a PDF](seed/rules/source/oh-cleveland-bidding-process-page.pdf) ([official source](https://www.clevelandohio.gov/city-hall/departments/finance/divisions/purchases-supplies/bidding-process))
 
 ## Oklahoma
 
@@ -1078,6 +1193,7 @@ What each file is, who made it and how far to trust it: [research/README.md](res
 ### Oklahoma County
 
 - [Oklahoma, Oklahoma City: Oklahoma County, Purchasing regulations and bidding guidelines (no date seen)](seed/rules/source/ok-county-purchasing-regulations-and-bidding-guidelines.pdf) ([official source](https://www.oklahomacounty.org/Portals/0/Bidding%20Guidelines_OklahomaCounty-Purchasing_1.pdf)). Not yet used by a rule
+- [Oklahoma, Oklahoma City: Oklahoma County, Bidding Guidelines.](seed/rules/source/ok-oklahoma-county-bidding-guidelines.pdf) ([official source](https://oklahomacounty.org/Portals/0/Bidding%20Guidelines_OklahomaCounty-Purchasing_1.pdf))
 
 ## Oregon
 
@@ -1086,13 +1202,17 @@ What each file is, who made it and how far to trust it: [research/README.md](res
 - [Oregon: Department of Administrative Services, Public Contracting Rules OAR 125-055 through 125-249 (2024)](seed/rules/source/or-administrative-services-public-contracting-rules-oar-125-055-through-125-2024.pdf) ([official source](https://www.oregon.gov/das/Financial/Documents/125-055_thru_249_Public-Contracting-Perm-Rules-Effect-010124.pdf))
 - [Oregon: ORS Chapter 190, Cooperation of Governmental Units, 2023 edition PDF (2023)](seed/rules/source/or-ors-chapter-190-cooperation-of-governmental-units-2023-edition-pdf.pdf) ([official source](https://www.oregonlegislature.gov/bills_laws/Archive/2023ors190.pdf))
 - [Oregon: ORS Chapter 279A, Public Contracting General Provisions, includes cooperative procurement, 2023 edition PDF (2023)](seed/rules/source/or-ors-chapter-279a-public-contracting-general-provisions-includes-cooperative-procurement-2023.pdf) ([official source](https://www.oregonlegislature.gov/bills_laws/Archive/2023ors279a.pdf))
+- [Oregon, Portland: TriMet, Contract Review Board Rules, Exhibit B to Resolution 25-04-23, 2014-10-22.](seed/rules/source/or-trimet-contract-review-board-rules-exhibit-b-to-resolution-25-04.pdf) ([official source](https://ko.trimet.org/meetings/board/pdfs/2025-04-23/Exhibit%20B%20to%20Resolution%2025-04-23.pdf))
 
 ### City of Portland
 
 - [Oregon, Portland: City of Portland, Procurement Methods Used in City Contracting, thresholds (no date seen)](seed/rules/source/or-portland-procurement-methods-used-in-city-contracting-thresholds.pdf) ([official source](https://www.portland.gov/procurement/inclusivecontracting/documents/procurement-methods-used-city-contracting/download))
+- [Oregon, Portland: City of Portland, Vendor Handbook, Procurement Services, 2026 (page mentions a March 2026 system launch). The web page, saved as a PDF](seed/rules/source/or-portland-vendor-handbook-procurement-services.pdf) ([official source](https://www.portland.gov/businessopportunities/resources/vendor-handbook))
 
 ### Multnomah County
 
+- [Oregon, Portland: Multnomah County, Contract review board rules, 2024-07-01.](seed/rules/source/or-multnomah-county-contract-review-board-rules.pdf) ([official source](https://multco.us/file/resolution_adopting_revised_multnomah_county_public_contract_review_board_rules_effective_july_1%2C_2024.-0/download))
+- [Oregon, Portland: Multnomah County, How to Do Business With the County, 2026-01-26 (last reviewed). The web page, saved as a PDF](seed/rules/source/or-multnomah-county-how-to-do-business-with-the-county.pdf) ([official source](https://multco.us/info/how-do-business-county))
 - [Oregon, Portland: Multnomah County, Public Contract Review Board Rules (2026)](seed/rules/source/or-multnomah-county-public-contract-review-board-rules-2026.pdf) ([official source](https://multco.us/file/resolution_adopting_revised_multnomah_county_public_contract_review_board_rules_effective_may_21,_2026/download))
 - [Oregon, Portland: Multnomah County, PUR-1 Personal Services Contract Procedures (2025)](seed/rules/source/or-multnomah-county-pur-1-personal-services-contract-procedures-2025.pdf) ([official source](https://multco.us/file/pur-1_effective_1-01-25/download))
 
@@ -1105,6 +1225,7 @@ What each file is, who made it and how far to trust it: [research/README.md](res
 - [Pennsylvania: Department of General Services, Procurement Handbook Part I Ch 7 thresholds and delegations (no date seen)](seed/rules/source/pa-general-services-procurement-handbook-part-i-ch-7-thresholds-and.pdf) ([official source](https://www.pa.gov/content/dam/copapwp-pagov/en/dgs/documents/documents/procurement-forms/handbook/pt1/pt%20i%20ch%2007%20thresholds%20and%20delegations.pdf))
 - [Pennsylvania: Department of General Services, Procurement Handbook updates Manual 215.2 amended (2025)](seed/rules/source/pa-general-services-procurement-handbook-updates-manual-215-2-amended-2025.pdf) ([official source](https://www.pa.gov/content/dam/copapwp-pagov/en/dgs/documents/documents/procurement-forms/handbook/manual%20215.2%20amended%20procurement%20handbook%20updates.pdf)). Not yet used by a rule
 - [Pennsylvania, Home Rule in Pennsylvania, twelfth edition](seed/rules/source/pa-home-rule-guide.pdf) ([official source](https://dced.pa.gov/download/home-rule-pa-pdf/?wpdmdl=57752))
+- [Pennsylvania, Philadelphia: School District of Philadelphia Procedures for Policy 610, May 2019.](seed/rules/source/pa-school-district-of-philadelphia-procedures-for-policy-610.pdf) ([official source](https://www.philasd.org/schoolboard/wp-content/uploads/sites/892/2019/06/610_Purchases-Subject-to-Competitive-Process_Adminstrative-Procedures.pdf))
 - [Pennsylvania Consolidated Statutes, title 11, chapter 119 (Third class cities: contracts)](seed/rules/source/pa-title-11-ch-119.pdf) ([official source](https://www.palegis.us/statutes/consolidated/view-statute?txtType=HTM&ttl=11&div=0&chpt=119))
 - [Pennsylvania Consolidated Statutes, title 16, chapter 151 (Counties: contracts)](seed/rules/source/pa-title-16-ch-151.pdf) ([official source](https://www.palegis.us/statutes/consolidated/view-statute?txtType=HTM&ttl=16&div=0&chpt=151))
 - [Pennsylvania Consolidated Statutes, title 62, chapter 19 (Intergovernmental relations)](seed/rules/source/pa-title-62-ch-19.pdf) ([official source](https://www.palegis.us/statutes/consolidated/view-statute?txtType=HTM&ttl=62&div=0&chpt=19))
@@ -1127,6 +1248,11 @@ What each file is, who made it and how far to trust it: [research/README.md](res
 - [Rhode Island: 220-RICR-30-00-1, State purchasing regulation part 1 general provisions (2022)](seed/rules/source/ri-220-ricr-30-00-state-purchasing-regulation-part-1-general-provisions-2022.pdf) ([official source](https://risos-apa-production-public.s3.amazonaws.com/DOA/REG_12320_20211220104148.pdf)). Not yet used by a rule
 - [Rhode Island: 220-RICR-30-00-5, State purchasing regulation part 5 competitive bid review and source selection (2024)](seed/rules/source/ri-220-ricr-30-00-state-purchasing-regulation-part-5-competitive-bid-review-2024.pdf) ([official source](https://risos-apa-production-public.s3.amazonaws.com/DOA/REG_13094_20240126162312205.pdf))
 - [Rhode Island: 220-RICR-30-00-9, State purchasing regulation part 9 exceptions to competitive bidding (2024)](seed/rules/source/ri-220-ricr-30-00-state-purchasing-regulation-part-9-exceptions-to-competitive-2024.pdf) ([official source](https://risos-apa-production-public.s3.amazonaws.com/DOA/REG_13095_20240126162203690.pdf))
+
+### City of Providence
+
+- [Rhode Island, Providence: City of Providence, How to Submit a Bid, 2024-03-05. The web page, saved as a PDF](seed/rules/source/ri-providence-how-to-submit-a-bid.pdf) ([official source](https://www.providenceri.gov/purchasing/how-to-submit-a-bid/))
+- [Rhode Island, Providence: City of Providence, Purchasing policies page (points to the Code of Ordinances, Chapter 21, Article II, Contracts, Purchases and Sales), 2022-08-09. The web page, saved as a PDF](seed/rules/source/ri-providence-purchasing-policies-page.pdf) ([official source](https://www.providenceri.gov/purchasing/policies/))
 
 ## South Carolina
 
@@ -1153,6 +1279,8 @@ What each file is, who made it and how far to trust it: [research/README.md](res
 - [Tennessee Code, title 6, chapter 56, part 3 (Municipal Purchasing Law), 2014 edition. Some amounts have changed since](seed/rules/source/tn-code-6-56-part-3-2014.pdf) ([official source](https://law.justia.com/codes/tennessee/2014/title-6/chapter-56/part-3/))
 - [Purchasing guide for Tennessee counties, University of Tennessee, December 2026](seed/rules/source/tn-ctas-county-purchasing-2026.pdf) ([official source](https://www.ctas.tennessee.edu/eli/purchasing))
 - [Tennessee, Nashville: Metro Nashville and Davidson County, Procurement Regulations (no date seen)](seed/rules/source/tn-metro-nashville-davidson-county-procurement-regulations.pdf) ([official source](https://filetransfer.nashville.gov/portals/0/sitecontent/Finance/Purchasing/Procurement%20Standard/Procurement-Regulations.pdf))
+- [Tennessee, Nashville: Metropolitan Government of Nashville and Davidson County, Procurement Under the FEMA Public Assistance Grant Program (checklist), 3/20/2020.](seed/rules/source/tn-metropolitan-government-of-nashville-and-davidson-county-procurement-under-the-fema.pdf) ([official source](https://filetransfer.nashville.gov/portals/0/sitecontent/Finance/Purchasing/news/FEMAPurchasingChecklist.pdf))
+- [Tennessee, Nashville: Metropolitan Nashville Airport Authority Procurement Policy 35-001, December 8, 2025.](seed/rules/source/tn-metropolitan-nashville-airport-authority-procurement-policy-35-001.pdf) ([official source](https://flynashville.com/wp-content/uploads/2020/02/MNAA-Procurement-Policy-2025-12-08.docx.pdf))
 - [Purchasing guide for Tennessee cities, University of Tennessee, December 2026](seed/rules/source/tn-mtas-purchasing-guide-2026.pdf) ([official source](https://www.mtas.tennessee.edu/reference/purchasing))
 - [Tennessee Public Chapter 403 of 2013 (a scan, read against its page images)](seed/rules/source/tn-public-chapter-403-2013.pdf) ([official source](https://publications.tnsosfiles.com/acts/108/pub/pc0403.pdf))
 - [Tennessee Public Chapter 513 of 2024 (a scan)](seed/rules/source/tn-public-chapter-513-2024.pdf) ([official source](https://legiscan.com/TN/text/HB0284/id/2961191/Tennessee-2023-HB0284-Chaptered.pdf))
@@ -1225,6 +1353,10 @@ What each file is, who made it and how far to trust it: [research/README.md](res
 - [Texas, Dallas-Fort Worth: Trinity Metro, board packet (October 20, 2025)](seed/rules/source/tx-trinity-metro-board-packet-2025-10-20.pdf) ([official source](https://ridetrinitymetro.org/wp-content/uploads/2025/10/Board-Packet-October-20-2025_FINAL.pdf))
 - [Texas, Dallas-Fort Worth: Trinity Metro, committee packet with proposed procurement policy changes (February 14, 2022)](seed/rules/source/tx-trinity-metro-procurement-policy-changes-2022.pdf) ([official source](https://ridetrinitymetro.org/wp-content/uploads/2022/02/Planning-Ops-Marketing-Packet-Feb-14-2022.pdf))
 - [Texas Water Code, chapter 49 (Water districts). A text copy of the official PDF, not the PDF itself. Rests on it: TX-WATER-01 to 03](seed/rules/source/tx-water-code-49.txt) ([official source](https://statutes.capitol.texas.gov/Docs/WA/htm/WA.49.htm))
+
+### Austin ISD
+
+- [Texas, Austin: Austin ISD, Solicitation Process page. The web page, saved as a PDF](seed/rules/source/tx-austin-isd-solicitation-process-page.pdf) ([official source](https://www.austinisd.org/cp/doing-business/process))
 
 ### Brazoria County
 
@@ -1409,6 +1541,11 @@ What each file is, who made it and how far to trust it: [research/README.md](res
 - [Virginia: Virginia Department of General Services, Memo on changes to the Public Procurement Act July 1 2026 (2026)](seed/rules/source/va-general-services-memo-on-changes-to-the-public-procurement-act-2026.pdf) ([official source](https://dgs.virginia.gov/globalassets/business-units/dps/documents/vppa/VPPA%20Memo_2026_FINAL_signed_10.30.26.pdf)). Not yet used by a rule
 - [Virginia: Virginia Department of General Services, Vendors Manual (2026)](seed/rules/source/va-general-services-vendors-manual-2026.pdf) ([official source](https://dgs.virginia.gov/globalassets/business-units/dps/documents/vppa/VM_2026_Final.pdf))
 - [Virginia: Virginia Department of General Services, Virginia Public Procurement Act July 1 2026 (2026)](seed/rules/source/va-general-services-virginia-public-procurement-act-july-1-2026.pdf) ([official source](https://dgs.virginia.gov/globalassets/business-units/dps/documents/vppa/VPPA_2026_unofficial_FINAL.pdf))
+- [Virginia, Virginia Beach-Norfolk: Hampton Roads Transit Procurement Policy and Procedures Manual, May 1, 2025.](seed/rules/source/va-hampton-roads-transit-procurement-policy-and-procedures-manual.pdf) ([official source](https://gohrt.com/wp-content/uploads/2021/10/PRO-001-Procurement-Policy-and-Procedures-Manual-Rev.-16.pdf))
+
+### City of Chesapeake
+
+- [Virginia, Virginia Beach-Norfolk: City of Chesapeake, A Guide to Procurement Information and Opportunities, September 2010.](seed/rules/source/va-chesapeake-a-guide-to-procurement-information-and-opportunities.pdf) ([official source](https://chesapeakeva.biz/wp-content/uploads/2024/12/Guide-to-Procurement-Opportunities.pdf))
 
 ### Fairfax County
 
@@ -1423,6 +1560,9 @@ What each file is, who made it and how far to trust it: [research/README.md](res
 - [Washington: RCW Chapter 39.26, Procurement of Goods and Services, state agencies (no date seen)](seed/rules/source/wa-rcw-chapter-39-26-procurement-of-goods-and-services-state-agencies.pdf) ([official source](https://lawfilesext.leg.wa.gov/Law/RCWPDF/RCW%20%2039%20%20TITLE/RCW%20%2039%20.%2026%20%20CHAPTER/RCW%20%2039%20.%2026%20%20COMBINEDCHAPTER.pdf))
 - [Washington: RCW Chapter 39.34, Interlocal Cooperation Act (no date seen)](seed/rules/source/wa-rcw-chapter-39-34-interlocal-cooperation-act.pdf) ([official source](https://app.leg.wa.gov/RCW/default.aspx?cite=39.34&full=true&pdf=true))
 - [Washington: RCW Title 39, Public Contracts and Indebtedness, full title (no date seen)](seed/rules/source/wa-rcw-title-39-public-contracts-and-indebtedness-full-title.pdf) ([official source](https://lawfilesext.leg.wa.gov/Law/RCWPDF/RCW%20%2039%20%20TITLE/RCW%20%2039%20%20%20TITLE/RCW%20%2039%20%20%20COMBINEDTITLE.pdf))
+- [Washington, Seattle: Seattle Public Schools Policy 6220, Procurement, March 11, 2026.](seed/rules/source/wa-seattle-public-schools-policy-6220-procurement.pdf) ([official source](https://www.seattleschools.org/wp-content/uploads/2026/07/6220.pdf))
+- [Washington, Seattle: Sound Transit memo on the acquisition threshold, December 4, 2025.](seed/rules/source/wa-sound-transit-memo-on-the-acquisition-threshold.pdf) ([official source](https://www.soundtransit.org/st_sharepoint/download/sites/PRDA/ActiveDocuments/Memo%20-%20Standard%20Acquisition%20Threshold%20Increase%2012-18-25.pdf))
+- [Washington, Seattle: Sound Transit Procurement, Agreements, and Delegated Authority Policy, March 27, 2025.](seed/rules/source/wa-sound-transit-procurement-agreements-and-delegated-authority-policy.pdf) ([official source](https://soundtransit.org/st_sharepoint/download/sites/PRDA/FinalRecords/2023/Resolution%20R2023-30.pdf))
 - [Washington: State Auditor, Bid Law Guide for local governments (2023)](seed/rules/source/wa-state-auditor-bid-law-guide-for-local-governments-2023.pdf) ([official source](https://sao.wa.gov/sites/default/files/2023-05/Bid_Law_Guide.pdf))
 - [Washington: State Auditor, Buying and Bidding guide for local governments (2026)](seed/rules/source/wa-state-auditor-buying-and-bidding-guide-for-local-governments-2026.pdf) ([official source](https://sao.wa.gov/sites/default/files/2026-03/FINAL_Buying%20and%20Bidding-2024_1.13.pdf))
 - [Washington: Superintendent of Public Instruction, School Procurement Reference Sheet with thresholds (2026)](seed/rules/source/wa-superintendent-public-instruction-school-procurement-reference-sheet-with-thresholds-2026.pdf) ([official source](https://ospi.k12.wa.us/sites/default/files/2026-01/procurementreferencesheet_2026.pdf)). Not yet used by a rule
@@ -1432,6 +1572,10 @@ What each file is, who made it and how far to trust it: [research/README.md](res
 - [Washington, Seattle: City of Seattle, Bid Thresholds Table (no date seen)](seed/rules/source/wa-seattle-bid-thresholds-table.pdf) ([official source](https://www.seattle.gov/documents/Departments/FAS/PurchasingAndContracting/Purchasing/fascpcsbidsthresholdstable.pdf))
 - [Washington, Seattle: City of Seattle, Consultant Contract Guidelines (no date seen)](seed/rules/source/wa-seattle-consultant-contract-guidelines.pdf) ([official source](https://www.seattle.gov/documents/Departments/FAS/PurchasingAndContracting/Consulting/fas-cpcs-consultant-contract-guidelines.pdf))
 - [Washington, Seattle: City of Seattle, Doing Business with the City of Seattle (no date seen)](seed/rules/source/wa-seattle-doing-business-with-the-city-of-seattle.pdf) ([official source](https://www.seattle.gov/documents/Departments/FAS/PurchasingAndContracting/doing-business-with-the-city-of-seattle.pdf)). Not yet used by a rule
+
+### King County
+
+- [Washington, Seattle: King County, Procurement Procedures Using Federal Funds (CON 7-8-2 EP). The web page, saved as a PDF](seed/rules/source/wa-king-county-procurement-procedures-using-federal-funds.pdf) ([official source](https://kingcounty.gov/about/policies/aep/contractingaep/CON782EP.aspx))
 
 ## West Virginia
 
@@ -1461,6 +1605,14 @@ What each file is, who made it and how far to trust it: [research/README.md](res
 - [Wisconsin Statutes § 62.15](seed/rules/source/wi-stat-62-15.pdf) ([official source](https://docs.legis.wisconsin.gov/statutes/statutes/62/i/15))
 - [Wisconsin Statutes § 66.0131](seed/rules/source/wi-stat-66-0131.pdf) ([official source](https://docs.legis.wisconsin.gov/statutes/statutes/66/i/0131))
 - [Wisconsin Statutes § 66.0901](seed/rules/source/wi-stat-66-0901.pdf) ([official source](https://docs.legis.wisconsin.gov/statutes/statutes/66/ix/0901))
+
+### City of Milwaukee
+
+- [Wisconsin, Milwaukee: City of Milwaukee, Tips on Doing Business. The web page, saved as a PDF](seed/rules/source/wi-milwaukee-tips-on-doing-business.pdf) ([official source](https://city.milwaukee.gov/Purchasing/PP/Tips))
+
+### Waukesha County
+
+- [Wisconsin, Milwaukee: Waukesha County Code, chapter 7, Purchasing Policy.](seed/rules/source/wi-waukesha-county-code-chapter-7-purchasing-policy.pdf) ([official source](https://www.waukeshacounty.gov/media/bhyh5gc4/chapter-7-administration.pdf))
 
 ## Wyoming
 

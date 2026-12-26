@@ -5,6 +5,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { redirect } from "next/navigation";
+import { MetroPicker } from "@/components/MetroPicker";
 import { RegionCompare, RegionShares } from "@/components/RegionCompare";
 import { Words } from "@/components/RuleStack";
 import { WaitingRules } from "@/components/WaitingRules";
@@ -79,13 +80,13 @@ export default async function RulesExplorer({ searchParams }: { searchParams: Se
   const gaps = asker?.named ? gapsOf(asker.state, asker.name, asker.entity) : [];
 
   // Every agency in the metro area, those with rules of their own on file first, under the key that opens it.
-  const metroAgencies = metro ? agenciesIn(metro).map((a) => ({ key: askersIn(metro.state).find((x) => x.name === a.name)?.key ?? a.id, name: a.name, read: a.read })) : [];
+  const metroAgencies = metro ? agenciesIn(metro).map((a) => ({ key: askersIn(a.state).find((x) => x.name === a.name)?.key ?? a.id, name: a.name, read: a.read })) : [];
   const options = asker && !metroAgencies.some((a) => a.key === asker.key) ? [{ key: asker.key, name: cap(asker.said), read: asker.read }, ...metroAgencies] : metroAgencies;
 
   const local = shown.filter((r) => r.layer === "local");
   const groups: { id: string; layer: Layer; title: string; note: string | null; list: StackedRule[]; unread?: boolean }[] = [
     { id: "federal", layer: "federal", title: "Federal rules", note: "They count only when federal money pays.", list: shown.filter((r) => r.layer === "federal") },
-    { id: "state", layer: "state", title: `${state} law`, note: topic?.id === "amount" ? (mine?.against ?? null) : null, list: shown.filter((r) => r.layer === "state") },
+    { id: "state", layer: "state", title: region?.more ? "State law" : `${state} law`, note: topic?.id === "amount" ? (mine?.against ?? null) : null, list: shown.filter((r) => r.layer === "state") },
     ...(asker
       ? [{ id: "local", layer: "local" as const, title: asker.read ? `${asker.name}'s own rules` : `${cap(asker.said)}'s own rules`, note: null, list: local, unread: !asker.read && !local.length && (!layer || layer === "local") }]
       : []),
@@ -93,10 +94,12 @@ export default async function RulesExplorer({ searchParams }: { searchParams: Se
 
   // In a metro area each agency's own rules are folded under its name, so that thirty of them stay readable.
   const theirs = region ? readIn(region).map((p) => ({ key: `${p.state.toLowerCase()}.${govSlug(p.agency)}`, name: p.agency, list: local.filter((r) => r.reach.gov === p.agency) })).filter((g) => g.list.length) : [];
+  // Whom a state rule is for: the state, where the area crosses a line, and the kind of agency, where it is for one.
+  const whom = (r: StackedRule) => [region?.more ? r.reach.state : null, r.reach.entity?.length === 1 ? ONLY[r.reach.entity[0]] : null].filter(Boolean).join(", ") || null;
   const rows = (list: StackedRule[], of: Layer) => (
     <div className="mt-3 divide-y divide-base-lighter border border-base-light bg-white">
       {list.map((r) => (
-        <Row key={r.key} rule={r} topic={topic ? null : TOPICS.find((t) => t.id === r.topic)!.label} whom={region && of === "state" && r.reach.entity?.length === 1 ? (ONLY[r.reach.entity[0]] ?? null) : null} />
+        <Row key={r.key} rule={r} topic={topic ? null : TOPICS.find((t) => t.id === r.topic)!.label} whom={region && of === "state" ? whom(r) : null} />
       ))}
     </div>
   );
@@ -117,15 +120,9 @@ export default async function RulesExplorer({ searchParams }: { searchParams: Se
           {all.length} on file: {count("federal")} federal, {count("state")} state and {count("local") ? `${count("local")} local` : "no local ones read yet"}.
           {spot && ` Local rules are read for ${spot.read} of ${spot.total} agencies here.`}
         </p>
-        <ul className="mt-4 flex flex-wrap gap-2" aria-label="Metro areas">
-          {METROS.map((m) => (
-            <li key={m.id}>
-              <Link href={href({ region: m.id, ...filters })} data-region={m.id} aria-current={m === region || undefined} className={pick(m === region)}>
-                {m === metro && asker ? `Compare ${m.name}` : m.name}
-              </Link>
-            </li>
-          ))}
-        </ul>
+        <div className="mt-4">
+          <MetroPicker metros={METROS} at={metro?.id ?? null} name="region" action={PATH} keep={filters} label={asker ? "Compare a metro area" : "Metro area"} />
+        </div>
       </header>
 
       <form action={PATH} data-rule-search className="grid grid-cols-2 gap-x-3 gap-y-4 border border-base-light bg-white p-4 sm:p-6">

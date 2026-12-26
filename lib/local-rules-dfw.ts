@@ -8,6 +8,8 @@ import type { RuleSource } from "./types";
 
 const doc = (label: string, url: string, dated: string | null, how: RuleSource["how"]): RuleSource => ({ label, url, dated, how });
 
+const once = (label: string, url: string, dated: string | null): RuleSource => doc(label, url, dated, "once");
+
 export const DFW_POLICIES: LocalPolicy[] = [
   {
     agency: "City of Frisco", state: "TX", entity: "municipality", metro: "Dallas", read_on: "2026-12-26", main: doc("City of Frisco purchasing page", "https://www.friscotexas.gov/197/Purchasing", null, "official"),
@@ -311,15 +313,46 @@ export const DFW_POLICIES: LocalPolicy[] = [
     missing: [],
     notes: ["The policy dates from 2020. The authority's November 2026 vendor guide repeats the same amounts."],
   },
+  {
+    agency: "Kaufman County", state: "TX", entity: "county", metro: "Dallas", read_on: "2026-12-26", main: once("Kaufman County Purchasing Policies and Procedures Manual", "https://www.kaufmancounty.net/DocumentCenter/View/9910/Kaufman-County-Purchasing-Policy---121625", "December 16, 2025"),
+    rules: [
+      { id: "kfm-one", kind: "quotes", from: 1_000, above: false, quotes: 1, text: "From $1,000 to $14,999, the county gets one written quote. Under $1,000, there is no requisition.", quote: "1 written quote", source: once("Kaufman County Purchasing Policies and Procedures Manual", "https://www.kaufmancounty.net/DocumentCenter/View/9910/Kaufman-County-Purchasing-Policy---121625", "December 16, 2025") },
+      { id: "kfm-two", kind: "quotes", from: 15_000, above: false, quotes: 2, text: "From $15,000 to $49,999, the county gets two written quotes, or one from a co-op.", quote: "2 written quotes", source: once("Kaufman County Purchasing Policies and Procedures Manual", "https://www.kaufmancounty.net/DocumentCenter/View/9910/Kaufman-County-Purchasing-Policy---121625", "December 16, 2025") },
+      { id: "kfm-three", kind: "quotes", from: 50_000, above: false, quotes: 3, text: "From $50,000 to $100,000, the county gets three written quotes, or one from a co-op.", quote: "3 written quotes", source: once("Kaufman County Purchasing Policies and Procedures Manual", "https://www.kaufmancounty.net/DocumentCenter/View/9910/Kaufman-County-Purchasing-Policy---121625", "December 16, 2025") },
+      { id: "kfm-formal", kind: "formal", from: 100_000, above: true, text: "Over $100,000, the county runs a formal solicitation or uses an existing co-op contract. Purchases of the same kind across the county in a year count together.", quote: "Procurements exceeding $100,000", source: once("Kaufman County Purchasing Policies and Procedures Manual", "https://www.kaufmancounty.net/DocumentCenter/View/9910/Kaufman-County-Purchasing-Policy---121625", "December 16, 2025") },
+      { id: "kfm-court", kind: "approval", from: 100_000, above: true, who: "Commissioners Court", elected: true, text: "Over $100,000, the Commissioners Court approves. Up to that, the purchasing agent can buy without it.", quote: "without specific approval", source: once("Kaufman County Purchasing Policies and Procedures Manual", "https://www.kaufmancounty.net/DocumentCenter/View/9910/Kaufman-County-Purchasing-Policy---121625", "December 16, 2025") },
+      { id: "kfm-coop", kind: "coop", from: null, above: false, text: "One co-op quote can take the place of two or three quotes. Over $100,000, the Commissioners Court approves a co-op purchase first.", quote: "1 purchasing cooperative quote", source: once("Kaufman County Purchasing Policies and Procedures Manual", "https://www.kaufmancounty.net/DocumentCenter/View/9910/Kaufman-County-Purchasing-Policy---121625", "December 16, 2025") },
+    ],
+    missing: ["Whether a purchase under $1,000 needs a quote. The manual says only that it needs no requisition."],
+    notes: ["Read once, by ChatGPT. Agora couldn't open the document to check the words.", "The manual's heading says $100,000 and above for bids, and its sentence says over $100,000. Ask about a purchase of exactly $100,000."],
+  },
+  {
+    agency: "City of Irving", state: "TX", entity: "municipality", metro: "Dallas", read_on: "2026-12-26", main: once("City of Irving Code of Ordinances, chapter 16, article II", "https://ecode360.com/45691503", "amended May 30, 2024"),
+    rules: [
+      { id: "irvg-formal", kind: "formal", from: 100_000, above: true, text: "Irving takes formal bids above the amount in state law, which is now $100,000.", quote: "exceeds the amount of money specified", source: once("City of Irving Code of Ordinances, chapter 16, article II", "https://ecode360.com/45691503", "amended May 30, 2024") },
+      { id: "irvg-manager", kind: "approval", from: 0, above: false, who: "City manager", text: "The city manager can sign agreements of $100,000 or less, once the city attorney approves the form.", quote: "less than or equal to one hundred thousand dollars", source: once("City of Irving Code of Ordinances, chapter 16, article II", "https://ecode360.com/45691503", "amended May 30, 2024") },
+      { id: "irvg-council", kind: "approval", from: 100_000, above: true, who: "City council", elected: true, text: "The city council awards contracts above a line it sets. Agora reads that as $100,000, from the manager's limit.", quote: "less than or equal to one hundred thousand dollars", source: once("City of Irving Code of Ordinances, chapter 16, article II", "https://ecode360.com/45691503", "amended May 30, 2024") },
+    ],
+    missing: ["How many quotes the city wants under $100,000. Its purchasing manual hasn't been read.", "The city's own co-op rule."],
+    notes: ["Read once, by ChatGPT. Agora couldn't open the document to check the words."],
+  },
+  {
+    agency: "Dallas Area Rapid Transit", aka: ["DART", "Dallas Area Rapid Transit (DART)"], state: "TX", entity: "special_district", metro: "Dallas", read_on: "2026-12-26", main: once("DART Procurement Regulations", "https://dartorgcmsblob.dart.org/prod/docs/default-source/procurement/dartprocurementregulations.pdf", null),
+    rules: [
+      { id: "dart-small", kind: "discretion", from: 0, above: false, text: "Up to $2,500, DART can buy without competing quotes if the price is fair and reasonable.", quote: "not exceeding $2,500", source: once("DART Procurement Regulations", "https://dartorgcmsblob.dart.org/prod/docs/default-source/procurement/dartprocurementregulations.pdf", null) },
+      { id: "dart-three", kind: "quotes", from: 2_500, above: true, quotes: 3, text: "Over $2,500 and up to $50,000, DART asks at least three businesses where practical.", quote: "no less than three (3) businesses", source: once("DART Procurement Regulations", "https://dartorgcmsblob.dart.org/prod/docs/default-source/procurement/dartprocurementregulations.pdf", null) },
+      { id: "dart-formal", kind: "formal", from: 50_000, above: true, text: "Over $50,000, state law asks DART for sealed bids or proposals.", quote: "$50,000 or less", source: once("Texas Transportation Code § 452.107", "https://tcss.legis.texas.gov/resources/TN/htm/TN.452.htm", "read December 25, 2026") },
+      { id: "dart-federal", kind: "federal", from: 0, above: false, text: "With federal money, the federal rules and the grant's terms win where they conflict with DART's own.", quote: "federal rules, regulations or grant terms shall be controlling", source: once("DART Procurement Regulations", "https://dartorgcmsblob.dart.org/prod/docs/default-source/procurement/dartprocurementregulations.pdf", null) },
+    ],
+    missing: ["When the board of directors votes.", "Whether DART can use co-ops. Its regulations leave out contracts with other public agencies."],
+    notes: ["Read once, by ChatGPT. Agora couldn't open the document to check the words.", "DART's board was asked to change these regulations on August 26, 2025. Ask whether the amounts moved."],
+  },
 ];
 
 export const DFW_GAPS: LocalGap[] = [
-  { agency: "City of Irving", state: "TX", looked_on: "2026-12-25", found: "The city's site and the site that holds its code both turn automated readers away.", url: "https://irvingtx.gov/purchasing" },
   { agency: "City of Lewisville", state: "TX", looked_on: "2026-12-25", found: "The city's purchasing pages returned an error, and no posted policy was found.", url: "https://www.cityoflewisville.com/city-hall/city-departments/purchasing/how-to-do-business" },
-  { agency: "Johnson County", state: "TX", looked_on: "2026-12-25", found: "Its page says bids are advertised and the Commissioners Court awards them, and gives no amounts. No policy is posted.", url: "https://www.johnsoncountytx.org/departments/purchasing/bidding-procedures" },
-  { agency: "Kaufman County", state: "TX", looked_on: "2026-12-26", found: "Its purchasing policy of December 16, 2025 is posted, but the site turns automated readers away. A person can save it.", url: "https://kaufmancounty.net/DocumentCenter/View/9910/Kaufman-County-Purchasing-Policy---121625" },
+  { agency: "Johnson County", state: "TX", looked_on: "2026-12-25", found: "Its page says bids are advertised and the Commissioners Court awards them, and gives no amounts. ChatGPT found a 2026 amendment that raises the bidding line from $50,000 to $100,000, but not whether it was adopted.", url: "https://www.johnsoncountytx.org/departments/purchasing/bidding-procedures" },
   { agency: "Parker County", state: "TX", looked_on: "2026-12-26", found: "A news site reports that the commissioners raised the bid line to $100,000 on August 25, 2025. The county's own policy wasn't read, because its site turns automated readers away.", url: "https://www.parkercountytx.gov/135/Doing-Business-with-the-County" },
   { agency: "Rockwall County", state: "TX", looked_on: "2026-12-25", found: "Its page posts bids and awards, and gives no amounts. No policy is posted.", url: "https://www.rockwallcountytexas.com/811/Requests-for-BidsProposals" },
-  { agency: "Dallas Area Rapid Transit", state: "TX", looked_on: "2026-12-26", found: "Its procurement regulations are public, but its site turns automated readers away from them. The board was asked to change them on August 26, 2025, so an older copy is out of date.", url: "https://www.dart.org/docs/default-source/procurement/dartprocurementregulations.pdf" },
   { agency: "Tarrant County Hospital District dba JPS Health Network", state: "TX", looked_on: "2026-12-25", found: "Board agendas show contracts approved, and no policy or amount was found.", url: "https://www.jpshealthnet.org/sites/default/files/2025-05/Board-of-Managers-meeting-agenda-May-8-2025.pdf" },
 ];

@@ -55,9 +55,12 @@ export const DENVER_POLICIES: LocalPolicy[] = [
     agency: "City of Centennial", state: "CO", entity: "municipality", metro: "Denver", read_on: "2026-12-25", main: once("City of Centennial Procurement page", "https://www.centennialco.gov/Government/Departments/Finance/Procurement", null),
     rules: [
       { id: "cen-coop", kind: "coop", from: null, above: false, text: "Centennial can use State of Colorado contracts and other governments' co-op agreements when that's in the city's best interest.", quote: "We also utilize contracts established by the State of Colorado and other governmental cooperative agreements when it is in the best interest of the City.", source: once("City of Centennial Procurement page", "https://www.centennialco.gov/Government/Departments/Finance/Procurement", null) },
+      { id: "cen-small", kind: "quotes", from: 0, above: false, quotes: null, text: "Up to $10,000, the city gets a reasonable number of price checks or quotes.", quote: "price checks or quotes", source: once("Centennial Administrative Policy 2026-AP-01, draft in the council packet", "https://onbase.centennialco.gov/OnBaseAgendaOnline/Documents/DownloadFileBytes/Regular_City_Council_Meeting_2792_Agenda_Packet_2_17_2026_7_00_00_PM.pdf?documentType=5&isAttachment=True&meetingId=2792", "February 17, 2026") },
+      { id: "cen-three", kind: "quotes", from: 10_000, above: true, quotes: 3, text: "Over $10,000 and up to $50,000, the city gets at least three price checks or quotes.", quote: "no less than three (3)", source: once("Centennial Administrative Policy 2026-AP-01, draft in the council packet", "https://onbase.centennialco.gov/OnBaseAgendaOnline/Documents/DownloadFileBytes/Regular_City_Council_Meeting_2792_Agenda_Packet_2_17_2026_7_00_00_PM.pdf?documentType=5&isAttachment=True&meetingId=2792", "February 17, 2026") },
+      { id: "cen-formal", kind: "formal", from: 50_000, above: false, text: "At $50,000 or more, the city takes sealed bids or proposals.", quote: "$50,000 and over", source: once("Centennial Administrative Policy 2026-AP-01, draft in the council packet", "https://onbase.centennialco.gov/OnBaseAgendaOnline/Documents/DownloadFileBytes/Regular_City_Council_Meeting_2792_Agenda_Packet_2_17_2026_7_00_00_PM.pdf?documentType=5&isAttachment=True&meetingId=2792", "February 17, 2026") },
     ],
-    missing: ["Where quotes and formal bids start. The page says it depends on the amount and gives none.", "The amount above which the city council approves. The city manager's limit is in the code, which Agora hasn't read.", "The city's purchasing policy, which isn't posted."],
-    notes: [],
+    missing: ["The signed purchasing policy.", "The amount above which the city council approves. The city manager's limit is in the code, which Agora hasn't read."],
+    notes: ["The amounts come from an unsigned draft in the February 17, 2026 council packet, read once by ChatGPT. Ask whether it was adopted."],
   },
   {
     agency: "City of Boulder", state: "CO", entity: "municipality", metro: "Denver", read_on: "2026-12-25", main: once("City of Boulder Vendor Guide", "https://bouldercolorado.gov/services/vendor-guide", "2026"),
@@ -346,6 +349,18 @@ export const DENVER_POLICIES: LocalPolicy[] = [
     missing: ["An amount where formal bids start for goods and services. The guidelines give none: three written quotes is their top step."],
     notes: ["The district is now called Highlands Ranch Water. Its guidelines have no date, and have the board's treasurer approve up to $120,000. No purchase can be approved unless the board has budgeted the money."],
   },
+  {
+    agency: "Town of Castle Rock", state: "CO", entity: "municipality", metro: "Denver", read_on: "2026-12-26", main: once("Town of Castle Rock Ordinance 2022-015", "https://mcclibraryfunctions.azurewebsites.us/api/ordinanceDownload/18037/1175951/pdf", "August 16, 2022"),
+    rules: [
+      { id: "csr-small", kind: "discretion", from: 0, above: false, text: "At $1,000 or less, the town needs no bids.", quote: "do not require bids", source: once("Town of Castle Rock Ordinance 2022-015", "https://mcclibraryfunctions.azurewebsites.us/api/ordinanceDownload/18037/1175951/pdf", "August 16, 2022") },
+      { id: "csr-verbal", kind: "quotes", from: 1_000, above: true, quotes: 3, text: "Over $1,000 and up to $5,000, the town gets three spoken bids.", quote: "three (3) verbal bids", source: once("Town of Castle Rock Ordinance 2022-015", "https://mcclibraryfunctions.azurewebsites.us/api/ordinanceDownload/18037/1175951/pdf", "August 16, 2022") },
+      { id: "csr-written", kind: "quotes", from: 5_000, above: true, quotes: 3, text: "Over $5,000 and up to $75,000, the town gets three informal written bids.", quote: "three (3) informal written bids", source: once("Town of Castle Rock Ordinance 2022-015", "https://mcclibraryfunctions.azurewebsites.us/api/ordinanceDownload/18037/1175951/pdf", "August 16, 2022") },
+      { id: "csr-formal", kind: "formal", from: 75_000, above: true, text: "Over $75,000, the town takes formal sealed bids.", quote: "formal written sealed bids", source: once("Town of Castle Rock Ordinance 2022-015", "https://mcclibraryfunctions.azurewebsites.us/api/ordinanceDownload/18037/1175951/pdf", "August 16, 2022") },
+      { id: "csr-manager", kind: "approval", from: 0, above: false, who: "Town manager", text: "The town manager generally approves up to $250,000.", quote: "up to and including $250,000", source: once("Town of Castle Rock Ordinance 2022-015", "https://mcclibraryfunctions.azurewebsites.us/api/ordinanceDownload/18037/1175951/pdf", "August 16, 2022") },
+    ],
+    missing: ["Whether the town council votes on every contract over $250,000. The ordinance says it does when a purchase skips bidding.", "The town's co-op rule."],
+    notes: ["Read once, by ChatGPT. Agora couldn't open the document to check the words.", "The ordinance is from August 2022. Ask whether its amounts have changed."],
+  },
 ];
 
 export const PHOENIX_POLICIES: LocalPolicy[] = [
@@ -508,10 +523,42 @@ export const PHOENIX_POLICIES: LocalPolicy[] = [
     missing: [],
     notes: [],
   },
+  {
+    agency: "Town of Gilbert", state: "AZ", entity: "municipality", metro: "Phoenix", read_on: "2026-12-26", main: once("Gilbert Code of Ordinances, chapter 2, article IV, Purchasing", "https://www.gilbertaz.gov/home/showpublisheddocument/35885/637184833380100000", "December 19, 2019 printing"),
+    rules: [
+      { id: "gbt-small", kind: "discretion", from: 0, above: false, text: "Under $10,000, the town needs no quotes.", quote: "less than $10,000.00 may be made without seeking quotations", source: once("Gilbert Code of Ordinances, chapter 2, article IV, Purchasing", "https://www.gilbertaz.gov/home/showpublisheddocument/35885/637184833380100000", "December 19, 2019 printing") },
+      { id: "gbt-three", kind: "quotes", from: 10_000, above: false, quotes: 3, text: "From $10,000 to $100,000, the town gets at least three written quotes.", quote: "at least three written quotations", source: once("Gilbert Code of Ordinances, chapter 2, article IV, Purchasing", "https://www.gilbertaz.gov/home/showpublisheddocument/35885/637184833380100000", "December 19, 2019 printing") },
+      { id: "gbt-formal", kind: "formal", from: 100_000, above: true, text: "Over $100,000 a year, the town takes bids or proposals.", quote: "will exceed $100,000.00", source: once("Gilbert Code of Ordinances, chapter 2, article IV, Purchasing", "https://www.gilbertaz.gov/home/showpublisheddocument/35885/637184833380100000", "December 19, 2019 printing") },
+      { id: "gbt-council", kind: "approval", from: 100_000, above: true, who: "Town council", elected: true, text: "The town council approves awards over $100,000.", quote: "Awards greater than $100,000.00 require the approval of the council.", source: once("Gilbert Code of Ordinances, chapter 2, article IV, Purchasing", "https://www.gilbertaz.gov/home/showpublisheddocument/35885/637184833380100000", "December 19, 2019 printing") },
+      { id: "gbt-coop", kind: "coop", from: null, above: false, text: "The town can use a co-op contract when the purchasing officer finds in writing that its own bid is unlikely to get a lower price.", quote: "not likely to result in a lower price", source: once("Gilbert Code of Ordinances § 2-357", "https://www.gilbertaz.gov/home/showpublisheddocument/35893/637184833768400000", "December 23, 2019 printing") },
+    ],
+    missing: ["The town's code as it stands today."],
+    notes: ["Read once, by ChatGPT. Agora couldn't open the document to check the words.", "This copy of the code is from 2019. A newspaper reports that the council raised its approval line to $150,000 on December 15, 2026."],
+  },
+  {
+    agency: "City of Peoria", state: "AZ", entity: "municipality", metro: "Phoenix", read_on: "2026-12-26", main: once("Peoria City Code § 26-114", "https://codelibrary.amlegal.com/codes/peoriaaz/latest/peoria_az/0-0-0-46675", "2026 supplement"),
+    rules: [
+      { id: "peo-small", kind: "quotes", from: 0, above: false, quotes: null, text: "Under $100,000, Peoria follows its own purchasing guidelines, which Agora hasn't found.", quote: "established procurement guidelines", source: once("Peoria City Code § 26-114", "https://codelibrary.amlegal.com/codes/peoriaaz/latest/peoria_az/0-0-0-46675", "2026 supplement") },
+      { id: "peo-formal", kind: "formal", from: 100_000, above: true, text: "Over $100,000, Peoria runs a formal solicitation.", quote: "exceeding a value of one hundred thousand", source: once("Peoria City Code § 26-114", "https://codelibrary.amlegal.com/codes/peoriaaz/latest/peoria_az/0-0-0-46675", "2026 supplement") },
+      { id: "peo-coop", kind: "coop", from: null, above: false, text: "Peoria can use a co-op agreement that had full and open competition and was awarded in much the same way as the city's own.", quote: "full and open competition", source: once("Peoria City Code § 26-118", "https://codelibrary.amlegal.com/codes/peoriaaz/latest/peoria_az/0-0-0-46694", "2026 supplement") },
+    ],
+    missing: ["How many quotes a purchase under $100,000 takes.", "When the mayor and council approve an ordinary award. They must authorize a single-source purchase over $100,000."],
+    notes: ["Read once, by ChatGPT. Agora couldn't open the document to check the words.", "The co-op S.A.V.E. lists the city as a member as of September 25, 2026."],
+  },
+  {
+    agency: "City of Avondale", state: "AZ", entity: "municipality", metro: "Phoenix", read_on: "2026-12-26", main: once("City of Avondale Comprehensive Financial Policies, Resolution 1027-0526", "https://avondaleaz.gov/app/uploads/2026/05/RES-1027-0526.pdf", "May 2026"),
+    rules: [
+      { id: "avd-director", kind: "approval", from: 0, above: false, who: "Department director", text: "A department director approves up to $5,000.", quote: "Up to $5,000", source: once("City of Avondale Comprehensive Financial Policies, Resolution 1027-0526", "https://avondaleaz.gov/app/uploads/2026/05/RES-1027-0526.pdf", "May 2026") },
+      { id: "avd-manager", kind: "approval", from: 5_000, above: true, who: "City manager", text: "The city manager approves over $5,000 and up to $100,000.", quote: "$5,001 – $100,000", source: once("City of Avondale Comprehensive Financial Policies, Resolution 1027-0526", "https://avondaleaz.gov/app/uploads/2026/05/RES-1027-0526.pdf", "May 2026") },
+      { id: "avd-council", kind: "approval", from: 100_000, above: true, who: "City council", elected: true, text: "The city council approves over $100,000. It can let staff approve some larger awards already in the budget.", quote: "Over $100,000", source: once("City of Avondale Comprehensive Financial Policies, Resolution 1027-0526", "https://avondaleaz.gov/app/uploads/2026/05/RES-1027-0526.pdf", "May 2026") },
+      { id: "avd-coop", kind: "coop", from: null, above: false, text: "The city's policy is to get the best value through co-op agreements and competition.", quote: "cooperative purchase agreements", source: once("City of Avondale Comprehensive Financial Policies, Resolution 1027-0526", "https://avondaleaz.gov/app/uploads/2026/05/RES-1027-0526.pdf", "May 2026") },
+    ],
+    missing: ["Quote and bid amounts. The procurement code is on a site closed to automated readers."],
+    notes: ["Read once, by ChatGPT. Agora couldn't open the document to check the words.", "The co-op S.A.V.E. lists the city as a member as of September 25, 2026."],
+  },
 ];
 
 export const WEST_GAPS: LocalGap[] = [
-  { agency: "Town of Castle Rock", state: "CO", looked_on: "2026-12-25", found: "The town's page on contracting refused Agora's reader, and no other copy of its rules was found.", url: "https://www.crgov.com/1675/Contract-with-the-Town" },
   { agency: "City of Commerce City", state: "CO", looked_on: "2026-12-25", found: "The city's page posts bids and gives no amounts. Its financial policies are on page 165 of the 2025 budget, which Agora hasn't read.", url: "https://www.c3gov.com/Business-Development/Bid-Postings-and-Procurement" },
   { agency: "City of Golden", state: "CO", looked_on: "2026-12-25", found: "The city's site turns automated readers away.", url: "https://www.cityofgolden.gov/" },
   { agency: "City of Lone Tree", state: "CO", looked_on: "2026-12-25", found: "The city's site asks automated readers not to use it.", url: "https://cityoflonetree.com/public-works/rfps-and-bids/" },
@@ -522,9 +569,6 @@ export const WEST_GAPS: LocalGap[] = [
   { agency: "Urban Drainage and Flood Control District", state: "CO", looked_on: "2026-12-25", found: "Now the Mile High Flood District. Only its rules for choosing construction contractors were found, not a purchasing policy.", url: "https://www.mhfd.org/files/92bff9bfa/Prequalified+Contractor+Information+Sheet.pdf" },
   { agency: "Apex Park and Recreation District", state: "CO", looked_on: "2026-12-25", found: "No purchasing policy was found on its site.", url: "https://apexprd.org/about/financial-legal-notices/" },
   { agency: "Foothills Park and Recreation District", state: "CO", looked_on: "2026-12-25", found: "Board minutes show contracts approved, and no policy or amount was found.", url: "https://www.ifoothills.org/april-28-2026-board-of-directors-meeting-minutes/" },
-  { agency: "Town of Gilbert", state: "AZ", looked_on: "2026-12-26", found: "A newspaper reports that the council raised its approval line from $100,000 to $150,000 on December 15, 2026. The town's own rules weren't read: its answers open only on a click.", url: "https://www.gilbertaz.gov/departments/finance-mgmt-services/purchasing-division/purchasing-faqs" },
-  { agency: "City of Peoria", state: "AZ", looked_on: "2026-12-25", found: "The city's page gives no amounts. The co-op S.A.V.E. lists it as a member as of September 25, 2026.", url: "https://www.peoriaaz.gov/government/departments/finance/materials-management" },
-  { agency: "City of Avondale", state: "AZ", looked_on: "2026-12-25", found: "The city's procurement code is on a site Agora can't read. The co-op S.A.V.E. lists it as a member as of September 25, 2026.", url: "https://www.avondaleaz.gov/government/departments/finance-budget/procurement/procurement-code" },
   { agency: "Mesa Public Schools", state: "AZ", looked_on: "2026-12-25", found: "The district's page gives no amounts of its own.", url: "https://departments.mpsaz.org/o/departments/page/purchasing/" },
   { agency: "Gilbert Public Schools", state: "AZ", looked_on: "2026-12-25", found: "The district's page gives no amounts and points to the state's rules.", url: "https://www.gilbertschools.net/about/purchasing" },
   { agency: "Deer Valley Unified School District", state: "AZ", looked_on: "2026-12-25", found: "The district posts a 2021 audit checklist, not its policy. It shows quotes from $10,000 and bids over $100,000, the state's lines.", url: "https://resources.finalsite.net/images/v1733168455/dvusdorg/avleugo4syc3gz4ipwmg/DeerValleyUSDUSFRCQ211.pdf" },

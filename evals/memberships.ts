@@ -1,0 +1,82 @@
+// Guard cases for the co-op table and the contracts agencies hold: the facts stay apart, a lead never counts as a yes, a
+// name missing from a list is never read as "not a member", and a short contract list is never read as a full one.
+
+import { contractsOf, CONTRACT_LISTS, HELD_CONTRACTS } from "../lib/agency-contracts";
+import { getGovernment } from "../lib/directory";
+import { FACTS, MEMBERSHIP_DATA, membershipsOf, metroAgencies, shownToBelong, type MembershipRow } from "../lib/memberships";
+import type { EntityType } from "../lib/types";
+import type { Case, Check } from "./cases";
+
+const is = <T>(what: string, test: (v: T) => boolean): Check => (r) => (test(r.result as T) ? null : `expected ${what}`);
+const of = (name: string, state = "TX", entity: EntityType = "municipality") => membershipsOf({ name, state, entity });
+const row = (rows: MembershipRow[], id: string) => rows.find((r) => r.coop.id === id);
+type Rows = Record<string, MembershipRow[]>;
+
+export const MEMBERSHIP_CASES: Case[] = [
+  {
+    id: "memberships.guard.facts-apart",
+    task: "rules_read",
+    title: "Each co-op fact stands on its own proof",
+    canned: {},
+    run: async () => ({ dallas: of("City of Dallas"), fw: of("City of Fort Worth"), bedford: of("City of Bedford"), none: of("City of Nowhere At All") }),
+    expect: [
+      is<Rows>("Dallas to have bought through TIPS without being shown as a member", (v) => {
+        const t = row(v.dallas, "coop_tips");
+        return t?.bought.status === "yes" && t.listed.status === "not_checked" && !shownToBelong(t);
+      }),
+      is<Rows>("Dallas's pending HGACBuy award to stay a lead", (v) => row(v.dallas, "coop_hgacbuy")?.bought.status === "lead"),
+      is<Rows>("the OMNIA purchase to count, though the co-op has no open list", (v) => row(v.dallas, "coop_omnia")?.bought.status === "yes" && row(v.dallas, "coop_omnia")?.listed.status === "not_checked"),
+      is<Rows>("Fort Worth to be on the 1GPA list, dated 2023", (v) => row(v.fw, "coop_1gpa")?.listed.as_of === "2023-08-28" && row(v.fw, "coop_1gpa")?.listed.status === "yes"),
+      is<Rows>("Texas DIR to come with who reported the sales", (v) => /Suppliers reported/.test(row(v.fw, "route_dir")?.bought.proof ?? "")),
+      is<Rows>("an unknown government to be unchecked, not missing from the lists", (v) => v.none.every((r) => r.listed.status !== "not_found" && !shownToBelong(r))),
+      is<Rows>("nobody to be shown as ordering correctly without a check", (v) => Object.values(v).flat().every((r) => r.ordered.status === "not_checked")),
+    ],
+  },
+  {
+    id: "memberships.guard.not-found",
+    task: "rules_read",
+    title: "A name missing from a list is never called a non-member",
+    canned: {},
+    run: async () => ({ dallas: of("City of Dallas"), arlington: of("City of Arlington"), aurora: of("City of Aurora", "CO") }),
+    expect: [
+      is<Rows>("not found on Choice Partners' list, with the date and the caution", (v) => {
+        const f = row(v.arlington, "coop_choice")?.listed;
+        return f?.status === "not_found" && f.as_of === "2026-11-14" && /doesn't show that it isn't a member/.test(f.proof);
+      }),
+      is<Rows>("Dallas not found on Tarrant County's list", (v) => row(v.dallas, "coop_tarrant")?.listed.status === "not_found"),
+      is<Rows>("a Colorado city to see no Texas programs", (v) => v.aurora.every((r) => !["route_dir", "route_smartbuy", "coop_txshare", "coop_tarrant", "coop_buyboard"].includes(r.coop.id))),
+      is<Rows>("no Texas law cited to a Colorado city", (v) => v.aurora.every((r) => !/Texas/.test(r.eligible.proof))),
+    ],
+  },
+  {
+    id: "memberships.guard.data",
+    task: "rules_read",
+    title: "Every recorded co-op fact has its proof and points at a real government",
+    canned: {},
+    run: async () => MEMBERSHIP_DATA,
+    expect: [
+      is<typeof MEMBERSHIP_DATA>("a link and a proof on every fact", (d) => d.facts.every((f) => /^https:\/\//.test(f.url) && f.proof.length > 5 && (FACTS as readonly string[]).includes(f.fact))),
+      is<typeof MEMBERSHIP_DATA>("only the five statuses, and leads marked as leads", (d) => d.facts.every((f) => ["yes", "no", "not_found", "lead"].includes(f.status) && (f.status === "lead") === (f.check === "lead"))),
+      is<typeof MEMBERSHIP_DATA>("no purchase counted when only the agenda was seen", (d) => d.facts.every((f) => f.status !== "yes" || !/vote (wasn't|not) checked/i.test(f.proof))),
+      is<typeof MEMBERSHIP_DATA>("every co-op and agency to exist", (d) => d.facts.every((f) => d.programs.some((p) => p.id === f.coop) && d.agencies.some((a) => a.id === f.agency))),
+      is<typeof MEMBERSHIP_DATA>("every directory record to exist", (d) => d.agencies.every((a) => a.directory.every((id) => getGovernment(id)))),
+      is<typeof MEMBERSHIP_DATA>("the 268 agencies checked by hand to be among the metro's", () => metroAgencies("dallas-fort-worth").length > 268),
+      is<typeof MEMBERSHIP_DATA>("TXShare never to be offered as a way into Sourcewell", (d) => /isn't a way into Sourcewell/.test(d.programs.find((p) => p.id === "coop_txshare")?.note ?? "")),
+    ],
+  },
+  {
+    id: "memberships.guard.contracts",
+    task: "rules_read",
+    title: "A short contract list always says what it leaves out",
+    canned: {},
+    run: async () => ({ county: contractsOf({ name: "Dallas County", state: "TX" }), plano: contractsOf({ name: "City of Plano", state: "TX" }), bedford: contractsOf({ name: "City of Bedford", state: "TX" }) }),
+    expect: [
+      is<Record<string, ReturnType<typeof contractsOf>>>("Dallas County's fuel contract with its supplier and dates", (v) => v.county.contracts.some((c) => c.number === "2026-021-7106" && c.end === "2031-09-14" && c.supplier === "Pinnacle Petroleum, Inc.")),
+      is<Record<string, ReturnType<typeof contractsOf>>>("Dallas County's list to be called partial", (v) => /isn't every contract/.test(v.county.caution)),
+      is<Record<string, ReturnType<typeof contractsOf>>>("Plano's empty list not to mean it has none", (v) => v.plano.contracts.length === 0 && /doesn't mean it has none/.test(v.plano.caution)),
+      is<Record<string, ReturnType<typeof contractsOf>>>("agenda items to say they are single items", (v) => v.bedford.contracts.length > 0 && /single agenda items/.test(v.bedford.caution)),
+      is<unknown>("a proposed contract never to read as approved", () => HELD_CONTRACTS.every((c) => !/vote not (checked|shown)/.test(c.vote) || c.status !== "approved")),
+      is<unknown>("a link on every contract and list, and none called complete", () => [...HELD_CONTRACTS, ...CONTRACT_LISTS].every((c) => /^https:\/\//.test(c.url)) && CONTRACT_LISTS.every((l) => l.complete !== "complete")),
+    ],
+  },
+];

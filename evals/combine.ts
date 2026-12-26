@@ -6,8 +6,9 @@ import { allRoutes } from "../lib/buy-routes";
 import { canBuy, type Bought, type Purchase } from "../lib/can-buy";
 import { EXTRA_RULES } from "../lib/extra-rules";
 import { STATE_LAW } from "../lib/local-rules";
-import { askerOf, stackOf } from "../lib/rule-lanes";
+import { askerOf, askersIn, ladderOf, stackOf } from "../lib/rule-lanes";
 import type { Who } from "../lib/route-facts";
+import { allStateRules } from "../lib/state-rules";
 import { legalRoutesOf, legalStates, programsOf } from "../lib/shared-routes";
 import type { EntityType } from "../lib/types";
 import handoff from "../seed/rules/handoff/texas.json";
@@ -93,6 +94,31 @@ export const COMBINE_CASES: Case[] = [
       is<{ read: number }>("all 64 read", (v) => v.read === 64),
       is<{ differ: string[] }>(`only the explained differences (${Object.keys(DIFFER).join(", ")})`, (v) => v.differ.join() === Object.keys(DIFFER).join()),
       is<{ silent: string[] }>("every “can't tell yet” names the missing fact and who has it", (v) => !v.silent.length),
+    ],
+  },
+  {
+    id: "combine.guard.pile",
+    task: "rules_read",
+    title: "The picture keeps every layer in view at every amount, in every state, and a contract meets a rule without hiding it",
+    canned: {},
+    run: async () => {
+      const grids = allStateRules().flatMap((s) => askersIn(s.code)).flatMap((asker) => [false, true].flatMap((grant) => [false, true].map((coop) => ({ key: `${asker.key}${grant ? "+grant" : ""}${coop ? "+coop" : ""}`, g: ladderOf({ asker, grant, coop }).grid }))));
+      const dallas = ladderOf({ asker: askerOf("tx.city-of-dallas")!, grant: false, coop: false }).grid;
+      const shared = ladderOf({ asker: askerOf("tx.city-of-dallas")!, grant: false, coop: true }).grid;
+      const row = (g: typeof dallas, id: string) => g.rows.find((r) => r.id === id)!.cells.map((c) => `${c.text}${c.met ? " (met)" : ""} x${c.span}`).join("; ");
+      return {
+        gaps: grids.filter(({ g }) => g.rows.length !== 4 || g.rows.some((r) => r.cells.some((c) => !c.text) || r.cells.reduce((n, c) => n + c.span, 0) !== g.columns.length)).map((x) => x.key).join(),
+        state: row(dallas, "state"),
+        local: row(dallas, "local"),
+        added: dallas.added.map((a) => `${a.label}, ${a.amount}`).join("; "),
+        met: row(shared, "state"),
+      };
+    },
+    expect: [
+      is<Record<string, string>>("four rows that each cover every amount, everywhere", (v) => v.gaps === ""),
+      is<Record<string, string>>("Dallas shows the state's bid and its own together", (v) => v.state === "No state bid x2; Formal bid x2" && v.local === "No quotes x1; Three quotes x1; Formal bid x2"),
+      is<Record<string, string>>("added steps carry their amounts", (v) => v.added === "Contact two certified small businesses, over $3,000, under $100,000; Form 1295, from $1,000,000"),
+      is<Record<string, string>>("on a contract the state's bid is still there, met by the contract", (v) => v.met.endsWith("Formal bid (met) x2")),
     ],
   },
   {

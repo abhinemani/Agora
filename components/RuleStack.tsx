@@ -5,7 +5,7 @@
 import Link from "next/link";
 import type { ReactNode } from "react";
 import { CONTRACT_CHECKS } from "@/lib/answers";
-import { homeRuleLine, type Lane, type LaneId, type Need, type Span, type Stack } from "@/lib/rule-lanes";
+import { addedTitle, homeRuleLine, isAdded, type Lane, type LaneId, type Need, type Span, type Stack } from "@/lib/rule-lanes";
 import type { RuleLine } from "@/lib/rule-map";
 import { stateRule } from "@/lib/state-rules";
 import type { CheckSource } from "@/lib/types";
@@ -96,30 +96,13 @@ function LaneRow({ lane, total, decides }: { lane: Lane; total: number; decides:
           <span className="eyebrow block text-base-darker">{LEVEL[lane.id]}</span>
           <span className="block text-body-sm font-bold text-ink">{lane.name}</span>
         </h3>
-        {decides && <span className="shrink-0 bg-primary px-2 py-0.5 text-ui-4xs font-bold text-white">Decides</span>}
+        {decides && <span className="shrink-0 bg-primary px-2 py-0.5 text-ui-4xs font-bold text-white">Strictest</span>}
       </div>
       <Bar lane={lane} total={total} />
       <p className="max-w-[65ch] text-ui-xs leading-relaxed text-ink">{lane.why}</p>
       {lane.doubt && <p className="mt-1 max-w-[65ch] text-ui-2xs font-bold text-ink">Check this figure before relying on it.</p>}
       <Words source={lane.source} />
     </li>
-  );
-}
-
-/** The three lanes on their own, with no purchase marked: where each level of rules asks for more. */
-export function LaneBars({ lanes }: { lanes: Lane[] }) {
-  return (
-    <ol className="divide-y divide-base-lighter border border-base-light bg-white">
-      {lanes.map((l) => (
-        <li key={l.id} data-lane={l.id} className="px-4 pb-1 pt-4 sm:px-6">
-          <h3 className="text-body-sm font-bold text-ink">
-            <span className="eyebrow block text-base-darker">{LEVEL[l.id]}</span>
-            {l.name}
-          </h3>
-          <Bar lane={l} total={null} />
-        </li>
-      ))}
-    </ol>
   );
 }
 
@@ -168,7 +151,7 @@ function Takes({ stack, coop }: { stack: Stack; coop: boolean }) {
   const rows: { tags: string[]; title: string; text: ReactNode; source?: CheckSource | null; proof?: string | null }[] = [];
   if (answer.guess) rows.push({ tags: ["Local"], title: "Ask whether quotes are needed", text: "Nothing Agora has read asks for quotes at this price. The agency's own rules might, and Agora hasn't read them." });
   else if (!barred) rows.push({ tags: coop ? ["Contract"] : decides.length ? decides.map((d) => LEVEL[d]) : asker.read ? ["Local"] : ["Typical"], title: stack.takes.title, text: stack.takes.text });
-  const more = (tag: string, ls: RuleLine[]) => ls.filter((l) => ADDS.test(l.id) || (l.id.startsWith("also-") && l.status !== "info")).forEach((l) => rows.push({ tags: [tag], title: ADD_TITLE[l.id] ?? l.label, text: l.text, source: l.source, proof: l.proof }));
+  const more = (tag: string, ls: RuleLine[]) => ls.filter(isAdded).forEach((l) => rows.push({ tags: [tag], title: addedTitle(l), text: l.text, source: l.source, proof: l.proof }));
   if (barred) rows.push(...[...lines.state, ...lines.federal].filter((l) => l.status === "blocked").map((l) => ({ tags: [l.layer === "money" ? "Federal" : "State"], title: l.label, text: l.text, source: l.source })), ...answer.needs.map((n) => ({ tags: ["Instead"], title: "Another way", text: n })));
   else {
     more("Local", lines.local.filter((l) => l.layer !== "approval"));
@@ -295,9 +278,6 @@ function Shared({ stack, viaHref }: { stack: Stack; viaHref: (id: string | null)
 const FIT_RANK = { yes: 0, check: 1, no: 2 };
 
 /** The rule map's lines that add a step of their own. The others are the amounts, which the lanes already show. */
-const ADDS = /coop|contract-ask|money-clauses|thing-exempt|^(dc-pricing|tx-1295|az-cancel|az-everify|az-israel)$/;
-const ADD_TITLE: Record<string, string> = { "contract-ask": "Check the contract", "coop-unread": "Ask about co-ops" };
-
 export function Words({ source }: { source: CheckSource | null }) {
   if (!source) return null;
   return (

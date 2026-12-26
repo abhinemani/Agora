@@ -36,6 +36,8 @@ Everything below is merged to `main` and deployed on Railway. Each batch passed 
 
 **The home page as an easy button** (December 24, 2026). The page now shows the answer rather than a price comparison, puts the agency beside the search box, says "compliant" rather than "lawful", and carries examples that end in different answers. The menu went from eight links to four. The drafting extras are gone (the grid and the corner marks stay), and the stylesheet has one button color, a 12px floor and no hard-coded colors (README, the design section).
 
+**Co-op memberships and contracts** (December 26, 2026). `lib/memberships.ts` says which co-ops a government can use and how Agora knows, with five facts kept apart, and `lib/agency-contracts.ts` holds contracts agencies already have. Dallas-Fort Worth is the first region. Still to do there: whole member lists instead of the region's names, TXShare, TIPS and OMNIA (no open list found), Arlington's and the North Texas Municipal Water District's contract lists, and Dallas County's bids from earlier years.
+
 **The co-op directory.** It holds 121,810 governments, one record each. 60,227 are on at least one co-op roster, and 45,574 are tied to a permanent federal ID (Census, NCES district or IPEDS college). The rosters come from Sourcewell, HGACBuy, E&I, COSTARS, BuyBoard (Texas and National), Mohave, Choice Partners and 1GPA (an August 2023 snapshot). County offices point to their county.
 
 **The co-op catalog.** 13 co-ops' public contract directories: 31,930 supplier contracts, 22,778 companies, 46,568 products. GSA contracts are described by their schedule categories (SINs), with a flag for whether cities may use them.

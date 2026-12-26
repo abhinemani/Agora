@@ -4,6 +4,7 @@
 
 import type { Metadata } from "next";
 import Link from "next/link";
+import { AgencyShared } from "@/components/AgencyShared";
 import { AgencyBox, KeepAgency } from "@/components/AgencyBox";
 import { BuyLadder } from "@/components/BuyLadder";
 import { RuleStack } from "@/components/RuleStack";
@@ -106,6 +107,8 @@ export default async function BuyPage({ searchParams }: { searchParams: Search }
       {asker && !one_purchase && (
         <BuyLadder ladder={ladderOf({ asker, grant, coop })} grant={grant} coop={coop} {...swap} rulesHref={`${PATH}/rules${who ? `?who=${encodeURIComponent(who)}` : ""}`} keep={!own && asker.named ? <KeepAgency buyer={{ name: asker.name, state: asker.state, entity_type: asker.entity, population: null, ...(asker.key.startsWith("gov_") ? { directory_id: asker.key } : {}) }} /> : undefined} />
       )}
+
+      {asker?.named && !one_purchase && <AgencyShared who={{ name: asker.name, state: asker.state, entity: asker.entity }} said={asker.said} />}
 
       {asker && (
         <section id="check" className="scroll-mt-20">

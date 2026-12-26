@@ -311,7 +311,7 @@ export const DFW_POLICIES: LocalPolicy[] = [
       { id: "ntta-coop", kind: "coop", from: null, above: false, text: "The authority can use co-ops and state contracts that were advertised and awarded in competition.", quote: "Cooperative purchasing can occur through inter-local agreements, state contracts, cooperative purchasing programs, and purchases made under a program that by statute meets all state procurement requirements. The NTTA will undertake cooperative purchasing when it is in the NTTA's best interest and to the extent allowed by law.", source: doc("North Texas Tollway Authority procurement policy", "https://www.ntta.org/sites/default/files/2022-10/Procurement%20Policy.pdf", "May 20, 2020", "official") },
     ],
     missing: [],
-    notes: ["The policy dates from 2020. The authority's November 2026 vendor guide repeats the same amounts."],
+    notes: ["The policy dates from 2020. The authority's November 2026 vendor guide repeats the same amounts.", "Two of the three quotes come from minority-owned, women-owned or disadvantaged businesses, or the department shows why they couldn't."],
   },
   {
     agency: "Kaufman County", state: "TX", entity: "county", metro: "Dallas", read_on: "2026-12-26", main: once("Kaufman County Purchasing Policies and Procedures Manual", "https://www.kaufmancounty.net/DocumentCenter/View/9910/Kaufman-County-Purchasing-Policy---121625", "December 16, 2025"),

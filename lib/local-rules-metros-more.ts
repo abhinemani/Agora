@@ -132,7 +132,7 @@ export const METRO_MORE_POLICIES: LocalPolicy[] = [
       { id: "mpl-formal", kind: "formal", from: 175_000, above: true, text: "Over $175,000, Minneapolis takes sealed bids for goods, general services and construction.", quote: "Contracts over $175,000: | Contracts for goods and general services (including construction) require a formal sealed Call for Bids", source: read("City of Minneapolis, A Guide to Doing Business with the City", "https://www.minneapolismn.gov/media/-www-content-assets/documents/Doing-Business-with-the-City-Guide_July-2024_Final.pdf", "July 2024") },
     ],
     missing: ["Who approves by amount, and whether the city can use co-ops. This is the city's guide for vendors, not its policy."],
-    notes: [],
+    notes: ["Up to $175,000, the city asks small businesses in its Target Market Program first, when at least three offer what it needs.", "Professional services over $175,000 go through a request for proposals."],
   },
   {
     agency: "City of Saint Paul", aka: ["City of St. Paul", "St Paul"], state: "MN", entity: "municipality", metro: "Minneapolis-St. Paul", read_on: "2026-12-26", main: read("City of Saint Paul Bidding page", "https://www.stpaul.gov/departments/human-rights-equal-economic-opportunity/procurement/bidding", "January 5, 2026"),
@@ -544,11 +544,12 @@ export const METRO_MORE_POLICIES: LocalPolicy[] = [
       { id: "jcm-small", kind: "discretion", from: 0, above: false, text: "At $5,000 or less, the county needs no competitive bidding.", quote: "Competitive bidding shall not be required on any purchase in the amount of five thousand dollars ($5,000) or less", source: read("Jackson County Code, chapter 10, Purchasing", "https://jacksongov.org/files/sharedassets/public/v/1/our-county/county-code/10-purchasing-7-10-24.pdf", "July 10, 2024") },
       { id: "jcm-three", kind: "quotes", from: 5_000, above: true, quotes: 3, text: "Over $5,000 and up to $25,000, the county gets at least three competitive bids.", quote: "At least three (3) competitive bids shall be obtained.", source: read("Jackson County Code, chapter 10, Purchasing", "https://jacksongov.org/files/sharedassets/public/v/1/our-county/county-code/10-purchasing-7-10-24.pdf", "July 10, 2024") },
       { id: "jcm-formal", kind: "formal", from: 25_000, above: true, text: "Over $25,000, the county takes formal bids.", quote: "when the estimated cost exceeds twenty-five thousand dollars ($25,000)", source: read("Jackson County Code, chapter 10, Purchasing", "https://jacksongov.org/files/sharedassets/public/v/1/our-county/county-code/10-purchasing-7-10-24.pdf", "July 10, 2024") },
+      { id: "jcm-legislature", kind: "approval", from: 25_000, above: true, who: "County Legislature", elected: true, route: "open", text: "The County Legislature votes on a contract over $25,000 that was formally bid.", quote: "the purchase may be authorized by the affirmative vote of a majority of the members of the County Legislature", source: read("Jackson County Code, chapter 10, Purchasing", "https://jacksongov.org/files/sharedassets/public/v/1/our-county/county-code/10-purchasing-7-10-24.pdf", "July 10, 2024") },
       { id: "jcm-coop", kind: "coop", from: null, above: false, text: "The county can use other governments' fixed-price contracts when they beat local prices. Over $25,000, the County Legislature approves.", quote: "more advantageous to the County than local market prices for like items.", source: read("Jackson County Code, chapter 10, Purchasing", "https://jacksongov.org/files/sharedassets/public/v/1/our-county/county-code/10-purchasing-7-10-24.pdf", "July 10, 2024") },
       { id: "jcm-legcoop", kind: "approval", from: 25_000, above: true, who: "County Legislature", elected: true, route: "coop", text: "The County Legislature approves a purchase over $25,000 made through another government's contract.", quote: "Before a purchase is made pursuant to this subsection which has a purchase price in excess of twenty-five thousand dollars ($25,000), the Director of Finance and Purchasing shall submit the purchase to the County Legislature for approval and the purchase shall only be effective upon legislative approval.", source: read("Jackson County Code, chapter 10, Purchasing", "https://jacksongov.org/files/sharedassets/public/v/1/our-county/county-code/10-purchasing-7-10-24.pdf", "July 10, 2024") },
     ],
-    missing: ["Whether the County Legislature also votes on contracts that were bid."],
-    notes: [],
+    missing: [],
+    notes: ["A supplier in the county must be on its tax rolls and owe it no taxes.", "The $5,000 line counts everything alike bought from one supplier within a year."],
   },
   // Las Vegas
   {

@@ -3,6 +3,7 @@
 
 import { catalogIndex } from "../lib/catalog";
 import { contractsOf, CONTRACT_LISTS, hasEnded, HELD_CONTRACTS } from "../lib/agency-contracts";
+import { getDb } from "../lib/db";
 import { getGovernment } from "../lib/directory";
 import { FACTS, MEMBER_LISTS, MEMBERSHIP_DATA, membershipsOf, metroAgencies, shownToBelong, type MembershipRow } from "../lib/memberships";
 import { programOf } from "../lib/shared-routes";
@@ -97,8 +98,8 @@ export const MEMBERSHIP_CASES: Case[] = [
     task: "rules_read",
     title: "A contract that has ended, or that nobody can say what it is for, is never offered as a way to buy",
     canned: {},
-    run: async (fx) => {
-      const ways = (name: string, state: string, entity: EntityType, item: string) => waysToGet(fx.db, { asker: { state, name, key: "", said: "it", read: true, entity, population: null, named: true } as Asker, item, total: 40_000, grant: false });
+    run: async () => {
+      const ways = (name: string, state: string, entity: EntityType, item: string) => waysToGet(getDb(), { asker: { state, name, key: "", said: "it", read: true, entity, population: null, named: true } as Asker, item, total: 40_000, grant: false });
       return {
         chandler: contractsOf({ name: "City of Chandler", state: "AZ" }, "2026-12-26"),
         // Tarrant County's list is from July 2024 and every end date on it has passed. Its members may use its contracts.

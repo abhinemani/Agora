@@ -4649,43 +4649,61 @@
    },
    "local": {
     "status": "read",
-    "read_on": "2026-12-25",
+    "read_on": "2026-12-26",
     "looked_on": null,
     "found": null
    },
    "limits": [
     {
-     "amount": "Up to $250,000",
+     "amount": "Under $10,000",
      "from": 0,
-     "needs": "Quotes",
+     "needs": "No quotes needed",
      "set_by": [
       "local"
      ],
      "approver": null
     },
     {
-     "amount": "Over $250,000",
+     "amount": "From $10,000, up to $250,000",
+     "from": 10000,
+     "needs": "Three quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $250,000, under $5,000,000",
      "from": 250000,
      "needs": "A formal bid",
      "set_by": [
       "local"
      ],
      "approver": null
+    },
+    {
+     "amount": "$5,000,000 or more",
+     "from": 5000000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": "Board of trustees"
     }
    ],
    "local_rules": [
     {
      "id": "policy:jhs-small",
      "topic": "amount",
-     "text": "Up to $250,000, the system uses its small purchase process.",
+     "text": "Under $10,000, the buyer decides whether to compare prices.",
      "from": null,
      "above": false,
      "quotes": null,
      "approver": null,
-     "quote": "Any procurement of goods and services, including professional services, not exceeding an aggregate total of $250,000",
+     "quote": "Verbal or written competition for small purchases under $10,000 is at the discretion of the Procurement Officer/Specialist.",
      "cite": null,
      "url": "https://storage.googleapis.com/jackson-library/procurement/procurement-regulation.pdf",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:jhs-coop",
@@ -4698,7 +4716,176 @@
      "quote": "The Trust may participate in, sponsor, conduct, or administer a cooperative purchasing agreement",
      "cite": null,
      "url": "https://storage.googleapis.com/jackson-library/procurement/procurement-regulation.pdf",
-     "read": "once"
+     "read": "checked"
+    },
+    {
+     "id": "route:jhs-waiver",
+     "topic": "special",
+     "text": "Competition can be waived when only one source has it, when patient care can't be given without it, when the system has made it standard, or when another public body already awarded the contract without competing it.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The board approves one of $250,000 or more.",
+     "quote": "A contract may be awarded without competitive bids or proposals in accordance with this Section.",
+     "cite": "Policy 248, VII.A.1",
+     "url": "https://storage.googleapis.com/jackson-library/procurement/procurement-regulation.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:jhs-emergency",
+     "topic": "special",
+     "text": "Senior officers can authorize an emergency purchase of what the emergency needs right away.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The finance chief and the operating chief approve up to $500,000, and the finance chief and the chief executive above it. The board ratifies $250,000 or more afterward.",
+     "quote": "The Emergency Procurement shall be limited to those goods, services or construction items necessary to meet the immediate emergency",
+     "cite": "Policy 248, VII.B.1(a)",
+     "url": "https://storage.googleapis.com/jackson-library/procurement/procurement-regulation.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:jhs-coop-contract",
+     "topic": "contract",
+     "text": "The trust can buy on a contract made with, or opened up by, other public bodies.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The board approves $5,000,000 or more.",
+     "quote": "open-ended public procurement unit contracts that are made available to other entities",
+     "cite": "Policy 248, V.F.2",
+     "url": "https://storage.googleapis.com/jackson-library/procurement/procurement-regulation.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:jhs-gpo",
+     "topic": "contract",
+     "text": "The trust buys through group purchasing organizations and calls it a best practice for hospitals.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The board approves $5,000,000 or more, by two thirds.",
+     "quote": "The Trust recognizes purchases made through Group Purchasing Organizations as a best practice in hospital purchasing nationwide",
+     "cite": "Policy 248, V.G.1",
+     "url": "https://storage.googleapis.com/jackson-library/procurement/procurement-regulation.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:jhs-small-once",
+     "topic": "amount",
+     "text": "A one-time purchase under $10,000 is outside the regulation.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "All one-time non-recurring purchases under $10,000",
+     "cite": "Policy 248, II.B.2(ee)",
+     "url": "https://storage.googleapis.com/jackson-library/procurement/procurement-regulation.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:jhs-utilities",
+     "topic": "exempt",
+     "text": "Utility services and postage are outside the regulation.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Utility Services",
+     "cite": "Policy 248, II.B.2(o)",
+     "url": "https://storage.googleapis.com/jackson-library/procurement/procurement-regulation.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:jhs-dues",
+     "topic": "exempt",
+     "text": "Membership dues, job training and subscriptions are outside the regulation.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Dues, memberships and registration fees and associated membership materials in trade and professional organizations",
+     "cite": "Policy 248, II.B.2(i), (k), (l)",
+     "url": "https://storage.googleapis.com/jackson-library/procurement/procurement-regulation.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:jhs-marketing",
+     "topic": "exempt",
+     "text": "Advertisements and marketing agreements are outside the regulation.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Marketing Service Agreements",
+     "cite": "Policy 248, II.B.2(m), (aa)",
+     "url": "https://storage.googleapis.com/jackson-library/procurement/procurement-regulation.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:jhs-experts",
+     "topic": "exempt",
+     "text": "Expert consultants and lawyers hired for the trust are outside the regulation.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The board approves expert consultants over $250,000.",
+     "quote": "Services provided by Expert Consultants including, but not limited to, those rendered by arbitrators, hearing officers, experts, and counsel",
+     "cite": "Policy 248, II.B.2(x)",
+     "url": "https://storage.googleapis.com/jackson-library/procurement/procurement-regulation.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:jhs-events",
+     "topic": "exempt",
+     "text": "Performers, speakers, works of art and events at hotels or restaurants are outside the regulation.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Entertainers, performers, speakers, and works of art",
+     "cite": "Policy 248, II.B.2(u), (v)",
+     "url": "https://storage.googleapis.com/jackson-library/procurement/procurement-regulation.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:jhs-banking",
+     "topic": "exempt",
+     "text": "Banking and card processing agreements are outside the regulation.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Banking Services and/or Credit Card Merchant Service Agreements",
+     "cite": "Policy 248, II.B.2(bb)",
+     "url": "https://storage.googleapis.com/jackson-library/procurement/procurement-regulation.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:jhs-county",
+     "topic": "contract",
+     "text": "Services that Miami-Dade County provides are outside the regulation.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Services provided by Miami-Dade County",
+     "cite": "Policy 248, II.B.2(e)",
+     "url": "https://storage.googleapis.com/jackson-library/procurement/procurement-regulation.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:jhs-three",
+     "topic": "amount",
+     "text": "From $10,000 to $250,000, the system asks at least three vendors for quotes. Over $25,000 the quotes are in writing.",
+     "from": 10000,
+     "above": false,
+     "quotes": 3,
+     "approver": null,
+     "quote": "no less than three (3) vendors shall be solicited to submit verbal or written quotations.",
+     "cite": null,
+     "url": "https://storage.googleapis.com/jackson-library/procurement/procurement-regulation.pdf",
+     "read": "checked"
     },
     {
      "id": "policy:jhs-formal",
@@ -4711,7 +4898,20 @@
      "quote": "the estimated amount of the procurement exceeds $250,000",
      "cite": null,
      "url": "https://storage.googleapis.com/jackson-library/procurement/procurement-regulation.pdf",
-     "read": "once"
+     "read": "checked"
+    },
+    {
+     "id": "policy:jhs-board",
+     "topic": "approve",
+     "text": "Contracts from $5,000,000 go to the trust's board, by its purchasing report. Without competition, that starts at $250,000.",
+     "from": 5000000,
+     "above": false,
+     "quotes": null,
+     "approver": "Board of trustees",
+     "quote": "Competitive Award [Threshold $5,000,000]",
+     "cite": null,
+     "url": "https://storage.googleapis.com/jackson-library/procurement/procurement-regulation.pdf",
+     "read": "checked"
     }
    ],
    "disagreements": [],
@@ -4739,7 +4939,7 @@
      "url": "https://storage.googleapis.com/jackson-library/procurement/procurement-regulation.pdf",
      "dated": "February 19, 2026",
      "saved_as": "research/documents/miami/jackson-health-system-public-health-trust-of-miami-procurement-regulation-policy-no-248.pdf",
-     "read": "once"
+     "read": "checked"
     },
     {
      "label": "Another page to save by hand",
@@ -4762,8 +4962,6 @@
    },
    "notes": [],
    "missing": [
-    "The exact words on quotes. The research reads the officer deciding under $10,000, and at least three suppliers asked from $10,000 to $250,000.",
-    "The exact words on the board. The research reads its approval starting at $5,000,000.",
     "Another page to save by hand. Save by hand. Found by search, not read. The site's reader rules were not checked",
     "Another page to save by hand. Save by hand. Found by search, not read. The site's reader rules were not checked"
    ],

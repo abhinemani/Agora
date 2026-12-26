@@ -1317,6 +1317,20 @@
   },
   "mts-small-2": {
    "quotes": 3
+  },
+  "oco-services": {
+   "quotes": 1,
+   "buys": "services"
+  },
+  "jhs-small-once": {
+   "quotes": 0
+  },
+  "ocf-small-business": {
+   "quotes": 0
+  },
+  "fno-services": {
+   "quotes": 3,
+   "buys": "services"
   }
  },
  "only": {

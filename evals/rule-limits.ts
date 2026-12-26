@@ -912,4 +912,36 @@ export const RULE_LIMIT_CASES: Case[] = [
       is<S>("each saved document listed once in the reading record", (v) => v.log === "true"),
     ],
   },
+  {
+    id: "limits.guard.saved-documents-two",
+    task: "rules_read",
+    title: "The second batch of saved documents gives six agencies their bid lines and exceptions from their own manuals",
+    canned: {},
+    run: async () => {
+      const fl = gov("Orange County", "FL", "county");
+      const ca = gov("Orange County", "CA", "county");
+      const jhs = gov("Jackson Health System", "FL", "special_district");
+      const sj = gov("St. Johns County", "FL", "county");
+      const fno = gov("City of Fresno", "CA");
+      const at = (who: Who, item: string, total: number, id: string) => fitOf(who, item, total, id)?.fit ?? "none";
+      const line = (agency: string, state: string, id: string) => LOCAL_POLICIES.find((p) => p.agency === agency && p.state === state)?.rules.find((r) => r.id === id)?.from;
+      const shared: [Who, string][] = [[fl, "ocf-coop-contract"], [ca, "oco-coop-contract"], [jhs, "jhs-coop-contract"], [sj, "sjfl-coop-contract"], [fno, "fno-coop-contract"]];
+      return {
+        certified: [190_000, 190_001].map((n) => at(fl, "certified small businesses", n, "ocf-small-business")).join(),
+        apart: [at(ca, "office chairs", 60_000, "ocf-coop-contract"), at(fl, "office chairs", 60_000, "oco-coop-contract"), at(gov("City of Orlando", "FL"), "office chairs", 60_000, "ocf-coop-contract")].join(),
+        coops: shared.map(([who, id]) => at(who, "office chairs", 60_000, id)).join(),
+        dues: [at(sj, "conferences", 60_000, "sjfl-dues"), at(sj, "office chairs", 60_000, "sjfl-dues")].join(),
+        services: [at(fno, "tree trimming", 30_000, "fno-services"), at(fno, "tree trimming", 50_000, "fno-services")].join(),
+        lines: [line("Orange County", "FL", "ocf-formal"), line("Orange County", "FL", "ocf-board"), line("City of Fresno", "CA", "fno-formal"), line("St. Johns County", "FL", "sjfl-board"), line("Memphis-Shelby County Schools", "TN", "msc-formal")].join(),
+      };
+    },
+    expect: [
+      is<S>("Orange County, Florida, to buy straight from a certified small business up to $190,000", (v) => /^(if|open),closed$/.test(v.certified!)),
+      is<S>("the two Orange Counties and Orlando kept apart", (v) => v.apart === "none,none,none"),
+      is<S>("each agency's own rule on co-ops", (v) => !/none|closed/.test(v.coops!)),
+      is<S>("an exemption for conferences and none for chairs", (v) => /^(if|open),none$/.test(v.dues!)),
+      is<S>("Fresno's quotes for a simple service to stop at $50,000", (v) => /^(if|open),closed$/.test(v.services!)),
+      is<S>("the lines each manual prints", (v) => v.lines === "190000,500000,177000,500000,25000"),
+    ],
+  },
 ];

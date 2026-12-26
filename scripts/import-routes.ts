@@ -28,6 +28,8 @@ interface Line {
 }
 interface Raw {
   gov: string;
+  /** Needed only where governments in two states share the name. */
+  state?: string;
   id: string;
   path: string;
   name: string;
@@ -138,7 +140,10 @@ for (const f of readdirSync(folder).filter((x) => x.endsWith(".json") && x !== "
     const at = r.gov.match(/^(.+?)(?: (cities|counties|schools|water districts|special districts|state agencies|colleges))?$/)!;
     const wide = STATES[at[1]] ? at : null;
     const agency = NAMES[r.gov] ?? r.gov;
-    const local = LOCAL_POLICIES.find((p) => p.agency === agency);
+    // Two states can each have an Orange County, so a shared name needs the record's own state.
+    const named = LOCAL_POLICIES.filter((p) => p.agency === agency && (!raw.state || p.state === raw.state));
+    const local = named[0];
+    if (!wide && new Set(named.map((p) => p.state)).size > 1) bad.push(`${r.id}: ${r.gov} is in ${[...new Set(named.map((p) => p.state))].join(" and ")}; give the record a state`);
     if (!wide && !local) bad.push(`${r.id}: no such government, ${r.gov}`);
     if (r.how !== "excerpt") {
       for (const l of [r, ...r.conditions, ...r.limits, ...r.papers, ...(r.approver ? [r.approver] : [])]) {

@@ -3745,7 +3745,7 @@ Fresno,CA,City of Clovis,municipality,127993,not_found,0,CA municipality,Sourcew
 Fresno,CA,City of Coalinga,municipality,16722,not_looked,0,CA municipality,Sourcewell,gov_ca_coalinga
 Fresno,CA,City of Firebaugh,municipality,8424,not_looked,0,CA municipality,Sourcewell,gov_ca_firebaugh
 Fresno,CA,City of Fowler,municipality,7470,not_looked,0,CA municipality,Sourcewell,gov_ca_fowler
-Fresno,CA,City of Fresno,municipality,550105,read,5,CA municipality,Sourcewell; BuyBoard National; HGACBuy,gov_ca_fresno
+Fresno,CA,City of Fresno,municipality,550105,read,11,CA municipality,Sourcewell; BuyBoard National; HGACBuy,gov_ca_fresno
 Fresno,CA,City of Huron,municipality,6737,not_looked,0,CA municipality,Sourcewell,gov_ca_huron
 Fresno,CA,City of Kerman,municipality,17497,not_looked,0,CA municipality,Sourcewell; HGACBuy,gov_ca_kerman
 Fresno,CA,City of Madera,municipality,69094,not_looked,0,CA municipality,Sourcewell; BuyBoard National; HGACBuy,gov_ca_madera
@@ -4634,7 +4634,7 @@ Jacksonville,FL,Jacksonville Electric Authority,special_district,,not_found,0,FL
 Jacksonville,FL,Jacksonville Transportation Authority,special_district,,read,6,FL special_district,Sourcewell,gov_fl_jacksonville-transportation-authority
 Jacksonville,FL,Nassau County,county,104376,not_looked,0,FL county,Sourcewell; HGACBuy,gov_fl_nassau-county
 Jacksonville,FL,Nassau County School District,school_district,12746,not_looked,0,FL school_district,Sourcewell; E&I Cooperative Services,gov_fl_nassau-county-school-district
-Jacksonville,FL,Saint Johns County,county,334928,read,4,FL county,Sourcewell; BuyBoard National,gov_fl_st-johns-county
+Jacksonville,FL,Saint Johns County,county,334928,read,15,FL county,Sourcewell; BuyBoard National,gov_fl_st-johns-county
 Jacksonville,FL,Saint Johns County School District,school_district,51434,not_looked,0,FL school_district,Sourcewell; BuyBoard National; E&I Cooperative Services,gov_fl_st-johns-county-school-district
 Jacksonville,FL,Town of Baldwin,municipality,1385,not_looked,0,FL municipality,Sourcewell,gov_fl_baldwin
 Jacksonville,FL,Town of Callahan,municipality,1785,not_looked,0,FL municipality,,gov_fl_callahan
@@ -5220,7 +5220,7 @@ Los Angeles,CA,City of Yorba Linda,municipality,66489,not_looked,0,CA municipali
 Los Angeles,CA,Claremont Unified School District,school_district,6261,not_looked,0,CA school_district,Sourcewell; E&I Cooperative Services,gov_ca_claremont-usd
 Los Angeles,CA,Coast Community College District,higher_education,43081,checking,0,CA higher_education,Sourcewell; Choice Partners; E&I Cooperative Services,gov_ca_coast-community-college-district
 Los Angeles,CA,Compton Unified School District,school_district,16738,not_looked,0,CA school_district,Sourcewell; E&I Cooperative Services,gov_ca_compton-usd
-Los Angeles,CA,County of Orange,county,3170435,read,5,CA county,Sourcewell; HGACBuy; E&I Cooperative Services,gov_ca_orange-county
+Los Angeles,CA,County of Orange,county,3170435,read,10,CA county,Sourcewell; HGACBuy; E&I Cooperative Services,gov_ca_orange-county
 Los Angeles,CA,Covina-Valley Unified School District,school_district,11143,not_looked,0,CA school_district,Sourcewell; BuyBoard National; E&I Cooperative Services,gov_ca_covina-valley-usd
 Los Angeles,CA,Culver City Unified School District,school_district,6717,not_looked,0,CA school_district,Sourcewell; BuyBoard National,gov_ca_culver-city-usd
 Los Angeles,CA,Cypress School District,school_district,3319,not_looked,0,CA school_district,Sourcewell,gov_ca_cypress-school-district
@@ -5284,7 +5284,7 @@ Los Angeles,CA,Norwalk-La Mirada Unified School District,school_district,15052,n
 Los Angeles,CA,Ocean View,school_district,6868,not_looked,0,CA school_district,,gov_ca_ocean-view
 Los Angeles,CA,Orange County Department of Education,school_district,2551,not_looked,0,CA school_district,Sourcewell,gov_ca_orange-county-department-of-education
 Los Angeles,CA,Orange County Fire Authority,special_district,,read,5,CA special_district,Sourcewell; HGACBuy,gov_ca_orange-county-fire-authority
-Los Angeles,CA,Orange County Transportation Authority,special_district,,read,5,CA special_district,Sourcewell,gov_ca_orange-county-transportation-authority
+Los Angeles,CA,Orange County Transportation Authority,special_district,,read,12,CA special_district,Sourcewell,gov_ca_orange-county-transportation-authority
 Los Angeles,CA,Orange Unified School District,school_district,24266,not_looked,0,CA school_district,Sourcewell,gov_ca_orange-usd
 Los Angeles,CA,Palmdale School District,school_district,17935,not_looked,0,CA school_district,Sourcewell; Choice Partners,gov_ca_palmdale-school-district
 Los Angeles,CA,Palos Verdes Peninsula Unified School District,school_district,10393,not_looked,0,CA school_district,Sourcewell; BuyBoard National,gov_ca_palos-verdes-peninsula-usd
@@ -5686,7 +5686,7 @@ Memphis,TN,Fayette County Schools,school_district,3195,not_looked,0,TN school_di
 Memphis,TN,Germantown Municipal School District,school_district,6028,not_looked,0,TN school_district,Sourcewell; BuyBoard National,gov_tn_germantown-board-of-education
 Memphis,TN,Lakeland School System,school_district,2339,not_looked,0,TN school_district,Sourcewell; BuyBoard National,gov_tn_lakeland-school-system
 Memphis,TN,Memphis Area Transit Authority,special_district,,read,4,TN special_district,Sourcewell,gov_tn_memphis-area-transit-authority
-Memphis,TN,Memphis-Shelby County Schools,school_district,110057,read,4,TN school_district,Sourcewell; BuyBoard National; Choice Partners; 1GPA; E&I Cooperative Services,gov_tn_memphis-shelby-county-schools
+Memphis,TN,Memphis-Shelby County Schools,school_district,110057,read,9,TN school_district,Sourcewell; BuyBoard National; Choice Partners; 1GPA; E&I Cooperative Services,gov_tn_memphis-shelby-county-schools
 Memphis,TN,Millington Municipal Schools,school_district,2646,not_looked,0,TN school_district,Sourcewell; BuyBoard National,gov_tn_millington-municipal-schools
 Memphis,TN,Shelby County,county,910530,read,2,TN county,Sourcewell; BuyBoard National,gov_tn_shelby-county
 Memphis,TN,Tipton County,county,62187,not_looked,0,TN county,Sourcewell; HGACBuy,gov_tn_tipton-county
@@ -5763,7 +5763,7 @@ Miami,FL,City of Weston,municipality,70674,not_looked,0,FL municipality,Sourcewe
 Miami,FL,City of Wilton Manors,municipality,11788,not_looked,0,FL municipality,Sourcewell,gov_fl_wilton-manors
 Miami,FL,Fort Lauderdale-Hollywood International Airport,special_district,,not_found,0,FL special_district,,fl.fort-lauderdale-hollywood-international-airport
 Miami,FL,Health Care District of Palm Beach County,special_district,,not_found,0,FL special_district,Sourcewell,gov_fl_health-care-district-of-palm-beach-county
-Miami,FL,Jackson Health System,special_district,,read,3,FL special_district,Miami-Dade County User Access Program,fl.jackson-health-system
+Miami,FL,Jackson Health System,special_district,,read,17,FL special_district,Miami-Dade County User Access Program,fl.jackson-health-system
 Miami,FL,Miami Dade College,higher_education,39139,read,2,FL higher_education,Sourcewell; Choice Partners; E&I Cooperative Services,gov_fl_miami-dade-college
 Miami,FL,Miami Dade County Public School District,school_district,335500,not_found,0,FL school_district,Sourcewell; BuyBoard National; E&I Cooperative Services; Miami-Dade County User Access Program,gov_fl_miami-dade-county-public-school-district
 Miami,FL,Miami International Airport (Miami-Dade Aviation Department),special_district,,not_found,0,FL special_district,,fl.miami-international-airport-miami-dade-aviation-department
@@ -8004,7 +8004,7 @@ Orlando,FL,City of Winter Park,municipality,30835,not_looked,0,FL municipality,S
 Orlando,FL,City of Winter Springs,municipality,39822,not_looked,0,FL municipality,Sourcewell,gov_fl_winter-springs
 Orlando,FL,Lake County,county,444204,not_looked,0,FL county,Sourcewell; BuyBoard National; HGACBuy,gov_fl_lake-county
 Orlando,FL,Lake County School District,school_district,48285,not_looked,0,FL school_district,Sourcewell; Choice Partners,gov_fl_lake-county-school-district
-Orlando,FL,Orange County,county,1533646,read,1,FL county,Sourcewell; BuyBoard National; HGACBuy,gov_fl_orange-county
+Orlando,FL,Orange County,county,1533646,read,15,FL county,Sourcewell; BuyBoard National; HGACBuy,gov_fl_orange-county
 Orlando,FL,Orange County Public Schools,school_district,206815,not_found,0,FL school_district,Sourcewell; BuyBoard National; HGACBuy; Choice Partners; E&I Cooperative Services,gov_fl_orange-county-public-schools
 Orlando,FL,Osceola County,county,468058,read,5,FL county,Sourcewell; BuyBoard National,gov_fl_osceola-county
 Orlando,FL,Osceola County School District,school_district,74289,not_looked,0,FL school_district,Sourcewell; E&I Cooperative Services,gov_fl_osceola-county-school-district

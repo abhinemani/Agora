@@ -165,7 +165,7 @@
    },
    "local": {
     "status": "read",
-    "read_on": "2026-12-25",
+    "read_on": "2026-12-26",
     "looked_on": null,
     "found": null
    },
@@ -177,40 +177,71 @@
      "set_by": [
       "local"
      ],
-     "approver": null
+     "approver": "Department head"
     },
     {
      "amount": "Over $10,000, up to $250,000",
      "from": 10000,
-     "needs": "Quotes",
+     "needs": "Three quotes",
      "set_by": [
       "local"
      ],
-     "approver": null
+     "approver": "Purchasing director"
     },
     {
-     "amount": "Over $250,000",
+     "amount": "Over $250,000, up to $400,000",
      "from": 250000,
      "needs": "A formal bid",
      "set_by": [
       "local"
      ],
-     "approver": null
+     "approver": "Purchasing director"
+    },
+    {
+     "amount": "Over $400,000, under $500,000",
+     "from": 400000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": "County administrator"
+    },
+    {
+     "amount": "$500,000 or more",
+     "from": 500000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": "Board of County Commissioners"
     }
    ],
    "local_rules": [
     {
      "id": "policy:sjfl-small",
      "topic": "amount",
-     "text": "At $10,000 or less, a purchase is a micro-purchase. The ordinance doesn't say whether it needs quotes.",
+     "text": "Up to $10,000, a department needs no written quotes. The purchasing department approves the award.",
      "from": null,
      "above": false,
      "quotes": null,
      "approver": null,
-     "quote": "equal to or less than $10,000",
+     "quote": "Micro Purchases (Informal solicitations) up to $10,000 do not require written request for quotes.",
      "cite": null,
-     "url": "https://www.sjcfl.us/wp-content/uploads/2026/01/ORD2025-50.pdf",
-     "read": "once"
+     "url": "https://www.sjcfl.us/resource_library/purchasing-policy",
+     "read": "checked"
+    },
+    {
+     "id": "policy:sjfl-department",
+     "topic": "approve",
+     "text": "A department head approves one-time purchases up to $10,000.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "Department head",
+     "quote": "Approve one-time purchases up to $10,000",
+     "cite": null,
+     "url": "https://www.sjcfl.us/resource_library/purchasing-policy",
+     "read": "checked"
     },
     {
      "id": "policy:sjfl-coop",
@@ -226,17 +257,121 @@
      "read": "once"
     },
     {
+     "id": "route:sjfl-coop-contract",
+     "topic": "contract",
+     "text": "A cooperative contract can replace both bidding and quotes.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The purchasing director decides.",
+     "quote": "the Purchasing Director is authorized to utilize cooperative contracts in lieu of a competitive selection process or obtaining quotes, where such contracts were procured by an Entity using a full and open competitive selection process.",
+     "cite": "Policy § 6.2.13",
+     "url": "https://www.sjcfl.us/resource_library/purchasing-policy",
+     "read": "checked"
+    },
+    {
+     "id": "route:sjfl-piggyback",
+     "topic": "contract",
+     "text": "Another government's competitively awarded contract can replace both bidding and quotes.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The purchasing director decides.",
+     "quote": "the Purchasing Director is authorized to utilize cooperative contracts in lieu of a competitive selection process or obtaining quotes, where such contracts were procured by an Entity using a full and open competitive selection process.",
+     "cite": "Policy § 6.2.13",
+     "url": "https://www.sjcfl.us/resource_library/purchasing-policy",
+     "read": "checked"
+    },
+    {
+     "id": "route:sjfl-dues",
+     "topic": "exempt",
+     "text": "The county exempts these from its competitive process.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Further the County has exempted certain expenditures from the competitive solicitation process.",
+     "cite": "Policy § 6.2.14.2",
+     "url": "https://www.sjcfl.us/resource_library/purchasing-policy",
+     "read": "checked"
+    },
+    {
+     "id": "route:sjfl-utilities",
+     "topic": "exempt",
+     "text": "Sewer, trash, water, electric and gas service are outside the competitive process.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The Board is responsible for awarding utilities, and the county administrator awards those in the approved budget.",
+     "quote": "Utilities (sewer, solid waste, water, electricity, natural gas)",
+     "cite": "Policy § 6.2.14.2",
+     "url": "https://www.sjcfl.us/resource_library/purchasing-policy",
+     "read": "checked"
+    },
+    {
+     "id": "route:sjfl-software",
+     "topic": "exempt",
+     "text": "Certain software can be bought outside the competitive process.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The purchasing director and the information systems department approve it first.",
+     "quote": "Certain computer software applications, with pre-approval by the Purchasing Director and Information Systems Department.",
+     "cite": "Policy § 6.2.14.2",
+     "url": "https://www.sjcfl.us/resource_library/purchasing-policy",
+     "read": "checked"
+    },
+    {
+     "id": "route:sjfl-services",
+     "topic": "exempt",
+     "text": "Services on the state's list of exceptions need no competition.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "In accordance with Florida Statutes §287.057(3)(e), certain expenditures by the County are excepted from competitive solicitation requirements as follows:",
+     "cite": "Policy § 6.2.14.1",
+     "url": "https://www.sjcfl.us/resource_library/purchasing-policy",
+     "read": "checked"
+    },
+    {
+     "id": "route:sjfl-sole",
+     "topic": "special",
+     "text": "A purchase can skip competition when only one source is available or practical.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The purchasing director decides whether it qualifies.",
+     "quote": "sole source and single-source purchases are the acquisition of goods or services where there is only one available, or practical, source",
+     "cite": "Policy § 6.2.11",
+     "url": "https://www.sjcfl.us/resource_library/purchasing-policy",
+     "read": "checked"
+    },
+    {
      "id": "policy:sjfl-informal",
      "topic": "amount",
-     "text": "Over $10,000 and up to $250,000, the county uses informal solicitations.",
+     "text": "Over $10,000 and up to $250,000, the purchasing department asks at least three suppliers for written quotes.",
+     "from": 10000,
+     "above": true,
+     "quotes": 3,
+     "approver": null,
+     "quote": "require a written request for quotes submitted to a minimum of three (3) competent Suppliers.",
+     "cite": null,
+     "url": "https://www.sjcfl.us/resource_library/purchasing-policy",
+     "read": "checked"
+    },
+    {
+     "id": "policy:sjfl-director",
+     "topic": "approve",
+     "text": "Over $10,000 and up to $400,000, the purchasing director or an assistant county administrator can approve. The purchasing manager approves up to $300,000.",
      "from": 10000,
      "above": true,
      "quotes": null,
-     "approver": null,
-     "quote": "more than $10,000 and less than or equal to $250,000",
+     "approver": "Purchasing director",
+     "quote": "Negotiate and Approve the award of contracts and purchases in compliance with this Policy up to $400,000.",
      "cite": null,
-     "url": "https://www.sjcfl.us/wp-content/uploads/2026/01/ORD2025-50.pdf",
-     "read": "once"
+     "url": "https://www.sjcfl.us/resource_library/purchasing-policy",
+     "read": "checked"
     },
     {
      "id": "policy:sjfl-formal",
@@ -250,6 +385,32 @@
      "cite": null,
      "url": "https://www.sjcfl.us/wp-content/uploads/2026/01/ORD2025-50.pdf",
      "read": "once"
+    },
+    {
+     "id": "policy:sjfl-administrator",
+     "topic": "approve",
+     "text": "Over $400,000 and under $500,000, the county administrator approves.",
+     "from": 400000,
+     "above": true,
+     "quotes": null,
+     "approver": "County administrator",
+     "quote": "goods, services, and construction on behalf of the County up to $500,000.",
+     "cite": null,
+     "url": "https://www.sjcfl.us/resource_library/purchasing-policy",
+     "read": "checked"
+    },
+    {
+     "id": "policy:sjfl-board",
+     "topic": "approve",
+     "text": "The Board of County Commissioners approves purchases of $500,000 or more.",
+     "from": 500000,
+     "above": false,
+     "quotes": null,
+     "approver": "Board of County Commissioners",
+     "quote": "The Board has authority to approve award of purchases and contracts of $500,000 or more",
+     "cite": null,
+     "url": "https://www.sjcfl.us/resource_library/purchasing-policy",
+     "read": "checked"
     }
    ],
    "disagreements": [],
@@ -284,6 +445,13 @@
    },
    "documents": [
     {
+     "label": "St. Johns County Purchasing Policy",
+     "url": "https://www.sjcfl.us/resource_library/purchasing-policy",
+     "dated": null,
+     "saved_as": "research/documents/jacksonville/st-johns-county-full-purchasing-policy.html",
+     "read": "checked"
+    },
+    {
      "label": "St. Johns County Ordinance 2025-50",
      "url": "https://www.sjcfl.us/wp-content/uploads/2026/01/ORD2025-50.pdf",
      "dated": "December 16, 2025",
@@ -292,10 +460,11 @@
     }
    ],
    "waiting": null,
-   "notes": [],
-   "missing": [
-    "The county commission's approval line, and how many quotes an informal solicitation takes. The full policy hasn't been read."
+   "notes": [
+    "An emergency purchase over $250,000 goes to the Board afterward.",
+    "The amounts match the county's Ordinance 2025-50 of December 16, 2025."
    ],
+   "missing": [],
    "law": {
     "as": "FL county",
     "state": {

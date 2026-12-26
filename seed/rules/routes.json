@@ -13486,6 +13486,728 @@
    "asks": null
   },
   {
+   "id": "octa-sole",
+   "state": "CA",
+   "gov": "Orange County Transportation Authority",
+   "entity": null,
+   "use": "rule",
+   "path": "sole_source",
+   "name": "Only one source",
+   "covers": "A purchase can skip competition when only one source has the item, when asking several sources brought too little competition, or when the original maker is the only source of a part.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The purchasing director approves the request first.",
+     "quote": "Requests for Sole Source procurement must first be approved by the Director of CAMM.",
+     "cite": "Policy Manual V.E.4"
+    },
+    {
+     "text": "Show with a cost analysis that the price is fair.",
+     "quote": "A cost analysis, verifying the proposed cost data, the projections of the data, and the evaluation of the specific elements of cost and profit, shall be required.",
+     "cite": "Policy Manual V.E.4(a)"
+    }
+   ],
+   "limits": [
+    {
+     "text": "Avoided whenever possible.",
+     "quote": "Sole Source procurements shall be avoided whenever possible.",
+     "cite": "Policy Manual V.E.2"
+    },
+    {
+     "text": "Asking late is not a reason.",
+     "quote": "Failure to submit requirements in a timely manner to meet project deadlines is not an emergency situation.",
+     "cite": "Policy Manual V.E.1(b)(1)"
+    }
+   ],
+   "approver": {
+    "text": "The chief executive or the purchasing managers approve up to $100,000. The board approves more.",
+    "quote": "Sole Source contracts or purchase orders over $100,000 shall be approved by the Board of Directors.",
+    "cite": "Policy Manual V.E.6"
+   },
+   "papers": [],
+   "quote": "The item is available only from a single source.",
+   "cite": "Policy Manual V.E.1",
+   "source": {
+    "label": "OCTA CAMM Policy Manual, revision 21",
+    "url": "https://cammnet.octa.net/files/OCTA CAMM Procurement Policy Manual.pdf",
+    "dated": "May 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "octa-emergency",
+   "state": "CA",
+   "gov": "Orange County Transportation Authority",
+   "entity": null,
+   "use": "rule",
+   "path": "emergency",
+   "name": "Emergency purchase",
+   "covers": "A department can buy directly when life or property is at stake, or a critical service would stop at once.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "Poor planning is not an emergency.",
+     "quote": "An emergency is not a situation that develops due to poor planning on the part of the requesting department.",
+     "cite": "Policy Manual II.O.2(e)"
+    }
+   ],
+   "approver": {
+    "text": "The purchasing managers approve it.",
+    "quote": "have the authority to purchase the item directly with the approval of the CAMM Management",
+    "cite": "Policy Manual II.O.2(a)"
+   },
+   "papers": [
+    {
+     "text": "Send a proper requisition right after.",
+     "quote": "following up the procurement order with a proper requisition for approval to CAMM",
+     "cite": "Policy Manual II.O.2(d)"
+    }
+   ],
+   "quote": "a purchase immediately necessary for the preservation of life or property, or, to prevent an immediate termination of a critical Authority function or activity",
+   "cite": "Policy Manual II.O.2(b)",
+   "source": {
+    "label": "OCTA CAMM Policy Manual, revision 21",
+    "url": "https://cammnet.octa.net/files/OCTA CAMM Procurement Policy Manual.pdf",
+    "dated": "May 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "octa-coop-contract",
+   "state": "CA",
+   "gov": "Orange County Transportation Authority",
+   "entity": null,
+   "use": "rule",
+   "path": "coop",
+   "name": "Another public agency's contract",
+   "covers": "The authority can buy from other public agencies, including on the state's CMAS contracts and the County of Orange's.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Write down in the contract file why it beats bidding, on price or on time.",
+     "quote": "ensure there is sufficient justification for the cooperative purchase (price and/or schedule) and document such in the contract file",
+     "cite": "Policy Manual VI.D.2"
+    }
+   ],
+   "limits": [],
+   "approver": {
+    "text": "The board approves over $500,000.",
+    "quote": "All procurements that exceed, or will exceed, $500,000 require approval by the Authority’s Board of Directors.",
+    "cite": "Policy Manual III.B.3"
+   },
+   "papers": [],
+   "quote": "CAMM will make the determination to purchase goods and services from other public agencies when it is in the best interest of the Authority to do so.",
+   "cite": "Policy Manual VI.D.1",
+   "source": {
+    "label": "OCTA CAMM Policy Manual, revision 21",
+    "url": "https://cammnet.octa.net/files/OCTA CAMM Procurement Policy Manual.pdf",
+    "dated": "May 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "octa-piggyback",
+   "state": "CA",
+   "gov": "Orange County Transportation Authority",
+   "entity": null,
+   "use": "rule",
+   "path": "piggyback",
+   "name": "Sharing another agency's contract",
+   "covers": "The authority can take over contract options from another public agency.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The other agency is federal or a California public agency, and bid it much as the authority would.",
+     "quote": "using competitive bidding procedures substantially the same as or similar to those normally utilized by the Authority",
+     "cite": "Policy Manual VII.L.1"
+    },
+    {
+     "text": "The price is about what the other agency pays.",
+     "quote": "when the price offered to The Authority is substantially equivalent to that offered to the other public agency",
+     "cite": "Policy Manual VII.L.1"
+    }
+   ],
+   "limits": [
+    {
+     "text": "Professional services aren't covered.",
+     "quote": "rolling stock, or nonprofessional services are available",
+     "cite": "Policy Manual VII.L.1"
+    },
+    {
+     "text": "With federal transit money, the price must still be fair, the federal terms must be in it, and the first agency can't have ordered more than it needed.",
+     "quote": "the assigning recipient originally procured quantities necessary for their needs",
+     "cite": "Policy Manual VII.L.3"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "The Authority may acquire contract options through assignment by another public agency, also known as “piggybacking,”",
+   "cite": "Policy Manual VII.L",
+   "source": {
+    "label": "OCTA CAMM Policy Manual, revision 21",
+    "url": "https://cammnet.octa.net/files/OCTA CAMM Procurement Policy Manual.pdf",
+    "dated": "May 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "octa-state",
+   "state": "CA",
+   "gov": "Orange County Transportation Authority",
+   "entity": null,
+   "use": "rule",
+   "path": "state",
+   "name": "State and federal schedules",
+   "covers": "The authority can order straight from a supplier on California's or the federal government's price schedules, without bids.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The state has found the supplier's prices reasonable, fair and competitive.",
+     "quote": "the State has determined that such vendor pricing is deemed to be reasonable, fair, and competitive",
+     "cite": "Policy Manual VII.L.2"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "the Authority may make these purchases directly from the vendors without competitive bidding",
+   "cite": "Policy Manual VII.L.2",
+   "source": {
+    "label": "OCTA CAMM Policy Manual, revision 21",
+    "url": "https://cammnet.octa.net/files/OCTA CAMM Procurement Policy Manual.pdf",
+    "dated": "May 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "octa-design",
+   "state": "CA",
+   "gov": "Orange County Transportation Authority",
+   "entity": null,
+   "use": "rule",
+   "path": "professional",
+   "name": "Architects, engineers and surveyors",
+   "covers": "These are competed, and judged on skill alone. Only the top firm's price is looked at.",
+   "things": [
+    "architect",
+    "engineer",
+    "land surveying"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "A&E services must be competitively solicited and evaluated based solely on technical merit",
+   "cite": "Policy Manual VII.D.2",
+   "source": {
+    "label": "OCTA CAMM Policy Manual, revision 21",
+    "url": "https://cammnet.octa.net/files/OCTA CAMM Procurement Policy Manual.pdf",
+    "dated": "May 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "octa-insurance",
+   "state": "CA",
+   "gov": "Orange County Transportation Authority",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Insurance bought through a broker",
+   "covers": "A broker can market and buy insurance for the authority.",
+   "things": [
+    "insurance"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The broker gets at least two quotes.",
+     "quote": "The broker firm will obtain a minimum of two quotes for the services they broker",
+     "cite": "Policy Manual VII.J"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "The Authority may contract for services that are marketed by brokers, including but not limited to, property insurance policies and health insurance related policies.",
+   "cite": "Policy Manual VII.J",
+   "source": {
+    "label": "OCTA CAMM Policy Manual, revision 21",
+    "url": "https://cammnet.octa.net/files/OCTA CAMM Procurement Policy Manual.pdf",
+    "dated": "May 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "oco-services",
+   "state": "CA",
+   "gov": "Orange County",
+   "entity": null,
+   "use": "rule",
+   "path": "small",
+   "name": "Services up to $75,000",
+   "covers": "A service that costs $75,000 or less over the contract's life needs one written quote, not a solicitation.",
+   "things": [],
+   "min": null,
+   "max": 75000,
+   "only": null,
+   "conditions": [
+    {
+     "text": "With state or federal money, the stricter rule wins.",
+     "quote": "In the event of a contradiction between County policy and federal and/or state requirements, the more restrictive method must be followed.",
+     "cite": "Manual § 3.3-125(1)"
+    }
+   ],
+   "limits": [
+    {
+     "text": "Services, not goods.",
+     "quote": "Services that are below the solicitation threshold are not required to be competitively bid",
+     "cite": "Manual § 3.3-109(2)"
+    },
+    {
+     "text": "Not twice with the same supplier once three years of contracts add up to more.",
+     "quote": "shall not be issued to the same Supplier using the written quote(s) solicitation method when the consecutive contracts’ cumulative dollar amount exceeds the written solicitation threshold",
+     "cite": "Manual § 3.3-109(4)"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "Contracts $75,000 or less over Minimum of one written quote",
+   "cite": "Manual § 3.3-109(1)(a)",
+   "source": {
+    "label": "Orange County 2026 Contract Policy Manual",
+    "url": "https://cpo.oc.gov/sites/cpo/files/2026-07/2026-Contract-Policy-Manual_July.pdf",
+    "dated": "July 24, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "oco-sole",
+   "state": "CA",
+   "gov": "Orange County",
+   "entity": null,
+   "use": "rule",
+   "path": "sole_source",
+   "name": "Only one source",
+   "covers": "A purchase can skip competition when clear and convincing evidence shows only one source.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "The board of supervisors approves goods over $250,000 a year, and services or equipment over $75,000.",
+    "quote": "for all Sole Source service contracts that exceed a total annual amount of $75,000 or a three (3) year term",
+    "cite": "Manual §§ 3.1-114, 3.2-103, 3.3-102"
+   },
+   "papers": [
+    {
+     "text": "A justification signed by the department head and the purchasing agent.",
+     "quote": "A Sole Source justification will be prepared and signed by the requesting department, the department head or designee, and the Deputy Procurement Agent.",
+     "cite": "Manual § 4.5-102(1)"
+    }
+   ],
+   "quote": "A Sole Source procurement may only be used when there is clear and convincing evidence that only one source exists to fulfill the County’s requirements",
+   "cite": "Manual § 4.5-101(1)",
+   "source": {
+    "label": "Orange County 2026 Contract Policy Manual",
+    "url": "https://cpo.oc.gov/sites/cpo/files/2026-07/2026-Contract-Policy-Manual_July.pdf",
+    "dated": "July 24, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "oco-emergency",
+   "state": "CA",
+   "gov": "Orange County",
+   "entity": null,
+   "use": "rule",
+   "path": "emergency",
+   "name": "Emergency purchase",
+   "covers": "Bidding can be waived when residents' welfare is at stake or the county would suffer serious hardship.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "The county procurement officer or the department's purchasing agent waives bidding. Over $200,000, the department reports a service to the board of supervisors afterward.",
+    "quote": "For emergency purchases exceeding $200,000, an Agenda Staff Report will be filed with the Board of Supervisors",
+    "cite": "Manual § 3.3-122(1)(a)(vi)"
+   },
+   "papers": [
+    {
+     "text": "Send an approved requisition and a memo from the department head within ten working days.",
+     "quote": "No later than ten (10) working days from the request date, an approved requisition referencing the purchase will be submitted",
+     "cite": "Manual § 3.3-122(1)(a)(iv)"
+    }
+   ],
+   "quote": "these requirements may be waived by the County Procurement Officer or Deputy Procurement Agent",
+   "cite": "Manual §§ 3.1-113, 3.3-122",
+   "source": {
+    "label": "Orange County 2026 Contract Policy Manual",
+    "url": "https://cpo.oc.gov/sites/cpo/files/2026-07/2026-Contract-Policy-Manual_July.pdf",
+    "dated": "July 24, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "oco-coop-contract",
+   "state": "CA",
+   "gov": "Orange County",
+   "entity": null,
+   "use": "rule",
+   "path": "coop",
+   "name": "Co-op or another agency's contract",
+   "covers": "The county can use another public body's contract, with its prices and terms.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The county procurement officer has approved it for use.",
+     "quote": "that have been approved and made available for use by the County Procurement Officer",
+     "cite": "Manual § 1.1.1-102(3)"
+    },
+    {
+     "text": "The first purchase followed rules like the county's.",
+     "quote": "the initial procurement the County is relying upon shall be consistent with County procurement rules and requirements",
+     "cite": "Manual § 4.7-104(1)(a)"
+    },
+    {
+     "text": "The supplier gives the county the same prices and terms.",
+     "quote": "The Supplier holding the contract extends the same pricing, terms and conditions to the County.",
+     "cite": "Manual § 4.7-104(1)(b)"
+    }
+   ],
+   "limits": [
+    {
+     "text": "Use one of the county's own regional agreements first, unless another choice is approved.",
+     "quote": "are required to use Regional Cooperative Agreements (RCAs) issued by the office of the County Procurement Officer unless justification has been provided",
+     "cite": "Manual § 1.1.1-102(2)"
+    },
+    {
+     "text": "At most three years, unless the board says otherwise.",
+     "quote": "in no case will a contract executed as a subordinate to a cooperative contract exceed three (3) years in duration, unless specifically approved by the Board of Supervisors",
+     "cite": "Manual § 4.7-106(2)"
+    }
+   ],
+   "approver": {
+    "text": "The board of supervisors approves at the same amounts as any other purchase.",
+    "quote": "are required to receive Board approval on individual purchases that exceed the established dollar thresholds",
+    "cite": "Manual § 4.7-105(1)"
+   },
+   "papers": [],
+   "quote": "The County Procurement Office may authorize and make use of cooperative contracts and programs including the pricing, terms and conditions of the contract of another public entity",
+   "cite": "Manual § 4.7-104(1)",
+   "source": {
+    "label": "Orange County 2026 Contract Policy Manual",
+    "url": "https://cpo.oc.gov/sites/cpo/files/2026-07/2026-Contract-Policy-Manual_July.pdf",
+    "dated": "July 24, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "oco-opportunity",
+   "state": "CA",
+   "gov": "Orange County",
+   "entity": null,
+   "use": "rule",
+   "path": "special",
+   "name": "A deal well below the market",
+   "covers": "The county can move fast on goods for sale far below the usual price.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The department head puts the reasons and the savings in writing.",
+     "quote": "the Department Head or designee shall prepare a written justification",
+     "cite": "Manual § 3.1-119"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "An “Opportunity Buy” is a situation where necessary commodities are for sale at significantly",
+   "cite": "Manual § 3.1-119",
+   "source": {
+    "label": "Orange County 2026 Contract Policy Manual",
+    "url": "https://cpo.oc.gov/sites/cpo/files/2026-07/2026-Contract-Policy-Manual_July.pdf",
+    "dated": "July 24, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "fno-coop-contract",
+   "state": "CA",
+   "gov": "City of Fresno",
+   "entity": null,
+   "use": "rule",
+   "path": "coop",
+   "name": "Cooperative contracts",
+   "covers": "The purchasing manager can join cooperative purchasing agreements. The city names state, federal, NASPO, OMNIA Partners and Sourcewell contracts as sources.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The goods closely match what was bid.",
+     "quote": "All products or equipment purchased under this provision must substantially meet the technical specifications of the bid.",
+     "cite": "Handbook § 5"
+    }
+   ],
+   "limits": [
+    {
+     "text": "Over the formal bid limit, the city council approves too.",
+     "quote": "All contracts which exceed the Formal Bid Limit must be approved by City Council.",
+     "cite": "Handbook § 5"
+    }
+   ],
+   "approver": {
+    "text": "The purchasing manager reviews and approves it first.",
+    "quote": "All Cooperative Purchase Agreements and Piggyback procurements must be reviewed and approved by the Purchasing Manager prior to submitting a Staff Report to Council for approval, issuing a purchase order, or executing any agreement.",
+    "cite": "Handbook § 5"
+   },
+   "papers": [],
+   "quote": "The Fresno Municipal Code allows the Purchasing Manager to engage in cooperative purchasing agreements and piggyback purchases.",
+   "cite": "Handbook § 5",
+   "source": {
+    "label": "City of Fresno Purchasing Handbook, fiscal year 2026",
+    "url": "https://www.fresno.gov/wp-content/uploads/2025/07/Purchasing-Handbook-FY26-10w870.pdf",
+    "dated": "July 2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "fno-piggyback",
+   "state": "CA",
+   "gov": "City of Fresno",
+   "entity": null,
+   "use": "rule",
+   "path": "piggyback",
+   "name": "Another agency's contract",
+   "covers": "The city can buy on another agency's contract.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The goods closely match what was bid.",
+     "quote": "All products or equipment purchased under this provision must substantially meet the technical specifications of the bid.",
+     "cite": "Handbook § 5"
+    }
+   ],
+   "limits": [
+    {
+     "text": "Over the formal bid limit, the city council approves too.",
+     "quote": "All contracts which exceed the Formal Bid Limit must be approved by City Council.",
+     "cite": "Handbook § 5"
+    }
+   ],
+   "approver": {
+    "text": "The purchasing manager reviews and approves it first.",
+    "quote": "All Cooperative Purchase Agreements and Piggyback procurements must be reviewed and approved by the Purchasing Manager prior to submitting a Staff Report to Council for approval, issuing a purchase order, or executing any agreement.",
+    "cite": "Handbook § 5"
+   },
+   "papers": [],
+   "quote": "The Fresno Municipal Code allows the Purchasing Manager to engage in cooperative purchasing agreements and piggyback purchases.",
+   "cite": "Handbook § 5",
+   "source": {
+    "label": "City of Fresno Purchasing Handbook, fiscal year 2026",
+    "url": "https://www.fresno.gov/wp-content/uploads/2025/07/Purchasing-Handbook-FY26-10w870.pdf",
+    "dated": "July 2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "fno-services",
+   "state": "CA",
+   "gov": "City of Fresno",
+   "entity": null,
+   "use": "rule",
+   "path": "small",
+   "name": "Simple services under $50,000",
+   "covers": "A simple, one-time service under $50,000 can be bought on competitive quotes instead of proposals.",
+   "things": [
+    "janitorial services",
+    "tree trimming",
+    "waste removal",
+    "vehicle repair",
+    "equipment repair"
+   ],
+   "min": null,
+   "max": 49999.99,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Get three written quotes.",
+     "quote": "Three quotes must be obtained, not just requested.",
+     "cite": "Handbook, Competitive Quotes"
+    },
+    {
+     "text": "The lowest quote wins.",
+     "quote": "The lowest quote must be accepted for award.",
+     "cite": "Handbook, Non-Professional Services"
+    }
+   ],
+   "limits": [
+    {
+     "text": "Services of a nonprofessional character, not public works.",
+     "quote": "This does not include public works, professional, or legal services.",
+     "cite": "Handbook, Non-Professional Services"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "Departments may obtain competitive quotes for simple, one-time services under $50,000 as an alternative to conducting an RFP.",
+   "cite": "Handbook, Non-Professional Services",
+   "source": {
+    "label": "City of Fresno Purchasing Handbook, fiscal year 2026",
+    "url": "https://www.fresno.gov/wp-content/uploads/2025/07/Purchasing-Handbook-FY26-10w870.pdf",
+    "dated": "July 2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "fno-unique",
+   "state": "CA",
+   "gov": "City of Fresno",
+   "entity": null,
+   "use": "rule",
+   "path": "sole_source",
+   "name": "A uniquely qualified service provider",
+   "covers": "A service can go to one provider whose skills or experience others lack.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": "A service that one provider is uniquely qualified to give.",
+   "conditions": [
+    {
+     "text": "Write a memo to the city manager on what sets the provider apart.",
+     "quote": "The department is required to write a memo to the City Manager outlining the unique qualifications of the provider.",
+     "cite": "Handbook, Uniquely Qualified"
+    }
+   ],
+   "limits": [
+    {
+     "text": "Over $100,000, the city council approves too.",
+     "quote": "if the request exceeds $100,000 subsequent Council approval is also required.",
+     "cite": "Handbook, Uniquely Qualified"
+    }
+   ],
+   "approver": {
+    "text": "The city manager approves each one.",
+    "quote": "All uniquely qualified requests must be approved by the City Manager.",
+    "cite": "Handbook, Uniquely Qualified"
+   },
+   "papers": [],
+   "quote": "In the event that there is a service provider with unique skills, experience, fitness, familiarity or other factors enabling it to perform the proposed services, a uniquely qualified finding may be used.",
+   "cite": "Handbook, Uniquely Qualified",
+   "source": {
+    "label": "City of Fresno Purchasing Handbook, fiscal year 2026",
+    "url": "https://www.fresno.gov/wp-content/uploads/2025/07/Purchasing-Handbook-FY26-10w870.pdf",
+    "dated": "July 2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "fno-emergency",
+   "state": "CA",
+   "gov": "City of Fresno",
+   "entity": null,
+   "use": "rule",
+   "path": "emergency",
+   "name": "Emergencies",
+   "covers": "The city can buy at once to protect life, health, safety or property.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Contact purchasing at once.",
+     "quote": "Immediately contact the Purchasing Division upon discovery of the emergency.",
+     "cite": "Handbook, Emergency Purchases"
+    },
+    {
+     "text": "Send a written reason within three business days.",
+     "quote": "Departments must submit a written Emergency Justification Memo within 3 business days of the emergency purchase.",
+     "cite": "Handbook, Emergency Purchases"
+    }
+   ],
+   "limits": [
+    {
+     "text": "Poor planning isn't an emergency.",
+     "quote": "Emergencies do not include circumstances caused by lack of planning.",
+     "cite": "Handbook, Emergency Purchases"
+    },
+    {
+     "text": "Over the formal bid limit, the council approves an emergency resolution.",
+     "quote": "The emergency purchase of equipment or emergency construction over the Formal Bid Limit is subject to the Council’s approval of an Emergency Resolution to suspend competitive bidding in accordance with Section 1208(a) of the Charter.",
+     "cite": "Handbook, Emergency Purchases"
+    }
+   ],
+   "approver": {
+    "text": "Purchasing approves every emergency purchase first.",
+    "quote": "All Emergency Purchases must be approved by the Purchasing Division prior to the procurement of goods or services.",
+    "cite": "Handbook, Emergency Purchases"
+   },
+   "papers": [],
+   "quote": "Emergency procurement is permitted when immediate action is necessary to preserve life, health, safety, or City property, and competitive procurement procedures would cause unacceptable delay.",
+   "cite": "Handbook, Emergency Purchases",
+   "source": {
+    "label": "City of Fresno Purchasing Handbook, fiscal year 2026",
+    "url": "https://www.fresno.gov/wp-content/uploads/2025/07/Purchasing-Handbook-FY26-10w870.pdf",
+    "dated": "July 2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
    "id": "den-g-pcard",
    "state": "CO",
    "gov": "City and County of Denver",
@@ -26808,6 +27530,1214 @@
     "label": "Florida Statutes 2026, section 189.053, as published by the Florida Senate",
     "url": "https://www.flsenate.gov/Laws/Statutes/2026/189.053",
     "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "jhs-waiver",
+   "state": "FL",
+   "gov": "Jackson Health System",
+   "entity": null,
+   "use": "rule",
+   "path": "sole_source",
+   "name": "Only one source, or a bid waiver",
+   "covers": "Competition can be waived when only one source has it, when patient care can't be given without it, when the system has made it standard, or when another public body already awarded the contract without competing it.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "A vice president asks in writing, and the chief procurement officer finds it is in the trust's best interest.",
+     "quote": "determines in writing, pursuant to a written request from a Senior Vice President or Vice President setting forth the justification for a bid waiver",
+     "cite": "Policy 248, VII.A.1"
+    }
+   ],
+   "limits": [],
+   "approver": {
+    "text": "The board approves one of $250,000 or more.",
+    "quote": "All non-competitive contracts of $250,000 or more shall be submitted to the Board for approval.",
+    "cite": "Policy 248, VII.A.3"
+   },
+   "papers": [],
+   "quote": "A contract may be awarded without competitive bids or proposals in accordance with this Section.",
+   "cite": "Policy 248, VII.A.1",
+   "source": {
+    "label": "Jackson Health System Procurement Regulation, Policy 248",
+    "url": "https://storage.googleapis.com/jackson-library/procurement/procurement-regulation.pdf",
+    "dated": "February 19, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "jhs-emergency",
+   "state": "FL",
+   "gov": "Jackson Health System",
+   "entity": null,
+   "use": "rule",
+   "path": "emergency",
+   "name": "Emergency purchase",
+   "covers": "Senior officers can authorize an emergency purchase of what the emergency needs right away.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Get what competition you can.",
+     "quote": "Emergency Procurements shall be made with such competition as is practicable under the circumstances",
+     "cite": "Policy 248, VII.B.1(e)"
+    }
+   ],
+   "limits": [],
+   "approver": {
+    "text": "The finance chief and the operating chief approve up to $500,000, and the finance chief and the chief executive above it. The board ratifies $250,000 or more afterward.",
+    "quote": "All Emergency Procurements of $250,000 or more shall be submitted to the Board for ratification as soon as possible following the procurement.",
+    "cite": "Policy 248, VII.B.2"
+   },
+   "papers": [
+    {
+     "text": "Send the justification in writing within seven business days.",
+     "quote": "not more than seven (7) Business Days after the initial action",
+     "cite": "Policy 248, VII.B.1(g)"
+    }
+   ],
+   "quote": "The Emergency Procurement shall be limited to those goods, services or construction items necessary to meet the immediate emergency",
+   "cite": "Policy 248, VII.B.1(a)",
+   "source": {
+    "label": "Jackson Health System Procurement Regulation, Policy 248",
+    "url": "https://storage.googleapis.com/jackson-library/procurement/procurement-regulation.pdf",
+    "dated": "February 19, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "jhs-coop-contract",
+   "state": "FL",
+   "gov": "Jackson Health System",
+   "entity": null,
+   "use": "rule",
+   "path": "coop",
+   "name": "Co-op contract",
+   "covers": "The trust can buy on a contract made with, or opened up by, other public bodies.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The contract was awarded through full and open competition, much as the trust would do it.",
+     "quote": "including use of source selection methods substantially equal to those set forth in this Regulation",
+     "cite": "Policy 248, V.F.3"
+    }
+   ],
+   "limits": [],
+   "approver": {
+    "text": "The board approves $5,000,000 or more.",
+    "quote": "All contracts of $5,000,000 or more",
+    "cite": "Policy 248, on board approval"
+   },
+   "papers": [],
+   "quote": "open-ended public procurement unit contracts that are made available to other entities",
+   "cite": "Policy 248, V.F.2",
+   "source": {
+    "label": "Jackson Health System Procurement Regulation, Policy 248",
+    "url": "https://storage.googleapis.com/jackson-library/procurement/procurement-regulation.pdf",
+    "dated": "February 19, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "jhs-gpo",
+   "state": "FL",
+   "gov": "Jackson Health System",
+   "entity": null,
+   "use": "rule",
+   "path": "coop",
+   "name": "Hospital group purchasing contract",
+   "covers": "The trust buys through group purchasing organizations and calls it a best practice for hospitals.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The trust picked the group competitively.",
+     "quote": "The Trust may participate in one or more Group Purchasing Organizations (“GPO”), which shall be selected competitively in accordance with this Regulation.",
+     "cite": "Policy 248, V.G.2"
+    }
+   ],
+   "limits": [],
+   "approver": {
+    "text": "The board approves $5,000,000 or more, by two thirds.",
+    "quote": "Organization of $5,000,000 or more, which shall require a finding that the utilization of a Group Purchasing Organization contract is in the best interests of the Trust, and a two-thirds affirmative vote",
+    "cite": "Policy 248, on board approval"
+   },
+   "papers": [],
+   "quote": "The Trust recognizes purchases made through Group Purchasing Organizations as a best practice in hospital purchasing nationwide",
+   "cite": "Policy 248, V.G.1",
+   "source": {
+    "label": "Jackson Health System Procurement Regulation, Policy 248",
+    "url": "https://storage.googleapis.com/jackson-library/procurement/procurement-regulation.pdf",
+    "dated": "February 19, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "jhs-small-once",
+   "state": "FL",
+   "gov": "Jackson Health System",
+   "entity": null,
+   "use": "rule",
+   "path": "small",
+   "name": "One-time purchase under $10,000",
+   "covers": "A one-time purchase under $10,000 is outside the regulation.",
+   "things": [],
+   "min": null,
+   "max": 9999.99,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "It can't be something you buy again and again.",
+     "quote": "one-time non-recurring purchases",
+     "cite": "Policy 248, II.B.2(ee)"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "All one-time non-recurring purchases under $10,000",
+   "cite": "Policy 248, II.B.2(ee)",
+   "source": {
+    "label": "Jackson Health System Procurement Regulation, Policy 248",
+    "url": "https://storage.googleapis.com/jackson-library/procurement/procurement-regulation.pdf",
+    "dated": "February 19, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "jhs-utilities",
+   "state": "FL",
+   "gov": "Jackson Health System",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Utilities and postage",
+   "covers": "Utility services and postage are outside the regulation.",
+   "things": [
+    "utilities",
+    "postage"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Utility Services",
+   "cite": "Policy 248, II.B.2(o)",
+   "source": {
+    "label": "Jackson Health System Procurement Regulation, Policy 248",
+    "url": "https://storage.googleapis.com/jackson-library/procurement/procurement-regulation.pdf",
+    "dated": "February 19, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "jhs-dues",
+   "state": "FL",
+   "gov": "Jackson Health System",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Dues, training and subscriptions",
+   "covers": "Membership dues, job training and subscriptions are outside the regulation.",
+   "things": [
+    "memberships",
+    "dues",
+    "registration fees",
+    "training",
+    "seminar",
+    "subscriptions"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Dues, memberships and registration fees and associated membership materials in trade and professional organizations",
+   "cite": "Policy 248, II.B.2(i), (k), (l)",
+   "source": {
+    "label": "Jackson Health System Procurement Regulation, Policy 248",
+    "url": "https://storage.googleapis.com/jackson-library/procurement/procurement-regulation.pdf",
+    "dated": "February 19, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "jhs-marketing",
+   "state": "FL",
+   "gov": "Jackson Health System",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Advertising and marketing",
+   "covers": "Advertisements and marketing agreements are outside the regulation.",
+   "things": [
+    "advertising",
+    "marketing services"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Marketing Service Agreements",
+   "cite": "Policy 248, II.B.2(m), (aa)",
+   "source": {
+    "label": "Jackson Health System Procurement Regulation, Policy 248",
+    "url": "https://storage.googleapis.com/jackson-library/procurement/procurement-regulation.pdf",
+    "dated": "February 19, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "jhs-experts",
+   "state": "FL",
+   "gov": "Jackson Health System",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Lawyers and expert consultants",
+   "covers": "Expert consultants and lawyers hired for the trust are outside the regulation.",
+   "things": [
+    "expert consultant",
+    "legal services",
+    "expert witness"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "The board approves expert consultants over $250,000.",
+    "quote": "Expert Consultants exceeding $250,000 shall be approved by the Board.",
+    "cite": "Policy 248, III"
+   },
+   "papers": [],
+   "quote": "Services provided by Expert Consultants including, but not limited to, those rendered by arbitrators, hearing officers, experts, and counsel",
+   "cite": "Policy 248, II.B.2(x)",
+   "source": {
+    "label": "Jackson Health System Procurement Regulation, Policy 248",
+    "url": "https://storage.googleapis.com/jackson-library/procurement/procurement-regulation.pdf",
+    "dated": "February 19, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "jhs-events",
+   "state": "FL",
+   "gov": "Jackson Health System",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Events, speakers and art",
+   "covers": "Performers, speakers, works of art and events at hotels or restaurants are outside the regulation.",
+   "things": [
+    "speaker",
+    "entertainer",
+    "artwork",
+    "event venue"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Entertainers, performers, speakers, and works of art",
+   "cite": "Policy 248, II.B.2(u), (v)",
+   "source": {
+    "label": "Jackson Health System Procurement Regulation, Policy 248",
+    "url": "https://storage.googleapis.com/jackson-library/procurement/procurement-regulation.pdf",
+    "dated": "February 19, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "jhs-banking",
+   "state": "FL",
+   "gov": "Jackson Health System",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Banking and card services",
+   "covers": "Banking and card processing agreements are outside the regulation.",
+   "things": [
+    "banking services",
+    "credit card processing"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Banking Services and/or Credit Card Merchant Service Agreements",
+   "cite": "Policy 248, II.B.2(bb)",
+   "source": {
+    "label": "Jackson Health System Procurement Regulation, Policy 248",
+    "url": "https://storage.googleapis.com/jackson-library/procurement/procurement-regulation.pdf",
+    "dated": "February 19, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "jhs-county",
+   "state": "FL",
+   "gov": "Jackson Health System",
+   "entity": null,
+   "use": "rule",
+   "path": "interlocal",
+   "name": "Bought from Miami-Dade County",
+   "covers": "Services that Miami-Dade County provides are outside the regulation.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Services provided by Miami-Dade County",
+   "cite": "Policy 248, II.B.2(e)",
+   "source": {
+    "label": "Jackson Health System Procurement Regulation, Policy 248",
+    "url": "https://storage.googleapis.com/jackson-library/procurement/procurement-regulation.pdf",
+    "dated": "February 19, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "sjfl-coop-contract",
+   "state": "FL",
+   "gov": "St. Johns County",
+   "entity": null,
+   "use": "rule",
+   "path": "coop",
+   "name": "Cooperative contracts",
+   "covers": "A cooperative contract can replace both bidding and quotes.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The other body awarded it by full and open competition.",
+     "quote": "where such contracts were procured by an Entity using a full and open competitive selection process.",
+     "cite": "Policy § 6.2.13"
+    },
+    {
+     "text": "Buy on the contract's own terms while it is in effect.",
+     "quote": "must not substantially differ in specification, quality, or price from the terms of the Contract and the Contract must be in effect at the time of any purchases by the County.",
+     "cite": "Policy § 6.2.13"
+    }
+   ],
+   "limits": [
+    {
+     "text": "The Board approves at $500,000 or more.",
+     "quote": "The Board has authority to approve award of purchases and contracts of $500,000 or more",
+     "cite": "Policy § 4.1"
+    },
+    {
+     "text": "Not where a law or a grant forbids it.",
+     "quote": "unless otherwise prohibited by Law or grant funding requirements",
+     "cite": "Policy § 6.2.13"
+    }
+   ],
+   "approver": {
+    "text": "The purchasing director decides.",
+    "quote": "the Purchasing Director is authorized to utilize cooperative contracts in lieu of a competitive selection process or obtaining quotes",
+    "cite": "Policy § 6.2.13"
+   },
+   "papers": [],
+   "quote": "the Purchasing Director is authorized to utilize cooperative contracts in lieu of a competitive selection process or obtaining quotes, where such contracts were procured by an Entity using a full and open competitive selection process.",
+   "cite": "Policy § 6.2.13",
+   "source": {
+    "label": "St. Johns County Purchasing Policy",
+    "url": "https://www.sjcfl.us/resource_library/purchasing-policy",
+    "dated": null
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "sjfl-piggyback",
+   "state": "FL",
+   "gov": "St. Johns County",
+   "entity": null,
+   "use": "rule",
+   "path": "piggyback",
+   "name": "Another government's contract",
+   "covers": "Another government's competitively awarded contract can replace both bidding and quotes.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The other body awarded it by full and open competition.",
+     "quote": "where such contracts were procured by an Entity using a full and open competitive selection process.",
+     "cite": "Policy § 6.2.13"
+    },
+    {
+     "text": "Buy on the contract's own terms while it is in effect.",
+     "quote": "must not substantially differ in specification, quality, or price from the terms of the Contract and the Contract must be in effect at the time of any purchases by the County.",
+     "cite": "Policy § 6.2.13"
+    }
+   ],
+   "limits": [
+    {
+     "text": "The Board approves at $500,000 or more.",
+     "quote": "The Board has authority to approve award of purchases and contracts of $500,000 or more",
+     "cite": "Policy § 4.1"
+    },
+    {
+     "text": "Not where a law or a grant forbids it.",
+     "quote": "unless otherwise prohibited by Law or grant funding requirements",
+     "cite": "Policy § 6.2.13"
+    }
+   ],
+   "approver": {
+    "text": "The purchasing director decides.",
+    "quote": "the Purchasing Director is authorized to utilize cooperative contracts in lieu of a competitive selection process or obtaining quotes",
+    "cite": "Policy § 6.2.13"
+   },
+   "papers": [],
+   "quote": "the Purchasing Director is authorized to utilize cooperative contracts in lieu of a competitive selection process or obtaining quotes, where such contracts were procured by an Entity using a full and open competitive selection process.",
+   "cite": "Policy § 6.2.13",
+   "source": {
+    "label": "St. Johns County Purchasing Policy",
+    "url": "https://www.sjcfl.us/resource_library/purchasing-policy",
+    "dated": null
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "sjfl-dues",
+   "state": "FL",
+   "gov": "St. Johns County",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Dues, postage, training, advertising and insurance",
+   "covers": "The county exempts these from its competitive process.",
+   "things": [
+    "memberships",
+    "dues",
+    "postage",
+    "professional licenses",
+    "permits",
+    "advertising",
+    "educational materials",
+    "training",
+    "conferences",
+    "subscriptions",
+    "property insurance",
+    "casualty insurance"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "The Board approves at $500,000 or more.",
+     "quote": "The Board has authority to approve award of purchases and contracts of $500,000 or more",
+     "cite": "Policy § 4.1"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "Further the County has exempted certain expenditures from the competitive solicitation process.",
+   "cite": "Policy § 6.2.14.2",
+   "source": {
+    "label": "St. Johns County Purchasing Policy",
+    "url": "https://www.sjcfl.us/resource_library/purchasing-policy",
+    "dated": null
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "sjfl-utilities",
+   "state": "FL",
+   "gov": "St. Johns County",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Utilities",
+   "covers": "Sewer, trash, water, electric and gas service are outside the competitive process.",
+   "things": [
+    "electricity",
+    "natural gas",
+    "water service",
+    "sewer service"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "The Board is responsible for awarding utilities, and the county administrator awards those in the approved budget.",
+    "quote": "Purchases of utilities and government fees and taxes that are approved in the annual budget will be awarded by the County Administrator.",
+    "cite": "Policy § 4.2"
+   },
+   "papers": [],
+   "quote": "Utilities (sewer, solid waste, water, electricity, natural gas)",
+   "cite": "Policy § 6.2.14.2",
+   "source": {
+    "label": "St. Johns County Purchasing Policy",
+    "url": "https://www.sjcfl.us/resource_library/purchasing-policy",
+    "dated": null
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "sjfl-software",
+   "state": "FL",
+   "gov": "St. Johns County",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Some software",
+   "covers": "Certain software can be bought outside the competitive process.",
+   "things": [
+    "software"
+   ],
+   "min": null,
+   "max": null,
+   "only": "Only software that the purchasing director and the information systems department approve first.",
+   "conditions": [],
+   "limits": [
+    {
+     "text": "The Board approves at $500,000 or more.",
+     "quote": "The Board has authority to approve award of purchases and contracts of $500,000 or more",
+     "cite": "Policy § 4.1"
+    }
+   ],
+   "approver": {
+    "text": "The purchasing director and the information systems department approve it first.",
+    "quote": "Certain computer software applications, with pre-approval by the Purchasing Director and Information Systems Department.",
+    "cite": "Policy § 6.2.14.2"
+   },
+   "papers": [],
+   "quote": "Certain computer software applications, with pre-approval by the Purchasing Director and Information Systems Department.",
+   "cite": "Policy § 6.2.14.2",
+   "source": {
+    "label": "St. Johns County Purchasing Policy",
+    "url": "https://www.sjcfl.us/resource_library/purchasing-policy",
+    "dated": null
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "sjfl-services",
+   "state": "FL",
+   "gov": "St. Johns County",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Legal, health, art and other services state law excepts",
+   "covers": "Services on the state's list of exceptions need no competition.",
+   "things": [
+    "legal services",
+    "expert witness",
+    "appraisal services",
+    "mediator services",
+    "medical services",
+    "health services",
+    "artistic services",
+    "lectures"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "The Board approves at $500,000 or more.",
+     "quote": "The Board has authority to approve award of purchases and contracts of $500,000 or more",
+     "cite": "Policy § 4.1"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "In accordance with Florida Statutes §287.057(3)(e), certain expenditures by the County are excepted from competitive solicitation requirements as follows:",
+   "cite": "Policy § 6.2.14.1",
+   "source": {
+    "label": "St. Johns County Purchasing Policy",
+    "url": "https://www.sjcfl.us/resource_library/purchasing-policy",
+    "dated": null
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "sjfl-sole",
+   "state": "FL",
+   "gov": "St. Johns County",
+   "entity": null,
+   "use": "rule",
+   "path": "sole_source",
+   "name": "Only one source",
+   "covers": "A purchase can skip competition when only one source is available or practical.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Show the purchasing director why.",
+     "quote": "Departments must present proper justification to the Purchasing Director that the good or service meets the necessary attributes.",
+     "cite": "Policy § 6.2.11"
+    }
+   ],
+   "limits": [
+    {
+     "text": "Each approval lasts up to 12 months.",
+     "quote": "shall be effective and valid for up to twelve (12) months from date of approval.",
+     "cite": "Policy § 6.2.11"
+    },
+    {
+     "text": "The Board approves at $500,000 or more.",
+     "quote": "The Board has authority to approve award of purchases and contracts of $500,000 or more",
+     "cite": "Policy § 4.1"
+    }
+   ],
+   "approver": {
+    "text": "The purchasing director decides whether it qualifies.",
+    "quote": "The Purchasing Director is authorized to determine the attributes necessary for Sole Source or Single Source designation.",
+    "cite": "Policy § 6.2.11"
+   },
+   "papers": [],
+   "quote": "sole source and single-source purchases are the acquisition of goods or services where there is only one available, or practical, source",
+   "cite": "Policy § 6.2.11",
+   "source": {
+    "label": "St. Johns County Purchasing Policy",
+    "url": "https://www.sjcfl.us/resource_library/purchasing-policy",
+    "dated": null
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "ocf-nonprofits",
+   "state": "FL",
+   "gov": "Orange County",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Nonprofits and other governments",
+   "covers": "Agreements with nonprofit organizations or governments need no competition.",
+   "things": [
+    "nonprofit agreements",
+    "agreements with other governments"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Ask on the county's exemption form.",
+     "quote": "Such approval shall be requested utilizing the Purchase Order/Contract Documentation of Exemption Form (Exhibit 30).",
+     "cite": "Manual § 10"
+    }
+   ],
+   "limits": [
+    {
+     "text": "Over $500,000, the Board approves.",
+     "quote": "Applicable to solicitations, emergencies, sole sources and exemptions over $500,000.",
+     "cite": "Manual, Exhibit 37"
+    }
+   ],
+   "approver": {
+    "text": "The chief procurement official authorizes each exemption.",
+    "quote": "Such procurements, transactions and expenditures listed above shall be authorized by the Chief Procurement Official or designee.",
+    "cite": "Manual § 10"
+   },
+   "papers": [],
+   "quote": "Agreements between the Board and non-profit organizations or governmental entities including the procurement, transfer, sale or exchange of goods and/or services.",
+   "cite": "Manual § 10, Competition Exemptions A",
+   "source": {
+    "label": "Orange County Procurement Procedures Manual",
+    "url": "https://www.orangecountyfl.net/Portals/0/resource%20library/vendor%20services/Procedures%20Manual%20-%20REV%2012.26%20FINAL.pdf",
+    "dated": "December 1, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "ocf-dues",
+   "state": "FL",
+   "gov": "Orange County",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Dues, subscriptions, training, legal and medical services",
+   "covers": "The county's ordinance exempts dues, subscriptions, advertisements, postage, expert witnesses, legal and medical services, art, and job training from competition.",
+   "things": [
+    "memberships",
+    "dues",
+    "accreditation",
+    "periodicals",
+    "advertisements",
+    "postage",
+    "expert witness",
+    "court reporters",
+    "legal services",
+    "medical services",
+    "title insurance",
+    "artwork",
+    "training",
+    "seminar",
+    "tuition"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Ask on the county's exemption form.",
+     "quote": "Such approval shall be requested utilizing the Purchase Order/Contract Documentation of Exemption Form (Exhibit 30).",
+     "cite": "Manual § 10"
+    }
+   ],
+   "limits": [
+    {
+     "text": "Over $500,000, the Board approves.",
+     "quote": "Applicable to solicitations, emergencies, sole sources and exemptions over $500,000.",
+     "cite": "Manual, Exhibit 37"
+    }
+   ],
+   "approver": {
+    "text": "The chief procurement official authorizes each exemption.",
+    "quote": "Such procurements, transactions and expenditures listed above shall be authorized by the Chief Procurement Official or designee.",
+    "cite": "Manual § 10"
+   },
+   "papers": [],
+   "quote": "Procurement of dues and memberships in trade or professional organizations; accreditations; subscriptions for periodicals; advertisements; postage; paralegal services, expert witnesses, court reporters and specialized legal services",
+   "cite": "Manual § 10, Competition Exemptions B",
+   "source": {
+    "label": "Orange County Procurement Procedures Manual",
+    "url": "https://www.orangecountyfl.net/Portals/0/resource%20library/vendor%20services/Procedures%20Manual%20-%20REV%2012.26%20FINAL.pdf",
+    "dated": "December 1, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "ocf-utilities",
+   "state": "FL",
+   "gov": "Orange County",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Utilities",
+   "covers": "Water, sewer, gas, phone, internet and electric service need no competition.",
+   "things": [
+    "electricity",
+    "natural gas",
+    "water service",
+    "sewer service",
+    "telephone service",
+    "internet service"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Ask on the county's exemption form.",
+     "quote": "Such approval shall be requested utilizing the Purchase Order/Contract Documentation of Exemption Form (Exhibit 30).",
+     "cite": "Manual § 10"
+    }
+   ],
+   "limits": [
+    {
+     "text": "Over $500,000, the Board approves.",
+     "quote": "Applicable to solicitations, emergencies, sole sources and exemptions over $500,000.",
+     "cite": "Manual, Exhibit 37"
+    }
+   ],
+   "approver": {
+    "text": "The chief procurement official authorizes each exemption.",
+    "quote": "Such procurements, transactions and expenditures listed above shall be authorized by the Chief Procurement Official or designee.",
+    "cite": "Manual § 10"
+   },
+   "papers": [],
+   "quote": "Utility services, including, but not limited to, water, sewer, gas, telephone, data, voice, fiber optic, internet and electrical utilities.",
+   "cite": "Manual § 10, Competition Exemptions I",
+   "source": {
+    "label": "Orange County Procurement Procedures Manual",
+    "url": "https://www.orangecountyfl.net/Portals/0/resource%20library/vendor%20services/Procedures%20Manual%20-%20REV%2012.26%20FINAL.pdf",
+    "dated": "December 1, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "ocf-resale",
+   "state": "FL",
+   "gov": "Orange County",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Items bought to resell",
+   "covers": "Items bought to resell to the public need no competition.",
+   "things": [
+    "items for resale",
+    "gift shop merchandise"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Ask on the county's exemption form.",
+     "quote": "Such approval shall be requested utilizing the Purchase Order/Contract Documentation of Exemption Form (Exhibit 30).",
+     "cite": "Manual § 10"
+    }
+   ],
+   "limits": [
+    {
+     "text": "Over $500,000, the Board approves.",
+     "quote": "Applicable to solicitations, emergencies, sole sources and exemptions over $500,000.",
+     "cite": "Manual, Exhibit 37"
+    }
+   ],
+   "approver": {
+    "text": "The chief procurement official authorizes each exemption.",
+    "quote": "Such procurements, transactions and expenditures listed above shall be authorized by the Chief Procurement Official or designee.",
+    "cite": "Manual § 10"
+   },
+   "papers": [],
+   "quote": "Items purchased for resale to the general public.",
+   "cite": "Manual § 10, Competition Exemptions G",
+   "source": {
+    "label": "Orange County Procurement Procedures Manual",
+    "url": "https://www.orangecountyfl.net/Portals/0/resource%20library/vendor%20services/Procedures%20Manual%20-%20REV%2012.26%20FINAL.pdf",
+    "dated": "December 1, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "ocf-coop-contract",
+   "state": "FL",
+   "gov": "Orange County",
+   "entity": null,
+   "use": "rule",
+   "path": "coop",
+   "name": "Cooperative contracts",
+   "covers": "A contract that a co-op or purchasing association awarded by competition can replace the county's own.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The county approves each contract, not the co-op as a whole.",
+     "quote": "Approval shall be at the contract level and not at the cooperative entity or agency level.",
+     "cite": "Manual § 10, Alternate Contract Sources D.1"
+    },
+    {
+     "text": "The item is within the contract's scope, and the contract is active.",
+     "quote": "A purchase cannot be made against a contract that has expired.",
+     "cite": "Manual § 10, Alternate Contract Sources C.1"
+    }
+   ],
+   "limits": [
+    {
+     "text": "Over $500,000, the Board approves.",
+     "quote": "Applicable to solicitations, emergencies, sole sources and exemptions over $500,000.",
+     "cite": "Manual, Exhibit 37"
+    },
+    {
+     "text": "Not with federal grant money.",
+     "quote": "Piggybacking is disallowed",
+     "cite": "Manual, federal grant requirements 8"
+    }
+   ],
+   "approver": {
+    "text": "The chief procurement official authorizes each exemption.",
+    "quote": "Such procurements, transactions and expenditures listed above shall be authorized by the Chief Procurement Official or designee.",
+    "cite": "Manual § 10"
+   },
+   "papers": [],
+   "quote": "Contracts competitively awarded by any local, state, or national governmental agency, cooperative procurement organizations or procurement associations.",
+   "cite": "Manual § 10, Competition Exemptions H",
+   "source": {
+    "label": "Orange County Procurement Procedures Manual",
+    "url": "https://www.orangecountyfl.net/Portals/0/resource%20library/vendor%20services/Procedures%20Manual%20-%20REV%2012.26%20FINAL.pdf",
+    "dated": "December 1, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "ocf-piggyback",
+   "state": "FL",
+   "gov": "Orange County",
+   "entity": null,
+   "use": "rule",
+   "path": "piggyback",
+   "name": "Another government's contract",
+   "covers": "The county can buy from another government's active contract.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The item is within the contract's scope, and the contract is active.",
+     "quote": "A purchase cannot be made against a contract that has expired.",
+     "cite": "Manual § 10, Alternate Contract Sources C.1"
+    },
+    {
+     "text": "Show the bid tabulation or scoring, the award and the contract.",
+     "quote": "A bid tabulation, if solicited by an IFB, or scoring matrix if solicited by an RFP, proof of award, copy of the contract, and information whether the award was competitive or sole source must be supplied.",
+     "cite": "Manual § 10, Alternate Contract Sources C.2"
+    }
+   ],
+   "limits": [
+    {
+     "text": "Over $500,000, the Board approves.",
+     "quote": "Applicable to solicitations, emergencies, sole sources and exemptions over $500,000.",
+     "cite": "Manual, Exhibit 37"
+    },
+    {
+     "text": "Not with federal grant money.",
+     "quote": "Piggybacking is disallowed",
+     "cite": "Manual, federal grant requirements 8"
+    }
+   ],
+   "approver": {
+    "text": "The procurement division approves the contract first.",
+    "quote": "Approval of Alternate Contract Sources shall be requested by submission of the Alternate Contract Source Approval Form (Exhibit 31)",
+    "cite": "Manual § 10, Alternate Contract Sources D.1"
+   },
+   "papers": [],
+   "quote": "Piggyback purchases may also be made against contracts from other governmental entities provided the following criteria are met:",
+   "cite": "Manual § 10, Alternate Contract Sources C",
+   "source": {
+    "label": "Orange County Procurement Procedures Manual",
+    "url": "https://www.orangecountyfl.net/Portals/0/resource%20library/vendor%20services/Procedures%20Manual%20-%20REV%2012.26%20FINAL.pdf",
+    "dated": "December 1, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "ocf-state-contract",
+   "state": "FL",
+   "gov": "Orange County",
+   "entity": null,
+   "use": "rule",
+   "path": "state",
+   "name": "State of Florida contracts",
+   "covers": "The county can buy any amount from a State of Florida contract without bidding.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Check that the contract covers everything needed.",
+     "quote": "against a state contract, the department/division must evaluate whether the contract includes all of their requirements.",
+     "cite": "Manual § 10, Alternate Contract Sources B.1"
+    }
+   ],
+   "limits": [
+    {
+     "text": "Over $500,000, the Board approves.",
+     "quote": "Applicable to solicitations, emergencies, sole sources and exemptions over $500,000.",
+     "cite": "Manual, Exhibit 37"
+    }
+   ],
+   "approver": {
+    "text": "The chief procurement official authorizes each exemption.",
+    "quote": "Such procurements, transactions and expenditures listed above shall be authorized by the Chief Procurement Official or designee.",
+    "cite": "Manual § 10"
+   },
+   "papers": [],
+   "quote": "Purchases in any amount may be made against established State of Florida, and Federal GSA contracts without bidding, provided they are in the best interest of the County.",
+   "cite": "Manual § 10, Alternate Contract Sources B",
+   "source": {
+    "label": "Orange County Procurement Procedures Manual",
+    "url": "https://www.orangecountyfl.net/Portals/0/resource%20library/vendor%20services/Procedures%20Manual%20-%20REV%2012.26%20FINAL.pdf",
+    "dated": "December 1, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "ocf-gsa",
+   "state": "FL",
+   "gov": "Orange County",
+   "entity": null,
+   "use": "rule",
+   "path": "federal",
+   "name": "Federal GSA contracts",
+   "covers": "The county can buy any amount from a federal GSA contract without bidding, if the contract is open to the county.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The order goes to the contractor named on the contract.",
+     "quote": "Purchase orders for GSA contracts must be issued directly to the contractor that is listed on the contract.",
+     "cite": "Manual § 10, Alternate Contract Sources B.2"
+    },
+    {
+     "text": "If the contract isn't one GSA opens to local governments, the contractor confirms its terms in writing.",
+     "quote": "the GSA contractor must provide a specific written affirmation that the contract and all of its terms, conditions and pricing shall apply to any order issued by Orange County.",
+     "cite": "Manual § 10, Alternate Contract Sources B.2"
+    },
+    {
+     "text": "Over $50,000, write a memo showing the price advantage.",
+     "quote": "Procurements in excess of $50,000 utilizing a GSA Schedule shall be supported by a price analysis memorandum",
+     "cite": "Manual § 10, Alternate Contract Sources B.2"
+    }
+   ],
+   "limits": [
+    {
+     "text": "Over $500,000, the Board approves.",
+     "quote": "Applicable to solicitations, emergencies, sole sources and exemptions over $500,000.",
+     "cite": "Manual, Exhibit 37"
+    }
+   ],
+   "approver": {
+    "text": "The chief procurement official authorizes each exemption.",
+    "quote": "Such procurements, transactions and expenditures listed above shall be authorized by the Chief Procurement Official or designee.",
+    "cite": "Manual § 10"
+   },
+   "papers": [],
+   "quote": "Purchases in any amount may be made against established State of Florida, and Federal GSA contracts without bidding, provided they are in the best interest of the County.",
+   "cite": "Manual § 10, Alternate Contract Sources B",
+   "source": {
+    "label": "Orange County Procurement Procedures Manual",
+    "url": "https://www.orangecountyfl.net/Portals/0/resource%20library/vendor%20services/Procedures%20Manual%20-%20REV%2012.26%20FINAL.pdf",
+    "dated": "December 1, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "ocf-small-business",
+   "state": "FL",
+   "gov": "Orange County",
+   "entity": null,
+   "use": "rule",
+   "path": "small",
+   "name": "Certified small businesses",
+   "covers": "The county can agree a price directly with a small business it has certified, below its bid limit.",
+   "things": [
+    "certified small businesses"
+   ],
+   "min": null,
+   "max": 190000,
+   "only": "The supplier is certified by the county as a small business enterprise.",
+   "conditions": [
+    {
+     "text": "Show that the price is reasonable.",
+     "quote": "Noting competition is waived for these procurements, added diligence is required to ensure price reasonableness.",
+     "cite": "Manual § 10, Alternate Contract Sources F"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "The county may negotiate a reasonable price directly with a certified small business enterprise provided the procurement is less than the formal solicitation threshold.",
+   "cite": "County Code § 17-326(d), in Manual § 10",
+   "source": {
+    "label": "Orange County Procurement Procedures Manual",
+    "url": "https://www.orangecountyfl.net/Portals/0/resource%20library/vendor%20services/Procedures%20Manual%20-%20REV%2012.26%20FINAL.pdf",
+    "dated": "December 1, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "ocf-emergency",
+   "state": "FL",
+   "gov": "Orange County",
+   "entity": null,
+   "use": "rule",
+   "path": "emergency",
+   "name": "Emergencies",
+   "covers": "Competition can be waived when the emergency calls for it.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Get competition where it is practical.",
+     "quote": "To the extent practical, competition will be obtained for emergency procurements.",
+     "cite": "Manual, Emergency Procurements"
+    }
+   ],
+   "limits": [
+    {
+     "text": "Poor planning isn't an emergency.",
+     "quote": "Lack of planning or funding surpluses do not constitute an emergency.",
+     "cite": "Manual, Emergency Procurements"
+    },
+    {
+     "text": "The Board ratifies one over its own limit.",
+     "quote": "Emergency procurements in excess of the Board approval limit must be ratified by the Board.",
+     "cite": "Manual, Emergency Procurements"
+    }
+   ],
+   "approver": {
+    "text": "Over the bid limit, only the chief procurement official authorizes it.",
+    "quote": "Emergency procurements that exceed the mandatory bid limit may only be authorized by the Chief Procurement Official or designee.",
+    "cite": "Manual, Emergency Procurements"
+   },
+   "papers": [],
+   "quote": "the Chief Procurement Official shall have authority to waive competition requirements when the nature of the emergency dictates such action.",
+   "cite": "Manual, Emergency Procurements",
+   "source": {
+    "label": "Orange County Procurement Procedures Manual",
+    "url": "https://www.orangecountyfl.net/Portals/0/resource%20library/vendor%20services/Procedures%20Manual%20-%20REV%2012.26%20FINAL.pdf",
+    "dated": "December 1, 2026"
    },
    "how": "official",
    "asks": null
@@ -69783,6 +71713,208 @@
     "label": "Tennessee Central Procurement Office, Procurement Procedures Manual",
     "dated": "June 24, 2026",
     "url": "https://www.tn.gov/content/dam/tn/generalservices/documents/cpo/library/2026/Procurement_Procedures_Manual_ADA.pdf"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "msc-coop-contract",
+   "state": "TN",
+   "gov": "Memphis-Shelby County Schools",
+   "entity": null,
+   "use": "rule",
+   "path": "coop",
+   "name": "Co-op contracts",
+   "covers": "A co-op contract that a Tennessee local government bid is an exception to bidding.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": "The policy names contracts bid by a local government in Tennessee. For a co-op whose lead agency is in another state, ask the procurement office.",
+   "conditions": [
+    {
+     "text": "Buy on the same terms as the body that bid it.",
+     "quote": "The purchases shall be made on the same terms and under the same rules and regulations as regular purchases of the procuring entity.",
+     "cite": "Policy 2006, Exceptions To Competitive Bidding 5(a)"
+    },
+    {
+     "text": "Write down how it benefits the district.",
+     "quote": "The District shall provide a rationale documenting a justifiable benefit to",
+     "cite": "Policy 2006, Exceptions To Competitive Bidding"
+    }
+   ],
+   "limits": [
+    {
+     "text": "The school board approves at $100,000 or more.",
+     "quote": "Board approval is required for the purchase of items costing $100,000 or more.",
+     "cite": "Manual, Board Approval"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "Purchases of supplies, equipment, and services under a competitive bid issued by any municipality, county, utility district, or other local governmental unit of the state for the District (the “procuring entity”), such as applicable purchasing co-operatives",
+   "cite": "Policy 2006, Exceptions To Competitive Bidding 5",
+   "source": {
+    "label": "Memphis-Shelby County Schools Procurement Services Manual",
+    "url": "https://scsk12.org/procurement/files/2021/Procurement Services Manual v 09.01.21 - wAppendices.pdf?PID=1152",
+    "dated": "September 1, 2021"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "msc-other-school",
+   "state": "TN",
+   "gov": "Memphis-Shelby County Schools",
+   "entity": null,
+   "use": "rule",
+   "path": "piggyback",
+   "name": "Another Tennessee school district's bid",
+   "covers": "The district can buy equipment on the terms of another Tennessee school district's bid.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": "Equipment, on a bid by another Tennessee school district.",
+   "conditions": [
+    {
+     "text": "Write down how it benefits the district.",
+     "quote": "The District shall provide a rationale documenting a justifiable benefit to",
+     "cite": "Policy 2006, Exceptions To Competitive Bidding"
+    }
+   ],
+   "limits": [
+    {
+     "text": "The school board approves at $100,000 or more.",
+     "quote": "Board approval is required for the purchase of items costing $100,000 or more.",
+     "cite": "Manual, Board Approval"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "Purchases of equipment under the same terms of a legal bid initiated by any other Local Education Agency (LEA) in Tennessee.",
+   "cite": "Policy 2006, Exceptions To Competitive Bidding 4",
+   "source": {
+    "label": "Memphis-Shelby County Schools Procurement Services Manual",
+    "url": "https://scsk12.org/procurement/files/2021/Procurement Services Manual v 09.01.21 - wAppendices.pdf?PID=1152",
+    "dated": "September 1, 2021"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "msc-professional",
+   "state": "TN",
+   "gov": "Memphis-Shelby County Schools",
+   "entity": null,
+   "use": "rule",
+   "path": "professional",
+   "name": "Professional services",
+   "covers": "Professional services are chosen on skill and integrity, not by bids.",
+   "things": [
+    "legal services",
+    "educational consultants",
+    "professional development",
+    "auditing services"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "The school board approves at $100,000 or more.",
+     "quote": "Board approval is required for the purchase of items costing $100,000 or more.",
+     "cite": "Manual, Board Approval"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "shall not be based upon competitive bids but shall be awarded on the basis of recognized expertise, competence and integrity or other unique qualities.",
+   "cite": "Policy 2006, Exceptions To Competitive Bidding 1",
+   "source": {
+    "label": "Memphis-Shelby County Schools Procurement Services Manual",
+    "url": "https://scsk12.org/procurement/files/2021/Procurement Services Manual v 09.01.21 - wAppendices.pdf?PID=1152",
+    "dated": "September 1, 2021"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "msc-sole",
+   "state": "TN",
+   "gov": "Memphis-Shelby County Schools",
+   "entity": null,
+   "use": "rule",
+   "path": "sole_source",
+   "name": "Only one source",
+   "covers": "Goods or services from a sole or single source are an exception to bidding.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "A favorite supplier isn't a sole source.",
+     "quote": "Past performance alone is not an acceptable sole source justification.",
+     "cite": "Manual, Sole Source (c)"
+    },
+    {
+     "text": "The school board approves at $100,000 or more.",
+     "quote": "Board approval is required for the purchase of items costing $100,000 or more.",
+     "cite": "Manual, Board Approval"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "Purchases of goods or contracts for services from sole source and single source providers",
+   "cite": "Policy 2006, Exceptions To Competitive Bidding 3",
+   "source": {
+    "label": "Memphis-Shelby County Schools Procurement Services Manual",
+    "url": "https://scsk12.org/procurement/files/2021/Procurement Services Manual v 09.01.21 - wAppendices.pdf?PID=1152",
+    "dated": "September 1, 2021"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "msc-emergency",
+   "state": "TN",
+   "gov": "Memphis-Shelby County Schools",
+   "entity": null,
+   "use": "rule",
+   "path": "emergency",
+   "name": "Emergencies",
+   "covers": "An approved emergency purchase can be made without a purchase order.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "It is an unforeseen danger to life, health, safety or property.",
+     "quote": "An emergency situation is an unforeseen danger to life, health, safety, or property.",
+     "cite": "Policy 2006 § III.D"
+    }
+   ],
+   "limits": [
+    {
+     "text": "The board sees one over its limit at the next meeting.",
+     "quote": "If these purchases fall within the amounts that require Board approval, they shall be presented to the Board at the next regular meeting.",
+     "cite": "Policy 2006, Emergency Purchases"
+    }
+   ],
+   "approver": {
+    "text": "The director of purchasing or the superintendent's designee approves it.",
+    "quote": "Emergency purchases approved by the Director of Purchasing or Superintendent’s designee",
+    "cite": "Policy 2006, Emergency Purchases"
+   },
+   "papers": [],
+   "quote": "may be made without a purchase order; however, these purchases shall be documented in accordance with procedures established by the Purchasing Department and approved by the Superintendent.",
+   "cite": "Policy 2006, Emergency Purchases",
+   "source": {
+    "label": "Memphis-Shelby County Schools Procurement Services Manual",
+    "url": "https://scsk12.org/procurement/files/2021/Procurement Services Manual v 09.01.21 - wAppendices.pdf?PID=1152",
+    "dated": "September 1, 2021"
    },
    "how": "official",
    "asks": null

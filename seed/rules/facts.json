@@ -379,7 +379,7 @@
   },
   "Only governments without home rule, under 3,000,000 people": {
    "max": 2999999,
-   "more": true
+   "withoutHomeRule": true
   },
   "Only towns, not cities or villages": {
    "kinds": [
@@ -477,7 +477,7 @@
    "except": [
     "St. Mary's County"
    ],
-   "more": true
+   "withoutHomeRule": true
   },
   "Only public schools": {
    "kinds": [

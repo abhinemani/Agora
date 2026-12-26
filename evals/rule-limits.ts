@@ -4,6 +4,7 @@
 
 import { deepStates, fitRoutes, limitsFor, localGovs, routesOf, waysFor } from "../lib/buy-routes";
 import { ceilingOf, rulesFor } from "../lib/buying-rules";
+import { homeRuleDoubt, homeRuleIn, homeRuleOf, homeRuleStates } from "../lib/home-rule";
 import { factIds } from "../lib/route-facts";
 import type { Who } from "../lib/route-facts";
 import { ruleMap } from "../lib/rule-map";
@@ -175,6 +176,55 @@ export const RULE_LIMIT_CASES: Case[] = [
       is<S>("Pennsylvania's figures go by class of county, and one whose class isn't settled is to check", (v) => v.third === "open" && v.second === "closed" && v.lancaster === "if" && v.boro === "Probably, with three quotes"),
       is<S>("Dayton's $5,000 is a probably, and a Tennessee city past the most its ordinance can set needs a bid", (v) => v.dayton === "Probably, if its own rules allow it" && /^(Not|Probably not) without a bid/.test(v.franklin!)),
       is<S>("a city that could have home rule gets no firm no, and a county the caution doesn't name does", (v) => v.home === "Probably not without a bid" && /home rule/.test(v.homeNote!) && v.county!.startsWith("Not without a bid")),
+    ],
+  },
+  {
+    id: "limits.guard.home-rule",
+    task: "rules_read",
+    title: "A state's limit is firm only where home rule can't replace it, and a status nobody confirmed is said to be unconfirmed",
+    canned: {},
+    run: async () => {
+      const big = (who: Who, item = "office chairs", total = 400_000) => {
+        const v = ask(who, item, total);
+        return `${v.answer} ${v.notes.join(" ")}`;
+      };
+      const county = (name: string, state: string, population: number | null = null) => gov(name, state, "county", population);
+      const works = "road construction";
+      const every = homeRuleStates().flatMap((s) => (["municipality", "county"] as const).map((e) => ({ s, e, r: homeRuleIn(s, e)! })));
+      return {
+        plano: big(gov("City of Plano", "TX", "municipality", 290_000)),
+        texasCounty: big(county("Collin County", "TX")),
+        santaFe: big(gov("City of Santa Fe", "NM")),
+        roswell: big(gov("City of Roswell", "NM")),
+        losAlamos: homeRuleOf(county("Los Alamos County", "NM")),
+        charleston: big(gov("City of Charleston", "WV"), works),
+        ames: homeRuleDoubt(gov("City of Ames", "IA")) ?? "firm",
+        rapid: big(gov("City of Rapid City", "SD")),
+        duluth: big(gov("City of Duluth", "MN")),
+        boulder: big(gov("City of Boulder", "CO"), works),
+        weld: homeRuleOf(county("Weld County", "CO")),
+        larimer: homeRuleDoubt(county("Larimer County", "CO")) ?? "firm",
+        naperville: homeRuleOf(gov("City of Naperville", "IL", "municipality", 150_000)),
+        smallIllinois: homeRuleOf(gov("City of Sampleville", "IL", "municipality", 9_000)),
+        lexington: homeRuleDoubt(gov("City of Lexington", "KY")) ?? "firm",
+        littleRock: homeRuleDoubt(gov("City of Little Rock", "AR")) ?? "firm",
+        carroll: `${ask(county("Carroll County", "MD"), "office chairs", 20_000).answer} ${fitOf(county("Carroll County", "MD"), "office chairs", 10_000, "mdk-small")?.fit}`,
+        harford: `${ask(county("Harford County", "MD"), "office chairs", 20_000).answer} ${fitOf(county("Harford County", "MD"), "office chairs", 10_000, "mdk-small")?.fit}`,
+        states: String(new Set(homeRuleStates()).size),
+        bare: every.filter(({ r }) => r.effect !== "unknown" && !r.sources.length).map(({ s, e }) => `${s} ${e}`).join(),
+        unquoted: every.flatMap(({ s, r }) => r.sources.filter((x) => !/^https?:/.test(x.url) || (x.how === "read" && !x.quote)).map((x) => `${s} ${x.cite}`)).join(),
+        guessed: every.filter(({ r }) => r.has === "unknown" && r.effect !== "binds" && r.effect !== "unknown").map(({ s, e }) => `${s} ${e}`).join(),
+      };
+    },
+    expect: [
+      is<S>("a Texas city's charter may control, so its no is a probably, and a Texas county's is firm", (v) => v.plano!.startsWith("Probably not without a bid") && /hasn't confirmed whether this one does/.test(v.plano!) && v.texasCounty!.startsWith("Not without a bid")),
+      is<S>("New Mexico's official list settles it: Santa Fe is on it and Roswell isn't", (v) => /^Probably not.*has home rule/.test(v.santaFe!) && v.roswell!.startsWith("Not without a bid") && v.losAlamos === "yes"),
+      is<S>("bidding law holds in West Virginia, Iowa, South Dakota and Minnesota whatever a charter says", (v) => v.ames === "firm" && [v.charleston, v.rapid, v.duluth].every((x) => x!.startsWith("Not without a bid"))),
+      is<S>("Boulder has home rule, Weld County has it, and Larimer County doesn't", (v) => /^Probably not.*has home rule/.test(v.boulder!) && v.weld === "yes" && v.larimer === "firm"),
+      is<S>("an Illinois city past 25,000 people has it, and a small one is unconfirmed", (v) => v.naperville === "yes" && v.smallIllinois === "possible"),
+      is<S>("a state nobody could confirm says so, and so does one seen only in a search result", (v) => /hasn't confirmed/.test(v.lexington!) && /only in a search result/.test(v.littleRock!)),
+      is<S>("Maryland's $15,000 is a commission county's, and never a charter county's", (v) => /^Not without a bid.* open$/.test(v.carroll!) && /closed$/.test(v.harford!) && !v.harford!.startsWith("Not ")),
+      is<S>("all 50 states are on file, and every finding has a source, a link and its words", (v) => v.states === "50" && v.bare === "" && v.unquoted === "" && v.guessed === ""),
     ],
   },
   {

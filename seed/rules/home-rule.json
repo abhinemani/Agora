@@ -1,0 +1,2107 @@
+{
+ "read_on": "2026-12-26",
+ "states": {
+  "AK": {
+   "city": {
+    "has": "some",
+    "how": "A city adopts a home rule charter.",
+    "effect": "replaces",
+    "says": "A home rule charter gives a city or borough every power state law or its charter does not take away. The list of what binds it names two product preferences and no bid amount.",
+    "inferred": null,
+    "sources": [
+     {
+      "cite": "AS 29.04.010",
+      "quote": "A home rule municipality has all legislative powers not prohibited by law or charter.",
+      "url": "https://www.akleg.gov/basis/statutes.asp?media=print&secStart=29.04.010&secEnd=29.04.060",
+      "how": "read"
+     },
+     {
+      "cite": "AS 29.10.200",
+      "quote": "Only the following provisions of this title apply to home rule municipalities as prohibitions on acting otherwise than as provided. These provisions supersede existing and prohibit future home rule enactments that provide otherwise",
+      "url": "https://www.akleg.gov/basis/statutes.asp?media=print&secStart=29.10.010&secEnd=29.10.200",
+      "how": "read"
+     }
+    ]
+   },
+   "county": {
+    "has": "some",
+    "how": "A borough adopts a home rule charter.",
+    "effect": "replaces",
+    "says": "A home rule charter gives a city or borough every power state law or its charter does not take away. The list of what binds it names two product preferences and no bid amount.",
+    "inferred": null,
+    "sources": [
+     {
+      "cite": "AS 29.04.010",
+      "quote": "A home rule municipality has all legislative powers not prohibited by law or charter.",
+      "url": "https://www.akleg.gov/basis/statutes.asp?media=print&secStart=29.04.010&secEnd=29.04.060",
+      "how": "read"
+     },
+     {
+      "cite": "AS 29.10.200",
+      "quote": "Only the following provisions of this title apply to home rule municipalities as prohibitions on acting otherwise than as provided. These provisions supersede existing and prohibit future home rule enactments that provide otherwise",
+      "url": "https://www.akleg.gov/basis/statutes.asp?media=print&secStart=29.10.010&secEnd=29.10.200",
+      "how": "read"
+     }
+    ]
+   }
+  },
+  "AL": {
+   "city": {
+    "has": "unknown",
+    "how": null,
+    "effect": "binds",
+    "says": "The state bid law names city governing bodies.",
+    "inferred": null,
+    "sources": [
+     {
+      "cite": "Ala. Code 41-16-50(a)",
+      "quote": "the county commissions, the governing bodies of the municipalities of the state",
+      "url": "https://alison.legislature.state.al.us/code-of-alabama?section=41-16-50",
+      "how": "read"
+     }
+    ]
+   },
+   "county": {
+    "has": "unknown",
+    "how": null,
+    "effect": "binds",
+    "says": "The state bid law names county commissions.",
+    "inferred": null,
+    "sources": [
+     {
+      "cite": "Ala. Code 41-16-50(a)",
+      "quote": "the county commissions, the governing bodies of the municipalities of the state",
+      "url": "https://alison.legislature.state.al.us/code-of-alabama?section=41-16-50",
+      "how": "read"
+     }
+    ]
+   }
+  },
+  "AR": {
+   "city": {
+    "has": "some",
+    "how": null,
+    "effect": "binds",
+    "says": "State law lists competitive bidding among the matters a home rule city cannot change.",
+    "inferred": null,
+    "sources": [
+     {
+      "cite": "Ark. Code 14-43-601",
+      "quote": null,
+      "url": "https://law.justia.com/codes/arkansas/2020/title-14/subtitle-3/chapter-43/subchapter-6/section-14-43-601/",
+      "how": "excerpt"
+     },
+     {
+      "cite": "Ark. Code 14-58-303(b)(1)(A)",
+      "quote": "the governing body of any city of the first class shall provide by ordinance the procedure for making all purchases that do not exceed the sum of thirty-five thousand dollars ($35,000)(as of January 1,2025, $42,921)",
+      "url": "https://arklegaudit.gov/docs/Prep_For_Audit.pdf",
+      "how": "read"
+     }
+    ]
+   },
+   "county": {
+    "has": "unknown",
+    "how": null,
+    "effect": "unknown",
+    "says": "Agora found no official text that settles this for Arkansas counties.",
+    "inferred": null,
+    "sources": []
+   }
+  },
+  "AZ": {
+   "city": {
+    "has": "some",
+    "how": "A city adopts a charter.",
+    "effect": "unsettled",
+    "says": "A charter prevails over a law about cities, but not over general state laws. No source Agora read says which of the two a bidding law is.",
+    "inferred": null,
+    "sources": [
+     {
+      "cite": "A.R.S. 9-284(A)",
+      "quote": "When the charter has been framed, adopted and approved, and any of its provisions are in conflict with any law relating to cities containing a population of more than three thousand five hundred inhabitants in force at the time of the adoption and approval of the charter, the provisions of the charter shall prevail notwithstanding the conflict, and shall operate as a repeal or suspension of the law to the extent of conflict, and the law shall not thereafter be operative as to such conflict.",
+      "url": "https://www.azleg.gov/ars/9/00284.htm",
+      "how": "read"
+     },
+     {
+      "cite": "A.R.S. 9-284(B)",
+      "quote": "The charter shall be consistent with and subject to the state constitution, and not in conflict with the constitution and laws relating to the exercise of the initiative and referendum and other general laws of the state not relating to cities.",
+      "url": "https://www.azleg.gov/ars/9/00284.htm",
+      "how": "read"
+     },
+     {
+      "cite": "Ariz. Const. art. 13, section 2",
+      "quote": "Any city containing, now or hereafter, a population of more than three thousand five hundred may frame a charter for its own government consistent with, and subject to, the Constitution and the laws of the state",
+      "url": "https://www.azleg.gov/const/13/2.htm",
+      "how": "read"
+     }
+    ],
+    "over": 3500,
+    "named": {
+     "names": [
+      "Phoenix"
+     ],
+     "complete": false,
+     "label": "Phoenix City Charter",
+     "url": "https://phoenix.municipal.codes/Charter/IV_Sec12",
+     "as_of": "2026",
+     "how": "read"
+    }
+   },
+   "county": {
+    "has": "unknown",
+    "how": "A county of more than 500,000 people can adopt a charter. Agora found none that has.",
+    "effect": "binds",
+    "says": "The county purchasing law names the county.",
+    "inferred": null,
+    "sources": [
+     {
+      "cite": "A.R.S. 11-254.01(A)",
+      "quote": "All purchases of supplies, materials, equipment and contractual services, except professional services, made by the county having an estimated cost in excess of ten thousand dollars per transaction",
+      "url": "https://www.azleg.gov/ars/11/00254-01.htm",
+      "how": "read"
+     },
+     {
+      "cite": "Ariz. Const. art. 12, section 5",
+      "quote": "The board of supervisors of any county with a population of more than five hundred thousand persons",
+      "url": "https://www.azleg.gov/const/12/5.htm",
+      "how": "read"
+     }
+    ]
+   }
+  },
+  "CA": {
+   "city": {
+    "has": "some",
+    "how": "City voters adopt a charter.",
+    "effect": "replaces",
+    "says": "A charter city can depart from the Public Contract Code where its charter or an ordinance conflicts with it.",
+    "inferred": null,
+    "sources": [
+     {
+      "cite": "Cal. Pub. Contract Code 1100.7",
+      "quote": "With regard to charter cities, this code applies in the absence of an express exemption or a city charter provision or ordinance that conflicts with the relevant provision of this code.",
+      "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=PCC&sectionNum=1100.7",
+      "how": "excerpt"
+     }
+    ],
+    "power": "a charter"
+   },
+   "county": {
+    "has": "unknown",
+    "how": null,
+    "effect": "unknown",
+    "says": "Agora found no official text that settles this for California counties with a charter.",
+    "inferred": null,
+    "sources": []
+   }
+  },
+  "CO": {
+   "city": {
+    "has": "some",
+    "how": "Voters adopt a charter.",
+    "effect": "replaces",
+    "says": "The state bid law for cities is in title 31, which applies to a home rule city except where its charter or ordinances supersede it.",
+    "inferred": null,
+    "sources": [
+     {
+      "cite": "C.R.S. 31-1-102(1)",
+      "quote": "Except for those provisions which expressly apply only to limited categories of municipalities, it is the intent of the general assembly that the provisions of this title shall apply to home rule municipalities except insofar as superseded by charter or ordinance passed pursuant to such charter",
+      "url": "https://leg.colorado.gov/sites/default/files/images/olls/crs2024-title-31.pdf",
+      "how": "read"
+     },
+     {
+      "cite": "Colo. Const. art. XX, section 6",
+      "quote": "The people of each city or town of this state, having a population of two thousand inhabitants as determined by the last preceding census taken under the authority of the United States, the state of Colorado or said city or town, are hereby vested with, and they shall always have, power to make, amend, add to or replace the charter of said city or town, which shall be its organic law and extend to all its local and municipal matters. Such charter and the ordinances made pursuant thereto in such matters shall supersede within the territorial limits and other jurisdiction of said city or town any law of the state in conflict therewith.",
+      "url": "https://leg.colorado.gov/sites/default/files/images/olls/crs2024-title-00.pdf",
+      "how": "read"
+     }
+    ],
+    "over": 2000,
+    "named": {
+     "names": [
+      "Fort Collins",
+      "Timnath",
+      "Windsor",
+      "Loveland",
+      "Greeley",
+      "Johnstown",
+      "Evans",
+      "Longmont",
+      "Ward",
+      "Dacono",
+      "Boulder",
+      "Lafayette",
+      "Louisville",
+      "Brighton",
+      "Thornton",
+      "Northglenn",
+      "Westminster",
+      "Winter Park",
+      "Federal Heights",
+      "Commerce City",
+      "Arvada",
+      "Black Hawk",
+      "Central City",
+      "Mountain View",
+      "Wheat Ridge",
+      "Edgewater",
+      "Golden",
+      "Lakewood",
+      "Glendale",
+      "Aurora",
+      "Sheridan",
+      "Cherry Hills Village",
+      "Morrison",
+      "Englewood",
+      "Greenwood Village",
+      "Littleton",
+      "Centennial",
+      "Lone Tree",
+      "Parker",
+      "Castle Pines",
+      "Castle Rock",
+      "Kiowa",
+      "Larkspur",
+      "Sterling",
+      "Holyoke",
+      "Fort Morgan",
+      "Yuma",
+      "Wray",
+      "Burlington",
+      "Gypsum",
+      "Avon",
+      "New Castle",
+      "Eagle",
+      "Vail",
+      "Silverthorne",
+      "Rifle",
+      "Silt",
+      "Glenwood Springs",
+      "Dillon",
+      "Minturn",
+      "Frisco",
+      "Parachute",
+      "Carbondale",
+      "Basalt",
+      "Breckenridge",
+      "Snowmass Village",
+      "Aspen",
+      "Mount Crested Butte",
+      "Crested Butte",
+      "Fruita",
+      "Grand Junction",
+      "Cedaredge",
+      "Delta",
+      "Woodland Park",
+      "Colorado Springs",
+      "Manitou Springs",
+      "Fountain",
+      "Gunnison",
+      "Montrose",
+      "Cañon City",
+      "Pueblo",
+      "Ridgway",
+      "Mountain Village",
+      "Ouray",
+      "Telluride",
+      "Ophir",
+      "Rico",
+      "La Junta",
+      "Lamar",
+      "Monte Vista",
+      "Alamosa",
+      "Cortez",
+      "Durango",
+      "Pagosa Springs",
+      "Sanford",
+      "Trinidad",
+      "Denver",
+      "Broomfield"
+     ],
+     "complete": false,
+     "label": "Colorado Legislative Council, Local Government Handbook, maps 9 and 10. It counts 99, and the maps leave a few unlabeled.",
+     "url": "https://content.leg.colorado.gov/sites/default/files/local_gov_hb_web_0.pdf",
+     "as_of": "2023",
+     "how": "read"
+    }
+   },
+   "county": {
+    "has": "some",
+    "how": "Voters adopt a county charter.",
+    "effect": "unsettled",
+    "says": "A home rule county still has to use the powers state law makes mandatory. Nothing Agora read says whether bidding is one.",
+    "inferred": null,
+    "sources": [
+     {
+      "cite": "Colo. Const. art. XIV, section 16(3)",
+      "quote": "A home rule county shall provide all mandatory county functions, services, and facilities and shall exercise all mandatory powers as may be required by statute.",
+      "url": "https://leg.colorado.gov/sites/default/files/images/olls/crs2024-title-00.pdf",
+      "how": "read"
+     }
+    ],
+    "named": {
+     "names": [
+      "Pitkin",
+      "Weld",
+      "Denver",
+      "Broomfield"
+     ],
+     "complete": true,
+     "label": "Colorado Legislative Council, Local Government Handbook",
+     "url": "https://content.leg.colorado.gov/sites/default/files/local_gov_hb_web_0.pdf",
+     "as_of": "2023",
+     "how": "read"
+    }
+   }
+  },
+  "CT": {
+   "city": {
+    "has": "some",
+    "how": "A town adopts an ordinance or a charter.",
+    "effect": "replaces",
+    "says": "A city or town can set its own bidding rules by ordinance, up to a ceiling in state law, whatever its charter says.",
+    "inferred": null,
+    "sources": [
+     {
+      "cite": "Conn. Gen. Stat. 7-148v(a)",
+      "quote": "Notwithstanding the provisions of any municipal charter or any special act to the contrary, any municipality may, by ordinance, establish requirements for competitive bidding for the award of any contract or the purchase of any real or personal property by the municipality.",
+      "url": "https://www.cga.ct.gov/current/pub/chap_098.htm",
+      "how": "read"
+     },
+     {
+      "cite": "Conn. Gen. Stat. 7-188(a)",
+      "quote": "adopt and amend a charter which shall be its organic law and shall supersede any existing charter, including amendments thereto, and all special acts inconsistent with such charter or amendments",
+      "url": "https://www.cga.ct.gov/current/pub/chap_099.htm",
+      "how": "read"
+     }
+    ],
+    "power": "a bidding ordinance of its own"
+   },
+   "county": {
+    "has": "unknown",
+    "how": null,
+    "effect": "unknown",
+    "says": "Agora found no official text that settles this for Connecticut counties.",
+    "inferred": null,
+    "sources": []
+   }
+  },
+  "DE": {
+   "city": {
+    "has": "some",
+    "how": "A city amends its charter.",
+    "effect": "unsettled",
+    "says": "The state purchasing law leaves out most local governments, so there is mostly nothing to depart from. A charter amendment cannot go against a general state law.",
+    "inferred": null,
+    "sources": [
+     {
+      "cite": "29 Del. C. 6902",
+      "quote": "shall not include any local government unit or agency receiving only grants-in-aid appropriations from the State and no other appropriations",
+      "url": "https://delcode.delaware.gov/title29/c069/sc01/index.html",
+      "how": "read"
+     },
+     {
+      "cite": "22 Del. C. 835(a)(2)",
+      "quote": "Permit any charter amendment in contravention of any general statute of this State",
+      "url": "https://delcode.delaware.gov/title22/c008/sc06/index.html",
+      "how": "read"
+     },
+     {
+      "cite": "22 Del. C. 802",
+      "quote": "Every municipal corporation in this State containing a population of at least 1,000 persons as shown by the last official federal decennial census may proceed as set forth in this chapter to amend its municipal charter",
+      "url": "https://delcode.delaware.gov/title22/c008/sc01/index.html",
+      "how": "read"
+     }
+    ],
+    "over": 1000
+   },
+   "county": {
+    "has": "unknown",
+    "how": null,
+    "effect": "unknown",
+    "says": "The state purchasing law leaves out most local governments. Agora has not confirmed what a county charter could change.",
+    "inferred": null,
+    "sources": [
+     {
+      "cite": "29 Del. C. 6902",
+      "quote": "shall not include any local government unit or agency receiving only grants-in-aid appropriations from the State and no other appropriations",
+      "url": "https://delcode.delaware.gov/title29/c069/sc01/index.html",
+      "how": "read"
+     }
+    ]
+   }
+  },
+  "FL": {
+   "city": {
+    "has": "all",
+    "how": "Every city has it.",
+    "effect": "binds",
+    "says": "Every city has home rule, and the state law on building contracts names cities. State law leaves ordinary goods to local rules.",
+    "inferred": null,
+    "sources": [
+     {
+      "cite": "Fla. Stat. 255.20(1)",
+      "quote": "A county, municipality, special district as defined in chapter 189, or other political subdivision of the state seeking to construct or improve a public building, structure, or other public construction works must competitively award to an appropriately licensed contractor each project that is estimated to cost more than $300,000.",
+      "url": "https://www.flsenate.gov/Laws/Statutes/2026/255.20",
+      "how": "read"
+     },
+     {
+      "cite": "Fla. Stat. 166.021(1)",
+      "quote": "municipalities shall have the governmental, corporate, and proprietary powers to enable them to conduct municipal government, perform municipal functions, and render municipal services, and may exercise any power for municipal purposes, except when expressly prohibited by law.",
+      "url": "https://www.flsenate.gov/Laws/Statutes/2026/166.021",
+      "how": "read"
+     }
+    ]
+   },
+   "county": {
+    "has": "all",
+    "how": "Every county has some, and a charter adds more.",
+    "effect": "binds",
+    "says": "County powers stop where a general law speaks, and the state law on building contracts names counties. State law leaves ordinary goods to local rules.",
+    "inferred": null,
+    "sources": [
+     {
+      "cite": "Fla. Stat. 255.20(1)",
+      "quote": "A county, municipality, special district as defined in chapter 189, or other political subdivision of the state seeking to construct or improve a public building, structure, or other public construction works must competitively award to an appropriately licensed contractor each project that is estimated to cost more than $300,000.",
+      "url": "https://www.flsenate.gov/Laws/Statutes/2026/255.20",
+      "how": "read"
+     },
+     {
+      "cite": "Fla. Stat. 125.01(1)",
+      "quote": "To the extent not inconsistent with general or special law, this power includes, but is not restricted to, the power to:",
+      "url": "https://www.flsenate.gov/Laws/Statutes/2026/125.01",
+      "how": "read"
+     }
+    ]
+   }
+  },
+  "GA": {
+   "city": {
+    "has": "unknown",
+    "how": null,
+    "effect": "unknown",
+    "says": "Agora found no official text that settles this for Georgia cities.",
+    "inferred": null,
+    "sources": []
+   },
+   "county": {
+    "has": "unknown",
+    "how": null,
+    "effect": "unknown",
+    "says": "Agora found no official text that settles this for Georgia counties.",
+    "inferred": null,
+    "sources": []
+   }
+  },
+  "HI": {
+   "city": {
+    "has": "all",
+    "how": "Each county adopts a charter.",
+    "effect": "binds",
+    "says": "The state procurement code covers the counties by name, and a charter cannot conflict with a general state law.",
+    "inferred": null,
+    "sources": [
+     {
+      "cite": "HRS 103D-104",
+      "quote": "and the several counties of the State",
+      "url": "https://www.capitol.hawaii.gov/hrscurrent/Vol02_Ch0046-0115/HRS0103D/HRS_0103D-0104.htm",
+      "how": "read"
+     },
+     {
+      "cite": "HRS 50-15",
+      "quote": "there is expressly reserved to the state legislature the power to enact all laws of general application throughout the State on matters of concern and interest and laws relating to the fiscal powers of the counties, and neither a charter nor ordinances adopted under a charter shall be in conflict therewith.",
+      "url": "https://www.capitol.hawaii.gov/hrscurrent/Vol02_Ch0046-0115/HRS0050/HRS_0050-0015.htm",
+      "how": "read"
+     },
+     {
+      "cite": "HRS 103D-102(a)",
+      "quote": "This chapter shall apply to all procurement contracts made by governmental bodies",
+      "url": "https://www.capitol.hawaii.gov/hrscurrent/Vol02_Ch0046-0115/HRS0103D/HRS_0103D-0102.htm",
+      "how": "read"
+     }
+    ]
+   },
+   "county": {
+    "has": "all",
+    "how": "Each county adopts a charter.",
+    "effect": "binds",
+    "says": "The state procurement code covers the counties by name, and a charter cannot conflict with a general state law.",
+    "inferred": null,
+    "sources": [
+     {
+      "cite": "HRS 103D-104",
+      "quote": "and the several counties of the State",
+      "url": "https://www.capitol.hawaii.gov/hrscurrent/Vol02_Ch0046-0115/HRS0103D/HRS_0103D-0104.htm",
+      "how": "read"
+     },
+     {
+      "cite": "HRS 50-15",
+      "quote": "there is expressly reserved to the state legislature the power to enact all laws of general application throughout the State on matters of concern and interest and laws relating to the fiscal powers of the counties, and neither a charter nor ordinances adopted under a charter shall be in conflict therewith.",
+      "url": "https://www.capitol.hawaii.gov/hrscurrent/Vol02_Ch0046-0115/HRS0050/HRS_0050-0015.htm",
+      "how": "read"
+     },
+     {
+      "cite": "HRS 103D-102(a)",
+      "quote": "This chapter shall apply to all procurement contracts made by governmental bodies",
+      "url": "https://www.capitol.hawaii.gov/hrscurrent/Vol02_Ch0046-0115/HRS0103D/HRS_0103D-0102.htm",
+      "how": "read"
+     }
+    ]
+   }
+  },
+  "IA": {
+   "city": {
+    "has": "all",
+    "how": "Every city has it.",
+    "effect": "binds",
+    "says": "Every city has home rule, and none can set a standard below state law.",
+    "inferred": null,
+    "sources": [
+     {
+      "cite": "Iowa Code 364.3(3)(a)",
+      "quote": "A city may not set standards and requirements which are lower or less stringent than those imposed by state law, but may set standards and requirements which are higher or more stringent than those imposed by state law, unless a state law provides otherwise.",
+      "url": "https://www.legis.iowa.gov/docs/code/364.pdf",
+      "how": "read"
+     },
+     {
+      "cite": "Iowa Code 26.2",
+      "quote": "Governmental entity” means the state, political subdivisions of the state, public school corporations, and all officers, boards, or commissions empowered by law to enter into contracts for the construction of public improvements",
+      "url": "https://www.legis.iowa.gov/docs/code/26.pdf",
+      "how": "read"
+     }
+    ]
+   },
+   "county": {
+    "has": "all",
+    "how": "Every county has it.",
+    "effect": "binds",
+    "says": "Every county has home rule, and none can set a standard below state law.",
+    "inferred": null,
+    "sources": [
+     {
+      "cite": "Iowa Code 331.301(6)(a)",
+      "quote": "A county shall not set standards and requirements which are lower or less stringent than those imposed by state law, but may set standards and requirements which are higher or more stringent than those imposed by state law, unless a state law provides otherwise.",
+      "url": "https://www.legis.iowa.gov/docs/code/331.301.pdf",
+      "how": "read"
+     },
+     {
+      "cite": "Iowa Code 26.2",
+      "quote": "Governmental entity” means the state, political subdivisions of the state, public school corporations, and all officers, boards, or commissions empowered by law to enter into contracts for the construction of public improvements",
+      "url": "https://www.legis.iowa.gov/docs/code/26.pdf",
+      "how": "read"
+     }
+    ]
+   }
+  },
+  "ID": {
+   "city": {
+    "has": "unknown",
+    "how": null,
+    "effect": "binds",
+    "says": "Local rules cannot conflict with general law, and the purchasing law is written for political subdivisions.",
+    "inferred": "The law does not name home rule. That it binds every city and county is Agora's reading of the two texts together.",
+    "sources": [
+     {
+      "cite": "Idaho Const. art. XII, section 2",
+      "quote": "Any county or incorporated city or town may make and enforce, within its limits, all such local police, sanitary and other regulations as are not in conflict with its charter or with the general laws.",
+      "url": "https://legislature.idaho.gov/statutesrules/idconst/ArtXII/Sect2/",
+      "how": "read"
+     },
+     {
+      "cite": "Idaho Code title 67, chapter 28",
+      "quote": "PURCHASING BY POLITICAL SUBDIVISIONS",
+      "url": "https://legislature.idaho.gov/statutesrules/idstat/Title67/T67CH28/SECT67-2801/",
+      "how": "read"
+     }
+    ]
+   },
+   "county": {
+    "has": "unknown",
+    "how": null,
+    "effect": "binds",
+    "says": "Local rules cannot conflict with general law, and the purchasing law is written for political subdivisions.",
+    "inferred": "The law does not name home rule. That it binds every city and county is Agora's reading of the two texts together.",
+    "sources": [
+     {
+      "cite": "Idaho Const. art. XII, section 2",
+      "quote": "Any county or incorporated city or town may make and enforce, within its limits, all such local police, sanitary and other regulations as are not in conflict with its charter or with the general laws.",
+      "url": "https://legislature.idaho.gov/statutesrules/idconst/ArtXII/Sect2/",
+      "how": "read"
+     },
+     {
+      "cite": "Idaho Code title 67, chapter 28",
+      "quote": "PURCHASING BY POLITICAL SUBDIVISIONS",
+      "url": "https://legislature.idaho.gov/statutesrules/idstat/Title67/T67CH28/SECT67-2801/",
+      "how": "read"
+     }
+    ]
+   }
+  },
+  "IL": {
+   "city": {
+    "has": "some",
+    "how": "A city over 25,000 people has it automatically. Others adopt it by vote.",
+    "effect": "replaces",
+    "says": "A court held that how a home rule government buys is its own affair, so it need not follow the state's bid law. The state law on choosing architects and engineers leaves home rule governments out by name.",
+    "inferred": null,
+    "sources": [
+     {
+      "cite": "American Health Care Providers v. County of Cook (Ill. App.)",
+      "quote": null,
+      "url": "https://www.courtlistener.com/opinion/2123670/american-health-care-v-cook-county/",
+      "how": "excerpt"
+     },
+     {
+      "cite": "50 ILCS 510/3(5)",
+      "quote": "\"Political subdivision\" means any school district and any unit of local government of fewer than 3,000,000 inhabitants, except home rule units.",
+      "url": "https://www.ilga.gov/legislation/ilcs/ilcs3.asp?ActID=735&ChapterID=11",
+      "how": "read"
+     },
+     {
+      "cite": "Illinois Municipal League, legal brief on public works contracts",
+      "quote": null,
+      "url": "https://www.iml.org/file.cfm?key=3304",
+      "how": "excerpt"
+     }
+    ],
+    "auto": 25000
+   },
+   "county": {
+    "has": "some",
+    "how": "A county has it by the form of government its voters choose.",
+    "effect": "replaces",
+    "says": "The same court ruling was about Cook County, a home rule county.",
+    "inferred": null,
+    "sources": [
+     {
+      "cite": "American Health Care Providers v. County of Cook (Ill. App.)",
+      "quote": null,
+      "url": "https://www.courtlistener.com/opinion/2123670/american-health-care-v-cook-county/",
+      "how": "excerpt"
+     },
+     {
+      "cite": "50 ILCS 510/3(5)",
+      "quote": "\"Political subdivision\" means any school district and any unit of local government of fewer than 3,000,000 inhabitants, except home rule units.",
+      "url": "https://www.ilga.gov/legislation/ilcs/ilcs3.asp?ActID=735&ChapterID=11",
+      "how": "read"
+     }
+    ],
+    "named": {
+     "names": [
+      "Cook"
+     ],
+     "complete": false,
+     "label": "The court ruling, seen only in a search result",
+     "url": "https://www.courtlistener.com/opinion/2123670/american-health-care-v-cook-county/",
+     "as_of": null,
+     "how": "excerpt"
+    }
+   }
+  },
+  "IN": {
+   "city": {
+    "has": "all",
+    "how": "Every city, town and county has it.",
+    "effect": "binds",
+    "says": "Every unit has home rule. Where a statute sets how a power is used, the unit has to use it that way.",
+    "inferred": null,
+    "sources": [
+     {
+      "cite": "IC 36-1-3-6(a)",
+      "quote": "If there is a constitutional or statutory provision requiring a specific manner for exercising a power, a unit wanting to exercise the power must do so in that manner.",
+      "url": "https://iga.in.gov/ic/2026/Title_36.html",
+      "how": "read"
+     }
+    ]
+   },
+   "county": {
+    "has": "all",
+    "how": "Every city, town and county has it.",
+    "effect": "binds",
+    "says": "Every unit has home rule. Where a statute sets how a power is used, the unit has to use it that way.",
+    "inferred": null,
+    "sources": [
+     {
+      "cite": "IC 36-1-3-6(a)",
+      "quote": "If there is a constitutional or statutory provision requiring a specific manner for exercising a power, a unit wanting to exercise the power must do so in that manner.",
+      "url": "https://iga.in.gov/ic/2026/Title_36.html",
+      "how": "read"
+     }
+    ]
+   }
+  },
+  "KS": {
+   "city": {
+    "has": "some",
+    "how": "The city council passes a charter ordinance.",
+    "effect": "replaces",
+    "says": "A city can opt out of a state law that does not treat all cities alike by passing a charter ordinance. Several first-class cities have replaced the state's bid law for them that way.",
+    "inferred": null,
+    "sources": [
+     {
+      "cite": "Overland Park, Charter Ordinance 71",
+      "quote": null,
+      "url": "https://ppm.opkansas.org/wiki/images/IV-18a.pdf",
+      "how": "excerpt"
+     },
+     {
+      "cite": "Lawrence, Charter Ordinance 45",
+      "quote": null,
+      "url": "https://assets.lawrenceks.org/agendas/cc/2018/12-04-18/mso_pw17b4cip_canopy_attach_CharterOrd45.pdf",
+      "how": "excerpt"
+     },
+     {
+      "cite": "Leawood, Charter Ordinance 39",
+      "quote": null,
+      "url": "https://www.leawood.org/DocumentCenter/View/273/Charter-Ordinance-No-39-PDF",
+      "how": "excerpt"
+     }
+    ],
+    "power": "a charter ordinance on bids",
+    "named": {
+     "names": [
+      "Overland Park",
+      "Lawrence",
+      "Leawood",
+      "Olathe",
+      "Manhattan"
+     ],
+     "complete": false,
+     "label": "The cities' own charter ordinances, seen only in a search result",
+     "url": "https://ppm.opkansas.org/wiki/images/IV-18a.pdf",
+     "as_of": null,
+     "how": "excerpt"
+    }
+   },
+   "county": {
+    "has": "all",
+    "how": "Every county has it.",
+    "effect": "unsettled",
+    "says": "A county has to follow a state law that applies to all counties alike, and can opt out of others by charter resolution. Nothing Agora read says which kind the bid laws are.",
+    "inferred": null,
+    "sources": [
+     {
+      "cite": "K.S.A. 19-101a(a)(1)",
+      "quote": "Counties shall be subject to all acts of the legislature that apply uniformly to all counties.",
+      "url": "https://ksrevisor.gov/statutes/chapters/ch19/019_001_0001a.html",
+      "how": "read"
+     },
+     {
+      "cite": "K.S.A. 19-101a(b)",
+      "quote": "If the legislation proposed by the board under authority of subsection (a) is contrary to an act of the legislature that is applicable to the particular county but not uniformly applicable to all counties, such legislation shall become effective by passage of a charter resolution",
+      "url": "https://ksrevisor.gov/statutes/chapters/ch19/019_001_0001a.html",
+      "how": "read"
+     }
+    ]
+   }
+  },
+  "KY": {
+   "city": {
+    "has": "unknown",
+    "how": null,
+    "effect": "unknown",
+    "says": "Agora found no official text that settles this for Kentucky cities.",
+    "inferred": null,
+    "sources": []
+   },
+   "county": {
+    "has": "unknown",
+    "how": null,
+    "effect": "unknown",
+    "says": "Agora found no official text that settles this for Kentucky counties.",
+    "inferred": null,
+    "sources": []
+   }
+  },
+  "LA": {
+   "city": {
+    "has": "some",
+    "how": "A city adopts a home rule charter.",
+    "effect": "unsettled",
+    "says": "A charter can give any power that general law does not deny. Nothing Agora read says how that meets the state's bid law.",
+    "inferred": null,
+    "sources": [
+     {
+      "cite": "La. Const. art. VI, section 5(E)",
+      "quote": "A home rule charter adopted under this Section shall provide the structure and organization, powers, and functions of the government of the local governmental subdivision, which may include the exercise of any power and performance of any function necessary, requisite, or proper for the management of its affairs, not denied by general law or inconsistent with this constitution.",
+      "url": "https://legis.la.gov/Legis/Law.aspx?d=206520",
+      "how": "read"
+     }
+    ]
+   },
+   "county": {
+    "has": "some",
+    "how": "A parish adopts a home rule charter.",
+    "effect": "unsettled",
+    "says": "A charter can give any power that general law does not deny. Nothing Agora read says how that meets the state's bid law.",
+    "inferred": null,
+    "sources": [
+     {
+      "cite": "La. Const. art. VI, section 5(E)",
+      "quote": "A home rule charter adopted under this Section shall provide the structure and organization, powers, and functions of the government of the local governmental subdivision, which may include the exercise of any power and performance of any function necessary, requisite, or proper for the management of its affairs, not denied by general law or inconsistent with this constitution.",
+      "url": "https://legis.la.gov/Legis/Law.aspx?d=206520",
+      "how": "read"
+     }
+    ]
+   }
+  },
+  "MA": {
+   "city": {
+    "has": "all",
+    "how": "Every city and town has it.",
+    "effect": "binds",
+    "says": "The Uniform Procurement Act covers every city and town by name, and local rules cannot conflict with state law.",
+    "inferred": null,
+    "sources": [
+     {
+      "cite": "M.G.L. c. 30B, section 1(a)",
+      "quote": "This chapter shall apply to every contract for the procurement of supplies, services or real property and for disposing of supplies or real property by a governmental body as defined herein.",
+      "url": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleIII/Chapter30B/Section1",
+      "how": "read"
+     },
+     {
+      "cite": "M.G.L. c. 30B, section 2",
+      "quote": "Governmental body'', a city, town, district, regional school district, county, or agency, board, commission, authority, department or instrumentality of a city, town, district, regional school district or county.",
+      "url": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleIII/Chapter30B/Section2",
+      "how": "read"
+     },
+     {
+      "cite": "M.G.L. c. 43B, section 13",
+      "quote": "Any city or town may, by the adoption, amendment or repeal of local ordinances or by-laws, exercise any power or function which the general court has power to confer upon it, which is not inconsistent with the constitution or laws enacted by the general court in conformity with powers reserved to the general court by section 8 of Article LXXXIX of the Amendments to the Constitution",
+      "url": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleVII/Chapter43B/Section13",
+      "how": "read"
+     }
+    ]
+   },
+   "county": {
+    "has": "unknown",
+    "how": null,
+    "effect": "binds",
+    "says": "The Uniform Procurement Act covers counties by name.",
+    "inferred": null,
+    "sources": [
+     {
+      "cite": "M.G.L. c. 30B, section 1(a)",
+      "quote": "This chapter shall apply to every contract for the procurement of supplies, services or real property and for disposing of supplies or real property by a governmental body as defined herein.",
+      "url": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleIII/Chapter30B/Section1",
+      "how": "read"
+     },
+     {
+      "cite": "M.G.L. c. 30B, section 2",
+      "quote": "Governmental body'', a city, town, district, regional school district, county, or agency, board, commission, authority, department or instrumentality of a city, town, district, regional school district or county.",
+      "url": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleIII/Chapter30B/Section2",
+      "how": "read"
+     }
+    ]
+   }
+  },
+  "MD": {
+   "city": {
+    "has": "unknown",
+    "how": null,
+    "effect": "unknown",
+    "says": "Agora found no official text that settles this for Maryland cities.",
+    "inferred": null,
+    "sources": []
+   },
+   "county": {
+    "has": "some",
+    "how": "Voters adopt a charter or code home rule.",
+    "effect": "replaces",
+    "says": "The state's $15,000 bid law applies only to commission counties. A charter or code home rule county sets its own figure.",
+    "inferred": null,
+    "sources": [
+     {
+      "cite": "Md. Code, Local Gov't 12-301(a)",
+      "quote": "This section applies only to commission counties.",
+      "url": "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=glg&section=12-301",
+      "how": "read"
+     }
+    ],
+    "named": {
+     "names": [
+      "Anne Arundel",
+      "Baltimore",
+      "Cecil",
+      "Dorchester",
+      "Frederick",
+      "Harford",
+      "Howard",
+      "Montgomery",
+      "Prince George's",
+      "Talbot",
+      "Wicomico",
+      "Allegany",
+      "Caroline",
+      "Charles",
+      "Kent",
+      "Queen Anne's",
+      "Worcester"
+     ],
+     "complete": true,
+     "label": "Maryland Department of Legislative Services, note on House Bill 447",
+     "url": "https://mgaleg.maryland.gov/2023RS/fnotes/bil_0007/hb0447.pdf",
+     "as_of": "2023",
+     "how": "read"
+    }
+   }
+  },
+  "ME": {
+   "city": {
+    "has": "all",
+    "how": "Every city and town has it.",
+    "effect": "unsettled",
+    "says": "A city or town can use any power state law does not deny. Agora has no general state bid amount for one to depart from.",
+    "inferred": null,
+    "sources": [
+     {
+      "cite": "30-A M.R.S. 3001",
+      "quote": "Any municipality, by the adoption, amendment or repeal of ordinances or bylaws, may exercise any power or function which the Legislature has power to confer upon it, which is not denied either expressly or by clear implication, and exercise any power or function granted to the municipality by the Constitution of Maine, general law or charter.",
+      "url": "https://legislature.maine.gov/statutes/30-A/title30-Asec3001.html",
+      "how": "read"
+     }
+    ]
+   },
+   "county": {
+    "has": "unknown",
+    "how": null,
+    "effect": "unknown",
+    "says": "Agora found no official text that settles this for Maine counties.",
+    "inferred": null,
+    "sources": []
+   }
+  },
+  "MI": {
+   "city": {
+    "has": "some",
+    "how": "Voters adopt a charter.",
+    "effect": "unsettled",
+    "says": "A city charter is subject to the general laws. Agora found no general state bid amount for cities to depart from.",
+    "inferred": null,
+    "sources": [
+     {
+      "cite": "Mich. Const. art. VII, section 22",
+      "quote": "to frame, adopt and amend its charter, and to amend an existing charter of the city or village heretofore granted or enacted by the legislature for the government of the city or village. Each such city and village shall have power to adopt resolutions and ordinances relating to its municipal concerns, property and government, subject to the constitution and law.",
+      "url": "https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-Article-VII-22",
+      "how": "read"
+     }
+    ]
+   },
+   "county": {
+    "has": "some",
+    "how": "Voters adopt a county charter.",
+    "effect": "unsettled",
+    "says": "A county charter works within limits set by general law. Nothing Agora read says how that meets a bid law.",
+    "inferred": null,
+    "sources": [
+     {
+      "cite": "Mich. Const. art. VII, section 2",
+      "quote": "Any county may frame, adopt, amend or repeal a county charter in a manner and with powers and limitations to be provided by general law, which shall among other things provide for the election of a charter commission.",
+      "url": "https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-Article-VII-2",
+      "how": "read"
+     }
+    ]
+   }
+  },
+  "MN": {
+   "city": {
+    "has": "some",
+    "how": "Voters adopt a city charter.",
+    "effect": "binds",
+    "says": "The state sets one set of dollar limits for every city and county, and it overrides other laws that conflict.",
+    "inferred": null,
+    "sources": [
+     {
+      "cite": "Minn. Stat. 471.345, subd. 6",
+      "quote": "The purpose of this section is to establish for all municipalities, uniform dollar limitations upon contracts which shall or may be entered into on the basis of competitive bids, quotations or purchase or sale in the open market. To the extent inconsistent with this purpose, all laws governing contracts by a particular municipality or class thereof are superseded.",
+      "url": "https://www.revisor.mn.gov/statutes/cite/471.345",
+      "how": "read"
+     },
+     {
+      "cite": "Minn. Stat. 471.345, subd. 1",
+      "quote": "\"municipality\" means a county, town, city, school district or other municipal corporation or political subdivision of the state authorized by law to enter into contracts.",
+      "url": "https://www.revisor.mn.gov/statutes/cite/471.345",
+      "how": "read"
+     },
+     {
+      "cite": "Minn. Stat. 410.04",
+      "quote": "Any city in the state may frame a city charter for its own government",
+      "url": "https://www.revisor.mn.gov/statutes/cite/410/full",
+      "how": "read"
+     }
+    ]
+   },
+   "county": {
+    "has": "unknown",
+    "how": null,
+    "effect": "binds",
+    "says": "The state sets one set of dollar limits for every city and county, and it overrides other laws that conflict.",
+    "inferred": null,
+    "sources": [
+     {
+      "cite": "Minn. Stat. 471.345, subd. 6",
+      "quote": "The purpose of this section is to establish for all municipalities, uniform dollar limitations upon contracts which shall or may be entered into on the basis of competitive bids, quotations or purchase or sale in the open market. To the extent inconsistent with this purpose, all laws governing contracts by a particular municipality or class thereof are superseded.",
+      "url": "https://www.revisor.mn.gov/statutes/cite/471.345",
+      "how": "read"
+     },
+     {
+      "cite": "Minn. Stat. 471.345, subd. 1",
+      "quote": "\"municipality\" means a county, town, city, school district or other municipal corporation or political subdivision of the state authorized by law to enter into contracts.",
+      "url": "https://www.revisor.mn.gov/statutes/cite/471.345",
+      "how": "read"
+     }
+    ]
+   }
+  },
+  "MO": {
+   "city": {
+    "has": "some",
+    "how": "City voters adopt a charter.",
+    "effect": "unsettled",
+    "says": "A charter city has every power state law does not limit or deny. Nothing Agora read applies that to bidding.",
+    "inferred": null,
+    "sources": [
+     {
+      "cite": "Mo. Const. art. VI, section 19(a)",
+      "quote": "Any city which adopts or has adopted a charter for its own government, shall have all powers which the general assembly of the state of Missouri has authority to confer upon any city, provided such powers are consistent with the constitution of this state and are not limited or denied either by the charter so adopted or by statute.",
+      "url": "https://revisor.mo.gov/main/OneSection.aspx?section=VI++++19(a)&constit=y",
+      "how": "read"
+     }
+    ],
+    "over": 5000
+   },
+   "county": {
+    "has": "some",
+    "how": "A county of more than 85,000 people, or of the first class, adopts a charter.",
+    "effect": "unsettled",
+    "says": "A larger county can adopt a charter. Nothing Agora read says whether the charter can replace the state's bid law for counties.",
+    "inferred": null,
+    "sources": [
+     {
+      "cite": "Mo. Const. art. VI, section 18(a)",
+      "quote": "Any county having more than 85,000 inhabitants, according to the census of the United States, may frame and adopt and amend a charter for its own government as provided in this article",
+      "url": "https://revisor.mo.gov/main/OneSection.aspx?section=VI++++18(a)&constit=y",
+      "how": "read"
+     }
+    ]
+   }
+  },
+  "MS": {
+   "city": {
+    "has": "unknown",
+    "how": null,
+    "effect": "binds",
+    "says": "The state bid law is written for county boards of supervisors and the governing authorities of all municipalities.",
+    "inferred": "Agora has not read the state's home rule section itself. That the bid law binds everyone is a reading of who it names.",
+    "sources": [
+     {
+      "cite": "Miss. Code 31-7-1",
+      "quote": "\"Governing authority\" means boards of supervisors",
+      "url": "https://billstatus.ls.state.ms.us/documents/2026/pdf/HB/0500-0599/HB0579IN.pdf",
+      "how": "read"
+     },
+     {
+      "cite": "Miss. Code § 31-7-13(a)",
+      "quote": "Purchases which do not involve an expenditure of more than Five Thousand Dollars ($5,000.00), exclusive of freight or shipping charges, may be made without advertising or otherwise requesting competitive bids.",
+      "url": "https://billstatus.ls.state.ms.us/documents/2026/pdf/HB/0500-0599/HB0579IN.pdf",
+      "how": "read"
+     }
+    ]
+   },
+   "county": {
+    "has": "unknown",
+    "how": null,
+    "effect": "binds",
+    "says": "The state bid law is written for county boards of supervisors and the governing authorities of all municipalities.",
+    "inferred": "Agora has not read the state's home rule section itself. That the bid law binds everyone is a reading of who it names.",
+    "sources": [
+     {
+      "cite": "Miss. Code 31-7-1",
+      "quote": "\"Governing authority\" means boards of supervisors",
+      "url": "https://billstatus.ls.state.ms.us/documents/2026/pdf/HB/0500-0599/HB0579IN.pdf",
+      "how": "read"
+     },
+     {
+      "cite": "Miss. Code § 31-7-13(a)",
+      "quote": "Purchases which do not involve an expenditure of more than Five Thousand Dollars ($5,000.00), exclusive of freight or shipping charges, may be made without advertising or otherwise requesting competitive bids.",
+      "url": "https://billstatus.ls.state.ms.us/documents/2026/pdf/HB/0500-0599/HB0579IN.pdf",
+      "how": "read"
+     }
+    ]
+   }
+  },
+  "MT": {
+   "city": {
+    "has": "some",
+    "how": "Voters adopt a self-government charter or form.",
+    "effect": "unsettled",
+    "says": "A self-governing place can use any power the law does not prohibit, and cannot be less strict than state law where the state controls the subject. Nothing Agora read says bidding is such a subject.",
+    "inferred": null,
+    "sources": [
+     {
+      "cite": "Mont. Const. art. XI, section 6",
+      "quote": "A local government unit adopting a self-government charter may exercise any power not prohibited by this constitution, law, or charter.",
+      "url": "https://mca.legmt.gov/bills/mca/title_0000/article_0110/part_0010/section_0060/0000-0110-0010-0060.html",
+      "how": "read"
+     },
+     {
+      "cite": "MCA 7-1-113(2)",
+      "quote": "The exercise of a power is inconsistent with state law or regulation if it establishes standards or requirements which are lower or less stringent than those imposed by state law or regulation.",
+      "url": "https://mca.legmt.gov/bills/mca/title_0070/chapter_0010/part_0010/section_0130/0070-0010-0010-0130.html",
+      "how": "read"
+     }
+    ],
+    "power": "self-government powers"
+   },
+   "county": {
+    "has": "some",
+    "how": "Voters adopt a self-government charter or form.",
+    "effect": "unsettled",
+    "says": "A self-governing place can use any power the law does not prohibit, and cannot be less strict than state law where the state controls the subject. Nothing Agora read says bidding is such a subject.",
+    "inferred": null,
+    "sources": [
+     {
+      "cite": "Mont. Const. art. XI, section 6",
+      "quote": "A local government unit adopting a self-government charter may exercise any power not prohibited by this constitution, law, or charter.",
+      "url": "https://mca.legmt.gov/bills/mca/title_0000/article_0110/part_0010/section_0060/0000-0110-0010-0060.html",
+      "how": "read"
+     },
+     {
+      "cite": "MCA 7-1-113(2)",
+      "quote": "The exercise of a power is inconsistent with state law or regulation if it establishes standards or requirements which are lower or less stringent than those imposed by state law or regulation.",
+      "url": "https://mca.legmt.gov/bills/mca/title_0070/chapter_0010/part_0010/section_0130/0070-0010-0010-0130.html",
+      "how": "read"
+     }
+    ],
+    "power": "self-government powers"
+   }
+  },
+  "NC": {
+   "city": {
+    "has": "none",
+    "how": null,
+    "effect": "binds",
+    "says": "Cities and counties have the powers the legislature gives them, and the state bid law covers every political subdivision.",
+    "inferred": null,
+    "sources": [
+     {
+      "cite": "N.C. Gen. Stat. § 143-131(a)",
+      "quote": "All contracts for construction or repair work or for the purchase of apparatus, supplies, materials, or equipment, involving the expenditure of public money in the amount of thirty thousand dollars ($30,000) or more, but less than the limits prescribed in G.S. 143-129",
+      "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/ByArticle/Chapter_143/Article_8.html",
+      "how": "read"
+     },
+     {
+      "cite": "N.C. Const. art. VII, section 1",
+      "quote": "The General Assembly shall provide for the organization and government and the fixing of boundaries of counties, cities and towns, and other governmental subdivisions, and, except as otherwise prohibited by this Constitution, may give such powers and duties to counties, cities and towns, and other governmental subdivisions as it may deem advisable.",
+      "url": "https://www.ncleg.gov/Laws/Constitution/Article7",
+      "how": "read"
+     }
+    ]
+   },
+   "county": {
+    "has": "none",
+    "how": null,
+    "effect": "binds",
+    "says": "Cities and counties have the powers the legislature gives them, and the state bid law covers every political subdivision.",
+    "inferred": null,
+    "sources": [
+     {
+      "cite": "N.C. Gen. Stat. § 143-131(a)",
+      "quote": "All contracts for construction or repair work or for the purchase of apparatus, supplies, materials, or equipment, involving the expenditure of public money in the amount of thirty thousand dollars ($30,000) or more, but less than the limits prescribed in G.S. 143-129",
+      "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/ByArticle/Chapter_143/Article_8.html",
+      "how": "read"
+     },
+     {
+      "cite": "N.C. Const. art. VII, section 1",
+      "quote": "The General Assembly shall provide for the organization and government and the fixing of boundaries of counties, cities and towns, and other governmental subdivisions, and, except as otherwise prohibited by this Constitution, may give such powers and duties to counties, cities and towns, and other governmental subdivisions as it may deem advisable.",
+      "url": "https://www.ncleg.gov/Laws/Constitution/Article7",
+      "how": "read"
+     }
+    ]
+   }
+  },
+  "ND": {
+   "city": {
+    "has": "some",
+    "how": "Voters adopt a charter.",
+    "effect": "unsettled",
+    "says": "A home rule charter and its ordinances override conflicting state law on city matters. Nothing Agora read says bidding is one.",
+    "inferred": null,
+    "sources": [
+     {
+      "cite": "N.D.C.C. 40-05.1-05",
+      "quote": "The charter and the ordinances made pursuant to the charter in such matters, except for matters pertaining to city elections, supersede within the territorial limits and other jurisdiction of the city any law of the state in conflict with the charter and ordinances",
+      "url": "https://ndlegis.gov/cencode/t40c05-1.pdf",
+      "how": "read"
+     }
+    ]
+   },
+   "county": {
+    "has": "some",
+    "how": "Voters adopt a county charter.",
+    "effect": "unsettled",
+    "says": "A home rule charter and its ordinances override conflicting state law on county matters. Nothing Agora read says bidding is one.",
+    "inferred": null,
+    "sources": [
+     {
+      "cite": "N.D.C.C. 11-09.1-04",
+      "quote": "The charter and the ordinances made pursuant to the charter in county matters, except for matters pertaining to county elections, must be liberally construed to supersede within the territorial limits and jurisdiction of the county any conflicting state law",
+      "url": "https://ndlegis.gov/cencode/t11c09-1.pdf",
+      "how": "read"
+     }
+    ]
+   }
+  },
+  "NE": {
+   "city": {
+    "has": "some",
+    "how": "City voters adopt a charter.",
+    "effect": "unsettled",
+    "says": "A charter is subject to state law, and courts say state law wins only on matters of statewide concern. Nothing Agora read says bidding is one.",
+    "inferred": null,
+    "sources": [
+     {
+      "cite": "Neb. Const. art. XI, section 2",
+      "quote": "Any city having a population of more than five thousand (5000) inhabitants may frame a charter for its own government, consistent with and subject to the constitution and laws of this state",
+      "url": "https://nebraskalegislature.gov/laws/articles.php?article=XI-2",
+      "how": "read"
+     },
+     {
+      "cite": "Note to Neb. Const. art. XI, section 2, on State v. Albarenga (2022)",
+      "quote": "the state law is the superior law only as to matters of statewide concern.",
+      "url": "https://nebraskalegislature.gov/laws/articles.php?article=XI-2",
+      "how": "read"
+     }
+    ],
+    "over": 5000,
+    "named": {
+     "names": [
+      "Omaha",
+      "Lincoln"
+     ],
+     "complete": false,
+     "label": "Court cases noted under Neb. Const. art. XI, section 2",
+     "url": "https://nebraskalegislature.gov/laws/articles.php?article=XI-2",
+     "as_of": null,
+     "how": "read"
+    }
+   },
+   "county": {
+    "has": "unknown",
+    "how": null,
+    "effect": "unknown",
+    "says": "Agora found no official text that settles this for Nebraska counties.",
+    "inferred": null,
+    "sources": []
+   }
+  },
+  "NH": {
+   "city": {
+    "has": "some",
+    "how": "City or town voters adopt a charter.",
+    "effect": "binds",
+    "says": "A city charter cannot conflict with general state law. Agora has no general state bid amount for cities.",
+    "inferred": null,
+    "sources": [
+     {
+      "cite": "N.H. RSA 49-B:1",
+      "quote": null,
+      "url": "https://gc.nh.gov/rsa/html/III/49-B/49-B-mrg.htm",
+      "how": "excerpt"
+     }
+    ]
+   },
+   "county": {
+    "has": "unknown",
+    "how": null,
+    "effect": "binds",
+    "says": "The county bid law is written for counties.",
+    "inferred": null,
+    "sources": [
+     {
+      "cite": "RSA 28:8, II",
+      "quote": "Any purchase of equipment or materials made by a county in an amount exceeding $10,000 shall be by competitive bidding",
+      "url": "https://gc.nh.gov/rsa/html/ii/28/28-mrg.htm",
+      "how": "read"
+     }
+    ]
+   }
+  },
+  "NJ": {
+   "city": {
+    "has": "unknown",
+    "how": null,
+    "effect": "binds",
+    "says": "The Local Public Contracts Law covers any county and any municipality.",
+    "inferred": null,
+    "sources": [
+     {
+      "cite": "N.J.S.A. 40A:11-2",
+      "quote": null,
+      "url": "https://pub.njleg.gov/statutes/STATUTES-TEXT.zip",
+      "how": "excerpt"
+     },
+     {
+      "cite": "N.J.S.A. 40A:11-3(a)(1)",
+      "quote": "When the cost or price of a contract, in the aggregate, does not exceed in a contract year the total sum of $17,500, the governing body, by ordinance or resolution, as appropriate to the contracting unit, may authorize a purchasing agent or other designated employee to award the contract without public advertising for bids",
+      "url": "https://pub.njleg.state.nj.us/statutes/STATUTES-TEXT.zip",
+      "how": "read"
+     }
+    ]
+   },
+   "county": {
+    "has": "unknown",
+    "how": null,
+    "effect": "binds",
+    "says": "The Local Public Contracts Law covers any county and any municipality.",
+    "inferred": null,
+    "sources": [
+     {
+      "cite": "N.J.S.A. 40A:11-2",
+      "quote": null,
+      "url": "https://pub.njleg.gov/statutes/STATUTES-TEXT.zip",
+      "how": "excerpt"
+     },
+     {
+      "cite": "N.J.S.A. 40A:11-3(a)(1)",
+      "quote": "When the cost or price of a contract, in the aggregate, does not exceed in a contract year the total sum of $17,500, the governing body, by ordinance or resolution, as appropriate to the contracting unit, may authorize a purchasing agent or other designated employee to award the contract without public advertising for bids",
+      "url": "https://pub.njleg.state.nj.us/statutes/STATUTES-TEXT.zip",
+      "how": "read"
+     }
+    ]
+   }
+  },
+  "NM": {
+   "city": {
+    "has": "some",
+    "how": "City voters adopt a charter.",
+    "effect": "replaces",
+    "says": "The state Procurement Code exempts a city that has a home rule charter and a purchasing ordinance of its own.",
+    "inferred": null,
+    "sources": [
+     {
+      "cite": "NMSA 13-1-98(K)",
+      "quote": "municipalities having adopted home rule charters and having enacted their own purchasing ordinances",
+      "url": "https://nmonesource.com/nmos/nmsa-unanno/en/item/18513/index.do",
+      "how": "read"
+     }
+    ],
+    "named": {
+     "names": [
+      "Alamogordo",
+      "Albuquerque",
+      "Clovis",
+      "Gallup",
+      "Grants",
+      "Hobbs",
+      "Las Cruces",
+      "Las Vegas",
+      "Los Alamos",
+      "Rio Rancho",
+      "Santa Fe",
+      "Silver City"
+     ],
+     "complete": true,
+     "label": "New Mexico Legislative Council Service, Home Rule Municipalities",
+     "url": "https://www.nmlegis.gov/Publications/handbook/home_rule_municipalities_24.pdf",
+     "as_of": "2024",
+     "how": "read"
+    }
+   },
+   "county": {
+    "has": "some",
+    "how": null,
+    "effect": "replaces",
+    "says": "The home rule exemption in the Procurement Code names municipalities. Los Alamos, a city and county in one, is on the state's list.",
+    "inferred": "That other counties stay under the code follows from the exemption naming only municipalities.",
+    "sources": [
+     {
+      "cite": "NMSA 13-1-98(K)",
+      "quote": "municipalities having adopted home rule charters and having enacted their own purchasing ordinances",
+      "url": "https://nmonesource.com/nmos/nmsa-unanno/en/item/18513/index.do",
+      "how": "read"
+     }
+    ],
+    "named": {
+     "names": [
+      "Los Alamos"
+     ],
+     "complete": true,
+     "label": "New Mexico Legislative Council Service, Home Rule Municipalities",
+     "url": "https://www.nmlegis.gov/Publications/handbook/home_rule_municipalities_24.pdf",
+     "as_of": "2024",
+     "how": "read"
+    }
+   }
+  },
+  "NV": {
+   "city": {
+    "has": "all",
+    "how": null,
+    "effect": "binds",
+    "says": "Powers beyond those state law grants cover matters of local concern only, and the local purchasing law names cities.",
+    "inferred": "No source says outright that purchasing is not a local concern. That the purchasing law binds is Agora's reading.",
+    "sources": [
+     {
+      "cite": "NRS 332.015",
+      "quote": "Every political subdivision or other entity which has the right to levy or receive money from ad valorem taxes or other taxes or from any mandatory assessments, including counties, cities, towns, school districts and other districts organized pursuant to chapters",
+      "url": "https://www.leg.state.nv.us/nrs/nrs-332.html",
+      "how": "read"
+     },
+     {
+      "cite": "NRS 268.001(6)(a)",
+      "quote": "Expressly grant and delegate to the governing body of an incorporated city all powers necessary or proper to address matters of local concern",
+      "url": "https://www.leg.state.nv.us/nrs/nrs-268.html",
+      "how": "read"
+     }
+    ]
+   },
+   "county": {
+    "has": "all",
+    "how": null,
+    "effect": "binds",
+    "says": "Powers beyond those state law grants cover matters of local concern only, and the local purchasing law names counties.",
+    "inferred": "No source says outright that purchasing is not a local concern. That the purchasing law binds is Agora's reading.",
+    "sources": [
+     {
+      "cite": "NRS 332.015",
+      "quote": "Every political subdivision or other entity which has the right to levy or receive money from ad valorem taxes or other taxes or from any mandatory assessments, including counties, cities, towns, school districts and other districts organized pursuant to chapters",
+      "url": "https://www.leg.state.nv.us/nrs/nrs-332.html",
+      "how": "read"
+     },
+     {
+      "cite": "NRS 244.137(6)(a)",
+      "quote": "Expressly grant and delegate to the board of county commissioners all powers necessary or proper to address matters of local concern",
+      "url": "https://www.leg.state.nv.us/nrs/nrs-244.html",
+      "how": "read"
+     }
+    ]
+   }
+  },
+  "NY": {
+   "city": {
+    "has": "all",
+    "how": "Every city and county can pass local laws.",
+    "effect": "binds",
+    "says": "The Comptroller's opinions say a local law cannot change the state's bidding rules unless the legislature allows it or the local law dates from before September 1, 1953.",
+    "inferred": null,
+    "sources": [
+     {
+      "cite": "N.Y. State Comptroller, Opinion 91-6",
+      "quote": null,
+      "url": "https://www.osc.ny.gov/legal-opinions/opinion-91-6",
+      "how": "excerpt"
+     },
+     {
+      "cite": "N.Y. General Municipal Law 103(1)",
+      "quote": "all purchase contracts involving an expenditure of more than twenty thousand dollars, shall be awarded by the appropriate officer, board or agency of a political subdivision",
+      "url": "https://www.nysenate.gov/legislation/laws/GMU/103",
+      "how": "read"
+     }
+    ]
+   },
+   "county": {
+    "has": "all",
+    "how": "Every city and county can pass local laws.",
+    "effect": "binds",
+    "says": "The Comptroller's opinions say a local law cannot change the state's bidding rules unless the legislature allows it or the local law dates from before September 1, 1953.",
+    "inferred": null,
+    "sources": [
+     {
+      "cite": "N.Y. State Comptroller, Opinion 91-6",
+      "quote": null,
+      "url": "https://www.osc.ny.gov/legal-opinions/opinion-91-6",
+      "how": "excerpt"
+     },
+     {
+      "cite": "N.Y. General Municipal Law 103(1)",
+      "quote": "all purchase contracts involving an expenditure of more than twenty thousand dollars, shall be awarded by the appropriate officer, board or agency of a political subdivision",
+      "url": "https://www.nysenate.gov/legislation/laws/GMU/103",
+      "how": "read"
+     }
+    ]
+   }
+  },
+  "OH": {
+   "city": {
+    "has": "some",
+    "how": "City or village voters adopt a charter.",
+    "effect": "replaces",
+    "says": "The state auditor says a city can depart from the state's bid rules through its charter.",
+    "inferred": null,
+    "sources": [
+     {
+      "cite": "Ohio Auditor of State, Compliance Supplement, chapter 2",
+      "quote": null,
+      "url": "https://ohioauditor.gov/references/compliancemanuals/2012/OCS%20chapter%202%20_contracts%20and%20expenditures_%20Jun%2012.pdf",
+      "how": "excerpt"
+     },
+     {
+      "cite": "Ohio Const. art. XVIII, section 7",
+      "quote": "Any municipality may frame and adopt or amend a charter for its government and may, subject to the provisions of section 3 of this article, exercise thereunder all powers of local self-government.",
+      "url": "https://codes.ohio.gov/ohio-constitution/article-18",
+      "how": "read"
+     }
+    ],
+    "power": "a charter"
+   },
+   "county": {
+    "has": "some",
+    "how": "County voters adopt a charter.",
+    "effect": "unsettled",
+    "says": "A county charter can take on more powers. Nothing Agora read says how that meets the state's bid law for counties.",
+    "inferred": null,
+    "sources": [
+     {
+      "cite": "Ohio Const. art. X, section 3",
+      "quote": "The people of any county may frame and adopt or amend a charter as provided in this article",
+      "url": "https://codes.ohio.gov/ohio-constitution/article-10",
+      "how": "read"
+     }
+    ],
+    "power": "a charter"
+   }
+  },
+  "OK": {
+   "city": {
+    "has": "some",
+    "how": "City voters adopt a charter.",
+    "effect": "binds",
+    "says": "A charter overrides conflicting laws about cities. The public construction bid law gives way only to a charter or ordinance that is stricter.",
+    "inferred": null,
+    "sources": [
+     {
+      "cite": "61 O.S. 133",
+      "quote": "If a statute, charter or general ordinance provides more stringent standards or procedures than those provided by this act, then the statute, charter or general ordinance shall prevail.",
+      "url": "https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os61.pdf",
+      "how": "read"
+     },
+     {
+      "cite": "61 O.S. 102",
+      "quote": "\"Public agency\" means the State of Oklahoma, and any county, city, town, school district or other political subdivision of the state",
+      "url": "https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os61.pdf",
+      "how": "read"
+     },
+     {
+      "cite": "11 O.S. 13-109",
+      "quote": "Whenever a charter is in conflict with any law relating to municipalities in force at the time of the adoption and approval of the charter, the provisions of the charter shall prevail and shall operate as a repeal or suspension of the state law or laws to the extent of any conflict.",
+      "url": "https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os11.pdf",
+      "how": "read"
+     }
+    ],
+    "over": 2000
+   },
+   "county": {
+    "has": "unknown",
+    "how": null,
+    "effect": "binds",
+    "says": "The public construction bid law names counties, and gives way only to stricter rules.",
+    "inferred": null,
+    "sources": [
+     {
+      "cite": "61 O.S. 133",
+      "quote": "If a statute, charter or general ordinance provides more stringent standards or procedures than those provided by this act, then the statute, charter or general ordinance shall prevail.",
+      "url": "https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os61.pdf",
+      "how": "read"
+     },
+     {
+      "cite": "61 O.S. 102",
+      "quote": "\"Public agency\" means the State of Oklahoma, and any county, city, town, school district or other political subdivision of the state",
+      "url": "https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os61.pdf",
+      "how": "read"
+     }
+    ]
+   }
+  },
+  "OR": {
+   "city": {
+    "has": "some",
+    "how": "City voters adopt a charter.",
+    "effect": "unsettled",
+    "says": "The Public Contracting Code covers all public contracting. Nothing Agora read says whether a city charter can depart from it.",
+    "inferred": null,
+    "sources": [
+     {
+      "cite": "ORS 279A.025(1)",
+      "quote": "the Public Contracting Code applies to all public contracting.",
+      "url": "https://www.oregonlegislature.gov/bills_laws/ors/ors279A.html",
+      "how": "read"
+     },
+     {
+      "cite": "Or. Const. art. XI, section 2",
+      "quote": "The legal voters of every city and town are hereby granted power to enact and amend their municipal charter, subject to the Constitution and criminal laws of the State of Oregon",
+      "url": "https://www.oregonlegislature.gov/bills_laws/Pages/OrConst.aspx",
+      "how": "read"
+     }
+    ]
+   },
+   "county": {
+    "has": "some",
+    "how": "County voters adopt a charter.",
+    "effect": "unsettled",
+    "says": "The Public Contracting Code covers all public contracting. Nothing Agora read says whether a county charter can depart from it.",
+    "inferred": null,
+    "sources": [
+     {
+      "cite": "ORS 279A.025(1)",
+      "quote": "the Public Contracting Code applies to all public contracting.",
+      "url": "https://www.oregonlegislature.gov/bills_laws/ors/ors279A.html",
+      "how": "read"
+     },
+     {
+      "cite": "Or. Const. art. VI, section 10",
+      "quote": "A county charter may provide for the exercise by the county of authority over matters of county concern.",
+      "url": "https://www.oregonlegislature.gov/bills_laws/Pages/OrConst.aspx",
+      "how": "read"
+     }
+    ]
+   }
+  },
+  "PA": {
+   "city": {
+    "has": "some",
+    "how": "Voters of a city, borough or township adopt a home rule charter.",
+    "effect": "unsettled",
+    "says": "A home rule charter frees a place from much of its class's code, but not from laws that apply everywhere in the state. Agora found no ruling on which side bidding falls.",
+    "inferred": null,
+    "sources": [
+     {
+      "cite": "53 Pa.C.S. 2962",
+      "quote": null,
+      "url": "https://www.palegis.us/statutes/consolidated/view-statute?txtType=HTM&ttl=53&div=0&chpt=29",
+      "how": "excerpt"
+     }
+    ]
+   },
+   "county": {
+    "has": "some",
+    "how": "Voters of a county adopt a home rule charter.",
+    "effect": "unsettled",
+    "says": "A home rule charter frees a place from much of its class's code, but not from laws that apply everywhere in the state. Agora found no ruling on which side bidding falls.",
+    "inferred": null,
+    "sources": [
+     {
+      "cite": "53 Pa.C.S. 2962",
+      "quote": null,
+      "url": "https://www.palegis.us/statutes/consolidated/view-statute?txtType=HTM&ttl=53&div=0&chpt=29",
+      "how": "excerpt"
+     }
+    ]
+   }
+  },
+  "RI": {
+   "city": {
+    "has": "unknown",
+    "how": null,
+    "effect": "binds",
+    "says": "The state law on awards covers all municipal contracts.",
+    "inferred": "Agora has not read the state constitution's home rule article. That the law binds every city and town is a reading of the word \"all\".",
+    "sources": [
+     {
+      "cite": "R.I. Gen. Laws 45-55-2",
+      "quote": "Except as otherwise authorized by law, all municipal contracts shall be awarded by:",
+      "url": "http://webserver.rilegislature.gov/Statutes/TITLE45/45-55/45-55-2.htm",
+      "how": "read"
+     }
+    ]
+   },
+   "county": {
+    "has": "unknown",
+    "how": null,
+    "effect": "unknown",
+    "says": "Agora found no official text that settles this for Rhode Island counties.",
+    "inferred": null,
+    "sources": []
+   }
+  },
+  "SC": {
+   "city": {
+    "has": "all",
+    "how": "Every city and county adopts an ordinance.",
+    "effect": "replaces",
+    "says": "State law tells every city and county to adopt competitive purchasing rules of its own.",
+    "inferred": null,
+    "sources": [
+     {
+      "cite": "S.C. Code 11-35-5320",
+      "quote": "All political subdivisions of the State shall adopt ordinances or procedures embodying sound principles of appropriately competitive procurement no later than July 1, 1983.",
+      "url": "https://www.scstatehouse.gov/code/t11c035.php",
+      "how": "read"
+     }
+    ],
+    "power": "its own procurement ordinance"
+   },
+   "county": {
+    "has": "all",
+    "how": "Every city and county adopts an ordinance.",
+    "effect": "replaces",
+    "says": "State law tells every city and county to adopt competitive purchasing rules of its own.",
+    "inferred": null,
+    "sources": [
+     {
+      "cite": "S.C. Code 11-35-5320",
+      "quote": "All political subdivisions of the State shall adopt ordinances or procedures embodying sound principles of appropriately competitive procurement no later than July 1, 1983.",
+      "url": "https://www.scstatehouse.gov/code/t11c035.php",
+      "how": "read"
+     }
+    ],
+    "power": "its own procurement ordinance"
+   }
+  },
+  "SD": {
+   "city": {
+    "has": "some",
+    "how": "Voters adopt a charter.",
+    "effect": "binds",
+    "says": "A home rule charter or ordinance cannot be less strict than state law.",
+    "inferred": null,
+    "sources": [
+     {
+      "cite": "SDCL 6-12-5",
+      "quote": "Neither charter nor ordinances adopted thereunder may set standards and requirements which are lower or less stringent than those imposed by state law, but they may set standards and requirements which are higher or more stringent than those imposed by state law, unless a state law provides otherwise.",
+      "url": "https://sdlegislature.gov/api/Statutes/6-12-5.html",
+      "how": "read"
+     }
+    ]
+   },
+   "county": {
+    "has": "some",
+    "how": "Voters adopt a charter.",
+    "effect": "binds",
+    "says": "A home rule charter or ordinance cannot be less strict than state law.",
+    "inferred": null,
+    "sources": [
+     {
+      "cite": "SDCL 6-12-5",
+      "quote": "Neither charter nor ordinances adopted thereunder may set standards and requirements which are lower or less stringent than those imposed by state law, but they may set standards and requirements which are higher or more stringent than those imposed by state law, unless a state law provides otherwise.",
+      "url": "https://sdlegislature.gov/api/Statutes/6-12-5.html",
+      "how": "read"
+     }
+    ]
+   }
+  },
+  "TN": {
+   "city": {
+    "has": "some",
+    "how": "A charter or private act sets the bid limit.",
+    "effect": "replaces",
+    "says": "The state purchasing law does not apply to a city whose charter or private act sets its own bid limit. That takes the charter provision, not home rule as such.",
+    "inferred": null,
+    "sources": [
+     {
+      "cite": "Tenn. Code 6-56-302(1), 2014 text",
+      "quote": "This part shall not apply to purchases by authorized officials in municipalities that have a charter provision or private act that either establishes within the charter or act itself dollar limits over which competitive bidding is required, or authorizes the municipality to set a dollar limit by ordinance but establishes the maximum dollar limit over which competitive bidding is required",
+      "url": "https://legiscan.com/TN/text/HB0284/id/2961191/Tennessee-2023-HB0284-Chaptered.pdf",
+      "how": "read"
+     }
+    ],
+    "power": "a charter bid limit"
+   },
+   "county": {
+    "has": "some",
+    "how": "Voters adopt a metropolitan or county charter, or the legislature passes a private act.",
+    "effect": "replaces",
+    "says": "Purchasing in a county with a metropolitan or charter government is set by that charter.",
+    "inferred": null,
+    "sources": [
+     {
+      "cite": "CTAS, County Purchasing Laws",
+      "quote": "in those counties that operate under metropolitan or charter forms of government, the county’s purchasing procedures will appear in the metropolitan or county charter.",
+      "url": "https://legiscan.com/TN/text/HB0284/id/2961191/Tennessee-2023-HB0284-Chaptered.pdf",
+      "how": "read"
+     }
+    ],
+    "power": "a charter government",
+    "named": {
+     "names": [
+      "Davidson",
+      "Moore",
+      "Trousdale",
+      "Knox"
+     ],
+     "complete": false,
+     "label": "CTAS, County Purchasing Laws table",
+     "url": "https://legiscan.com/TN/text/HB0284/id/2961191/Tennessee-2023-HB0284-Chaptered.pdf",
+     "as_of": "2026",
+     "how": "read"
+    }
+   }
+  },
+  "TX": {
+   "city": {
+    "has": "some",
+    "how": "City voters adopt a charter.",
+    "effect": "replaces",
+    "says": "Where a home rule city's charter covers notice, bids or awards, the charter controls over the state's bid law.",
+    "inferred": null,
+    "sources": [
+     {
+      "cite": "Tex. Local Gov't Code 252.002",
+      "quote": "Any provision in the charter of a home-rule municipality that relates to the notice of contracts, advertisement of the notice, requirements for the taking of sealed bids based on specifications for public improvements or purchases, the manner of publicly opening bids or reading them aloud, or the manner of letting contracts and that is in conflict with this chapter controls over this chapter unless the governing body of the municipality elects to have this chapter supersede the charter.",
+      "url": "https://tcss.legis.texas.gov/resources/LG/htm/LG.252.htm",
+      "how": "read"
+     },
+     {
+      "cite": "Tex. Const. art. XI, section 5(a)",
+      "quote": "Cities having more than five thousand (5000) inhabitants may, by a majority vote of the qualified voters of said city, at an election held for that purpose, adopt or amend their charters.",
+      "url": "https://tcss.legis.texas.gov/resources/CN/htm/CN.11.htm",
+      "how": "read"
+     }
+    ],
+    "over": 5000
+   },
+   "county": {
+    "has": "unknown",
+    "how": null,
+    "effect": "binds",
+    "says": "The county purchasing act is written for counties, and the charter exception covers only cities.",
+    "inferred": null,
+    "sources": [
+     {
+      "cite": "Local Government Code 262.023(a)",
+      "quote": "Before a county may purchase one or more items under a contract that will require an expenditure exceeding $100,000, the commissioners court of the county must",
+      "url": "https://tcss.legis.texas.gov/resources/LG/htm/LG.262.htm",
+      "how": "read"
+     }
+    ]
+   }
+  },
+  "UT": {
+   "city": {
+    "has": "some",
+    "how": null,
+    "effect": "replaces",
+    "says": "A city can choose to follow the state procurement code for a building project instead of the local bid steps.",
+    "inferred": null,
+    "sources": [
+     {
+      "cite": "Utah Code 11-39-107(3)(a)",
+      "quote": "a county or a municipal legislative body may elect to follow the provisions of the procurement code, as the county or municipal legislative body considers appropriate under the circumstances, for specification preparation, source selection, or contract formation.",
+      "url": "https://le.utah.gov/xcode/Title11/Chapter39/11-39-S107.html",
+      "how": "read"
+     },
+     {
+      "cite": "Utah Const. art. XI, section 5",
+      "quote": "Any incorporated city or town may frame and adopt a charter for its own government",
+      "url": "https://le.utah.gov/xcode/ArticleXI/Article_XI,_Section_5.html",
+      "how": "read"
+     }
+    ],
+    "power": "the state procurement code adopted as its own"
+   },
+   "county": {
+    "has": "some",
+    "how": null,
+    "effect": "replaces",
+    "says": "A county can choose to follow the state procurement code for a building project instead of the local bid steps.",
+    "inferred": null,
+    "sources": [
+     {
+      "cite": "Utah Code 11-39-107(3)(a)",
+      "quote": "a county or a municipal legislative body may elect to follow the provisions of the procurement code, as the county or municipal legislative body considers appropriate under the circumstances, for specification preparation, source selection, or contract formation.",
+      "url": "https://le.utah.gov/xcode/Title11/Chapter39/11-39-S107.html",
+      "how": "read"
+     }
+    ],
+    "power": "the state procurement code adopted as its own"
+   }
+  },
+  "VA": {
+   "city": {
+    "has": "some",
+    "how": "The governing body adopts the policies by ordinance or resolution.",
+    "effect": "replaces",
+    "says": "A county, city or town that adopts competitive purchasing policies of its own is exempt from most of the Public Procurement Act. This is not home rule.",
+    "inferred": null,
+    "sources": [
+     {
+      "cite": "Va. Code 2.2-4343(A)(10)",
+      "quote": "Any county, city or town whose governing body has adopted, by ordinance or resolution, alternative policies and procedures which are (i) based on competitive principles and (ii) generally applicable to procurement of goods and services by such governing body and its agencies",
+      "url": "https://law.lis.virginia.gov/vacode/title2.2/chapter43/section2.2-4343/",
+      "how": "read"
+     }
+    ],
+    "power": "purchasing policies of its own"
+   },
+   "county": {
+    "has": "some",
+    "how": "The governing body adopts the policies by ordinance or resolution.",
+    "effect": "replaces",
+    "says": "A county, city or town that adopts competitive purchasing policies of its own is exempt from most of the Public Procurement Act. This is not home rule.",
+    "inferred": null,
+    "sources": [
+     {
+      "cite": "Va. Code 2.2-4343(A)(10)",
+      "quote": "Any county, city or town whose governing body has adopted, by ordinance or resolution, alternative policies and procedures which are (i) based on competitive principles and (ii) generally applicable to procurement of goods and services by such governing body and its agencies",
+      "url": "https://law.lis.virginia.gov/vacode/title2.2/chapter43/section2.2-4343/",
+      "how": "read"
+     }
+    ],
+    "power": "purchasing policies of its own"
+   }
+  },
+  "VT": {
+   "city": {
+    "has": "some",
+    "how": "The legislature approves a charter.",
+    "effect": "unsettled",
+    "says": "A charter comes from the legislature, on a local vote. Agora found no state bid amount for cities or towns.",
+    "inferred": null,
+    "sources": [
+     {
+      "cite": "17 V.S.A. 2645",
+      "quote": "A municipality may propose to the General Assembly to adopt, repeal, or amend its charter by majority vote of the legal voters of the municipality present and voting at any annual or special meeting warned for that purpose",
+      "url": "https://legislature.vermont.gov/statutes/section/17/055/02645",
+      "how": "read"
+     }
+    ],
+    "power": "a charter"
+   },
+   "county": {
+    "has": "unknown",
+    "how": null,
+    "effect": "unknown",
+    "says": "Agora found no official text that settles this for Vermont counties.",
+    "inferred": null,
+    "sources": []
+   }
+  },
+  "WA": {
+   "city": {
+    "has": "some",
+    "how": null,
+    "effect": "binds",
+    "says": "The public works law names every city. Limits on buying goods are written for some classes of city and not others.",
+    "inferred": null,
+    "sources": [
+     {
+      "cite": "RCW 39.04.010",
+      "quote": "\"Municipality\" means every city, county, town, port district, district, or other public agency authorized by law to require the execution of public work",
+      "url": "https://app.leg.wa.gov/rcw/default.aspx?cite=39.04.010",
+      "how": "read"
+     }
+    ]
+   },
+   "county": {
+    "has": "some",
+    "how": "County voters adopt a charter.",
+    "effect": "unsettled",
+    "says": "The public works law names every county. Nothing Agora read says whether a county charter can change the limits on buying goods.",
+    "inferred": null,
+    "sources": [
+     {
+      "cite": "RCW 39.04.010",
+      "quote": "\"Municipality\" means every city, county, town, port district, district, or other public agency authorized by law to require the execution of public work",
+      "url": "https://app.leg.wa.gov/rcw/default.aspx?cite=39.04.010",
+      "how": "read"
+     }
+    ],
+    "power": "a charter",
+    "named": {
+     "names": [
+      "Clallam",
+      "Clark",
+      "King",
+      "Pierce",
+      "San Juan",
+      "Snohomish",
+      "Whatcom"
+     ],
+     "complete": false,
+     "label": "MRSC, seen only in a search result",
+     "url": "https://mrsc.org/Explore-Topics/organization/Counties/County-Forms-of-Government",
+     "as_of": null,
+     "how": "excerpt"
+    }
+   }
+  },
+  "WI": {
+   "city": {
+    "has": "all",
+    "how": "Every city and village has it.",
+    "effect": "unsettled",
+    "says": "A city or village can opt out of a state law by charter ordinance, except on a statewide concern that treats every city or village alike. Nothing Agora read says which side the bid law falls on.",
+    "inferred": null,
+    "sources": [
+     {
+      "cite": "Wis. Const. art. XI, section 3; Wis. Stat. 66.0101",
+      "quote": null,
+      "url": "https://docs.legis.wisconsin.gov/statutes/statutes/66/i/0101",
+      "how": "excerpt"
+     }
+    ]
+   },
+   "county": {
+    "has": "unknown",
+    "how": null,
+    "effect": "unknown",
+    "says": "Agora found no official text that settles this for Wisconsin counties.",
+    "inferred": null,
+    "sources": []
+   }
+  },
+  "WV": {
+   "city": {
+    "has": "some",
+    "how": "A city joins the state's Municipal Home Rule Program.",
+    "effect": "binds",
+    "says": "A city in the Municipal Home Rule Program cannot pass anything contrary to the bidding laws.",
+    "inferred": null,
+    "sources": [
+     {
+      "cite": "W. Va. Code 8-1-5a(i)",
+      "quote": "The municipalities participating in the Municipal Home Rule Program may not pass an ordinance, act, resolution, rule, or regulation, under the provisions of this section, that is contrary to the following: (1) Environmental law; (2) Laws governing bidding on government construction and other contracts",
+      "url": "https://code.wvlegislature.gov/8-1-5A/",
+      "how": "read"
+     }
+    ]
+   },
+   "county": {
+    "has": "unknown",
+    "how": null,
+    "effect": "binds",
+    "says": "The construction bid law covers every political subdivision.",
+    "inferred": null,
+    "sources": [
+     {
+      "cite": "W. Va. Code 5-22-1",
+      "quote": "means the state of West Virginia, every political subdivision thereof",
+      "url": "https://code.wvlegislature.gov/5-22-1/",
+      "how": "read"
+     }
+    ]
+   }
+  },
+  "WY": {
+   "city": {
+    "has": "all",
+    "how": "Every city and town has it.",
+    "effect": "binds",
+    "says": "A city can opt out of a state law only where the law does not apply to all cities alike. The bid law is written for any city or town.",
+    "inferred": "That the bid law is \"uniformly applicable\" is Agora's reading of the words \"any city or town\".",
+    "sources": [
+     {
+      "cite": "Wyo. Const. art. 13, section 1(c)",
+      "quote": "Each city or town may elect that the whole or any part of any statute, other than statutes uniformly applicable to all cities and towns and statutes prescribing limits of indebtedness, may not apply to such city or town.",
+      "url": "https://wyoleg.gov/statutes/compress/title97.pdf",
+      "how": "read"
+     },
+     {
+      "cite": "W.S. 15-1-113(a)",
+      "quote": "All contracts for any type of public improvement, excluding contracts for professional services or where the primary purpose is emergency work or maintenance, for any city or town or joint powers board wherein at least one (1) member is a municipality",
+      "url": "https://wyoleg.gov/statutes/compress/title15.pdf",
+      "how": "read"
+     }
+    ]
+   },
+   "county": {
+    "has": "unknown",
+    "how": null,
+    "effect": "unknown",
+    "says": "Agora found no official text that settles this for Wyoming counties.",
+    "inferred": null,
+    "sources": []
+   }
+  }
+ }
+}

@@ -32,6 +32,7 @@
     "fetch:oregon": "NODE_USE_ENV_PROXY=1 tsx scripts/fetch-oregon.ts",
     "import:price-files": "tsx scripts/import-price-files.ts",
     "import:brand-awards": "tsx scripts/import-brand-awards.ts",
+    "analyze": "NODE_USE_ENV_PROXY=1 tsx scripts/analyze-agency.ts",
     "import:state-rules": "tsx scripts/import-state-rules.ts"
   },
   "dependencies": {

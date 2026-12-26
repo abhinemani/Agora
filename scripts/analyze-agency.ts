@@ -1,0 +1,124 @@
+// Finds and reads one agency's buying rules, and writes what it found to seed/rules/found/<directory id>.json for a person
+// to check. Nothing it writes changes an answer: scripts/review-rules.ts records what a person accepts.
+//
+//   npm run analyze -- --agency gov_tx_plano --find                      look for its documents online and read them
+//   npm run analyze -- --agency gov_tx_dallas --doc "manual|Label|https://…|dallas-….pdf"   read a kept copy (repeatable)
+//   … --dry                                                              say what it would read and cost, and stop
+//   … --max 3                                                            stop before spending more than $3 (2 by default)
+//
+// A --doc is kind|label|address|file, with the file in seed/rules/source/ or a path of its own. Reading is billed to the
+// API key, so it prints the estimate first. A page it opens online is saved under seed/rules/found/pages/ (not committed):
+// check it for private people's details before keeping it in seed/rules/source/.
+
+import { execFileSync } from "node:child_process";
+import { createHash } from "node:crypto";
+import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
+import { basename, dirname, join } from "node:path";
+import { gatherDocs, kindOf, wantedNow, type Gathered } from "../lib/agency-docs";
+import { aiRecords } from "../lib/ai-log";
+import { getGovernment } from "../lib/directory";
+import { readBuffer } from "../lib/doc-fetch";
+import { compare, foundPath, heldLines, mergeFound, type FoundDoc, type FoundFile, type FoundRule } from "../lib/found-rules";
+import { flat, readAllRules } from "../lib/rule-reader";
+
+const args = process.argv.slice(2);
+const all = (name: string) => args.flatMap((a, i) => (a === `--${name}` ? [args[i + 1] ?? ""] : []));
+const has = (name: string) => args.includes(`--${name}`);
+/** Dollars for a million tokens on the model the reader uses (checked December 26, 2026). A cached read is a twentieth. */
+const PRICE = { input: 2, cache_write: 2.5, cache_read: 0.1, output: 10 };
+/** Measured on the Dallas County manual: about this much for each thousand characters, both looks included. */
+const PER_THOUSAND = 0.0047;
+const today = () => new Date().toISOString().slice(0, 10);
+const spent = () => aiRecords().reduce((n, r) => n + (r.tokens ? (Object.keys(PRICE) as (keyof typeof PRICE)[]).reduce((m, k) => m + (r.tokens![k] * PRICE[k]) / 1e6, 0) : 0), 0);
+
+interface Source {
+  kind: string;
+  label: string;
+  url: string | null;
+  file: string | null;
+  text: string;
+}
+const PAGE_LINE = /^\f?\s*((Page )?\d+|.*\bPage \d+ of \d+)\s*$/gm;
+const tidy = (s: string) => s.replace(PAGE_LINE, "").replace(/\f/g, "\n").replace(/[ \t]+/g, " ").replace(/\n{3,}/g, "\n\n");
+async function textOf(path: string): Promise<string> {
+  if (path.endsWith(".pdf")) return tidy(execFileSync("pdftotext", ["-layout", path, "-"], { encoding: "utf8", maxBuffer: 1 << 27, stdio: ["ignore", "pipe", "ignore"] }));
+  if (/\.(txt|md)$/.test(path)) return tidy(readFileSync(path, "utf8"));
+  return tidy((await readBuffer(readFileSync(path), basename(path))).map((p) => p.text).join("\n"));
+}
+
+(async () => {
+  const id = all("agency")[0];
+  const gov = getGovernment(id);
+  if (!gov) throw new Error(`No government in the directory with the id ${id}.`);
+  const who = { name: gov.name, state: gov.state, domain: gov.domain, entity: gov.entity_type };
+  const max = Number(all("max")[0] ?? 2);
+  const sources: Source[] = [];
+  for (const d of all("doc")) {
+    const [kind, label, url, file] = d.split("|");
+    const path = [join("seed/rules/source", file ?? ""), file ?? ""].find((p) => p && existsSync(p) && !p.endsWith("/"));
+    if (!path) throw new Error(`No such file: ${file}`);
+    sources.push({ kind, label, url: url || null, file: path.startsWith("seed/rules/source") ? basename(path) : null, text: await textOf(path) });
+  }
+  if (has("find") && has("dry")) console.log("A search costs about $0.30, and each document it opens about $0.05 for ten pages.");
+  let gathered: Gathered | null = null;
+  if (has("find") && !has("dry")) {
+    gathered = await gatherDocs(who);
+    if (!gathered) throw new Error("The search didn't finish. Nothing was written.");
+    const pages = join("seed/rules/found/pages", gov.id);
+    mkdirSync(pages, { recursive: true });
+    for (const p of gathered.pages) {
+      const name = createHash("sha256").update(p.url).digest("hex").slice(0, 10);
+      const path = join(pages, `${name}.${p.pdf ? "pdf" : "txt"}`);
+      writeFileSync(path, p.pdf ? Buffer.from(p.pdf, "base64") : (p.text ?? ""));
+      const text = await textOf(path).catch(() => "");
+      if (text.trim().length < 400) gathered.leads.push({ url: p.url, title: p.title, kind: p.kind, why: "It opened with no text to read. It may be a scan." });
+      else sources.push({ kind: p.kind, label: p.title.trim() || p.url, url: p.url, file: null, text });
+    }
+    console.log(`Opened ${gathered.pages.length} pages. The search cost $${spent().toFixed(2)}.`);
+  }
+  const chars = sources.reduce((n, s) => n + s.text.length, 0);
+  const guess = (chars / 1000) * PER_THOUSAND;
+  for (const s of sources) console.log(`- ${s.kind}: ${s.label} (${Math.round(s.text.length / 1000)}k characters) ${s.url ?? ""}`);
+  console.log(`Reading them should cost about $${guess.toFixed(2)}.`);
+  if (has("dry")) return;
+  if (spent() + guess > max) throw new Error(`That is over the $${max} limit. Pass --max with a larger one, or fewer documents. Nothing was written.`);
+
+  const docs: FoundDoc[] = [];
+  const rules: FoundRule[] = [];
+  for (const s of sources) {
+    const r = await readAllRules(s.text, who, s.label);
+    if (!r) {
+      console.log(`${s.label}: no answer came back. It stays unread.`);
+      continue;
+    }
+    if (!r.ours) {
+      console.log(`${s.label}: not this agency's, or not about buying. Left out.`);
+      continue;
+    }
+    const doc = createHash("sha256").update(s.url ?? s.file ?? s.label).digest("hex").slice(0, 8);
+    const kind = s.kind === "other" ? (kindOf(who.entity, s.label, s.url) ?? "other") : s.kind;
+    docs.push({ id: doc, label: s.label, url: s.url, file: s.file, sha: createHash("sha256").update(flat(s.text)).digest("hex").slice(0, 16), chars: s.text.length, dated: r.dated, read_on: today(), kind, unturned: r.unturned, dropped: r.dropped.length, unread_parts: r.unread });
+    rules.push(...r.rules.filter((x) => !rules.some((y) => y.id === x.id)).map((x) => ({ ...x, doc, review: null, seen_on: today() })));
+    console.log(`${s.label}: ${r.rules.length} rules (${r.rules.filter((x) => x.doubts.length).length} with a doubt), ${r.dropped.length} thrown out, ${r.unturned.length} sentences with an amount in no rule${r.unread ? `, ${r.unread} of ${r.parts} parts unread` : ""}.`);
+    // What is on file from this same document says how well the reading went.
+    const page = flat(s.text);
+    const held = heldLines(who).filter((h) => page.includes(flat(h.quote)));
+    if (held.length) {
+      const c = compare(held, r.rules);
+      console.log(`  On file from this document: ${held.length}. Found again: ${c.both.length}. Missed: ${c.missed.map((m) => m.id).join(", ") || "none"}.`);
+    }
+  }
+  const path = foundPath(gov.id);
+  const had = existsSync(path) ? (JSON.parse(readFileSync(path, "utf8")) as FoundFile) : null;
+  const read = [...(had?.docs ?? []), ...docs];
+  const now: FoundFile = { id: gov.id, agency: gov.name, state: gov.state, entity: gov.entity_type, read_on: today(), docs, rules, wanted: wantedNow(gov.entity_type, read, gathered?.leads ?? []) };
+  const out = mergeFound(had, now);
+  mkdirSync(dirname(path), { recursive: true });
+  writeFileSync(path, `${JSON.stringify(out, null, 1)}\n`);
+  console.log(`\n${out.rules.length} rules on file for a person to check (${path}).`);
+  for (const w of out.wanted) console.log(`- ${w.name}: ${w.status}${w.url ? ` ${w.url}` : ""}${w.why ? ` (${w.why})` : ""}`);
+  console.log(`Spent $${spent().toFixed(2)}.`);
+})().catch((e) => {
+  console.error((e as Error).message);
+  process.exit(1);
+});

@@ -1,0 +1,508 @@
+{
+ "about": "Where each of the 66 Colorado and Arizona rules in the handoff of December 26, 2026 lives in Agora, in the same shape as texas.json. A row with no record names nothing Agora checks yet, and its note says why.",
+ "rules": [
+  {
+   "id": "CO-01",
+   "records": [
+    "co-notbound"
+   ],
+   "new": []
+  },
+  {
+   "id": "CO-02",
+   "records": [
+    "co-coop"
+   ],
+   "new": []
+  },
+  {
+   "id": "CO-03",
+   "records": [
+    "co-coop-local"
+   ],
+   "new": []
+  },
+  {
+   "id": "CO-04",
+   "records": [
+    "co-coop-comply"
+   ],
+   "new": []
+  },
+  {
+   "id": "CO-05",
+   "records": [
+    "cox-st-order"
+   ],
+   "new": [
+    "cox-st-order"
+   ]
+  },
+  {
+   "id": "CO-06",
+   "records": [
+    "co-iga"
+   ],
+   "new": []
+  },
+  {
+   "id": "CO-07",
+   "records": [
+    "cox-iga-who"
+   ],
+   "new": [
+    "cox-iga-who"
+   ]
+  },
+  {
+   "id": "CO-08",
+   "records": [
+    "cox-iga-body"
+   ],
+   "new": [
+    "cox-iga-body"
+   ]
+  },
+  {
+   "id": "CO-09",
+   "records": [
+    "co-city-works",
+    "cox-city-split"
+   ],
+   "new": []
+  },
+  {
+   "id": "CO-10",
+   "records": [
+    "co-sd-works",
+    "co-sd-state"
+   ],
+   "new": []
+  },
+  {
+   "id": "CO-11",
+   "records": [
+    "co-sd-works"
+   ],
+   "new": []
+  },
+  {
+   "id": "CO-12",
+   "records": [
+    "co-hutf"
+   ],
+   "new": []
+  },
+  {
+   "id": "CO-13",
+   "records": [
+    "co-hutf",
+    "co-hutf-own"
+   ],
+   "new": []
+  },
+  {
+   "id": "CO-14",
+   "records": [
+    "co-cty-hwy",
+    "co-cty-hwy-em"
+   ],
+   "new": []
+  },
+  {
+   "id": "CO-15",
+   "records": [
+    "co-sch-policy",
+    "co-sch-professional"
+   ],
+   "new": []
+  },
+  {
+   "id": "CO-16",
+   "records": [
+    "cox-sch-services",
+    "cox-sch-prof"
+   ],
+   "new": []
+  },
+  {
+   "id": "CO-17",
+   "records": [
+    "co-ae"
+   ],
+   "new": []
+  },
+  {
+   "id": "CO-18",
+   "records": [
+    "co-state"
+   ],
+   "new": []
+  },
+  {
+   "id": "AZ-01",
+   "records": [
+    "az-scope"
+   ],
+   "new": []
+  },
+  {
+   "id": "AZ-02",
+   "records": [
+    "az-coop"
+   ],
+   "new": []
+  },
+  {
+   "id": "AZ-03",
+   "records": [
+    "az-coop"
+   ],
+   "new": []
+  },
+  {
+   "id": "AZ-04",
+   "records": [
+    "az-piggyback"
+   ],
+   "new": []
+  },
+  {
+   "id": "AZ-05",
+   "records": [
+    "law:az-coop"
+   ],
+   "new": []
+  },
+  {
+   "id": "AZ-06",
+   "records": [
+    "az-coop-nonprofit"
+   ],
+   "new": []
+  },
+  {
+   "id": "AZ-07",
+   "records": [
+    "azx-coop-design"
+   ],
+   "new": [
+    "azx-coop-design"
+   ]
+  },
+  {
+   "id": "AZ-08",
+   "records": [
+    "azx-coop-deemed"
+   ],
+   "new": [
+    "azx-coop-deemed"
+   ]
+  },
+  {
+   "id": "AZ-09",
+   "records": [],
+   "new": [],
+   "note": "How a co-op is paid and where its disputes go. It asks nothing of a purchase."
+  },
+  {
+   "id": "AZ-10",
+   "records": [
+    "az-setaside-nonprofit",
+    "az-setaside-prison"
+   ],
+   "new": []
+  },
+  {
+   "id": "AZ-11",
+   "records": [
+    "az-st-small"
+   ],
+   "new": []
+  },
+  {
+   "id": "AZ-12",
+   "records": [
+    "azx-st-smallfirm"
+   ],
+   "new": [
+    "azx-st-smallfirm"
+   ]
+  },
+  {
+   "id": "AZ-13",
+   "records": [
+    "azx-st-simple"
+   ],
+   "new": [
+    "azx-st-simple"
+   ]
+  },
+  {
+   "id": "AZ-14",
+   "records": [
+    "law:az-formal-county"
+   ],
+   "new": []
+  },
+  {
+   "id": "AZ-15",
+   "records": [
+    "azco-small"
+   ],
+   "new": []
+  },
+  {
+   "id": "AZ-16",
+   "records": [
+    "azco-prof"
+   ],
+   "new": []
+  },
+  {
+   "id": "AZ-17",
+   "records": [
+    "az-iga"
+   ],
+   "new": []
+  },
+  {
+   "id": "AZ-18",
+   "records": [
+    "az-iga"
+   ],
+   "new": []
+  },
+  {
+   "id": "AZ-19",
+   "records": [
+    "az-iga"
+   ],
+   "new": []
+  },
+  {
+   "id": "AZ-20",
+   "records": [
+    "az-iga"
+   ],
+   "new": []
+  },
+  {
+   "id": "AZ-21",
+   "records": [
+    "azx-works-bid"
+   ],
+   "new": [
+    "azx-works-bid"
+   ]
+  },
+  {
+   "id": "AZ-22",
+   "records": [
+    "az-pw-small"
+   ],
+   "new": []
+  },
+  {
+   "id": "AZ-23",
+   "records": [
+    "az-pw-street"
+   ],
+   "new": []
+  },
+  {
+   "id": "AZ-24",
+   "records": [
+    "az-pw-parks"
+   ],
+   "new": []
+  },
+  {
+   "id": "AZ-25",
+   "records": [
+    "azx-works-developer"
+   ],
+   "new": [
+    "azx-works-developer"
+   ]
+  },
+  {
+   "id": "AZ-26",
+   "records": [
+    "az-design-direct",
+    "az-design-list"
+   ],
+   "new": []
+  },
+  {
+   "id": "AZ-27",
+   "records": [
+    "azx-design-order"
+   ],
+   "new": [
+    "azx-design-order"
+   ]
+  },
+  {
+   "id": "AZ-28",
+   "records": [
+    "az-joc"
+   ],
+   "new": []
+  },
+  {
+   "id": "AZ-29",
+   "records": [
+    "az-joc"
+   ],
+   "new": []
+  },
+  {
+   "id": "AZ-30",
+   "records": [
+    "az-joc"
+   ],
+   "new": []
+  },
+  {
+   "id": "AZ-31",
+   "records": [
+    "az-sch-small"
+   ],
+   "new": []
+  },
+  {
+   "id": "AZ-32",
+   "records": [
+    "az-sch-works",
+    "azx-sch-years"
+   ],
+   "new": []
+  },
+  {
+   "id": "AZ-33",
+   "records": [],
+   "new": [],
+   "note": "A definition. It asks nothing of a purchase."
+  },
+  {
+   "id": "AZ-34",
+   "records": [
+    "az-sch-small"
+   ],
+   "new": []
+  },
+  {
+   "id": "AZ-35",
+   "records": [
+    "az-sch-coop",
+    "azx-sch-coop",
+    "azx-sch-agree"
+   ],
+   "new": [
+    "az-sch-coop",
+    "azx-sch-agree"
+   ]
+  },
+  {
+   "id": "AZ-36",
+   "records": [
+    "az-sch-coop"
+   ],
+   "new": []
+  },
+  {
+   "id": "AZ-37",
+   "records": [
+    "az-sch-under10",
+    "az-sch-quotes3"
+   ],
+   "new": [],
+   "note": "In force until June 30, 2026, and still used for a purchase made before then."
+  },
+  {
+   "id": "AZ-38",
+   "records": [
+    "az-sch-under10",
+    "az-sch-quotes3"
+   ],
+   "new": [
+    "az-sch-under10",
+    "az-sch-quotes3"
+   ],
+   "note": "Agora had $10,000 from the 2019 pages of the state's manual. The June 30, 2026 manual says $15,000."
+  },
+  {
+   "id": "AZ-39",
+   "records": [
+    "azx-sch-coop",
+    "azx-sch-agree"
+   ],
+   "new": []
+  },
+  {
+   "id": "AZ-40",
+   "records": [
+    "az-cl-conflict"
+   ],
+   "new": []
+  },
+  {
+   "id": "AZ-41",
+   "records": [
+    "az-cl-israel"
+   ],
+   "new": []
+  },
+  {
+   "id": "AZ-42",
+   "records": [
+    "azx-labor"
+   ],
+   "new": [
+    "azx-labor"
+   ]
+  },
+  {
+   "id": "AZ-43",
+   "records": [
+    "az-cl-everify"
+   ],
+   "new": []
+  },
+  {
+   "id": "AZ-44",
+   "records": [],
+   "new": [],
+   "note": "One government's own amounts. They are with its local rules, not the state's."
+  },
+  {
+   "id": "AZ-45",
+   "records": [
+    "azx-rpta-own"
+   ],
+   "new": [
+    "azx-rpta-own"
+   ]
+  },
+  {
+   "id": "AZ-46",
+   "records": [],
+   "new": [],
+   "note": "An example for one kind of district. Section 48-4857 is on file (az-ars-48-04857.htm): bids over $25,000, for goods and building work. Its own words say only \"the district\", and the chapter's list of which districts it means hasn't been read, so no agency is answered by it."
+  },
+  {
+   "id": "AZ-47",
+   "records": [
+    "home:AZ"
+   ],
+   "new": []
+  },
+  {
+   "id": "AZ-48",
+   "records": [],
+   "new": [],
+   "note": "No law was found that sets a dollar amount for a city's goods or services. Agora says the same, and asks for the city's own rules."
+  }
+ ]
+}

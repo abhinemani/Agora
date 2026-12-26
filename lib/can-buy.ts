@@ -3,7 +3,7 @@
 // ruleMap, answerOf); this only turns a purchase into its inputs. The test purchases go through here. Server only.
 
 import { answerOf, type Answer, type Claim } from "./answers";
-import { lawRead, limitsFor, waysFor } from "./buy-routes";
+import { lawRead, limitsFor, ownRulesDecide, waysFor } from "./buy-routes";
 import { rulesFor } from "./buying-rules";
 import { today, type Who } from "./route-facts";
 import { theGov } from "./route-words";
@@ -66,6 +66,6 @@ export function canBuy(p: Purchase): Bought {
   const path = p.claim ? CLAIM_PATH[p.claim] : null;
   const bid = map.lines.some((l) => l.layer === "state" && l.status === "needed" && l.label === "Competitive bids") || counted === null || p.claim === "emergency";
   const grant = path && bid ? (waysFor(who, "", null, on).fits.concat(waysFor(who, item, null, on).fits).find((f) => f.path === path && f.approver && /\bgrant/i.test(f.approver.text))?.approver?.text ?? null) : null;
-  const answer = answerOf(facts, map, { said: theGov(who.name ?? "this agency"), claim: p.claim ?? null, grant, law_unread: !lawRead(who) });
+  const answer = answerOf(facts, map, { said: theGov(who.name ?? "this agency"), claim: p.claim ?? null, grant, law_unread: !lawRead(who), own_rules_decide: ownRulesDecide(who) });
   return { answer, map, counted, laws: programs.flatMap((x) => lawsFor(who, item, x)) };
 }

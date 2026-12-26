@@ -86,7 +86,7 @@ const texts = new Map<string, string | null>();
 /** A text copy can carry the hidden hyphens its PDF broke lines with, and a page of the federal code comes with its tags. */
 const plainText = (file: string) => {
   const text = readFileSync(file, "utf8").replace(/\x02|\u00ad/g, "");
-  return file.endsWith(".xml") ? text.replace(/<[^>]*>/g, " ") : text;
+  return /\.(xml|html?)$/.test(file) ? text.replace(/<[^>]*>/g, " ") : text;
 };
 const textOf = (file: string) => {
   if (!texts.has(file)) {

@@ -28,6 +28,8 @@ export interface AnswerFacts {
   grant?: string | null;
   /** Nobody has read the law this kind of agency buys under. */
   law_unread?: boolean;
+  /** The state lets this agency use a co-op only as far as its own rules allow. */
+  own_rules_decide?: boolean;
 }
 
 /** What has to be shown before a contract somebody else bid can be used. The third and fourth are easy to miss. */
@@ -61,7 +63,11 @@ export function answerOf(f: RuleFacts, map: RuleMap, a: AnswerFacts): Answer {
   if (barred) return { word: "No", why: barred.text, needs: rules.limits?.closed ? [rules.limits.closed.text] : ["Buy it another way."], missing };
 
   if (a.law_unread) missing.push({ fact: `Which law ${a.said} buys under, and what it asks. Agora hasn't read it`, who: "the agency's attorney or purchasing office" });
+  // A private group ran its own bid, and no sharing law stands behind it, so an agency's freedom to write its rules doesn't settle it.
+  else if (borrowed && shared?.legal.length === 1 && shared.legal[0] === "H") missing.push({ fact: `Whether ${a.said} may buy through a private buying group. No sharing law read so far covers one`, who: "the agency's attorney" });
   if (borrowed && shared && !shared.named) missing.push({ fact: "Whose contract it is", who: "whoever proposed the purchase" });
+  const local = map.lines.filter((l) => l.layer === "agency" && l.label === "Using a co-op" && l.id !== "coop-unread");
+  if (borrowed && a.own_rules_decide && !local.length) missing.push({ fact: `Whether ${whose(a.said)} own purchasing rules allow a co-op contract. State law leaves it to them, and Agora hasn't found the words`, who: "purchasing" });
   // A transit grant lets the parties add the federal terms to the order, so there it is a step and not an open question.
   if (borrowed && f.funding === "yes" && !line("also-fedx-transit-terms")) missing.push({ fact: "Whether this contract's own papers carry the federal terms", who: "the program, or whoever ran the bid" });
   if (line("also-fedx-transit")?.status === "confirm") missing.push({ fact: shared?.lead ? `Whether ${f.item ?? "this"} is something the vehicle needs to run. A transit grant can buy that from another state's contract, but not an accessory` : "Which state's agency ran the bid. A federal transit grant generally can't use another state's contract, except for vehicles", who: "the program" });
@@ -86,6 +92,7 @@ export function answerOf(f: RuleFacts, map: RuleMap, a: AnswerFacts): Answer {
     if (!line("also-txx-agreement")) needs.push("Show that the agency has joined, with the agreement.");
     needs.push("Put the contract number on the quote and the order.");
     if (shared?.public_bid) needs.push("Show that the original bid said others could use it, and that the supplier agrees.");
+    for (const l of local) if (l.status === "needed") needs.push(l.step ?? `Meet its own rule on co-ops: ${l.text}`);
   }
   for (const l of extras) if (l.status === "needed" || (l.status === "confirm" && l !== ban && l.id !== "also-fedx-transit" && (l.layer === "state" || l.source?.quote))) needs.push(`${l.status === "confirm" ? "Check whether this applies. " : ""}${l.label}` + (l.proof ? `: ${l.proof.charAt(0).toLowerCase()}${l.proof.slice(1)}.` : "."));
   if (f.funding === "yes" && total !== null && line("money-micro")?.status === "needed" && !borrowed) needs.push("Follow the federal grant's own buying rules.");

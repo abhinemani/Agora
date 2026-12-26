@@ -1,5 +1,5 @@
 {
- "about": "What code needs to know about a record in routes.json beyond its text: how many quotes it takes, when its figure changes, and which governments it reaches. Keyed by record id (records) and by the words of `only` (only). Written by a person reading the record. A record with nothing here is read the cautious way: an `only` nobody has described is never called met. See lib/route-facts.ts. `purpose` marks words that narrow a rule to one use or one kind of utility, which says nothing about ordinary purchases. `head` is the headline answer when a contract is covered only if that condition holds, which Agora can't see. `counts` says what the amount is a total of, and `before` the figure in force until a date. `binds` names kinds of agency the law itself lists, such as special districts in Local Government Code 271.101(2), Government Code 791.003(4) and 2254.002(1).",
+ "about": "What code needs to know about a record in routes.json beyond its text: how many quotes it takes, when its figure changes, and which governments it reaches. Keyed by record id (records) and by the words of `only` (only). Written by a person reading the record. A record with nothing here is read the cautious way: an `only` nobody has described is never called met. See lib/route-facts.ts. `purpose` marks words that narrow a rule to one use or one kind of utility, which says nothing about ordinary purchases. `head` is the headline answer when a contract is covered only if that condition holds, which Agora can't see. `counts` says what the amount is a total of, and `before` the figure in force until a date. `binds` names kinds of agency the law itself lists, such as special districts in Local Government Code 271.101(2), Government Code 791.003(4) and 2254.002(1). `named` lists governments whose own policy says they follow the law in question, where `says` alone can't tell. `own_rules` marks a law that allows co-op contracts only as far as the agency's own rules do.",
  "records": {
   "nv-works-1": {
    "quotes": 1
@@ -785,11 +785,22 @@
   },
   "az-sch-under10": {
    "quotes": 0,
-   "counts": "A fiscal year's purchases of like items"
+   "counts": "A fiscal year's purchases of like items",
+   "before": {
+    "until": "2026-06-30",
+    "max": 9999.99,
+    "covers": "Until July 1, 2026, a school district needed no quotes for a purchase under $10,000."
+   }
   },
   "az-sch-quotes3": {
    "quotes": 3,
-   "counts": "A fiscal year's purchases of like items"
+   "counts": "A fiscal year's purchases of like items",
+   "before": {
+    "until": "2026-06-30",
+    "min": 10000,
+    "max": 99999.99,
+    "covers": "Until July 1, 2026, a school district got three written quotes from $10,000."
+   }
   },
   "co-sd-works": {
    "quotes": 0,
@@ -1079,6 +1090,27 @@
   },
   "ors-quotes": {
    "quotes": 3
+  },
+  "txr-small": {
+   "quotes": 0,
+   "counts": "Each contract",
+   "before": {
+    "until": "2025-08-31",
+    "max": 50000,
+    "covers": "A regional council could buy at $50,000 or less without the state's formal bid."
+   }
+  },
+  "txa-small": {
+   "quotes": 0,
+   "counts": "Each contract",
+   "before": {
+    "until": "2025-08-31",
+    "max": 50000,
+    "covers": "The city bidding law, which the airport says it follows, asked for no bid at $50,000 or less."
+   }
+  },
+  "co-coop-local": {
+   "own_rules": true
   },
   "scs-small-1": {
    "quotes": 0,
@@ -1459,7 +1491,10 @@
   },
   "Only water districts under Water Code chapter 49": {
    "says": "chapter 49",
-   "like": "water|utility|drainage|levee|flood"
+   "like": "water|utility|drainage|levee|flood",
+   "named": [
+    "Tarrant Regional Water District"
+   ]
   },
   "Up to the level the Chief Procurement Officer has set, which may be lower": {
    "more": true
@@ -1500,6 +1535,42 @@
   },
   "Only the Departments of General Services, Transportation and Natural Resources": {
    "more": true
+  },
+  "Only regional councils of governments, under Local Government Code chapter 391": {
+   "says": "council of government",
+   "like": "planning commission|development council"
+  },
+  "Only Dallas Fort Worth International Airport, under Transportation Code chapter 22": {
+   "places": [
+    "Dallas Fort Worth International Airport",
+    "Dallas Fort Worth International Airport Board",
+    "Dallas/Fort Worth International Airport Board",
+    "DFW Airport",
+    "DFW International Airport"
+   ]
+  },
+  "Only the Dallas County and Tarrant County hospital districts, under Health and Safety Code chapter 281": {
+   "places": [
+    "Dallas County Hospital District",
+    "Parkland Health",
+    "Parkland Health & Hospital System",
+    "Parkland Health and Hospital System",
+    "Tarrant County Hospital District",
+    "Tarrant County Hospital District dba JPS Health Network",
+    "JPS Health Network"
+   ]
+  },
+  "Only the North Texas Tollway Authority, under Transportation Code chapter 366": {
+   "places": [
+    "North Texas Tollway Authority"
+   ]
+  },
+  "Only Valley Metro, the regional public transportation authority": {
+   "places": [
+    "Valley Metro",
+    "Valley Metro Regional Public Transportation Authority",
+    "Regional Public Transportation Authority"
+   ]
   },
   "Only ready-made commercial products or building work": {
    "purpose": true,

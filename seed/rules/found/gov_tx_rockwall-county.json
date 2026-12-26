@@ -1,0 +1,92 @@
+{
+ "id": "gov_tx_rockwall-county",
+ "agency": "Rockwall County",
+ "state": "TX",
+ "entity": "county",
+ "read_on": "2026-12-25",
+ "docs": [
+  {
+   "id": "86f2a712",
+   "label": "Purchasing, Bids/Proposals web page",
+   "url": "https://www.rockwallcountytexas.com/811/Requests-for-BidsProposals",
+   "file": null,
+   "sha": "",
+   "chars": 0,
+   "dated": "Copy of December 21, 2026",
+   "read_on": "2026-12-25",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  }
+ ],
+ "rules": [
+  {
+   "id": "05d814b804",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "we post all of our bids, addendums, and awards through this convenient online system.",
+   "lead": null,
+   "cite": "Purchasing, Bids/Proposals, page web page",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "86f2a712",
+   "review": null,
+   "seen_on": "2026-12-25"
+  }
+ ],
+ "wanted": [
+  {
+   "kind": "manual",
+   "name": "Purchasing policy or manual",
+   "status": "read",
+   "url": "https://www.rockwallcountytexas.com/811/Requests-for-BidsProposals",
+   "why": null
+  },
+  {
+   "kind": "code",
+   "name": "Court or board orders on purchasing",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "signers",
+   "name": "Who can sign and approve, by amount",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "coop",
+   "name": "The vote or agreement to use each co-op",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "grants",
+   "name": "Rules for spending federal grants",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "card",
+   "name": "Purchasing card policy",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  }
+ ]
+}

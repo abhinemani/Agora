@@ -1,0 +1,170 @@
+{
+ "id": "gov_tx_tarrant-county-hospital-district-dba-jps-health-network",
+ "agency": "Tarrant County Hospital District dba JPS Health Network",
+ "state": "TX",
+ "entity": "special_district",
+ "read_on": "2026-12-25",
+ "docs": [
+  {
+   "id": "db9e3de2",
+   "label": "No purchasing policy found. Evidence read: Board of Managers meeting agenda, May 8, 2025",
+   "url": "https://www.jpshealthnet.org/sites/default/files/2025-05/Board-of-Managers-meeting-agenda-May-8-2025.pdf",
+   "file": null,
+   "sha": "",
+   "chars": 0,
+   "dated": "May 8, 2025",
+   "read_on": "2026-12-25",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  }
+ ],
+ "rules": [
+  {
+   "id": "56d56f0215",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "MAY REQUIRE LITTLE OR NO DELIBERATION BY THE BOARD OF MANAGERS BUT REQUIRE BOARD APPROVAL.",
+   "lead": null,
+   "cite": "Board of Managers agenda, May 8, 2025, Section XI, page not numbered",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "db9e3de2",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "dfc6df0a2e",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "$675,000.00 total spend for remaining 3-year term.",
+   "lead": null,
+   "cite": "Board of Managers minutes, April 10, 2025, consent item C, page not numbered",
+   "amount": {
+    "from": 675000,
+    "above": false,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "db9e3de2",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "c41f845098",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "Approval of Addendum to DIR Contract #DIR-CPO-5347 between Tarrant County Hospital District and General Datatech, LP",
+   "lead": null,
+   "cite": "Board of Managers agenda, May 8, 2025, consent item G, page not numbered",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "db9e3de2",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "70e2211d06",
+   "about": "exempt",
+   "does": "exempts",
+   "name": "Exceptions",
+   "says": null,
+   "quote": "Approval of (1) Exemption to Bid and (2) Pricing Agreement",
+   "lead": null,
+   "cite": "Board of Managers agenda, May 8, 2025, consent item C, page not numbered",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "db9e3de2",
+   "review": null,
+   "seen_on": "2026-12-25"
+  }
+ ],
+ "wanted": [
+  {
+   "kind": "manual",
+   "name": "Purchasing policy or manual",
+   "status": "read",
+   "url": "https://www.jpshealthnet.org/sites/default/files/2025-05/Board-of-Managers-meeting-agenda-May-8-2025.pdf",
+   "why": null
+  },
+  {
+   "kind": "code",
+   "name": "The law that set it up, and its board's rules",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "signers",
+   "name": "Who can sign and approve, by amount",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "coop",
+   "name": "The vote or agreement to use each co-op",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "grants",
+   "name": "Rules for spending federal grants",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "card",
+   "name": "Purchasing card policy",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "page:e3e22758",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://acclaim.jpshealthnet.org/vendors",
+   "why": "The site's robots file could not be read, so the page was not opened."
+  }
+ ]
+}

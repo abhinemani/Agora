@@ -1,0 +1,195 @@
+{
+ "id": "gov_co_boulder-county",
+ "agency": "Boulder County",
+ "state": "CO",
+ "entity": "county",
+ "read_on": "2026-12-25",
+ "docs": [
+  {
+   "id": "451a9b62",
+   "label": "Procurement (county web page: Procurement Policies and Procedures) and Doing Business with Boulder County",
+   "url": "https://bouldercounty.gov/government/budget-and-finance/procurement/",
+   "file": null,
+   "sha": "",
+   "chars": 0,
+   "dated": "last modified May 15, 2026; Doing Business page last modified April 29, 2026",
+   "read_on": "2026-12-25",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  }
+ ],
+ "rules": [
+  {
+   "id": "6a7279483f",
+   "about": "amount",
+   "does": "exempts",
+   "name": "No quotes",
+   "says": null,
+   "quote": "Purchases under $10,000 do not require bidding.",
+   "lead": null,
+   "cite": "Purchases below $10,000, page web page",
+   "amount": {
+    "from": null,
+    "above": false,
+    "to": 10000,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "451a9b62",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "9b0f6ee2a1",
+   "about": "amount",
+   "does": "requires",
+   "name": "Quotes",
+   "says": null,
+   "quote": "Informal bids are processed at the $10,000 to $99,999 level [...] County departments and offices must reach out to vendors to solicit quotes and/or proposals.",
+   "lead": null,
+   "cite": "Purchases between $10,000 and $99,999, page web page",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "451a9b62",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "3e9b282fe0",
+   "about": "amount",
+   "does": "requires",
+   "name": "Quotes",
+   "says": null,
+   "quote": "For procurements between $10,000 and $99,999, the county solicits quotes or proposals from a minimum of three vendors.",
+   "lead": null,
+   "cite": "Doing Business with Boulder County, page web page",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "451a9b62",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "3ea2801de0",
+   "about": "amount",
+   "does": "requires",
+   "name": "Quotes",
+   "says": null,
+   "quote": "Departments and offices are required to search the City and County of Denver certification database for MWBE-certified entities, and invite at least one vendor from the search results to provide a quote or proposal.",
+   "lead": null,
+   "cite": "Purchases between $10,000 and $99,999, page web page",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "451a9b62",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "786958e364",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "Purchases at and over $100,000 [...] At this level, Boulder County requires the use of a formal competitive process.",
+   "lead": null,
+   "cite": "Purchases at and over $100,000, page web page",
+   "amount": {
+    "from": 100000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "451a9b62",
+   "review": null,
+   "seen_on": "2026-12-25"
+  }
+ ],
+ "wanted": [
+  {
+   "kind": "manual",
+   "name": "Purchasing policy or manual",
+   "status": "read",
+   "url": "https://bouldercounty.gov/government/budget-and-finance/procurement/",
+   "why": null
+  },
+  {
+   "kind": "code",
+   "name": "Court or board orders on purchasing",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "signers",
+   "name": "Who can sign and approve, by amount",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "coop",
+   "name": "The vote or agreement to use each co-op",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "grants",
+   "name": "Rules for spending federal grants",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "card",
+   "name": "Purchasing card policy",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  }
+ ]
+}

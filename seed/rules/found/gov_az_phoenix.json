@@ -1,0 +1,506 @@
+{
+ "id": "gov_az_phoenix",
+ "agency": "City of Phoenix",
+ "state": "AZ",
+ "entity": "municipality",
+ "read_on": "2026-12-25",
+ "docs": [
+  {
+   "id": "385ec711",
+   "label": "Rules pieced together from official city records: annual financial report, council minutes and the transit department's federal procurement policy. Administrative Regulation 3.10 itself was not found.",
+   "url": "https://www.phoenix.gov/content/dam/phoenix/financesite/documents/acfr/2024PHXACFRFinalOnlineRS.pdf",
+   "file": null,
+   "sha": "",
+   "chars": 0,
+   "dated": "Financial report for fiscal year 2024; threshold change adopted June 28, 2023",
+   "read_on": "2026-12-25",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  }
+ ],
+ "rules": [
+  {
+   "id": "e47628142e",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "Amend Chapter 43, Articles II and III, Phoenix City Code Relating to Formal Competitive Procurement Threshold",
+   "lead": null,
+   "cite": "Council meeting results, June 28, 2023, item 49, page 5",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "385ec711",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "ed943b04d1",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "This item was adopted.",
+   "lead": null,
+   "cite": "Council meeting results, June 28, 2023, item 49, page 5",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "385ec711",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "350efc93fa",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "the formal competitive procurement threshold was raised to $250,000 (from $100,000).",
+   "lead": null,
+   "cite": "Annual Comprehensive Financial Report, fiscal year 2024, page vii",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "385ec711",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "b500229984",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "The payment ordinance threshold was raised to $32,000 (from $8,600),",
+   "lead": null,
+   "cite": "Annual Comprehensive Financial Report, fiscal year 2024, page vii",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "385ec711",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "57089e83c9",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "Request to authorize the City Manager, or his designee, to enter into contract with Cintas Corporation, to provide fire extinguisher inspection, testing and maintenance services throughout the City.",
+   "lead": null,
+   "cite": "Council minutes, June 12, 2024, item 43 (Ordinance S-50952), page 33",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "385ec711",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "3ef5588548",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "In accordance with Administrative Regulation 3.10, standard competition was waived as a result of an approved Determination Memo based on the following reason: Special Circumstances Alternative Competition.",
+   "lead": null,
+   "cite": "Council minutes, June 12, 2024, item 43, page 33",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "385ec711",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "6b37b33f88",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "The contract was awarded through a competitive process consistent with the City's procurement processes, as set forth in the Phoenix City Code, Chapter 43.",
+   "lead": null,
+   "cite": "Council minutes, June 12, 2024, item 43, page 33",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "385ec711",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "43a7715663",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "The State of Arizona Auctioneering Services contract was awarded using a competitive process consistent with the City's procurement processes set forth in the Phoenix City Code, Chapter 43.",
+   "lead": null,
+   "cite": "Council minutes, June 12, 2024, item 45, page 34",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "385ec711",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "1a358f767f",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "The City is a member of Mohave Educational Services Cooperative (MESC)",
+   "lead": null,
+   "cite": "Council minutes, March 20, 2024, item 36, page 38",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "385ec711",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "7b5a8e2250",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "The National Association of State Procurement Officials ValuePoint Cooperative was adopted to obtain best value",
+   "lead": null,
+   "cite": "Council minutes, March 20, 2024, item 47, page 48",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "385ec711",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "c6d2103757",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "City of Phoenix",
+   "lead": null,
+   "cite": "S.A.V.E. member agency list, as of September 25, 2026 (kept by the City of Mesa), page PDF",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "385ec711",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "c1ab10661b",
+   "about": "exempt",
+   "does": "exempts",
+   "name": "Exceptions",
+   "says": null,
+   "quote": "In accordance with Administrative Regulation 3.10, standard competition was waived as a result of an approved Determination Memo based on the following reason: Sole Source.",
+   "lead": null,
+   "cite": "Council agenda, October 7, 2026, item 27, page 76",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "385ec711",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "6f40599e7d",
+   "about": "exempt",
+   "does": "exempts",
+   "name": "Exceptions",
+   "says": null,
+   "quote": "Books, periodicals, newspapers, and magazine subscriptions that are impractical to compete are exempt from all solicitation and determination processes.",
+   "lead": null,
+   "cite": "Council agenda, October 7, 2026, item 38, citing AR 3.10 section I(6)(B)(3), page 96",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "385ec711",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "6d3faed595",
+   "about": "exempt",
+   "does": "exempts",
+   "name": "Exceptions",
+   "says": null,
+   "quote": "Legal services are exempt from the Procurement Code.",
+   "lead": null,
+   "cite": "Council minutes, March 20, 2024, item 49, page 49",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "385ec711",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "84256a7bac",
+   "about": "fit",
+   "does": "adds",
+   "name": "Federal money",
+   "says": null,
+   "quote": "FTA considers micro-purchases to be purchases of $10,000 or less.",
+   "lead": null,
+   "cite": "Public Transit Department, Third-Party Contracting Using FTA Funds (revised April 23, 2025), Ch. VI, 3(A), page 39",
+   "amount": {
+    "from": null,
+    "above": false,
+    "to": 10000,
+    "through": true
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": true,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "385ec711",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "1122c480ce",
+   "about": "fit",
+   "does": "adds",
+   "name": "Federal money",
+   "says": null,
+   "quote": "securing services, supplies, or other properties that cost more than the micropurchase threshold, but do not cost more than the simplified acquisition threshold (i.e., $250,000).",
+   "lead": null,
+   "cite": "Public Transit Department, Third-Party Contracting Using FTA Funds (revised April 23, 2025), Ch. VI, 3(B), page 40",
+   "amount": {
+    "from": 250000,
+    "above": false,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": true,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "385ec711",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "08eb0a7866",
+   "about": "fit",
+   "does": "adds",
+   "name": "Federal money",
+   "says": null,
+   "quote": "Recipient and Subrecipient should obtain price or rate quotations from an adequate number of qualified sources.",
+   "lead": null,
+   "cite": "Public Transit Department, Third-Party Contracting Using FTA Funds (revised April 23, 2025), Ch. VI, 3(B), page 40",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": true,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "385ec711",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "ad8127e9fe",
+   "about": "fit",
+   "does": "adds",
+   "name": "Federal money",
+   "says": null,
+   "quote": "A \"micropurchase\" is the acquisition of supplies or services valued at $15,000 or less (the FTA's micropurchase threshold).",
+   "lead": null,
+   "cite": "Subrecipient Micropurchase Review Form (version 1/2026), page form",
+   "amount": {
+    "from": null,
+    "above": false,
+    "to": 15000,
+    "through": true
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": true,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "385ec711",
+   "review": null,
+   "seen_on": "2026-12-25"
+  }
+ ],
+ "wanted": [
+  {
+   "kind": "manual",
+   "name": "Purchasing policy or manual",
+   "status": "read",
+   "url": "https://www.phoenix.gov/content/dam/phoenix/financesite/documents/acfr/2024PHXACFRFinalOnlineRS.pdf",
+   "why": null
+  },
+  {
+   "kind": "code",
+   "name": "City code and charter on purchasing",
+   "status": "found",
+   "url": "https://phoenix.municipal.codes/CC/43",
+   "why": "Save by hand. Code host bars AI readers; City Code Chapter 43, Procurement. This is the main page to save by hand"
+  },
+  {
+   "kind": "signers",
+   "name": "Who can sign and approve, by amount",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "coop",
+   "name": "The vote or agreement to use each co-op",
+   "status": "found",
+   "url": "https://apps-secure.phoenix.gov/PublicRecordsSearch/Home/RenderPDF/?id=FLFUPYePeR98858NPQKPgSRU7ejYJAxbBHbqtE+ln+k%3D",
+   "why": "Save by hand. Host's robots file could not be read, so not opened; a City of Phoenix cooperative purchasing agreement"
+  },
+  {
+   "kind": "grants",
+   "name": "Rules for spending federal grants",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "card",
+   "name": "Purchasing card policy",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "page:1a10f5fe",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://apps-secure.phoenix.gov/PublicRecordsSearch/Home/RenderPDF/?id=3QSBqvbD3TlDYIdD1iCm%2FZlUUW44NKzGmW7NuH%2FJ1vM%3D",
+   "why": "Save by hand. Host's robots file could not be read, so not opened; came up in searches on informal limits and local preference, contents not seen"
+  }
+ ]
+}

@@ -1,0 +1,282 @@
+{
+ "id": "gov_co_littleton",
+ "agency": "City of Littleton",
+ "state": "CO",
+ "entity": "municipality",
+ "read_on": "2026-12-25",
+ "docs": [
+  {
+   "id": "27b3b346",
+   "label": "Ordinance No. 33, Series 2023: repealing and reenacting Title 1, Chapter 15 of the City Code, Purchasing and Contracts (first-reading text)",
+   "url": "https://www.littletonco.gov/files/sharedassets/public/v/1/legal-notices/2023-city-clerk/o-33-2023-repealing-and-reenacting-title-1-chapter-15-of-the-city-code_1st-reading.pdf",
+   "file": null,
+   "sha": "",
+   "chars": 0,
+   "dated": "notice dated 10/19/2023; passed first reading October 17, 2023; public hearing set for November 7, 2023",
+   "read_on": "2026-12-25",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  }
+ ],
+ "rules": [
+  {
+   "id": "82c77a0890",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "The city, through the purchasing division, shall call for formal competitive bids for the following: Non-Capital purchases over a threshold of $100,000.00; and Capital purchases over a threshold of $250,000.00.",
+   "lead": null,
+   "cite": "1-15-42(B)(a), page 12",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "27b3b346",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "a87b15ee89",
+   "about": "amount",
+   "does": "requires",
+   "name": "Quotes",
+   "says": null,
+   "quote": "The city manager, or designee, may require and establish informal competitive bidding or quote procedure(s) within the Administrative Policy for any purchase or contract for which the formal competitive bidding is not required under Subsection (a).",
+   "lead": null,
+   "cite": "1-15-42(B)(b), page 12",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "27b3b346",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "0f3228eefe",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "Up to $500k | City Manager (or designee) [...] $500k+ | City Council [...] Emergency contracts of any amount | City Manager",
+   "lead": null,
+   "cite": "Table 1-15-62(a), page 16",
+   "amount": {
+    "from": 500,
+    "above": false,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "27b3b346",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "85ca44a4f4",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "Council approval is a condition precedent to any award of procurement contracts or approval of change orders or contract modification, including capital improvement projects, for which sufficient funding is not available and appropriated in the applicable fund.",
+   "lead": null,
+   "cite": "1-15-62(a), page 15",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "27b3b346",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "3efc5a1e34",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "If it is determined by the city manager and the Department Director, in writing, that it is in the best interest of the city to enter into a contract and due to extenuating circumstances, a council meeting is not conveniently scheduled to effect the contract, the city manager has authority to approve and sign the contract without council approval.",
+   "lead": null,
+   "cite": "1-15-62(G), page 17",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "27b3b346",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "01942267f8",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "Purchases of goods and services from valid cooperative entity agreements are exempt from competitive solicitation methods, so long as the agreement was competitively bid by means of a formal solicitation within the preceding three years from the date of the execution of the purchase contract.",
+   "lead": null,
+   "cite": "1-15-44(C), page 13",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "27b3b346",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "c279309e17",
+   "about": "exempt",
+   "does": "exempts",
+   "name": "Exceptions",
+   "says": null,
+   "quote": "the following contracts for purchase are excepted from the requirements of this chapter: [...] Intergovernmental agreements [...] Advertising services [...] Professional Services as defined in this chapter;",
+   "lead": null,
+   "cite": "1-15-3(B), page 2-3",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "27b3b346",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "95fb665cb8",
+   "about": "special",
+   "does": "adds",
+   "name": "Local preference",
+   "says": null,
+   "quote": "Pursuant to Section 98 of the City Charter, whenever a product, not subject to competitive bidding herein, is available within the City, and all other award factors listed within the solicitation are comparable to that of an outside supplier's product, the city may award a purchase order or contract to a local business, as defined in section 1-15-22 and in accordance with the Administrative Policy.",
+   "lead": null,
+   "cite": "1-15-43(B), page 12-13",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "27b3b346",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "e7f38f6cae",
+   "about": "fit",
+   "does": "adds",
+   "name": "Federal money",
+   "says": null,
+   "quote": "when the procurement involves federal, state or other grant assistance or the expenditure of federal, state or other grant funds, the procurement will be conducted in accordance with any mandatory applicable federal or state laws and regulations or grant requirements.",
+   "lead": null,
+   "cite": "1-15-3(A), page 2",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": true,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "27b3b346",
+   "review": null,
+   "seen_on": "2026-12-25"
+  }
+ ],
+ "wanted": [
+  {
+   "kind": "manual",
+   "name": "Purchasing policy or manual",
+   "status": "read",
+   "url": "https://www.littletonco.gov/files/sharedassets/public/v/1/legal-notices/2023-city-clerk/o-33-2023-repealing-and-reenacting-title-1-chapter-15-of-the-city-code_1st-reading.pdf",
+   "why": null
+  },
+  {
+   "kind": "code",
+   "name": "City code and charter on purchasing",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "signers",
+   "name": "Who can sign and approve, by amount",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "coop",
+   "name": "The vote or agreement to use each co-op",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "grants",
+   "name": "Rules for spending federal grants",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "card",
+   "name": "Purchasing card policy",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  }
+ ]
+}

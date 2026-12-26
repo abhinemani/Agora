@@ -1,0 +1,137 @@
+{
+ "id": "gov_co_arapahoe-county",
+ "agency": "Arapahoe County",
+ "state": "CO",
+ "entity": "county",
+ "read_on": "2026-12-25",
+ "docs": [
+  {
+   "id": "af53374f",
+   "label": "Purchasing (county web page); purchasing policy itself not found",
+   "url": "https://www.arapahoeco.gov/Your-County/County-Departments/Finance/Purchasing",
+   "file": null,
+   "sha": "",
+   "chars": 0,
+   "dated": "not shown",
+   "read_on": "2026-12-25",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  }
+ ],
+ "rules": [
+  {
+   "id": "9e0f98469b",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "Purchasing oversees all of the bid processes to ensure compliance with these standards.",
+   "lead": null,
+   "cite": "Purchasing, page web page",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "af53374f",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "d125bf6775",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "Purchases are accomplished by issuance of a numbered purchase order, authorized by the purchasing agent.",
+   "lead": null,
+   "cite": "Purchasing, page web page",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "af53374f",
+   "review": null,
+   "seen_on": "2026-12-25"
+  }
+ ],
+ "wanted": [
+  {
+   "kind": "manual",
+   "name": "Purchasing policy or manual",
+   "status": "read",
+   "url": "https://www.arapahoeco.gov/Your-County/County-Departments/Finance/Purchasing",
+   "why": null
+  },
+  {
+   "kind": "code",
+   "name": "Court or board orders on purchasing",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "signers",
+   "name": "Who can sign and approve, by amount",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "coop",
+   "name": "The vote or agreement to use each co-op",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "grants",
+   "name": "Rules for spending federal grants",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "card",
+   "name": "Purchasing card policy",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "page:4dd820bd",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://files.arapahoeco.gov/Facilities%20and%20Fleet%20Management/How%20to%20Do%20Business%20With%20Arapahoe%20County.pdf",
+   "why": "Save by hand. Host's robots file disallows automated reading"
+  },
+  {
+   "kind": "page:276bc79b",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://www.arapahoeco.gov/your_county/county_departments/finance/purchasing.php",
+   "why": "Save by hand. Page refused (client error); older version of the purchasing page"
+  },
+  {
+   "kind": "page:a3f77675",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://www.arapahoeco.gov/files/sharedassets/city/v/1/finance/documents/2027-recommended-budget-updated.pdf",
+   "why": "Save by hand. Readable, but the policy appendices (pp. 330-337) lie beyond the length limit"
+  }
+ ]
+}

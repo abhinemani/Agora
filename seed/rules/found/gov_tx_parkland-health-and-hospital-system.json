@@ -1,0 +1,383 @@
+{
+ "id": "gov_tx_parkland-health-and-hospital-system",
+ "agency": "Parkland Health & Hospital System",
+ "state": "TX",
+ "entity": "special_district",
+ "read_on": "2026-12-25",
+ "docs": [
+  {
+   "id": "9b9b5537",
+   "label": "Dallas County Hospital District (Parkland Health) Purchasing Practices and Procedures Manual, Revision 2",
+   "url": "https://www.parklandhealth.org/Uploads/public/documents/PDFs/Dallas%20County%20Hospital%20District%20Purchasing%20Practices%20Manual%20V2%202023.pdf",
+   "file": null,
+   "sha": "",
+   "chars": 0,
+   "dated": "May 17, 2023",
+   "read_on": "2026-12-25",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  }
+ ],
+ "rules": [
+  {
+   "id": "6e6f92f8bd",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "Except as otherwise provided by this section, all contracts for construction, services, and property, other than real property, shall be awarded after full and open competition based on solicitations for competitive sealed bids or competitive sealed proposals.",
+   "lead": null,
+   "cite": "Purchasing Practices and Procedures Manual, § 3-201(1), page 16",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "9b9b5537",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "8ce12c6819",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "All contracts of the District shall be awarded by competitive sealed bidding pursuant to Competitive Sealed Bidding, except as provided in: (a) Competitive Sealed Proposals; (b) Small Purchases;",
+   "lead": null,
+   "cite": "Purchasing Practices and Procedures Manual, § 3-201(3), page 16",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "9b9b5537",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "f9501c804a",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "Consideration and Appropriate Action Regarding Contracts over $200,000",
+   "lead": null,
+   "cite": "Budget, Finance & Infrastructure Committee packet, November 17, 2026, item III.A, page 4",
+   "amount": {
+    "from": 200000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "9b9b5537",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "8e39be637b",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "the Parkland new contract award threshold for the Parkland Board of Managers approval",
+   "lead": null,
+   "cite": "Purchasing Practices and Procedures Manual, § 3-203.14(4), page 36-37",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "9b9b5537",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "e93436c9be",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "With the approval of the Board, the Chief Executive Officer may delegate authority for actions under this Manual, and to purchase certain property, services, or construction, to persons designated, and within budgeted amounts approved, by the Board.",
+   "lead": null,
+   "cite": "Purchasing Practices and Procedures Manual, § 2-201(1), page 9",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "9b9b5537",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "24cca98e61",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "(g) Group Purchasing, TXMAS, DIR; (h) Shared Government Services; (i) Interlocal Agreements; or",
+   "lead": null,
+   "cite": "Purchasing Practices and Procedures Manual, § 3-201(3), page 17",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "9b9b5537",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "18ede9a215",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "(j) Federal Supply Schedule contracts under the General Services Administration.",
+   "lead": null,
+   "cite": "Purchasing Practices and Procedures Manual, § 3-201(3), page 17",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "9b9b5537",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "b49ac1a696",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "GPO Purchase",
+   "lead": null,
+   "cite": "Budget, Finance & Infrastructure Committee packet, November 17, 2026, contract table, page 6-7",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "9b9b5537",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "fc8a619598",
+   "about": "exempt",
+   "does": "exempts",
+   "name": "Exceptions",
+   "says": null,
+   "quote": "(c) Sole Source Procurement; (d) Emergency Procurements; (e) Statutory Professional Services; (f) Architect-Engineer and Land Surveying Services;",
+   "lead": null,
+   "cite": "Purchasing Practices and Procedures Manual, § 3-201(3), page 17",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "9b9b5537",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "6df298a1fa",
+   "about": "special",
+   "does": "adds",
+   "name": "Local preference",
+   "says": null,
+   "quote": "(a) awarding the contract to a business providing property produced or manufactured in Texas or to a business that otherwise maintains a place of business in Dallas County;",
+   "lead": null,
+   "cite": "Purchasing Practices and Procedures Manual, § 3-202.14(3)(a), page 24",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "9b9b5537",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "7833995889",
+   "about": "special",
+   "does": "adds",
+   "name": "Local preference",
+   "says": null,
+   "quote": "Pursuant to Section 2252.002 of the Texas Government Code Annotated, the District may not award a contract to a nonresident bidder unless the nonresident's bid is lower than the lowest bid submitted by a responsible Texas resident bidder by the same amount that a Texas resident bidder would be required to underbid a nonresident bidder to obtain a comparable contract in the state in which the nonresident's principal place of business is located.",
+   "lead": null,
+   "cite": "Purchasing Practices and Procedures Manual, § 3-202.13(7), page 24",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "9b9b5537",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "14600c6ef0",
+   "about": "special",
+   "does": "adds",
+   "name": "Local preference",
+   "says": null,
+   "quote": "(d) This subsection (7) does not apply to a contract involving federal funds.",
+   "lead": null,
+   "cite": "Purchasing Practices and Procedures Manual, § 3-202.13(7)(d), page 24",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "9b9b5537",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "ba5933f399",
+   "about": "fit",
+   "does": "adds",
+   "name": "Federal money",
+   "says": null,
+   "quote": "(2) This Manual shall apply to every expenditure of District funds for the procurement of goods and services irrespective of their source, including federal assistance monies, by the District under any contract, except that these practices and procedures shall not apply to (a) contracts between the District and other public agencies under Article 4413(32c) (Interlocal Cooperation Act) or Article 4413(32b) (Intergovernmental Cooperation Act) of the Texas Revised Civil Statutes, as amended, (b) any transaction for, or related to, the borrowing of money, or (c) contracts related to employment or personal services.",
+   "lead": null,
+   "cite": "Purchasing Practices and Procedures Manual, § 1-106(2), page 3",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": true,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "9b9b5537",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "d6b211c3c6",
+   "about": "fit",
+   "does": "adds",
+   "name": "Federal money",
+   "says": null,
+   "quote": "(4) Nothing in this Manual shall prevent the District from complying with the terms and conditions of any grant, gift, bequest, or cooperative agreement.",
+   "lead": null,
+   "cite": "Purchasing Practices and Procedures Manual, § 1-106(4), page 3",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": true,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "9b9b5537",
+   "review": null,
+   "seen_on": "2026-12-25"
+  }
+ ],
+ "wanted": [
+  {
+   "kind": "manual",
+   "name": "Purchasing policy or manual",
+   "status": "read",
+   "url": "https://www.parklandhealth.org/Uploads/public/documents/PDFs/Dallas%20County%20Hospital%20District%20Purchasing%20Practices%20Manual%20V2%202023.pdf",
+   "why": null
+  },
+  {
+   "kind": "code",
+   "name": "The law that set it up, and its board's rules",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "signers",
+   "name": "Who can sign and approve, by amount",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "coop",
+   "name": "The vote or agreement to use each co-op",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "grants",
+   "name": "Rules for spending federal grants",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "card",
+   "name": "Purchasing card policy",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  }
+ ]
+}

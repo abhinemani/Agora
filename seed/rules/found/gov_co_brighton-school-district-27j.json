@@ -1,0 +1,361 @@
+{
+ "id": "gov_co_brighton-school-district-27j",
+ "agency": "School District 27J",
+ "state": "CO",
+ "entity": "school_district",
+ "read_on": "2026-12-25",
+ "docs": [
+  {
+   "id": "fa744331",
+   "label": "Bidding Requirements: DJE (read with DJE-R Bidding Vendors, DJG-R Support of Local Community Businesses, DJ-DJA Purchasing Authority, DJB-R, FED-R, and governance Policy 3.E)",
+   "url": "https://www.sd27j.org/policy-details/~board/district-policies/post/bidding-requirements-dje",
+   "file": null,
+   "sha": "",
+   "chars": 0,
+   "dated": "DJE, DJE-R, DJG-R and DJB-R revised February 10, 2014; DJ-DJA revised May 29, 2014; Policy 3.E revised August 23, 2023",
+   "read_on": "2026-12-25",
+   "kind": "signers",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  }
+ ],
+ "rules": [
+  {
+   "id": "247f7de0bf",
+   "about": "amount",
+   "does": "exempts",
+   "name": "No quotes",
+   "says": null,
+   "quote": "Purchases valued at less than $20,000 but more than $10,000 shall be based upon at least three (3) written, faxed or oral quotations whenever feasible.",
+   "lead": null,
+   "cite": "DJE, page web page",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "fa744331",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "7576729e4e",
+   "about": "amount",
+   "does": "requires",
+   "name": "Quotes",
+   "says": null,
+   "quote": "Purchases valued at less than $10,000 but more than $5,000 shall be based upon at least three (3) written, faxed or oral quotations whenever feasible.",
+   "lead": null,
+   "cite": "DJE-R, page web page",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "fa744331",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "823eed3718",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "School and department administration as authorized by Superintendent policy shall secure written bids on all single item purchases exceeding $20,000 and on all other purchases of supplies, equipment and projects when in the best interests of the district.",
+   "lead": null,
+   "cite": "DJE, page web page",
+   "amount": {
+    "from": 20000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "fa744331",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "b682ccad2a",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "School and department administration as authorized by Superintendent and policy shall secure written bids on all single item purchases exceeding $5,000 and on all other purchases of supplies, equipment and projects when in the best interests of the district.",
+   "lead": null,
+   "cite": "DJE-R, page web page",
+   "amount": {
+    "from": 5000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "fa744331",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "282f2c91c7",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "Allow the purchase, disposal, or lease of real estate or personal property valued at more than $20,000 without having obtained comparative prices through a fair vendor bidding process with supporting documentation.",
+   "lead": null,
+   "cite": "Policy 3.E, item 5, page web page",
+   "amount": {
+    "from": 20000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "fa744331",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "9efb77fc46",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "Design and/or construction contract awards shall be recommended to and then approved by the Superintendent or their designee.",
+   "lead": null,
+   "cite": "DJ-DJA, page web page",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "fa744331",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "e45b7a5e72",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "Staff is authorized to negotiate, execute and award contracts for expenditures for capital construction projects provided the funding for all such awards and or contracts are available within project budgets previously established by the Superintendent.",
+   "lead": null,
+   "cite": "FED-R, page web page",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "fa744331",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "edeef45fa1",
+   "about": "exempt",
+   "does": "exempts",
+   "name": "Exceptions",
+   "says": null,
+   "quote": "When time is of the essence, bid procedures may be waived provided prudent measures are taken to obtain the best price available under the circumstances (phone, quotations, etc.)",
+   "lead": null,
+   "cite": "DJE, page web page",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "fa744331",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "1be6450608",
+   "about": "exempt",
+   "does": "exempts",
+   "name": "Exceptions",
+   "says": null,
+   "quote": "In the case of items available only from one source, purchases may be made based on negotiations with that source.",
+   "lead": null,
+   "cite": "DJE, page web page",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "fa744331",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "530829b9d4",
+   "about": "special",
+   "does": "adds",
+   "name": "Local preference",
+   "says": null,
+   "quote": "Award of formal acquisitions will be made to the bidder which is most qualified, responsive and responsible at the lowest cost, and the District will give local community businesses a weight of 2%.",
+   "lead": null,
+   "cite": "DJG-R, page web page",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "fa744331",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "0243fcf034",
+   "about": "special",
+   "does": "adds",
+   "name": "Local preference",
+   "says": null,
+   "quote": "All factors considered, in the event of tie bids, award will be make to the local vendor.",
+   "lead": null,
+   "cite": "DJG-R, page web page",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "fa744331",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "3eb0263093",
+   "about": "special",
+   "does": "adds",
+   "name": "Local preference",
+   "says": null,
+   "quote": "Therefore, it will be the customary, but not exclusive, practice of the District to utilize local community vendors for simplified procurements as long as the vendor can provide goods and services of the designated type and quality at a fair and reasonable price.",
+   "lead": null,
+   "cite": "DJG-R, page web page",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "fa744331",
+   "review": null,
+   "seen_on": "2026-12-25"
+  }
+ ],
+ "wanted": [
+  {
+   "kind": "code",
+   "name": "Board policy on purchasing",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "manual",
+   "name": "Purchasing policy or manual",
+   "status": "found",
+   "url": "https://www.sd27j.org/departments/finances/procurement/sole-source",
+   "why": "Save by hand. Disallowed by the site's robots file"
+  },
+  {
+   "kind": "signers",
+   "name": "Who can sign and approve, by amount",
+   "status": "read",
+   "url": "https://www.sd27j.org/policy-details/~board/district-policies/post/bidding-requirements-dje",
+   "why": null
+  },
+  {
+   "kind": "coop",
+   "name": "The vote or agreement to use each co-op",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "grants",
+   "name": "Rules for spending federal grants",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "card",
+   "name": "Purchasing card policy",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  }
+ ]
+}

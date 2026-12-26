@@ -1,0 +1,488 @@
+{
+ "id": "gov_tx_garland-isd",
+ "agency": "Garland Independent School District",
+ "state": "TX",
+ "entity": "school_district",
+ "read_on": "2026-12-25",
+ "docs": [
+  {
+   "id": "c6eb4214",
+   "label": "Purchasing Procedure Manual (Sections 8-10 of the Campus and Department Accounting Procedures manual)",
+   "url": "https://garlandisd.net/media/17868/download",
+   "file": null,
+   "sha": "",
+   "chars": 0,
+   "dated": "Revised July 13, 2023",
+   "read_on": "2026-12-25",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  }
+ ],
+ "rules": [
+  {
+   "id": "f54533a3b8",
+   "about": "amount",
+   "does": "exempts",
+   "name": "No quotes",
+   "says": null,
+   "quote": "Micro-purchase: Garland ISD has elected to obtain quotes in lieu of utilizing this method.",
+   "lead": null,
+   "cite": "Purchasing Procedure Manual, Section 10.20.2, page 16 of 19",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "c6eb4214",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "700d111383",
+   "about": "amount",
+   "does": "requires",
+   "name": "Quotes",
+   "says": null,
+   "quote": "After searching at least two approved suppliers without finding the appropriate item or service, submit a non-catalog request in lieu of a telephone call or e-mail requesting approval.",
+   "lead": null,
+   "cite": "Purchasing Procedure Manual, Section 10.3.1 Selecting Non-Approved Supplier for Purchases under $20,000, page 3 of 19",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "c6eb4214",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "6bc05592ab",
+   "about": "amount",
+   "does": "requires",
+   "name": "Quotes",
+   "says": null,
+   "quote": "After searching at least three approved suppliers without finding the appropriate item or service, submit a Bid Submission Form in lieu of a telephone call or e-mail requesting approval.",
+   "lead": null,
+   "cite": "Purchasing Procedure Manual, Section 10.3.2 Selecting Non-Approved Supplier for Purchases over $20,000, page 4 of 19",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "c6eb4214",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "93903b1898",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "Contracts are established using one of the methods identified in Texas Education Code (TEC) §44.031 based on aggregated historical spend data for each purchasing category contained in the Oracle ERP system.",
+   "lead": null,
+   "cite": "Purchasing Procedure Manual, Section 10.1, page 1 of 19",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "c6eb4214",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "d97e4177d3",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "The Board of Trustees has delegated the authority to award contracts valued under $75,000 to the administration of the district. All contracts over $75,000 must be approved by the Board of Trustees.",
+   "lead": null,
+   "cite": "Purchasing Procedure Manual, Section 10.8, page 8 of 19",
+   "amount": {
+    "from": 75000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "c6eb4214",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "c12e720009",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "(if total amount awarded exceeds $150,000)",
+   "lead": null,
+   "cite": "Request for proposal revised 02.05.26, § 2.1.20, page 12",
+   "amount": {
+    "from": 150000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "c6eb4214",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "826dea8927",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "goes to the Board of Trustees (if total amount awarded exceeds $150,000)",
+   "lead": null,
+   "cite": "Proposal #420-27, revised 05.15.26, § 2.1.20, page 10",
+   "amount": {
+    "from": 150000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "c6eb4214",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "887b4dab30",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "Texas and federal law authorize public entities to utilize the contract of another governmental entity or purchasing cooperative in lieu of receiving proposals or bids if authorized by the Board of Trustees and provide best value for the district.",
+   "lead": null,
+   "cite": "Purchasing Procedure Manual, Section 10.11, page 9 of 19",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "c6eb4214",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "e2e25ba441",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "Allow the Purchasing Department ten business days after locating the contract to process the award. Contracts over $75,000 will require Board of Trustee approval and will be processed according to timelines established by the buyer to meet the deadline set by the Executive Director of Purchasing.",
+   "lead": null,
+   "cite": "Purchasing Procedure Manual, Section 10.11, page 9 of 19",
+   "amount": {
+    "from": 75000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "c6eb4214",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "58ea832c37",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "An interlocal contract between a governmental entity and a purchasing cooperative may not be used to purchase engineering or architectural services.",
+   "lead": null,
+   "cite": "Purchasing Procedure Manual, Section 10.11, page 9 of 19",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "c6eb4214",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "afc6159057",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "The Garland ISD has entered into Inter-Local Agreements for cooperative purchasing with the following public entities",
+   "lead": null,
+   "cite": "Request for proposal revised 02.05.26, bid form, page 2 of 47",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "c6eb4214",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "20bc850067",
+   "about": "exempt",
+   "does": "exempts",
+   "name": "Exceptions",
+   "says": null,
+   "quote": "The Purchasing Department is responsible for determining if a supplier qualifies as a sole source provider. A letter from the supplier in itself is insufficient.",
+   "lead": null,
+   "cite": "Purchasing Procedure Manual, Section 10.14, page 10 of 19",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "c6eb4214",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "1f51715dc3",
+   "about": "exempt",
+   "does": "exempts",
+   "name": "Exceptions",
+   "says": null,
+   "quote": "Requests for sole source determination shall be submitted to the Texas Education Agency (TEA) for approval as permitted by CFR 200.320 (C)(2).",
+   "lead": null,
+   "cite": "Purchasing Procedure Manual, Section 10.14, page 10 of 19",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "c6eb4214",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "7b5131d980",
+   "about": "special",
+   "does": "adds",
+   "name": "Local preference",
+   "says": null,
+   "quote": "Receives a weight of zero unless all other factors are equal. If all factors are equal, an HUB certified company may receive the award",
+   "lead": null,
+   "cite": "Purchasing Procedure Manual, Section 10.7, page 7 of 19",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "c6eb4214",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "d9c5d6a118",
+   "about": "fit",
+   "does": "adds",
+   "name": "Federal money",
+   "says": null,
+   "quote": "When making a purchase which exceeds the micro purchase threshold- $10,000, the district must comply with §200.319 of the Code of Federal Regulations stated below.",
+   "lead": null,
+   "cite": "Purchasing Procedure Manual, Section 10.20.1, page 14 of 19",
+   "amount": {
+    "from": 10000,
+    "above": false,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": true,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "c6eb4214",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "504bb71f43",
+   "about": "fit",
+   "does": "adds",
+   "name": "Federal money",
+   "says": null,
+   "quote": "Request solicitations from sufficient suppliers to ensure at least three quotes are received",
+   "lead": null,
+   "cite": "Purchasing Procedure Manual, Section 10.20.1, page 15 of 19",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": true,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "c6eb4214",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "55a9183326",
+   "about": "fit",
+   "does": "adds",
+   "name": "Federal money",
+   "says": null,
+   "quote": "The Purchasing Department must perform a price analysis in connection with every procurement action in excess of the Simplified Acquisition Threshold $250,000.",
+   "lead": null,
+   "cite": "Purchasing Procedure Manual, Section 10.20.1, page 15-16 of 19",
+   "amount": {
+    "from": 250000,
+    "above": false,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": true,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "c6eb4214",
+   "review": null,
+   "seen_on": "2026-12-25"
+  }
+ ],
+ "wanted": [
+  {
+   "kind": "code",
+   "name": "Board policy on purchasing",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "manual",
+   "name": "Purchasing policy or manual",
+   "status": "read",
+   "url": "https://garlandisd.net/media/17868/download",
+   "why": null
+  },
+  {
+   "kind": "signers",
+   "name": "Who can sign and approve, by amount",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "coop",
+   "name": "The vote or agreement to use each co-op",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "grants",
+   "name": "Rules for spending federal grants",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "card",
+   "name": "Purchasing card policy",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "page:bbb2d6dc",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://www.garlandisd.net/media/10851/download?inline",
+   "why": "CH Regulation: the file has no machine-readable text (scan). A person should open it."
+  },
+  {
+   "kind": "page:e911d917",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://pol.tasb.org (Garland ISD, policy CH (LOCAL); exact link not confirmed)",
+   "why": "Not attempted: the host pol.tasb.org refused every policy page tried for other districts in this list. A person can open and save it."
+  }
+ ]
+}

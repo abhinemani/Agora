@@ -1,0 +1,234 @@
+{
+ "id": "gov_tx_trinity-river-authority-of-texas",
+ "agency": "Trinity River Authority of Texas",
+ "state": "TX",
+ "entity": "special_district",
+ "read_on": "2026-12-25",
+ "docs": [
+  {
+   "id": "dc31e1a3",
+   "label": "Purchasing web page",
+   "url": "https://trinityra.org/doing_business_with_us/purchasing.php",
+   "file": null,
+   "sha": "",
+   "chars": 0,
+   "dated": "Undated web page",
+   "read_on": "2026-12-25",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  }
+ ],
+ "rules": [
+  {
+   "id": "1f51c50080",
+   "about": "amount",
+   "does": "exempts",
+   "name": "No quotes",
+   "says": null,
+   "quote": "For contracts not more than $25,000, TRA is not required to advertise or seek competitive bids.",
+   "lead": null,
+   "cite": "Purchasing, page web page",
+   "amount": {
+    "from": null,
+    "above": false,
+    "to": 25000,
+    "through": true
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "dc31e1a3",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "d90767a5ad",
+   "about": "amount",
+   "does": "requires",
+   "name": "Quotes",
+   "says": null,
+   "quote": "For contracts over $25,000, but not more than $150,000, TRA will solicit written competitive bids on uniform written specifications from at least three bidders.",
+   "lead": null,
+   "cite": "Purchasing, page web page",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "dc31e1a3",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "ca21b2c956",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "The notice shall be published once a week for two consecutive weeks before the date that bids are opened.",
+   "lead": null,
+   "cite": "Purchasing (contracts over $150,000), page web page",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "dc31e1a3",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "eee8721165",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "Recommendations for bid awards will be made to the general manager and/or the board of directors.",
+   "lead": null,
+   "cite": "Purchasing, page web page",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "dc31e1a3",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "132e243d3e",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "where purchases are available through the consolidated (Cooperative) purchasing sources,",
+   "lead": null,
+   "cite": "Purchasing (contracts over $150,000), page web page",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "dc31e1a3",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "1668c21ec6",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "If the consolidated purchasing source's price is the lowest price,",
+   "lead": null,
+   "cite": "Purchasing, page web page",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "dc31e1a3",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "c639c3f67d",
+   "about": "exempt",
+   "does": "exempts",
+   "name": "Exceptions",
+   "says": null,
+   "quote": "The Authority occasionally procures goods and services in excess of $75,00 without a bid solicitation",
+   "lead": null,
+   "cite": "Purchasing, page web page",
+   "amount": {
+    "from": 7500,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "dc31e1a3",
+   "review": null,
+   "seen_on": "2026-12-25"
+  }
+ ],
+ "wanted": [
+  {
+   "kind": "manual",
+   "name": "Purchasing policy or manual",
+   "status": "read",
+   "url": "https://trinityra.org/doing_business_with_us/purchasing.php",
+   "why": null
+  },
+  {
+   "kind": "code",
+   "name": "The law that set it up, and its board's rules",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "signers",
+   "name": "Who can sign and approve, by amount",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "coop",
+   "name": "The vote or agreement to use each co-op",
+   "status": "found",
+   "url": "https://trinityra.org/doing_business_with_us/purchasing.php",
+   "why": "Robots file redirects to a host that refuses automated readers, so permission could not be confirmed; save by hand to quote the full co-op wording"
+  },
+  {
+   "kind": "grants",
+   "name": "Rules for spending federal grants",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "card",
+   "name": "Purchasing card policy",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  }
+ ]
+}

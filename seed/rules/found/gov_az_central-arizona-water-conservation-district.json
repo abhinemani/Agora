@@ -1,0 +1,287 @@
+{
+ "id": "gov_az_central-arizona-water-conservation-district",
+ "agency": "Central Arizona Project",
+ "state": "AZ",
+ "entity": "special_district",
+ "read_on": "2026-12-25",
+ "docs": [
+  {
+   "id": "f0ff4748",
+   "label": "Doing Business with Central Arizona Project",
+   "url": "https://www.cap-az.com/doing-business-with-cap/",
+   "file": null,
+   "sha": "",
+   "chars": 0,
+   "dated": "No date shown; copy stored December 25, 2026",
+   "read_on": "2026-12-25",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  }
+ ],
+ "rules": [
+  {
+   "id": "b4ce32a54b",
+   "about": "amount",
+   "does": "exempts",
+   "name": "No quotes",
+   "says": null,
+   "quote": "Purchasing Cards are typically used by CAP staff for purchases less than $10,000.",
+   "lead": null,
+   "cite": "Purchasing Cards, page web page",
+   "amount": {
+    "from": null,
+    "above": false,
+    "to": 10000,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "f0ff4748",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "7fafe0ab2e",
+   "about": "amount",
+   "does": "requires",
+   "name": "Quotes",
+   "says": null,
+   "quote": "The quotation process takes from three (3) days to two (2) weeks to complete.",
+   "lead": null,
+   "cite": "Purchases between $10,000 to $100,000, page web page",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "f0ff4748",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "89c6e8a2bd",
+   "about": "amount",
+   "does": "requires",
+   "name": "Quotes",
+   "says": null,
+   "quote": "Awards are made to the lowest responsive, responsible bidder meeting specifications.",
+   "lead": null,
+   "cite": "Purchases between $10,000 to $100,000, page web page",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "f0ff4748",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "b92cdd72a7",
+   "about": "amount",
+   "does": "requires",
+   "name": "Quotes",
+   "says": null,
+   "quote": "Purchases between $10,000 to $100,000 [...] Generally handled through Requests for Quotations (RFQs).",
+   "lead": null,
+   "cite": "Purchases between $10,000 to $100,000, page web page",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "f0ff4748",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "1ba8d47014",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "Purchases Over $100,000 [...] These are typically conducted through: Invitations for Bids (IFBs) [...] Requests for Proposals (RFPs)",
+   "lead": null,
+   "cite": "Purchases Over $100,000, page web page",
+   "amount": {
+    "from": 100000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "f0ff4748",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "80577ca6d5",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "All IFBs and RFPs are publicly advertised in newspapers (Maricopa County, and if necessary, Pinal or Pima counties) and posted on CAP's OpenGov e-Procurement Portal.",
+   "lead": null,
+   "cite": "Purchases Over $100,000, page web page",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "f0ff4748",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "43044fd8e1",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "These agreements allow CAP to use competitively solicited contracts developed by other public entities for commonly needed goods and services, helping to reduce duplication of effort and achieve better pricing.",
+   "lead": null,
+   "cite": "Cooperative Purchasing, page web page",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "f0ff4748",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "2a7532e140",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "CAP is a member of the Strategic Alliance for Volume Expenditures (SAVE) and may also utilize contracts available through organizations such as the State of Arizona, GSA, OMNIA Partners, and Sourcewell when appropriate.",
+   "lead": null,
+   "cite": "Cooperative Purchasing, page web page",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "f0ff4748",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "8fb7a7fa87",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "When using cooperative contracts, CAP does not conduct a separate solicitation process.",
+   "lead": null,
+   "cite": "Cooperative Purchasing, page web page",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "f0ff4748",
+   "review": null,
+   "seen_on": "2026-12-25"
+  }
+ ],
+ "wanted": [
+  {
+   "kind": "manual",
+   "name": "Purchasing policy or manual",
+   "status": "read",
+   "url": "https://www.cap-az.com/doing-business-with-cap/",
+   "why": null
+  },
+  {
+   "kind": "code",
+   "name": "The law that set it up, and its board's rules",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "signers",
+   "name": "Who can sign and approve, by amount",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "coop",
+   "name": "The vote or agreement to use each co-op",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "grants",
+   "name": "Rules for spending federal grants",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "card",
+   "name": "Purchasing card policy",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  }
+ ]
+}

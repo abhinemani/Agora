@@ -1,0 +1,468 @@
+{
+ "id": "gov_az_maricopa-county-special-health-care-district-dba-valleywise-",
+ "agency": "Valleywise Health",
+ "state": "AZ",
+ "entity": "special_district",
+ "read_on": "2026-12-25",
+ "docs": [
+  {
+   "id": "e7c44e17",
+   "label": "Maricopa County Special Health Care District Procurement Code",
+   "url": "https://valleywisehealth.org/wp-content/uploads/2026/08/Valleywise-Health-Procurement-Code.pdf",
+   "file": null,
+   "sha": "",
+   "chars": 0,
+   "dated": "Updated August 27, 2025 (effective June 28, 2017)",
+   "read_on": "2026-12-25",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  }
+ ],
+ "rules": [
+  {
+   "id": "4bf2ff6ec6",
+   "about": "amount",
+   "does": "exempts",
+   "name": "No quotes",
+   "says": null,
+   "quote": "Purchases of less than $50,000 may utilize single source selection with as much competition as possible.",
+   "lead": null,
+   "cite": "HS-327, page 3-14",
+   "amount": {
+    "from": null,
+    "above": false,
+    "to": 50000,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "e7c44e17",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "20bfc58b44",
+   "about": "amount",
+   "does": "requires",
+   "name": "Quotes",
+   "says": null,
+   "quote": "$50,001 to $100,000, Oral quotes requested from at least three vendors followed by electronic (e-mail) verification.",
+   "lead": null,
+   "cite": "HS-327(B), page 3-14",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "e7c44e17",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "bdb418ec87",
+   "about": "amount",
+   "does": "requires",
+   "name": "Quotes",
+   "says": null,
+   "quote": "$100,001 to $250,000, the Request For Quotations will be issued to at least three vendors for written quotes.",
+   "lead": null,
+   "cite": "HS-327(B), page 3-14",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "e7c44e17",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "45cd6d54ea",
+   "about": "amount",
+   "does": "requires",
+   "name": "Quotes",
+   "says": null,
+   "quote": "$250,001 and the CEO approval level within the Approval, Authorization and Responsibility Matrix",
+   "lead": null,
+   "cite": "HS-327(B), page 3-14",
+   "amount": {
+    "from": 250001,
+    "above": false,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "e7c44e17",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "c038b04651",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "A Request For Proposals shall be issued at least seven (7) Days before the closing date.",
+   "lead": null,
+   "cite": "HS-320(C), page 3-8",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "e7c44e17",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "45dd056f8f",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "all Contracts must be approved by the Board of Directors",
+   "lead": null,
+   "cite": "HS-201(A), page 2-1",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "e7c44e17",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "ca4458f940",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "aggregate annual dollar amounts up to fifty thousand ($50,000)",
+   "lead": null,
+   "cite": "HS-201(E), page 2-1",
+   "amount": {
+    "from": 50000,
+    "above": false,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "e7c44e17",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "13f5fe5f18",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "aggregate annual dollar amounts up to the CEO approval level",
+   "lead": null,
+   "cite": "HS-202, page 2-2",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "e7c44e17",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "39878cfbf2",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "exceeds $250,000.",
+   "lead": null,
+   "cite": "HS-601(A), surplus, page 6-1",
+   "amount": {
+    "from": 250000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "e7c44e17",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "52732a59e1",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "The District may participate in, sponsor, conduct or administer a Cooperative Purchasing agreement for the Procurement of any materials or Services with one or more governmental entities in accordance with an agreement entered into between the parties.",
+   "lead": null,
+   "cite": "HS-803, page 8-1",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "e7c44e17",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "d22e627f55",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "The Board of Directors shall approve all agreements (including IGA’s) entered into pursuant to this article of this Code.",
+   "lead": null,
+   "cite": "HS-802, page 8-1",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "e7c44e17",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "5e84470e65",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "This Code does not apply to: 1. Contracts between the District and other political subdivisions, Cooperative Purchasing agreements with other governmental entities or other governments, except as provided in Article 8 of this Code.",
+   "lead": null,
+   "cite": "HS-102(B), page 1-6",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "e7c44e17",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "37220bf8a2",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "The Director shall have the authority to Award and execute all non-capital Group Purchasing Organization (“GPO”) Supplier Sub-Contracts that also involve reduction in price or expansion of scope of work with estimated incremental up to $250,000 and exercise all provisions, rights, and remedies of the District Contracts available through any GPO previously competitively solicited and Awarded by the Maricopa County Special Health Care District Board of Directors.",
+   "lead": null,
+   "cite": "HS-201(F), page 2-1 to 2-2",
+   "amount": {
+    "from": null,
+    "above": false,
+    "to": 250000,
+    "through": true
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "e7c44e17",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "4cbe336c19",
+   "about": "exempt",
+   "does": "exempts",
+   "name": "Exceptions",
+   "says": null,
+   "quote": "A Contract may be Awarded for a material, Service, or Construction without competition based on written documentation submitted by the applicable Maricopa County Special Health Care District department that no reasonable alternative source exists.",
+   "lead": null,
+   "cite": "HS-328(A), page 3-15",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "e7c44e17",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "4b38c212d7",
+   "about": "exempt",
+   "does": "exempts",
+   "name": "Exceptions",
+   "says": null,
+   "quote": "All emergency Procurements in excess of $50,000 must be approved by the Valleywise Health President and Chief Executive Officer. Those emergency Procurements not exceeding $50,000 must be approved by the Director.",
+   "lead": null,
+   "cite": "HS-329(B), page 3-16",
+   "amount": {
+    "from": 50000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "e7c44e17",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "939175a024",
+   "about": "fit",
+   "does": "adds",
+   "name": "Federal money",
+   "says": null,
+   "quote": "This Code applies to: 1. Every expenditure of public monies, including federal assistance monies, except as otherwise specified in Article 8, by the District.",
+   "lead": null,
+   "cite": "HS-102(A), page 1-6",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": true,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "e7c44e17",
+   "review": null,
+   "seen_on": "2026-12-25"
+  }
+ ],
+ "wanted": [
+  {
+   "kind": "manual",
+   "name": "Purchasing policy or manual",
+   "status": "read",
+   "url": "https://valleywisehealth.org/wp-content/uploads/2026/08/Valleywise-Health-Procurement-Code.pdf",
+   "why": null
+  },
+  {
+   "kind": "code",
+   "name": "The law that set it up, and its board's rules",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "signers",
+   "name": "Who can sign and approve, by amount",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "coop",
+   "name": "The vote or agreement to use each co-op",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "grants",
+   "name": "Rules for spending federal grants",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "card",
+   "name": "Purchasing card policy",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  }
+ ]
+}

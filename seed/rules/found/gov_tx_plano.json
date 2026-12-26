@@ -1,0 +1,308 @@
+{
+ "id": "gov_tx_plano",
+ "agency": "City of Plano",
+ "state": "TX",
+ "entity": "municipality",
+ "read_on": "2026-12-25",
+ "docs": [
+  {
+   "id": "eca7fdac",
+   "label": "Suppliers' Guide, Rev 06/2026 (current limits), read with Policy 330.000, Procurement of Goods and Services",
+   "url": "https://content.civicplus.com/api/assets/tx-plano/adf3fb59-ef04-43d7-8979-d159db7b4823?cache=1800",
+   "file": null,
+   "sha": "",
+   "chars": 0,
+   "dated": "Guide: June 2026. Policy: last revised September 1, 2023",
+   "read_on": "2026-12-25",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  },
+  {
+   "id": "9f9a0c58",
+   "label": "Second source: Policy 330.000, IX.B.a (older limit)",
+   "url": "https://content.civicplus.com/api/assets/74e2899d-9052-43db-9f37-856b40cd9b25",
+   "file": null,
+   "sha": "",
+   "chars": 0,
+   "dated": "",
+   "read_on": "2026-12-25",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  }
+ ],
+ "rules": [
+  {
+   "id": "39aa5fa442",
+   "about": "amount",
+   "does": "exempts",
+   "name": "No quotes",
+   "says": null,
+   "quote": "$0 - $3,000: Purchases may be made by the using department based on a single quotation.",
+   "lead": null,
+   "cite": "Suppliers' Guide, page 2",
+   "amount": {
+    "from": 3000,
+    "above": false,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "eca7fdac",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "d0f6257e71",
+   "about": "amount",
+   "does": "requires",
+   "name": "Quotes",
+   "says": null,
+   "quote": "$3,000 - $100,000: Procurements are coordinated through the Procurement Department, with consideration for applicable Texas state law, including Veteran-Owned Business (VetHUB) notification requirements.",
+   "lead": null,
+   "cite": "Suppliers' Guide, page 2",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "eca7fdac",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "fba8950dae",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "$100,000 and above: Procurements are subject to formal competitive processes, unless otherwise exempted by the state law.",
+   "lead": null,
+   "cite": "Suppliers' Guide, page 2",
+   "amount": {
+    "from": 100000,
+    "above": false,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "eca7fdac",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "d640d70469",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "The competitive sealed bidding process must be followed for any expenditure greater than $50,000.",
+   "lead": null,
+   "cite": "Policy 330.000, IX.B.a (older limit)",
+   "amount": {
+    "from": 50000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "9f9a0c58",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "bf11f00687",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "Directors have signature authority on any agreement binding the City in instances requiring an expenditure of $50,000 or less.",
+   "lead": null,
+   "cite": "Policy 330.000, V.F",
+   "amount": {
+    "from": null,
+    "above": false,
+    "to": 50000,
+    "through": true
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "9f9a0c58",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "f8469538ae",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "All other agreements must be signed by the City Manager or his designee.",
+   "lead": null,
+   "cite": "Policy 330.000, V.F",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "9f9a0c58",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "2f042cbddf",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "The Procurement Division may not issue a Purchase Order for greater than $100,000 unless: [Council, or the City Manager in writing]",
+   "lead": null,
+   "cite": "Policy 330.000, XI.C.a",
+   "amount": {
+    "from": 100000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "9f9a0c58",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "5122f01b08",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "The City of Plano has executed Interlocal Purchasing Agreements with several local entities that does allow for Cooperative Purchasing of selected items.",
+   "lead": null,
+   "cite": "Suppliers' Guide, page 1",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "eca7fdac",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "1996c26a4f",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "Procurement may garner competition within cooperatives to obtain the best value for the City.",
+   "lead": null,
+   "cite": "Policy 330.000, X",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "9f9a0c58",
+   "review": null,
+   "seen_on": "2026-12-25"
+  }
+ ],
+ "wanted": [
+  {
+   "kind": "manual",
+   "name": "Purchasing policy or manual",
+   "status": "read",
+   "url": "https://content.civicplus.com/api/assets/tx-plano/adf3fb59-ef04-43d7-8979-d159db7b4823?cache=1800",
+   "why": null
+  },
+  {
+   "kind": "code",
+   "name": "City code and charter on purchasing",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "signers",
+   "name": "Who can sign and approve, by amount",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "coop",
+   "name": "The vote or agreement to use each co-op",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "grants",
+   "name": "Rules for spending federal grants",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "card",
+   "name": "Purchasing card policy",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  }
+ ]
+}

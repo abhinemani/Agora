@@ -1,0 +1,454 @@
+{
+ "id": "gov_tx_plano-isd",
+ "agency": "Plano Independent School District",
+ "state": "TX",
+ "entity": "school_district",
+ "read_on": "2026-12-25",
+ "docs": [
+  {
+   "id": "b153797b",
+   "label": "Plano ISD Purchasing Manual",
+   "url": "https://resources.finalsite.net/images/v1748037525/pisdedu/pehfra6obhbtdxv5tdky/planoisdpurchasingmanual.pdf",
+   "file": null,
+   "sha": "",
+   "chars": 0,
+   "dated": "June 2024",
+   "read_on": "2026-12-25",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  }
+ ],
+ "rules": [
+  {
+   "id": "8430a8e475",
+   "about": "amount",
+   "does": "exempts",
+   "name": "No quotes",
+   "says": null,
+   "quote": "A quote is not required from a Sole Source vendor.",
+   "lead": null,
+   "cite": "Purchasing Manual, Price Quotes, page 17",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "b153797b",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "27a6008e33",
+   "about": "amount",
+   "does": "exempts",
+   "name": "No quotes",
+   "says": null,
+   "quote": "Purchases under $3,499 will be made from any District approved vendor (1 quote)",
+   "lead": null,
+   "cite": "Purchasing Manual, Price Quotes, page 17",
+   "amount": {
+    "from": null,
+    "above": false,
+    "to": 3499,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "b153797b",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "a463c3f311",
+   "about": "amount",
+   "does": "requires",
+   "name": "Quotes",
+   "says": null,
+   "quote": "Purchases over $3,500 to $9,999 recommend two or three price quotes (may be documented telephone quotes, website, ads)",
+   "lead": null,
+   "cite": "Purchasing Manual, Price Quotes, page 17",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "b153797b",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "f54196adb6",
+   "about": "amount",
+   "does": "requires",
+   "name": "Quotes",
+   "says": null,
+   "quote": "Purchases over $10,000 require three written quotes",
+   "lead": null,
+   "cite": "Purchasing Manual, Price Quotes, page 17",
+   "amount": {
+    "from": 10000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "b153797b",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "cbf2698021",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "Purchases over $50,000 will be formally bid by the Purchasing Department",
+   "lead": null,
+   "cite": "Purchasing Manual, Price Quotes, page 17",
+   "amount": {
+    "from": 50000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "b153797b",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "430b51360b",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "The Board delegates to the Superintendent or designee the authority to make budgeted purchases unless: 1. State law requires the Board to make or approve a purchase; or 2. The purchase costs exceed $50,000, an amount that shall require Board approval.",
+   "lead": null,
+   "cite": "Purchasing Manual, Purchasing Authority, page 7",
+   "amount": {
+    "from": 50000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "b153797b",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "a7c81e968d",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "If the district participates in a cooperative purchasing program, it satisfies any law requiring it to seek competitive bids.",
+   "lead": null,
+   "cite": "Purchasing Manual, Cooperative purchasing, page 11",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "b153797b",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "c3a0c43764",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "Plano ISD participates in several cooperatives such as TASB's Buyboard, The Cooperative Purchasing Network (TCPN) US Communities, Department of Information Resource (DIR), Harris County Department of Education (HCDE) Choice Partners, The Interlocal Purchasing System (TIPS), Goodbuy, Equalis, Sourcewell, Texas Multiple Awards Schedule (TXMAS), National Cooperative Purchasing Alliance (NCPA), Allied States, Educational Purchasing Cooperative of North Texas (EPCNT), Purchasing Association of Cooperative Entities (PACE), Purchasing Solutions Alliance (PSA), E&I Cooperative Services.",
+   "lead": null,
+   "cite": "Purchasing Manual, Cooperative purchasing, page 11",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "b153797b",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "67f37edcdf",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "NOTE: If using a cooperative, cooperative name and contract number MUST be on quote.",
+   "lead": null,
+   "cite": "Purchasing Manual, Price Quotes, page 17",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "b153797b",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "0789a91afe",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "Plano ISD may opt for the use of a cooperative purchasing organization to reduce administrative costs and to leverage the bulk buying power of multiple organizations.",
+   "lead": null,
+   "cite": "Web page: Purchasing Cooperatives (June 23, 2026), page web",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "b153797b",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "2f9bfc7ca0",
+   "about": "exempt",
+   "does": "exempts",
+   "name": "Exceptions",
+   "says": null,
+   "quote": "Sole source purchases over $50,000 will require School Board approval prior to the transaction.",
+   "lead": null,
+   "cite": "Purchasing Manual, Sole Source, page 12",
+   "amount": {
+    "from": 50000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "b153797b",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "4268c7de39",
+   "about": "exempt",
+   "does": "exempts",
+   "name": "Exceptions",
+   "says": null,
+   "quote": "Use of the exception to competitive procurement is only available with prior Board of Trustees approval.",
+   "lead": null,
+   "cite": "Purchasing Manual, Emergency Procurement, page 14",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "b153797b",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "b37f004145",
+   "about": "exempt",
+   "does": "exempts",
+   "name": "Exceptions",
+   "says": null,
+   "quote": "competitive procurement statutes do not apply to a contract for professional services rendered.",
+   "lead": null,
+   "cite": "Purchasing Manual, Professional services, page 13",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "b153797b",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "54b3c6e3fc",
+   "about": "special",
+   "does": "adds",
+   "name": "Local preference",
+   "says": null,
+   "quote": "The purchasing office does encourage the participation by historically underutilized businesses (HUB)",
+   "lead": null,
+   "cite": "Purchasing Manual, HUB, page 20",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "b153797b",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "a9e2eb3871",
+   "about": "fit",
+   "does": "adds",
+   "name": "Federal money",
+   "says": null,
+   "quote": "PLANO ISD PURCHASING LEVELS AND REQUIREMENTS FEDERAL FUNDS UP TO $49,999 BETWEEN $50,000 TO $249,999 [...] $250,000 and OVER",
+   "lead": null,
+   "cite": "Purchasing Manual, Purchasing Thresholds Involving Federal Funds, page 21",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": true,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "b153797b",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "3ba8a95197",
+   "about": "fit",
+   "does": "adds",
+   "name": "Federal money",
+   "says": null,
+   "quote": "Awarded Cooperative Vendor (example-Buyboard, TIPS, area school district, etc.) 3 Quotes",
+   "lead": null,
+   "cite": "Purchasing Manual, Purchasing Thresholds Involving Federal Funds, page 21",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": true,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "b153797b",
+   "review": null,
+   "seen_on": "2026-12-25"
+  }
+ ],
+ "wanted": [
+  {
+   "kind": "code",
+   "name": "Board policy on purchasing",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "manual",
+   "name": "Purchasing policy or manual",
+   "status": "read",
+   "url": "https://resources.finalsite.net/images/v1748037525/pisdedu/pehfra6obhbtdxv5tdky/planoisdpurchasingmanual.pdf",
+   "why": null
+  },
+  {
+   "kind": "signers",
+   "name": "Who can sign and approve, by amount",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "coop",
+   "name": "The vote or agreement to use each co-op",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "grants",
+   "name": "Rules for spending federal grants",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "card",
+   "name": "Purchasing card policy",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "page:7e937363",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://pol.tasb.org (Plano ISD, policy CH (LOCAL); exact link not confirmed)",
+   "why": "Not attempted: the host pol.tasb.org refused every policy page tried for other districts in this list. A person can open and save it."
+  }
+ ]
+}

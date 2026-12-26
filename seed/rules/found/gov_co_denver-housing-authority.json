@@ -1,0 +1,315 @@
+{
+ "id": "gov_co_denver-housing-authority",
+ "agency": "Denver Housing Authority",
+ "state": "CO",
+ "entity": "special_district",
+ "read_on": "2026-12-25",
+ "docs": [
+  {
+   "id": "23d66a72",
+   "label": "Procurement page (read with FAQs and the Supplier Diversification and Diversity Plan)",
+   "url": "https://www.denverhousing.org/procurement/",
+   "file": null,
+   "sha": "",
+   "chars": 0,
+   "dated": "Page undated; Supplier Plan revised July 8, 2025",
+   "read_on": "2026-12-25",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  }
+ ],
+ "rules": [
+  {
+   "id": "753883dd0e",
+   "about": "amount",
+   "does": "exempts",
+   "name": "No quotes",
+   "says": null,
+   "quote": "Designated one time, infrequent purchases of $15,000 (or $2,000 for maintenance/construction) or below.",
+   "lead": null,
+   "cite": "Micro Purchases/Procurement Card, page web page",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "23d66a72",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "71ffbc4b2a",
+   "about": "amount",
+   "does": "requires",
+   "name": "Quotes",
+   "says": null,
+   "quote": "Small purchase procedure over $15,000 but not exceeding $350,000:",
+   "lead": null,
+   "cite": "Small Purchases, page web page",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "23d66a72",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "3f86e52101",
+   "about": "amount",
+   "does": "requires",
+   "name": "Quotes",
+   "says": null,
+   "quote": "No less than three offerors shall be solicited to submit price quotations.",
+   "lead": null,
+   "cite": "Small Purchases, page web page",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "23d66a72",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "dc2cd64f6d",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "Formal purchasing procedures are conducted for any purchases exceeding $350,000.",
+   "lead": null,
+   "cite": "Formal Purchasing Procedures, page web page",
+   "amount": {
+    "from": 350000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "23d66a72",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "9f85f65a6e",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "Procurement opportunities exceeding $250,000 in value are required to be publicly advertised",
+   "lead": null,
+   "cite": "Supplier Plan, page 5",
+   "amount": {
+    "from": 250000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "23d66a72",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "07fcc2a9c9",
+   "about": "amount",
+   "does": "requires",
+   "name": "Quotes",
+   "says": null,
+   "quote": "A minimum of three (3) quotes shall be solicited",
+   "lead": null,
+   "cite": "Supplier Plan, page 4",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "23d66a72",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "603d5fa9fa",
+   "about": "amount",
+   "does": "exempts",
+   "name": "No quotes",
+   "says": null,
+   "quote": "micro buying (under $10,000) needs.",
+   "lead": null,
+   "cite": "Supplier Plan, page 6",
+   "amount": {
+    "from": null,
+    "above": false,
+    "to": 10000,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "23d66a72",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "0035206722",
+   "about": "exempt",
+   "does": "exempts",
+   "name": "Exceptions",
+   "says": null,
+   "quote": "Exemptions must be approved by the Chief Executive Officer.",
+   "lead": null,
+   "cite": "Supplier Plan, page 4",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "23d66a72",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "e2b77b7edb",
+   "about": "special",
+   "does": "adds",
+   "name": "Local preference",
+   "says": null,
+   "quote": "No, HUD does not allow for preference.",
+   "lead": null,
+   "cite": "FAQs (local or State of Colorado vendors), page web page",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "23d66a72",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "f7fb70eee1",
+   "about": "fit",
+   "does": "adds",
+   "name": "Federal money",
+   "says": null,
+   "quote": "(2 CFR 200.317-327 and the HUD Procurement Handbook 7460.8 REV 3)",
+   "lead": null,
+   "cite": "Procurement, page web page",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": true,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "23d66a72",
+   "review": null,
+   "seen_on": "2026-12-25"
+  }
+ ],
+ "wanted": [
+  {
+   "kind": "manual",
+   "name": "Purchasing policy or manual",
+   "status": "read",
+   "url": "https://www.denverhousing.org/procurement/",
+   "why": null
+  },
+  {
+   "kind": "code",
+   "name": "The law that set it up, and its board's rules",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "signers",
+   "name": "Who can sign and approve, by amount",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "coop",
+   "name": "The vote or agreement to use each co-op",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "grants",
+   "name": "Rules for spending federal grants",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "card",
+   "name": "Purchasing card policy",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  }
+ ]
+}

@@ -2,7 +2,7 @@
 
 The laws, codes, manuals, policies and contract papers Agora has collected, and the research done on them. Written by `npm run index:documents` from the README beside each set, so change those and run it again.
 
-**814 documents**, 723 of them read for a rule or a contract, and **319 research files**. **1651 more** were saved from the research's links and [nobody has read them yet](#saved-and-not-read-yet).
+**814 documents**, 723 of them read for a rule or a contract, and **320 research files**. **1653 more** were saved from the research's links and [nobody has read them yet](#saved-and-not-read-yet).
 
 What couldn't be stored, with its link and the reason, is under [Not kept here](seed/rules/source/README.md#not-kept-here).
 
@@ -90,6 +90,7 @@ What each file is, who made it and how far to trust it: [research/README.md](res
 - [download-results/2026-12-26-run-51908096633.csv](research/download-results/2026-12-26-run-51908096633.csv)
 - [download-results/2026-12-26-run-51908350093.csv](research/download-results/2026-12-26-run-51908350093.csv)
 - [download-results/2026-12-26-run-51915316318.csv](research/download-results/2026-12-26-run-51915316318.csv)
+- [download-results/2026-12-26-run-51917722039.csv](research/download-results/2026-12-26-run-51917722039.csv)
 - [download-results/2026-12-26-states-and-coops.csv](research/download-results/2026-12-26-states-and-coops.csv)
 - [found-links.csv](research/found-links.csv)
 - [handoff-2026-12-26/agencies.csv](research/handoff-2026-12-26/agencies.csv)
@@ -1966,6 +1967,7 @@ Documents and web pages the research links to, kept as they were on the day. No 
 
 ### Charlotte
 
+- [Charlotte Mecklenburg Schools: Instructions to Vendors, September 2024](research/documents/charlotte/charlotte-mecklenburg-schools-instructions-to-vendors-september-2024.pdf) ([where it came from](https://evp.nc.gov/_entity/annotation/f1222cd5-0c5a-f111-bec6-001dd812e0a9/863ea987-6d3e-ed11-9daf-001dd805ec0b))
 - [City of Charlotte: CATS bid protest procedures](research/documents/charlotte/city-of-charlotte-cats-bid-protest-procedures.pdf) ([where it came from](https://www.charlottenc.gov/files/sharedassets/city/v/1/growth-and-development/doing-business-with-the-city/documents/cats-protest-procedures_per-cats-procurement-manual.pdf))
 - [Union County: Procurement and Contract Management department](research/documents/charlotte/union-county-procurement-and-contract-management-department.html) ([where it came from](https://www.unioncountync.gov/government/departments-f-p/procurement-contract-management))
 - [Union County: Procurement Limits Overview](research/documents/charlotte/union-county-procurement-limits-overview.pdf) ([where it came from](https://content.govdelivery.com/attachments/NCUNION/2023/06/30/file_attachments/2542974/Procurement%20Limits%20Overview.pdf))
@@ -2448,6 +2450,7 @@ Documents and web pages the research links to, kept as they were on the day. No 
 - [City of El Paso: City of El Paso Purchasing Manual](research/documents/el-paso/city-of-el-paso-city-of-el-paso-purchasing-manual.pdf) ([where it came from](https://www.elpasompo.org/media/FTASection5310/CityofElPasoPurchasingManual.pdf))
 - [El Paso County: Contracts and procurement page](research/documents/el-paso/el-paso-county-contracts-and-procurement-page.html) ([where it came from](https://www.epcounty.com/895/Contracts-Procurement))
 - [El Paso County: Doing business with the county page](research/documents/el-paso/el-paso-county-doing-business-with-the-county-page.html) ([where it came from](https://www.epcountytx.gov/891/Doing-Business-with-the-County))
+- [El Paso County: Purchasing Policies Procedures Manual](research/documents/el-paso/el-paso-county-purchasing-policies-procedures-manual.pdf) ([where it came from](https://www.epcountytx.gov/DocumentCenter/View/1285))
 - [El Paso County: Vendor guide (DocumentCenter 1290)](research/documents/el-paso/el-paso-county-vendor-guide-documentcenter-1290.pdf) ([where it came from](https://www.epcounty.com/DocumentCenter/View/1290))
 
 ### Federal

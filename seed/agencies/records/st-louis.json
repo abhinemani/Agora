@@ -479,7 +479,7 @@
     "status": "not_found",
     "read_on": null,
     "looked_on": "2026-12-25",
-    "found": "The district has an October 2025 procurement manual. The file no longer opens at its address."
+    "found": "The district has an October 2025 procurement manual, and the file no longer opens at its address. A purchasing manual from September 2024 is posted too, and hasn't been opened."
    },
    "limits": [
     {
@@ -568,7 +568,7 @@
    "documents": [
     {
      "label": "Its purchasing page",
-     "url": "https://www.slps.org/cms/lib/MO01001157/Centricity/Domain/101/Procurement%20Manual_10_20_2025_2.pdf",
+     "url": "https://www.slps.org/cms/lib/MO01001157/Centricity/Domain/101/SLPS%20Purchasing%20Manual%20FY25%20Final-%20PDF-%20conflict%20of%20interest%2009.01.2024.pdf",
      "dated": null,
      "saved_as": null,
      "read": "not_opened"
@@ -577,7 +577,7 @@
    "waiting": null,
    "notes": [],
    "missing": [
-    "Saint Louis Public Schools's purchasing page. The district has an October 2025 procurement manual. The file no longer opens at its address.",
+    "Saint Louis Public Schools's purchasing page. The district has an October 2025 procurement manual, and the file no longer opens at its address. A purchasing manual from September 2024 is posted too, and hasn't been opened.",
     "Board policy on purchasing",
     "Purchasing policy or manual",
     "Who can sign and approve, by amount",

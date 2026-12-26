@@ -227,7 +227,7 @@
     "status": "not_found",
     "read_on": null,
     "looked_on": "2026-12-26",
-    "found": "The link to the county's procurement ordinance didn't load."
+    "found": "The county's site turned the download away. A search result says one quote under $1,000, two to $5,000, three to $30,000 and sealed bids above that. Nobody has opened the guide to check."
    },
    "limits": [
     {
@@ -272,7 +272,7 @@
    "documents": [
     {
      "label": "Its purchasing page",
-     "url": "https://spartanburgcounty.gov/DocumentCenter/View/1721/Procurement-Ordinance?bidId=",
+     "url": "https://www.spartanburgcounty.gov/DocumentCenter/View/12665",
      "dated": null,
      "saved_as": null,
      "read": "not_opened"
@@ -281,7 +281,7 @@
    "waiting": null,
    "notes": [],
    "missing": [
-    "Spartanburg County's purchasing page. The link to the county's procurement ordinance didn't load.",
+    "Spartanburg County's purchasing page. The county's site turned the download away. A search result says one quote under $1,000, two to $5,000, three to $30,000 and sealed bids above that. Nobody has opened the guide to check.",
     "Purchasing policy or manual",
     "Court or board orders on purchasing",
     "Who can sign and approve, by amount",

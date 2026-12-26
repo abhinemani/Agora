@@ -16,7 +16,7 @@
     "status": "not_found",
     "read_on": null,
     "looked_on": "2026-12-25",
-    "found": "The county's code has a chapter on contracts and purchasing. Its site couldn't be read."
+    "found": "The county's site opens only in a browser. A search result says a May 2025 change put quotes above $10,000, formal bids above $200,000, the Board of Control's approval up to $750,000 and County Council's above that. Nobody has opened the page to check."
    },
    "limits": [
     {
@@ -72,7 +72,7 @@
    "documents": [
     {
      "label": "Its purchasing page",
-     "url": "https://cuyahogacounty.gov/code/titles/title-5-contracts-and-purchasing/chapter-501-contracts-and-purchasing-procedures",
+     "url": "https://cuyahogacounty.gov/county-news/county-news-detail/2025/05/07/a-better-faster-way-to-do-business-with-cuyahoga-county",
      "dated": null,
      "saved_as": null,
      "read": "not_opened"
@@ -81,7 +81,7 @@
    "waiting": null,
    "notes": [],
    "missing": [
-    "Cuyahoga County's purchasing page. The county's code has a chapter on contracts and purchasing. Its site couldn't be read.",
+    "Cuyahoga County's purchasing page. The county's site opens only in a browser. A search result says a May 2025 change put quotes above $10,000, formal bids above $200,000, the Board of Control's approval up to $750,000 and County Council's above that. Nobody has opened the page to check.",
     "Purchasing policy or manual",
     "Court or board orders on purchasing",
     "Who can sign and approve, by amount",
@@ -284,7 +284,7 @@
     "status": "not_found",
     "read_on": null,
     "looked_on": "2026-12-25",
-    "found": "The district's purchasing policy, from December 17, 2019, gives no quote or bid amounts. The chief financial officer certifies funds for every contract."
+    "found": "The district's purchasing policy, from December 17, 2019, gives no quote or bid amounts. A search result for another of its pages says three written quotes from $2,500 and formal bids from $50,000. The site turned the download away, so nobody has checked."
    },
    "limits": [
     {
@@ -373,7 +373,7 @@
    "documents": [
     {
      "label": "Its purchasing page",
-     "url": "https://www.clevelandmetroschools.org/Page/19854",
+     "url": "https://www.clevelandmetroschools.org/Page/19852",
      "dated": null,
      "saved_as": null,
      "read": "not_opened"
@@ -382,7 +382,7 @@
    "waiting": null,
    "notes": [],
    "missing": [
-    "Cleveland Metropolitan School District's purchasing page. The district's purchasing policy, from December 17, 2019, gives no quote or bid amounts. The chief financial officer certifies funds for every contract.",
+    "Cleveland Metropolitan School District's purchasing page. The district's purchasing policy, from December 17, 2019, gives no quote or bid amounts. A search result for another of its pages says three written quotes from $2,500 and formal bids from $50,000. The site turned the download away, so nobody has checked.",
     "Board policy on purchasing",
     "Purchasing policy or manual",
     "Who can sign and approve, by amount",

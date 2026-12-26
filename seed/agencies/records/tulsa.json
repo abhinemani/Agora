@@ -182,7 +182,7 @@
      "quote": "at least four price quotes over email",
      "cite": null,
      "url": "https://cityoftulsa.org/government/departments/finance/selling-to-the-city/vendor-faqs/",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:tul-formal",
@@ -195,7 +195,7 @@
      "quote": "$25,000 or Above - Formal Competitive Process",
      "cite": null,
      "url": "https://cityoftulsa.org/government/departments/finance/selling-to-the-city/vendor-faqs/",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:tul-mayor",
@@ -208,7 +208,7 @@
      "quote": "ANY purchase equal or above $100,000 requires a contract signed by the Mayor.",
      "cite": null,
      "url": "https://cityoftulsa.org/government/departments/finance/selling-to-the-city/vendor-faqs/",
-     "read": "once"
+     "read": "checked"
     }
    ],
    "disagreements": [],
@@ -269,7 +269,7 @@
      "url": "https://cityoftulsa.org/government/departments/finance/selling-to-the-city/vendor-faqs/",
      "dated": "May 29, 2024",
      "saved_as": "research/documents/tulsa/city-of-tulsa-vendor-faqs-city-of-tulsa-finance-selling-to-the-city.html",
-     "read": "once"
+     "read": "checked"
     }
    ],
    "waiting": null,

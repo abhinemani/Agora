@@ -59,7 +59,7 @@
      "quote": "All purchases of goods and services over $500 require competition.",
      "cite": null,
      "url": "https://www.grandrapidsmi.gov/grow-and-thrive/doing-business-with-the-city/",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:grr-informal",
@@ -72,7 +72,7 @@
      "quote": "All purchases of goods and services over $500 require competition.",
      "cite": null,
      "url": "https://www.grandrapidsmi.gov/grow-and-thrive/doing-business-with-the-city/",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:grr-formal",
@@ -85,7 +85,7 @@
      "quote": "Purchases for goods and services valued over $50,000 will be solicited through a Formal Solicitation.",
      "cite": null,
      "url": "https://www.grandrapidsmi.gov/grow-and-thrive/doing-business-with-the-city/",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:grr-commission",
@@ -95,10 +95,10 @@
      "above": true,
      "quotes": null,
      "approver": "City Commission",
-     "quote": "On formal solicitations the Purchasing Department recommends an award and the City Commission approves it before the purchase order is issued.",
+     "quote": "After the bids are received, they are evaluated, and a recommendation is made to the City Commission for award to the best bidder meeting specifications. Upon approval of the City Commission a purchase order is issued to awarded vendor.",
      "cite": null,
      "url": "https://www.grandrapidsmi.gov/grow-and-thrive/doing-business-with-the-city/",
-     "read": "once"
+     "read": "checked"
     }
    ],
    "disagreements": [],
@@ -126,7 +126,7 @@
      "url": "https://www.grandrapidsmi.gov/grow-and-thrive/doing-business-with-the-city/",
      "dated": null,
      "saved_as": "research/documents/grand-rapids/city-of-grand-rapids-doing-business-with-the-city.html",
-     "read": "once"
+     "read": "checked"
     }
    ],
    "waiting": null,

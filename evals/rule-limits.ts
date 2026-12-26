@@ -3,7 +3,7 @@
 // are real and the purchases are made up.
 
 import { existsSync, readFileSync } from "node:fs";
-import { INDEX_FILE, documentIndex } from "../scripts/document-index-build";
+import { INDEX_FILE, SUMMARY_FILE, documentIndex, summaryText } from "../scripts/document-index-build";
 import { allRoutes, PATHS, deepStates, fitRoutes, limitsFor, localGovs, missingFor, routesOf, waysFor } from "../lib/buy-routes";
 import { agencyRecord } from "../lib/agency-record";
 import { ceilingOf, rulesFor, stateFigure } from "../lib/buying-rules";
@@ -37,7 +37,7 @@ const fitOf = (who: Who, item: string, total: number | null, id: string, on = DA
 const MOBILE = gov("City of Mobile", "AL");
 const RALEIGH = gov("City of Raleigh", "NC");
 const AURORA = gov("City of Aurora", "CO");
-const TACOMA = gov("City of Tacoma", "WA");
+const EVERETT = gov("City of Everett", "WA");
 type V = Record<string, ReturnType<typeof decide>>;
 type S = Record<string, string | undefined>;
 type Fifty = { pa: string; rows: number; decides: number; unsaid: number; twins: number; joined: string };
@@ -140,7 +140,7 @@ export const RULE_LIMIT_CASES: Case[] = [
       is<S>("Houston: none to $3,000, three quotes to $100,000, then a bid, with the council from $50,000", (v) => /^Up to \$3,000: No quotes needed/.test(v.houston!) && /Over \$50,000, up to \$100,000: Three quotes \(local, City council\)/.test(v.houston!) && /Over \$100,000: A formal bid/.test(v.houston!)),
       is<S>("no bid line claimed for the City of Los Angeles, whose code nobody has read", (v) => !/formal bid/.test(v.angeles!) && /unread/.test(v.angeles!)),
       is<S>("Pasadena in California has its own figures, and Pasadena in Texas has only the state's", (v) => /From \$75,000, up to \$250,000: A formal bid/.test(v.pasadena!) && /\(state,/.test(v.namesake!) && !/local/.test(v.namesake!)),
-      is<S>("Chicago's bid line is $250,000, and Miami's is $25,000", (v) => /Over \$250,000: A formal bid \(local/.test(v.chicago!) && /Over \$25,000: A formal bid \(local/.test(v.miami!)),
+      is<S>("Chicago's bid line is $250,000, and Miami's is $25,000", (v) => /Over \$250,000: A formal bid \(local/.test(v.chicago!) && /Over \$25,000, up to \$50,000: A formal bid \(local, City manager\)/.test(v.miami!) && /Over \$50,000[^;]*: A formal bid \(local, City commission\)/.test(v.miami!)),
       is<S>("DeKalb County, Georgia: three quotes, then five, then a bid, and nothing lent to the one in Illinois", (v) => /under \$25,000: Three quotes/.test(v.dekalb!) && /up to \$50,000: Five quotes/.test(v.dekalb!) && v.illinois === "undefined"),
       is<S>("Frisco ISD's handbook, with its board from $100,000", (v) => /\$100,000 or more: A formal bid \(state\+local, Board of trustees\)/.test(v.frisco!)),
       is<S>("a group of districts isn't taken for a county", (v) => v.plural === "special_district"),
@@ -334,7 +334,7 @@ export const RULE_LIMIT_CASES: Case[] = [
       return {
         kaufman: at("TX", "Kaufman County")!.rules.filter((r) => r.kind === "quotes" || r.kind === "formal").map((r) => `${r.from}:${r.quotes ?? r.kind}`).join(" "),
         dart: ["tx.dallas-area-rapid-transit"].map((k) => ladder(k).rungs.map((r) => `${rungAmount(r)}: ${r.need}`).join("; ")).join(),
-        chatgpt: [["TX", "Kaufman County"], ["TX", "City of Irving"], ["TX", "Dallas Area Rapid Transit"], ["AZ", "Town of Gilbert"], ["AZ", "City of Peoria"], ["AZ", "City of Avondale"]].filter(([st, n]) => !/read once, by ChatGPT/i.test(notes(st, n)) || at(st, n)!.rules.some((r) => r.source.how !== "once")).join("; "),
+        chatgpt: [["TX", "Kaufman County"], ["TX", "City of Irving"], ["TX", "Dallas Area Rapid Transit"], ["AZ", "City of Peoria"], ["AZ", "City of Avondale"]].filter(([st, n]) => !/read once, by ChatGPT/i.test(notes(st, n)) || at(st, n)!.rules.some((r) => r.source.how !== "once")).join("; "),
         gilbert: notes("AZ", "Town of Gilbert"),
         centennial: notes("CO", "City of Centennial"),
         repeated: ids.filter((x, i) => ids.indexOf(x) !== i).join(),
@@ -357,17 +357,48 @@ export const RULE_LIMIT_CASES: Case[] = [
     ],
   },
   {
+    id: "buy.guard.found-documents",
+    task: "rules_read",
+    title: "Agencies whose limits were found in a saved document answer from it, and a body with a county's name isn't the county",
+    canned: {},
+    run: async () => {
+      const steps = (state: string, name: string) => (heldPolicy({ state, name })?.rules ?? []).filter((r) => r.kind !== "approval" && r.from !== null && r.kind !== "federal").map((r) => `${r.above ? ">" : ""}${r.from}:${r.quotes ?? r.kind}`).join(" ");
+      return {
+        king: steps("WA", "King County"),
+        nassau: steps("NY", "Nassau County"),
+        beach: steps("VA", "City of Virginia Beach"),
+        beachSays: heldPolicy({ state: "VA", name: "City of Virginia Beach" })?.missing.join(" ") ?? "",
+        port: steps("NY", "Port Authority of New York and New Jersey"),
+        norman: steps("OK", "City of Norman"),
+        omaha: steps("NE", "City of Omaha"),
+        tacoma: steps("WA", "City of Tacoma"),
+        smith: steps("TX", "Smith County"),
+        authority: steps("TX", "Grayson County Regional Mobility Authority"),
+        grayson: String(heldPolicy({ state: "TX", name: "Grayson County" })?.agency ?? "none"),
+      };
+    },
+    expect: [
+      is<S>("King County: direct under $10,000, three quotes to $50,000, formal above", (v) => v.king === "0:discretion 10000:3 >50000:formal"),
+      is<S>("Nassau County: one quote, three, three in writing, sealed bids from $10,000", (v) => v.nassau === "0:1 500:3 3000:3 10000:formal"),
+      is<S>("Virginia Beach's amounts, with a line saying they aren't from a city site", (v) => v.beach === "0:discretion 30000:quotes >100000:formal" && /aren't on a city site/.test(v.beachSays!)),
+      is<S>("Norman, Omaha, Tacoma and Smith County: the steps their policies print", (v) => v.norman === "0:discretion >2000:3 >5000:3 50000:formal" && v.omaha === "0:quotes >50000:formal" && v.tacoma === "0:discretion >10000:3 >50000:quotes >500000:formal" && v.smith === "0:discretion 1000:3 5000:3 10000:quotes >50000:formal"),
+      is<S>("the Port Authority: nothing claimed at $500,000 or less", (v) => v.port === ">500000:quotes >1500000:formal"),
+      is<S>("the mobility authority has its own rules, and Grayson County none", (v) => v.authority === "0:discretion >50000:formal" && v.grayson === "none"),
+    ],
+  },
+  {
     id: "documents.guard.index",
     task: "rules_read",
     title: "Every document and research file held is described, and in the one list by state and agency",
     canned: {},
     run: async () => {
       const { text, problems } = documentIndex();
-      return { problems: problems.join("; "), current: String(readFileSync(INDEX_FILE, "utf8") === text) };
+      return { problems: problems.join("; "), current: String(readFileSync(INDEX_FILE, "utf8") === text), counts: String(readFileSync(SUMMARY_FILE, "utf8") === summaryText()) };
     },
     expect: [
       is<S>("no file left out of its README", (v) => v.problems === ""),
       is<S>("DOCUMENTS.md to be current (npm run index:documents)", (v) => v.current === "true"),
+      is<S>("seed/documents-held.json, which /data counts from, to be current (npm run index:documents)", (v) => v.counts === "true"),
     ],
   },
   {
@@ -622,7 +653,7 @@ export const RULE_LIMIT_CASES: Case[] = [
     title: "A limit follows its date, a law that has ended closes, and an indexed figure never gives a firm no",
     canned: {},
     run: async () => {
-      const roof = (total: number, on: string) => `${fitOf(TACOMA, "roof replacement", total, "wa-works-roster", on)?.fit}/${ask(TACOMA, "roof replacement", total, {}, on).kind}`;
+      const roof = (total: number, on: string) => `${fitOf(EVERETT, "roof replacement", total, "wa-works-roster", on)?.fit}/${ask(EVERETT, "roof replacement", total, {}, on).kind}`;
       const buffalo = gov("City of Buffalo", "NY");
       const orlando = gov("City of Orlando", "FL");
       return {
@@ -630,7 +661,7 @@ export const RULE_LIMIT_CASES: Case[] = [
         after: roof(400_000, "2027-01-01"),
         summer: roof(550_000, "2027-06-30") + " " + roof(550_000, "2027-07-01"),
         last: roof(650_000, "2030-07-01") + " " + roof(650_001, "2030-07-01"),
-        next: fitOf(TACOMA, "roof replacement", 100_000, "wa-works-roster")?.asks ?? "",
+        next: fitOf(EVERETT, "roof replacement", 100_000, "wa-works-roster")?.asks ?? "",
         nyNow: fitOf(buffalo, "office chairs", 5_000, "ny-piggyback", "2027-06-30")?.fit,
         nyLater: fitOf(buffalo, "office chairs", 5_000, "ny-piggyback", "2027-07-01")?.why,
         indexed: `${fitOf(orlando, "roof replacement", 400_000, "fl-small-works")?.fit}/${ask(orlando, "roof replacement", 400_000).answer}`,

@@ -62,7 +62,7 @@
      "quote": "Competitive bidding shall not be required on any purchase in the amount of five thousand dollars ($5,000) or less",
      "cite": null,
      "url": "https://jacksongov.org/files/sharedassets/public/v/1/our-county/county-code/10-purchasing-7-10-24.pdf",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:jcm-coop",
@@ -75,7 +75,7 @@
      "quote": "more advantageous to the County than local market prices for like items.",
      "cite": null,
      "url": "https://jacksongov.org/files/sharedassets/public/v/1/our-county/county-code/10-purchasing-7-10-24.pdf",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:jcm-three",
@@ -88,7 +88,7 @@
      "quote": "At least three (3) competitive bids shall be obtained.",
      "cite": null,
      "url": "https://jacksongov.org/files/sharedassets/public/v/1/our-county/county-code/10-purchasing-7-10-24.pdf",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:jcm-formal",
@@ -101,7 +101,7 @@
      "quote": "when the estimated cost exceeds twenty-five thousand dollars ($25,000)",
      "cite": null,
      "url": "https://jacksongov.org/files/sharedassets/public/v/1/our-county/county-code/10-purchasing-7-10-24.pdf",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:jcm-legcoop",
@@ -111,10 +111,10 @@
      "above": true,
      "quotes": null,
      "approver": "County Legislature",
-     "quote": "Buys made without bidding under sections 1030.1, 1030.2, 1030.4 and 1030.6 need County Legislature approval above $25,000.",
+     "quote": "Before a purchase is made pursuant to this subsection which has a purchase price in excess of twenty-five thousand dollars ($25,000), the Director of Finance and Purchasing shall submit the purchase to the County Legislature for approval and the purchase shall only be effective upon legislative approval.",
      "cite": null,
      "url": "https://jacksongov.org/files/sharedassets/public/v/1/our-county/county-code/10-purchasing-7-10-24.pdf",
-     "read": "once"
+     "read": "checked"
     }
    ],
    "disagreements": [],
@@ -164,7 +164,7 @@
      "url": "https://jacksongov.org/files/sharedassets/public/v/1/our-county/county-code/10-purchasing-7-10-24.pdf",
      "dated": "July 10, 2024",
      "saved_as": "research/documents/kansas-city/jackson-county-missouri-jackson-county-code-chapter-10-purchasing.pdf",
-     "read": "once"
+     "read": "checked"
     }
    ],
    "waiting": null,
@@ -353,7 +353,7 @@
      "quote": "$400,000.00 for all other contracts",
      "cite": null,
      "url": "https://clerk.kcmo.gov/LegislationDetail.aspx?ID=6306332&GUID=C80B9E48-F755-44EC-857C-AB7BD943B458&Options=&Search=&FullText=1",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:kcm-council",
@@ -363,10 +363,10 @@
      "above": true,
      "quotes": null,
      "approver": "City council",
-     "quote": "The city manager and procurement manager may sign up to $1,000,000 for construction and goods and $400,000 for other services.",
+     "quote": "The city manager and manager of procurement services are authorized to enter into all contracts and cooperative agreements on behalf of the city without city council authorization in which the term does not exceed six years or six one-year terms and the estimated consideration does not exceed $1,000,000.00 for construction contracts, indefinite delivery/indefinite quantity construction contracts, contracts for goods, supplies, materials, or equipment, and $400,000.00 for contracts for services",
      "cite": null,
      "url": "https://clerk.kcmo.gov/LegislationDetail.aspx?ID=6306332&GUID=C80B9E48-F755-44EC-857C-AB7BD943B458&Options=&Search=&FullText=1",
-     "read": "once"
+     "read": "checked"
     }
    ],
    "disagreements": [],
@@ -416,7 +416,7 @@
      "url": "https://clerk.kcmo.gov/LegislationDetail.aspx?ID=6306332&GUID=C80B9E48-F755-44EC-857C-AB7BD943B458&Options=&Search=&FullText=1",
      "dated": "August 3, 2023",
      "saved_as": "research/documents/kansas-city/city-of-kansas-city-missouri-ordinance-230652-amending-chapter-3-of-the-code-article-i-city-contrac.html",
-     "read": "once"
+     "read": "checked"
     }
    ],
    "waiting": null,

@@ -351,10 +351,10 @@
      "above": false,
      "quotes": null,
      "approver": null,
-     "quote": "Under $5,000, staff contact vendors directly by Request for Quotation.",
+     "quote": "For purchases, less than $5,000.00, authorized City representatives may contact vendors by sending out Request for Quotation.",
      "cite": null,
      "url": "https://oaklandca.prelive.opencities.com/files/assets/city/v/1/workplace-employment-standards/documents/selling-to-the-city-of-oakland-2020-final.pdf",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:oak-coop",
@@ -377,10 +377,10 @@
      "above": false,
      "quotes": null,
      "approver": null,
-     "quote": "$5,000 to $50,000: informal Request for Quotation sent through iSupplier.",
+     "quote": "For purchases of more than $5,000.00, but less than $50,000.00, Buyers will send informal Request for Quotation electronically through iSupplier to all vendors on the bid list",
      "cite": null,
      "url": "https://oaklandca.prelive.opencities.com/files/assets/city/v/1/workplace-employment-standards/documents/selling-to-the-city-of-oakland-2020-final.pdf",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:oak-formal",
@@ -390,10 +390,10 @@
      "above": true,
      "quotes": null,
      "approver": null,
-     "quote": "Over $50,000: formal Request for Quotation, advertised in the city's official newspaper.",
+     "quote": "For purchases exceeding $50,000.00, Buyers will send formal Request for Quotation electronically through iSupplier to all vendors on the bid list, U.S. Mail upon request as well as advertising in the City’s official newspaper.",
      "cite": null,
      "url": "https://oaklandca.prelive.opencities.com/files/assets/city/v/1/workplace-employment-standards/documents/selling-to-the-city-of-oakland-2020-final.pdf",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:oak-council",
@@ -467,7 +467,7 @@
      "url": "https://oaklandca.prelive.opencities.com/files/assets/city/v/1/workplace-employment-standards/documents/selling-to-the-city-of-oakland-2020-final.pdf",
      "dated": "2020",
      "saved_as": "research/documents/san-francisco/city-of-oakland-selling-to-the-city-of-oakland.pdf",
-     "read": "once"
+     "read": "checked"
     }
    ],
    "waiting": null,

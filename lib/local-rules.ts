@@ -14,6 +14,7 @@ import { METRO_GAPS, METRO_POLICIES } from "./local-rules-metros";
 import { METRO_MORE_GAPS, METRO_MORE_POLICIES } from "./local-rules-metros-more";
 import { METRO_FINAL_GAPS, METRO_FINAL_POLICIES } from "./local-rules-metros-final";
 import { TEXAS_GAPS, TEXAS_POLICIES } from "./local-rules-texas";
+import { FOUND_NZ_POLICIES } from "./local-rules-found-nz";
 import { FOUND_POLICIES } from "./local-rules-found";
 import { MORE_POLICIES } from "./local-rules-more";
 import { DENVER_POLICIES, PHOENIX_POLICIES, WEST_GAPS } from "./local-rules-west";
@@ -28,7 +29,7 @@ const DALLAS_COUNTY = doc("Dallas County Purchasing Manual", "https://www.dallas
 const FORT_WORTH = doc("City of Fort Worth Administrative Regulation C-13, Procurement of Goods and Services", "https://www.fortworthtexas.gov/files/assets/public/v/2/finance/transparency-information/procurement-transparency/adobe-searchable-file.pdf", "September 25, 2025");
 const PLANO = doc("City of Plano Suppliers' Guide", "https://content.civicplus.com/api/assets/adf3fb59-ef04-43d7-8979-d159db7b4823", "June 2026");
 const GARLAND = doc("City of Garland City Council policies", "https://www.garlandtx.gov/DocumentCenter/View/23163/2026-Council-rules-of-order-and-policies-FINAL-APPROVED", "2026");
-const ARLINGTON = doc("City of Arlington Procurement Policy", "https://www.arlingtontx.gov/files/assets/city/v/3/finance/documents/financial-transparency/contracts-and-procurement/procurement-policy.pdf", "September 16, 2025", "once");
+const ARLINGTON = doc("City of Arlington Procurement Policy", "https://www.arlingtontx.gov/files/assets/city/v/3/finance/documents/financial-transparency/contracts-and-procurement/procurement-policy.pdf", "September 16, 2025", "official");
 const PLANO_POLICY = doc("City of Plano Policy 330.000, Procurement of Goods and Services", "https://content.civicplus.com/api/assets/74e2899d-9052-43db-9f37-856b40cd9b25", "September 1, 2023");
 const GARLAND_AUDIT = doc("City of Garland contract procurement audit", "https://www.garlandtx.gov/DocumentCenter/View/14084/Contract-Procurement-Audit-PDF", "April 27, 2023");
 const DENTON_COUNTY = doc("Denton County Purchasing Policies and Procedures", "https://www.dentoncounty.gov/DocumentCenter/View/11425/Purchasing-Policy-and-Procedure-Manual-PDF", "September 16, 2025");
@@ -399,6 +400,7 @@ export const LOCAL_POLICIES: LocalPolicy[] = [
   ...METRO_MORE_POLICIES,
   ...METRO_FINAL_POLICIES,
   ...TEXAS_POLICIES,
+  ...FOUND_NZ_POLICIES,
   ...MORE_POLICIES,
   ...FOUND_POLICIES,
   ...(accepted as unknown as LocalPolicy[]),

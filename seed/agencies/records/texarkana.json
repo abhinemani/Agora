@@ -16,7 +16,7 @@
     "status": "not_found",
     "read_on": null,
     "looked_on": "2026-12-26",
-    "found": "The county's purchasing page was found and not opened yet."
+    "found": "The county's purchasing page gives no limits and links no policy."
    },
    "limits": [
     {
@@ -103,7 +103,7 @@
    "waiting": null,
    "notes": [],
    "missing": [
-    "Bowie County's purchasing page. The county's purchasing page was found and not opened yet.",
+    "Bowie County's purchasing page. The county's purchasing page gives no limits and links no policy.",
     "Purchasing policy or manual",
     "Court or board orders on purchasing",
     "Who can sign and approve, by amount",

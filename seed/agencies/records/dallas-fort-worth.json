@@ -3353,28 +3353,28 @@
      "label": "City Auditor's Audit of Purchasing Card Usage",
      "url": "https://dallascityhall.com/departments/auditor/DCH%20Documents/Final%20Report%20Audit%20of%20Purchasing%20Card_20251230.pdf",
      "dated": "December 30, 2025",
-     "saved_as": null,
+     "saved_as": "seed/rules/source/dallas-audit-purchasing-cards-2025.pdf",
      "read": "checked"
     },
     {
      "label": "City of Dallas administrative action form, October 2026 actions",
      "url": "https://dallascityhall.com/departments/procurement/DCH%20Documents/Oct2026_admin-actions.pdf",
      "dated": "Form revised December 15, 2025; actions of October 2026",
-     "saved_as": null,
+     "saved_as": "seed/rules/source/tx-dallas-administrative-actions-2026-10.pdf",
      "read": "checked"
     },
     {
      "label": "City of Dallas Park Board briefing on consultant and contractor procurement",
      "url": "https://dallascityhall.com/government/meetings/DCH%20Documents/park-board/Briefing_021816%20Consultant%20and%20Contractor%20Procurement%20and%20Contract%20Amendments.pdf",
      "dated": "February 18, 2016",
-     "saved_as": null,
+     "saved_as": "seed/rules/source/dallas-park-board-contracting-briefing-2016.pdf",
      "read": "checked"
     },
     {
      "label": "City of Dallas Availability and Disparity Study (summary of Administrative Directive 4-5)",
      "url": "https://dallascityhall.com/departments/communication-outreach-marketing/DCH%20Documents/availability-disparity-study.pdf",
      "dated": "July 2020",
-     "saved_as": null,
+     "saved_as": "seed/rules/source/dallas-availability-disparity-study-2020.pdf",
      "read": "checked"
     },
     {
@@ -3409,7 +3409,7 @@
      "label": "Living Wage Policy, revised draft in the September 8, 2026 memo to the city council",
      "url": "https://dallascityhall.com/government/citymanager/Documents/FY25-26%20Memos/Combined%20Memos_09032026.pdf",
      "dated": null,
-     "saved_as": null,
+     "saved_as": "seed/rules/source/tx-dallas-council-memos-2026-09.pdf",
      "read": "once"
     },
     {
@@ -3423,28 +3423,28 @@
      "label": "Resolution 26-1413, the Living Wage Policy as the council amended it, September 9, 2026",
      "url": "https://citysecretary2.dallascityhall.com/pdf/CC2026/090926Min.pdf",
      "dated": "SEPTEMBER 9, 2026",
-     "saved_as": null,
+     "saved_as": "seed/rules/source/tx-dallas-council-minutes-2026-09-09-items-read.txt",
      "read": "once"
     },
     {
      "label": "Resolution 25-1904, police cameras through Sourcewell",
      "url": "https://citysecretary2.dallascityhall.com/resolutions/2025/12-10-25/25-1904.pdf",
      "dated": null,
-     "saved_as": null,
+     "saved_as": "seed/rules/source/tx-dallas-resolution-25-1904-cameras-sourcewell-2025.pdf",
      "read": "once"
     },
     {
      "label": "Resolution 24-0845, vehicles and equipment through named co-ops",
      "url": "https://citysecretary2.dallascityhall.com/resolutions/2024/06-12-24/24-0845.pdf",
      "dated": "June 12,2024",
-     "saved_as": null,
+     "saved_as": "seed/rules/source/tx-dallas-resolution-24-0845-vehicles-coops-2024.pdf",
      "read": "once"
     },
     {
      "label": "Rules for spending federal grants",
      "url": "https://dallascityhall.com/departments/budget/communitydevelopment/DCH%20Documents/City%20of%20Dallas%20Grant%20Workshop%20-%20Procurement%20Procedures%205-10-18.pdf",
      "dated": null,
-     "saved_as": null,
+     "saved_as": "seed/rules/source/tx-dallas-grant-workshop-procurement-2018.pdf",
      "read": "not_opened"
     }
    ],
@@ -4608,7 +4608,7 @@
      "quote": "For purchases of goods or services totaling $3,000 or less, the End User shall find a vendor that provides fair and reasonable pricing, that's in the best interest of the City.",
      "cite": null,
      "url": "https://www.arlingtontx.gov/files/assets/city/v/3/finance/documents/financial-transparency/contracts-and-procurement/procurement-policy.pdf",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:arl-coop",
@@ -4621,7 +4621,7 @@
      "quote": "Before entering into any new agreement, the O.P. researches and recommends cooperatives to City Council for approval.",
      "cite": null,
      "url": "https://www.arlingtontx.gov/files/assets/city/v/3/finance/documents/financial-transparency/contracts-and-procurement/procurement-policy.pdf",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:arl-quotes",
@@ -4634,7 +4634,7 @@
      "quote": "the End User Department will obtain quotations from a minimum of three vendors, on a rotating basis with preference being provided to Arlington vendors, to the extent reasonably practical.",
      "cite": null,
      "url": "https://www.arlingtontx.gov/files/assets/city/v/3/finance/documents/financial-transparency/contracts-and-procurement/procurement-policy.pdf",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:arl-office-ok",
@@ -4647,7 +4647,7 @@
      "quote": "under no circumstances is the End User Department allowed to authorize work without the prior approval from the O.P. and/or an approved purchase order.",
      "cite": null,
      "url": "https://www.arlingtontx.gov/files/assets/city/v/3/finance/documents/financial-transparency/contracts-and-procurement/procurement-policy.pdf",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:arl-office",
@@ -4660,7 +4660,7 @@
      "quote": "For purchases of non-contract goods or services totaling between $50,000 and $100,000, the O.P. will solicit quotations from vendors via the Electronic Procurement Platform.",
      "cite": null,
      "url": "https://www.arlingtontx.gov/files/assets/city/v/3/finance/documents/financial-transparency/contracts-and-procurement/procurement-policy.pdf",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:arl-formal",
@@ -4673,7 +4673,7 @@
      "quote": "purchases that require an expenditure of more than $100K require that a competitive sealed bid or a competitive sealed proposal process be utilized, unless an exemption applies.",
      "cite": null,
      "url": "https://www.arlingtontx.gov/files/assets/city/v/3/finance/documents/financial-transparency/contracts-and-procurement/procurement-policy.pdf",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:arl-council",
@@ -4686,7 +4686,7 @@
      "quote": "City Council approval, which is required for all purchases greater than $100,000.",
      "cite": null,
      "url": "https://www.arlingtontx.gov/files/assets/city/v/3/finance/documents/financial-transparency/contracts-and-procurement/procurement-policy.pdf",
-     "read": "once"
+     "read": "checked"
     }
    ],
    "disagreements": [],
@@ -7535,7 +7535,7 @@
      "url": "https://www.arlingtontx.gov/files/assets/city/v/3/finance/documents/financial-transparency/contracts-and-procurement/procurement-policy.pdf",
      "dated": "September 16, 2025",
      "saved_as": "research/documents/dallas-fort-worth/city-of-arlington-procurement-policy.pdf",
-     "read": "once"
+     "read": "checked"
     }
    ],
    "waiting": {
@@ -9663,7 +9663,7 @@
      "quote": "$0 up to $3,000: Purchases may be made by the using department based on a single quotation.",
      "cite": null,
      "url": "https://www.gptx.org/files/sharedassets/public/v/1/departments/purchasing/documents/purchasing-web-documents-09-22-26/city-of-grand-prairie-supplier-guide-2026.pdf",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:gp-under",
@@ -9676,7 +9676,7 @@
      "quote": "While City Council approval of other contracts less than $100,000 is not required, the Budget Division will inform the City Manager and the City Council whenever a professional services contract of $5,000 or more is approved.",
      "cite": null,
      "url": "https://www.gptx.org/files/sharedassets/public/v/2/departments/finance/documents/financial-management-policies-2025.pdf",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:gp-coop",
@@ -9702,7 +9702,7 @@
      "quote": "$3,000 up to $100,000: Procurements are coordinated through the using department, with consideration for applicable Texas state law, including Veteran-Owned Business (VetHUB) notification requirements.",
      "cite": null,
      "url": "https://www.gptx.org/files/sharedassets/public/v/1/departments/purchasing/documents/purchasing-web-documents-09-22-26/city-of-grand-prairie-supplier-guide-2026.pdf",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:gp-formal",
@@ -9715,7 +9715,7 @@
      "quote": "$100,000 and above: Procurements are subject to formal competitive processes, unless otherwise exempted by the state law.",
      "cite": null,
      "url": "https://www.gptx.org/files/sharedassets/public/v/1/departments/purchasing/documents/purchasing-web-documents-09-22-26/city-of-grand-prairie-supplier-guide-2026.pdf",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:gp-council",
@@ -9728,7 +9728,7 @@
      "quote": "While City Council approval of other contracts less than $100,000 is not required, the Budget Division will inform the City Manager and the City Council whenever a professional services contract of $5,000 or more is approved.",
      "cite": null,
      "url": "https://www.gptx.org/files/sharedassets/public/v/2/departments/finance/documents/financial-management-policies-2025.pdf",
-     "read": "once"
+     "read": "checked"
     }
    ],
    "disagreements": [],
@@ -11094,14 +11094,14 @@
      "url": "https://www.gptx.org/files/sharedassets/public/v/1/departments/purchasing/documents/purchasing-web-documents-09-22-26/city-of-grand-prairie-supplier-guide-2026.pdf",
      "dated": "2026",
      "saved_as": "research/documents/dallas-fort-worth/city-of-grand-prairie-city-of-grand-prairie-suppliers-guide-2026-with-financial-management-p.pdf",
-     "read": "once"
+     "read": "checked"
     },
     {
      "label": "City of Grand Prairie Financial Management Policies",
      "url": "https://www.gptx.org/files/sharedassets/public/v/2/departments/finance/documents/financial-management-policies-2025.pdf",
      "dated": "August 5, 2025",
      "saved_as": "research/documents/dallas-fort-worth/city-of-grand-prairie-financial-management-policies-2025.pdf",
-     "read": "once"
+     "read": "checked"
     }
    ],
    "waiting": {
@@ -14171,7 +14171,7 @@
      "quote": "Purchases of less than $49,999.99 can be processed by obtaining a single quote.",
      "cite": null,
      "url": "https://www.dallascollege.edu/business-industry/purchasing/faq/",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:dcol-staff",
@@ -14210,7 +14210,7 @@
      "quote": "Purchases between $50,000 - $99,000 require three (3) quotes, the use of a cooperative contract or a sole source justification.",
      "cite": null,
      "url": "https://www.dallascollege.edu/business-industry/purchasing/faq/",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:dcol-formal",
@@ -14223,7 +14223,7 @@
      "quote": "Formal advertised bids or proposals are required for goods or services valued at $100,000 or more.",
      "cite": null,
      "url": "https://www.dallascollege.edu/business-industry/purchasing/faq/",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:dcol-board",
@@ -14330,7 +14330,7 @@
      "url": "https://www.dallascollege.edu/business-industry/purchasing/faq/",
      "dated": "December 15, 2026",
      "saved_as": "research/documents/dallas-fort-worth/dallas-college-frequently-asked-questions-about-purchasing-web-page-with-the-purchasi.html",
-     "read": "once"
+     "read": "checked"
     },
     {
      "label": "Another page to save by hand",
@@ -16936,7 +16936,7 @@
      "quote": "Less than $50,000, requesting department obtains one current price quote",
      "cite": null,
      "url": "https://www.collin.edu/purchasing/",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:ccol-pres",
@@ -16962,7 +16962,7 @@
      "quote": "In addition to bids for goods and services solicited directly by the college, Collin often uses the following cooperative contracts to satisfy their competitive solicitation requirements for various goods and services.",
      "cite": null,
      "url": "https://www.collin.edu/purchasing/",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:ccol-three",
@@ -16975,7 +16975,7 @@
      "quote": "$50,000 - $99,999, requesting department obtains three written price quotes",
      "cite": null,
      "url": "https://www.collin.edu/purchasing/",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:ccol-formal",
@@ -16988,7 +16988,7 @@
      "quote": "$100,000 and over, Procurement Services solicits formal solicitation and must be approved by the Board of Trustees prior to an order being placed",
      "cite": null,
      "url": "https://www.collin.edu/purchasing/",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:ccol-board",
@@ -17123,7 +17123,7 @@
      "url": "https://www.collin.edu/purchasing/",
      "dated": null,
      "saved_as": "research/documents/dallas-fort-worth/collin-college-purchasing.html",
-     "read": "once"
+     "read": "checked"
     },
     {
      "label": "Collin College board policy CF (LOCAL)",

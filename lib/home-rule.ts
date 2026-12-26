@@ -26,8 +26,6 @@ export interface HomeRule {
   power?: string;
   /** The population a charter usually takes. A place that shrank can keep one, so it never rules a place out. */
   over?: number;
-  /** The population past which it is automatic. */
-  auto?: number;
   named?: { names: string[]; complete: boolean; label: string; url: string; as_of: string | null; how: "read" | "excerpt" };
   /** The first one is what the effect rests on. */
   sources: HomeRuleSource[];
@@ -48,14 +46,29 @@ export function homeRuleIn(state: string, entity: EntityType): HomeRule | null {
   return entity === "municipality" ? (STATES[state]?.city ?? null) : entity === "county" ? (STATES[state]?.county ?? null) : null;
 }
 
+const KIND = /^(?:consolidated )?(city and county|city|town|village|borough|township|municipality|county) of | (county|parish|borough|township|city and county)$/;
 const plain = (s: string) =>
   s
     .normalize("NFD")
     .toLowerCase()
-    .replace(/^(consolidated )?(city and county|city|town|village|borough|township|county) of /, "")
-    .replace(/ (county|parish|borough|city and county)$/, "")
-    .replace(/[^a-z ]/g, "")
-    .trim();
+    .replace(KIND, "")
+    .replace(/ city$/, "")
+    .replace(/\bst\b\.?/g, "saint")
+    .replace(/\bmt\b\.?/g, "mount")
+    .replace(/[^a-z]/g, "");
+const kindIn = (s: string) => {
+  const m = KIND.exec(s.toLowerCase());
+  return m ? (m[1] ?? m[2]) : / city$/i.test(s) ? "city" : null;
+};
+/** Whether a list means this government. The same name under another kind ("Bethel Park Borough" for the Municipality
+ * of Bethel Park, or the City of Chester beside Chester Township) is only "possible", and so is any township, since its
+ * name often repeats across a state. */
+function listed(names: string[], name: string): "yes" | "no" | "possible" {
+  const mine = kindIn(name);
+  const hits = names.filter((n) => plain(n) === plain(name)).map(kindIn);
+  if (!hits.length) return "no";
+  return hits.some((k) => !k || (k === mine && k !== "township")) ? "yes" : "possible";
+}
 
 /** Whether this government has the power: "yes" or "no" from a list or a rule for all of them, else "possible" or "unknown". */
 export function homeRuleOf(who: Who): "yes" | "no" | "possible" | "unknown" {
@@ -63,12 +76,9 @@ export function homeRuleOf(who: Who): "yes" | "no" | "possible" | "unknown" {
   if (!r) return "unknown";
   if (r.has === "all") return "yes";
   if (r.has === "none") return "no";
-  // The census count decides it, and Agora's may be a later estimate, so a place close to the line stays "possible".
-  if (r.auto && who.population && who.population > r.auto * 1.05) return "yes";
   if (r.named && who.name) {
-    const name = plain(who.name);
-    if (r.named.names.some((n) => plain(n) === name)) return "yes";
-    if (r.named.complete) return "no";
+    const on = listed(r.named.names, who.name);
+    if (on === "yes" || (on === "no" && r.named.complete)) return on;
   }
   return r.has === "unknown" ? "unknown" : "possible";
 }

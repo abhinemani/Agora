@@ -85,3 +85,22 @@ for (const s of Object.keys(SORT_NAMES) as LinkSort[]) {
   const mine = all.filter((r) => r.saved === "no" && sortLink(r.link, r.reason) === s);
   console.log(`  ${mine.length} ${s}: ${SORT_NAMES[s]}. The app rests on ${mine.filter((r) => inApp.has(keyOf(r.link))).length} of them.`);
 }
+
+// The part only a person can do, most useful first: what the app already names, then policies, manuals and codes, then the rest.
+const POLICY = /purchas|procure|bidd?ing|contract|code|ordinance|policy|manual|charter|co-?op/i;
+const score = (r: Cells) => (inApp.has(keyOf(r.link)) ? 4 : 0) + (/polic|manual|code|ordinance|regulation|handbook/i.test(`${r.document} ${r.reason}`) ? 2 : 0) + (POLICY.test(`${r.document} ${r.link}`) ? 1 : 0);
+const byHand = all.filter((r) => r.saved === "no" && sortLink(r.link, r.reason) === "person" && URL.canParse(r.link));
+const txshare = byHand.filter((r) => new URL(r.link).hostname.endsWith("txshare.org"));
+const listed = byHand.filter((r) => !txshare.includes(r)).sort((a, b) => score(b) - score(a));
+const first = listed.filter((r) => score(r) >= 6);
+const row = (r: Cells) => `- [ ] [${[r.agency, r.document].filter(Boolean).join(": ").replace(/[[\]]/g, "") || r.link}](${r.link.replaceAll("(", "%28").replaceAll(")", "%29").replaceAll(" ", "%20")})${r.metro || r.state ? `, ${r.metro || r.state}` : ""}`;
+writeFileSync("research/save-by-hand.md", [
+  "# Documents a person has to save",
+  "",
+  "These sites bar automated reading, ask for a sign-in or show a person check, so Agora never downloads them. Open each one, save the page or file, and attach it in the project. Written by `npm run index:links`.",
+  "",
+  `## Start here: ${first.length} that a rule or an agency's page in Agora already names`, "", ...first.map(row), "",
+  `## The other ${listed.length - first.length}, most useful first`, "", ...listed.slice(first.length).map(row), "",
+  "## TXShare", "", `${txshare.length} files on [TXShare's site](https://txshare.org), which shows programs a check. Its contracts are already in Agora with their numbers, suppliers and dates; these are the papers behind them.`, "",
+].join("\n"));
+console.log(`${byHand.length} for a person: ${first.length} to start with, ${listed.length - first.length} more, ${txshare.length} on TXShare. See research/save-by-hand.md`);

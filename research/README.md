@@ -63,6 +63,8 @@ To add a package: `npm run store:research -- <folder>`, look at any email addres
 
 `download-results/` says what became of each link that was tried: where it is kept, or why it isn't. The `sort` column in `document-links.csv` tells a file from a web page, a site that only a person can save from, and a link that isn't a purchasing document; `rule` marks a link that something in the app already names.
 
+`save-by-hand.md` is the list of what only a person can save, most useful first.
+
 The `fetch documents` workflow does the same from GitHub, which can reach sites a cloud session can't. It leaves its results on a branch.
 
 ## Agora's own notes

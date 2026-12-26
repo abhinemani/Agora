@@ -2,7 +2,7 @@
 
 The laws, codes, manuals, policies and contract papers Agora has collected, and the research done on them. Written by `npm run index:documents` from the README beside each set, so change those and run it again.
 
-**813 documents**, 722 of them read for a rule or a contract, and **304 research files**. **1639 more** were saved from the research's links and [nobody has read them yet](#saved-and-not-read-yet).
+**813 documents**, 722 of them read for a rule or a contract, and **305 research files**. **1639 more** were saved from the research's links and [nobody has read them yet](#saved-and-not-read-yet).
 
 What couldn't be stored, with its link and the reason, is under [Not kept here](seed/rules/source/README.md#not-kept-here).
 
@@ -77,6 +77,7 @@ What each file is, who made it and how far to trust it: [research/README.md](res
 - [agora-notes/state-files-compared.md](research/agora-notes/state-files-compared.md)
 - [agora-notes/txshare-pages.md](research/agora-notes/txshare-pages.md)
 - [document-links.csv](research/document-links.csv)
+- [document-reading.csv](research/document-reading.csv)
 - [download-results/2026-12-26-36-metros.csv](research/download-results/2026-12-26-36-metros.csv)
 - [download-results/2026-12-26-five-metros.csv](research/download-results/2026-12-26-five-metros.csv)
 - [download-results/2026-12-26-run-51904864811.csv](research/download-results/2026-12-26-run-51904864811.csv)

@@ -100,7 +100,7 @@ export const DFW_POLICIES: LocalPolicy[] = [
       { id: "col-coop", kind: "coop", from: null, above: false, text: "The county can use state contracts and co-ops. Either one meets the bidding laws.", quote: "A local government may participate in a Cooperative Purchasing Program with another local government or a local cooperative organization. [...] A local government that purchases Goods or Services under this subchapter satisfies any State law requiring the local government to seek competitive bids for the purchase of the Goods or service.", source: doc("Collin County Purchasing Policies and Procedures Manual", "https://www.collincountytx.gov/docs/default-source/purchasing/documents/collin-county-purchasing-manual.pdf?sfvrsn=18b463e0_3", "2025", "official") },
     ],
     missing: ["Which co-ops the county has agreements with."],
-    notes: [],
+    notes: ["Purchasing gets quotes even for things the law lets the county buy without bids. The commissioners court grants each of those exemptions by order.", "Computers and software also need the information technology department's approval, vehicles and heavy equipment need Equipment Services, and appliances or anything fixed to a wall needs Facilities.", "A capital item that isn't in the budget goes to the commissioners court first.", "The county administrator can approve construction change orders of up to $50,000."],
   },
   {
     agency: "Ellis County", state: "TX", entity: "county", metro: "Dallas", read_on: "2026-12-26", main: doc("Ellis County Purchasing Policies and Procedures Manual", "https://www.elliscountytx.gov/DocumentCenter/View/4203", "September 16, 2025", "official"),
@@ -160,7 +160,12 @@ export const DFW_POLICIES: LocalPolicy[] = [
       { id: "pisd-coop", kind: "coop", step: "Put the co-op's name on the quote, with the contract number.", from: null, above: false, text: "The district can use co-ops. The co-op's name and contract number go on the quote.", quote: "NOTE: If using a cooperative, cooperative name and contract number MUST be on quote.", source: doc("Plano ISD Purchasing Manual", "https://resources.finalsite.net/images/v1748037525/pisdedu/pehfra6obhbtdxv5tdky/planoisdpurchasingmanual.pdf", "June 2024", "official") },
     ],
     missing: ["The board's purchasing policy, CH (LOCAL)."],
-    notes: ["The manual is older than the state's change from $50,000 to $100,000 on September 1, 2025, but it is the one the district still links to. Agora uses its stricter figures until a newer one is found."],
+    notes: [
+      "With federal money, the manual asks for three quotes even from an approved or co-op supplier.",
+      "The purchasing director approves a change of more than 25% to a purchase order.",
+      "The purchasing department approves a card purchase over $250 before it is made.",
+      "The board approves a sole source purchase over $50,000.",
+      "The manual is older than the state's change from $50,000 to $100,000 on September 1, 2025, but it is the one the district still links to. Agora uses its stricter figures until a newer one is found."],
   },
   {
     agency: "Garland Independent School District", state: "TX", entity: "school_district", metro: "Dallas", read_on: "2026-12-26", main: doc("Garland ISD Purchasing Procedure Manual", "https://garlandisd.net/media/17868/download", "July 13, 2023", "official"),
@@ -185,7 +190,11 @@ export const DFW_POLICIES: LocalPolicy[] = [
       { id: "dnisd-coop", kind: "coop", from: null, above: false, text: "The district can buy through a purchasing co-op, and that meets the bidding law.", quote: "If the district participates in a cooperative purchasing program, it satisfies any law requiring it to seek competitive bids.", source: doc("Denton ISD Purchasing Manual", "https://resources.finalsite.net/images/v1753909914/dentonisdorg/owa65zvd6kmmsxnkdvkg/102822PurchasingManual2022-2023.pdf", "2022-2023", "official") },
     ],
     missing: ["How many quotes Denton ISD wants under $50,000. For federal money, the manual says \"an adequate number\".", "The board's purchasing policy, CH (LOCAL)."],
-    notes: ["The manual and the web page are older than the state's change from $50,000 to $100,000 on September 1, 2025, or don't reflect it. Agora uses the stricter figure.", "The district's web page says the board sees every contract based on a bid."],
+    notes: [
+      "The Technology Division approves every technology purchase.",
+      "The board approves a sole source purchase over $150,000.",
+      "Purchases under $150,000 made through co-ops, other governments' contracts or renewals are reported to the board.",
+      "The manual and the web page are older than the state's change from $50,000 to $100,000 on September 1, 2025, or don't reflect it. Agora uses the stricter figure.", "The district's web page says the board sees every contract based on a bid."],
   },
   {
     agency: "Dallas College", state: "TX", entity: "higher_education", metro: "Dallas", read_on: "2026-12-25", main: doc("Dallas College purchasing questions and answers", "https://www.dallascollege.edu/business-industry/purchasing/faq/", "December 15, 2026", "once"),

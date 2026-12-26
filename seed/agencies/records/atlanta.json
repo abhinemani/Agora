@@ -3863,6 +3863,32 @@
      "read": "checked"
     },
     {
+     "id": "route:brkhx-single",
+     "topic": "special",
+     "text": "Brookhaven can pick one supplier where two or more sell the thing, if the department justifies why that one is best.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "Over $100,000, the mayor and city council.",
+     "quote": "although two or more vendors supply the commodities or services, the department selects one for justifiable reasons",
+     "cite": "Purchasing Policy, Single Source",
+     "url": "https://www.brookhavenga.gov/DocumentCenter/View/850/2023-Purchasing-Policy-PDF",
+     "read": "checked"
+    },
+    {
+     "id": "route:brkhx-professional",
+     "topic": "exempt",
+     "text": "Brookhaven doesn’t have to bid services from licensed professions.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Except for licensed Professional Services (Title 43 professions, which are exempt from State Purchasing regulations)",
+     "cite": "Purchasing Policy, Contract Purchases",
+     "url": "https://www.brookhavenga.gov/DocumentCenter/View/850/2023-Purchasing-Policy-PDF",
+     "read": "checked"
+    },
+    {
      "id": "policy:bkh-quotes",
      "topic": "amount",
      "text": "From $2,500 to $99,999, Brookhaven gets quotes from at least three suppliers. From $10,000 they are in writing.",
@@ -3966,6 +3992,8 @@
     "file": "seed/rules/found/gov_ga_brookhaven.json"
    },
    "notes": [
+    "The policy defines an emergency purchase as one council ratifies over $50,000, while its emergency section says $100,000.",
+    "A service contract over $2,500 needs the supplier's E-Verify affidavit.",
     "An older policy, of March 2020, set the bid limit at $50,000. The city's February 2023 policy raised it to $100,000."
    ],
    "missing": [],
@@ -5172,6 +5200,58 @@
      "read": "checked"
     },
     {
+     "id": "route:srtax-single",
+     "topic": "special",
+     "text": "The authority can pick one supplier over others where that saves money or fits what it already runs.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "A single source procurement may be justified when two or more contractors can supply the commodity, technology, and/or perform the services required by SRTA",
+     "cite": "Procurement Policy § 3.10(a)(6)",
+     "url": "https://srta.ga.gov/wp-content/uploads/2026/02/State-Road-and-Tollway-Authority-SRTA-Procurement-Policy.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:srtax-toll",
+     "topic": "special",
+     "text": "The authority can buy professional or tolling services without competing them.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The executive director signs the reason.",
+     "quote": "noncompetitive procurement procedures may be utilized to acquire professional or other tolling-related services",
+     "cite": "Procurement Policy § 3.10(a)(5)",
+     "url": "https://srta.ga.gov/wp-content/uploads/2026/02/State-Road-and-Tollway-Authority-SRTA-Procurement-Policy.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:srtax-gsa",
+     "topic": "contract",
+     "text": "The authority can buy from federal GSA schedules only for technology, or to recover from a major disaster.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "limited to the purchase of IT products and to products and services to facilitate recovery from a major disaster",
+     "cite": "Procurement Policy § 2.2(c)",
+     "url": "https://srta.ga.gov/wp-content/uploads/2026/02/State-Road-and-Tollway-Authority-SRTA-Procurement-Policy.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:srtax-few",
+     "topic": "special",
+     "text": "If several sources were asked and too few answered, the authority can treat the competition as adequate and buy.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "SRTA may determine the original competition adequate and complete the purchase from among the sources that submitted a price quote, bid or proposal",
+     "cite": "Procurement Policy § 3.10(a)(1)",
+     "url": "https://srta.ga.gov/wp-content/uploads/2026/02/State-Road-and-Tollway-Authority-SRTA-Procurement-Policy.pdf",
+     "read": "checked"
+    },
+    {
      "id": "policy:srt-two",
      "topic": "amount",
      "text": "Over $10,000 and up to $250,000, the authority gets quotes from at least two sources.",
@@ -5239,6 +5319,9 @@
     "file": "seed/rules/found/gov_ga_state-road-and-tollway-authority.json"
    },
    "notes": [
+    "Division directors can sign contracts under $100,000. The executive director signs the rest.",
+    "The procurement director approves every purchase over $10,000 before it is made.",
+    "Road and bridge building is bid under the state transportation department's rules.",
     "This is a state authority that runs the metro area's toll lanes."
    ],
    "missing": [

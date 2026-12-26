@@ -120,6 +120,32 @@
      "read": "checked"
     },
     {
+     "id": "route:greggx-state",
+     "topic": "contract",
+     "text": "Gregg County can buy on the state’s term contracts on the same terms as the state, or from its multiple award schedule (TXMAS).",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "The County may purchase from vendors on the same terms and conditions as the State.",
+     "cite": "Purchasing Manual, State Purchasing Programs",
+     "url": "https://greggcounty.texas.gov/assets/main/purchasing/purchasing-manual-adopted-2021.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:greggx-print",
+     "topic": "exempt",
+     "text": "Gregg County departments get a price from the county’s print shop before asking an outside printer.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "all departments shall retrieve a quote from the internal print shop prior to requesting a quote from an outside printing source",
+     "cite": "Purchasing Manual, Print Shop Policy",
+     "url": "https://greggcounty.texas.gov/assets/main/purchasing/purchasing-manual-adopted-2021.pdf",
+     "read": "checked"
+    },
+    {
      "id": "policy:greg-phone",
      "topic": "amount",
      "text": "From $3,000 to $10,000 over twelve months, the county records prices from at least three vendors by phone.",
@@ -275,6 +301,9 @@
    ],
    "waiting": null,
    "notes": [
+    "The purchasing agent can depart from the quote rules under $50,000 when that is in the county's interest.",
+    "An item for the county's asset list that isn't in the budget goes to commissioners court first.",
+    "A supplier has to be current on its county taxes.",
     "The 2021 manual starts phone quotes at $1,001. The county's web page starts them at $3,000, and Agora uses the page.",
     "The state's own bidding line rose to $100,000 on September 1, 2025. Ask whether this one has."
    ],

@@ -310,6 +310,32 @@
      "read": "checked"
     },
     {
+     "id": "route:midlx-suspend",
+     "topic": "special",
+     "text": "From $3,000 to $100,000, Midland’s purchasing manager can skip the bids when taking them isn’t to the city’s advantage.",
+     "from": 3000,
+     "above": false,
+     "quotes": null,
+     "approver": "The general services director approves.",
+     "quote": "may dispense with bidding if it is not to the advantage of the City to secure bids",
+     "cite": "Purchasing Policy § 4, Suspension of Bidding",
+     "url": "https://midlandtexas.gov/DocumentCenter/View/10772/Purchasing-Policy-Rev-081225",
+     "read": "checked"
+    },
+    {
+     "id": "route:midlx-few",
+     "topic": "special",
+     "text": "Where three bids can’t be had, Midland can take the best of the ones it got.",
+     "from": 3000,
+     "above": false,
+     "quotes": null,
+     "approver": "The general services director approves.",
+     "quote": "In situations where it is impossible to obtain three bids, the General Services Director may approve recommendation of the most advantageous bid for the City",
+     "cite": "Purchasing Policy § 4, Less Than Three Bids",
+     "url": "https://midlandtexas.gov/DocumentCenter/View/10772/Purchasing-Policy-Rev-081225",
+     "read": "checked"
+    },
+    {
      "id": "policy:mid-manager",
      "topic": "approve",
      "text": "From $30,000 to $100,000, the city manager gives final approval.",
@@ -422,7 +448,10 @@
     }
    ],
    "waiting": null,
-   "notes": [],
+   "notes": [
+    "The general services director approves change orders up to $50,000.",
+    "A department rents vehicles through the city's Garage Division."
+   ],
    "missing": [
     "Which co-ops are on the city's approved list."
    ],

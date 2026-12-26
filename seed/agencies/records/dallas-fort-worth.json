@@ -3631,6 +3631,84 @@
      "read": "checked"
     },
     {
+     "id": "route:collx-repairs",
+     "topic": "exempt",
+     "text": "Collin County can have vehicles and equipment repaired without sealed bids.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Vehicle and equipment repairs.",
+     "cite": "Purchasing Manual § VII(G)",
+     "url": "https://www.collincountytx.gov/docs/default-source/purchasing/documents/collin-county-purchasing-manual.pdf?sfvrsn=18b463e0_3",
+     "read": "checked"
+    },
+    {
+     "id": "route:collx-land",
+     "topic": "exempt",
+     "text": "Collin County can buy land or right-of-way without sealed bids.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Any land or right-of-way.",
+     "cite": "Purchasing Manual § VII(G)",
+     "url": "https://www.collincountytx.gov/docs/default-source/purchasing/documents/collin-county-purchasing-manual.pdf?sfvrsn=18b463e0_3",
+     "read": "checked"
+    },
+    {
+     "id": "route:collx-day",
+     "topic": "special",
+     "text": "Collin County can have work done without sealed bids when it pays by the day as the work goes on.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Any work performed and paid for by the day, as the work progresses.",
+     "cite": "Purchasing Manual § VII(G)",
+     "url": "https://www.collincountytx.gov/docs/default-source/purchasing/documents/collin-county-purchasing-manual.pdf?sfvrsn=18b463e0_3",
+     "read": "checked"
+    },
+    {
+     "id": "route:collx-auction",
+     "topic": "special",
+     "text": "Collin County can buy personal property at a licensed auction or a lawful going out of business sale without sealed bids.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "At an auction by a State licensed auctioneer.",
+     "cite": "Purchasing Manual § VII(G)",
+     "url": "https://www.collincountytx.gov/docs/default-source/purchasing/documents/collin-county-purchasing-manual.pdf?sfvrsn=18b463e0_3",
+     "read": "checked"
+    },
+    {
+     "id": "route:collx-government",
+     "topic": "contract",
+     "text": "Collin County can buy personal property from a Texas local government, a state agency or the federal government without sealed bids.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "By a political subdivision of this State, a State agency of this State, or an entity of the federal government.",
+     "cite": "Purchasing Manual § VII(G)",
+     "url": "https://www.collincountytx.gov/docs/default-source/purchasing/documents/collin-county-purchasing-manual.pdf?sfvrsn=18b463e0_3",
+     "read": "checked"
+    },
+    {
+     "id": "route:collx-renewal",
+     "topic": "special",
+     "text": "Collin County can renew a lease or an equipment maintenance agreement once, for up to a year, without new bids.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "The renewal or extension is the first renewal or extension of the Lease or agreement.",
+     "cite": "Purchasing Manual § VII(G)",
+     "url": "https://www.collincountytx.gov/docs/default-source/purchasing/documents/collin-county-purchasing-manual.pdf?sfvrsn=18b463e0_3",
+     "read": "checked"
+    },
+    {
      "id": "policy:col-three",
      "topic": "amount",
      "text": "Over $5,000 and up to $50,000, purchasing usually gets at least three quotes, confirmed in writing.",
@@ -3930,7 +4008,12 @@
     "passages": 11,
     "file": "seed/rules/found/gov_tx_collin-county.json"
    },
-   "notes": [],
+   "notes": [
+    "Purchasing gets quotes even for things the law lets the county buy without bids. The commissioners court grants each of those exemptions by order.",
+    "Computers and software also need the information technology department's approval, vehicles and heavy equipment need Equipment Services, and appliances or anything fixed to a wall needs Facilities.",
+    "A capital item that isn't in the budget goes to the commissioners court first.",
+    "The county administrator can approve construction change orders of up to $50,000."
+   ],
    "missing": [
     "Which co-ops the county has agreements with.",
     "Another page to save by hand. County agenda host. Its robots file bars all automated reading; look here by hand for court votes."
@@ -16428,6 +16511,19 @@
      "read": "checked"
     },
     {
+     "id": "route:garlx-small-exceptions",
+     "topic": "exempt",
+     "text": "Under $20,000, Garland ISD staff don’t have to look for an approved supplier first for travel, memberships, registrations, postage, licenses or delivery.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "negating the requirement to search for approved suppliers",
+     "cite": "CDAP Manual § 10.3.1",
+     "url": "https://garlandisd.net/media/17868/download",
+     "read": "checked"
+    },
+    {
      "id": "policy:gisd-committee",
      "topic": "approve",
      "text": "A review committee looks at new purchase requests of $5,000 or more.",
@@ -17213,6 +17309,10 @@
     "file": "seed/rules/found/gov_tx_plano-isd.json"
    },
    "notes": [
+    "With federal money, the manual asks for three quotes even from an approved or co-op supplier.",
+    "The purchasing director approves a change of more than 25% to a purchase order.",
+    "The purchasing department approves a card purchase over $250 before it is made.",
+    "The board approves a sole source purchase over $50,000.",
     "The manual is older than the state's change from $50,000 to $100,000 on September 1, 2025, but it is the one the district still links to. Agora uses its stricter figures until a newer one is found."
    ],
    "missing": [
@@ -18448,6 +18548,9 @@
     "file": "seed/rules/found/gov_tx_denton-isd.json"
    },
    "notes": [
+    "The Technology Division approves every technology purchase.",
+    "The board approves a sole source purchase over $150,000.",
+    "Purchases under $150,000 made through co-ops, other governments' contracts or renewals are reported to the board.",
     "The manual and the web page are older than the state's change from $50,000 to $100,000 on September 1, 2025, or don't reflect it. Agora uses the stricter figure.",
     "The district's web page says the board sees every contract based on a bid."
    ],

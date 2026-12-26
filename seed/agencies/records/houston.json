@@ -873,7 +873,11 @@
     "passages": 5,
     "file": "seed/rules/found/gov_tx_ft-bend-county.json"
    },
-   "notes": [],
+   "notes": [
+    "Only the purchasing agent picks the supplier on a purchase that isn't bid, and only the purchasing agent places orders.",
+    "A department that wants to depart from the manual asks the county attorney first, before spending.",
+    "A few payments need no purchase order, such as fees to other governments, court-ordered costs and public assistance."
+   ],
    "missing": [
     "Quotes for a purchase with local money. The manual gives a rule only for federal money.",
     "A newer manual. This is a 2021 draft marked as waiting for the court's approval, from before the state's bid limit rose."
@@ -2195,7 +2199,7 @@
      "approver": null
     },
     {
-     "amount": "From $3,000, under $50,000",
+     "amount": "From $3,000, up to $29,999",
      "from": 3000,
      "needs": "Three quotes",
      "set_by": [
@@ -2204,13 +2208,22 @@
      "approver": null
     },
     {
+     "amount": "Over $29,999, under $50,000",
+     "from": 29999,
+     "needs": "Three quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": "City manager, assistant city manager or deputy city manager"
+    },
+    {
      "amount": "Exactly $50,000",
      "from": 50000,
      "needs": "A formal bid",
      "set_by": [
       "local"
      ],
-     "approver": null
+     "approver": "City manager, assistant city manager or deputy city manager"
     },
     {
      "amount": "Over $50,000, up to $100,000",
@@ -2286,6 +2299,84 @@
      "read": "checked"
     },
     {
+     "id": "route:pearx-state",
+     "topic": "contract",
+     "text": "Pearland doesn’t have to bid a purchase made on an existing state contract.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Purchases made through an existing State contract",
+     "cite": "Procurement Policy § 5.01",
+     "url": "https://pearlandtx.gov/home/showpublisheddocument/33773/638251818501400000",
+     "read": "checked"
+    },
+    {
+     "id": "route:pearx-pool",
+     "topic": "exempt",
+     "text": "Pearland treats liability coverage from a group risk pool as outside the bidding rules for insurance.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "the coverage provided by risk pools is not considered to be insurance or subject to the traditional requirements applicable to insurance policies",
+     "cite": "Procurement Policy § 12.04",
+     "url": "https://pearlandtx.gov/home/showpublisheddocument/33773/638251818501400000",
+     "read": "checked"
+    },
+    {
+     "id": "route:pearx-land",
+     "topic": "exempt",
+     "text": "Pearland doesn’t have to bid a purchase of land or right-of-way.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "Over $100,000, the city council.",
+     "quote": "A purchase of land or a right-of-way.",
+     "cite": "Procurement Policy § 5.01",
+     "url": "https://pearlandtx.gov/home/showpublisheddocument/33773/638251818501400000",
+     "read": "checked"
+    },
+    {
+     "id": "route:pearx-disabled",
+     "topic": "exempt",
+     "text": "Pearland doesn’t have to bid services performed by blind or severely disabled people.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Services performed by blind or severely disabled persons.",
+     "cite": "Procurement Policy § 5.01",
+     "url": "https://pearlandtx.gov/home/showpublisheddocument/33773/638251818501400000",
+     "read": "checked"
+    },
+    {
+     "id": "route:pearx-resale",
+     "topic": "special",
+     "text": "Pearland doesn’t have to bid goods it buys to sell again.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Goods purchased by a municipality for subsequent retail sale by the municipality.",
+     "cite": "Procurement Policy § 5.01",
+     "url": "https://pearlandtx.gov/home/showpublisheddocument/33773/638251818501400000",
+     "read": "checked"
+    },
+    {
+     "id": "route:pearx-ads",
+     "topic": "exempt",
+     "text": "Pearland doesn’t have to bid advertising, other than legal notices.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Advertising, other than legal notices.",
+     "cite": "Procurement Policy § 5.01",
+     "url": "https://pearlandtx.gov/home/showpublisheddocument/33773/638251818501400000",
+     "read": "checked"
+    },
+    {
      "id": "policy:prl-quotes",
      "topic": "amount",
      "text": "From $3,000 to $49,999, Pearland gets at least three written quotes.",
@@ -2294,6 +2385,19 @@
      "quotes": 3,
      "approver": null,
      "quote": "At least (3) three written quotes for like items or services",
+     "cite": null,
+     "url": "https://pearlandtx.gov/home/showpublisheddocument/33773/638251818501400000",
+     "read": "checked"
+    },
+    {
+     "id": "policy:prl-manager",
+     "topic": "approve",
+     "text": "Over $29,999, the city manager, an assistant or a deputy approves.",
+     "from": 29999,
+     "above": true,
+     "quotes": null,
+     "approver": "City manager, assistant city manager or deputy city manager",
+     "quote": "City Manager/Assistant City Manager/Deputy City Manager",
      "cite": null,
      "url": "https://pearlandtx.gov/home/showpublisheddocument/33773/638251818501400000",
      "read": "checked"
@@ -2401,7 +2505,11 @@
     "passages": 8,
     "file": "seed/rules/found/gov_tx_pearland.json"
    },
-   "notes": [],
+   "notes": [
+    "City council approves a sole source purchase over $50,000.",
+    "In a declared disaster, the city manager can approve a purchase over $50,000 without council.",
+    "The information technology department approves computer equipment first."
+   ],
    "missing": [
     "A newer edition of the policy. This one is from 2023, before the state's bid limit rose."
    ],
@@ -6536,7 +6644,7 @@
      "set_by": [
       "local"
      ],
-     "approver": null
+     "approver": "Finance director"
     },
     {
      "amount": "From $20,000, under $60,000",
@@ -6545,7 +6653,7 @@
      "set_by": [
       "local"
      ],
-     "approver": null
+     "approver": "City manager"
     },
     {
      "amount": "From $60,000, up to $100,000",
@@ -6634,6 +6742,19 @@
      "read": "checked"
     },
     {
+     "id": "policy:frp-finance",
+     "topic": "approve",
+     "text": "From $5,000 to $19,999.99, the finance director approves.",
+     "from": 5000,
+     "above": false,
+     "quotes": null,
+     "approver": "Finance director",
+     "quote": "The Finance Director may approve the purchase of goods or services that have been budgeted and are valued up to $20,000",
+     "cite": null,
+     "url": "https://www.freeporttx.gov/media/pdf/Financial%20Documents/Policy%20Docs/Purchasing%20Policy%202025.pdf",
+     "read": "checked"
+    },
+    {
      "id": "policy:frp-quotes",
      "topic": "amount",
      "text": "From $20,000 to $59,999.99, Freeport gets at least three quotes, unless it uses a co-op or another government's contract.",
@@ -6647,6 +6768,19 @@
      "read": "checked"
     },
     {
+     "id": "policy:frp-manager",
+     "topic": "approve",
+     "text": "From $20,000 to $59,999.99, the city manager approves.",
+     "from": 20000,
+     "above": false,
+     "quotes": null,
+     "approver": "City manager",
+     "quote": "The City Manager may approve the purchase of goods or services that have been budgeted and are valued at less than $60,000 without prior City Council approval, except in the case of an emergency.",
+     "cite": null,
+     "url": "https://www.freeporttx.gov/media/pdf/Financial%20Documents/Policy%20Docs/Purchasing%20Policy%202025.pdf",
+     "read": "checked"
+    },
+    {
      "id": "policy:frp-formal",
      "topic": "amount",
      "text": "At $60,000 or more, Freeport takes competitive sealed bids or proposals.",
@@ -6654,7 +6788,7 @@
      "above": false,
      "quotes": null,
      "approver": null,
-     "quote": "the City must issue a competitive sealed bid or competitive sealed proposal",
+     "quote": "An Invitation to Bid is always required when the anticipated level of expenditure will be greater than $60,000, except in the case of an emergency.",
      "cite": null,
      "url": "https://www.freeporttx.gov/media/pdf/Financial%20Documents/Policy%20Docs/Purchasing%20Policy%202025.pdf",
      "read": "checked"
@@ -6662,12 +6796,12 @@
     {
      "id": "policy:frp-council",
      "topic": "approve",
-     "text": "The city council awards every bid.",
+     "text": "The city council approves spending of $60,000 or more in advance.",
      "from": 60000,
      "above": false,
      "quotes": null,
      "approver": "City council",
-     "quote": "All bids must be awarded by City Council.",
+     "quote": "City Council shall approve in advance all expenditures for $60,000 or more",
      "cite": null,
      "url": "https://www.freeporttx.gov/media/pdf/Financial%20Documents/Policy%20Docs/Purchasing%20Policy%202025.pdf",
      "read": "checked"
@@ -6812,9 +6946,12 @@
     "passages": 8,
     "file": "seed/rules/found/gov_tx_freeport.json"
    },
-   "notes": [],
+   "notes": [
+    "The city council approves developer participation contracts over $5,000 in advance.",
+    "From $20,000 to $59,999.99, a department contacts at least two historically underutilized businesses, and taking anything but the lowest quote needs the city manager's written approval.",
+    "Each co-op or agreement with another government goes to the city council first."
+   ],
    "missing": [
-    "The words that tie the formal step to $60,000. The step below it ends at $59,999.99.",
     "Rules for spending federal grants. Save by hand. Found by search, not read. The site limits automated reading in places",
     "Another page to save by hand. Save by hand. Found by search, not read. The site limits automated reading in places",
     "Another page to save by hand. Save by hand. Found by search, not read. The site limits automated reading in places",
@@ -7909,6 +8046,19 @@
      "quotes": null,
      "approver": null,
      "quote": "may enter into State and/or local cooperative or intergovernmental agreements to purchase or use common supplies, equipment, or services",
+     "cite": "Procurement Policy § 6.7",
+     "url": "https://hchatexas.org/wp-content/uploads/Action-Item-9-Procurement-Policy-accepted-05.15.2019.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:hchax-surplus",
+     "topic": "contract",
+     "text": "The authority can use federal or state surplus property instead of buying new.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "HCHA may use Federal or State excess and surplus property instead of purchasing new equipment and property",
      "cite": "Procurement Policy § 6.7",
      "url": "https://hchatexas.org/wp-content/uploads/Action-Item-9-Procurement-Policy-accepted-05.15.2019.pdf",
      "read": "checked"

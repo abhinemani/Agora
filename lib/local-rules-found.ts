@@ -45,7 +45,10 @@ export const FOUND_POLICIES: LocalPolicy[] = [
       { id: "mid-hub", kind: "paperwork", from: 3_000, above: true, text: "Between $3,000 and $100,000, at least two historically underutilized businesses in the county are contacted, if there are any.", quote: "at least two Historically Underutilized Businesses (HUBs) be contacted", source: MIDLAND },
     ],
     missing: ["Which co-ops are on the city's approved list."],
-    notes: [],
+    notes: [
+      "The general services director approves change orders up to $50,000.",
+      "A department rents vehicles through the city's Garage Division.",
+    ],
   },
   {
     agency: "City of Odessa", state: "TX", entity: "municipality", metro: "Odessa", read_on: "2026-12-26", main: ODESSA,
@@ -129,7 +132,11 @@ export const FOUND_POLICIES: LocalPolicy[] = [
       { id: "greg-court", kind: "approval", from: 50_000, above: true, who: "Commissioners Court", elected: true, text: "The Commissioners Court approves purchases over $50,000.", quote: "Formal competitive bidding calls for formal approval by the commissioners court due to a required expenditure in excess of $50,000.", source: GREGG },
     ],
     missing: ["Which co-ops the county has signed agreements with."],
-    notes: ["The 2021 manual starts phone quotes at $1,001. The county's web page starts them at $3,000, and Agora uses the page.", "The state's own bidding line rose to $100,000 on September 1, 2025. Ask whether this one has."],
+    notes: [
+      "The purchasing agent can depart from the quote rules under $50,000 when that is in the county's interest.",
+      "An item for the county's asset list that isn't in the budget goes to commissioners court first.",
+      "A supplier has to be current on its county taxes.",
+      "The 2021 manual starts phone quotes at $1,001. The county's web page starts them at $3,000, and Agora uses the page.", "The state's own bidding line rose to $100,000 on September 1, 2025. Ask whether this one has."],
   },
   {
     agency: "Detroit Public Schools Community District", aka: ["Detroit Public Schools"], state: "MI", entity: "school_district", metro: "Detroit", read_on: "2026-12-26", main: read("Detroit Public Schools Community District Policy 6320, Purchasing", "https://resources.finalsite.net/images/v1727223153/detroitk12org/efjbksyjh5foughldpav/po6320_purchasing.pdf", "February 2, 2018"),

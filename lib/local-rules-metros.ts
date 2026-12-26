@@ -31,11 +31,16 @@ export const METRO_POLICIES: LocalPolicy[] = [
       { id: "prl-small", kind: "discretion", from: 0, above: false, text: "Under $3,000, staff compare price and quality for the best value. No number of quotes is set.", quote: "Compare pricing and quality to obtain the best value for the City", source: read("City of Pearland Procurement Policy", "https://pearlandtx.gov/home/showpublisheddocument/33773/638251818501400000", "2023") },
       { id: "prl-quotes", kind: "quotes", from: 3_000, above: false, quotes: 3, text: "From $3,000 to $49,999, Pearland gets at least three written quotes.", quote: "At least (3) three written quotes for like items or services", source: read("City of Pearland Procurement Policy", "https://pearlandtx.gov/home/showpublisheddocument/33773/638251818501400000", "2023") },
       { id: "prl-formal", kind: "formal", from: 50_000, above: false, text: "At $50,000 or more, Pearland advertises for bids or proposals.", quote: "Purchases and contracts estimated at or greater than $50,000 require advertising.", source: read("City of Pearland Procurement Policy", "https://pearlandtx.gov/home/showpublisheddocument/33773/638251818501400000", "2023") },
+      { id: "prl-manager", kind: "approval", from: 29_999, above: true, who: "City manager, assistant city manager or deputy city manager", text: "Over $29,999, the city manager, an assistant or a deputy approves.", quote: "City Manager/Assistant City Manager/Deputy City Manager", source: read("City of Pearland Procurement Policy", "https://pearlandtx.gov/home/showpublisheddocument/33773/638251818501400000", "2023") },
       { id: "prl-council", kind: "approval", from: 50_000, above: true, who: "City council", elected: true, text: "Only the city council can award a contract over $50,000.", quote: "Only City Council has the authority to award bids, proposals, and contracts that exceed $50,000", source: read("City of Pearland Procurement Policy", "https://pearlandtx.gov/home/showpublisheddocument/33773/638251818501400000", "2023") },
       { id: "prl-coop", kind: "coop", from: null, above: false, text: "A supplier's co-op contract can take the place of quotes, once the membership and contract number are on file.", quote: "A purchaser may use a vendor's co-op membership as purchasing compliance in lieu of obtaining quotes as long as:", source: read("City of Pearland Procurement Policy", "https://pearlandtx.gov/home/showpublisheddocument/33773/638251818501400000", "2023") },
     ],
     missing: ["A newer edition of the policy. This one is from 2023, before the state's bid limit rose."],
-    notes: [],
+    notes: [
+      "City council approves a sole source purchase over $50,000.",
+      "In a declared disaster, the city manager can approve a purchase over $50,000 without council.",
+      "The information technology department approves computer equipment first.",
+    ],
   },
   {
     agency: "City of Baytown", state: "TX", entity: "municipality", metro: "Houston", read_on: "2026-12-26", main: read("City of Baytown Purchasing Policy page", "https://baytown.org/1510/Purchasing-Policy", null),
@@ -112,12 +117,14 @@ export const METRO_POLICIES: LocalPolicy[] = [
       { id: "frp-small", kind: "discretion", from: 0, above: false, text: "Under $5,000, a department head can approve the purchase with no quotes.", quote: "Purchases of less than $5,000 do not require competitive bidding.", source: read("City of Freeport Purchasing Policy, Resolution 2025-2998", "https://www.freeporttx.gov/media/pdf/Financial%20Documents/Policy%20Docs/Purchasing%20Policy%202025.pdf", "November 3, 2025") },
       { id: "frp-verbal", kind: "quotes", from: 5_000, above: false, quotes: 3, text: "From $5,000 to $19,999.99, Freeport gets at least three quotes, which can be by phone.", quote: "Purchases of $5,000 to $19,999.99 will require a purchase order form with at least three verbal quotes.", source: read("City of Freeport Purchasing Policy, Resolution 2025-2998", "https://www.freeporttx.gov/media/pdf/Financial%20Documents/Policy%20Docs/Purchasing%20Policy%202025.pdf", "November 3, 2025") },
       { id: "frp-quotes", kind: "quotes", from: 20_000, above: false, quotes: 3, text: "From $20,000 to $59,999.99, Freeport gets at least three quotes, unless it uses a co-op or another government's contract.", quote: "Purchases of $20,000 to $59,999.99 will require a purchase order form with at least three quotes, unless an interlocal contract or cooperative purchasing is utilized.", source: read("City of Freeport Purchasing Policy, Resolution 2025-2998", "https://www.freeporttx.gov/media/pdf/Financial%20Documents/Policy%20Docs/Purchasing%20Policy%202025.pdf", "November 3, 2025") },
-      { id: "frp-formal", kind: "formal", from: 60_000, above: false, text: "At $60,000 or more, Freeport takes competitive sealed bids or proposals.", quote: "the City must issue a competitive sealed bid or competitive sealed proposal", source: read("City of Freeport Purchasing Policy, Resolution 2025-2998", "https://www.freeporttx.gov/media/pdf/Financial%20Documents/Policy%20Docs/Purchasing%20Policy%202025.pdf", "November 3, 2025") },
-      { id: "frp-council", kind: "approval", from: 60_000, above: false, who: "City council", elected: true, text: "The city council awards every bid.", quote: "All bids must be awarded by City Council.", source: read("City of Freeport Purchasing Policy, Resolution 2025-2998", "https://www.freeporttx.gov/media/pdf/Financial%20Documents/Policy%20Docs/Purchasing%20Policy%202025.pdf", "November 3, 2025") },
+      { id: "frp-formal", kind: "formal", from: 60_000, above: false, text: "At $60,000 or more, Freeport takes competitive sealed bids or proposals.", quote: "An Invitation to Bid is always required when the anticipated level of expenditure will be greater than $60,000, except in the case of an emergency.", source: read("City of Freeport Purchasing Policy, Resolution 2025-2998", "https://www.freeporttx.gov/media/pdf/Financial%20Documents/Policy%20Docs/Purchasing%20Policy%202025.pdf", "November 3, 2025") },
+      { id: "frp-finance", kind: "approval", from: 5_000, above: false, who: "Finance director", elected: false, text: "From $5,000 to $19,999.99, the finance director approves.", quote: "The Finance Director may approve the purchase of goods or services that have been budgeted and are valued up to $20,000", source: read("City of Freeport Purchasing Policy, Resolution 2025-2998", "https://www.freeporttx.gov/media/pdf/Financial%20Documents/Policy%20Docs/Purchasing%20Policy%202025.pdf", "November 3, 2025") },
+      { id: "frp-manager", kind: "approval", from: 20_000, above: false, who: "City manager", elected: false, text: "From $20,000 to $59,999.99, the city manager approves.", quote: "The City Manager may approve the purchase of goods or services that have been budgeted and are valued at less than $60,000 without prior City Council approval, except in the case of an emergency.", source: read("City of Freeport Purchasing Policy, Resolution 2025-2998", "https://www.freeporttx.gov/media/pdf/Financial%20Documents/Policy%20Docs/Purchasing%20Policy%202025.pdf", "November 3, 2025") },
+      { id: "frp-council", kind: "approval", from: 60_000, above: false, who: "City council", elected: true, text: "The city council approves spending of $60,000 or more in advance.", quote: "City Council shall approve in advance all expenditures for $60,000 or more", source: read("City of Freeport Purchasing Policy, Resolution 2025-2998", "https://www.freeporttx.gov/media/pdf/Financial%20Documents/Policy%20Docs/Purchasing%20Policy%202025.pdf", "November 3, 2025") },
       { id: "frp-coop", kind: "coop", from: null, above: false, text: "A co-op contract can take the place of a bid. The policy names BuyBoard and H-GAC.", quote: "The City of Freeport may satisfy the competitive bid requirement of state law by purchasing goods and services through any of the following, including but not limited to: a. The Texas Building and Procurement Commission b. The Houston-Galveston Area Council", source: read("City of Freeport Purchasing Policy, Resolution 2025-2998", "https://www.freeporttx.gov/media/pdf/Financial%20Documents/Policy%20Docs/Purchasing%20Policy%202025.pdf", "November 3, 2025") },
     ],
-    missing: ["The words that tie the formal step to $60,000. The step below it ends at $59,999.99."],
-    notes: [],
+    missing: [],
+    notes: ["The city council approves developer participation contracts over $5,000 in advance.", "From $20,000 to $59,999.99, a department contacts at least two historically underutilized businesses, and taking anything but the lowest quote needs the city manager's written approval.", "Each co-op or agreement with another government goes to the city council first."],
   },
   {
     agency: "Harris County", state: "TX", entity: "county", metro: "Houston", read_on: "2026-12-26", main: read("Doing Business with Harris County", "https://purchasing.harriscountytx.gov/Services/Doing-Business-with-Harris-County", null),
@@ -160,7 +167,11 @@ export const METRO_POLICIES: LocalPolicy[] = [
       { id: "fbc-court", kind: "approval", from: 50_000, above: true, who: "Commissioners court", elected: true, text: "Commissioners court lets the purchasing agent advertise for bids or proposals.", quote: "Seek Commissioners Court authorization to advertise for sealed competitive bids, requests for proposals", source: read("Fort Bend County Purchasing Manual", "https://agendalink.fortbendcountytx.gov/docs/2021/CCTR/20210706_3518/46148%5Fpurchasing%5Fmanual%2E7%2E6%2E21%2Epdf", "July 6, 2021") },
     ],
     missing: ["Quotes for a purchase with local money. The manual gives a rule only for federal money.", "A newer manual. This is a 2021 draft marked as waiting for the court's approval, from before the state's bid limit rose."],
-    notes: [],
+    notes: [
+      "Only the purchasing agent picks the supplier on a purchase that isn't bid, and only the purchasing agent places orders.",
+      "A department that wants to depart from the manual asks the county attorney first, before spending.",
+      "A few payments need no purchase order, such as fees to other governments, court-ordered costs and public assistance.",
+    ],
   },
   {
     agency: "Katy Independent School District", state: "TX", entity: "school_district", metro: "Houston", read_on: "2026-12-26", main: read("Katy ISD Purchasing Procedures Manual", "https://resources.finalsite.net/images/v1788120556/katyisdorg/zw29xrv9e7sl5p0m6izr/purchasing_procedures_manual.pdf", "August 30, 2026"),
@@ -431,7 +442,12 @@ export const METRO_POLICIES: LocalPolicy[] = [
       { id: "kan-coop", kind: "coop", from: null, above: false, text: "The county can buy through another government agency without its own bid, once the state's attorney agrees in writing.", quote: "through any governmental agency without complying with the requirements of subsection 2-214A", source: read("Kane County Procurement Ordinance", "https://kanecountyil.gov/Documents/Purchasing/Purchasing%20Ordinance.pdf", "August 8, 2023") },
     ],
     missing: [],
-    notes: [],
+    notes: [
+      "Professional services follow the same amounts: three quotes from $10,000 and an open request for proposals at $30,000.",
+      "The county board approves change orders that add $30,000 or more.",
+      "A contract longer than two years needs the purchasing and finance directors' approval first.",
+      "On public works that go to the county board, bidders show apprenticeship programs, safety training, insurance and past work.",
+    ],
   },
   {
     agency: "McHenry County", state: "IL", entity: "county", metro: "Chicago", read_on: "2026-12-25", main: read("McHenry County Purchasing Ordinance", "https://mchenrycountyil.gov/departments/purchasing/purchasing-ordinance", "November 1, 2023"),
@@ -608,7 +624,10 @@ export const METRO_POLICIES: LocalPolicy[] = [
       { id: "bkh-coop", kind: "coop", from: null, above: false, text: "The city can use a co-op, state or county contract that was competitively bid, with no bid of its own. All vehicles come from the state's contract.", quote: "Purchases under these contracts may be made without public advertisement or competitive bidding", source: read("City of Brookhaven Purchasing Policy", "https://www.brookhavenga.gov/DocumentCenter/View/850/2023-Purchasing-Policy-PDF", "February 2023") },
     ],
     missing: [],
-    notes: ["An older policy, of March 2020, set the bid limit at $50,000. The city's February 2023 policy raised it to $100,000."],
+    notes: [
+      "The policy defines an emergency purchase as one council ratifies over $50,000, while its emergency section says $100,000.",
+      "A service contract over $2,500 needs the supplier's E-Verify affidavit.",
+      "An older policy, of March 2020, set the bid limit at $50,000. The city's February 2023 policy raised it to $100,000."],
   },
   {
     agency: "City of Stonecrest", state: "GA", entity: "municipality", metro: "Atlanta", read_on: "2026-12-26", main: read("City of Stonecrest Purchasing Policy", "https://www.stonecrestga.gov/DocumentCenter/View/1165/Purchasing-Policy-3-24-25-PDF", "March 10, 2025"),
@@ -764,7 +783,11 @@ export const METRO_POLICIES: LocalPolicy[] = [
       { id: "srt-coop", kind: "coop", from: null, above: false, text: "The authority can use a State of Georgia contract. It explains in writing when it doesn't.", quote: "SRTA is not required to purchase from State contracts, however, if products or services are available under a statewide contract, SRTA staff shall provide justification as to why SRTA should not utilize the available statewide contract", source: read("State Road and Tollway Authority Procurement Policy", "https://srta.ga.gov/wp-content/uploads/2026/02/State-Road-and-Tollway-Authority-SRTA-Procurement-Policy.pdf", null) },
     ],
     missing: [],
-    notes: ["This is a state authority that runs the metro area's toll lanes."],
+    notes: [
+      "Division directors can sign contracts under $100,000. The executive director signs the rest.",
+      "The procurement director approves every purchase over $10,000 before it is made.",
+      "Road and bridge building is bid under the state transportation department's rules.",
+      "This is a state authority that runs the metro area's toll lanes."],
   },
   {
     agency: "Housing Authority of DeKalb County", aka: ["Housing Authority of Dekalb County", "DeKalb Housing Authority"], state: "GA", entity: "special_district", metro: "Atlanta", read_on: "2026-12-25", main: read("Housing Authority of DeKalb County Procurement Policy, Resolution 4646", "http://www.dekalbhousing.org/pdfs/hadc_procurement_policy.pdf", "November 17, 2010"),
@@ -1169,7 +1192,11 @@ export const METRO_POLICIES: LocalPolicy[] = [
       { id: "lbu-coop", kind: "coop", from: null, above: false, text: "The district can buy through another public agency once its board finds that is in the district's interest.", quote: "the governing Board of a District is required to make a determination that a purchase through a public corporation or agency is in the best interest of the District.", source: read("Long Beach Unified School District Purchasing and Contracts Manual", "https://resources.finalsite.net/images/v1715022639/lbusdk12caus/oqfzfuqnf0r1777kuicd/LBUSDPURCHASINGMANUAL_FINAL.pdf", "February 19, 2024") },
     ],
     missing: ["Quotes for a purchase with local money. The manual gives a number, two, only for federal money."],
-    notes: [],
+    notes: [
+      "Work on district buildings follows its own steps: one quote to $4,999, two to $14,999, three to $59,999, informal bids from $60,000 to $199,999 and formal bids at $200,000.",
+      "With child nutrition money, the manual sets a $50,000 limit for buying without quotes and $250,000 for small purchases.",
+      "Bond money from the state can't pay for modular buildings bought on another district's contract.",
+    ],
   },
   {
     agency: "Santa Ana Unified School District", state: "CA", entity: "school_district", metro: "Los Angeles", read_on: "2026-12-26", main: read("Santa Ana Unified School District Contract Guide for Consultants and Partners", "https://resources.finalsite.net/images/v1756506778/sausdus/l9pxprddka1yhekozkvc/contractguide-revised.pdf", "2023"),

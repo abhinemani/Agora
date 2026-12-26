@@ -1378,4 +1378,29 @@ export const RULE_LIMIT_CASES: Case[] = [
       is<S>("a county's exceptions never reach the city beside it, or the reverse", (v) => v.elsewhere === "none,none"),
     ],
   },
+  {
+    id: "limits.guard.own-exceptions-longer-manuals",
+    task: "rules_read",
+    title: "Exceptions and approvers from the longer manuals answer at their own amounts and for their own things",
+    canned: {},
+    run: async () => {
+      const at = (name: string, st: string, item: string, total: number, id: string, entity: Who["entity"] = "municipality") => fitOf(gov(name, st, entity), item, total, id)?.fit ?? "none";
+      const approver = (name: string, st: string, entity: Who["entity"], total: number) =>
+        ruleMap({ rules: rulesFor({ agency_settings: [] }, { name, state: st }), state: st, entity: entity!, row: null, total, route: "open_market", funding: "no" }).lines.filter((l) => l.layer === "approval").map((l) => l.text).join(" ");
+      return {
+        greenville: [at("Greenville County", "SC", "antiques", 60_000, "gvlcx-art", "county"), at("Greenville County", "SC", "office chairs", 60_000, "gvlcx-art", "county")].join(),
+        rebid: at("Greenville County", "SC", "office chairs", 60_000, "gvlcx-negotiate", "county"),
+        elsewhere: [at("City of Greenville", "SC", "antiques", 60_000, "gvlcx-art"), at("City of Greenville", "NC", "antiques", 60_000, "gvlq-art")].join(),
+        pearland: [20_000, 40_000].map((n) => String(/manager/i.test(approver("City of Pearland", "TX", "municipality", n)))).join(),
+        jta: [5_000, 20_000, 120_000].map((n) => approver("Jacksonville Transportation Authority", "FL", "special_district", n)).join(" | "),
+      };
+    },
+    expect: [
+      is<S>("antiques in Greenville County, and never chairs", (v) => /^(if|open),none$/.test(v.greenville!)),
+      is<S>("negotiating after failed bids always carries its condition", (v) => v.rebid === "if"),
+      is<S>("a county's exceptions never reach the city beside it, or a city of the same name in another state", (v) => v.elsewhere === "none,none"),
+      is<S>("Pearland's manager approves at $40,000", (v) => v.pearland!.endsWith("true")),
+      is<S>("the Jacksonville authority names a director from $10,000 and a vice president from $100,000", (v) => { const [a, b, c] = v.jta!.split(" | "); return a !== b && /director/i.test(b!) && /vice president/i.test(c!); }),
+    ],
+  },
 ];

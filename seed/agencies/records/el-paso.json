@@ -170,32 +170,130 @@
     "people": 681723
    },
    "local": {
-    "status": "not_found",
-    "read_on": null,
-    "looked_on": "2026-12-26",
-    "found": "The city has a procurement and sourcing policy. Its site couldn't be reached, so the policy wasn't read."
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
    },
    "limits": [
     {
-     "amount": "Up to $100,000",
+     "amount": "Up to $3,500",
      "from": 0,
-     "needs": "No state bid",
+     "needs": "No quotes needed",
      "set_by": [
-      "state"
+      "local"
      ],
      "approver": null
+    },
+    {
+     "amount": "Over $3,500, under $50,000",
+     "from": 3500,
+     "needs": "Three quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": "Purchasing director"
+    },
+    {
+     "amount": "From $50,000, up to $100,000",
+     "from": 50000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": "City council"
     },
     {
      "amount": "Over $100,000",
      "from": 100000,
      "needs": "A formal bid",
      "set_by": [
-      "state"
+      "state",
+      "local"
      ],
-     "approver": null
+     "approver": "City council"
     }
    ],
-   "local_rules": [],
+   "local_rules": [
+    {
+     "id": "policy:elp-small",
+     "topic": "amount",
+     "text": "Under $3,500, a one-time purchase needs no competition. The department checks that the cost is reasonable.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Competition is not required for one-time purchases under $3,500 dollars.",
+     "cite": null,
+     "url": "https://www2.elpasotexas.gov/municipal-clerk/agenda/04-17-18/6.1.1.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:elp-coop",
+     "topic": "contract",
+     "text": "The city council approves a co-op before the city uses it. The policy's list has Texas DIR, HGACBuy, BuyBoard, Choice Partners, TXMAS, GSA and others.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "require City Council approval prior to the use of said cooperative program",
+     "cite": null,
+     "url": "https://www2.elpasotexas.gov/municipal-clerk/agenda/04-17-18/6.1.1.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:elp-three",
+     "topic": "amount",
+     "text": "From $3,501 to $49,999.99, the city gets three quotes, and asks at least two historically underutilized businesses.",
+     "from": 3500,
+     "above": true,
+     "quotes": 3,
+     "approver": null,
+     "quote": "to require three (3) quotes for non- commercially available purchases estimated between $3,501 and $49,999.99",
+     "cite": null,
+     "url": "https://www2.elpasotexas.gov/municipal-clerk/agenda/04-17-18/6.1.1.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:elp-director",
+     "topic": "approve",
+     "text": "The purchasing director signs contracts from $3,501 to $50,000 a year.",
+     "from": 3500,
+     "above": true,
+     "quotes": null,
+     "approver": "Purchasing director",
+     "quote": "in an amount of $3,501 to $50,000 per annum",
+     "cite": null,
+     "url": "https://www2.elpasotexas.gov/municipal-clerk/agenda/04-17-18/6.1.1.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:elp-formal",
+     "topic": "amount",
+     "text": "At $50,000 or more, the city takes sealed bids, unless the purchasing director picks another formal method.",
+     "from": 50000,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "to conduct a competitive sealed bid on purchases estimated at $50,000 or more, unless the Purchasing Director determines that a different procurement method is most advantageous to the City",
+     "cite": null,
+     "url": "https://www2.elpasotexas.gov/municipal-clerk/agenda/04-17-18/6.1.1.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:elp-council",
+     "topic": "approve",
+     "text": "The city council approves every single purchase of $50,000 or more.",
+     "from": 50000,
+     "above": false,
+     "quotes": null,
+     "approver": "City council",
+     "quote": "All single purchases equal to or greater than $50,000 must be approved by City Council upon review by the City Manager.",
+     "cite": null,
+     "url": "https://www2.elpasotexas.gov/municipal-clerk/agenda/04-17-18/6.1.1.pdf",
+     "read": "checked"
+    }
+   ],
    "disagreements": [],
    "coops": [
     {
@@ -272,23 +370,19 @@
    },
    "documents": [
     {
-     "label": "Its purchasing page",
-     "url": "https://new.elpasotexas.gov/assets/Documents/CoEP/Purchasing/Resources/Amended-and-Restated-Procurement-and-Sourcing-Policy.pdf",
-     "dated": null,
-     "saved_as": null,
-     "read": "not_opened"
+     "label": "City of El Paso Procurement and Sourcing Policy, in a council agenda",
+     "url": "https://www2.elpasotexas.gov/municipal-clerk/agenda/04-17-18/6.1.1.pdf",
+     "dated": "April 17, 2018",
+     "saved_as": "research/documents/el-paso/city-of-el-paso-city-council-agenda-item-6-1-1.pdf",
+     "read": "checked"
     }
    ],
    "waiting": null,
-   "notes": [],
+   "notes": [
+    "This copy is from 2018. The state's own bidding line rose to $100,000 on September 1, 2025. Ask whether this one has."
+   ],
    "missing": [
-    "City of El Paso's purchasing page. The city has a procurement and sourcing policy. Its site couldn't be reached, so the policy wasn't read.",
-    "Purchasing policy or manual",
-    "City code and charter on purchasing",
-    "Who can sign and approve, by amount",
-    "The vote or agreement to use each co-op",
-    "Rules for spending federal grants",
-    "Purchasing card policy"
+    "The policy in force now. A newer copy may be on the city's site, which Agora couldn't reach."
    ],
    "law": {
     "as": "TX municipality",

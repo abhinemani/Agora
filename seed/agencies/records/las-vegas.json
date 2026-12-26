@@ -58,10 +58,10 @@
      "above": false,
      "quotes": null,
      "approver": null,
-     "quote": "Informal quotes are used below the formal bid amount.",
+     "quote": "These are for all of the same purchases above, but the total cost falls below the dollar threshold necessary to compete formally.",
      "cite": null,
      "url": "https://www.clarkcountynv.gov/assets/documents/business/business_opportunities/r-doing-business-with-clark-county-presentation-1-22-25-3.pdf",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:clk-formal",
@@ -74,7 +74,7 @@
      "quote": "Goods valued at an annual usage greater than $100,000 are solicited using a formal bid process.",
      "cite": null,
      "url": "https://www.clarkcountynv.gov/assets/documents/business/business_opportunities/r-doing-business-with-clark-county-presentation-1-22-25-3.pdf",
-     "read": "once"
+     "read": "checked"
     }
    ],
    "disagreements": [],
@@ -124,7 +124,7 @@
      "url": "https://www.clarkcountynv.gov/assets/documents/business/business_opportunities/r-doing-business-with-clark-county-presentation-1-22-25-3.pdf",
      "dated": "January 22, 2025",
      "saved_as": "research/documents/las-vegas/clark-county-doing-business-with-clark-county-purchasing-and-contracts-division.pdf",
-     "read": "once"
+     "read": "checked"
     }
    ],
    "waiting": null,
@@ -206,7 +206,7 @@
      "quote": "provide quotes for small purchases of $100,000 and under",
      "cite": null,
      "url": "https://www.lasvegasnevada.gov/Business/Purchasing/Purchasing-Resources",
-     "read": "once"
+     "read": "checked"
     }
    ],
    "disagreements": [],
@@ -267,7 +267,7 @@
      "url": "https://www.lasvegasnevada.gov/Business/Purchasing/Purchasing-Resources",
      "dated": null,
      "saved_as": "research/documents/las-vegas/city-of-las-vegas-purchasing-and-contracts.html",
-     "read": "once"
+     "read": "checked"
     }
    ],
    "waiting": null,

@@ -1801,7 +1801,7 @@
     {
      "amount": "Over $20,000, up to $60,000",
      "from": 20000,
-     "needs": "Three quotes",
+     "needs": "One quote",
      "set_by": [
       "state",
       "local"
@@ -1809,8 +1809,17 @@
      "approver": "City manager"
     },
     {
-     "amount": "Over $60,000",
+     "amount": "Over $60,000, up to $100,000",
      "from": 60000,
+     "needs": "Three quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": "Governing Body"
+    },
+    {
+     "amount": "Over $100,000",
+     "from": 100000,
      "needs": "A formal bid",
      "set_by": [
       "state",
@@ -1823,14 +1832,14 @@
     {
      "id": "policy:sfe-one",
      "topic": "amount",
-     "text": "Up to $20,000 before tax, the department gets one written quote.",
+     "text": "Up to $60,000 before tax, the city can buy straight from a supplier with a purchase order. Its 2020 manual asks for one written quote.",
      "from": null,
      "above": false,
      "quotes": 1,
      "approver": null,
-     "quote": "shall submit one (1) valid written quote (best obtainable) for issuance of a direct purchase order",
+     "quote": "a value not exceeding sixty thousand dollars ($60,000), excluding applicable state and local gross receipts taxes, by issuing a direct purchase order to a contractor",
      "cite": null,
-     "url": "https://santafenm.gov/2020_Procurement_Manual.pdf",
+     "url": "https://santafenm.gov/media/ordinances_resolutions/2026-08_%28O%29.pdf",
      "read": "checked"
     },
     {
@@ -1860,29 +1869,81 @@
      "read": "checked"
     },
     {
-     "id": "policy:sfe-three",
-     "topic": "amount",
-     "text": "Over $20,000 and up to $60,000, it gets at least three written quotes.",
-     "from": 20000,
-     "above": true,
-     "quotes": 3,
+     "id": "route:sfe-utilities",
+     "topic": "exempt",
+     "text": "Utility and information services need no competition.",
+     "from": null,
+     "above": false,
+     "quotes": null,
      "approver": null,
-     "quote": "above $20,000 and up to $60,000, not including gross receipts taxes, the Requesting Department shall obtain at least three (3) valid written quotes",
-     "cite": null,
-     "url": "https://santafenm.gov/2020_Procurement_Manual.pdf",
+     "quote": "Purchases of publicly provided or publicly regulated utilities and information services, including but not limited to: gas, electricity, water, sewer, telecommunications, refuse collection services, internet, and cable television;",
+     "cite": "SFCC 11-13(B)(1)",
+     "url": "https://santafenm.gov/media/ordinances_resolutions/2026-08_%28O%29.pdf",
      "read": "checked"
     },
     {
-     "id": "policy:sfe-formal",
-     "topic": "amount",
-     "text": "Over $60,000, the city asks for formal proposals.",
-     "from": 60000,
-     "above": true,
+     "id": "route:sfe-legal",
+     "topic": "exempt",
+     "text": "Lawyers, experts, mediators and court reporters need no competition.",
+     "from": null,
+     "above": false,
      "quotes": null,
      "approver": null,
-     "quote": "construction over $60,000 the Requesting Department, upon determination from the Central Purchasing Office, shall solicit a formal request for proposal before entering into a contract",
+     "quote": "Legal services but not limited to, advice, consultation, representation, research services, and litigation expenses",
+     "cite": "SFCC 11-13(B)(2)",
+     "url": "https://santafenm.gov/media/ordinances_resolutions/2026-08_%28O%29.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:sfe-prepaid",
+     "topic": "exempt",
+     "text": "A subscription, membership or conference fee that must be paid up front needs no competition, up to $100,000.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Initial purchases not exceeding one hundred thousand dollars ($100,000) for prepayment- required items, such as magazine subscriptions, organizational membership fees, web- based or electronic subscriptions, and conference registration fees, are exempt from competitive procurement.",
+     "cite": "SFCC 11-13(B)(3)",
+     "url": "https://santafenm.gov/media/ordinances_resolutions/2026-08_%28O%29.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:sfe-lobbying",
+     "topic": "exempt",
+     "text": "A registered lobbyist for the city needs no competition.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Lobbying services performed by a registered lobbyists for the purpose of representing the city’s interests",
+     "cite": "SFCC 11-13(B)(4)",
+     "url": "https://santafenm.gov/media/ordinances_resolutions/2026-08_%28O%29.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:sfe-emergency",
+     "topic": "special",
+     "text": "A supplier can start work before a contract is signed, once an emergency is declared in writing and a purchase order is issued.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The city manager ratifies one within their limit, and the Governing Body ratifies a larger one.",
+     "quote": "the city may authorize a vendor to commence work prior to the execution of a separate contract, but following issuance of a PO, to the extent necessary to address the emergency.",
+     "cite": "SFCC 11-13(M)(1)",
+     "url": "https://santafenm.gov/media/ordinances_resolutions/2026-08_%28O%29.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:sfe-three",
+     "topic": "amount",
+     "text": "Over $60,000 and up to $100,000, the city follows the small purchase steps in its manual. The 2020 manual asks for at least three written quotes.",
+     "from": 60000,
+     "above": true,
+     "quotes": 3,
+     "approver": null,
+     "quote": "value not exceeding one hundred thousand dollars ($100,000), or more if the New Mexico Legislature increases the threshold in NMSA 1978, Section 13-1-125.",
      "cite": null,
-     "url": "https://santafenm.gov/2020_Procurement_Manual.pdf",
+     "url": "https://santafenm.gov/media/ordinances_resolutions/2026-08_%28O%29.pdf",
      "read": "checked"
     },
     {
@@ -1897,9 +1958,24 @@
      "cite": null,
      "url": "https://santafenm.gov/2020_Procurement_Manual.pdf",
      "read": "checked"
+    },
+    {
+     "id": "policy:sfe-formal",
+     "topic": "amount",
+     "text": "Over $100,000, the city takes formal bids or proposals. The line rises if the state raises its own.",
+     "from": 100000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "value not exceeding one hundred thousand dollars ($100,000), or more if the New Mexico Legislature increases the threshold in NMSA 1978, Section 13-1-125.",
+     "cite": null,
+     "url": "https://santafenm.gov/media/ordinances_resolutions/2026-08_%28O%29.pdf",
+     "read": "checked"
     }
    ],
-   "disagreements": [],
+   "disagreements": [
+    "Santa Fe's 2020 manual asks for three quotes over $20,000 and formal proposals over $60,000. An ordinance of March 25, 2026 moves those lines to $60,000 and $100,000."
+   ],
    "coops": [
     {
      "name": "Sourcewell",
@@ -1942,6 +2018,13 @@
    },
    "documents": [
     {
+     "label": "City of Santa Fe Ordinance 2026-8, Procurement Code",
+     "url": "https://santafenm.gov/media/ordinances_resolutions/2026-08_%28O%29.pdf",
+     "dated": "March 25, 2026",
+     "saved_as": "research/documents/new-mexico/city-of-santa-fe-ordinance-2026-08-procurement.pdf",
+     "read": "checked"
+    },
+    {
      "label": "City of Santa Fe Procurement Manual",
      "url": "https://santafenm.gov/2020_Procurement_Manual.pdf",
      "dated": "2020",
@@ -1951,10 +2034,11 @@
    ],
    "waiting": null,
    "notes": [
+    "An ordinance of March 2026 raised the city's limits from $20,000 and $60,000 to $60,000 and $100,000. Who approves still comes from the 2020 manual.",
     "The sentence on the Governing Body sits in the manual's section on emergencies. Its section on contracts sets the same $60,000 line."
    ],
    "missing": [
-    "A newer edition. This one is from 2020."
+    "The procurement manual as it stands today. The one on file is from 2020."
    ],
    "law": {
     "as": "NM municipality",

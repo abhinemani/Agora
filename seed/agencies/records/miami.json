@@ -638,13 +638,22 @@
      "approver": null
     },
     {
-     "amount": "Over $25,000",
+     "amount": "Over $25,000, up to $50,000",
      "from": 25000,
      "needs": "A formal bid",
      "set_by": [
       "local"
      ],
-     "approver": null
+     "approver": "City manager"
+    },
+    {
+     "amount": "Over $50,000",
+     "from": 50000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": "City commission"
     }
    ],
    "local_rules": [
@@ -659,7 +668,7 @@
      "quote": "Responses to Informal solicitations (up to $25,000)",
      "cite": null,
      "url": "https://www.miami.gov/Business-Licenses/Doing-Business-with-the-City/Guide-to-Doing-Business-With-the-City-of-Miami",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:mia-formal",
@@ -672,7 +681,33 @@
      "quote": "Over $25,000 - Competitive sealed bids, public notice and public opening.",
      "cite": null,
      "url": "https://www.miami.gov/Business-Licenses/Doing-Business-with-the-City/Guide-to-Doing-Business-With-the-City-of-Miami",
-     "read": "once"
+     "read": "checked"
+    },
+    {
+     "id": "policy:mia-manager",
+     "topic": "approve",
+     "text": "The city manager awards bids for goods and services over $25,000 and up to $50,000.",
+     "from": 25000,
+     "above": true,
+     "quotes": null,
+     "approver": "City manager",
+     "quote": "Awarded by: City Manager ($25,001 to $50,000) City Commission (Over $50,000)",
+     "cite": null,
+     "url": "https://www.miami.gov/Business-Licenses/Doing-Business-with-the-City/Guide-to-Doing-Business-With-the-City-of-Miami",
+     "read": "checked"
+    },
+    {
+     "id": "policy:mia-commission",
+     "topic": "approve",
+     "text": "The city commission awards those over $50,000.",
+     "from": 50000,
+     "above": true,
+     "quotes": null,
+     "approver": "City commission",
+     "quote": "Awarded by: City Manager ($25,001 to $50,000) City Commission (Over $50,000)",
+     "cite": null,
+     "url": "https://www.miami.gov/Business-Licenses/Doing-Business-with-the-City/Guide-to-Doing-Business-With-the-City-of-Miami",
+     "read": "checked"
     }
    ],
    "disagreements": [],
@@ -744,7 +779,7 @@
      "url": "https://www.miami.gov/Business-Licenses/Doing-Business-with-the-City/Guide-to-Doing-Business-With-the-City-of-Miami",
      "dated": null,
      "saved_as": "research/documents/miami/city-of-miami-guide-to-doing-business-with-the-city-of-miami.html",
-     "read": "once"
+     "read": "checked"
     },
     {
      "label": "City code and charter on purchasing",
@@ -2273,9 +2308,27 @@
      "approver": null
     },
     {
-     "amount": "From $1,000, up to $75,000",
+     "amount": "From $1,000, under $5,000",
      "from": 1000,
      "needs": "Quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "From $5,000, up to $30,000",
+     "from": 5000,
+     "needs": "Three quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $30,000, up to $75,000",
+     "from": 30000,
+     "needs": "Three quotes",
      "set_by": [
       "local"
      ],
@@ -2303,7 +2356,7 @@
      "quote": "Procurements of less than $1,000 are made through Visa Procurement Cards issued to individual City employees.",
      "cite": null,
      "url": "https://www.coralsprings.gov/Government/Departments/Purchasing/Vendor-Handbook",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:csp-quotes",
@@ -2316,7 +2369,33 @@
      "quote": "In Informal Quotation situations, the Purchasing Division obtains quotes by email for small purchases below $5,000.",
      "cite": null,
      "url": "https://www.coralsprings.gov/Government/Departments/Purchasing/Vendor-Handbook",
-     "read": "once"
+     "read": "checked"
+    },
+    {
+     "id": "policy:csp-three",
+     "topic": "amount",
+     "text": "From $5,000 to $30,000, the city gets at least three informal quotes.",
+     "from": 5000,
+     "above": false,
+     "quotes": 3,
+     "approver": null,
+     "quote": "Purchases estimated to cost between $5,000 and $30,000 shall be made upon receipt of not less than three (3) informal quotes.",
+     "cite": null,
+     "url": "https://www.coralsprings.gov/Government/Departments/Purchasing/Vendor-Handbook",
+     "read": "checked"
+    },
+    {
+     "id": "policy:csp-written",
+     "topic": "amount",
+     "text": "Over $30,000 and up to $75,000, it asks at least three suppliers for formal written quotes.",
+     "from": 30000,
+     "above": true,
+     "quotes": 3,
+     "approver": null,
+     "quote": "For purchases over $30,000 but not more than $75,000, a minimum of three (3) different sources of supply are solicited to provide formal written quotations.",
+     "cite": null,
+     "url": "https://www.coralsprings.gov/Government/Departments/Purchasing/Vendor-Handbook",
+     "read": "checked"
     },
     {
      "id": "policy:csp-formal",
@@ -2329,7 +2408,7 @@
      "quote": "For purchases over $75,000, the competitive sealed bidding or competitive sealed proposals method is used.",
      "cite": null,
      "url": "https://www.coralsprings.gov/Government/Departments/Purchasing/Vendor-Handbook",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:csp-commission",
@@ -2342,7 +2421,7 @@
      "quote": "Award of all bids or proposals over $75,000 must be approved by the City Commission.",
      "cite": null,
      "url": "https://www.coralsprings.gov/Government/Departments/Purchasing/Vendor-Handbook",
-     "read": "once"
+     "read": "checked"
     }
    ],
    "disagreements": [],
@@ -2414,7 +2493,7 @@
      "url": "https://www.coralsprings.gov/Government/Departments/Purchasing/Vendor-Handbook",
      "dated": null,
      "saved_as": "research/documents/miami/city-of-coral-springs-vendor-handbook.html",
-     "read": "once"
+     "read": "checked"
     }
    ],
    "waiting": {
@@ -2423,7 +2502,6 @@
    },
    "notes": [],
    "missing": [
-    "The exact words for $5,000 to $75,000. The research reads at least three informal quotes up to $30,000 and nothing above that.",
     "Whether the city can use co-ops."
    ],
    "law": {
@@ -2485,7 +2563,7 @@
      "quote": "$50,000 for goods and services and $100,000 for construction.",
      "cite": null,
      "url": "https://www.wpb.org/Departments/Procurement/Procurement-FAQs",
-     "read": "once"
+     "read": "checked"
     }
    ],
    "disagreements": [],
@@ -2535,7 +2613,7 @@
      "url": "https://www.wpb.org/Departments/Procurement/Procurement-FAQs",
      "dated": null,
      "saved_as": "research/documents/miami/city-of-west-palm-beach-procurement-faqs.html",
-     "read": "once"
+     "read": "checked"
     },
     {
      "label": "City code and charter on purchasing",
@@ -3135,18 +3213,38 @@
    },
    "limits": [
     {
-     "amount": "Any amount",
+     "amount": "Under $2,500",
      "from": 0,
-     "needs": "Not on file: ask purchasing",
-     "set_by": [],
+     "needs": "Quotes",
+     "set_by": [
+      "local"
+     ],
      "approver": "Purchasing director"
+    },
+    {
+     "amount": "From $2,500, under $25,000",
+     "from": 2500,
+     "needs": "Quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": "Purchasing director"
+    },
+    {
+     "amount": "$25,000 or more",
+     "from": 25000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": "City commission"
     }
    ],
    "local_rules": [
     {
      "id": "policy:snr-director",
      "topic": "approve",
-     "text": "For quotes, the purchasing director picks the best offer.",
+     "text": "The purchasing director picks the best quote, up to $24,999.99.",
      "from": null,
      "above": false,
      "quotes": null,
@@ -3154,20 +3252,59 @@
      "quote": "The best offer is determined and authorized by the Purchasing Director.",
      "cite": null,
      "url": "https://www.sunrisefl.gov/departments-services/purchasing/the-procurement-process",
-     "read": "once"
+     "read": "checked"
+    },
+    {
+     "id": "policy:snr-small",
+     "topic": "amount",
+     "text": "Up to $2,499.99, the department asks for written quotes. The page gives no number.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Quotations (not to exceed $2,499.99) Written quotations are requested by the using",
+     "cite": null,
+     "url": "https://www.sunrisefl.gov/departments-services/purchasing/the-procurement-process",
+     "read": "checked"
+    },
+    {
+     "id": "policy:snr-quotes",
+     "topic": "amount",
+     "text": "From $2,500 to $24,999.99, the purchasing division asks for quotes. The page gives no number.",
+     "from": 2500,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Quotations ($2,500 - $24,999.99) Specifications are determined and solicitations made by the Purchasing Division.",
+     "cite": null,
+     "url": "https://www.sunrisefl.gov/departments-services/purchasing/the-procurement-process",
+     "read": "checked"
     },
     {
      "id": "policy:snr-commission",
      "topic": "approve",
-     "text": "For formal bids and proposals, the city commission picks the best offer.",
-     "from": null,
+     "text": "At $25,000 or more, the city commission picks the best offer.",
+     "from": 25000,
      "above": false,
      "quotes": null,
      "approver": "City commission",
      "quote": "The best offer is determined and authorized by the City Commission.",
      "cite": null,
      "url": "https://www.sunrisefl.gov/departments-services/purchasing/the-procurement-process",
-     "read": "once"
+     "read": "checked"
+    },
+    {
+     "id": "policy:snr-formal",
+     "topic": "amount",
+     "text": "At $25,000 or more, the city advertises for sealed bids or proposals.",
+     "from": 25000,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Formal Bids and Proposals (exceeding $24,999.99) Specifications and, if applicable, evaluation criteria are determined. A public notice is placed in a newspaper with general circulation.",
+     "cite": null,
+     "url": "https://www.sunrisefl.gov/departments-services/purchasing/the-procurement-process",
+     "read": "checked"
     }
    ],
    "disagreements": [],
@@ -3239,7 +3376,7 @@
      "url": "https://www.sunrisefl.gov/departments-services/purchasing/the-procurement-process",
      "dated": null,
      "saved_as": "research/documents/miami/city-of-sunrise-the-procurement-process.html",
-     "read": "once"
+     "read": "checked"
     }
    ],
    "waiting": {
@@ -3248,7 +3385,6 @@
    },
    "notes": [],
    "missing": [
-    "The exact words with the amounts. The research reads written quotes up to $24,999.99 and sealed bids above that.",
     "Whether the city can use co-ops."
    ],
    "law": {
@@ -3321,7 +3457,7 @@
      "quote": "we will seek to obtain at least one quotation for goods or services up to $30,000.00.",
      "cite": null,
      "url": "https://www.cityofdoral.com/Departments/Procurement-and-Asset-Management-Department/How-to-do-Business-with-City-of-Doral",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:dor-three",
@@ -3334,7 +3470,7 @@
      "quote": "we will obtain three written quotations for goods or services priced from $30,000.00-$50,000.00.",
      "cite": null,
      "url": "https://www.cityofdoral.com/Departments/Procurement-and-Asset-Management-Department/How-to-do-Business-with-City-of-Doral",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:dor-formal",
@@ -3347,7 +3483,7 @@
      "quote": "Anything in excess of $50,000 must be through the sealed formal bid process.",
      "cite": null,
      "url": "https://www.cityofdoral.com/Departments/Procurement-and-Asset-Management-Department/How-to-do-Business-with-City-of-Doral",
-     "read": "once"
+     "read": "checked"
     }
    ],
    "disagreements": [],
@@ -3430,7 +3566,7 @@
      "url": "https://www.cityofdoral.com/Departments/Procurement-and-Asset-Management-Department/How-to-do-Business-with-City-of-Doral",
      "dated": null,
      "saved_as": "research/documents/miami/city-of-doral-how-to-do-business-with-city-of-doral.html",
-     "read": "once"
+     "read": "checked"
     }
    ],
    "waiting": {
@@ -3682,7 +3818,7 @@
      "quote": "Goods and services costing less than $5,000 may be handled by requesting agencies by any reasonable means.",
      "cite": null,
      "url": "https://www.delraybeachfl.gov/government/city-departments/purchasing/faqs",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:dlr-quotes",
@@ -3695,7 +3831,7 @@
      "quote": "with a minimum of three written quotes",
      "cite": null,
      "url": "https://www.delraybeachfl.gov/government/city-departments/purchasing/faqs",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:dlr-formal",
@@ -3708,7 +3844,7 @@
      "quote": "Goods and services with estimated costs of more than $65,000 require a formal sealed solicitation process.",
      "cite": null,
      "url": "https://www.delraybeachfl.gov/government/city-departments/purchasing/faqs",
-     "read": "once"
+     "read": "checked"
     }
    ],
    "disagreements": [],
@@ -3769,7 +3905,7 @@
      "url": "https://www.delraybeachfl.gov/government/city-departments/purchasing/faqs",
      "dated": null,
      "saved_as": "research/documents/miami/city-of-delray-beach-purchasing-faqs.html",
-     "read": "once"
+     "read": "checked"
     }
    ],
    "waiting": {
@@ -3811,10 +3947,21 @@
    },
    "limits": [
     {
-     "amount": "Up to $65,000",
+     "amount": "Up to $25,000",
      "from": 0,
-     "needs": "Not on file: ask purchasing",
-     "set_by": [],
+     "needs": "No quotes needed",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $25,000, up to $65,000",
+     "from": 25000,
+     "needs": "Three quotes",
+     "set_by": [
+      "local"
+     ],
      "approver": null
     },
     {
@@ -3837,6 +3984,32 @@
      "quotes": null,
      "approver": null,
      "quote": "provided the goods or services are not available through an existing City contract at a lower price.",
+     "cite": null,
+     "url": "https://www.pbgfl.gov/DocumentCenter/View/22084/Procurement-Policy-and-Procedures-Manual--082025",
+     "read": "checked"
+    },
+    {
+     "id": "policy:pbg-small",
+     "topic": "amount",
+     "text": "Up to $25,000, staff buy with the city's purchasing card, at a reasonable price.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Purchases of goods and services that are equal to or less than $25,000 should be made using the City’s purchasing card.",
+     "cite": null,
+     "url": "https://www.pbgfl.gov/DocumentCenter/View/22084/Procurement-Policy-and-Procedures-Manual--082025",
+     "read": "checked"
+    },
+    {
+     "id": "policy:pbg-three",
+     "topic": "amount",
+     "text": "Over $25,000 and up to $65,000, staff ask at least four suppliers and try for three written quotes.",
+     "from": 25000,
+     "above": true,
+     "quotes": 3,
+     "approver": null,
+     "quote": "require a requisition or written request with documentation of best attempts to obtain at least three written quotations as provided below. To ensure a fair and adequate competition, at least four vendors must be solicited.",
      "cite": null,
      "url": "https://www.pbgfl.gov/DocumentCenter/View/22084/Procurement-Policy-and-Procedures-Manual--082025",
      "read": "checked"
@@ -3900,7 +4073,6 @@
    },
    "notes": [],
    "missing": [
-    "The exact words for smaller purchases. The research reads a purchasing card up to $25,000, then three written quotes from at least four suppliers asked.",
     "The dollar line for the city council, which is in Ordinance 13 of 2022."
    ],
    "law": {
@@ -4143,7 +4315,7 @@
      "quote": "The College President or designee must approve all purchases which exceed Category Three.",
      "cite": null,
      "url": "https://www.mdc.edu/procedures/Chapter6/6000.pdf",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:mdcl-coop",
@@ -4217,7 +4389,7 @@
      "url": "https://www.mdc.edu/procedures/Chapter6/6000.pdf",
      "dated": "January 18, 2023",
      "saved_as": "research/documents/miami/miami-dade-college-procedure-6000-procurement-of-goods-and-services.pdf",
-     "read": "once"
+     "read": "checked"
     },
     {
      "label": "Miami Dade College Procurement Process page",
@@ -5881,13 +6053,22 @@
      "approver": null
     },
     {
-     "amount": "Over $150,000",
+     "amount": "Over $150,000, up to $250,000",
      "from": 150000,
      "needs": "A formal bid",
      "set_by": [
       "local"
      ],
      "approver": null
+    },
+    {
+     "amount": "Over $250,000",
+     "from": 250000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": "Governing board"
     }
    ],
    "local_rules": [
@@ -5925,10 +6106,23 @@
      "above": true,
      "quotes": null,
      "approver": null,
-     "quote": "All standard procurements greater than $150,000 require formal solicitation.",
+     "quote": "All standard procurements greater than $150,000 and construction procurements greater than $300,000 require formal solicitation.",
      "cite": null,
      "url": "https://www.sfwmd.gov/sites/default/files/documents/doing_business_with_the_district.pdf",
-     "read": "once"
+     "read": "checked"
+    },
+    {
+     "id": "policy:sfw-board",
+     "topic": "approve",
+     "text": "The governing board approves awards over $250,000. For construction the line is $1,000,000.",
+     "from": 250000,
+     "above": true,
+     "quotes": null,
+     "approver": "Governing board",
+     "quote": "standard procurements greater than $250,000 and construction procurements greater than $1,000,000 require Governing Board approval",
+     "cite": null,
+     "url": "https://www.sfwmd.gov/sites/default/files/documents/doing_business_with_the_district.pdf",
+     "read": "checked"
     }
    ],
    "disagreements": [],
@@ -5987,7 +6181,6 @@
    },
    "notes": [],
    "missing": [
-    "The exact words on the governing board. The research reads its approval starting above $250,000, and above $1,000,000 for construction.",
     "Whether the district can use other governments' contracts."
    ],
    "law": {

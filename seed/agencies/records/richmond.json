@@ -69,7 +69,7 @@
      "quote": "at least one quote from a Supplier",
      "cite": null,
      "url": "https://www.chesterfield.gov/DocumentCenter/View/4712/Chesterfield-County-Procurement-Manual-PDF",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:chf-dept",
@@ -79,10 +79,10 @@
      "above": false,
      "quotes": null,
      "approver": "Department",
-     "quote": "Departments may buy up to $50,000 themselves.",
+     "quote": "Using Departments have Delegated Purchasing Authority to make purchases up to $50,000. All purchases above $50,000 shall be executed by the Procurement Department.",
      "cite": null,
      "url": "https://www.chesterfield.gov/DocumentCenter/View/4712/Chesterfield-County-Procurement-Manual-PDF",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:chf-coop",
@@ -95,7 +95,7 @@
      "quote": "meets the legal and business requirements of the County",
      "cite": null,
      "url": "https://www.chesterfield.gov/DocumentCenter/View/4712/Chesterfield-County-Procurement-Manual-PDF",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:chf-four",
@@ -108,7 +108,7 @@
      "quote": "a minimum of four valid sources, in writing",
      "cite": null,
      "url": "https://www.chesterfield.gov/DocumentCenter/View/4712/Chesterfield-County-Procurement-Manual-PDF",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:chf-director",
@@ -121,7 +121,7 @@
      "quote": "The Procurement Director or designee shall be authorized to award and sign all County Procurement Contracts.",
      "cite": null,
      "url": "https://www.chesterfield.gov/DocumentCenter/View/4712/Chesterfield-County-Procurement-Manual-PDF",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:chf-formal",
@@ -131,10 +131,10 @@
      "above": true,
      "quotes": null,
      "approver": null,
-     "quote": "Purchases above $200,000 (the Small Purchase Limit) need competitive sealed bidding or competitive negotiation.",
+     "quote": "A purchase exceeding the Small Purchase Limit requiring competition through Competitive Sealed Bidding or Competitive Negotiation.",
      "cite": null,
      "url": "https://www.chesterfield.gov/DocumentCenter/View/4712/Chesterfield-County-Procurement-Manual-PDF",
-     "read": "once"
+     "read": "checked"
     }
    ],
    "disagreements": [],
@@ -184,7 +184,7 @@
      "url": "https://www.chesterfield.gov/DocumentCenter/View/4712/Chesterfield-County-Procurement-Manual-PDF",
      "dated": "August 2026",
      "saved_as": "research/documents/richmond/chesterfield-county-chesterfield-county-procurement-manual-august-2026-edition.pdf",
-     "read": "once"
+     "read": "checked"
     }
    ],
    "waiting": null,
@@ -253,7 +253,7 @@
      "quote": "expected to exceed $200,000.00",
      "cite": null,
      "url": "https://henrico.gov/pdfs/countyattorney/Chpt016PublicProcurement.pdf",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:hnr-coop",
@@ -266,7 +266,7 @@
      "quote": "specified that the procurement was a cooperative procurement",
      "cite": null,
      "url": "https://henrico.gov/pdfs/countyattorney/Chpt016PublicProcurement.pdf",
-     "read": "once"
+     "read": "checked"
     }
    ],
    "disagreements": [],
@@ -316,7 +316,7 @@
      "url": "https://henrico.gov/pdfs/countyattorney/Chpt016PublicProcurement.pdf",
      "dated": "May 29, 2024",
      "saved_as": "research/documents/richmond/henrico-county-county-code-chapter-16-public-procurement.pdf",
-     "read": "once"
+     "read": "checked"
     }
    ],
    "waiting": null,
@@ -395,7 +395,7 @@
      "quote": "small purchases (≤ $100,000)",
      "cite": null,
      "url": "http://rva.gov/sites/default/files/2022-12/2023-07%20Procurement%20Services%2012.2.22.pdf",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:ric-formal",
@@ -408,7 +408,7 @@
      "quote": "over $100,000",
      "cite": null,
      "url": "http://rva.gov/sites/default/files/2022-12/2023-07%20Procurement%20Services%2012.2.22.pdf",
-     "read": "once"
+     "read": "checked"
     }
    ],
    "disagreements": [],
@@ -469,7 +469,7 @@
      "url": "http://rva.gov/sites/default/files/2022-12/2023-07%20Procurement%20Services%2012.2.22.pdf",
      "dated": "December 2, 2022",
      "saved_as": "research/documents/richmond/city-of-richmond-city-auditor-report-2023-07-procurement-services.pdf",
-     "read": "once"
+     "read": "checked"
     }
    ],
    "waiting": null,

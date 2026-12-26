@@ -59958,6 +59958,31 @@
   "source": "Washington State Auditor, Buying and Bidding: Essentials for making a purchase",
   "dated": "2026"
  },
+ "route:wad-pud-energy": {
+  "id": "route:wad-pud-energy",
+  "topic": "amount",
+  "text": "Work on clean power, energy storage, transmission or distribution needs no bid contract up to $500,000.",
+  "from": null,
+  "above": false,
+  "quotes": null,
+  "approver": null,
+  "quote": "any work ordered by a district commission for the construction, maintenance, operation, or repair of new or existing nonemitting electric generation, electric generation from a renewable resource, energy storage, or transmission or",
+  "cite": "RCW 54.04.070(3)",
+  "url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/Session%20Laws/Senate/6076-S.SL.pdf",
+  "read": "checked",
+  "name": "Public utility district clean energy, storage and power line work",
+  "layer": "state",
+  "for": [
+   "special_district"
+  ],
+  "only": "Only public utility districts",
+  "to": 500000,
+  "through": true,
+  "conditions": 0,
+  "check": null,
+  "source": "Washington Laws of 2026, chapter 183 (SSB 6076)",
+  "dated": "in effect June 11, 2026"
+ },
  "route:wad-pud-quotes": {
   "id": "route:wad-pud-quotes",
   "topic": "amount",
@@ -60005,6 +60030,56 @@
   "check": null,
   "source": "Washington State Auditor, Buying and Bidding: Essentials for making a purchase",
   "dated": "2026"
+ },
+ "route:wad-pud-works-more": {
+  "id": "route:wad-pud-works-more",
+  "topic": "amount",
+  "text": "A public utility district needs no bid contract for work in more than one trade up to $150,000.",
+  "from": null,
+  "above": false,
+  "quotes": null,
+  "approver": null,
+  "quote": "Any work ordered by a district commission, the estimated cost of which is in excess of $150,000 exclusive of sales tax if more than a single craft or trade is involved with the public works project",
+  "cite": "RCW 54.04.070(2)",
+  "url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/Session%20Laws/Senate/6076-S.SL.pdf",
+  "read": "checked",
+  "name": "Public utility district work in several trades",
+  "layer": "state",
+  "for": [
+   "special_district"
+  ],
+  "only": "Only public utility districts",
+  "to": 150000,
+  "through": true,
+  "conditions": 0,
+  "check": null,
+  "source": "Washington Laws of 2026, chapter 183 (SSB 6076)",
+  "dated": "in effect June 11, 2026"
+ },
+ "route:wad-pud-works-one": {
+  "id": "route:wad-pud-works-one",
+  "topic": "amount",
+  "text": "A public utility district needs no bid contract for work in one trade up to $75,500.",
+  "from": null,
+  "above": false,
+  "quotes": null,
+  "approver": null,
+  "quote": "a public works project in excess of $75,500 exclusive of sales tax if only a single craft or trade is involved with the public works project, shall be by contract.",
+  "cite": "RCW 54.04.070(2)",
+  "url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/Session%20Laws/Senate/6076-S.SL.pdf",
+  "read": "checked",
+  "name": "Public utility district work in one trade",
+  "layer": "state",
+  "for": [
+   "special_district"
+  ],
+  "only": "Only public utility districts",
+  "to": 75500,
+  "through": true,
+  "conditions": 0,
+  "check": null,
+  "source": "Washington Laws of 2026, chapter 183 (SSB 6076)",
+  "dated": "in effect June 11, 2026"
  },
  "route:wad-water-quotes": {
   "id": "route:wad-water-quotes",

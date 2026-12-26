@@ -209,7 +209,7 @@
      "quote": "The Financial Management Policy requires that 3 quotes are obtained.",
      "cite": null,
      "url": "https://www.killeentexas.gov/627/How-to-do-Business-with-the-City",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:kil-coop",
@@ -222,7 +222,7 @@
      "quote": "on a cooperative contract",
      "cite": null,
      "url": "https://www.killeentexas.gov/627/How-to-do-Business-with-the-City",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:kil-formal",
@@ -235,7 +235,7 @@
      "quote": "Requires a Bid, RFP or RFQ and City Council approval.",
      "cite": null,
      "url": "https://www.killeentexas.gov/627/How-to-do-Business-with-the-City",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:kil-council",
@@ -248,7 +248,7 @@
      "quote": "Requires a Bid, RFP or RFQ and City Council approval.",
      "cite": null,
      "url": "https://www.killeentexas.gov/627/How-to-do-Business-with-the-City",
-     "read": "once"
+     "read": "checked"
     }
    ],
    "disagreements": [],
@@ -320,7 +320,7 @@
      "url": "https://www.killeentexas.gov/627/How-to-do-Business-with-the-City",
      "dated": "August 2, 2022",
      "saved_as": "research/documents/killeen-temple/city-of-killeen-doing-business-with-killeen-council-presentation-august-2-2022.pdf",
-     "read": "once"
+     "read": "checked"
     }
    ],
    "waiting": null,

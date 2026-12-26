@@ -1,11 +1,10 @@
 // Everything Agora has compiled, counted for /data. Every number is worked out from the files themselves when the site is
 // built, so a metro, a law or a contract list that lands is on the page with the next deploy and nothing here is typed by
-// hand. It counts and never decides: which rules reach an agency comes from rulesReaching(). Server only.
+// hand. The documents and the raw research stay out of the deployed app, so what they hold is counted beforehand, by
+// `npm run index:documents`, into seed/documents-held.json: never read those folders here, or the live build fails. It counts and never decides: which rules reach an agency comes from rulesReaching(). Server only.
 
-import { existsSync, readdirSync, readFileSync } from "node:fs";
-import { join } from "node:path";
-import { heldDocuments } from "@/scripts/document-index-build";
-import { readTable } from "@/scripts/research-tables";
+import type { HeldSummary, Received } from "@/scripts/document-index-build";
+import held from "@/seed/documents-held.json";
 import { govSlug } from "./buy-routes";
 import { catalogIndex } from "./catalog";
 import { SEED_COOPS } from "./coops";
@@ -98,31 +97,8 @@ function mark(m: { state: string }, name: string, entity: EntityType, held: Loca
   };
 }
 
-interface Received {
-  name: string;
-  states: string[];
-  agencies: { name: string; type: string; quotes: number; documents: number }[];
-}
-/** Metro research that is stored in research/received/, whether or not it is loaded yet. The fullest copy of each area. */
-function receivedMetros(): Received[] {
-  const top = join(process.cwd(), "research/received");
-  if (!existsSync(top)) return [];
-  const byName = new Map(allStateRules().map((s) => [s.state, s.code]));
-  byName.set("District of Columbia", "DC");
-  const out = new Map<string, Received>();
-  for (const f of readdirSync(top, { recursive: true, encoding: "utf8" }).filter((x) => /Buying Rules by Agency\.json$/.test(x)).sort()) {
-    const j = JSON.parse(readFileSync(join(top, f), "utf8")) as { metro?: string; federal_and_state?: { layer?: string }[]; agencies?: { agency: string; type?: string; exact_quotes?: unknown[] }[]; documents?: { agency?: string }[] };
-    if (!j.metro || !j.agencies) continue;
-    const states = [...new Set((j.federal_and_state ?? []).flatMap((x) => byName.get(x.layer ?? "") ?? (/\bDistrict of Columbia\b|^DC\b/.test(x.layer ?? "") ? "DC" : [])))];
-    const had = out.get(plain(j.metro));
-    if (had && had.agencies.length >= j.agencies.length) continue;
-    out.set(plain(j.metro), {
-      name: j.metro, states,
-      agencies: j.agencies.map((a) => ({ name: a.agency, type: a.type ?? "", quotes: a.exact_quotes?.length ?? 0, documents: j.documents?.filter((d) => d.agency === a.agency).length ?? 0 })),
-    });
-  }
-  return [...out.values()];
-}
+/** What `npm run index:documents` counted in the folders the deployed app leaves out (.dockerignore). */
+const HELD = held as HeldSummary;
 
 const ORDER: Stage[] = ["checked", "once", "waiting", "nothing", "received"];
 const sorted = (xs: AgencyMark[]) => xs.sort((a, b) => ORDER.indexOf(a.stage) - ORDER.indexOf(b.stage) || b.local + b.waiting - (a.local + a.waiting) || a.name.localeCompare(b.name));
@@ -211,14 +187,9 @@ export function compiled(): Compiled {
   if (kept) return kept;
   const again = new Set(Object.values(SAME).flat());
   const rules = rulebook().filter((r) => counts(r) && !(r.key.startsWith("route:") && again.has(r.id)));
-  const { metros, elsewhere } = metroMarks(receivedMetros());
+  const { metros, elsewhere } = metroMarks(HELD.received);
   const marks = [...metros.flatMap((m) => m.agencies), ...elsewhere];
   const stage = (s: Stage) => marks.filter((a) => a.stage === s).length;
-
-  const held = heldDocuments();
-  const table = join(process.cwd(), "research/document-links.csv");
-  const links = existsSync(table) ? readTable(table) : [];
-  const saved = new Set(links.map((l) => l.kept_at).filter((p) => p.startsWith("research/documents/")));
 
   const listed = new Map<string, Set<string>>();
   const put = (coop: string, gov: string) => (listed.get(coop) ?? listed.set(coop, new Set()).get(coop)!).add(gov);
@@ -230,7 +201,7 @@ export function compiled(): Compiled {
       code, name,
       rules: rules.filter((r) => r.reach.state === code).length,
       agencies: new Set(rules.filter((r) => r.layer === "local" && r.reach.state === code).map((r) => heldPolicy({ name: r.reach.gov!, state: code })?.agency ?? r.reach.gov)).size,
-      documents: held.filter((d) => d.state === code).length,
+      documents: HELD.states[code] ?? 0,
       governments: rows.length,
       listed: rows.filter((r) => r.coops.some((c) => c.listed)).length,
       metros: metros.filter((m) => m.states.includes(code)).map((m) => m.name),
@@ -258,7 +229,7 @@ export function compiled(): Compiled {
     agencies: { read: stage("checked") + stage("once"), checked: stage("checked"), waiting: stage("waiting"), nothing: stage("nothing"), received: stage("received") },
     metros, elsewhere, states,
     bids: bidSteps(),
-    documents: { used: held.filter((d) => d.read).length, held: held.length, saved: saved.size, open: links.filter((l) => l.saved !== "yes" && (l.sort === "file" || l.sort === "page")).length, person: links.filter((l) => l.saved !== "yes" && l.sort === "person").length },
+    documents: HELD.documents,
     programs,
     contracts: { total: contracts.length, suppliers: new Set(contracts.map((c) => c.supplier)).size, programs: byProgram.size },
     governments: { total: directorySize(), listed: states.reduce((n, s) => n + s.listed, 0) },

@@ -134,7 +134,7 @@
      "label": "Allegheny County Supplier’s Guide",
      "url": "https://www.alleghenycounty.us/files/assets/county/v/2/projects-and-initiatives/bids-and-solicitations/documents/suppliers-guide.pdf",
      "dated": "May 12, 2020",
-     "saved_as": null,
+     "saved_as": "seed/rules/source/pa-allegheny-county-suppliers-guide-to-purchasing.pdf",
      "read": "checked"
     }
    ],
@@ -210,7 +210,7 @@
      "quote": "for one-time purchases of commodities or nonprofessional services under $30,000",
      "cite": null,
      "url": "https://www.pittsburghpa.gov/files/assets/city/v/1/controller/documents/25256_waivers__contracts_report_final_with_cover_1.pdf",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:ptc-formal",
@@ -223,7 +223,7 @@
      "quote": "in an amount in excess of $30,000 shall be awarded only after proposals have been advertised on Beacon",
      "cite": null,
      "url": "https://www.pittsburghpa.gov/files/assets/city/v/1/controller/documents/25256_waivers__contracts_report_final_with_cover_1.pdf",
-     "read": "once"
+     "read": "checked"
     }
    ],
    "disagreements": [],
@@ -284,7 +284,7 @@
      "url": "https://www.pittsburghpa.gov/files/assets/city/v/1/controller/documents/25256_waivers__contracts_report_final_with_cover_1.pdf",
      "dated": "June 2024",
      "saved_as": "research/documents/pittsburgh/city-of-pittsburgh-city-contracting-and-waiver-procedures-city-controller-special-report.pdf",
-     "read": "once"
+     "read": "checked"
     }
    ],
    "waiting": null,

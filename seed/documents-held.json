@@ -1,0 +1,4187 @@
+{
+ "documents": {
+  "used": 723,
+  "held": 814,
+  "saved": 2265,
+  "open": 864,
+  "person": 2258
+ },
+ "states": {
+  "AK": 10,
+  "AL": 7,
+  "AR": 19,
+  "CO": 54,
+  "TX": 142,
+  "GA": 18,
+  "IL": 26,
+  "IN": 10,
+  "KS": 12,
+  "MS": 9,
+  "NH": 6,
+  "NM": 11,
+  "OH": 24,
+  "PA": 14,
+  "AZ": 51,
+  "TN": 12,
+  "WI": 14,
+  "MA": 7,
+  "MI": 9,
+  "CA": 47,
+  "MT": 7,
+  "UT": 10,
+  "NY": 11,
+  "CT": 6,
+  "FL": 29,
+  "MO": 7,
+  "NJ": 12,
+  "DE": 7,
+  "HI": 8,
+  "IA": 19,
+  "KY": 7,
+  "LA": 10,
+  "MD": 13,
+  "MN": 11,
+  "ND": 18,
+  "NE": 3,
+  "OK": 17,
+  "SC": 6,
+  "US": 17,
+  "VT": 2,
+  "WV": 11,
+  "WY": 13,
+  "PR": 4,
+  "DC": 5,
+  "ID": 5,
+  "NV": 5,
+  "OR": 12,
+  "VA": 7,
+  "WA": 17,
+  "ME": 3,
+  "NC": 3,
+  "RI": 5,
+  "SD": 2
+ },
+ "received": [
+  {
+   "name": "Austin",
+   "states": [
+    "TX"
+   ],
+   "agencies": [
+    {
+     "name": "City of Austin",
+     "type": "city",
+     "quotes": 4,
+     "documents": 6
+    },
+    {
+     "name": "Travis County",
+     "type": "county",
+     "quotes": 4,
+     "documents": 2
+    },
+    {
+     "name": "Williamson County",
+     "type": "county",
+     "quotes": 0,
+     "documents": 8
+    },
+    {
+     "name": "Austin Independent School District",
+     "type": "school district",
+     "quotes": 4,
+     "documents": 4
+    },
+    {
+     "name": "Capital Metropolitan Transportation Authority (CapMetro)",
+     "type": "transit",
+     "quotes": 0,
+     "documents": 3
+    }
+   ]
+  },
+  {
+   "name": "Boston",
+   "states": [
+    "MA",
+    "NH"
+   ],
+   "agencies": [
+    {
+     "name": "City of Boston",
+     "type": "city",
+     "quotes": 2,
+     "documents": 4
+    },
+    {
+     "name": "City of Cambridge",
+     "type": "city",
+     "quotes": 3,
+     "documents": 4
+    },
+    {
+     "name": "Rockingham County",
+     "type": "county",
+     "quotes": 0,
+     "documents": 2
+    },
+    {
+     "name": "Boston Public Schools",
+     "type": "school district",
+     "quotes": 2,
+     "documents": 1
+    },
+    {
+     "name": "Massachusetts Bay Transportation Authority (MBTA)",
+     "type": "transit",
+     "quotes": 0,
+     "documents": 2
+    }
+   ]
+  },
+  {
+   "name": "Charlotte",
+   "states": [
+    "NC",
+    "SC"
+   ],
+   "agencies": [
+    {
+     "name": "City of Charlotte",
+     "type": "city",
+     "quotes": 4,
+     "documents": 4
+    },
+    {
+     "name": "Mecklenburg County",
+     "type": "county",
+     "quotes": 0,
+     "documents": 1
+    },
+    {
+     "name": "York County",
+     "type": "county",
+     "quotes": 0,
+     "documents": 4
+    },
+    {
+     "name": "Union County",
+     "type": "county",
+     "quotes": 5,
+     "documents": 5
+    },
+    {
+     "name": "Charlotte-Mecklenburg Schools",
+     "type": "school district",
+     "quotes": 0,
+     "documents": 1
+    }
+   ]
+  },
+  {
+   "name": "Detroit",
+   "states": [
+    "MI"
+   ],
+   "agencies": [
+    {
+     "name": "City of Detroit",
+     "type": "city",
+     "quotes": 5,
+     "documents": 7
+    },
+    {
+     "name": "Wayne County",
+     "type": "county",
+     "quotes": 4,
+     "documents": 3
+    },
+    {
+     "name": "Oakland County",
+     "type": "county",
+     "quotes": 0,
+     "documents": 10
+    },
+    {
+     "name": "Detroit Public Schools Community District",
+     "type": "school district",
+     "quotes": 3,
+     "documents": 3
+    },
+    {
+     "name": "Wayne County Airport Authority",
+     "type": "airport",
+     "quotes": 5,
+     "documents": 3
+    }
+   ]
+  },
+  {
+   "name": "Minneapolis-St. Paul",
+   "states": [
+    "MN"
+   ],
+   "agencies": [
+    {
+     "name": "City of Minneapolis",
+     "type": "city",
+     "quotes": 3,
+     "documents": 7
+    },
+    {
+     "name": "City of Saint Paul",
+     "type": "city",
+     "quotes": 3,
+     "documents": 5
+    },
+    {
+     "name": "Hennepin County",
+     "type": "county",
+     "quotes": 2,
+     "documents": 7
+    },
+    {
+     "name": "Minneapolis Public Schools",
+     "type": "school district",
+     "quotes": 0,
+     "documents": 2
+    },
+    {
+     "name": "Metropolitan Council (Metro Transit)",
+     "type": "regional council",
+     "quotes": 4,
+     "documents": 3
+    }
+   ]
+  },
+  {
+   "name": "New York",
+   "states": [
+    "NY",
+    "NJ"
+   ],
+   "agencies": [
+    {
+     "name": "City of New York",
+     "type": "city",
+     "quotes": 4,
+     "documents": 12
+    },
+    {
+     "name": "City of Jersey City",
+     "type": "city",
+     "quotes": 3,
+     "documents": 3
+    },
+    {
+     "name": "Hudson County",
+     "type": "county",
+     "quotes": 0,
+     "documents": 0
+    },
+    {
+     "name": "Nassau County",
+     "type": "county",
+     "quotes": 0,
+     "documents": 6
+    },
+    {
+     "name": "New York City Department of Education",
+     "type": "school district",
+     "quotes": 0,
+     "documents": 1
+    },
+    {
+     "name": "Metropolitan Transportation Authority",
+     "type": "transit",
+     "quotes": 4,
+     "documents": 7
+    },
+    {
+     "name": "Port Authority of New York and New Jersey",
+     "type": "port",
+     "quotes": 4,
+     "documents": 5
+    }
+   ]
+  },
+  {
+   "name": "Philadelphia",
+   "states": [
+    "PA",
+    "DE"
+   ],
+   "agencies": [
+    {
+     "name": "City of Philadelphia",
+     "type": "city and county",
+     "quotes": 0,
+     "documents": 10
+    },
+    {
+     "name": "Montgomery County",
+     "type": "county",
+     "quotes": 0,
+     "documents": 2
+    },
+    {
+     "name": "New Castle County",
+     "type": "county",
+     "quotes": 3,
+     "documents": 3
+    },
+    {
+     "name": "School District of Philadelphia",
+     "type": "school district",
+     "quotes": 4,
+     "documents": 10
+    },
+    {
+     "name": "SEPTA",
+     "type": "transit",
+     "quotes": 0,
+     "documents": 5
+    }
+   ]
+  },
+  {
+   "name": "San Antonio",
+   "states": [
+    "TX"
+   ],
+   "agencies": [
+    {
+     "name": "City of San Antonio",
+     "type": "city",
+     "quotes": 4,
+     "documents": 7
+    },
+    {
+     "name": "City of New Braunfels",
+     "type": "city",
+     "quotes": 8,
+     "documents": 6
+    },
+    {
+     "name": "Bexar County",
+     "type": "county",
+     "quotes": 0,
+     "documents": 6
+    },
+    {
+     "name": "Northside Independent School District",
+     "type": "school district",
+     "quotes": 0,
+     "documents": 3
+    },
+    {
+     "name": "VIA Metropolitan Transit",
+     "type": "transit",
+     "quotes": 0,
+     "documents": 0
+    }
+   ]
+  },
+  {
+   "name": "San Francisco",
+   "states": [
+    "CA"
+   ],
+   "agencies": [
+    {
+     "name": "City of Oakland",
+     "type": "city",
+     "quotes": 3,
+     "documents": 2
+    },
+    {
+     "name": "City and County of San Francisco",
+     "type": "city and county",
+     "quotes": 5,
+     "documents": 9
+    },
+    {
+     "name": "Alameda County",
+     "type": "county",
+     "quotes": 0,
+     "documents": 3
+    },
+    {
+     "name": "San Francisco Unified School District",
+     "type": "school district",
+     "quotes": 3,
+     "documents": 5
+    },
+    {
+     "name": "San Francisco Bay Area Rapid Transit District (BART)",
+     "type": "transit",
+     "quotes": 4,
+     "documents": 5
+    }
+   ]
+  },
+  {
+   "name": "Seattle",
+   "states": [
+    "WA"
+   ],
+   "agencies": [
+    {
+     "name": "City of Seattle",
+     "type": "city",
+     "quotes": 4,
+     "documents": 6
+    },
+    {
+     "name": "City of Tacoma",
+     "type": "city",
+     "quotes": 0,
+     "documents": 4
+    },
+    {
+     "name": "King County",
+     "type": "county",
+     "quotes": 0,
+     "documents": 8
+    },
+    {
+     "name": "Seattle Public Schools",
+     "type": "school district",
+     "quotes": 2,
+     "documents": 8
+    },
+    {
+     "name": "Sound Transit",
+     "type": "transit",
+     "quotes": 6,
+     "documents": 7
+    }
+   ]
+  },
+  {
+   "name": "Tampa",
+   "states": [
+    "FL"
+   ],
+   "agencies": [
+    {
+     "name": "City of Tampa",
+     "type": "city",
+     "quotes": 4,
+     "documents": 3
+    },
+    {
+     "name": "City of St. Petersburg",
+     "type": "city",
+     "quotes": 0,
+     "documents": 3
+    },
+    {
+     "name": "Hillsborough County",
+     "type": "county",
+     "quotes": 4,
+     "documents": 14
+    },
+    {
+     "name": "Pinellas County",
+     "type": "county",
+     "quotes": 4,
+     "documents": 7
+    },
+    {
+     "name": "Hillsborough County Public Schools",
+     "type": "school district",
+     "quotes": 6,
+     "documents": 2
+    }
+   ]
+  },
+  {
+   "name": "Washington DC",
+   "states": [
+    "VA",
+    "MD"
+   ],
+   "agencies": [
+    {
+     "name": "District of Columbia (Office of Contracting and Procurement)",
+     "type": "city and county",
+     "quotes": 3,
+     "documents": 6
+    },
+    {
+     "name": "Fairfax County",
+     "type": "county",
+     "quotes": 7,
+     "documents": 8
+    },
+    {
+     "name": "Montgomery County",
+     "type": "county",
+     "quotes": 0,
+     "documents": 10
+    },
+    {
+     "name": "Prince George's County",
+     "type": "county",
+     "quotes": 2,
+     "documents": 10
+    },
+    {
+     "name": "Fairfax County Public Schools",
+     "type": "school district",
+     "quotes": 8,
+     "documents": 3
+    },
+    {
+     "name": "Washington Metropolitan Area Transit Authority (WMATA)",
+     "type": "transit",
+     "quotes": 1,
+     "documents": 5
+    }
+   ]
+  },
+  {
+   "name": "Baltimore",
+   "states": [
+    "MD"
+   ],
+   "agencies": [
+    {
+     "name": "City of Baltimore",
+     "type": "city",
+     "quotes": 2,
+     "documents": 13
+    },
+    {
+     "name": "Baltimore County",
+     "type": "county",
+     "quotes": 2,
+     "documents": 3
+    },
+    {
+     "name": "Anne Arundel County",
+     "type": "county",
+     "quotes": 3,
+     "documents": 7
+    },
+    {
+     "name": "Howard County",
+     "type": "county",
+     "quotes": 3,
+     "documents": 3
+    },
+    {
+     "name": "Baltimore City Public Schools",
+     "type": "school district",
+     "quotes": 0,
+     "documents": 2
+    }
+   ]
+  },
+  {
+   "name": "Buffalo",
+   "states": [
+    "NY"
+   ],
+   "agencies": [
+    {
+     "name": "City of Buffalo",
+     "type": "city",
+     "quotes": 3,
+     "documents": 2
+    },
+    {
+     "name": "Town of Amherst",
+     "type": "city",
+     "quotes": 6,
+     "documents": 2
+    },
+    {
+     "name": "Erie County",
+     "type": "county",
+     "quotes": 2,
+     "documents": 2
+    },
+    {
+     "name": "Buffalo Public Schools",
+     "type": "school district",
+     "quotes": 0,
+     "documents": 5
+    },
+    {
+     "name": "Niagara Frontier Transportation Authority",
+     "type": "transit",
+     "quotes": 7,
+     "documents": 6
+    }
+   ]
+  },
+  {
+   "name": "Cincinnati",
+   "states": [
+    "OH",
+    "KY"
+   ],
+   "agencies": [
+    {
+     "name": "City of Cincinnati",
+     "type": "city",
+     "quotes": 5,
+     "documents": 6
+    },
+    {
+     "name": "Hamilton County, Ohio",
+     "type": "county",
+     "quotes": 5,
+     "documents": 3
+    },
+    {
+     "name": "Kenton County, Kentucky",
+     "type": "county",
+     "quotes": 0,
+     "documents": 7
+    },
+    {
+     "name": "Cincinnati Public Schools",
+     "type": "school district",
+     "quotes": 0,
+     "documents": 5
+    },
+    {
+     "name": "Metro (Southwest Ohio Regional Transit Authority)",
+     "type": "transit",
+     "quotes": 0,
+     "documents": 4
+    }
+   ]
+  },
+  {
+   "name": "Cleveland",
+   "states": [
+    "OH"
+   ],
+   "agencies": [
+    {
+     "name": "City of Cleveland",
+     "type": "city",
+     "quotes": 4,
+     "documents": 5
+    },
+    {
+     "name": "Cuyahoga County",
+     "type": "county",
+     "quotes": 0,
+     "documents": 4
+    },
+    {
+     "name": "Cleveland Metropolitan School District",
+     "type": "school district",
+     "quotes": 2,
+     "documents": 6
+    },
+    {
+     "name": "Greater Cleveland Regional Transit Authority",
+     "type": "transit",
+     "quotes": 3,
+     "documents": 5
+    },
+    {
+     "name": "Northeast Ohio Regional Sewer District",
+     "type": "water",
+     "quotes": 2,
+     "documents": 6
+    }
+   ]
+  },
+  {
+   "name": "Indianapolis",
+   "states": [
+    "IN"
+   ],
+   "agencies": [
+    {
+     "name": "City of Indianapolis and Marion County",
+     "type": "city and county",
+     "quotes": 0,
+     "documents": 4
+    },
+    {
+     "name": "Hamilton County, Indiana",
+     "type": "county",
+     "quotes": 0,
+     "documents": 0
+    },
+    {
+     "name": "Indianapolis Public Schools",
+     "type": "school district",
+     "quotes": 0,
+     "documents": 1
+    },
+    {
+     "name": "IndyGo (Indianapolis Public Transportation Corporation)",
+     "type": "transit",
+     "quotes": 2,
+     "documents": 8
+    },
+    {
+     "name": "Indianapolis Airport Authority",
+     "type": "airport",
+     "quotes": 0,
+     "documents": 2
+    }
+   ]
+  },
+  {
+   "name": "Jacksonville",
+   "states": [
+    "FL"
+   ],
+   "agencies": [
+    {
+     "name": "City of Jacksonville and Duval County",
+     "type": "city and county",
+     "quotes": 4,
+     "documents": 6
+    },
+    {
+     "name": "St. Johns County",
+     "type": "county",
+     "quotes": 4,
+     "documents": 7
+    },
+    {
+     "name": "Duval County Public Schools",
+     "type": "school district",
+     "quotes": 0,
+     "documents": 5
+    },
+    {
+     "name": "Jacksonville Transportation Authority",
+     "type": "transit",
+     "quotes": 5,
+     "documents": 3
+    },
+    {
+     "name": "JEA",
+     "type": "other",
+     "quotes": 0,
+     "documents": 10
+    }
+   ]
+  },
+  {
+   "name": "Kansas City",
+   "states": [
+    "MO",
+    "KS"
+   ],
+   "agencies": [
+    {
+     "name": "City of Kansas City, Missouri",
+     "type": "city",
+     "quotes": 0,
+     "documents": 9
+    },
+    {
+     "name": "Jackson County, Missouri",
+     "type": "county",
+     "quotes": 6,
+     "documents": 2
+    },
+    {
+     "name": "Johnson County, Kansas",
+     "type": "county",
+     "quotes": 0,
+     "documents": 5
+    },
+    {
+     "name": "Kansas City Public Schools",
+     "type": "school district",
+     "quotes": 0,
+     "documents": 2
+    },
+    {
+     "name": "Kansas City Area Transportation Authority",
+     "type": "transit",
+     "quotes": 0,
+     "documents": 5
+    }
+   ]
+  },
+  {
+   "name": "Las Vegas",
+   "states": [
+    "NV"
+   ],
+   "agencies": [
+    {
+     "name": "City of Las Vegas",
+     "type": "city",
+     "quotes": 0,
+     "documents": 3
+    },
+    {
+     "name": "City of Henderson",
+     "type": "city",
+     "quotes": 0,
+     "documents": 1
+    },
+    {
+     "name": "Clark County",
+     "type": "county",
+     "quotes": 1,
+     "documents": 6
+    },
+    {
+     "name": "Clark County School District",
+     "type": "school district",
+     "quotes": 3,
+     "documents": 9
+    },
+    {
+     "name": "Regional Transportation Commission of Southern Nevada",
+     "type": "transit",
+     "quotes": 0,
+     "documents": 0
+    }
+   ]
+  },
+  {
+   "name": "Milwaukee",
+   "states": [
+    "WI"
+   ],
+   "agencies": [
+    {
+     "name": "City of Milwaukee",
+     "type": "city",
+     "quotes": 3,
+     "documents": 8
+    },
+    {
+     "name": "Milwaukee County",
+     "type": "county",
+     "quotes": 0,
+     "documents": 4
+    },
+    {
+     "name": "Waukesha County",
+     "type": "county",
+     "quotes": 5,
+     "documents": 7
+    },
+    {
+     "name": "Milwaukee Public Schools",
+     "type": "school district",
+     "quotes": 5,
+     "documents": 2
+    },
+    {
+     "name": "Milwaukee Metropolitan Sewerage District",
+     "type": "special district",
+     "quotes": 0,
+     "documents": 8
+    }
+   ]
+  },
+  {
+   "name": "Nashville",
+   "states": [
+    "TN"
+   ],
+   "agencies": [
+    {
+     "name": "City of Murfreesboro",
+     "type": "city",
+     "quotes": 0,
+     "documents": 0
+    },
+    {
+     "name": "Metropolitan Government of Nashville and Davidson County",
+     "type": "city and county",
+     "quotes": 5,
+     "documents": 7
+    },
+    {
+     "name": "Williamson County",
+     "type": "county",
+     "quotes": 0,
+     "documents": 5
+    },
+    {
+     "name": "Metro Nashville Public Schools",
+     "type": "school district",
+     "quotes": 1,
+     "documents": 5
+    },
+    {
+     "name": "Metropolitan Nashville Airport Authority",
+     "type": "airport",
+     "quotes": 5,
+     "documents": 2
+    }
+   ]
+  },
+  {
+   "name": "New Orleans",
+   "states": [
+    "LA"
+   ],
+   "agencies": [
+    {
+     "name": "City of New Orleans",
+     "type": "city",
+     "quotes": 3,
+     "documents": 11
+    },
+    {
+     "name": "Jefferson Parish",
+     "type": "county",
+     "quotes": 5,
+     "documents": 6
+    },
+    {
+     "name": "Orleans Parish School Board (NOLA Public Schools)",
+     "type": "school district",
+     "quotes": 7,
+     "documents": 3
+    },
+    {
+     "name": "New Orleans Regional Transit Authority",
+     "type": "transit",
+     "quotes": 0,
+     "documents": 3
+    },
+    {
+     "name": "Sewerage and Water Board of New Orleans",
+     "type": "water",
+     "quotes": 4,
+     "documents": 3
+    }
+   ]
+  },
+  {
+   "name": "Pittsburgh",
+   "states": [
+    "PA"
+   ],
+   "agencies": [
+    {
+     "name": "City of Pittsburgh",
+     "type": "city",
+     "quotes": 0,
+     "documents": 6
+    },
+    {
+     "name": "Allegheny County",
+     "type": "county",
+     "quotes": 4,
+     "documents": 8
+    },
+    {
+     "name": "Pittsburgh Public Schools",
+     "type": "school district",
+     "quotes": 0,
+     "documents": 0
+    },
+    {
+     "name": "Pittsburgh Regional Transit",
+     "type": "transit",
+     "quotes": 0,
+     "documents": 2
+    },
+    {
+     "name": "Allegheny County Airport Authority",
+     "type": "airport",
+     "quotes": 0,
+     "documents": 1
+    }
+   ]
+  },
+  {
+   "name": "Columbus",
+   "states": [
+    "OH"
+   ],
+   "agencies": [
+    {
+     "name": "City of Columbus",
+     "type": "city",
+     "quotes": 0,
+     "documents": 6
+    },
+    {
+     "name": "Franklin County",
+     "type": "county",
+     "quotes": 0,
+     "documents": 4
+    },
+    {
+     "name": "Columbus City Schools",
+     "type": "school district",
+     "quotes": 0,
+     "documents": 5
+    },
+    {
+     "name": "Central Ohio Transit Authority",
+     "type": "transit",
+     "quotes": 0,
+     "documents": 3
+    },
+    {
+     "name": "Columbus Regional Airport Authority",
+     "type": "airport",
+     "quotes": 0,
+     "documents": 3
+    }
+   ]
+  },
+  {
+   "name": "Oklahoma City",
+   "states": [
+    "OK"
+   ],
+   "agencies": [
+    {
+     "name": "City of Oklahoma City",
+     "type": "city",
+     "quotes": 4,
+     "documents": 3
+    },
+    {
+     "name": "City of Norman",
+     "type": "city",
+     "quotes": 0,
+     "documents": 1
+    },
+    {
+     "name": "Oklahoma County",
+     "type": "county",
+     "quotes": 2,
+     "documents": 5
+    },
+    {
+     "name": "Oklahoma City Public Schools",
+     "type": "school district",
+     "quotes": 2,
+     "documents": 4
+    },
+    {
+     "name": "EMBARK (Central Oklahoma Transportation and Parking Authority)",
+     "type": "transit",
+     "quotes": 0,
+     "documents": 2
+    }
+   ]
+  },
+  {
+   "name": "Orlando",
+   "states": [
+    "FL"
+   ],
+   "agencies": [
+    {
+     "name": "City of Orlando",
+     "type": "city",
+     "quotes": 0,
+     "documents": 4
+    },
+    {
+     "name": "Orange County FL",
+     "type": "county",
+     "quotes": 5,
+     "documents": 6
+    },
+    {
+     "name": "Osceola County",
+     "type": "county",
+     "quotes": 5,
+     "documents": 6
+    },
+    {
+     "name": "Orange County Public Schools",
+     "type": "school district",
+     "quotes": 0,
+     "documents": 5
+    },
+    {
+     "name": "LYNX (Central Florida Regional Transportation Authority)",
+     "type": "transit",
+     "quotes": 7,
+     "documents": 5
+    }
+   ]
+  },
+  {
+   "name": "Portland",
+   "states": [
+    "OR"
+   ],
+   "agencies": [
+    {
+     "name": "City of Portland",
+     "type": "city",
+     "quotes": 4,
+     "documents": 10
+    },
+    {
+     "name": "Multnomah County",
+     "type": "county",
+     "quotes": 7,
+     "documents": 9
+    },
+    {
+     "name": "Washington County",
+     "type": "county",
+     "quotes": 5,
+     "documents": 1
+    },
+    {
+     "name": "Portland Public Schools",
+     "type": "school district",
+     "quotes": 3,
+     "documents": 10
+    },
+    {
+     "name": "TriMet",
+     "type": "transit",
+     "quotes": 4,
+     "documents": 7
+    }
+   ]
+  },
+  {
+   "name": "Providence",
+   "states": [
+    "RI",
+    "MA"
+   ],
+   "agencies": [
+    {
+     "name": "City of Providence",
+     "type": "city",
+     "quotes": 1,
+     "documents": 4
+    },
+    {
+     "name": "City of Warwick",
+     "type": "city",
+     "quotes": 0,
+     "documents": 2
+    },
+    {
+     "name": "City of Fall River",
+     "type": "city",
+     "quotes": 4,
+     "documents": 5
+    },
+    {
+     "name": "Providence Public Schools",
+     "type": "school district",
+     "quotes": 0,
+     "documents": 2
+    },
+    {
+     "name": "Rhode Island Public Transit Authority",
+     "type": "transit",
+     "quotes": 2,
+     "documents": 2
+    }
+   ]
+  },
+  {
+   "name": "Raleigh",
+   "states": [
+    "NC"
+   ],
+   "agencies": [
+    {
+     "name": "City of Raleigh",
+     "type": "city",
+     "quotes": 4,
+     "documents": 2
+    },
+    {
+     "name": "Town of Cary",
+     "type": "city",
+     "quotes": 3,
+     "documents": 5
+    },
+    {
+     "name": "Wake County",
+     "type": "county",
+     "quotes": 0,
+     "documents": 3
+    },
+    {
+     "name": "Wake County Public School System",
+     "type": "school district",
+     "quotes": 1,
+     "documents": 3
+    },
+    {
+     "name": "Raleigh-Durham Airport Authority",
+     "type": "airport",
+     "quotes": 0,
+     "documents": 2
+    }
+   ]
+  },
+  {
+   "name": "Riverside-San Bernardino",
+   "states": [
+    "CA"
+   ],
+   "agencies": [
+    {
+     "name": "City of Riverside",
+     "type": "city",
+     "quotes": 7,
+     "documents": 12
+    },
+    {
+     "name": "Riverside County",
+     "type": "county",
+     "quotes": 4,
+     "documents": 4
+    },
+    {
+     "name": "San Bernardino County",
+     "type": "county",
+     "quotes": 6,
+     "documents": 11
+    },
+    {
+     "name": "Corona-Norco Unified School District",
+     "type": "school district",
+     "quotes": 0,
+     "documents": 1
+    },
+    {
+     "name": "Omnitrans",
+     "type": "transit",
+     "quotes": 4,
+     "documents": 2
+    }
+   ]
+  },
+  {
+   "name": "Sacramento",
+   "states": [
+    "CA"
+   ],
+   "agencies": [
+    {
+     "name": "City of Sacramento",
+     "type": "city",
+     "quotes": 4,
+     "documents": 9
+    },
+    {
+     "name": "Sacramento County",
+     "type": "county",
+     "quotes": 2,
+     "documents": 6
+    },
+    {
+     "name": "Placer County",
+     "type": "county",
+     "quotes": 6,
+     "documents": 4
+    },
+    {
+     "name": "Sacramento City Unified School District",
+     "type": "school district",
+     "quotes": 4,
+     "documents": 6
+    },
+    {
+     "name": "Sacramento Regional Transit District",
+     "type": "transit",
+     "quotes": 5,
+     "documents": 5
+    }
+   ]
+  },
+  {
+   "name": "San Diego",
+   "states": [
+    "CA"
+   ],
+   "agencies": [
+    {
+     "name": "City of San Diego",
+     "type": "city",
+     "quotes": 7,
+     "documents": 5
+    },
+    {
+     "name": "County of San Diego",
+     "type": "county",
+     "quotes": 6,
+     "documents": 8
+    },
+    {
+     "name": "San Diego Unified School District",
+     "type": "school district",
+     "quotes": 0,
+     "documents": 3
+    },
+    {
+     "name": "San Diego Metropolitan Transit System",
+     "type": "transit",
+     "quotes": 5,
+     "documents": 6
+    },
+    {
+     "name": "SANDAG",
+     "type": "regional council",
+     "quotes": 7,
+     "documents": 6
+    }
+   ]
+  },
+  {
+   "name": "San Jose",
+   "states": [
+    "CA"
+   ],
+   "agencies": [
+    {
+     "name": "City of San José",
+     "type": "city",
+     "quotes": 3,
+     "documents": 8
+    },
+    {
+     "name": "City of Santa Clara",
+     "type": "city",
+     "quotes": 2,
+     "documents": 4
+    },
+    {
+     "name": "Santa Clara County",
+     "type": "county",
+     "quotes": 0,
+     "documents": 1
+    },
+    {
+     "name": "East Side Union High School District",
+     "type": "school district",
+     "quotes": 1,
+     "documents": 3
+    },
+    {
+     "name": "Santa Clara Valley Transportation Authority",
+     "type": "transit",
+     "quotes": 0,
+     "documents": 4
+    }
+   ]
+  },
+  {
+   "name": "St. Louis",
+   "states": [
+    "MO"
+   ],
+   "agencies": [
+    {
+     "name": "City of St. Louis",
+     "type": "city",
+     "quotes": 1,
+     "documents": 13
+    },
+    {
+     "name": "St. Louis County",
+     "type": "county",
+     "quotes": 0,
+     "documents": 3
+    },
+    {
+     "name": "St. Charles County",
+     "type": "county",
+     "quotes": 0,
+     "documents": 11
+    },
+    {
+     "name": "St. Louis Public Schools",
+     "type": "school district",
+     "quotes": 0,
+     "documents": 7
+    },
+    {
+     "name": "Bi-State Development Agency (Metro Transit)",
+     "type": "transit",
+     "quotes": 2,
+     "documents": 4
+    }
+   ]
+  },
+  {
+   "name": "Virginia Beach-Norfolk",
+   "states": [
+    "VA"
+   ],
+   "agencies": [
+    {
+     "name": "City of Virginia Beach",
+     "type": "city",
+     "quotes": 0,
+     "documents": 3
+    },
+    {
+     "name": "City of Norfolk",
+     "type": "city",
+     "quotes": 8,
+     "documents": 2
+    },
+    {
+     "name": "City of Chesapeake",
+     "type": "city",
+     "quotes": 2,
+     "documents": 1
+    },
+    {
+     "name": "Virginia Beach City Public Schools",
+     "type": "school district",
+     "quotes": 4,
+     "documents": 12
+    },
+    {
+     "name": "Hampton Roads Transit",
+     "type": "transit",
+     "quotes": 3,
+     "documents": 2
+    }
+   ]
+  },
+  {
+   "name": "Birmingham",
+   "states": [
+    "AL"
+   ],
+   "agencies": [
+    {
+     "name": "City of Birmingham",
+     "type": "city",
+     "quotes": 0,
+     "documents": 3
+    },
+    {
+     "name": "Jefferson County AL",
+     "type": "county",
+     "quotes": 0,
+     "documents": 3
+    },
+    {
+     "name": "Shelby County AL",
+     "type": "county",
+     "quotes": 5,
+     "documents": 1
+    },
+    {
+     "name": "Birmingham City Schools",
+     "type": "school district",
+     "quotes": 0,
+     "documents": 7
+    },
+    {
+     "name": "Birmingham-Jefferson County Transit Authority",
+     "type": "transit",
+     "quotes": 6,
+     "documents": 4
+    }
+   ]
+  },
+  {
+   "name": "Fresno",
+   "states": [
+    "CA"
+   ],
+   "agencies": [
+    {
+     "name": "City of Fresno",
+     "type": "city",
+     "quotes": 8,
+     "documents": 11
+    },
+    {
+     "name": "City of Clovis",
+     "type": "city",
+     "quotes": 0,
+     "documents": 5
+    },
+    {
+     "name": "Fresno County",
+     "type": "county",
+     "quotes": 0,
+     "documents": 4
+    },
+    {
+     "name": "Madera County",
+     "type": "county",
+     "quotes": 1,
+     "documents": 4
+    },
+    {
+     "name": "Fresno Unified School District",
+     "type": "school district",
+     "quotes": 0,
+     "documents": 4
+    }
+   ]
+  },
+  {
+   "name": "Grand Rapids",
+   "states": [
+    "MI"
+   ],
+   "agencies": [
+    {
+     "name": "City of Grand Rapids",
+     "type": "city",
+     "quotes": 5,
+     "documents": 17
+    },
+    {
+     "name": "Kent County",
+     "type": "county",
+     "quotes": 0,
+     "documents": 2
+    },
+    {
+     "name": "Ottawa County",
+     "type": "county",
+     "quotes": 0,
+     "documents": 4
+    },
+    {
+     "name": "Grand Rapids Public Schools",
+     "type": "school district",
+     "quotes": 7,
+     "documents": 11
+    }
+   ]
+  },
+  {
+   "name": "Greenville",
+   "states": [
+    "SC"
+   ],
+   "agencies": [
+    {
+     "name": "City of Greenville",
+     "type": "city",
+     "quotes": 6,
+     "documents": 3
+    },
+    {
+     "name": "Greenville County",
+     "type": "county",
+     "quotes": 7,
+     "documents": 3
+    },
+    {
+     "name": "Spartanburg County",
+     "type": "county",
+     "quotes": 0,
+     "documents": 1
+    },
+    {
+     "name": "Greenville County Schools",
+     "type": "school district",
+     "quotes": 0,
+     "documents": 4
+    }
+   ]
+  },
+  {
+   "name": "Hartford",
+   "states": [
+    "CT"
+   ],
+   "agencies": [
+    {
+     "name": "City of Hartford",
+     "type": "city",
+     "quotes": 5,
+     "documents": 2
+    },
+    {
+     "name": "Town of West Hartford",
+     "type": "city",
+     "quotes": 0,
+     "documents": 3
+    },
+    {
+     "name": "Metropolitan District Commission",
+     "type": "water",
+     "quotes": 6,
+     "documents": 4
+    }
+   ]
+  },
+  {
+   "name": "Louisville",
+   "states": [
+    "KY"
+   ],
+   "agencies": [
+    {
+     "name": "Louisville Metro Government",
+     "type": "city and county",
+     "quotes": 7,
+     "documents": 1
+    },
+    {
+     "name": "Jefferson County Public Schools",
+     "type": "school district",
+     "quotes": 0,
+     "documents": 3
+    },
+    {
+     "name": "Transit Authority of River City (TARC)",
+     "type": "transit",
+     "quotes": 2,
+     "documents": 3
+    }
+   ]
+  },
+  {
+   "name": "Memphis",
+   "states": [
+    "TN",
+    "MS"
+   ],
+   "agencies": [
+    {
+     "name": "City of Memphis",
+     "type": "city",
+     "quotes": 5,
+     "documents": 8
+    },
+    {
+     "name": "DeSoto County",
+     "type": "county",
+     "quotes": 3,
+     "documents": 2
+    },
+    {
+     "name": "Shelby County",
+     "type": "county",
+     "quotes": 2,
+     "documents": 2
+    },
+    {
+     "name": "Memphis-Shelby County Schools",
+     "type": "school district",
+     "quotes": 4,
+     "documents": 9
+    },
+    {
+     "name": "Memphis Area Transit Authority",
+     "type": "transit",
+     "quotes": 5,
+     "documents": 3
+    }
+   ]
+  },
+  {
+   "name": "Omaha",
+   "states": [
+    "NE"
+   ],
+   "agencies": [
+    {
+     "name": "City of Omaha",
+     "type": "city",
+     "quotes": 0,
+     "documents": 4
+    },
+    {
+     "name": "Douglas County",
+     "type": "county",
+     "quotes": 0,
+     "documents": 1
+    },
+    {
+     "name": "Sarpy County",
+     "type": "county",
+     "quotes": 4,
+     "documents": 2
+    },
+    {
+     "name": "Omaha Public Schools",
+     "type": "school district",
+     "quotes": 5,
+     "documents": 1
+    }
+   ]
+  },
+  {
+   "name": "Richmond",
+   "states": [
+    "VA"
+   ],
+   "agencies": [
+    {
+     "name": "City of Richmond",
+     "type": "city",
+     "quotes": 3,
+     "documents": 8
+    },
+    {
+     "name": "Henrico County",
+     "type": "county",
+     "quotes": 4,
+     "documents": 5
+    },
+    {
+     "name": "Chesterfield County",
+     "type": "county",
+     "quotes": 6,
+     "documents": 1
+    },
+    {
+     "name": "Richmond Public Schools",
+     "type": "school district",
+     "quotes": 0,
+     "documents": 6
+    }
+   ]
+  },
+  {
+   "name": "Rochester",
+   "states": [
+    "NY"
+   ],
+   "agencies": [
+    {
+     "name": "City of Rochester",
+     "type": "city",
+     "quotes": 4,
+     "documents": 4
+    },
+    {
+     "name": "Monroe County",
+     "type": "county",
+     "quotes": 6,
+     "documents": 5
+    },
+    {
+     "name": "Rochester City School District",
+     "type": "school district",
+     "quotes": 0,
+     "documents": 9
+    },
+    {
+     "name": "Rochester-Genesee Regional Transportation Authority",
+     "type": "transit",
+     "quotes": 0,
+     "documents": 3
+    }
+   ]
+  },
+  {
+   "name": "Salt Lake City",
+   "states": [
+    "UT"
+   ],
+   "agencies": [
+    {
+     "name": "City of Salt Lake City",
+     "type": "city",
+     "quotes": 0,
+     "documents": 6
+    },
+    {
+     "name": "West Valley City",
+     "type": "city",
+     "quotes": 0,
+     "documents": 4
+    },
+    {
+     "name": "Salt Lake County",
+     "type": "county",
+     "quotes": 10,
+     "documents": 8
+    },
+    {
+     "name": "Granite School District",
+     "type": "school district",
+     "quotes": 0,
+     "documents": 2
+    },
+    {
+     "name": "Utah Transit Authority",
+     "type": "transit",
+     "quotes": 2,
+     "documents": 2
+    }
+   ]
+  },
+  {
+   "name": "Tulsa",
+   "states": [
+    "OK"
+   ],
+   "agencies": [
+    {
+     "name": "City of Tulsa",
+     "type": "city",
+     "quotes": 4,
+     "documents": 4
+    },
+    {
+     "name": "City of Broken Arrow",
+     "type": "city",
+     "quotes": 0,
+     "documents": 1
+    },
+    {
+     "name": "Tulsa County",
+     "type": "county",
+     "quotes": 0,
+     "documents": 3
+    },
+    {
+     "name": "Tulsa Public Schools",
+     "type": "school district",
+     "quotes": 4,
+     "documents": 5
+    },
+    {
+     "name": "MetroLink Tulsa (Metropolitan Tulsa Transit Authority)",
+     "type": "transit",
+     "quotes": 0,
+     "documents": 4
+    }
+   ]
+  },
+  {
+   "name": "Atlanta",
+   "states": [
+    "GA"
+   ],
+   "agencies": [
+    {
+     "name": "City of Atlanta",
+     "type": "city",
+     "quotes": 6,
+     "documents": 6
+    },
+    {
+     "name": "City of Sandy Springs",
+     "type": "city",
+     "quotes": 8,
+     "documents": 3
+    },
+    {
+     "name": "City of Roswell",
+     "type": "city",
+     "quotes": 8,
+     "documents": 4
+    },
+    {
+     "name": "City of Johns Creek",
+     "type": "city",
+     "quotes": 0,
+     "documents": 1
+    },
+    {
+     "name": "City of Brookhaven",
+     "type": "city",
+     "quotes": 9,
+     "documents": 3
+    },
+    {
+     "name": "City of Marietta",
+     "type": "city",
+     "quotes": 0,
+     "documents": 4
+    },
+    {
+     "name": "City of Dunwoody",
+     "type": "city",
+     "quotes": 0,
+     "documents": 4
+    },
+    {
+     "name": "City of Stonecrest",
+     "type": "city",
+     "quotes": 7,
+     "documents": 1
+    },
+    {
+     "name": "City of Smyrna",
+     "type": "city",
+     "quotes": 3,
+     "documents": 2
+    },
+    {
+     "name": "Fulton County",
+     "type": "county",
+     "quotes": 6,
+     "documents": 3
+    },
+    {
+     "name": "DeKalb County",
+     "type": "county",
+     "quotes": 10,
+     "documents": 11
+    },
+    {
+     "name": "Gwinnett County",
+     "type": "county",
+     "quotes": 0,
+     "documents": 2
+    },
+    {
+     "name": "Cobb County",
+     "type": "county",
+     "quotes": 0,
+     "documents": 6
+    },
+    {
+     "name": "Clayton County",
+     "type": "county",
+     "quotes": 8,
+     "documents": 3
+    },
+    {
+     "name": "Cherokee County",
+     "type": "county",
+     "quotes": 4,
+     "documents": 6
+    },
+    {
+     "name": "Forsyth County",
+     "type": "county",
+     "quotes": 8,
+     "documents": 3
+    },
+    {
+     "name": "Douglas County",
+     "type": "county",
+     "quotes": 3,
+     "documents": 3
+    },
+    {
+     "name": "Barrow County",
+     "type": "county",
+     "quotes": 8,
+     "documents": 1
+    },
+    {
+     "name": "Fayette County",
+     "type": "county",
+     "quotes": 0,
+     "documents": 4
+    },
+    {
+     "name": "Rockdale County",
+     "type": "county",
+     "quotes": 0,
+     "documents": 3
+    },
+    {
+     "name": "Gwinnett County Public Schools",
+     "type": "school district",
+     "quotes": 7,
+     "documents": 5
+    },
+    {
+     "name": "Cobb County School District",
+     "type": "school district",
+     "quotes": 8,
+     "documents": 4
+    },
+    {
+     "name": "DeKalb County School District",
+     "type": "school district",
+     "quotes": 4,
+     "documents": 3
+    },
+    {
+     "name": "Fulton County Schools",
+     "type": "school district",
+     "quotes": 0,
+     "documents": 4
+    },
+    {
+     "name": "Metropolitan Atlanta Rapid Transit Authority (MARTA)",
+     "type": "transit",
+     "quotes": 6,
+     "documents": 8
+    },
+    {
+     "name": "Grady Health System (Fulton-DeKalb Hospital Authority)",
+     "type": "hospital",
+     "quotes": 1,
+     "documents": 4
+    },
+    {
+     "name": "State Road and Tollway Authority (SRTA)",
+     "type": "toll road",
+     "quotes": 7,
+     "documents": 2
+    },
+    {
+     "name": "Housing Authority of the City of Atlanta (Atlanta Housing)",
+     "type": "housing",
+     "quotes": 2,
+     "documents": 1
+    },
+    {
+     "name": "Housing Authority of DeKalb County",
+     "type": "housing",
+     "quotes": 5,
+     "documents": 4
+    },
+    {
+     "name": "Atlanta Regional Commission",
+     "type": "regional council",
+     "quotes": 5,
+     "documents": 6
+    }
+   ]
+  },
+  {
+   "name": "Chicago",
+   "states": [
+    "IL"
+   ],
+   "agencies": [
+    {
+     "name": "City of Chicago",
+     "type": "city",
+     "quotes": 9,
+     "documents": 20
+    },
+    {
+     "name": "City of Aurora",
+     "type": "city",
+     "quotes": 5,
+     "documents": 4
+    },
+    {
+     "name": "City of Naperville",
+     "type": "city",
+     "quotes": 1,
+     "documents": 8
+    },
+    {
+     "name": "City of Joliet",
+     "type": "city",
+     "quotes": 3,
+     "documents": 8
+    },
+    {
+     "name": "City of Elgin",
+     "type": "city",
+     "quotes": 5,
+     "documents": 2
+    },
+    {
+     "name": "City of Evanston",
+     "type": "city",
+     "quotes": 2,
+     "documents": 7
+    },
+    {
+     "name": "Village of Schaumburg",
+     "type": "city",
+     "quotes": 4,
+     "documents": 2
+    },
+    {
+     "name": "Cook County",
+     "type": "county",
+     "quotes": 5,
+     "documents": 9
+    },
+    {
+     "name": "Will County",
+     "type": "county",
+     "quotes": 3,
+     "documents": 7
+    },
+    {
+     "name": "Kane County",
+     "type": "county",
+     "quotes": 7,
+     "documents": 9
+    },
+    {
+     "name": "McHenry County",
+     "type": "county",
+     "quotes": 7,
+     "documents": 12
+    },
+    {
+     "name": "Chicago Public Schools (Board of Education of the City of Chicago)",
+     "type": "school district",
+     "quotes": 6,
+     "documents": 17
+    },
+    {
+     "name": "City Colleges of Chicago",
+     "type": "college district",
+     "quotes": 7,
+     "documents": 3
+    },
+    {
+     "name": "Chicago Transit Authority",
+     "type": "transit",
+     "quotes": 8,
+     "documents": 9
+    },
+    {
+     "name": "Northern Illinois Transit Authority (formerly the Regional Transportation Authority)",
+     "type": "transit",
+     "quotes": 7,
+     "documents": 10
+    },
+    {
+     "name": "Pace Suburban Bus",
+     "type": "transit",
+     "quotes": 7,
+     "documents": 10
+    },
+    {
+     "name": "DuPage Airport Authority",
+     "type": "airport",
+     "quotes": 7,
+     "documents": 2
+    },
+    {
+     "name": "Metropolitan Water Reclamation District of Greater Chicago",
+     "type": "water",
+     "quotes": 4,
+     "documents": 8
+    },
+    {
+     "name": "Cook County Health",
+     "type": "hospital",
+     "quotes": 7,
+     "documents": 2
+    },
+    {
+     "name": "Lake County Health Department and Community Health Center",
+     "type": "hospital",
+     "quotes": 8,
+     "documents": 1
+    },
+    {
+     "name": "Chicago Housing Authority",
+     "type": "housing",
+     "quotes": 0,
+     "documents": 4
+    },
+    {
+     "name": "Chicago Park District",
+     "type": "special district",
+     "quotes": 7,
+     "documents": 9
+    }
+   ]
+  },
+  {
+   "name": "Dallas-Fort Worth",
+   "states": [
+    "TX"
+   ],
+   "agencies": [
+    {
+     "name": "City of Fort Worth",
+     "type": "city",
+     "quotes": 14,
+     "documents": 2
+    },
+    {
+     "name": "City of Arlington",
+     "type": "city",
+     "quotes": 12,
+     "documents": 1
+    },
+    {
+     "name": "City of Plano",
+     "type": "city",
+     "quotes": 9,
+     "documents": 2
+    },
+    {
+     "name": "City of Irving",
+     "type": "city",
+     "quotes": 6,
+     "documents": 8
+    },
+    {
+     "name": "City of Garland",
+     "type": "city",
+     "quotes": 5,
+     "documents": 2
+    },
+    {
+     "name": "City of Frisco",
+     "type": "city",
+     "quotes": 5,
+     "documents": 2
+    },
+    {
+     "name": "City of McKinney",
+     "type": "city",
+     "quotes": 1,
+     "documents": 1
+    },
+    {
+     "name": "City of Denton",
+     "type": "city",
+     "quotes": 9,
+     "documents": 1
+    },
+    {
+     "name": "City of Dallas",
+     "type": "city",
+     "quotes": 3,
+     "documents": 4
+    },
+    {
+     "name": "City of Grand Prairie",
+     "type": "city",
+     "quotes": 14,
+     "documents": 3
+    },
+    {
+     "name": "City of Mesquite",
+     "type": "city",
+     "quotes": 15,
+     "documents": 4
+    },
+    {
+     "name": "City of Carrollton",
+     "type": "city",
+     "quotes": 18,
+     "documents": 3
+    },
+    {
+     "name": "City of Lewisville",
+     "type": "city",
+     "quotes": 0,
+     "documents": 4
+    },
+    {
+     "name": "City of Allen",
+     "type": "city",
+     "quotes": 4,
+     "documents": 7
+    },
+    {
+     "name": "Tarrant County",
+     "type": "county",
+     "quotes": 14,
+     "documents": 1
+    },
+    {
+     "name": "Collin County",
+     "type": "county",
+     "quotes": 11,
+     "documents": 2
+    },
+    {
+     "name": "Denton County",
+     "type": "county",
+     "quotes": 12,
+     "documents": 1
+    },
+    {
+     "name": "Dallas County",
+     "type": "county",
+     "quotes": 2,
+     "documents": 1
+    },
+    {
+     "name": "Ellis County",
+     "type": "county",
+     "quotes": 17,
+     "documents": 3
+    },
+    {
+     "name": "Johnson County",
+     "type": "county",
+     "quotes": 3,
+     "documents": 1
+    },
+    {
+     "name": "Kaufman County",
+     "type": "county",
+     "quotes": 1,
+     "documents": 5
+    },
+    {
+     "name": "Parker County",
+     "type": "county",
+     "quotes": 6,
+     "documents": 9
+    },
+    {
+     "name": "Rockwall County",
+     "type": "county",
+     "quotes": 1,
+     "documents": 1
+    },
+    {
+     "name": "Dallas ISD",
+     "type": "school district",
+     "quotes": 22,
+     "documents": 3
+    },
+    {
+     "name": "Fort Worth ISD",
+     "type": "school district",
+     "quotes": 21,
+     "documents": 3
+    },
+    {
+     "name": "Arlington ISD",
+     "type": "school district",
+     "quotes": 5,
+     "documents": 3
+    },
+    {
+     "name": "Plano ISD",
+     "type": "school district",
+     "quotes": 16,
+     "documents": 2
+    },
+    {
+     "name": "Garland ISD",
+     "type": "school district",
+     "quotes": 17,
+     "documents": 4
+    },
+    {
+     "name": "Frisco ISD",
+     "type": "school district",
+     "quotes": 17,
+     "documents": 7
+    },
+    {
+     "name": "Denton ISD",
+     "type": "school district",
+     "quotes": 16,
+     "documents": 4
+    },
+    {
+     "name": "Dallas College",
+     "type": "college district",
+     "quotes": 11,
+     "documents": 3
+    },
+    {
+     "name": "Tarrant County College District",
+     "type": "college district",
+     "quotes": 13,
+     "documents": 2
+    },
+    {
+     "name": "Collin College",
+     "type": "college district",
+     "quotes": 10,
+     "documents": 5
+    },
+    {
+     "name": "DART (Dallas Area Rapid Transit)",
+     "type": "transit",
+     "quotes": 2,
+     "documents": 6
+    },
+    {
+     "name": "Trinity Metro",
+     "type": "transit",
+     "quotes": 8,
+     "documents": 3
+    },
+    {
+     "name": "Denton County Transportation Authority (DCTA)",
+     "type": "transit",
+     "quotes": 26,
+     "documents": 4
+    },
+    {
+     "name": "North Texas Municipal Water District",
+     "type": "water",
+     "quotes": 22,
+     "documents": 2
+    },
+    {
+     "name": "Tarrant Regional Water District",
+     "type": "water",
+     "quotes": 16,
+     "documents": 1
+    },
+    {
+     "name": "Trinity River Authority of Texas",
+     "type": "water",
+     "quotes": 7,
+     "documents": 1
+    },
+    {
+     "name": "Parkland Health (Dallas County Hospital District)",
+     "type": "hospital",
+     "quotes": 14,
+     "documents": 2
+    },
+    {
+     "name": "JPS Health Network (Tarrant County Hospital District)",
+     "type": "hospital",
+     "quotes": 4,
+     "documents": 3
+    },
+    {
+     "name": "Dallas Fort Worth International Airport",
+     "type": "airport",
+     "quotes": 15,
+     "documents": 4
+    },
+    {
+     "name": "North Texas Tollway Authority",
+     "type": "toll road",
+     "quotes": 20,
+     "documents": 4
+    }
+   ]
+  },
+  {
+   "name": "Denver",
+   "states": [
+    "CO"
+   ],
+   "agencies": [
+    {
+     "name": "City and County of Denver",
+     "type": "city and county",
+     "quotes": 3,
+     "documents": 3
+    },
+    {
+     "name": "City of Aurora",
+     "type": "city",
+     "quotes": 2,
+     "documents": 1
+    },
+    {
+     "name": "Lakewood",
+     "type": "city",
+     "quotes": 6,
+     "documents": 3
+    },
+    {
+     "name": "Thornton",
+     "type": "city",
+     "quotes": 7,
+     "documents": 1
+    },
+    {
+     "name": "Arvada",
+     "type": "city",
+     "quotes": 4,
+     "documents": 2
+    },
+    {
+     "name": "Westminster",
+     "type": "city",
+     "quotes": 3,
+     "documents": 1
+    },
+    {
+     "name": "Centennial",
+     "type": "city",
+     "quotes": 5,
+     "documents": 1
+    },
+    {
+     "name": "Boulder",
+     "type": "city",
+     "quotes": 3,
+     "documents": 2
+    },
+    {
+     "name": "Castle Rock",
+     "type": "city",
+     "quotes": 0,
+     "documents": 2
+    },
+    {
+     "name": "Commerce City",
+     "type": "city",
+     "quotes": 0,
+     "documents": 4
+    },
+    {
+     "name": "Parker",
+     "type": "city",
+     "quotes": 17,
+     "documents": 1
+    },
+    {
+     "name": "Littleton",
+     "type": "city",
+     "quotes": 9,
+     "documents": 1
+    },
+    {
+     "name": "Brighton",
+     "type": "city",
+     "quotes": 9,
+     "documents": 1
+    },
+    {
+     "name": "Englewood",
+     "type": "city",
+     "quotes": 11,
+     "documents": 4
+    },
+    {
+     "name": "Northglenn",
+     "type": "city",
+     "quotes": 15,
+     "documents": 1
+    },
+    {
+     "name": "Wheat Ridge",
+     "type": "city",
+     "quotes": 6,
+     "documents": 2
+    },
+    {
+     "name": "Golden",
+     "type": "city",
+     "quotes": 0,
+     "documents": 2
+    },
+    {
+     "name": "Lone Tree",
+     "type": "city",
+     "quotes": 0,
+     "documents": 1
+    },
+    {
+     "name": "Jefferson County",
+     "type": "county",
+     "quotes": 2,
+     "documents": 2
+    },
+    {
+     "name": "Arapahoe County",
+     "type": "county",
+     "quotes": 2,
+     "documents": 4
+    },
+    {
+     "name": "Adams County",
+     "type": "county",
+     "quotes": 13,
+     "documents": 2
+    },
+    {
+     "name": "Douglas County",
+     "type": "county",
+     "quotes": 14,
+     "documents": 1
+    },
+    {
+     "name": "Boulder County",
+     "type": "county",
+     "quotes": 5,
+     "documents": 1
+    },
+    {
+     "name": "City and County of Broomfield",
+     "type": "county",
+     "quotes": 6,
+     "documents": 1
+    },
+    {
+     "name": "Denver Public Schools",
+     "type": "school district",
+     "quotes": 5,
+     "documents": 3
+    },
+    {
+     "name": "Jeffco Public Schools",
+     "type": "school district",
+     "quotes": 9,
+     "documents": 4
+    },
+    {
+     "name": "Douglas County School District",
+     "type": "school district",
+     "quotes": 15,
+     "documents": 1
+    },
+    {
+     "name": "Cherry Creek School District",
+     "type": "school district",
+     "quotes": 7,
+     "documents": 2
+    },
+    {
+     "name": "Aurora Public Schools",
+     "type": "school district",
+     "quotes": 14,
+     "documents": 2
+    },
+    {
+     "name": "Adams 12 Five Star Schools",
+     "type": "school district",
+     "quotes": 15,
+     "documents": 1
+    },
+    {
+     "name": "School District 27J",
+     "type": "school district",
+     "quotes": 12,
+     "documents": 2
+    },
+    {
+     "name": "Littleton Public Schools",
+     "type": "school district",
+     "quotes": 4,
+     "documents": 1
+    },
+    {
+     "name": "Regional Transportation District (RTD)",
+     "type": "transit",
+     "quotes": 9,
+     "documents": 1
+    },
+    {
+     "name": "Denver Water",
+     "type": "water",
+     "quotes": 3,
+     "documents": 2
+    },
+    {
+     "name": "Metro Water Recovery",
+     "type": "water",
+     "quotes": 3,
+     "documents": 1
+    },
+    {
+     "name": "Centennial Water and Sanitation District (now Highlands Ranch Water)",
+     "type": "water",
+     "quotes": 17,
+     "documents": 4
+    },
+    {
+     "name": "Denver Health and Hospital Authority",
+     "type": "hospital",
+     "quotes": 13,
+     "documents": 1
+    },
+    {
+     "name": "E-470 Public Highway Authority",
+     "type": "toll road",
+     "quotes": 2,
+     "documents": 1
+    },
+    {
+     "name": "South Metro Fire Rescue",
+     "type": "special district",
+     "quotes": 5,
+     "documents": 1
+    },
+    {
+     "name": "West Metro Fire Protection District",
+     "type": "special district",
+     "quotes": 1,
+     "documents": 1
+    },
+    {
+     "name": "Mile High Flood District (Urban Drainage)",
+     "type": "special district",
+     "quotes": 3,
+     "documents": 1
+    },
+    {
+     "name": "Denver Housing Authority",
+     "type": "special district",
+     "quotes": 10,
+     "documents": 1
+    },
+    {
+     "name": "Apex Park and Recreation District",
+     "type": "special district",
+     "quotes": 0,
+     "documents": 2
+    },
+    {
+     "name": "South Suburban Parks and Recreation",
+     "type": "special district",
+     "quotes": 9,
+     "documents": 1
+    },
+    {
+     "name": "Foothills Park and Recreation District",
+     "type": "special district",
+     "quotes": 4,
+     "documents": 1
+    },
+    {
+     "name": "Jefferson County Public Library",
+     "type": "special district",
+     "quotes": 12,
+     "documents": 1
+    },
+    {
+     "name": "Arapahoe Libraries",
+     "type": "special district",
+     "quotes": 4,
+     "documents": 1
+    },
+    {
+     "name": "Denver Regional Council of Governments (DRCOG)",
+     "type": "other",
+     "quotes": 10,
+     "documents": 1
+    }
+   ]
+  },
+  {
+   "name": "Houston",
+   "states": [
+    "TX"
+   ],
+   "agencies": [
+    {
+     "name": "City of Houston",
+     "type": "city",
+     "quotes": 12,
+     "documents": 25
+    },
+    {
+     "name": "City of Pearland",
+     "type": "city",
+     "quotes": 8,
+     "documents": 1
+    },
+    {
+     "name": "City of Baytown",
+     "type": "city",
+     "quotes": 5,
+     "documents": 3
+    },
+    {
+     "name": "City of Sugar Land",
+     "type": "city",
+     "quotes": 4,
+     "documents": 3
+    },
+    {
+     "name": "City of Missouri City",
+     "type": "city",
+     "quotes": 6,
+     "documents": 4
+    },
+    {
+     "name": "City of Rosenberg",
+     "type": "city",
+     "quotes": 7,
+     "documents": 3
+    },
+    {
+     "name": "City of Galveston",
+     "type": "city",
+     "quotes": 7,
+     "documents": 3
+    },
+    {
+     "name": "City of League City",
+     "type": "city",
+     "quotes": 2,
+     "documents": 3
+    },
+    {
+     "name": "City of Conroe",
+     "type": "city",
+     "quotes": 0,
+     "documents": 4
+    },
+    {
+     "name": "City of Pasadena",
+     "type": "city",
+     "quotes": 0,
+     "documents": 4
+    },
+    {
+     "name": "City of Freeport",
+     "type": "city",
+     "quotes": 8,
+     "documents": 6
+    },
+    {
+     "name": "Harris County",
+     "type": "county",
+     "quotes": 3,
+     "documents": 18
+    },
+    {
+     "name": "Galveston County",
+     "type": "county",
+     "quotes": 6,
+     "documents": 4
+    },
+    {
+     "name": "Brazoria County",
+     "type": "county",
+     "quotes": 6,
+     "documents": 5
+    },
+    {
+     "name": "Fort Bend County",
+     "type": "county",
+     "quotes": 5,
+     "documents": 4
+    },
+    {
+     "name": "Montgomery County",
+     "type": "county",
+     "quotes": 0,
+     "documents": 4
+    },
+    {
+     "name": "Katy Independent School District",
+     "type": "school district",
+     "quotes": 7,
+     "documents": 1
+    },
+    {
+     "name": "Houston Independent School District",
+     "type": "school district",
+     "quotes": 2,
+     "documents": 9
+    },
+    {
+     "name": "Cypress-Fairbanks Independent School District",
+     "type": "school district",
+     "quotes": 1,
+     "documents": 3
+    },
+    {
+     "name": "Fort Bend Independent School District",
+     "type": "school district",
+     "quotes": 0,
+     "documents": 4
+    },
+    {
+     "name": "Conroe Independent School District",
+     "type": "school district",
+     "quotes": 1,
+     "documents": 7
+    },
+    {
+     "name": "Texas City Independent School District",
+     "type": "school district",
+     "quotes": 1,
+     "documents": 1
+    },
+    {
+     "name": "Clear Creek Independent School District",
+     "type": "school district",
+     "quotes": 0,
+     "documents": 3
+    },
+    {
+     "name": "Galena Park Independent School District",
+     "type": "school district",
+     "quotes": 0,
+     "documents": 7
+    },
+    {
+     "name": "Humble Independent School District",
+     "type": "school district",
+     "quotes": 0,
+     "documents": 2
+    },
+    {
+     "name": "Houston Community College System",
+     "type": "college district",
+     "quotes": 8,
+     "documents": 4
+    },
+    {
+     "name": "Lee College District",
+     "type": "college district",
+     "quotes": 4,
+     "documents": 3
+    },
+    {
+     "name": "Lone Star College System",
+     "type": "college district",
+     "quotes": 3,
+     "documents": 5
+    },
+    {
+     "name": "San Jacinto College District",
+     "type": "college district",
+     "quotes": 7,
+     "documents": 3
+    },
+    {
+     "name": "Metropolitan Transit Authority of Harris County (METRO)",
+     "type": "transit",
+     "quotes": 2,
+     "documents": 9
+    },
+    {
+     "name": "Houston Airport System",
+     "type": "airport",
+     "quotes": 0,
+     "documents": 4
+    },
+    {
+     "name": "Port of Houston Authority (Port Houston)",
+     "type": "port",
+     "quotes": 3,
+     "documents": 6
+    },
+    {
+     "name": "San Jacinto River Authority",
+     "type": "water",
+     "quotes": 5,
+     "documents": 4
+    },
+    {
+     "name": "Harris County Hospital District (Harris Health)",
+     "type": "hospital",
+     "quotes": 4,
+     "documents": 7
+    },
+    {
+     "name": "Brazoria County Toll Road Authority",
+     "type": "toll road",
+     "quotes": 7,
+     "documents": 1
+    },
+    {
+     "name": "Harris County Toll Road Authority",
+     "type": "toll road",
+     "quotes": 0,
+     "documents": 2
+    },
+    {
+     "name": "Harris County Housing Authority",
+     "type": "housing",
+     "quotes": 6,
+     "documents": 4
+    },
+    {
+     "name": "The Woodlands Township",
+     "type": "special district",
+     "quotes": 2,
+     "documents": 3
+    },
+    {
+     "name": "Houston-Galveston Area Council (H-GAC)",
+     "type": "regional council",
+     "quotes": 7,
+     "documents": 5
+    }
+   ]
+  },
+  {
+   "name": "Los Angeles",
+   "states": [
+    "CA"
+   ],
+   "agencies": [
+    {
+     "name": "City of Los Angeles",
+     "type": "city",
+     "quotes": 5,
+     "documents": 15
+    },
+    {
+     "name": "City of Long Beach",
+     "type": "city",
+     "quotes": 6,
+     "documents": 12
+    },
+    {
+     "name": "City of Anaheim",
+     "type": "city",
+     "quotes": 6,
+     "documents": 8
+    },
+    {
+     "name": "City of Santa Monica",
+     "type": "city",
+     "quotes": 3,
+     "documents": 2
+    },
+    {
+     "name": "City of Santa Clarita",
+     "type": "city",
+     "quotes": 5,
+     "documents": 4
+    },
+    {
+     "name": "City of Garden Grove",
+     "type": "city",
+     "quotes": 3,
+     "documents": 4
+    },
+    {
+     "name": "City of Pasadena",
+     "type": "city",
+     "quotes": 5,
+     "documents": 5
+    },
+    {
+     "name": "City of Irvine",
+     "type": "city",
+     "quotes": 4,
+     "documents": 3
+    },
+    {
+     "name": "City of West Covina",
+     "type": "city",
+     "quotes": 5,
+     "documents": 2
+    },
+    {
+     "name": "County of Los Angeles",
+     "type": "county",
+     "quotes": 7,
+     "documents": 9
+    },
+    {
+     "name": "County of Orange",
+     "type": "county",
+     "quotes": 10,
+     "documents": 14
+    },
+    {
+     "name": "Los Angeles Unified School District",
+     "type": "school district",
+     "quotes": 7,
+     "documents": 13
+    },
+    {
+     "name": "Long Beach Unified School District",
+     "type": "school district",
+     "quotes": 7,
+     "documents": 6
+    },
+    {
+     "name": "Santa Ana Unified School District",
+     "type": "school district",
+     "quotes": 1,
+     "documents": 6
+    },
+    {
+     "name": "Capistrano Unified School District",
+     "type": "school district",
+     "quotes": 3,
+     "documents": 3
+    },
+    {
+     "name": "Anaheim Union High School District",
+     "type": "school district",
+     "quotes": 2,
+     "documents": 1
+    },
+    {
+     "name": "Garden Grove Unified School District",
+     "type": "school district",
+     "quotes": 0,
+     "documents": 2
+    },
+    {
+     "name": "South Orange County Community College District",
+     "type": "college district",
+     "quotes": 6,
+     "documents": 2
+    },
+    {
+     "name": "Coast Community College District",
+     "type": "college district",
+     "quotes": 1,
+     "documents": 4
+    },
+    {
+     "name": "Rancho Santiago Community College District",
+     "type": "college district",
+     "quotes": 0,
+     "documents": 1
+    },
+    {
+     "name": "Orange County Transportation Authority",
+     "type": "transit",
+     "quotes": 8,
+     "documents": 6
+    },
+    {
+     "name": "Metrolink (Southern California Regional Rail Authority)",
+     "type": "transit",
+     "quotes": 7,
+     "documents": 3
+    },
+    {
+     "name": "Los Angeles County Metropolitan Transportation Authority (LA Metro)",
+     "type": "transit",
+     "quotes": 5,
+     "documents": 4
+    },
+    {
+     "name": "Foothill Transit",
+     "type": "transit",
+     "quotes": 2,
+     "documents": 3
+    },
+    {
+     "name": "Long Beach Transit",
+     "type": "transit",
+     "quotes": 0,
+     "documents": 2
+    },
+    {
+     "name": "Los Angeles World Airports (LAX, Van Nuys)",
+     "type": "airport",
+     "quotes": 0,
+     "documents": 4
+    },
+    {
+     "name": "Port of Los Angeles (Harbor Department)",
+     "type": "port",
+     "quotes": 1,
+     "documents": 7
+    },
+    {
+     "name": "Port of Long Beach (Harbor Department)",
+     "type": "port",
+     "quotes": 0,
+     "documents": 1
+    },
+    {
+     "name": "Los Angeles County Sanitation Districts",
+     "type": "water",
+     "quotes": 6,
+     "documents": 1
+    },
+    {
+     "name": "Los Angeles Department of Water and Power",
+     "type": "water",
+     "quotes": 1,
+     "documents": 4
+    },
+    {
+     "name": "Metropolitan Water District of Southern California",
+     "type": "water",
+     "quotes": 4,
+     "documents": 4
+    },
+    {
+     "name": "Transportation Corridor Agencies (The Toll Roads)",
+     "type": "toll road",
+     "quotes": 0,
+     "documents": 3
+    },
+    {
+     "name": "Housing Authority of the City of Los Angeles",
+     "type": "housing",
+     "quotes": 7,
+     "documents": 4
+    },
+    {
+     "name": "Los Angeles County Development Authority",
+     "type": "housing",
+     "quotes": 1,
+     "documents": 4
+    },
+    {
+     "name": "Orange County Fire Authority",
+     "type": "special district",
+     "quotes": 7,
+     "documents": 1
+    },
+    {
+     "name": "Southern California Association of Governments (SCAG)",
+     "type": "regional council",
+     "quotes": 7,
+     "documents": 2
+    }
+   ]
+  },
+  {
+   "name": "Miami",
+   "states": [
+    "FL"
+   ],
+   "agencies": [
+    {
+     "name": "City of Miami",
+     "type": "city",
+     "quotes": 3,
+     "documents": 4
+    },
+    {
+     "name": "City of Fort Lauderdale",
+     "type": "city",
+     "quotes": 7,
+     "documents": 1
+    },
+    {
+     "name": "City of West Palm Beach",
+     "type": "city",
+     "quotes": 2,
+     "documents": 7
+    },
+    {
+     "name": "City of Hialeah",
+     "type": "city",
+     "quotes": 4,
+     "documents": 7
+    },
+    {
+     "name": "City of Boca Raton",
+     "type": "city",
+     "quotes": 2,
+     "documents": 3
+    },
+    {
+     "name": "Town of Davie",
+     "type": "city",
+     "quotes": 4,
+     "documents": 5
+    },
+    {
+     "name": "City of Coral Springs",
+     "type": "city",
+     "quotes": 4,
+     "documents": 2
+    },
+    {
+     "name": "City of Miramar",
+     "type": "city",
+     "quotes": 0,
+     "documents": 3
+    },
+    {
+     "name": "City of Palm Beach Gardens",
+     "type": "city",
+     "quotes": 4,
+     "documents": 1
+    },
+    {
+     "name": "City of Sunrise",
+     "type": "city",
+     "quotes": 2,
+     "documents": 5
+    },
+    {
+     "name": "City of Coral Gables",
+     "type": "city",
+     "quotes": 3,
+     "documents": 5
+    },
+    {
+     "name": "City of Doral",
+     "type": "city",
+     "quotes": 3,
+     "documents": 3
+    },
+    {
+     "name": "City of Delray Beach",
+     "type": "city",
+     "quotes": 4,
+     "documents": 2
+    },
+    {
+     "name": "City of Hollywood",
+     "type": "city",
+     "quotes": 0,
+     "documents": 6
+    },
+    {
+     "name": "City of Pembroke Pines",
+     "type": "city",
+     "quotes": 0,
+     "documents": 10
+    },
+    {
+     "name": "City of Miami Beach",
+     "type": "city",
+     "quotes": 0,
+     "documents": 6
+    },
+    {
+     "name": "City of Miami Gardens",
+     "type": "city",
+     "quotes": 0,
+     "documents": 3
+    },
+    {
+     "name": "Miami-Dade County",
+     "type": "county",
+     "quotes": 11,
+     "documents": 31
+    },
+    {
+     "name": "Broward County",
+     "type": "county",
+     "quotes": 0,
+     "documents": 9
+    },
+    {
+     "name": "Palm Beach County",
+     "type": "county",
+     "quotes": 8,
+     "documents": 17
+    },
+    {
+     "name": "School District of Palm Beach County",
+     "type": "school district",
+     "quotes": 7,
+     "documents": 21
+    },
+    {
+     "name": "Miami-Dade County Public Schools",
+     "type": "school district",
+     "quotes": 0,
+     "documents": 11
+    },
+    {
+     "name": "Broward County Public Schools",
+     "type": "school district",
+     "quotes": 0,
+     "documents": 8
+    },
+    {
+     "name": "Miami Dade College",
+     "type": "college district",
+     "quotes": 5,
+     "documents": 6
+    },
+    {
+     "name": "Broward College",
+     "type": "college district",
+     "quotes": 0,
+     "documents": 8
+    },
+    {
+     "name": "Palm Beach State College",
+     "type": "college district",
+     "quotes": 0,
+     "documents": 8
+    },
+    {
+     "name": "Miami-Dade Transit (Department of Transportation and Public Works)",
+     "type": "transit",
+     "quotes": 12,
+     "documents": 1
+    },
+    {
+     "name": "South Florida Regional Transportation Authority (Tri-Rail)",
+     "type": "transit",
+     "quotes": 0,
+     "documents": 4
+    },
+    {
+     "name": "Miami International Airport (Miami-Dade Aviation Department)",
+     "type": "airport",
+     "quotes": 11,
+     "documents": 3
+    },
+    {
+     "name": "Fort Lauderdale-Hollywood International Airport (Broward County)",
+     "type": "airport",
+     "quotes": 0,
+     "documents": 1
+    },
+    {
+     "name": "Port Everglades (Broward County)",
+     "type": "port",
+     "quotes": 0,
+     "documents": 1
+    },
+    {
+     "name": "South Florida Water Management District",
+     "type": "water",
+     "quotes": 3,
+     "documents": 8
+    },
+    {
+     "name": "Jackson Health System (Public Health Trust of Miami-Dade County)",
+     "type": "hospital",
+     "quotes": 7,
+     "documents": 8
+    },
+    {
+     "name": "Memorial Healthcare System (South Broward Hospital District)",
+     "type": "hospital",
+     "quotes": 6,
+     "documents": 4
+    },
+    {
+     "name": "Health Care District of Palm Beach County",
+     "type": "hospital",
+     "quotes": 0,
+     "documents": 1
+    },
+    {
+     "name": "Broward County Housing Authority",
+     "type": "housing",
+     "quotes": 5,
+     "documents": 2
+    },
+    {
+     "name": "Palm Beach County Housing Authority",
+     "type": "housing",
+     "quotes": 5,
+     "documents": 3
+    },
+    {
+     "name": "Solid Waste Authority of Palm Beach County",
+     "type": "special district",
+     "quotes": 0,
+     "documents": 2
+    },
+    {
+     "name": "Miami Parking Authority",
+     "type": "special district",
+     "quotes": 0,
+     "documents": 1
+    },
+    {
+     "name": "Broward Metropolitan Planning Organization",
+     "type": "regional council",
+     "quotes": 6,
+     "documents": 5
+    },
+    {
+     "name": "Palm Beach Transportation Planning Agency",
+     "type": "regional council",
+     "quotes": 6,
+     "documents": 2
+    },
+    {
+     "name": "Treasure Coast Regional Planning Council",
+     "type": "regional council",
+     "quotes": 0,
+     "documents": 2
+    }
+   ]
+  },
+  {
+   "name": "Phoenix",
+   "states": [
+    "AZ"
+   ],
+   "agencies": [
+    {
+     "name": "City of Phoenix",
+     "type": "city",
+     "quotes": 18,
+     "documents": 4
+    },
+    {
+     "name": "City of Mesa",
+     "type": "city",
+     "quotes": 23,
+     "documents": 3
+    },
+    {
+     "name": "City of Chandler",
+     "type": "city",
+     "quotes": 14,
+     "documents": 2
+    },
+    {
+     "name": "Town of Gilbert",
+     "type": "city",
+     "quotes": 2,
+     "documents": 4
+    },
+    {
+     "name": "City of Glendale",
+     "type": "city",
+     "quotes": 26,
+     "documents": 1
+    },
+    {
+     "name": "City of Scottsdale",
+     "type": "city",
+     "quotes": 22,
+     "documents": 1
+    },
+    {
+     "name": "City of Peoria",
+     "type": "city",
+     "quotes": 3,
+     "documents": 2
+    },
+    {
+     "name": "City of Surprise",
+     "type": "city",
+     "quotes": 4,
+     "documents": 2
+    },
+    {
+     "name": "City of Goodyear",
+     "type": "city",
+     "quotes": 5,
+     "documents": 1
+    },
+    {
+     "name": "City of Buckeye",
+     "type": "city",
+     "quotes": 7,
+     "documents": 2
+    },
+    {
+     "name": "City of Avondale",
+     "type": "city",
+     "quotes": 1,
+     "documents": 2
+    },
+    {
+     "name": "City of Tempe",
+     "type": "city",
+     "quotes": 5,
+     "documents": 3
+    },
+    {
+     "name": "Town of Queen Creek",
+     "type": "city",
+     "quotes": 6,
+     "documents": 2
+    },
+    {
+     "name": "City of Apache Junction",
+     "type": "city",
+     "quotes": 13,
+     "documents": 1
+    },
+    {
+     "name": "City of Casa Grande",
+     "type": "city",
+     "quotes": 5,
+     "documents": 7
+    },
+    {
+     "name": "Maricopa County",
+     "type": "county",
+     "quotes": 3,
+     "documents": 2
+    },
+    {
+     "name": "Pinal County",
+     "type": "county",
+     "quotes": 22,
+     "documents": 1
+    },
+    {
+     "name": "Arizona school district rules (statewide)",
+     "type": "other",
+     "quotes": 11,
+     "documents": 3
+    },
+    {
+     "name": "Mesa Public Schools",
+     "type": "school district",
+     "quotes": 2,
+     "documents": 3
+    },
+    {
+     "name": "Chandler Unified School District",
+     "type": "school district",
+     "quotes": 7,
+     "documents": 1
+    },
+    {
+     "name": "Gilbert Public Schools",
+     "type": "school district",
+     "quotes": 4,
+     "documents": 2
+    },
+    {
+     "name": "Deer Valley Unified School District",
+     "type": "school district",
+     "quotes": 5,
+     "documents": 4
+    },
+    {
+     "name": "Peoria Unified School District",
+     "type": "school district",
+     "quotes": 0,
+     "documents": 3
+    },
+    {
+     "name": "Paradise Valley Unified School District",
+     "type": "school district",
+     "quotes": 5,
+     "documents": 1
+    },
+    {
+     "name": "Phoenix Union High School District",
+     "type": "school district",
+     "quotes": 0,
+     "documents": 2
+    },
+    {
+     "name": "Scottsdale Unified School District",
+     "type": "school district",
+     "quotes": 5,
+     "documents": 2
+    },
+    {
+     "name": "Dysart Unified School District",
+     "type": "school district",
+     "quotes": 9,
+     "documents": 1
+    },
+    {
+     "name": "Maricopa County Community College District",
+     "type": "college district",
+     "quotes": 20,
+     "documents": 1
+    },
+    {
+     "name": "Valley Metro (Regional Public Transportation Authority and Valley Metro Rail)",
+     "type": "transit",
+     "quotes": 15,
+     "documents": 12
+    },
+    {
+     "name": "Central Arizona Project (Central Arizona Water Conservation District)",
+     "type": "water",
+     "quotes": 9,
+     "documents": 1
+    },
+    {
+     "name": "Salt River Project",
+     "type": "water",
+     "quotes": 4,
+     "documents": 1
+    },
+    {
+     "name": "Maricopa Water District",
+     "type": "water",
+     "quotes": 0,
+     "documents": 1
+    },
+    {
+     "name": "Valleywise Health (Maricopa County Special Health Care District)",
+     "type": "hospital",
+     "quotes": 16,
+     "documents": 1
+    },
+    {
+     "name": "Mesa Gateway Airport Authority (Phoenix-Mesa Gateway Airport)",
+     "type": "airport",
+     "quotes": 20,
+     "documents": 1
+    },
+    {
+     "name": "Arizona Fire and Medical Authority",
+     "type": "special district",
+     "quotes": 0,
+     "documents": 1
+    },
+    {
+     "name": "Maricopa Association of Governments",
+     "type": "other",
+     "quotes": 0,
+     "documents": 3
+    },
+    {
+     "name": "Housing Authority of Maricopa County",
+     "type": "other",
+     "quotes": 0,
+     "documents": 1
+    }
+   ]
+  },
+  {
+   "name": "Abilene",
+   "states": [
+    "TX"
+   ],
+   "agencies": [
+    {
+     "name": "City of Abilene",
+     "type": "city",
+     "quotes": 0,
+     "documents": 0
+    },
+    {
+     "name": "Taylor County",
+     "type": "county",
+     "quotes": 0,
+     "documents": 3
+    }
+   ]
+  },
+  {
+   "name": "Amarillo",
+   "states": [
+    "TX"
+   ],
+   "agencies": [
+    {
+     "name": "City of Amarillo",
+     "type": "city",
+     "quotes": 5,
+     "documents": 3
+    },
+    {
+     "name": "Potter County",
+     "type": "county",
+     "quotes": 5,
+     "documents": 2
+    }
+   ]
+  },
+  {
+   "name": "Beaumont-Port Arthur",
+   "states": [
+    "TX"
+   ],
+   "agencies": [
+    {
+     "name": "City of Beaumont",
+     "type": "city",
+     "quotes": 4,
+     "documents": 3
+    },
+    {
+     "name": "Jefferson County",
+     "type": "county",
+     "quotes": 9,
+     "documents": 3
+    }
+   ]
+  },
+  {
+   "name": "Brownsville-Harlingen",
+   "states": [
+    "TX"
+   ],
+   "agencies": [
+    {
+     "name": "City of Brownsville",
+     "type": "city",
+     "quotes": 5,
+     "documents": 2
+    },
+    {
+     "name": "Cameron County",
+     "type": "county",
+     "quotes": 5,
+     "documents": 3
+    }
+   ]
+  },
+  {
+   "name": "College Station-Bryan",
+   "states": [
+    "TX"
+   ],
+   "agencies": [
+    {
+     "name": "City of College Station",
+     "type": "city",
+     "quotes": 0,
+     "documents": 3
+    },
+    {
+     "name": "Brazos County",
+     "type": "county",
+     "quotes": 0,
+     "documents": 3
+    }
+   ]
+  },
+  {
+   "name": "Corpus Christi",
+   "states": [
+    "TX"
+   ],
+   "agencies": [
+    {
+     "name": "City of Corpus Christi",
+     "type": "city",
+     "quotes": 3,
+     "documents": 1
+    },
+    {
+     "name": "Nueces County",
+     "type": "county",
+     "quotes": 0,
+     "documents": 3
+    }
+   ]
+  },
+  {
+   "name": "Eagle Pass",
+   "states": [
+    "TX"
+   ],
+   "agencies": [
+    {
+     "name": "City of Eagle Pass",
+     "type": "city",
+     "quotes": 0,
+     "documents": 0
+    },
+    {
+     "name": "Maverick County",
+     "type": "county",
+     "quotes": 0,
+     "documents": 0
+    }
+   ]
+  },
+  {
+   "name": "El Paso",
+   "states": [
+    "TX"
+   ],
+   "agencies": [
+    {
+     "name": "City of El Paso",
+     "type": "city",
+     "quotes": 0,
+     "documents": 3
+    },
+    {
+     "name": "El Paso County",
+     "type": "county",
+     "quotes": 0,
+     "documents": 3
+    }
+   ]
+  },
+  {
+   "name": "Killeen-Temple",
+   "states": [
+    "TX"
+   ],
+   "agencies": [
+    {
+     "name": "City of Killeen",
+     "type": "city",
+     "quotes": 4,
+     "documents": 2
+    },
+    {
+     "name": "Bell County",
+     "type": "county",
+     "quotes": 0,
+     "documents": 0
+    }
+   ]
+  },
+  {
+   "name": "Laredo",
+   "states": [
+    "TX"
+   ],
+   "agencies": [
+    {
+     "name": "City of Laredo",
+     "type": "city",
+     "quotes": 2,
+     "documents": 3
+    },
+    {
+     "name": "Webb County",
+     "type": "county",
+     "quotes": 0,
+     "documents": 2
+    }
+   ]
+  },
+  {
+   "name": "Longview",
+   "states": [
+    "TX"
+   ],
+   "agencies": [
+    {
+     "name": "City of Longview",
+     "type": "city",
+     "quotes": 0,
+     "documents": 0
+    },
+    {
+     "name": "Gregg County",
+     "type": "county",
+     "quotes": 0,
+     "documents": 3
+    }
+   ]
+  },
+  {
+   "name": "Lubbock",
+   "states": [
+    "TX"
+   ],
+   "agencies": [
+    {
+     "name": "City of Lubbock",
+     "type": "city",
+     "quotes": 0,
+     "documents": 0
+    },
+    {
+     "name": "Lubbock County",
+     "type": "county",
+     "quotes": 6,
+     "documents": 1
+    }
+   ]
+  },
+  {
+   "name": "McAllen",
+   "states": [
+    "TX"
+   ],
+   "agencies": [
+    {
+     "name": "City of McAllen",
+     "type": "city",
+     "quotes": 4,
+     "documents": 4
+    },
+    {
+     "name": "Hidalgo County",
+     "type": "county",
+     "quotes": 0,
+     "documents": 3
+    }
+   ]
+  },
+  {
+   "name": "Midland",
+   "states": [
+    "TX"
+   ],
+   "agencies": [
+    {
+     "name": "City of Midland",
+     "type": "city",
+     "quotes": 0,
+     "documents": 3
+    },
+    {
+     "name": "Midland County",
+     "type": "county",
+     "quotes": 0,
+     "documents": 0
+    }
+   ]
+  },
+  {
+   "name": "Odessa",
+   "states": [
+    "TX"
+   ],
+   "agencies": [
+    {
+     "name": "City of Odessa",
+     "type": "city",
+     "quotes": 0,
+     "documents": 1
+    },
+    {
+     "name": "Ector County",
+     "type": "county",
+     "quotes": 0,
+     "documents": 2
+    }
+   ]
+  },
+  {
+   "name": "San Angelo",
+   "states": [
+    "TX"
+   ],
+   "agencies": [
+    {
+     "name": "City of San Angelo",
+     "type": "city",
+     "quotes": 0,
+     "documents": 3
+    },
+    {
+     "name": "Tom Green County",
+     "type": "county",
+     "quotes": 0,
+     "documents": 3
+    }
+   ]
+  },
+  {
+   "name": "Sherman-Denison",
+   "states": [
+    "TX"
+   ],
+   "agencies": [
+    {
+     "name": "City of Sherman",
+     "type": "city",
+     "quotes": 0,
+     "documents": 0
+    },
+    {
+     "name": "Grayson County",
+     "type": "county",
+     "quotes": 0,
+     "documents": 2
+    }
+   ]
+  },
+  {
+   "name": "Texarkana",
+   "states": [
+    "TX"
+   ],
+   "agencies": [
+    {
+     "name": "City of Texarkana",
+     "type": "city",
+     "quotes": 0,
+     "documents": 3
+    },
+    {
+     "name": "Bowie County",
+     "type": "county",
+     "quotes": 0,
+     "documents": 1
+    }
+   ]
+  },
+  {
+   "name": "Tyler",
+   "states": [
+    "TX"
+   ],
+   "agencies": [
+    {
+     "name": "City of Tyler",
+     "type": "city",
+     "quotes": 0,
+     "documents": 1
+    },
+    {
+     "name": "Smith County",
+     "type": "county",
+     "quotes": 0,
+     "documents": 1
+    }
+   ]
+  },
+  {
+   "name": "Victoria",
+   "states": [
+    "TX"
+   ],
+   "agencies": [
+    {
+     "name": "City of Victoria",
+     "type": "city",
+     "quotes": 0,
+     "documents": 3
+    },
+    {
+     "name": "Victoria County",
+     "type": "county",
+     "quotes": 0,
+     "documents": 1
+    }
+   ]
+  },
+  {
+   "name": "Waco",
+   "states": [
+    "TX"
+   ],
+   "agencies": [
+    {
+     "name": "City of Waco",
+     "type": "city",
+     "quotes": 2,
+     "documents": 2
+    },
+    {
+     "name": "McLennan County",
+     "type": "county",
+     "quotes": 6,
+     "documents": 1
+    }
+   ]
+  },
+  {
+   "name": "Wichita Falls",
+   "states": [
+    "TX"
+   ],
+   "agencies": [
+    {
+     "name": "City of Wichita Falls",
+     "type": "city",
+     "quotes": 0,
+     "documents": 1
+    },
+    {
+     "name": "Wichita County",
+     "type": "county",
+     "quotes": 0,
+     "documents": 0
+    }
+   ]
+  },
+  {
+   "name": "Tucson",
+   "states": [
+    "AZ"
+   ],
+   "agencies": [
+    {
+     "name": "City of Tucson",
+     "type": "city",
+     "quotes": 3,
+     "documents": 16
+    },
+    {
+     "name": "Pima County",
+     "type": "county",
+     "quotes": 4,
+     "documents": 10
+    },
+    {
+     "name": "Tucson Unified School District",
+     "type": "school district",
+     "quotes": 6,
+     "documents": 1
+    },
+    {
+     "name": "Pima Community College",
+     "type": "college district",
+     "quotes": 2,
+     "documents": 3
+    },
+    {
+     "name": "Pima Association of Governments",
+     "type": "regional council",
+     "quotes": 5,
+     "documents": 1
+    }
+   ]
+  }
+ ]
+}

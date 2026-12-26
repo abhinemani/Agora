@@ -1331,6 +1331,15 @@
   "fno-services": {
    "quotes": 3,
    "buys": "services"
+  },
+  "kss-quotes": {
+   "quotes": 3
+  },
+  "ohs-quotes": {
+   "quotes": 2
+  },
+  "kys-services": {
+   "quotes": 3
   }
  },
  "only": {

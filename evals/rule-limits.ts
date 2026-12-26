@@ -995,4 +995,25 @@ export const RULE_LIMIT_CASES: Case[] = [
       is<S>("no utility district rule for a city", (v) => /^(none|closed)$/.test(v.cities!)),
     ],
   },
+  {
+    id: "limits.guard.state-agencies-exceptions",
+    task: "rules_read",
+    title: "Kansas, Kentucky and Ohio state agencies get their own exceptions, and their cities don't",
+    canned: {},
+    run: async () => {
+      const at = (st: string, item: string, total: number, id: string, entity: Who["entity"] = "state_agency") => fitOf(gov(`Example Agency of ${st}`, st, entity), item, total, id)?.fit ?? "none";
+      return {
+        kansas: [5_000, 5_001, 24_999, 25_000].map((n) => at("KS", "office chairs", n, "kss-quotes")).join(),
+        ohio: [5_000, 5_001, 49_999, 50_000].map((n) => at("OH", "office chairs", n, "ohs-quotes")).join(),
+        repairs: [at("KY", "generator repair", 30_000, "kys-repairs"), at("KY", "office chairs", 30_000, "kys-repairs")].join(),
+        cities: [at("KY", "generator repair", 30_000, "kys-repairs", "municipality"), at("KS", "office chairs", 10_000, "kss-quotes", "municipality")].join(),
+      };
+    },
+    expect: [
+      is<S>("Kansas quotes from $5,000 up to $25,000", (v) => /^closed,(if|open),(if|open),closed$/.test(v.kansas!)),
+      is<S>("Ohio quotes over $5,000 and under $50,000", (v) => /^closed,(if|open),(if|open),closed$/.test(v.ohio!)),
+      is<S>("Kentucky repairs without bids, and chairs never", (v) => /^(if|open),none$/.test(v.repairs!)),
+      is<S>("no state agency rule for a city", (v) => /^(none|closed),(none|closed)$/.test(v.cities!)),
+    ],
+  },
 ];

@@ -37511,6 +37511,283 @@
    "asks": "Some agencies have a higher limit in an agreement with the state. The document has no date."
   },
   {
+   "id": "kss-quotes",
+   "state": "KS",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "small",
+   "name": "State purchases over $5,000 and under $25,000",
+   "covers": "The state can buy after asking three or more suppliers for a price, by phone, fax or sealed bid.",
+   "things": [],
+   "min": 5000.01,
+   "max": 24999.99,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Post a notice for at least three days.",
+     "quote": "following at least three days' notice posted on a public bulletin board",
+     "cite": "K.S.A. 75-3739(d)"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "All purchases estimated to be more than $5,000, but less than $25,000, may be made after the receipt of three or more bid solicitations by telephone, telephone facsimile or sealed bid, following at least three days' notice posted on a public bulletin board.",
+   "cite": "K.S.A. 75-3739(d)",
+   "source": {
+    "label": "Kansas Statutes 75-3739",
+    "url": "https://www.ksrevisor.gov/statutes/chapters/ch75/075_037_0039.html",
+    "dated": "Last amended July 1, 2021"
+   },
+   "how": "official",
+   "asks": "Has the director of purchases given your agency authority above $5,000? If not, the state’s procurement office runs this purchase."
+  },
+  {
+   "id": "kss-sole",
+   "state": "KS",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "sole_source",
+   "name": "Only one supplier, state agencies",
+   "covers": "A state agency needs no bids when no competition exists.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "Over $100,000, the state posts a notice online for seven days before the award.",
+     "quote": "unless the director of purchases first posts an on-line notice of the proposed purchase or contract at least seven days before the purchase or contract is awarded",
+     "cite": "K.S.A. 75-3739(a)"
+    }
+   ],
+   "approver": {
+    "text": "The state’s director of purchases decides.",
+    "quote": "in the judgment of the director of purchases, no competition exists",
+    "cite": "K.S.A. 75-3739(a)(1)"
+   },
+   "papers": [],
+   "quote": "For contractual services, supplies, materials or equipment when, in the judgment of the director of purchases, no competition exists;",
+   "cite": "K.S.A. 75-3739(a)(1)",
+   "source": {
+    "label": "Kansas Statutes 75-3739",
+    "url": "https://www.ksrevisor.gov/statutes/chapters/ch75/075_037_0039.html",
+    "dated": "Last amended July 1, 2021"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "kss-emergency",
+   "state": "KS",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "emergency",
+   "name": "Emergencies, state agencies",
+   "covers": "A state agency needs no bids when an emergency calls for immediate delivery or service.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "The state’s director of purchases decides.",
+    "quote": "in the judgment of the director of purchases, an agency emergency requires",
+    "cite": "K.S.A. 75-3739(a)(3)"
+   },
+   "papers": [],
+   "quote": "when, in the judgment of the director of purchases, an agency emergency requires immediate delivery of supplies, materials or equipment, or immediate performance of services;",
+   "cite": "K.S.A. 75-3739(a)(3)",
+   "source": {
+    "label": "Kansas Statutes 75-3739",
+    "url": "https://www.ksrevisor.gov/statutes/chapters/ch75/075_037_0039.html",
+    "dated": "Last amended July 1, 2021"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "kss-compatible",
+   "state": "KS",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "sole_source",
+   "name": "Matching what the agency already has",
+   "covers": "A state agency needs no bids when fitting with its existing equipment or services matters most.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "Over $100,000, the state posts a notice online for seven days before the award.",
+     "quote": "unless the director of purchases first posts an on-line notice of the proposed purchase or contract at least seven days before the purchase or contract is awarded",
+     "cite": "K.S.A. 75-3739(a)"
+    }
+   ],
+   "approver": {
+    "text": "The state’s director of purchases decides.",
+    "quote": "When the director of purchases approves a purchase of or contract for supplies, materials, equipment, or contractual services in any instance specified in this subsection",
+    "cite": "K.S.A. 75-3739(a)"
+   },
+   "papers": [],
+   "quote": "when compatibility with existing contractual services, supplies, materials or equipment is the overriding consideration;",
+   "cite": "K.S.A. 75-3739(a)(5)",
+   "source": {
+    "label": "Kansas Statutes 75-3739",
+    "url": "https://www.ksrevisor.gov/statutes/chapters/ch75/075_037_0039.html",
+    "dated": "Last amended July 1, 2021"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "kss-used",
+   "state": "KS",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "exempt",
+   "name": "Used items for sale now, state agencies",
+   "covers": "A state agency needs no bids for a used item that is subject to immediate sale.",
+   "things": [
+    "used vehicle",
+    "used equipment",
+    "used furniture"
+   ],
+   "min": null,
+   "max": null,
+   "only": "Only a used item that is for sale right now",
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "The state’s director of purchases decides.",
+    "quote": "When the director of purchases approves a purchase of or contract for supplies, materials, equipment, or contractual services in any instance specified in this subsection",
+    "cite": "K.S.A. 75-3739(a)"
+   },
+   "papers": [],
+   "quote": "when a used item becomes available and is subject to immediate sale;",
+   "cite": "K.S.A. 75-3739(a)(6)",
+   "source": {
+    "label": "Kansas Statutes 75-3739",
+    "url": "https://www.ksrevisor.gov/statutes/chapters/ch75/075_037_0039.html",
+    "dated": "Last amended July 1, 2021"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "kss-lab",
+   "state": "KS",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "exempt",
+   "name": "Laboratory supplies and equipment, state agencies",
+   "covers": "A state agency can buy chemicals and equipment for a laboratory or a study without bids.",
+   "things": [
+    "laboratory equipment",
+    "laboratory supplies",
+    "lab equipment",
+    "laboratory chemicals"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "Over $100,000, the state posts a notice online for seven days before the award.",
+     "quote": "unless the director of purchases first posts an on-line notice of the proposed purchase or contract at least seven days before the purchase or contract is awarded",
+     "cite": "K.S.A. 75-3739(a)"
+    }
+   ],
+   "approver": {
+    "text": "The state’s director of purchases decides.",
+    "quote": "in the judgment of the director of purchases, chemicals and other material or equipment",
+    "cite": "K.S.A. 75-3739(a)(2)"
+   },
+   "papers": [],
+   "quote": "when, in the judgment of the director of purchases, chemicals and other material or equipment for use in laboratories or experimental studies by state agencies are best purchased without competition",
+   "cite": "K.S.A. 75-3739(a)(2)",
+   "source": {
+    "label": "Kansas Statutes 75-3739",
+    "url": "https://www.ksrevisor.gov/statutes/chapters/ch75/075_037_0039.html",
+    "dated": "Last amended July 1, 2021"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "kss-government",
+   "state": "KS",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "interlocal",
+   "name": "Another government, state agencies",
+   "covers": "A state agency can contract with another state agency, a federal agency, a Kansas local government, another state or a private nonprofit school without bids.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "The state’s director of purchases authorizes it.",
+    "quote": "The director of purchases may authorize state agencies to contract for services and materials",
+    "cite": "K.S.A. 75-3739(h)"
+   },
+   "papers": [],
+   "quote": "The director of purchases may authorize state agencies to contract for services and materials with other state agencies, or with federal agencies, political subdivisions of Kansas, agencies of other states or subdivisions thereof, or private nonprofit educational institutions, without competitive bids.",
+   "cite": "K.S.A. 75-3739(h)",
+   "source": {
+    "label": "Kansas Statutes 75-3739",
+    "url": "https://www.ksrevisor.gov/statutes/chapters/ch75/075_037_0039.html",
+    "dated": "Last amended July 1, 2021"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "kss-coop",
+   "state": "KS",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "coop",
+   "name": "Co-op contracts, state agencies",
+   "covers": "The state’s director of purchases can join a co-op contract with federal agencies, other states or local governments.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "Only the state’s director of purchases can join one.",
+    "quote": "The director of purchases may participate in, sponsor, conduct, or administer a cooperative purchasing agreement",
+    "cite": "K.S.A. 75-3739(i)"
+   },
+   "papers": [],
+   "quote": "The director of purchases may participate in, sponsor, conduct, or administer a cooperative purchasing agreement or consortium for purchases of supplies, materials, equipment, and contractual services with federal agencies or agencies of other states or local units of government.",
+   "cite": "K.S.A. 75-3739(i)",
+   "source": {
+    "label": "Kansas Statutes 75-3739",
+    "url": "https://www.ksrevisor.gov/statutes/chapters/ch75/075_037_0039.html",
+    "dated": "Last amended July 1, 2021"
+   },
+   "how": "official",
+   "asks": "Has the director of purchases joined this co-op contract? An agency can’t join one by itself."
+  },
+  {
    "id": "ky-small-1",
    "state": "KY",
    "gov": null,
@@ -38756,6 +39033,643 @@
     "url": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=54630",
     "dated": "Effective April 27, 2024"
    },
+   "asks": null
+  },
+  {
+   "id": "kys-services",
+   "state": "KY",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "small",
+   "name": "Services under $20,000, state agencies",
+   "covers": "A state agency with a small purchase limit under $20,000 can still buy a nonprofessional service up to $20,000 on quotes.",
+   "things": [
+    "janitorial services",
+    "snow removal",
+    "mowing",
+    "security guard services",
+    "plumbing services"
+   ],
+   "min": 1000.01,
+   "max": 19999.99,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Get one quote up to $5,000 and three above that, or post the request on the state’s website.",
+     "quote": "obtain one (1) quote up to $5,000, or at least three (3) quotes if the amount is between $5,000 and $20,000",
+     "cite": "FAP 111-55-00 § 5"
+    }
+   ],
+   "limits": [
+    {
+     "text": "A contract runs up to 12 months, with one renewal.",
+     "quote": "The Contract may be renewed for only one (1) additional year.",
+     "cite": "FAP 111-55-00 § 5(b)"
+    }
+   ],
+   "approver": {
+    "text": "The state’s procurement office approves the purchase order.",
+    "quote": "submitted for OPS approval",
+    "cite": "FAP 111-55-00 § 5(a)"
+   },
+   "papers": [],
+   "quote": "If non-professional service is more than an Agency’s small purchase limit, but is less than $20,000, an Agency may solicit non-professional services by posting a RFQ to the state’s eProcurement website or obtain one (1) quote up to $5,000, or at least three (3) quotes if the amount is between $5,000 and $20,000.",
+   "cite": "FAP 111-55-00 § 5",
+   "source": {
+    "label": "Kentucky Finance and Administration Cabinet, Manual of Policies and Procedures",
+    "url": "https://finance.ky.gov/office-of-the-secretary/Documents/FAP%20Manual_Rev%20May%202026.pdf",
+    "dated": "May 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "kys-utilities",
+   "state": "KY",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "exempt",
+   "name": "Utilities, state agencies",
+   "covers": "A state agency buys electricity, phone and other public utility service without bids where there is no competition.",
+   "things": [
+    "electricity",
+    "natural gas",
+    "water service",
+    "telephone service"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "The state’s procurement office doesn’t need to approve it first.",
+    "quote": "may be purchased without prior approval from OPS",
+    "cite": "FAP 111-08-00"
+   },
+   "papers": [],
+   "quote": "Contractual services where no competition exists, including electrical energy, telephone service, and other public utility services.",
+   "cite": "FAP 111-08-00 § 1",
+   "source": {
+    "label": "Kentucky Finance and Administration Cabinet, Manual of Policies and Procedures",
+    "url": "https://finance.ky.gov/office-of-the-secretary/Documents/FAP%20Manual_Rev%20May%202026.pdf",
+    "dated": "May 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "kys-speakers",
+   "state": "KY",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "exempt",
+   "name": "Speakers, performers and expert witnesses, state agencies",
+   "covers": "A state agency can hire a visiting speaker, professor, expert witness or performer without bids.",
+   "things": [
+    "guest speaker",
+    "keynote speaker",
+    "expert witness",
+    "performing artist",
+    "musician"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "Not someone who gives training.",
+     "quote": "does not include one who conducts training by providing instruction or teaching a skill",
+     "cite": "FAP 111-08-00 § 3"
+    }
+   ],
+   "approver": {
+    "text": "The state’s procurement office doesn’t need to approve it first.",
+    "quote": "may be purchased without prior approval from OPS",
+    "cite": "FAP 111-08-00"
+   },
+   "papers": [],
+   "quote": "Services of a visiting speaker, professor, expert witness, or performing artist.",
+   "cite": "FAP 111-08-00 § 3",
+   "source": {
+    "label": "Kentucky Finance and Administration Cabinet, Manual of Policies and Procedures",
+    "url": "https://finance.ky.gov/office-of-the-secretary/Documents/FAP%20Manual_Rev%20May%202026.pdf",
+    "dated": "May 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "kys-periodicals",
+   "state": "KY",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "exempt",
+   "name": "Subscriptions and publications, state agencies",
+   "covers": "A state agency buys journals, newspapers and legal research in print or online without bids.",
+   "things": [
+    "magazine subscriptions",
+    "newspaper subscriptions",
+    "journals",
+    "legal research"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "Not hardware or software, unless it mainly delivers the publication.",
+     "quote": "shall not include technology hardware or software services, unless the hardware or software services are utilized primarily to deliver the above published material",
+     "cite": "FAP 111-08-00 § 6"
+    }
+   ],
+   "approver": {
+    "text": "The state’s procurement office doesn’t need to approve it first.",
+    "quote": "may be purchased without prior approval from OPS",
+    "cite": "FAP 111-08-00"
+   },
+   "papers": [],
+   "quote": "Periodicals in either traditional print, online, or electronic format.",
+   "cite": "FAP 111-08-00 § 6",
+   "source": {
+    "label": "Kentucky Finance and Administration Cabinet, Manual of Policies and Procedures",
+    "url": "https://finance.ky.gov/office-of-the-secretary/Documents/FAP%20Manual_Rev%20May%202026.pdf",
+    "dated": "May 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "kys-books",
+   "state": "KY",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "exempt",
+   "name": "Books and maps from one source, state agencies",
+   "covers": "A state agency buys library books and other copyrighted material without bids when only one source has it.",
+   "things": [
+    "library books",
+    "textbooks",
+    "maps"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "The state’s procurement office doesn’t need to approve it first.",
+    "quote": "may be purchased without prior approval from OPS",
+    "cite": "FAP 111-08-00"
+   },
+   "papers": [],
+   "quote": "Copyrighted material in either paper or electronic format for which only one source of supply is available.",
+   "cite": "FAP 111-08-00 § 7",
+   "source": {
+    "label": "Kentucky Finance and Administration Cabinet, Manual of Policies and Procedures",
+    "url": "https://finance.ky.gov/office-of-the-secretary/Documents/FAP%20Manual_Rev%20May%202026.pdf",
+    "dated": "May 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "kys-art",
+   "state": "KY",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "exempt",
+   "name": "Art for a museum or public display, state agencies",
+   "covers": "A state agency buys works of art for a museum or public display without bids.",
+   "things": [
+    "public art",
+    "artwork",
+    "sculpture",
+    "mural"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "The state’s procurement office doesn’t need to approve it first.",
+    "quote": "may be purchased without prior approval from OPS",
+    "cite": "FAP 111-08-00"
+   },
+   "papers": [],
+   "quote": "Works of art for museum or public display.",
+   "cite": "FAP 111-08-00 § 2",
+   "source": {
+    "label": "Kentucky Finance and Administration Cabinet, Manual of Policies and Procedures",
+    "url": "https://finance.ky.gov/office-of-the-secretary/Documents/FAP%20Manual_Rev%20May%202026.pdf",
+    "dated": "May 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "kys-government",
+   "state": "KY",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "interlocal",
+   "name": "Another government or a nonprofit, state agencies",
+   "covers": "A state agency can buy supplies, equipment and nonprofessional services from the federal government, another state, a Kentucky local government or a nonprofit without bids.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "The state’s procurement office doesn’t need to approve it first.",
+    "quote": "may be purchased without prior approval from OPS",
+    "cite": "FAP 111-08-00"
+   },
+   "papers": [],
+   "quote": "Intergovernmental purchases for supplies, equipment or non-professional services made from the federal government, another state, political subdivision of the Commonwealth or a nonprofit organization organized under the laws of the Commonwealth, District of Columbia or chartered under an Act of Congress.",
+   "cite": "FAP 111-08-00 § 8",
+   "source": {
+    "label": "Kentucky Finance and Administration Cabinet, Manual of Policies and Procedures",
+    "url": "https://finance.ky.gov/office-of-the-secretary/Documents/FAP%20Manual_Rev%20May%202026.pdf",
+    "dated": "May 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "kys-food",
+   "state": "KY",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "exempt",
+   "name": "Fresh food, state agencies",
+   "covers": "A state agency buys fresh food such as meat, dairy, produce, seafood and eggs without bids.",
+   "things": [
+    "fresh produce",
+    "fresh meat",
+    "milk",
+    "eggs",
+    "seafood",
+    "dairy products"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "Not frozen or shelf-stable food.",
+     "quote": "Frozen foods and non-perishable food items do not meet this requirement.",
+     "cite": "FAP 111-09-00 § 1"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "Fresh food and perishable items. Examples of fresh food include fresh meat, dairy, produce, seafood, and eggs.",
+   "cite": "FAP 111-09-00 § 1",
+   "source": {
+    "label": "Kentucky Finance and Administration Cabinet, Manual of Policies and Procedures",
+    "url": "https://finance.ky.gov/office-of-the-secretary/Documents/FAP%20Manual_Rev%20May%202026.pdf",
+    "dated": "May 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "kys-advertising",
+   "state": "KY",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "exempt",
+   "name": "Advertising and billboards, state agencies",
+   "covers": "A state agency places advertising and rents billboards and booths without bids.",
+   "things": [
+    "advertising",
+    "billboards",
+    "exhibit booth"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "Placing ads directly, without the cost of making them.",
+     "quote": "Includes direct placement of advertising without production costs.",
+     "cite": "FAP 111-09-00 § 3"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "Advertisements, public media, public displays, billboards, signage and booths.",
+   "cite": "FAP 111-09-00 § 3",
+   "source": {
+    "label": "Kentucky Finance and Administration Cabinet, Manual of Policies and Procedures",
+    "url": "https://finance.ky.gov/office-of-the-secretary/Documents/FAP%20Manual_Rev%20May%202026.pdf",
+    "dated": "May 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "kys-repairs",
+   "state": "KY",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "exempt",
+   "name": "Equipment repairs, state agencies",
+   "covers": "A state agency needs no bids for equipment repair and parts.",
+   "things": [
+    "equipment repair",
+    "repair parts",
+    "generator repair",
+    "copier repair"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Over $5,000 for one repair, get three written quotes or explain why you can’t.",
+     "quote": "If three (3) quotes are not feasible, the requesting Agency shall submit written justification stating the reason why three (3) quotes cannot be obtained.",
+     "cite": "FAP 111-09-00 § 5"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Equipment repair service and parts. If the cost exceeds $5,000 for a single repair, an Agency shall attach three (3) written quotes",
+   "cite": "FAP 111-09-00 § 5",
+   "source": {
+    "label": "Kentucky Finance and Administration Cabinet, Manual of Policies and Procedures",
+    "url": "https://finance.ky.gov/office-of-the-secretary/Documents/FAP%20Manual_Rev%20May%202026.pdf",
+    "dated": "May 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "kys-rental",
+   "state": "KY",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "exempt",
+   "name": "Short equipment rentals, state agencies",
+   "covers": "A state agency can rent equipment and supplies for up to six months without bids.",
+   "things": [
+    "equipment rental",
+    "tent rental",
+    "lift rental"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "Six months at most.",
+     "quote": "for no more than six (6) months",
+     "cite": "FAP 111-09-00 § 6"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "Short-term equipment and supplies rental. Lease of non-proprietary equipment and supplies for no more than six (6) months.",
+   "cite": "FAP 111-09-00 § 6",
+   "source": {
+    "label": "Kentucky Finance and Administration Cabinet, Manual of Policies and Procedures",
+    "url": "https://finance.ky.gov/office-of-the-secretary/Documents/FAP%20Manual_Rev%20May%202026.pdf",
+    "dated": "May 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "kys-travel",
+   "state": "KY",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "exempt",
+   "name": "Airfare and travel tickets, state agencies",
+   "covers": "A state agency buys travel tickets for authorized employee travel without bids.",
+   "things": [
+    "airfare",
+    "airline tickets",
+    "train tickets"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "An Agency may purchase airfare or travel tickets for authorized employee travel requirements",
+   "cite": "FAP 111-09-00 § 7",
+   "source": {
+    "label": "Kentucky Finance and Administration Cabinet, Manual of Policies and Procedures",
+    "url": "https://finance.ky.gov/office-of-the-secretary/Documents/FAP%20Manual_Rev%20May%202026.pdf",
+    "dated": "May 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "kys-interpreters",
+   "state": "KY",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "exempt",
+   "name": "Interpreters, state agencies",
+   "covers": "A state agency hires sign language and foreign language interpreters without bids.",
+   "things": [
+    "interpreter services",
+    "sign language interpreter"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Sign language interpreters are covered too.",
+     "quote": "Purchase of the services of deaf interpreters for public meetings, training sessions, or as needed",
+     "cite": "FAP 111-09-00 § 10"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Purchase of the services of foreign language interpreters for public meetings, training sessions, or as needed",
+   "cite": "FAP 111-09-00 § 11",
+   "source": {
+    "label": "Kentucky Finance and Administration Cabinet, Manual of Policies and Procedures",
+    "url": "https://finance.ky.gov/office-of-the-secretary/Documents/FAP%20Manual_Rev%20May%202026.pdf",
+    "dated": "May 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "kys-mediation",
+   "state": "KY",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "exempt",
+   "name": "Mediation, state agencies",
+   "covers": "A state agency hires a mediator to settle a dispute without bids.",
+   "things": [
+    "mediation services",
+    "mediator services"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Acquisition of third-party mediation or intervention services required to resolve a dispute.",
+   "cite": "FAP 111-09-00 § 12",
+   "source": {
+    "label": "Kentucky Finance and Administration Cabinet, Manual of Policies and Procedures",
+    "url": "https://finance.ky.gov/office-of-the-secretary/Documents/FAP%20Manual_Rev%20May%202026.pdf",
+    "dated": "May 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "kys-training",
+   "state": "KY",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "exempt",
+   "name": "Training registration fees, state agencies",
+   "covers": "A state agency pays to enroll staff in a course open to the profession without bids.",
+   "things": [
+    "training registration",
+    "conference registration",
+    "course registration"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "Not training made for the state.",
+     "quote": "This exception does not apply to training developed or created specifically for the Commonwealth",
+     "cite": "FAP 111-09-00 § 13"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "Payment of training registration enrollment fees in a course Offered to any individual involved in the profession or trade.",
+   "cite": "FAP 111-09-00 § 13",
+   "source": {
+    "label": "Kentucky Finance and Administration Cabinet, Manual of Policies and Procedures",
+    "url": "https://finance.ky.gov/office-of-the-secretary/Documents/FAP%20Manual_Rev%20May%202026.pdf",
+    "dated": "May 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "kys-sole",
+   "state": "KY",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "sole_source",
+   "name": "Only one supplier, state agencies",
+   "covers": "A state agency needs no bids when only one known supplier can provide the item.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Write down why only this item will do.",
+     "quote": "supports the purchase by written justification clearly substantiating the fact that the sole source item is the only item that will meet the needs of the Agency",
+     "cite": "FAP 111-10-00"
+    },
+    {
+     "text": "Get a letter from the supplier saying it is the only source.",
+     "quote": "the using Agency shall provide written justification from the vendor demonstrating that they are the sole manufacturer, sole distributor or sole authorized service agent",
+     "cite": "FAP 111-10-00"
+    }
+   ],
+   "limits": [],
+   "approver": {
+    "text": "The state approves the request in its procurement system first.",
+    "quote": "agencies shall submit a Strategic Procurement Request (SPR1) in the Commonwealth’s Procurement system to obtain prior approval as required",
+    "cite": "FAP 111-10-00"
+   },
+   "papers": [],
+   "quote": "A Procurement shall be exempt from competitive Bidding if there is only one (1) known capable supplier of a commodity or service, due to the unique nature of the requirement, supplier or market condition.",
+   "cite": "FAP 111-10-00",
+   "source": {
+    "label": "Kentucky Finance and Administration Cabinet, Manual of Policies and Procedures",
+    "url": "https://finance.ky.gov/office-of-the-secretary/Documents/FAP%20Manual_Rev%20May%202026.pdf",
+    "dated": "May 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "kys-emergency",
+   "state": "KY",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "emergency",
+   "name": "Emergencies, state agencies",
+   "covers": "A state agency can make an emergency purchase above its limit. It works with the Finance and Administration Cabinet first where it can.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Document the purchase in full afterward.",
+     "quote": "the emergency purchase shall be fully documented by the Agency head",
+     "cite": "FAP 111-39-00 § 3"
+    }
+   ],
+   "limits": [],
+   "approver": {
+    "text": "The cabinet secretary or someone they name gives the final approval.",
+    "quote": "The final determination for an emergency purchase, which exceeds an Agency’s small purchase authority, shall be approved by the Secretary or their designee.",
+    "cite": "FAP 111-39-00 § 2(d)"
+   },
+   "papers": [],
+   "quote": "If the emergency makes it impractical to consult in advance with the FAC, the Agency chief Procurement officer, the head of the Using Agency, or a person authorized in writing as the designee of their officer may make the required emergency purchase",
+   "cite": "FAP 111-39-00 § 2(c)",
+   "source": {
+    "label": "Kentucky Finance and Administration Cabinet, Manual of Policies and Procedures",
+    "url": "https://finance.ky.gov/office-of-the-secretary/Documents/FAP%20Manual_Rev%20May%202026.pdf",
+    "dated": "May 2026"
+   },
+   "how": "official",
    "asks": null
   },
   {
@@ -62440,6 +63354,173 @@
     "url": "https://codes.ohio.gov/assets/laws/revised-code/authenticated/1/125/125.05/10-3-2023/125.05-10-3-2023.pdf",
     "dated": "2023"
    },
+   "asks": null
+  },
+  {
+   "id": "ohs-contract",
+   "state": "OH",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "state",
+   "name": "State contracts, Ohio agencies",
+   "covers": "A state agency checks the state’s priority programs, then orders from a state contract where there is one.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "With several suppliers on a State Term Schedule contract, get quotes over $5,000.",
+     "quote": "if there are multiple STS suppliers that could provide the required Goods or Services, quoting requirements in Section III.J. of this policy apply",
+     "cite": "PM-01 § III.D.4"
+    }
+   ],
+   "limits": [
+    {
+     "text": "If the contract’s supplier can’t provide it, get a waiver before buying elsewhere.",
+     "quote": "State Agencies are prohibited from purchasing from another source until DAS has granted the Waiver.",
+     "cite": "PM-01 § III.D.2"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "State Agencies are required to Purchase from mandatory-use State Contracts.",
+   "cite": "PM-01 § III.D.2",
+   "source": {
+    "label": "Ohio Department of Administrative Services, policy PM-01",
+    "url": "https://dam.assets.ohio.gov/image/upload/procure.ohio.gov/pdf/About_Procurement/Procurement_Policies/PM-01_Purchasing_Goods_and_Services.pdf",
+    "dated": "September 30, 2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "ohs-quotes",
+   "state": "OH",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "small",
+   "name": "Quotes over $5,000, Ohio agencies",
+   "covers": "A state agency gets at least two quotes when it buys over $5,000 by itself.",
+   "things": [],
+   "min": 5000.01,
+   "max": 49999.99,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Check the state’s priority programs and state contracts first.",
+     "quote": "If a State Agency has determined that neither a requisite procurement program nor a State Contract can fulfill the procurement need, the State Agency may use its DPA",
+     "cite": "PM-01 § III.E"
+    },
+    {
+     "text": "For $25,000 or more, send the state a request first, unless a state contract or a standing permit covers it.",
+     "quote": "For a Purchase potentially valued at $25,000 or more, a Request to Purchase (RTP) must be submitted to DAS unless the Purchase",
+     "cite": "PM-01 § III.C.6"
+    }
+   ],
+   "limits": [
+    {
+     "text": "Don’t split a purchase.",
+     "quote": "State Agencies shall not split Purchases of like items to avoid the threshold",
+     "cite": "PM-01 § III.E.1"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "When using DPA, MMA, or STS contracts to make Purchases valued at more than $5,000, State Agencies must solicit from two or more Suppliers unless the State Agency is conducting a Sole-source Procurement or a Single-source Procurement",
+   "cite": "PM-01 § III.J.2",
+   "source": {
+    "label": "Ohio Department of Administrative Services, policy PM-01",
+    "url": "https://dam.assets.ohio.gov/image/upload/procure.ohio.gov/pdf/About_Procurement/Procurement_Policies/PM-01_Purchasing_Goods_and_Services.pdf",
+    "dated": "September 30, 2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "ohs-posted",
+   "state": "OH",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "small",
+   "name": "A purchase the agency posts itself, Ohio agencies",
+   "covers": "With the state’s release, an agency can run its own competition at $50,000 or more without going to the Controlling Board.",
+   "things": [],
+   "min": 50000,
+   "max": null,
+   "only": "Only with a release from the Department of Administrative Services",
+   "conditions": [
+    {
+     "text": "Post it publicly for at least 10 business days.",
+     "quote": "for no less than 10 business days",
+     "cite": "PM-01 § III.J.3(b)(i)"
+    },
+    {
+     "text": "Tell every supplier registered for that kind of thing.",
+     "quote": "Notifying all Suppliers registered under the commodity codes listed in the solicitation of the opportunity, including MBE Suppliers.",
+     "cite": "PM-01 § III.J.3(b)(ii)"
+    }
+   ],
+   "limits": [],
+   "approver": {
+    "text": "The Department of Administrative Services releases the purchase first.",
+    "quote": "DAS will grant the requesting State Agency a release and permit delegating the authority to make the Purchase to the requesting State Agency",
+    "cite": "PM-01 § III.E.3(b)"
+   },
+   "papers": [],
+   "quote": "State Agency Purchases and contract awards are considered competitively selected and are not subject to Controlling Board review provided the State Agency is using OhioBuys",
+   "cite": "PM-01 § III.J.3",
+   "source": {
+    "label": "Ohio Department of Administrative Services, policy PM-01",
+    "url": "https://dam.assets.ohio.gov/image/upload/procure.ohio.gov/pdf/About_Procurement/Procurement_Policies/PM-01_Purchasing_Goods_and_Services.pdf",
+    "dated": "September 30, 2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "ohs-sole",
+   "state": "OH",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "sole_source",
+   "name": "Only one supplier, Ohio agencies",
+   "covers": "A state agency can buy from a sole or single source, with approval depending on the amount.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "For anything but technology, send the state a request that says it is a sole source.",
+     "quote": "all State Agencies must submit an RTP through OhioBuys and clearly indicate it as a Sole-source Procurement or a Single-source Procurement",
+     "cite": "PM-01 § III.K.1(b)"
+    },
+    {
+     "text": "For technology, keep a written justification.",
+     "quote": "State Agencies must maintain records and written justification for Sole-source Procurements or Single-source Procurements",
+     "cite": "PM-01 § III.K.2"
+    }
+   ],
+   "limits": [],
+   "approver": {
+    "text": "The Controlling Board approves it once the year’s spending with that supplier reaches $50,000.",
+    "quote": "causes the State Agency’s cumulative annual spend with a particular supplier to be $50,000 or more, Controlling Board approval is required",
+    "cite": "PM-01 § III.H.1"
+   },
+   "papers": [],
+   "quote": "Sole-source Procurements and Single-source Procurements are subject to the thresholds and requirements of Section III.H. of this policy.",
+   "cite": "PM-01 § III.K.1(a)",
+   "source": {
+    "label": "Ohio Department of Administrative Services, policy PM-01",
+    "url": "https://dam.assets.ohio.gov/image/upload/procure.ohio.gov/pdf/About_Procurement/Procurement_Policies/PM-01_Purchasing_Goods_and_Services.pdf",
+    "dated": "September 30, 2025"
+   },
+   "how": "official",
    "asks": null
   },
   {

@@ -23,9 +23,18 @@
    },
    "limits": [
     {
-     "amount": "Up to $100,000",
+     "amount": "Up to $20,000",
      "from": 0,
-     "needs": "Quotes",
+     "needs": "No quotes needed",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $20,000, up to $100,000",
+     "from": 20000,
+     "needs": "Five quotes",
      "set_by": [
       "local"
      ],
@@ -44,16 +53,120 @@
    ],
    "local_rules": [
     {
-     "id": "policy:nyc-small",
+     "id": "policy:nyc-micro",
      "topic": "amount",
-     "text": "A purchase of up to $100,000 is a small purchase. This text gives no number of quotes, except at least three for the city's program for minority- and women-owned firms.",
+     "text": "Up to $20,000, or $35,000 for construction, no competition is needed. The price must be reasonable, and purchases are spread among vendors.",
      "from": null,
      "above": false,
      "quotes": null,
      "approver": null,
-     "quote": "Small purchases are those procurements in value of not more than $100,000",
+     "quote": "For procurements of goods and all services except construction the value of which is $20,000 or less, and for procurements of construction the value of which is $35,000 or less, no competition is required",
      "cite": null,
-     "url": "https://www.nyc.gov/assets/mocs/downloads/Regulations/PPB/PPBRule3-08.pdf",
+     "url": "https://www.nyc.gov/assets/mocs/downloads/Regulations/PPB/PPBRules.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:nyc-coop",
+     "topic": "contract",
+     "text": "A city agency can join a co-op purchase with other public agencies, or buy on a state or federal contract.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Any City agency may participate in, sponsor, conduct, or administer a cooperative purchasing agreement for the procurement of goods, services, or construction with one or more public agencies or governmental entities.",
+     "cite": null,
+     "url": "https://www.nyc.gov/assets/mocs/downloads/Regulations/PPB/PPBRules.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:nyc-sole",
+     "topic": "special",
+     "text": "A purchase above the micropurchase limit can be negotiated with one vendor when there is only one source for it.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The agency head or its chief contracting officer approves it, and can't pass that on.",
+     "quote": "Sole source procurement shall be used only when there is only one source for the required goods, service, or construction.",
+     "cite": "9 RCNY § 3-05(a)",
+     "url": "https://www.nyc.gov/assets/mocs/downloads/Regulations/PPB/PPBRules.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:nyc-emergency",
+     "topic": "special",
+     "text": "An agency can buy what it needs to avoid serious danger to life, safety, property or a necessary service when the usual steps are too slow.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The Comptroller and the city's lawyer approve it first.",
+     "quote": "Any agency may make an emergency procurement when an emergency arises and the agency’s resulting need cannot be met through normal procurement methods.",
+     "cite": "9 RCNY § 3-06(c)(1)",
+     "url": "https://www.nyc.gov/assets/mocs/downloads/Regulations/PPB/PPBRules.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:nyc-state",
+     "topic": "contract",
+     "text": "An agency can buy through the state's Office of General Services, the federal General Services Administration or another state or federal agency.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "Above the small purchase limit, the agency's chief contracting officer approves it.",
+     "quote": "An agency may procure goods, services, construction, or construction-related services through the United States General Services Administration or any other federal agency or the New York State Office of General Services or any other State agency",
+     "cite": "9 RCNY § 3-09(a)",
+     "url": "https://www.nyc.gov/assets/mocs/downloads/Regulations/PPB/PPBRules.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:nyc-coop",
+     "topic": "contract",
+     "text": "A city agency can join a co-op agreement with one or more public agencies.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The agency's chief contracting officer decides it is in the city's best interest, and the city's chief procurement officer approves.",
+     "quote": "Any City agency may participate in, sponsor, conduct, or administer a cooperative purchasing agreement for the procurement of goods, services, or construction with one or more public agencies or governmental entities.",
+     "cite": "9 RCNY § 3-09(b)(2)",
+     "url": "https://www.nyc.gov/assets/mocs/downloads/Regulations/PPB/PPBRules.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:nyc-government",
+     "topic": "contract",
+     "text": "An agency can negotiate a purchase straight from another government.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The city's chief procurement officer approves it.",
+     "quote": "government-to- government purchases may be made pursuant to this section when it is in the City’s best interest to procure from another governmental entity goods, services, construction, or construction-related services",
+     "cite": "9 RCNY § 3-13(a)",
+     "url": "https://www.nyc.gov/assets/mocs/downloads/Regulations/PPB/PPBRules.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:nyc-mwbe",
+     "topic": "exempt",
+     "text": "An agency can buy from a certified minority- or women-owned firm without competition, above the micropurchase limit and up to $1.5 million.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "No competition is required for the procurement of goods, services, and construction from M/WBE vendors",
+     "cite": "9 RCNY § 3-08(c)(1)(iv)",
+     "url": "https://www.nyc.gov/assets/mocs/downloads/Regulations/PPB/PPBRules.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:nyc-small",
+     "topic": "amount",
+     "text": "Over $20,000 and up to $100,000, the agency asks at least five vendors picked at random from the city's list, and needs answers from at least two. For construction this starts over $35,000.",
+     "from": 20000,
+     "above": true,
+     "quotes": 5,
+     "approver": null,
+     "quote": "at least five vendors must be solicited at random from the appropriate citywide small purchases bidders list",
+     "cite": null,
+     "url": "https://www.nyc.gov/assets/mocs/downloads/Regulations/PPB/PPBRules.pdf",
      "read": "checked"
     },
     {
@@ -66,7 +179,7 @@
      "approver": null,
      "quote": "Small purchases are those procurements in value of not more than $100,000",
      "cite": null,
-     "url": "https://www.nyc.gov/assets/mocs/downloads/Regulations/PPB/PPBRule3-08.pdf",
+     "url": "https://www.nyc.gov/assets/mocs/downloads/Regulations/PPB/PPBRules.pdf",
      "read": "checked"
     }
    ],
@@ -91,6 +204,13 @@
    },
    "documents": [
     {
+     "label": "New York City Procurement Policy Board Rules",
+     "url": "https://www.nyc.gov/assets/mocs/downloads/Regulations/PPB/PPBRules.pdf",
+     "dated": "with changes through January 11, 2026",
+     "saved_as": "research/documents/new-york/city-of-new-york-procurement-policy-board-rules-full-book.pdf",
+     "read": "checked"
+    },
+    {
      "label": "New York City Procurement Policy Board Rules, section 3-08",
      "url": "https://www.nyc.gov/assets/mocs/downloads/Regulations/PPB/PPBRule3-08.pdf",
      "dated": "2023",
@@ -100,11 +220,10 @@
    ],
    "waiting": null,
    "notes": [
-    "Purchases of up to $1 million can go to a certified minority- or women-owned firm without full competition. Later changes, from 2024 and 2025, haven't been read."
+    "Purchases of up to $1.5 million can go to a certified minority- or women-owned firm without full competition, under the City Charter as printed in the 2026 book of rules."
    ],
    "missing": [
-    "The city's no-competition amount. The text read is an amendment and leaves it out.",
-    "Who approves by amount, and whether the city can use co-ops."
+    "Who approves an ordinary purchase at each amount."
    ],
    "law": {
     "as": "NY municipality",

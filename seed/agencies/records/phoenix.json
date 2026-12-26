@@ -12149,7 +12149,7 @@
      "set_by": [
       "local"
      ],
-     "approver": null
+     "approver": "Procurement administrator"
     },
     {
      "amount": "From $5,000, under $100,000",
@@ -12158,7 +12158,7 @@
      "set_by": [
       "local"
      ],
-     "approver": null
+     "approver": "Procurement administrator"
     },
     {
      "amount": "Exactly $100,000",
@@ -12194,6 +12194,19 @@
      "read": "once"
     },
     {
+     "id": "policy:tmp-administrator",
+     "topic": "approve",
+     "text": "The procurement administrator awards contracts up to $99,999.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "Procurement administrator",
+     "quote": "ninety-nine thousand nine hundred ninety-nine dollars",
+     "cite": null,
+     "url": "https://tempe.gov/home/showpublisheddocument/50638/636300134965530000",
+     "read": "checked"
+    },
+    {
      "id": "policy:tmp-coop",
      "topic": "contract",
      "text": "Purchases and agreements between governments are outside the city's purchasing chapter.",
@@ -12205,6 +12218,136 @@
      "cite": null,
      "url": "https://tempe.gov/home/showpublisheddocument/50638/636300134965530000",
      "read": "once"
+    },
+    {
+     "id": "route:tmp-sole",
+     "topic": "special",
+     "text": "Tempe can buy without competition when a good-faith look finds only one reasonable, practical source.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The department director, the procurement officer and the procurement administrator all put it in writing.",
+     "quote": "after conducting a good faith review of available sources, that there is only one (1) reasonable and practicable source for the required material or service",
+     "cite": "TCC 26A-12(a)",
+     "url": "https://tempe.gov/home/showpublisheddocument/50638/636300134965530000",
+     "read": "checked"
+    },
+    {
+     "id": "route:tmp-match",
+     "topic": "special",
+     "text": "Add-on parts that must match, license renewals, and repair of city equipment can be bought from the original seller or maker.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Interface upgrades, add-on parts and components to existing, city owned equipment which requires total compatibility assurance; license renewals for city owned software, and repair and maintenance for city owned equipment and software",
+     "cite": "TCC 26A-12(b)(1)",
+     "url": "https://tempe.gov/home/showpublisheddocument/50638/636300134965530000",
+     "read": "checked"
+    },
+    {
+     "id": "route:tmp-emergency",
+     "topic": "special",
+     "text": "A department director can buy at once when health, welfare or safety is threatened, or the usual steps would be impractical or against the public interest.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "One over the council's limit goes to the next council meeting.",
+     "quote": "a department director or designee may make or authorize others to make emergency procurements of materials, goods or services when there exists a threat or severe impairment to the quality of public health, welfare or safety",
+     "cite": "TCC 26A-13",
+     "url": "https://tempe.gov/home/showpublisheddocument/50638/636300134965530000",
+     "read": "checked"
+    },
+    {
+     "id": "route:tmp-coop",
+     "topic": "contract",
+     "text": "The city can join a co-op agreement with one or more other public purchasing bodies.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The internal services director or a delegate approves the agreement, or city council where needed.",
+     "quote": "The City may either participate in, sponsor, conduct or administer a cooperative purchasing agreement for the procurement of any materials, goods or services with one (1) or more eligible procurement units",
+     "cite": "TCC 26A-24(c)",
+     "url": "https://tempe.gov/home/showpublisheddocument/50638/636300134965530000",
+     "read": "checked"
+    },
+    {
+     "id": "route:tmp-library",
+     "topic": "exempt",
+     "text": "Books, magazines, films and online reference services for the library can be bought without competition where bids aren't practical.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "City council approves a purchase of $100,000 or more.",
+     "quote": "The purchase of miscellaneous books, magazines, newspapers, subscriptions, on-line library reference services, film, videos and assorted materials for library customer check-out purposes",
+     "cite": "TCC 26A-1(b)(5)",
+     "url": "https://tempe.gov/home/showpublisheddocument/50638/636300134965530000",
+     "read": "checked"
+    },
+    {
+     "id": "route:tmp-training",
+     "topic": "exempt",
+     "text": "Specialized seminars, training and classes are outside the city's purchasing chapter.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "City council approves a purchase of $100,000 or more.",
+     "quote": "Specialized seminar, training and educational classes",
+     "cite": "TCC 26A-1(b)(8)",
+     "url": "https://tempe.gov/home/showpublisheddocument/50638/636300134965530000",
+     "read": "checked"
+    },
+    {
+     "id": "route:tmp-utilities",
+     "topic": "exempt",
+     "text": "Water, power and related services from a public utility are outside the purchasing chapter.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "City council approves a purchase of $100,000 or more.",
+     "quote": "Public utility purchases of water, power and related services",
+     "cite": "TCC 26A-1(b)(7)",
+     "url": "https://tempe.gov/home/showpublisheddocument/50638/636300134965530000",
+     "read": "checked"
+    },
+    {
+     "id": "route:tmp-advertising",
+     "topic": "exempt",
+     "text": "Magazine and media advertising is outside the purchasing chapter.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "City council approves a purchase of $100,000 or more.",
+     "quote": "Magazine and media advertisement",
+     "cite": "TCC 26A-1(b)(9)",
+     "url": "https://tempe.gov/home/showpublisheddocument/50638/636300134965530000",
+     "read": "checked"
+    },
+    {
+     "id": "route:tmp-art",
+     "topic": "exempt",
+     "text": "Fine art that isn't part of a building, and performances, are outside the purchasing chapter.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "City council approves a purchase of $100,000 or more.",
+     "quote": "Works of fine art which are not physically a part of functional construction features, and performing art entertainment",
+     "cite": "TCC 26A-1(b)(4)",
+     "url": "https://tempe.gov/home/showpublisheddocument/50638/636300134965530000",
+     "read": "checked"
+    },
+    {
+     "id": "route:tmp-professional",
+     "topic": "exempt",
+     "text": "Professional services go out for proposals or bids, unless the department director shows in writing that competition can't reasonably work.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The procurement officer and the procurement administrator approve a choice made without competition.",
+     "quote": "A contract for professional services may be awarded by means of competitive sealed proposals, by an invitation for bids or by limited source selection if the director of the using department determines in writing",
+     "cite": "TCC 26A-9(a)",
+     "url": "https://tempe.gov/home/showpublisheddocument/50638/636300134965530000",
+     "read": "checked"
     },
     {
      "id": "policy:tmp-quotes",
@@ -12351,7 +12494,7 @@
      "url": "https://tempe.gov/home/showpublisheddocument/50638/636300134965530000",
      "dated": "November 3, 2016",
      "saved_as": "research/documents/phoenix/city-of-tempe-city-code-chapter-26a-procurement.pdf",
-     "read": "once"
+     "read": "checked"
     },
     {
      "label": "City of Tempe Procurement FAQ",
@@ -12384,7 +12527,6 @@
    ],
    "missing": [
     "Whether a co-op run by a private company counts as a purchase between governments.",
-    "Who approves under $100,000.",
     "The vote or agreement to use each co-op. site's robots file could not be fetched, so not opened; 'Supplier Outreach & Cooperative Procurement', likely holds the co-op rules",
     "Another page to save by hand. site's robots file could not be fetched, so not opened; the city's main procurement page"
    ],

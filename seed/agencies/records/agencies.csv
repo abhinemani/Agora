@@ -1222,9 +1222,9 @@ Chicago,IL,Channahon School District 17,school_district,1163,not_looked,0,IL sch
 Chicago,IL,Chicago Heights School District 170,school_district,2655,not_looked,0,IL school_district,Sourcewell,gov_il_chicago-heights-school-district-170
 Chicago,IL,Chicago Housing Authority,special_district,,not_found,0,IL special_district,Sourcewell,gov_il_chicago-housing-authority
 Chicago,IL,Chicago Park District,special_district,,read,4,IL special_district,Sourcewell,gov_il_chicago-park-district
-Chicago,IL,Chicago Public Schools,school_district,322809,read,5,IL school_district,Sourcewell; BuyBoard National; Choice Partners; E&I Cooperative Services,gov_il_chicago-public-schools
+Chicago,IL,Chicago Public Schools,school_district,322809,read,15,IL school_district,Sourcewell; BuyBoard National; Choice Partners; E&I Cooperative Services,gov_il_chicago-public-schools
 Chicago,IL,Chicago Ridge School District 127.5,school_district,1422,not_looked,0,IL school_district,Sourcewell; BuyBoard National; E&I Cooperative Services,gov_il_chicago-ridge-public-school-district-127-1-2
-Chicago,IL,Chicago Transit Authority,special_district,,read,4,IL special_district,Washington DES Cooperative contracts (users outside Washington); Sourcewell,gov_il_chicago-transit-authority
+Chicago,IL,Chicago Transit Authority,special_district,,read,12,IL special_district,Washington DES Cooperative contracts (users outside Washington); Sourcewell,gov_il_chicago-transit-authority
 Chicago,IL,Cicero Public School District 99,school_district,8598,not_looked,0,IL school_district,Sourcewell; BuyBoard National; E&I Cooperative Services,gov_il_cicero-public-school-district-99
 Chicago,IL,City Colleges of Chicago,school_district,57604,read,6,IL school_district,Sourcewell; E&I Cooperative Services,gov_il_city-colleges-of-chicago
 Chicago,IL,City of Aurora,municipality,180710,read,4,IL municipality,Sourcewell; BuyBoard National; HGACBuy,gov_il_aurora
@@ -4196,7 +4196,7 @@ Houston,TX,City of Hempstead,municipality,6658,not_looked,0,TX municipality,Sour
 Houston,TX,City of Hillcrest Village,municipality,695,not_looked,0,TX municipality,BuyBoard; HGACBuy,gov_tx_hillcrest-village
 Houston,TX,City of Hilshire Village,municipality,837,not_looked,0,TX municipality,,gov_tx_hilshire-village
 Houston,TX,City of Hitchcock,municipality,7752,not_looked,0,TX municipality,Sourcewell; BuyBoard; HGACBuy; Tarrant County Cooperative Purchasing Program,gov_tx_hitchcock
-Houston,TX,City of Houston,municipality,2390125,read,5,TX municipality,Texas Interlocal Purchasing Cooperative (TIPC); Sourcewell; BuyBoard; HGACBuy; Choice Partners; TXShare,gov_tx_houston
+Houston,TX,City of Houston,municipality,2390125,read,10,TX municipality,Texas Interlocal Purchasing Cooperative (TIPC); Sourcewell; BuyBoard; HGACBuy; Choice Partners; TXShare,gov_tx_houston
 Houston,TX,City of Humble,municipality,16561,not_looked,0,TX municipality,Sourcewell; BuyBoard; HGACBuy; Choice Partners; TXShare,gov_tx_humble
 Houston,TX,City of Hunters Creek Village,municipality,4482,not_looked,0,TX municipality,Sourcewell; HGACBuy,gov_tx_hunters-creek-village
 Houston,TX,City of Industry,municipality,290,not_looked,0,TX municipality,,gov_tx_industry
@@ -5262,7 +5262,7 @@ Los Angeles,CA,Little Lake City School District,school_district,3656,not_looked,
 Los Angeles,CA,Long Beach Transit,special_district,,not_found,0,CA special_district,,ca.long-beach-transit
 Los Angeles,CA,Long Beach Unified School District,school_district,63966,read,3,CA school_district,Texas DIR contracts; Sourcewell; BuyBoard National; Choice Partners; 1GPA; E&I Cooperative Services; Education Technology Joint Powers Authority (Ed Tech JPA),gov_ca_long-beach-usd
 Los Angeles,CA,Los Alamitos Unified School District,school_district,8931,not_looked,0,CA school_district,Sourcewell; Education Technology Joint Powers Authority (Ed Tech JPA); Super Co-Op Joint Powers Authority,gov_ca_los-alamitos-usd
-Los Angeles,CA,Los Angeles County,county,9757179,read,7,CA county,Sourcewell,gov_ca_los-angeles-county
+Los Angeles,CA,Los Angeles County,county,9757179,read,17,CA county,Sourcewell,gov_ca_los-angeles-county
 Los Angeles,CA,Los Angeles County Development Authority,special_district,,read,1,CA special_district,Sourcewell,gov_ca_los-angeles-county-development-authority
 Los Angeles,CA,Los Angeles County Metropolitan Transportation Authority,special_district,,read,2,CA special_district,Washington DES Cooperative contracts (users outside Washington); Sourcewell,gov_ca_los-angeles-county-metropolitan-transportation-authority
 Los Angeles,CA,Los Angeles County Office of Education,school_district,1597,not_looked,0,CA school_district,Sourcewell; Choice Partners; Education Technology Joint Powers Authority (Ed Tech JPA),gov_ca_los-angeles-county-office-of-education
@@ -7318,7 +7318,7 @@ New York,NY,City of Glen Cove,municipality,28088,not_looked,0,NY municipality,So
 New York,NY,City of Long Beach,municipality,34777,not_looked,0,NY municipality,Sourcewell; BuyBoard National; HGACBuy; CPV Cooperative Purchasing Venture,gov_ny_long-beach
 New York,NY,City of Mount Vernon,municipality,71999,not_looked,0,NY municipality,Sourcewell,gov_ny_mt-vernon
 New York,NY,City of New Rochelle,municipality,85512,not_looked,0,NY municipality,Sourcewell,gov_ny_new-rochelle
-New York,NY,City of New York City,municipality,8478072,read,2,NY municipality,Sourcewell,gov_ny_new-york-city
+New York,NY,City of New York City,municipality,8478072,read,10,NY municipality,Sourcewell,gov_ny_new-york-city
 New York,NY,City of Peekskill,municipality,25757,not_looked,0,NY municipality,Sourcewell; BuyBoard National; HGACBuy,gov_ny_peekskill
 New York,NY,City of Rye,municipality,16463,not_looked,0,NY municipality,Sourcewell; BuyBoard National,gov_ny_rye-census-193776
 New York,NY,City of White Plains,municipality,62561,not_looked,0,NY municipality,Sourcewell; HGACBuy; Choice Partners,gov_ny_white-plains
@@ -8623,7 +8623,7 @@ Phoenix,AZ,City of Peoria,municipality,199924,read,3,AZ municipality,Miami-Dade 
 Phoenix,AZ,City of Phoenix,municipality,1673164,read,55,AZ municipality,Washington DES Cooperative contracts (users outside Washington); Sourcewell; HGACBuy; Mohave Educational Services Cooperative; SAVE (Strategic Alliance for Volume Expenditures),gov_az_phoenix
 Phoenix,AZ,City of Scottsdale,municipality,246170,read,10,AZ municipality,Washington DES Cooperative contracts (users outside Washington); Mohave Educational Services Cooperative; Sourcewell; HGACBuy; Choice Partners; TXShare; SAVE (Strategic Alliance for Volume Expenditures),gov_az_scottsdale
 Phoenix,AZ,City of Surprise,municipality,167564,read,1,AZ municipality,SAVE (Strategic Alliance for Volume Expenditures); Sourcewell; BuyBoard National; HGACBuy; Choice Partners; 1GPA; Mohave Educational Services Cooperative,gov_az_surprise
-Phoenix,AZ,City of Tempe,municipality,190114,read,5,AZ municipality,1GPA; SAVE (Strategic Alliance for Volume Expenditures); Sourcewell; HGACBuy; Mohave Educational Services Cooperative,gov_az_tempe
+Phoenix,AZ,City of Tempe,municipality,190114,read,16,AZ municipality,1GPA; SAVE (Strategic Alliance for Volume Expenditures); Sourcewell; HGACBuy; Mohave Educational Services Cooperative,gov_az_tempe
 Phoenix,AZ,City of Tolleson,municipality,9353,not_looked,0,AZ municipality,ASPIN (food buying program of Mohave Educational Services Cooperative); Sourcewell; BuyBoard National; HGACBuy; 1GPA; CPV Cooperative Purchasing Venture; Mohave Educational Services Cooperative; SAVE (Strategic Alliance for Volume Expenditures),gov_az_tolleson
 Phoenix,AZ,Coolidge Unified School District 21,school_district,2778,not_looked,0,AZ school_district,ASPIN (food buying program of Mohave Educational Services Cooperative); Sourcewell; 1GPA; Mohave Educational Services Cooperative; SAVE (Strategic Alliance for Volume Expenditures),gov_az_coolidge-usd-21
 Phoenix,AZ,Creighton School District 14,school_district,4900,not_looked,0,AZ school_district,ASPIN (food buying program of Mohave Educational Services Cooperative); Sourcewell; Choice Partners; 1GPA; Mohave Educational Services Cooperative; SAVE (Strategic Alliance for Volume Expenditures),gov_az_creighton-school-district-14

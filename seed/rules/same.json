@@ -87,8 +87,8 @@
   {
    "state": "MI", "gov": null, "entity": "school_district",
    "rules": ["route:mi-sch-small", "research:MI-bids"],
-   "says": "Michigan's school law prints $20,959 and raises it every year. Agora's 50-state research found $32,306 for 2026–27, from a second-hand source.",
-   "uses": "Agora uses the lower one and says to check the current figure."
+   "says": "Michigan's school law prints $20,959 and raises it every year. The state's memo of October 2, 2025 says $31,321 until the next one. Agora's 50-state research found $32,306 for 2026–27, from a second-hand source.",
+   "uses": "Agora uses $31,321, the last figure read in a state document, and says to check for a newer one."
   },
     {"state": "WI", "gov": null, "entity": "state_agency", "rules": ["extra:wix-cba", "extra:wix-cba-code"], "says": "The state's 2026 desk guide has an agency compare costs for a service over $50,000 a year. The administrative code, last changed in 2006, says $25,000.", "uses": "Agora shows both and settles neither."},
     {"state": "MD", "gov": null, "entity": "state_agency", "rules": ["route:mds-small"], "says": "Maryland's 2026 law sets the small procurement limit at $100,000. The state's procurement manual of December 2022 says $50,000.", "uses": "Agora uses the law, which is newer."},

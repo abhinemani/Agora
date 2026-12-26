@@ -8071,6 +8071,273 @@
    "check": null,
    "fee": false,
    "shown": true
+  },
+  {
+   "id": "mealx-american",
+   "state": null,
+   "entity": [
+    "school_district"
+   ],
+   "does": "requires",
+   "name": "School meals: food grown in the United States",
+   "text": "A school that serves federal school meals buys American food wherever it can. Alaska, Hawaii and the territories are exempt, but Hawaii and Puerto Rico buy their own local products first.",
+   "quote": "requires school food authorities to purchase, to the maximum extent practicable, domestic commodities or products.",
+   "cite": "SP 23-2024, page 1; 7 CFR 210.21(d)",
+   "source": {
+    "label": "USDA Food and Nutrition Service, memo SP 23-2024, Buy American",
+    "url": "https://www.usda.gov/sites/default/files/guidance-documents/FNS.SP23-2024-buyAmericanCNFinalRule.pdf",
+    "dated": "May 29, 2024",
+    "file": "federal/usda-food-and-nutrition-service-buy-american-final-rule-memo-sp-23-2024.pdf"
+   },
+   "status": "confirmed",
+   "amount": null,
+   "counts": null,
+   "things": [
+    "produce",
+    "food",
+    "vegetables",
+    "fruit",
+    "milk",
+    "meat",
+    "groceries"
+   ],
+   "kind": null,
+   "route": null,
+   "legal": null,
+   "money": "federal",
+   "proof": "Where the food was grown and processed",
+   "since": null,
+   "check": null,
+   "fee": false,
+   "shown": true
+  },
+  {
+   "id": "mealx-american-cap",
+   "state": null,
+   "entity": [
+    "school_district"
+   ],
+   "does": "requires",
+   "name": "School meals: the limit on foreign food",
+   "text": "Food from other countries can be at most 10 percent of a school’s commercial food spending. That falls to 8 percent in the 2028-29 school year and 5 percent in 2031-32.",
+   "quote": "Beginning in SY 2025-2026, the non- domestic food purchases cap will be 10 percent.",
+   "cite": "SP 23-2024, page 4; 7 CFR 210.21(d)(5)",
+   "source": {
+    "label": "USDA Food and Nutrition Service, memo SP 23-2024, Buy American",
+    "url": "https://www.usda.gov/sites/default/files/guidance-documents/FNS.SP23-2024-buyAmericanCNFinalRule.pdf",
+    "dated": "May 29, 2024",
+    "file": "federal/usda-food-and-nutrition-service-buy-american-final-rule-memo-sp-23-2024.pdf"
+   },
+   "status": "confirmed",
+   "amount": null,
+   "counts": null,
+   "things": [
+    "produce",
+    "food",
+    "vegetables",
+    "fruit",
+    "milk",
+    "meat",
+    "groceries"
+   ],
+   "kind": null,
+   "route": null,
+   "legal": null,
+   "money": "federal",
+   "proof": "The year’s share of food from other countries",
+   "since": "2025-07-01",
+   "check": null,
+   "fee": false,
+   "shown": true
+  },
+  {
+   "id": "mealx-american-papers",
+   "state": null,
+   "entity": [
+    "school_district"
+   ],
+   "does": "requires",
+   "name": "School meals: say it in the bid and the contract",
+   "text": "The bid documents and the contract for school food must include the Buy American rule.",
+   "quote": "include the Buy American provisions in all",
+   "cite": "SP 23-2024, page 5; 7 CFR 210.21(d)(3)",
+   "source": {
+    "label": "USDA Food and Nutrition Service, memo SP 23-2024, Buy American",
+    "url": "https://www.usda.gov/sites/default/files/guidance-documents/FNS.SP23-2024-buyAmericanCNFinalRule.pdf",
+    "dated": "May 29, 2024",
+    "file": "federal/usda-food-and-nutrition-service-buy-american-final-rule-memo-sp-23-2024.pdf"
+   },
+   "status": "confirmed",
+   "amount": null,
+   "counts": null,
+   "things": [
+    "produce",
+    "food",
+    "vegetables",
+    "fruit",
+    "milk",
+    "meat",
+    "groceries"
+   ],
+   "kind": null,
+   "route": null,
+   "legal": null,
+   "money": "federal",
+   "proof": "The Buy American clause in the bid and the contract",
+   "since": "2024-07-01",
+   "check": null,
+   "fee": false,
+   "shown": true
+  },
+  {
+   "id": "mealx-local",
+   "state": null,
+   "entity": [
+    "school_district"
+   ],
+   "does": "adds",
+   "name": "School meals: a preference for local food",
+   "text": "A school may prefer unprocessed local food, by asking for it in the bid or by giving it extra points. The school says what counts as local.",
+   "quote": "CNP operators may voluntarily apply a geographic preference when procuring unprocessed locally grown or locally raised agricultural products",
+   "cite": "SP 11-2025, page 2",
+   "source": {
+    "label": "USDA Food and Nutrition Service, memo SP 11-2025, local foods",
+    "url": "https://www.usda.gov/sites/default/files/guidance-documents/fns.SP11-CACFP09-SFSP05-2025os.pdf",
+    "dated": "May 6, 2025",
+    "file": "federal/usda-food-and-nutrition-service-using-federal-funds-to-purchase-local-foods-memo-sp-11-2025.pdf"
+   },
+   "status": "confirmed",
+   "amount": null,
+   "counts": null,
+   "things": [
+    "produce",
+    "food",
+    "vegetables",
+    "fruit",
+    "milk",
+    "meat"
+   ],
+   "kind": null,
+   "route": null,
+   "legal": null,
+   "money": "federal",
+   "proof": null,
+   "since": null,
+   "check": null,
+   "fee": false,
+   "shown": true
+  },
+  {
+   "id": "mealx-company-approval",
+   "state": null,
+   "entity": [
+    "school_district"
+   ],
+   "does": "requires",
+   "name": "School meal companies: the state checks the contract",
+   "text": "The state agency reviews a contract with a company that runs school meals before anyone signs it, and again each time it is renewed.",
+   "quote": "the State agency shall review the SFA-FSMC contract renewal prior to execution by either party",
+   "cite": "Annual review of contracts; 7 CFR 210.19(a)(5)",
+   "source": {
+    "label": "USDA, Contracting with Food Service Management Companies: Guidance for State Agencies",
+    "url": "https://www.usda.gov/sites/default/files/guidance-documents/fns.sp40cacfp12sfsp14-2016-updatedGuidanceContractingFSMC.pdf",
+    "dated": "May 2016",
+    "file": "federal/usda-food-and-nutrition-service-contracting-with-food-service-management-companies-guidance.pdf"
+   },
+   "status": "confirmed",
+   "amount": null,
+   "counts": null,
+   "things": [
+    "food service management",
+    "food service company",
+    "cafeteria management"
+   ],
+   "kind": null,
+   "route": null,
+   "legal": null,
+   "money": "federal",
+   "proof": "The state agency’s approval",
+   "since": null,
+   "check": null,
+   "fee": false,
+   "shown": true
+  },
+  {
+   "id": "mealx-company-years",
+   "state": null,
+   "entity": [
+    "school_district"
+   ],
+   "does": "requires",
+   "name": "School meal companies: one year at a time",
+   "text": "A contract with a company that runs school meals lasts one year, with up to four renewals of one year each.",
+   "quote": "contracts are for one year with the option for up to four one-year renewals.",
+   "cite": "Guaranteed returns; 7 CFR 210.16(d)",
+   "source": {
+    "label": "USDA, Contracting with Food Service Management Companies: Guidance for State Agencies",
+    "url": "https://www.usda.gov/sites/default/files/guidance-documents/fns.sp40cacfp12sfsp14-2016-updatedGuidanceContractingFSMC.pdf",
+    "dated": "May 2016",
+    "file": "federal/usda-food-and-nutrition-service-contracting-with-food-service-management-companies-guidance.pdf"
+   },
+   "status": "confirmed",
+   "amount": null,
+   "counts": null,
+   "things": [
+    "food service management",
+    "food service company",
+    "cafeteria management"
+   ],
+   "kind": null,
+   "route": null,
+   "legal": null,
+   "money": "federal",
+   "proof": null,
+   "since": null,
+   "check": null,
+   "fee": false,
+   "shown": true
+  },
+  {
+   "id": "mealx-sole",
+   "state": null,
+   "entity": [
+    "school_district"
+   ],
+   "does": "requires",
+   "name": "School meals: one supplier needs the state’s approval",
+   "text": "Before buying school food or meal services from the only supplier, the district gets the state agency’s approval.",
+   "quote": "an SFA must first obtain State agency approval, and then go directly to the one source of supply to negotiate terms, conditions and prices.",
+   "cite": "Definitions, Sole source",
+   "source": {
+    "label": "USDA, Contracting with Food Service Management Companies: Guidance for State Agencies",
+    "url": "https://www.usda.gov/sites/default/files/guidance-documents/fns.sp40cacfp12sfsp14-2016-updatedGuidanceContractingFSMC.pdf",
+    "dated": "May 2016",
+    "file": "federal/usda-food-and-nutrition-service-contracting-with-food-service-management-companies-guidance.pdf"
+   },
+   "status": "confirmed",
+   "amount": null,
+   "counts": null,
+   "things": [
+    "produce",
+    "food",
+    "vegetables",
+    "fruit",
+    "milk",
+    "meat",
+    "groceries",
+    "food service management",
+    "food service company",
+    "cafeteria management"
+   ],
+   "kind": null,
+   "route": null,
+   "legal": null,
+   "money": "federal",
+   "proof": null,
+   "since": null,
+   "check": null,
+   "fee": false,
+   "shown": false
   }
  ]
 }

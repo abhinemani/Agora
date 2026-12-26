@@ -511,11 +511,31 @@
   "mi-sch-small": {
    "quotes": 0,
    "moves": true,
-   "buys": "goods"
+   "buys": "goods",
+   "later": [
+    {
+     "from": "2025-10-02",
+     "max": 31320.99,
+     "covers": "A school district can buy supplies, materials and equipment without competitive bids when one transaction costs less than $31,321, the state’s figure until it issues a new one.",
+     "quote": "materials, and equipment) are each $31,321.",
+     "cite": "MCL 380.1274, Michigan Department of Education memo of October 2, 2025",
+     "url": "https://www.michigan.gov/mde/-/media/Project/Websites/mde/Memos/2025/10/Thresholds-for-Competitive-Bids-Posting.pdf?rev=a3c247168c334081bb2e5ea5953b5f04"
+    }
+   ]
   },
   "mi-sch-works": {
    "quotes": 0,
-   "moves": true
+   "moves": true,
+   "later": [
+    {
+     "from": "2025-10-02",
+     "max": 31320.99,
+     "covers": "A school district can build, renovate or repair for less than $31,321 without competitive bids, the state’s figure until it issues a new one.",
+     "quote": "the base amount for Section 1267",
+     "cite": "MCL 380.1267, Michigan Department of Education memo of October 2, 2025",
+     "url": "https://www.michigan.gov/mde/-/media/Project/Websites/mde/Memos/2025/10/Thresholds-for-Competitive-Bids-Posting.pdf?rev=a3c247168c334081bb2e5ea5953b5f04"
+    }
+   ]
   },
   "mi-sch-state": {
    "buys": "goods"
@@ -1366,6 +1386,19 @@
    "quotes": 3
   },
   "cas-cmas-small": {
+   "quotes": 0
+  },
+  "cas-services": {
+   "quotes": 1
+  },
+  "ris-quotes": {
+   "quotes": 3
+  },
+  "ris-works": {
+   "quotes": 3,
+   "buys": "works"
+  },
+  "ris-design": {
    "quotes": 0
   }
  },

@@ -1102,7 +1102,7 @@ export const RULE_LIMIT_CASES: Case[] = [
     ],
   },
   {
-    id: "limits.guard.state-agencies-exceptions",
+    id: "limits.guard.state-agencies-by-law",
     task: "rules_read",
     title: "More states' agencies get their own exceptions, their cities don't, and Maryland's emergency line holds",
     canned: {},
@@ -1124,6 +1124,31 @@ export const RULE_LIMIT_CASES: Case[] = [
       is<S>("a shared contract is on offer in each state, always with its question", (v) => v.shared === ""),
       is<S>("a South Dakota agency can use a contract another government bid", (v) => /^(if|open)$/.test(v.dakota!)),
       is<S>("Maryland's emergency rule starts above $50,000", (v) => /^closed,(if|open)$/.test(v.maryland!)),
+    ],
+  },
+  {
+    id: "limits.guard.state-manuals",
+    task: "rules_read",
+    title: "California's services rules, Rhode Island's three quotes and Michigan schools' current limit answer from the state's own documents",
+    canned: {},
+    run: async () => {
+      const at = (st: string, item: string, total: number, id: string, entity: Who["entity"] = "state_agency") => fitOf(gov(`Example Agency of ${st}`, st, entity), item, total, id)?.fit ?? "none";
+      return {
+        services: [19_000, 20_000].map((n) => at("CA", "janitorial services", n, "cas-services")).join(),
+        training: [50_000, 50_001].map((n) => at("CA", "staff training", n, "cas-training")).join(),
+        city: at("CA", "staff training", 20_000, "cas-training", "municipality"),
+        rhode: [10_000, 10_001].map((n) => at("RI", "office chairs", n, "ris-quotes")).join(),
+        works: [25_000, 25_001].map((n) => at("RI", "roof replacement", n, "ris-works")).join(),
+        michigan: String(fitOf(gov("Example School District", "MI", "school_district"), "office chairs", 30_000, "mi-sch-small")?.covers),
+      };
+    },
+    expect: [
+      is<S>("a California department buys services under $20,000 on one quote", (v) => /^(if|open),closed$/.test(v.services!)),
+      is<S>("and an existing course up to $50,000", (v) => /^(if|open),closed$/.test(v.training!)),
+      is<S>("a California city doesn't get the state's rule", (v) => v.city === "none"),
+      is<S>("Rhode Island's three quotes reach $10,000", (v) => /^(if|open),closed$/.test(v.rhode!)),
+      is<S>("and $25,000 for building work", (v) => /^(if|open),closed$/.test(v.works!)),
+      is<S>("Michigan schools use the state's $31,321", (v) => v.michigan!.includes("$31,321")),
     ],
   },
   {

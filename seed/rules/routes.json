@@ -15004,6 +15004,580 @@
    "asks": "Has California signed an agreement with this supplier under the co-op contract? What does your department’s Purchasing Authority Approval Letter allow?"
   },
   {
+   "id": "cas-services",
+   "state": "CA",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "small",
+   "name": "Services under $20,000, California departments",
+   "covers": "A California state department can buy services other than technology under $20,000 on one quote, if the price is reasonable.",
+   "things": [
+    "consulting",
+    "janitorial services",
+    "security guard services",
+    "landscaping services",
+    "moving services",
+    "services contract"
+   ],
+   "min": null,
+   "max": 19999.99,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Get a second quote if one price doesn’t look fair.",
+     "quote": "from a single supplier is not fair and reasonable, then the state agency must obtain at least two price quotations from responsible suppliers.",
+     "cite": "SCM Vol. 1 § 5.80(B)(2)(p)"
+    },
+    {
+     "text": "Keep a record of how the price was found to be fair.",
+     "quote": "State agencies should retain documentation establishing how the price was determined to be fair and reasonable.",
+     "cite": "SCM Vol. 1 § 5.80(B)(2)(p)"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Contracts valued under $ 20,000. These contracts may be but are not required to be advertised or competitively bid.",
+   "cite": "SCM Vol. 1 § 5.80(B)(2)(p)",
+   "source": {
+    "label": "California State Contracting Manual, Volume 1",
+    "url": "https://www.dgs.ca.gov/-/media/Divisions/OLS/Resources/SCM-VI---06-2026-Update/SCM-V1-Full-Version-June-2026-Final.pdf",
+    "dated": "June 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "cas-sole",
+   "state": "CA",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "sole_source",
+   "name": "Only one supplier, California departments",
+   "covers": "A California state department can contract with one supplier without bids when the Department of General Services approves its request.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Send the justification form and get it approved before signing.",
+     "quote": "A department should not execute an NCB/SCR contract or amendment unless and until DGS approves the NCB/SCR application.",
+     "cite": "SCM Vol. 1 § 5.80(B)(1)(d)"
+    },
+    {
+     "text": "Poor planning isn’t a reason.",
+     "quote": "Poor planning should not be the reason for seeking an NCB/SCR.",
+     "cite": "SCM Vol. 1 § 5.80(B)(1)(c)"
+    }
+   ],
+   "limits": [],
+   "approver": {
+    "text": "The Department of General Services approves each request.",
+    "quote": "Departments should submit NCB/SCR applications to DGS/PD for review and approval.",
+    "cite": "SCM Vol. 1 § 5.80(B)(1)(d)"
+   },
+   "papers": [],
+   "quote": "An NCB transaction is a contract for goods or services or both when only one vendor is afforded the opportunity to provide the specified goods or services.",
+   "cite": "SCM Vol. 1 § 5.80(B)(1)(a)",
+   "source": {
+    "label": "California State Contracting Manual, Volume 1",
+    "url": "https://www.dgs.ca.gov/-/media/Divisions/OLS/Resources/SCM-VI---06-2026-Update/SCM-V1-Full-Version-June-2026-Final.pdf",
+    "dated": "June 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "cas-government",
+   "state": "CA",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "interlocal",
+   "name": "Contracts with another government, California departments",
+   "covers": "A California state department can contract with another state, a local government, a federal agency or a joint powers agency without bids.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Contracts with other public entities, including contracts with another state, local, or Federal agency",
+   "cite": "SCM Vol. 1 § 5.80(A)(5)",
+   "source": {
+    "label": "California State Contracting Manual, Volume 1",
+    "url": "https://www.dgs.ca.gov/-/media/Divisions/OLS/Resources/SCM-VI---06-2026-Update/SCM-V1-Full-Version-June-2026-Final.pdf",
+    "dated": "June 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "cas-interagency",
+   "state": "CA",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "interlocal",
+   "name": "Contracts with another California state agency",
+   "covers": "A California state department can contract with another state agency, or a state university campus, without bids.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Use the state’s interagency form.",
+     "quote": "An Interagency Agreement STD 213 must be used.",
+     "cite": "SCM Vol. 1 § 3.03(C)(1)"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "I/As are exempt from competitive bidding.",
+   "cite": "SCM Vol. 1 § 3.03(B)(2)",
+   "source": {
+    "label": "California State Contracting Manual, Volume 1",
+    "url": "https://www.dgs.ca.gov/-/media/Divisions/OLS/Resources/SCM-VI---06-2026-Update/SCM-V1-Full-Version-June-2026-Final.pdf",
+    "dated": "June 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "cas-legal",
+   "state": "CA",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "professional",
+   "name": "Lawyers, California departments",
+   "covers": "A California state department can hire a lawyer without bids.",
+   "things": [
+    "lawyers",
+    "attorneys",
+    "legal services",
+    "legal advice"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Contracts for legal defense, legal advice, or legal services by an attorney or the attorney’s staff",
+   "cite": "SCM Vol. 1 § 5.80(A)(7)",
+   "source": {
+    "label": "California State Contracting Manual, Volume 1",
+    "url": "https://www.dgs.ca.gov/-/media/Divisions/OLS/Resources/SCM-VI---06-2026-Update/SCM-V1-Full-Version-June-2026-Final.pdf",
+    "dated": "June 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "cas-expert",
+   "state": "CA",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "professional",
+   "name": "Expert witnesses, California departments",
+   "covers": "A California state department can hire an expert witness for a lawsuit without bids.",
+   "things": [
+    "expert witness",
+    "expert witnesses"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Contracts solely for the purpose of obtaining expert witnesses for litigation",
+   "cite": "SCM Vol. 1 § 5.80(A)(6)",
+   "source": {
+    "label": "California State Contracting Manual, Volume 1",
+    "url": "https://www.dgs.ca.gov/-/media/Divisions/OLS/Resources/SCM-VI---06-2026-Update/SCM-V1-Full-Version-June-2026-Final.pdf",
+    "dated": "June 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "cas-exams",
+   "state": "CA",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "exempt",
+   "name": "Licensing exams, California departments",
+   "covers": "A California state department can contract for licensing or proficiency exams without bids.",
+   "things": [
+    "licensing exam",
+    "proficiency exam",
+    "testing services"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Contracts for the development, maintenance, administration, or use of licensing or proficiency testing examinations",
+   "cite": "SCM Vol. 1 § 5.80(A)(10)",
+   "source": {
+    "label": "California State Contracting Manual, Volume 1",
+    "url": "https://www.dgs.ca.gov/-/media/Divisions/OLS/Resources/SCM-VI---06-2026-Update/SCM-V1-Full-Version-June-2026-Final.pdf",
+    "dated": "June 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "cas-maintenance",
+   "state": "CA",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "exempt",
+   "name": "Equipment upkeep from the only authorized dealer, California departments",
+   "covers": "A California state department can sign a maintenance agreement under $250,000 a year without bids when the equipment is under warranty or only one dealer is authorized.",
+   "things": [
+    "equipment maintenance",
+    "maintenance agreement",
+    "copier maintenance",
+    "elevator maintenance"
+   ],
+   "min": null,
+   "max": 249999.99,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Maintenance agreements under $250,000 per year for equipment that is under documented warranty, or where there is only one authorized or qualified representative",
+   "cite": "SCM Vol. 1 § 5.80(B)(2)(c)",
+   "source": {
+    "label": "California State Contracting Manual, Volume 1",
+    "url": "https://www.dgs.ca.gov/-/media/Divisions/OLS/Resources/SCM-VI---06-2026-Update/SCM-V1-Full-Version-June-2026-Final.pdf",
+    "dated": "June 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "cas-meetings",
+   "state": "CA",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "exempt",
+   "name": "Conference and meeting space, California departments",
+   "covers": "A California state department can rent conference or meeting space, and rooms for the people attending, without bids up to $250,000.",
+   "things": [
+    "conference room rental",
+    "meeting space",
+    "conference space",
+    "hotel rooms",
+    "event venue"
+   ],
+   "min": null,
+   "max": 250000,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Contracts for conference or meeting facilities, including room accommodations for conference attendees, not to exceed $250,000",
+   "cite": "SCM Vol. 1 § 5.80(B)(2)(g)",
+   "source": {
+    "label": "California State Contracting Manual, Volume 1",
+    "url": "https://www.dgs.ca.gov/-/media/Divisions/OLS/Resources/SCM-VI---06-2026-Update/SCM-V1-Full-Version-June-2026-Final.pdf",
+    "dated": "June 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "cas-subscriptions",
+   "state": "CA",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "exempt",
+   "name": "Subscriptions and publications, California departments",
+   "covers": "A California state department can buy proprietary subscriptions, publications and manuals without bids up to $250,000.",
+   "things": [
+    "subscriptions",
+    "research database",
+    "technical manuals",
+    "publications",
+    "journals"
+   ],
+   "min": null,
+   "max": 250000,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "Not for consulting, advice or research done for the state.",
+     "quote": "“subscription” is not intended to include the performance of any personal services",
+     "cite": "SCM Vol. 1 § 5.80(B)(2)(k)"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "Proprietary subscriptions, proprietary publications and/or technical manuals regardless of media format, up to $250,000.",
+   "cite": "SCM Vol. 1 § 5.80(B)(2)(k)",
+   "source": {
+    "label": "California State Contracting Manual, Volume 1",
+    "url": "https://www.dgs.ca.gov/-/media/Divisions/OLS/Resources/SCM-VI---06-2026-Update/SCM-V1-Full-Version-June-2026-Final.pdf",
+    "dated": "June 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "cas-postage",
+   "state": "CA",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "exempt",
+   "name": "Postage meters, California departments",
+   "covers": "A California state department can rent a postage meter that works with its mailing equipment without bids when only one dealer serves the area.",
+   "things": [
+    "postage meter",
+    "postage meters"
+   ],
+   "min": null,
+   "max": 99999.99,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "This exemption applies only in circumstances where annual postage meter rental services are less than $100,000",
+   "cite": "SCM Vol. 1 § 5.80(B)(2)(l)",
+   "source": {
+    "label": "California State Contracting Manual, Volume 1",
+    "url": "https://www.dgs.ca.gov/-/media/Divisions/OLS/Resources/SCM-VI---06-2026-Update/SCM-V1-Full-Version-June-2026-Final.pdf",
+    "dated": "June 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "cas-memberships",
+   "state": "CA",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "exempt",
+   "name": "Professional memberships, California departments",
+   "covers": "A California state department can pay for its own membership in a professional organization without bids.",
+   "things": [
+    "membership dues",
+    "professional membership",
+    "association dues"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Departmental memberships in professional organizations, provided it is solely a membership and does not include the performance of any personal services.",
+   "cite": "SCM Vol. 1 § 5.80(B)(2)(m)",
+   "source": {
+    "label": "California State Contracting Manual, Volume 1",
+    "url": "https://www.dgs.ca.gov/-/media/Divisions/OLS/Resources/SCM-VI---06-2026-Update/SCM-V1-Full-Version-June-2026-Final.pdf",
+    "dated": "June 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "cas-training",
+   "state": "CA",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "exempt",
+   "name": "Training courses for staff, California departments",
+   "covers": "A California state department can buy an existing training course for its staff without bids up to $50,000.",
+   "things": [
+    "staff training",
+    "training course",
+    "employee training"
+   ],
+   "min": null,
+   "max": 50000,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Count every training contract with the same provider over 12 months.",
+     "quote": "the cost of multiple training contracts with a single contractor does not exceed $50,000 cumulatively in any 12-month period.",
+     "cite": "SCM Vol. 1 § 5.80(B)(2)(n)"
+    }
+   ],
+   "limits": [
+    {
+     "text": "Only for courses that already exist.",
+     "quote": "The exemption is for pre-existing training courses; it does not cover development of training or other personal or consulting services.",
+     "cite": "SCM Vol. 1 § 5.80(B)(2)(n)"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "Contracts for non-IT services training for state personnel if the cost of the training contract does not exceed $50,000",
+   "cite": "SCM Vol. 1 § 5.80(B)(2)(n)",
+   "source": {
+    "label": "California State Contracting Manual, Volume 1",
+    "url": "https://www.dgs.ca.gov/-/media/Divisions/OLS/Resources/SCM-VI---06-2026-Update/SCM-V1-Full-Version-June-2026-Final.pdf",
+    "dated": "June 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "cas-notices",
+   "state": "CA",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "exempt",
+   "name": "Required legal notices, California departments",
+   "covers": "A California state department can pay a newspaper or trade journal to run a notice the law requires without bids.",
+   "things": [
+    "legal notices",
+    "newspaper notice",
+    "public notice"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "The cost paid to a publication to place a solicitation advertisement, when advertisement is required by law",
+   "cite": "SCM Vol. 1 § 5.80(B)(2)(o)",
+   "source": {
+    "label": "California State Contracting Manual, Volume 1",
+    "url": "https://www.dgs.ca.gov/-/media/Divisions/OLS/Resources/SCM-VI---06-2026-Update/SCM-V1-Full-Version-June-2026-Final.pdf",
+    "dated": "June 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "cas-ambulance",
+   "state": "CA",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "exempt",
+   "name": "Ambulance services, California departments",
+   "covers": "A California state department needs no bids for ambulance service where a local government has named the provider for the area.",
+   "things": [
+    "ambulance services",
+    "ambulance service"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Contracts for ambulance services (including but not limited to 911) when there is no competition because the contractor is designated by a local jurisdiction",
+   "cite": "SCM Vol. 1 § 5.80(B)(2)(h)",
+   "source": {
+    "label": "California State Contracting Manual, Volume 1",
+    "url": "https://www.dgs.ca.gov/-/media/Divisions/OLS/Resources/SCM-VI---06-2026-Update/SCM-V1-Full-Version-June-2026-Final.pdf",
+    "dated": "June 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "cas-franchise",
+   "state": "CA",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "exempt",
+   "name": "Trash and sewer service from the area’s only hauler, California departments",
+   "covers": "A California state department needs no bids where a local government has already picked the one company that may serve the area, such as a trash hauler.",
+   "things": [
+    "trash collection",
+    "garbage collection",
+    "refuse collection",
+    "sewage disposal"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Contracts where the state is unable to compete and select a different contractor because a contractor has already been selected by a federal, state, city, county, or other regulatory entity",
+   "cite": "SCM Vol. 1 § 5.80(B)(2)(d)",
+   "source": {
+    "label": "California State Contracting Manual, Volume 1",
+    "url": "https://www.dgs.ca.gov/-/media/Divisions/OLS/Resources/SCM-VI---06-2026-Update/SCM-V1-Full-Version-June-2026-Final.pdf",
+    "dated": "June 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "cas-rehab",
+   "state": "CA",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "preference",
+   "name": "Rehabilitation programs, California departments",
+   "covers": "A California state department can contract without bids with a community rehabilitation program, under one of the law’s exceptions.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "One justified by cost savings alone still goes to bid.",
+     "quote": "Contracts with CRPs that are justified under GC § 19130(a) are required to be competitively bid.",
+     "cite": "SCM Vol. 1 § 5.80(A)(8)"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "Contracts with business entities operating Community Based Rehabilitation Program (CRP), that are justified under one of the exceptions in GC § 19130(b)",
+   "cite": "SCM Vol. 1 § 5.80(A)(8)",
+   "source": {
+    "label": "California State Contracting Manual, Volume 1",
+    "url": "https://www.dgs.ca.gov/-/media/Divisions/OLS/Resources/SCM-VI---06-2026-Update/SCM-V1-Full-Version-June-2026-Final.pdf",
+    "dated": "June 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
    "id": "den-g-pcard",
    "state": "CO",
    "gov": "City and County of Denver",
@@ -74441,6 +75015,144 @@
     "label": "Rhode Island purchasing regulation, 220-RICR-30-00-9",
     "url": "https://risos-apa-production-public.s3.amazonaws.com/DOA/REG_13095_20240126162203690.pdf",
     "dated": "January 26, 2024"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "ris-quotes",
+   "state": "RI",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "small",
+   "name": "State agency purchases from $500 to $10,000, on three quotes",
+   "covers": "A Rhode Island state agency can buy goods and services from $500 to $10,000 on three written quotes, under its small purchase authority.",
+   "things": [],
+   "min": 500,
+   "max": 10000,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Get at least three written quotes.",
+     "quote": "Obtain a minimum of three written vendor quotes.",
+     "cite": "Small Purchases Delegated Authority, page 2"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "This type of delegated authority applies to goods",
+   "cite": "Small Purchases Delegated Authority, page 2",
+   "source": {
+    "label": "Rhode Island Division of Purchases, Selecting the Appropriate Procurement Type",
+    "url": "https://ridop.ri.gov/media/121/download?language=en",
+    "dated": "July 30, 2024"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "ris-works",
+   "state": "RI",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "small",
+   "name": "State agency building work from $500 to $25,000, on three quotes",
+   "covers": "A Rhode Island state agency can have construction work done from $500 to $25,000 on three written quotes, under its small purchase authority.",
+   "things": [
+    "construction",
+    "building repairs",
+    "renovation",
+    "roof replacement",
+    "paving",
+    "remodeling"
+   ],
+   "min": 500,
+   "max": 25000,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Get at least three written quotes.",
+     "quote": "Obtain a minimum of three written vendor quotes.",
+     "cite": "Small Purchases Delegated Authority, page 2"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "between $500 and $25,000 for construction services.",
+   "cite": "Small Purchases Delegated Authority, page 2",
+   "source": {
+    "label": "Rhode Island Division of Purchases, Selecting the Appropriate Procurement Type",
+    "url": "https://ridop.ri.gov/media/121/download?language=en",
+    "dated": "July 30, 2024"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "ris-design",
+   "state": "RI",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "professional",
+   "name": "Architects, engineers and consultants under $20,000, Rhode Island agencies",
+   "covers": "A Rhode Island state agency hires an architect, engineer or consultant under $20,000 with a form attached to its request.",
+   "things": [
+    "architects",
+    "engineers",
+    "engineering",
+    "consulting"
+   ],
+   "min": null,
+   "max": 19999.99,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Purchase of architectural, engineering, or consultant",
+   "cite": "Architectural, Engineering, or Consultant Services, page 3",
+   "source": {
+    "label": "Rhode Island Division of Purchases, Selecting the Appropriate Procurement Type",
+    "url": "https://ridop.ri.gov/media/121/download?language=en",
+    "dated": "July 30, 2024"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "ris-mpa",
+   "state": "RI",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "state",
+   "name": "Master price agreements, Rhode Island agencies",
+   "covers": "A Rhode Island state agency buys from the state’s master price agreement when one covers what it needs.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Follow the agreement’s own user guide.",
+     "quote": "consult the MPA User",
+     "cite": "Master Price Agreement, page 1"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "you need, you should buy from the existing MPA.",
+   "cite": "Master Price Agreement, page 1",
+   "source": {
+    "label": "Rhode Island Division of Purchases, Selecting the Appropriate Procurement Type",
+    "url": "https://ridop.ri.gov/media/121/download?language=en",
+    "dated": "July 30, 2024"
    },
    "how": "official",
    "asks": null

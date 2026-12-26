@@ -304,4 +304,24 @@ export const COMBINE_CASES: Case[] = [
       is<{ page: string }>("the page gives the same no", (v) => v.page === "No"),
     ],
   },
+  {
+    id: "combine.guard.school-meals",
+    task: "rules_read",
+    title: "Federal school meal money brings its own rules to food and to meal companies, and to nothing else",
+    canned: {},
+    run: async () => ({
+      milk: buy(SCHOOL, "milk", 60_000, { money: "federal" }),
+      local: buy(SCHOOL, "milk", 60_000),
+      city: buy(CITY, "milk", 60_000, { money: "federal" }),
+      food: buy(SCHOOL, "food", 60_000, { money: "federal" }),
+      company: buy(SCHOOL, "food service management", 60_000, { money: "federal" }),
+      chairs: buy(SCHOOL, "office chairs", 60_000, { money: "federal" }),
+    }),
+    expect: [
+      is<B>("the limit on foreign food on a school's milk", (v) => has(v.milk!, /limit on foreign food/)),
+      is<B>("not with local money, for a city, or for chairs", (v) => ![v.local!, v.city!, v.chairs!].some((b) => has(b, /^School meal/))),
+      is<B>("the state's review only for a company that runs the meals", (v) => has(v.company!, /the state checks the contract/) && !has(v.milk!, /the state checks the contract/)),
+      is<B>("food itself doesn't bring the company's rules", (v) => !has(v.food!, /School meal companies/)),
+    ],
+  },
 ];

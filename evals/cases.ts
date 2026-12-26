@@ -2668,6 +2668,44 @@ export const CASES: Case[] = [
     expect: [is<{ bad: string[]; states: string; lines: string }>("held", (v) => !v.bad.length && v.states === "none,none,City of Aurora,none" && v.lines === "Three quotes,A formal bid,Quotes,A formal bid,No quotes needed,Three quotes,Five quotes,Quotes,Quotes,A formal bid,Quotes,A formal bid,A formal bid,A formal bid")],
   },
   {
+    id: "rules.guard.metro-ten",
+    task: "rules_read",
+    title: "Ten more governments around Dallas, Denver and Phoenix answer by their own figures, on both sides of each line, with the right approver",
+    canned: {},
+    run: async () => {
+      const at = (a: string, total: number, x: Partial<RuleFacts> = {}) => {
+        const m = mapFor(a, { total, ...x });
+        return `${m.method}, ${m.approver}${m.vote ? " (vote)" : ""}`;
+      };
+      return {
+        tarrant: [at("Tarrant County", 4_999), at("Tarrant County", 5_000), at("Tarrant County", 50_000), at("Tarrant County", 50_001), at("Tarrant County", 60_000, { route: "coop" })],
+        college: [at("Tarrant County College", 10_000), at("Tarrant County College", 10_001), at("Tarrant County College", 100_000), at("Tarrant County College", 250_000)],
+        anna: [at("City of Anna", 2_999), at("City of Anna", 3_000), at("City of Anna", 99_999), at("City of Anna", 100_000)],
+        addison: [at("Town of Addison", 2_999), at("Town of Addison", 3_000), at("Town of Addison", 50_000), at("Town of Addison", 60_000), at("Town of Addison", 60_000, { route: "coop" })],
+        adams: [at("Adams County", 9_999), at("Adams County", 10_000), at("Adams County", 50_000), at("Adams County", 50_001), at("Adams County", 250_001)],
+        arapahoe: [at("Arapahoe County", 9_999), at("Arapahoe County", 10_000), at("Arapahoe County", 25_001)],
+        douglas: [at("Douglas County", 9_999), at("Douglas County", 24_999), at("Douglas County", 25_000), at("Douglas County", 100_000)],
+        mesa: [at("City of Mesa", 10_000), at("City of Mesa", 10_001), at("City of Mesa", 100_000), at("City of Mesa", 100_001)],
+        scottsdale: [at("City of Scottsdale", 25_000), at("City of Scottsdale", 25_001), at("City of Scottsdale", 50_001)],
+        glendale: [at("City of Glendale", 9_999), at("City of Glendale", 10_000), at("City of Glendale", 99_999), at("City of Glendale", 100_000)],
+        college_name: [heldPolicy({ name: "Tarrant County", state: "TX" })?.agency, heldPolicy({ name: "Tarrant County College", state: "TX" })?.agency, String(heldPolicy({ name: "Douglas County", state: "NE" })), String(heldPolicy({ name: "City of Mesa", state: "CO" }))],
+      };
+    },
+    expect: [
+      is<Record<string, string[]>>("tarrant", (v) => v.tarrant.join("; ") === "Two quotes, Purchasing agent; Four quotes, Purchasing agent; Four quotes, Purchasing agent; A formal bid, Commissioners Court (vote); The contract covers the bidding, Commissioners Court (vote)"),
+      is<Record<string, string[]>>("college", (v) => v.college.join("; ") === "One quote, Director, dean or vice president; Two quotes, Director, dean or vice president; A formal bid, Chief financial officer; A formal bid, Board of trustees (vote)"),
+      is<Record<string, string[]>>("anna", (v) => v.anna.join("; ") === "No quotes needed, Designated supervisor; Three quotes, Designated supervisor; Three quotes, Department director; A formal bid, City manager, then the city council (vote)"),
+      is<Record<string, string[]>>("addison", (v) => v.addison.join("; ") === "No quotes needed, Department director; Quotes, Department director; A formal bid, City manager; A formal bid, City council (vote); The contract covers the bidding, Purchasing manager"),
+      is<Record<string, string[]>>("adams", (v) => v.adams.join("; ") === "No quotes needed, Department director or elected official; Three quotes, Department director or elected official; Three quotes, Department director or elected official; A formal bid, Deputy county manager; A formal bid, Board of County Commissioners (vote)"),
+      is<Record<string, string[]>>("arapahoe", (v) => v.arapahoe.join("; ") === "No quotes needed, Purchasing; Three quotes, Purchasing; A formal bid, Purchasing"),
+      is<Record<string, string[]>>("douglas", (v) => v.douglas.join("; ") === "No quotes needed, Department director, with the county manager's approval; Three quotes, Department director, with the county manager's approval; A formal bid, County manager; A formal bid, County manager, then the Board of County Commissioners (vote)"),
+      is<Record<string, string[]>>("mesa", (v) => v.mesa.join("; ") === "No quotes needed, Department head or a designee; Three quotes, Procurement officer; Three quotes, Chief procurement officer or a designee; A formal bid, City council (vote)"),
+      is<Record<string, string[]>>("scottsdale", (v) => v.scottsdale.join("; ") === "No quotes needed, Purchasing director; Three quotes, Purchasing director; A formal bid, Purchasing director"),
+      is<Record<string, string[]>>("glendale", (v) => v.glendale.join("; ") === "No quotes needed, Department head or a designee; Three quotes, Department head or a designee; Three quotes, Department head or a designee; A formal bid, City council (vote)"),
+      is<Record<string, string[]>>("a college, and a namesake in another state, are told apart", (v) => v.college_name.join("; ") === "Tarrant County; Tarrant County College; null; null"),
+    ],
+  },
+  {
     id: "rules.guard.examples",
     task: "rules_read",
     title: "The worked examples rest on real contracts only, and say what the engine says today",

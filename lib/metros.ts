@@ -45,7 +45,7 @@ export function agenciesIn(m: Metro): MetroAgency[] {
   const out = directoryRows(m.state)
     .filter((r) => (KINDS.includes(r.entity_type) && r.ids?.census) || heldPolicy({ name: r.name, state: m.state }))
     .filter((r) => {
-      if (readIn(m).some((p) => p.agency === r.name)) return true;
+      if (heldPolicy({ name: r.name, state: m.state })?.metro === m.policy) return true;
       if (m.also.some((x) => r.id === `gov_${m.state.toLowerCase()}_${x}`)) return true;
       if (r.entity_type === "county") return m.counties.some((c) => r.name === `${c} County`);
       return (r.county ?? "").split("/").some((c) => m.counties.includes(c.trim()));
@@ -57,4 +57,4 @@ export function agenciesIn(m: Metro): MetroAgency[] {
 }
 export const readIn = (m: Metro) => LOCAL_POLICIES.filter((p) => p.metro === m.policy);
 /** The metro a government is in. */
-export const metroOf = (state: string, name: string): Metro | null => METROS.find((m) => m.state === state && (readIn(m).some((p) => p.agency === name) || agenciesIn(m).some((x) => x.name === name))) ?? null;
+export const metroOf = (state: string, name: string): Metro | null => METROS.find((m) => m.state === state && (heldPolicy({ name, state })?.metro === m.policy || agenciesIn(m).some((x) => x.name === name))) ?? null;

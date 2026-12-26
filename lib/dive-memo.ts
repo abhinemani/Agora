@@ -13,7 +13,7 @@ import { hasDatabase, pool } from "./pg";
 
 export type Reading = DiveReading & { need: string };
 export type Fit = { fit: FitVerdict; reason: string; log_id?: string };
-type Memo = { reads: Map<string, Reading>; fits: Map<string, Fit>; table?: Promise<boolean> };
+type Memo = { reads: Map<string, Reading>; fits: Map<string, Fit>; kept?: Map<string, unknown>; table?: Promise<boolean> };
 
 const g = globalThis as unknown as { __agoraDiveAI?: Memo };
 const memo = (): Memo => (g.__agoraDiveAI ??= { reads: new Map(), fits: new Map() });
@@ -105,5 +105,30 @@ export function saveFits(item: string, verdicts: [FitInput, Fit][]): void {
          on conflict (kind, version, key) do update set value = excluded.value, made_at = now()`,
         [FIT_VERSION, rows.map(([k]) => k), rows.map(([, f]) => JSON.stringify(f))],
       );
+    })().catch((e) => console.warn("[dive-memo] save failed:", (e as Error).message));
+}
+
+/** Any other reading worth keeping (lib/ask-read.ts), under its own kind and the version of the prompt that made it. */
+export async function loadKept<T>(kind: string, version: string, key: string): Promise<T | undefined> {
+  const m = (memo().kept ??= new Map());
+  const k = `${kind}|${version}|${key}`;
+  if (m.has(k) || !hasDatabase() || !(await table())) return m.get(k) as T | undefined;
+  try {
+    const r = await pool()!.query<{ value: T }>(`select value from dive_memo where kind = $1 and version = $2 and key = $3`, [kind, version, key]);
+    if (r.rows[0]) m.set(k, r.rows[0].value);
+    return r.rows[0]?.value;
+  } catch (e) {
+    console.warn("[dive-memo] read failed:", (e as Error).message);
+    return undefined;
+  }
+}
+export function saveKept(kind: string, version: string, key: string, value: unknown): void {
+  const m = (memo().kept ??= new Map());
+  m.set(`${kind}|${version}|${key}`, value);
+  cap(m, 500);
+  if (hasDatabase())
+    void (async () => {
+      if (!(await table())) return;
+      await pool()!.query(`insert into dive_memo (kind, version, key, value) values ($1, $2, $3, $4) on conflict (kind, version, key) do update set value = excluded.value, made_at = now()`, [kind, version, key, JSON.stringify(value)]);
     })().catch((e) => console.warn("[dive-memo] save failed:", (e as Error).message));
 }

@@ -74,6 +74,7 @@ import { readPriceSheet } from "../lib/price-sheets";
 import { stubModel } from "../lib/llm";
 import type { ShopperText } from "../lib/shopper-ai";
 import { ANSWER_CASES } from "./answers";
+import { ASK_CASES } from "./ask";
 import { COMBINE_CASES } from "./combine";
 import { MEMBERSHIP_CASES } from "./memberships";
 import { RULE_LIMIT_CASES } from "./rule-limits";
@@ -484,6 +485,7 @@ export const CASES: Case[] = [
   ...RULE_LIMIT_CASES,
   ...COMBINE_CASES,
   ...RULE_READER_CASES,
+  ...ASK_CASES,
   ...MEMBERSHIP_CASES,
   // ---- Reading a request
   {

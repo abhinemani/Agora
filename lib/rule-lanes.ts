@@ -502,5 +502,5 @@ function headOf(asker: Asker, state: string, rungs: Rung[], grant: boolean, coop
   if (!asker.read) return free ? { head: say(`${some}${state} law asks for no bid ${free}.`), note: `${bidAt ? `${bidAt}, it asks for a formal bid.` : ""}${maybe}${unread}`.trim() } : { head: "Agora can't say yet.", note: `It found no dollar limit in ${state} law for everyday goods, so ${whose(asker.said)} own rules decide, and Agora hasn't read them.` };
   const after = bidAt ? `${bidAt}, it takes a formal bid, or a contract someone has already bid.` : "";
   if (free) return { head: say(`${lead ? asker.said : me} can buy ${free} without quotes.`), note: `Above that, it asks for quotes. ${after}` };
-  return { head: say(`${lead ? asker.said : me} can buy ${bid ? `${bid.above ? "up to" : "under"} ${usd(bid.from)}` : ""} without a formal bid.`), note: `Agora hasn't read where it starts asking for quotes. ${after}` };
+  return { head: say(`${lead ? asker.said : me} can buy ${bid ? `${bid.above ? "up to" : "under"} ${usd(bid.from)}` : ""} without a formal bid.`), note: `${rungs[0].need === "quotes" ? "It asks for quotes at any amount below that." : "Agora hasn't read where it starts asking for quotes."} ${after}` };
 }

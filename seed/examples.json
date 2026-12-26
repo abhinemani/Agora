@@ -13,7 +13,7 @@
     "quantity": 80,
     "needed_by": null,
     "department": "Justice of the Peace courts",
-    "made_at": "2026-12-26T01:30:15.047Z",
+    "made_at": "2026-12-26T01:34:59.720Z",
     "funding": "no",
     "details": {
      "from": "Example requester",
@@ -186,7 +186,7 @@
       "source": {
        "label": "Agora's state research, 2026-11-13. Not legal advice",
        "url": "/data",
-       "quote": "Express, LGC § 271.102; Gov't Code § 791.025 [mirror]"
+       "quote": "Express, LGC § 271.102; Gov't Code § 791.025 (unofficial copy)"
       }
      },
      {
@@ -385,7 +385,7 @@
       "source": {
        "label": "Agora's state research, 2026-11-13. Not legal advice",
        "url": "/data",
-       "quote": "Express, LGC § 271.102; Gov't Code § 791.025 [mirror]"
+       "quote": "Express, LGC § 271.102; Gov't Code § 791.025 (unofficial copy)"
       }
      }
     ],
@@ -418,7 +418,7 @@
      "label": "Justification memo"
     }
    ],
-   "built_at": "2026-12-26T01:30:16.876Z"
+   "built_at": "2026-12-26T01:35:01.331Z"
   }
  },
  {
@@ -435,7 +435,7 @@
     "quantity": 60,
     "needed_by": null,
     "department": "Park and Recreation",
-    "made_at": "2026-12-26T01:30:16.885Z",
+    "made_at": "2026-12-26T01:35:01.341Z",
     "funding": "no",
     "details": {
      "from": "Example requester",
@@ -608,7 +608,7 @@
       "source": {
        "label": "Agora's state research, 2026-11-13. Not legal advice",
        "url": "/data",
-       "quote": "Express, LGC § 271.102; Gov't Code § 791.025 [mirror]"
+       "quote": "Express, LGC § 271.102; Gov't Code § 791.025 (unofficial copy)"
       }
      },
      {
@@ -753,7 +753,7 @@
       "source": {
        "label": "Agora's state research, 2026-11-13. Not legal advice",
        "url": "/data",
-       "quote": "Express, LGC § 271.102; Gov't Code § 791.025 [mirror]"
+       "quote": "Express, LGC § 271.102; Gov't Code § 791.025 (unofficial copy)"
       }
      }
     ],
@@ -786,7 +786,7 @@
      "label": "Justification memo"
     }
    ],
-   "built_at": "2026-12-26T01:30:16.942Z"
+   "built_at": "2026-12-26T01:35:01.386Z"
   }
  },
  {
@@ -803,7 +803,7 @@
     "quantity": 25,
     "needed_by": null,
     "department": "Public Health",
-    "made_at": "2026-12-26T01:30:16.952Z",
+    "made_at": "2026-12-26T01:35:01.393Z",
     "funding": "yes",
     "details": {
      "from": "Example requester",
@@ -973,7 +973,7 @@
       "source": {
        "label": "Agora's state research, 2026-11-13. Not legal advice",
        "url": "/data",
-       "quote": "Enabling only, § 24-110-201 [mirror]"
+       "quote": "Enabling only, § 24-110-201 (unofficial copy)"
       }
      },
      {
@@ -1162,7 +1162,7 @@
       "source": {
        "label": "Agora's state research, 2026-11-13. Not legal advice",
        "url": "/data",
-       "quote": "Enabling only, § 24-110-201 [mirror]"
+       "quote": "Enabling only, § 24-110-201 (unofficial copy)"
       }
      }
     ],
@@ -1272,7 +1272,7 @@
      "label": "Justification memo"
     }
    ],
-   "built_at": "2026-12-26T01:30:17.011Z"
+   "built_at": "2026-12-26T01:35:01.452Z"
   }
  },
  {
@@ -1289,7 +1289,7 @@
     "quantity": 40,
     "needed_by": null,
     "department": "Police",
-    "made_at": "2026-12-26T01:30:17.018Z",
+    "made_at": "2026-12-26T01:35:01.459Z",
     "funding": "no",
     "details": {
      "from": "Example requester",
@@ -1445,7 +1445,7 @@
       "source": {
        "label": "Agora's state research, 2026-11-13. Not legal advice",
        "url": "/data",
-       "quote": "Enabling only, § 24-110-201 [mirror]"
+       "quote": "Enabling only, § 24-110-201 (unofficial copy)"
       }
      },
      {
@@ -1608,7 +1608,7 @@
       "source": {
        "label": "Agora's state research, 2026-11-13. Not legal advice",
        "url": "/data",
-       "quote": "Enabling only, § 24-110-201 [mirror]"
+       "quote": "Enabling only, § 24-110-201 (unofficial copy)"
       }
      }
     ],
@@ -1641,7 +1641,7 @@
      "label": "Justification memo"
     }
    ],
-   "built_at": "2026-12-26T01:30:17.051Z"
+   "built_at": "2026-12-26T01:35:01.491Z"
   }
  },
  {
@@ -1658,7 +1658,7 @@
     "quantity": 12,
     "needed_by": null,
     "department": "Parks and Recreation",
-    "made_at": "2026-12-26T01:30:17.056Z",
+    "made_at": "2026-12-26T01:35:01.497Z",
     "funding": "no",
     "details": {
      "from": "Example requester",
@@ -2004,7 +2004,7 @@
      "label": "Justification memo"
     }
    ],
-   "built_at": "2026-12-26T01:30:17.081Z"
+   "built_at": "2026-12-26T01:35:01.521Z"
   }
  },
  {
@@ -2021,7 +2021,7 @@
     "quantity": 1,
     "needed_by": null,
     "department": "Flood Control",
-    "made_at": "2026-12-26T01:30:17.087Z",
+    "made_at": "2026-12-26T01:35:01.527Z",
     "funding": "no",
     "details": {
      "from": "Example requester",
@@ -2214,7 +2214,7 @@
      "label": "Purchase record"
     }
    ],
-   "built_at": "2026-12-26T01:30:17.112Z"
+   "built_at": "2026-12-26T01:35:01.552Z"
   }
  }
 ]

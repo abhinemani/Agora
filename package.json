@@ -8,6 +8,7 @@
     "build": "next build",
     "start": "next start",
     "typecheck": "tsc --noEmit",
+    "build:agencies": "tsx scripts/build-agency-records.ts",
     "index:documents": "tsx scripts/document-index.ts",
     "fetch:documents": "tsx scripts/fetch-documents.ts",
     "index:links": "tsx scripts/document-links.ts",

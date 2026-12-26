@@ -5,6 +5,7 @@
 import { existsSync, readFileSync } from "node:fs";
 import { INDEX_FILE, documentIndex } from "../scripts/document-index-build";
 import { allRoutes, PATHS, deepStates, fitRoutes, limitsFor, localGovs, missingFor, routesOf, waysFor } from "../lib/buy-routes";
+import { agencyRecord } from "../lib/agency-record";
 import { ceilingOf, rulesFor, stateFigure } from "../lib/buying-rules";
 import { homeRuleDoubt, homeRuleIn, homeRuleOf, homeRuleStates } from "../lib/home-rule";
 import { LOCAL_POLICIES, heldPolicy } from "../lib/local-rules";
@@ -235,6 +236,31 @@ export const RULE_LIMIT_CASES: Case[] = [
       is<S>("a county to buy up to $25,000 without bids, and a state agency too", (v) => v.county === "open,closed" && v.agency === "open,closed"),
       is<S>("a county's limit never given to a city", (v) => v.cityGoods === "none"),
       is<S>("only the titles nobody has saved since to rest on 2019 text", (v) => v.old === "ok-energy-savings,ok-prison-industry,okc-reverse-auction"),
+    ],
+  },
+  {
+    id: "buy.guard.agency-record",
+    task: "rules_read",
+    title: "An agency's record gathers every layer, says how each rule was read, and never turns something unread into a rule",
+    canned: {},
+    run: async () => {
+      const dallas = agencyRecord({ id: "gov_tx_dallas", name: "City of Dallas", state: "TX", entity: "municipality" });
+      const elPaso = agencyRecord({ id: "gov_tx_el-paso-county", name: "El Paso County", state: "TX", entity: "county" });
+      const all = JSON.stringify([dallas, elPaso]);
+      return {
+        layers: [dallas.local_rules.length, dallas.state_rules.length, dallas.federal_rules.length].map((n) => n > 0).join(),
+        limits: dallas.limits!.map((l) => `${l.amount}: ${l.needs}`).join("; "),
+        same: String(dallas.limits!.map((l) => l.from).join() === ladder("tx.city-of-dallas").rungs.map((r) => r.from).join()),
+        unquoted: dallas.local_rules.filter((r) => r.read !== "excerpt" && !r.quote).map((r) => r.id).join(),
+        elPaso: `${elPaso.local.status} ${elPaso.local_rules.length} ${elPaso.state_rules.length > 0} ${elPaso.documents[0].read}`,
+        unproven: String(/"status":"(not_found|not_checked)","proof"/.test(all)),
+      };
+    },
+    expect: [
+      is<S>("Dallas has all three layers and the same limits as its page", (v) => v.layers === "true,true,true" && v.same === "true" && /Over \$100,000, up to \$300,000: A formal bid/.test(v.limits!)),
+      is<S>("a rule read in its document carries the words it rests on", (v) => v.unquoted === ""),
+      is<S>("El Paso County keeps Texas law, has no local rule, and its policy is listed as not opened", (v) => v.elPaso === "not_found 0 true not_opened"),
+      is<S>("a co-op with nothing on file is left out, and never called a no", (v) => v.unproven === "false"),
     ],
   },
   {

@@ -1,0 +1,268 @@
+{
+ "metro": "Eagle Pass",
+ "agencies": [
+  {
+   "id": "gov_tx_maverick-county",
+   "name": "Maverick County",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "TX",
+    "kind": "county",
+    "county": "Maverick",
+    "metro": "Eagle Pass",
+    "people": 58829
+   },
+   "local": {
+    "status": "not_found",
+    "read_on": null,
+    "looked_on": "2026-12-26",
+    "found": "One search found no purchasing policy."
+   },
+   "limits": [
+    {
+     "amount": "Up to $100,000",
+     "from": 0,
+     "needs": "No state bid",
+     "set_by": [
+      "state"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $100,000",
+     "from": 100000,
+     "needs": "A formal bid",
+     "set_by": [
+      "state"
+     ],
+     "approver": null
+    }
+   ],
+   "local_rules": [],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 226689",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "BuyBoard",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the BuyBoard Texas member list",
+       "url": "https://app.buyboard.com/Reports/CurrentCustomers_TX.pdf",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "HGACBuy",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the HGACBuy member list",
+       "url": "https://www.hgacbuy.org",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "Tarrant County Cooperative Purchasing Program",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Tarrant County list of participating entities as \"Maverick County\"",
+       "url": "https://www.tarrantcountytx.gov/content/dam/main/purchasing/Cooperative_Purchasing/ParticipatingEntities.pdf",
+       "as_of": "2026-11"
+      }
+     }
+    },
+    {
+     "name": "Texas DIR contracts",
+     "facts": {
+      "bought": {
+       "status": "yes",
+       "proof": "Suppliers reported $138,089 of sales to it, September 2025 to September 2026",
+       "url": "https://data.texas.gov/resource/a743-wj72.json",
+       "as_of": "2026-09"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [],
+   "waiting": null,
+   "notes": [],
+   "missing": [
+    "Maverick County's purchasing page. One search found no purchasing policy.",
+    "Purchasing policy or manual",
+    "Court or board orders on purchasing",
+    "Who can sign and approve, by amount",
+    "The vote or agreement to use each co-op",
+    "Rules for spending federal grants",
+    "Purchasing card policy"
+   ],
+   "law": {
+    "as": "TX county",
+    "state": {
+     "more": [],
+     "not": [
+      "route:txk-golf"
+     ]
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_tx_eagle-pass",
+   "name": "City of Eagle Pass",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "TX",
+    "kind": "municipality",
+    "county": "Maverick",
+    "metro": "Eagle Pass",
+    "people": 28768
+   },
+   "local": {
+    "status": "not_found",
+    "read_on": null,
+    "looked_on": "2026-12-26",
+    "found": "One search found no purchasing policy."
+   },
+   "limits": [
+    {
+     "amount": "Up to $100,000",
+     "from": 0,
+     "needs": "No state bid",
+     "set_by": [
+      "state"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $100,000",
+     "from": 100000,
+     "needs": "A formal bid",
+     "set_by": [
+      "state"
+     ],
+     "approver": null
+    }
+   ],
+   "local_rules": [],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 204850",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "BuyBoard",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the BuyBoard Texas member list",
+       "url": "https://app.buyboard.com/Reports/CurrentCustomers_TX.pdf",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "HGACBuy",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the HGACBuy member list",
+       "url": "https://www.hgacbuy.org",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "Choice Partners",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Choice Partners member table",
+       "url": "https://www.choicepartners.org/view-members/",
+       "as_of": "2026-11-14"
+      }
+     }
+    },
+    {
+     "name": "TXShare",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the TXShare list of participating organizations as \"Eagle Pass\"",
+       "url": "https://www.txshare.org/participating-organizations",
+       "as_of": "2026-12-26"
+      }
+     }
+    },
+    {
+     "name": "Texas DIR contracts",
+     "facts": {
+      "bought": {
+       "status": "yes",
+       "proof": "Suppliers reported $252,124 of sales to it, September 2025 to September 2026",
+       "url": "https://data.texas.gov/resource/a743-wj72.json",
+       "as_of": "2026-09"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [],
+   "waiting": null,
+   "notes": [],
+   "missing": [
+    "City of Eagle Pass's purchasing page. One search found no purchasing policy.",
+    "Purchasing policy or manual",
+    "City code and charter on purchasing",
+    "Who can sign and approve, by amount",
+    "The vote or agreement to use each co-op",
+    "Rules for spending federal grants",
+    "Purchasing card policy"
+   ],
+   "law": {
+    "as": "TX municipality",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  }
+ ]
+}

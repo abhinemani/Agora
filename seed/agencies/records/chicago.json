@@ -1,0 +1,3580 @@
+{
+ "metro": "Chicago",
+ "agencies": [
+  {
+   "id": "gov_il_cook-county",
+   "name": "Cook County",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "IL",
+    "kind": "county",
+    "county": "Cook",
+    "metro": "Chicago",
+    "people": 5182617
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Under $25,000",
+     "from": 0,
+     "needs": "Not on file: ask purchasing",
+     "set_by": [],
+     "approver": null
+    },
+    {
+     "amount": "$25,000 or more",
+     "from": 25000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:cok-small",
+     "topic": "amount",
+     "text": "Under $25,000, the county needs no competitive process.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Procurements less than $25,000 do not require a competitive process.",
+     "cite": null,
+     "url": "https://www.cookcountyil.gov/service/procurement-process",
+     "read": "checked"
+    },
+    {
+     "id": "policy:cok-coop",
+     "topic": "contract",
+     "text": "The county can buy through a group once the county board has approved joining it.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "the Board has approved the membership or participation",
+     "cite": null,
+     "url": "https://www.cookcountyil.gov/service/procurement-process",
+     "read": "checked"
+    },
+    {
+     "id": "policy:cok-formal",
+     "topic": "amount",
+     "text": "At $25,000 or more, the county uses a competitive method unless an exception applies. The limit rose from $15,000 on April 15, 2025.",
+     "from": 25000,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "contracts over $25,000 - up from $15,000",
+     "cite": null,
+     "url": "https://content.govdelivery.com/accounts/ILCOOK/bulletins/3db8dfd",
+     "read": "once"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 40309",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Cook County, The Procurement Process",
+     "url": "https://www.cookcountyil.gov/service/procurement-process",
+     "dated": null,
+     "saved_as": "research/documents/chicago/cook-county-the-procurement-process-office-of-the-chief-procurement-officer.html",
+     "read": "checked"
+    },
+    {
+     "label": "Cook County notice on small purchases",
+     "url": "https://content.govdelivery.com/accounts/ILCOOK/bulletins/3db8dfd",
+     "dated": "April 15, 2025",
+     "saved_as": "research/documents/chicago/cook-county-direct-pay-limit-notice.html",
+     "read": "once"
+    },
+    {
+     "label": "Doing Business With Cook County",
+     "url": "https://www.cookcountyil.gov/sites/g/files/ywwepo161/files/documents/2024-05/Doing%20Business%20With%20Cook%20County%20-%20May%202024%20PDF_0.pdf",
+     "dated": "May 2024",
+     "saved_as": "research/documents/chicago/cook-county-doing-business-with-cook-county.pdf",
+     "read": "once"
+    }
+   ],
+   "waiting": {
+    "passages": 5,
+    "file": "seed/rules/found/gov_il_cook-county.json"
+   },
+   "notes": [],
+   "missing": [
+    "The county board's approval line, and whether quotes are enough for some purchases over $25,000. Both are in a county code closed to automated readers."
+   ],
+   "law": {
+    "as": "IL county",
+    "state": {
+     "more": [],
+     "not": [
+      "route:ilk-small",
+      "route:ilk-professional",
+      "route:ilk-emergency",
+      "route:ilk-patrol",
+      "route:il-ae",
+      "route:il-ae-small"
+     ]
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_il_chicago",
+   "name": "City of Chicago",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "IL",
+    "kind": "municipality",
+    "county": "Cook",
+    "metro": "Chicago",
+    "people": 2721308
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-25",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Up to $250,000",
+     "from": 0,
+     "needs": "Quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $250,000",
+     "from": 250000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:chi-small",
+     "topic": "amount",
+     "text": "Up to $250,000, Chicago can use its small order process, with no public advertisement. The guide gives no number of quotes.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "For procurements with an estimated cost of no more than $250,000, a small order procurement process can be used.",
+     "cite": null,
+     "url": "https://www.chicago.gov/content/dam/city/depts/dps/RulesRegulations/ResourceGuide_ProcurementFundamentals_FINAL_2022.pdf",
+     "read": "once"
+    },
+    {
+     "id": "policy:chi-coop",
+     "topic": "contract",
+     "text": "The city can base a new contract on another government's, which it calls a reference contract. It can't where the city already has a contract for the same thing.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "If a City contract for the same goods or services already exists, a reference contract cannot be used as the basis for entering into a new City contract.",
+     "cite": null,
+     "url": "https://www.chicago.gov/content/dam/city/depts/dps/RulesRegulations/ReferenceContractPolicy.pdf",
+     "read": "once"
+    },
+    {
+     "id": "policy:chi-formal",
+     "topic": "amount",
+     "text": "Over $250,000, Chicago takes formal bids.",
+     "from": 250000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "Formal bid solicitation (> $250,000)",
+     "cite": null,
+     "url": "https://www.chicago.gov/content/dam/city/depts/dps/Workshops/PROCUREMENT%20FUNDAMENTALS_CourtneyDelGiudice_4112023.pdf",
+     "read": "once"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 1155",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "HGACBuy",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the HGACBuy member list",
+       "url": "https://www.hgacbuy.org",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "City of Chicago Procurement Fundamentals Resource Guide",
+     "url": "https://www.chicago.gov/content/dam/city/depts/dps/RulesRegulations/ResourceGuide_ProcurementFundamentals_FINAL_2022.pdf",
+     "dated": "2022",
+     "saved_as": null,
+     "read": "once"
+    },
+    {
+     "label": "City of Chicago Reference Contract Policy",
+     "url": "https://www.chicago.gov/content/dam/city/depts/dps/RulesRegulations/ReferenceContractPolicy.pdf",
+     "dated": null,
+     "saved_as": null,
+     "read": "once"
+    },
+    {
+     "label": "City of Chicago Procurement Fundamentals workshop",
+     "url": "https://www.chicago.gov/content/dam/city/depts/dps/Workshops/PROCUREMENT%20FUNDAMENTALS_CourtneyDelGiudice_4112023.pdf",
+     "dated": "April 11, 2023",
+     "saved_as": null,
+     "read": "once"
+    },
+    {
+     "label": "Emergency contracts page",
+     "url": "https://chicago.gov/city/en/depts/dps/provdrs/contract/svcs/emergency_contracts.html",
+     "dated": "",
+     "saved_as": "research/documents/chicago/city-of-chicago-emergency-contracts-page.html",
+     "read": "once"
+    },
+    {
+     "label": "City code and charter on purchasing",
+     "url": "https://codelibrary.amlegal.com/codes/chicago/latest/chicago_il/0-0-0-2600902",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    },
+    {
+     "label": "Another page to save by hand",
+     "url": "https://www.chicago.gov/content/dam/city/depts/dps/Outreach/Resource%20Guide_ProcurementFundamentals_Aug2023_FINAL.pdf",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    },
+    {
+     "label": "Another page to save by hand",
+     "url": "https://codelibrary.amlegal.com/codes/chicago/latest/chicago_il/0-0-0-2601954",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    }
+   ],
+   "waiting": {
+    "passages": 9,
+    "file": "seed/rules/found/gov_il_chicago.json"
+   },
+   "notes": [
+    "Older city pages, and page 6 of the 2022 guide, still say formal bids start at $100,000. The newer guides say $250,000."
+   ],
+   "missing": [
+    "The amount below which no quotes are needed, and how many a small order takes.",
+    "Whether the city council approves any purchase by its amount.",
+    "City code and charter on purchasing. city code chapter 2-92; the code host bars AI readers",
+    "Another page to save by hand. the site refused the August 2023 guide to an AI reader",
+    "Another page to save by hand. city code chapter 2-92; the code host bars AI readers"
+   ],
+   "law": {
+    "as": "IL municipality",
+    "state": {
+     "more": [],
+     "not": [
+      "route:ilc-works-small",
+      "route:ilc-works-vote",
+      "route:ilc-supplies",
+      "route:il-ae",
+      "route:il-ae-small"
+     ]
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_il_will-county",
+   "name": "Will County",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "IL",
+    "kind": "county",
+    "county": "Out of State",
+    "metro": "Chicago",
+    "people": 708583
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Up to $10,000",
+     "from": 0,
+     "needs": "Not on file: ask purchasing",
+     "set_by": [],
+     "approver": null
+    },
+    {
+     "amount": "Over $10,000, up to $30,000",
+     "from": 10000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $30,000",
+     "from": 30000,
+     "needs": "A formal bid",
+     "set_by": [
+      "state",
+      "local"
+     ],
+     "approver": null
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:wil-formal",
+     "topic": "amount",
+     "text": "Over $10,000, the county takes competitive sealed bids. This page may be out of date.",
+     "from": 10000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "All purchase orders of contracts of whatever nature, except as otherwise directed by the County Board will be subject to the open competitive bidding process for amounts in excess of $10,000.",
+     "cite": null,
+     "url": "https://willcounty.gov/County-Offices/Administration/Purchasing/Purchasing-Process",
+     "read": "checked"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 32388",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "HGACBuy",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the HGACBuy member list",
+       "url": "https://www.hgacbuy.org",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Will County Purchasing Process page",
+     "url": "https://willcounty.gov/County-Offices/Administration/Purchasing/Purchasing-Process",
+     "dated": null,
+     "saved_as": "research/documents/chicago/will-county-purchasing-process-web-copy-of-the-purchasing-ordinance.html",
+     "read": "checked"
+    },
+    {
+     "label": "Court or board orders on purchasing",
+     "url": "https://willcounty.gov/County-Offices/Administration/Purchasing/Purchasing-Ordinances-Items",
+     "dated": null,
+     "saved_as": "research/documents/chicago/will-county-purchasing-ordinances-and-items-page.html",
+     "read": "not_opened"
+    },
+    {
+     "label": "Another page to save by hand",
+     "url": "https://codelibrary.amlegal.com/codes/willcounty/latest/willcounty_il/0-0-0-52464",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    },
+    {
+     "label": "Another page to save by hand",
+     "url": "https://codelibrary.amlegal.com/codes/willcounty/latest/willcounty_il/0-0-0-52558",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    },
+    {
+     "label": "Another page to save by hand",
+     "url": "https://codelibrary.amlegal.com/codes/willcounty/latest/willcounty_il/0-0-0-52595",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    },
+    {
+     "label": "Another page to save by hand",
+     "url": "https://codelibrary.amlegal.com/codes/willcounty/latest/willcounty_il/0-0-0-52653",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    },
+    {
+     "label": "Another page to save by hand",
+     "url": "https://willcounty.gov/County-Offices/Administration/Purchasing",
+     "dated": null,
+     "saved_as": "research/documents/chicago/will-county-purchasing-main-page.html",
+     "read": "not_opened"
+    }
+   ],
+   "waiting": {
+    "passages": 3,
+    "file": "seed/rules/found/gov_il_will-county.json"
+   },
+   "notes": [],
+   "missing": [
+    "The county's current purchasing code, chapter 41, on a site closed to automated readers.",
+    "Quotes for smaller purchases, and the county board's approval line.",
+    "Court or board orders on purchasing. Save by hand. Found by search, not read. The site limits automated reading in places",
+    "Another page to save by hand. county code chapter 41, Purchasing Code; the code host bars AI readers",
+    "Another page to save by hand. county code chapter 41, Purchasing Code; the code host bars AI readers",
+    "Another page to save by hand. county code chapter 41, Purchasing Code; the code host bars AI readers",
+    "Another page to save by hand. county code chapter 41, Purchasing Code; the code host bars AI readers",
+    "Another page to save by hand. Save by hand. Found by search, not read. The site limits automated reading in places"
+   ],
+   "law": {
+    "as": "IL county",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_il_kane-county",
+   "name": "Kane County",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "IL",
+    "kind": "county",
+    "county": "IL",
+    "metro": "Chicago",
+    "people": 520997
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Under $10,000",
+     "from": 0,
+     "needs": "No quotes needed",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "From $10,000, under $30,000",
+     "from": 10000,
+     "needs": "Three quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Exactly $30,000",
+     "from": 30000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $30,000",
+     "from": 30000,
+     "needs": "A formal bid",
+     "set_by": [
+      "state",
+      "local"
+     ],
+     "approver": "County board"
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:kan-small",
+     "topic": "amount",
+     "text": "Under $10,000, no quotes are needed. The county spreads these among suppliers.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "less than ten thousand dollars ($10,000.00).",
+     "cite": null,
+     "url": "https://kanecountyil.gov/Documents/Purchasing/Purchasing%20Ordinance.pdf",
+     "read": "once"
+    },
+    {
+     "id": "policy:kan-coop",
+     "topic": "contract",
+     "text": "The county can buy through another government agency without its own bid, once the state's attorney agrees in writing.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "through any governmental agency without complying with the requirements of subsection 2-214A",
+     "cite": null,
+     "url": "https://kanecountyil.gov/Documents/Purchasing/Purchasing%20Ordinance.pdf",
+     "read": "once"
+    },
+    {
+     "id": "policy:kan-quotes",
+     "topic": "amount",
+     "text": "From $10,000 to just under $30,000, the county gets at least three quotes.",
+     "from": 10000,
+     "above": false,
+     "quotes": 3,
+     "approver": null,
+     "quote": "at least three (3) quotations have been obtained prior to selection.",
+     "cite": null,
+     "url": "https://kanecountyil.gov/Documents/Purchasing/Purchasing%20Ordinance.pdf",
+     "read": "once"
+    },
+    {
+     "id": "policy:kan-formal",
+     "topic": "amount",
+     "text": "At $30,000 or more, the county takes sealed bids or a reverse auction.",
+     "from": 30000,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "is established at the level of thirty thousand dollars ($30,000.00)",
+     "cite": null,
+     "url": "https://kanecountyil.gov/Documents/Purchasing/Purchasing%20Ordinance.pdf",
+     "read": "once"
+    },
+    {
+     "id": "policy:kan-board",
+     "topic": "approve",
+     "text": "Over $30,000, no one person can commit the county. The award goes to its committees or the county board.",
+     "from": 30000,
+     "above": true,
+     "quotes": null,
+     "approver": "County board",
+     "quote": "No one person shall have the authority to enter into a contract or commit the resources of the County in an amount that exceeds $30,000.",
+     "cite": null,
+     "url": "https://www.kanecountyil.gov/Documents/Finance%20Department/Finance%20and%20Budget%20Policies/04-Departmental%20Purchasing%20Policies.pdf",
+     "read": "checked"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 42631",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "BuyBoard National",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the BuyBoard National member list",
+       "url": "https://app.buyboard.com/Reports/CurrentCustomers_National.pdf",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "HGACBuy",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the HGACBuy member list",
+       "url": "https://www.hgacbuy.org",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Kane County Procurement Ordinance",
+     "url": "https://kanecountyil.gov/Documents/Purchasing/Purchasing%20Ordinance.pdf",
+     "dated": "August 8, 2023",
+     "saved_as": "research/documents/chicago/kane-county-kane-county-procurement-ordinance.pdf",
+     "read": "once"
+    },
+    {
+     "label": "Kane County Departmental Purchasing Policies",
+     "url": "https://www.kanecountyil.gov/Documents/Finance%20Department/Finance%20and%20Budget%20Policies/04-Departmental%20Purchasing%20Policies.pdf",
+     "dated": "May 14, 2024",
+     "saved_as": "research/documents/chicago/kane-county-departmental-purchasing-policies.pdf",
+     "read": "checked"
+    },
+    {
+     "label": "Court or board orders on purchasing",
+     "url": "https://kdot.kanecountyil.gov/PublishingImages/Pages/Purchasing-Bids/Res.%2023-340%20Amending%20Chapter%202%20Article%20VI%20Division%203%20of%20the%20Kane%20County%20Code%20to%20Establish%20Responsible%20Bidder%20Requirements%20on%20Public%20Works%20Projects%208-8-2023.pdf",
+     "dated": null,
+     "saved_as": "research/documents/chicago/kane-county-resolution-23-340-responsible-bidder-rules-for-public-works.pdf",
+     "read": "not_opened"
+    }
+   ],
+   "waiting": {
+    "passages": 7,
+    "file": "seed/rules/found/gov_il_kane-county.json"
+   },
+   "notes": [],
+   "missing": [
+    "Court or board orders on purchasing. Save by hand. Found by search, not read. The site's reader rules were not checked"
+   ],
+   "law": {
+    "as": "IL county",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_il_chicago-public-schools",
+   "name": "Chicago Public Schools",
+   "also_called": [
+    "Board of Education of the City of Chicago",
+    "City of Chicago School District 299"
+   ],
+   "jurisdiction": {
+    "state": "IL",
+    "kind": "school_district",
+    "county": "Cook",
+    "metro": "Chicago",
+    "people": 322809
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Up to $35,000",
+     "from": 0,
+     "needs": "Not on file: ask purchasing",
+     "set_by": [],
+     "approver": null
+    },
+    {
+     "amount": "Over $35,000, up to $500,000",
+     "from": 35000,
+     "needs": "A formal bid",
+     "set_by": [
+      "state",
+      "local"
+     ],
+     "approver": "Chief procurement officer"
+    },
+    {
+     "amount": "Over $500,000",
+     "from": 500000,
+     "needs": "A formal bid",
+     "set_by": [
+      "state",
+      "local"
+     ],
+     "approver": "Board of education"
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:cps-small",
+     "topic": "amount",
+     "text": "Up to $35,000 with local or state money, a school or office can buy on a purchase order. Three quotes are optional.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "All purchases for Biddable Items and Non-biddable Items that do not exceed $35,000 shall be completed via a Purchase Order.",
+     "cite": null,
+     "url": "https://cps.edu/globalassets/cps-pages/procurement/external-procurement-manual-2024-.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:cps-coop",
+     "topic": "contract",
+     "text": "The district can buy from another government's contract that was bid in a way that meets its own rules, on a separate contract of its own.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "shall substantially comply with the competitive procurement requirements of these Rules",
+     "cite": null,
+     "url": "https://cps.edu/sites/cps-policy-rules/board-rules/chapter-7/7-4",
+     "read": "checked"
+    },
+    {
+     "id": "policy:cps-formal",
+     "topic": "amount",
+     "text": "Over $35,000, the district takes sealed bids for anything that can be bid.",
+     "from": 35000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "all contracts for the purchases of supplies, materials or work in excess of $35,000",
+     "cite": null,
+     "url": "https://www.cps.edu/sites/cps-policy-rules/board-rules/chapter-7/7-2",
+     "read": "checked"
+    },
+    {
+     "id": "policy:cps-officer",
+     "topic": "approve",
+     "text": "The chief procurement officer approves from $35,001 to $500,000 a year.",
+     "from": 35000,
+     "above": true,
+     "quotes": null,
+     "approver": "Chief procurement officer",
+     "quote": "Bid solicitations for contracts and contracts and purchases based on bids between $35,001 and $500,000 per year must be approved by the CPO.",
+     "cite": null,
+     "url": "https://www.cps.edu/sites/cps-policy-rules/board-rules/chapter-7/7-2",
+     "read": "checked"
+    },
+    {
+     "id": "policy:cps-board",
+     "topic": "approve",
+     "text": "The board approves anything over $500,000 a year.",
+     "from": 500000,
+     "above": true,
+     "quotes": null,
+     "approver": "Board of education",
+     "quote": "All contracts and purchases of Biddable Items in excess of $500,000 per year must be approved by the Board.",
+     "cite": null,
+     "url": "https://www.cps.edu/sites/cps-policy-rules/board-rules/chapter-7/7-2",
+     "read": "checked"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 1457",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "BuyBoard National",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the BuyBoard National member list",
+       "url": "https://app.buyboard.com/Reports/CurrentCustomers_National.pdf",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "Choice Partners",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Choice Partners member table",
+       "url": "https://www.choicepartners.org/view-members/",
+       "as_of": "2026-11-14"
+      }
+     }
+    },
+    {
+     "name": "E&I Cooperative Services",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the E&I member directory",
+       "url": "https://www.eandi.org/member-center/member-locator/",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Chicago Public Schools Procurement Manual",
+     "url": "https://cps.edu/globalassets/cps-pages/procurement/external-procurement-manual-2024-.pdf",
+     "dated": "January 2024",
+     "saved_as": "research/documents/chicago/chicago-public-schools-board-of-education-of-the-c-external-procurement-manual.pdf",
+     "read": "checked"
+    },
+    {
+     "label": "Chicago Board of Education Rule 7-4",
+     "url": "https://cps.edu/sites/cps-policy-rules/board-rules/chapter-7/7-4",
+     "dated": null,
+     "saved_as": "research/documents/chicago/chicago-public-schools-board-of-education-of-the-c-board-rule-7-4-purchases-through-other-governments-and-cooperatives.html",
+     "read": "checked"
+    },
+    {
+     "label": "Chicago Board of Education Rule 7-2",
+     "url": "https://www.cps.edu/sites/cps-policy-rules/board-rules/chapter-7/7-2",
+     "dated": "December 14, 2023",
+     "saved_as": "research/documents/chicago/chicago-public-schools-board-of-education-of-the-c-board-rule-7-2-and-the-2024-procurement-manual.html",
+     "read": "checked"
+    }
+   ],
+   "waiting": {
+    "passages": 6,
+    "file": "seed/rules/found/gov_il_chicago-public-schools.json"
+   },
+   "notes": [
+    "With federal money, the research reads three quotes required above $10,000."
+   ],
+   "missing": [],
+   "law": {
+    "as": "IL school_district",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_il_mchenry-county",
+   "name": "McHenry County",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "IL",
+    "kind": "county",
+    "county": "Out of State",
+    "metro": "Chicago",
+    "people": 315959
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-25",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Under $5,000",
+     "from": 0,
+     "needs": "No quotes needed",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "From $5,000, up to $30,000",
+     "from": 5000,
+     "needs": "Three quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $30,000",
+     "from": 30000,
+     "needs": "A formal bid",
+     "set_by": [
+      "state",
+      "local"
+     ],
+     "approver": "County board"
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:mch-small",
+     "topic": "amount",
+     "text": "Under $5,000, the department head decides.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "can be made at Department Head discretion",
+     "cite": null,
+     "url": "https://mchenrycountyil.gov/departments/purchasing/purchasing-ordinance",
+     "read": "once"
+    },
+    {
+     "id": "policy:mch-coop",
+     "topic": "contract",
+     "text": "The county can join a co-op under the state's joint purchasing act.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Subject to 30 ILCS 525, commonly known as the Illinois Governmental Joint Purchasing Act",
+     "cite": null,
+     "url": "https://mchenrycountyil.gov/departments/purchasing/purchasing-ordinance",
+     "read": "once"
+    },
+    {
+     "id": "policy:mch-quotes",
+     "topic": "amount",
+     "text": "From $5,000 to $30,000, the county gets three quotes.",
+     "from": 5000,
+     "above": false,
+     "quotes": 3,
+     "approver": null,
+     "quote": "require that three (3) Quotations be obtained",
+     "cite": null,
+     "url": "https://mchenrycountyil.gov/departments/purchasing/purchasing-ordinance",
+     "read": "once"
+    },
+    {
+     "id": "policy:mch-formal",
+     "topic": "amount",
+     "text": "Over $30,000, the county takes competitive sealed bids.",
+     "from": 30000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "where the total cost exceeds $30,000 shall be subject to competitive sealed bidding",
+     "cite": null,
+     "url": "https://mchenrycountyil.gov/departments/purchasing/purchasing-ordinance",
+     "read": "once"
+    },
+    {
+     "id": "policy:mch-board",
+     "topic": "approve",
+     "text": "The county board approves purchases over $30,000.",
+     "from": 30000,
+     "above": true,
+     "quotes": null,
+     "approver": "County board",
+     "quote": "Purchases over $30,000 must be authorized by the County Board.",
+     "cite": null,
+     "url": "https://mchenrycountyil.gov/departments/purchasing/purchasing-ordinance",
+     "read": "once"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 18577",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "HGACBuy",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the HGACBuy member list",
+       "url": "https://www.hgacbuy.org",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "McHenry County Purchasing Ordinance",
+     "url": "https://mchenrycountyil.gov/departments/purchasing/purchasing-ordinance",
+     "dated": "November 1, 2023",
+     "saved_as": "research/documents/chicago/mchenry-county-mchenry-county-purchasing-ordinance.pdf",
+     "read": "once"
+    },
+    {
+     "label": "Another page to save by hand",
+     "url": "https://codelibrary.amlegal.com/codes/mchenrycounty/latest/mchenrycounty_il/0-0-0-27401",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    },
+    {
+     "label": "Another page to save by hand",
+     "url": "https://codelibrary.amlegal.com/codes/mchenrycounty/latest/mchenrycounty_il/0-0-0-27497",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    },
+    {
+     "label": "Another page to save by hand",
+     "url": "https://codelibrary.amlegal.com/codes/mchenrycounty/latest/mchenrycounty_il/0-0-0-27723",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    },
+    {
+     "label": "Another page to save by hand",
+     "url": "https://codelibrary.amlegal.com/codes/mchenrycounty/latest/mchenrycounty_il/0-0-0-27735",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    }
+   ],
+   "waiting": {
+    "passages": 7,
+    "file": "seed/rules/found/gov_il_mchenry-county.json"
+   },
+   "notes": [],
+   "missing": [
+    "Another page to save by hand. county code on purchasing; the code host bars AI readers",
+    "Another page to save by hand. county code on purchasing; the code host bars AI readers",
+    "Another page to save by hand. county code on purchasing; the code host bars AI readers",
+    "Another page to save by hand. county code on purchasing; the code host bars AI readers"
+   ],
+   "law": {
+    "as": "IL county",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_il_aurora",
+   "name": "City of Aurora",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "IL",
+    "kind": "municipality",
+    "county": "Out of State",
+    "metro": "Chicago",
+    "people": 180710
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-25",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Up to $5,000",
+     "from": 0,
+     "needs": "One quote",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $5,000, up to $25,000",
+     "from": 5000,
+     "needs": "Quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $25,000",
+     "from": 25000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": "City council"
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:aui-one",
+     "topic": "amount",
+     "text": "Under $500, one written quote is enough. The page gives no step from $500 to $5,000.",
+     "from": null,
+     "above": false,
+     "quotes": 1,
+     "approver": null,
+     "quote": "Goods and Services less than $500 can be awarded based upon a written quote.",
+     "cite": null,
+     "url": "https://www.aurora.il.us/Property-Business/City-Purchasing/Frequently-Asked-Questions",
+     "read": "once"
+    },
+    {
+     "id": "policy:aui-quotes",
+     "topic": "amount",
+     "text": "Over $5,000 and up to $24,999, the purchasing office asks for informal offers. The page gives no number.",
+     "from": 5000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "Goods and Services exceeding $5,000 but less than $24,999",
+     "cite": null,
+     "url": "https://www.aurora.il.us/Property-Business/City-Purchasing/Frequently-Asked-Questions",
+     "read": "once"
+    },
+    {
+     "id": "policy:aui-formal",
+     "topic": "amount",
+     "text": "Over $25,000, Aurora takes formal sealed offers.",
+     "from": 25000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "Goods and Services exceeding $25,000",
+     "cite": null,
+     "url": "https://www.aurora.il.us/Property-Business/City-Purchasing/Frequently-Asked-Questions",
+     "read": "once"
+    },
+    {
+     "id": "policy:aui-council",
+     "topic": "approve",
+     "text": "The city council confirms a formal award.",
+     "from": 25000,
+     "above": true,
+     "quotes": null,
+     "approver": "City council",
+     "quote": "The award must be confirmed through City Council.",
+     "cite": null,
+     "url": "https://www.aurora.il.us/Property-Business/City-Purchasing/Frequently-Asked-Questions",
+     "read": "once"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 31803",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "BuyBoard National",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the BuyBoard National member list",
+       "url": "https://app.buyboard.com/Reports/CurrentCustomers_National.pdf",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "HGACBuy",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the HGACBuy member list",
+       "url": "https://www.hgacbuy.org",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "City of Aurora, City Purchasing Frequently Asked Questions",
+     "url": "https://www.aurora.il.us/Property-Business/City-Purchasing/Frequently-Asked-Questions",
+     "dated": null,
+     "saved_as": "research/documents/chicago/city-of-aurora-city-purchasing-frequently-asked-questions.html",
+     "read": "once"
+    }
+   ],
+   "waiting": {
+    "passages": 5,
+    "file": "seed/rules/found/gov_il_aurora.json"
+   },
+   "notes": [],
+   "missing": [
+    "What a purchase between $500 and $5,000 needs.",
+    "Whether the city can use co-ops. Its code hasn't been read."
+   ],
+   "law": {
+    "as": "IL municipality",
+    "state": {
+     "more": [],
+     "not": [
+      "route:il-ae",
+      "route:il-ae-small"
+     ]
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_il_naperville",
+   "name": "City of Naperville",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "IL",
+    "kind": "municipality",
+    "county": "Out of State",
+    "metro": "Chicago",
+    "people": 153124
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Up to $35,000",
+     "from": 0,
+     "needs": "Not on file: ask purchasing",
+     "set_by": [],
+     "approver": null
+    },
+    {
+     "amount": "Over $35,000",
+     "from": 35000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:npv-formal",
+     "topic": "amount",
+     "text": "Over $35,000, Naperville takes formal bids and advertises them at least 10 days ahead.",
+     "from": 35000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "all formal contracts over $35,000",
+     "cite": null,
+     "url": "https://www.naperville.il.us/bidsrfps",
+     "read": "checked"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 18112",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "BuyBoard National",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the BuyBoard National member list",
+       "url": "https://app.buyboard.com/Reports/CurrentCustomers_National.pdf",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "HGACBuy",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the HGACBuy member list",
+       "url": "https://www.hgacbuy.org",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "City of Naperville Bids and RFPs page",
+     "url": "https://www.naperville.il.us/bidsrfps",
+     "dated": null,
+     "saved_as": "research/documents/chicago/city-of-naperville-purchasing-and-bids.html",
+     "read": "checked"
+    },
+    {
+     "label": "City code and charter on purchasing",
+     "url": "https://library.municode.com/il/naperville/codes/code_of_ordinances?nodeId=TIT1AD_CH9MUFI_ARTBPUPOGU",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    },
+    {
+     "label": "Another page to save by hand",
+     "url": "https://il-naperville.civicplus.com/DocumentCenter/View/456/Work-Terms-and-Conditions-Effective-August-28-2019-PDF",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    }
+   ],
+   "waiting": {
+    "passages": 1,
+    "file": "seed/rules/found/gov_il_naperville.json"
+   },
+   "notes": [],
+   "missing": [
+    "Quotes for smaller purchases, the council's approval line and co-ops. They are in a code and policy closed to automated readers.",
+    "City code and charter on purchasing. the code host bars AI readers",
+    "Another page to save by hand. Save by hand. Found by search, not read. The site's reader rules were not checked"
+   ],
+   "law": {
+    "as": "IL municipality",
+    "state": {
+     "more": [],
+     "not": [
+      "route:il-ae",
+      "route:il-ae-small"
+     ]
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_il_joliet",
+   "name": "City of Joliet",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "IL",
+    "kind": "municipality",
+    "county": "Will",
+    "metro": "Chicago",
+    "people": 151837
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-25",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Up to $25,000",
+     "from": 0,
+     "needs": "Not on file: ask purchasing",
+     "set_by": [],
+     "approver": null
+    },
+    {
+     "amount": "Over $25,000",
+     "from": 25000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": "City council"
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:jol-formal",
+     "topic": "amount",
+     "text": "Over $25,000, Joliet takes formal bids.",
+     "from": 25000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "Purchases exceeding $25,000 are completed through a formal bidding process.",
+     "cite": null,
+     "url": "https://joliet.gov/government/departments/finance/purchasing",
+     "read": "once"
+    },
+    {
+     "id": "policy:jol-council",
+     "topic": "approve",
+     "text": "The city council makes every bid award.",
+     "from": 25000,
+     "above": true,
+     "quotes": null,
+     "approver": "City council",
+     "quote": "Bid awards are made by the Joliet City Council.",
+     "cite": null,
+     "url": "https://joliet.gov/government/departments/finance/purchasing",
+     "read": "once"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 71525",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "City of Joliet Purchasing Division page",
+     "url": "https://joliet.gov/government/departments/finance/purchasing",
+     "dated": null,
+     "saved_as": "research/documents/chicago/city-of-joliet-purchasing-division-page.html",
+     "read": "once"
+    },
+    {
+     "label": "Local bidder prequalification",
+     "url": "https://joliet.gov/government/departments/finance/purchasing/prequalification-local-bidder",
+     "dated": "",
+     "saved_as": null,
+     "read": "once"
+    }
+   ],
+   "waiting": {
+    "passages": 3,
+    "file": "seed/rules/found/gov_il_joliet.json"
+   },
+   "notes": [],
+   "missing": [
+    "Quotes for smaller purchases, and whether the city can use co-ops."
+   ],
+   "law": {
+    "as": "IL municipality",
+    "state": {
+     "more": [],
+     "not": [
+      "route:il-ae",
+      "route:il-ae-small"
+     ]
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_il_elgin",
+   "name": "City of Elgin",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "IL",
+    "kind": "municipality",
+    "county": "Kane",
+    "metro": "Chicago",
+    "people": 114701
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Under $1,000",
+     "from": 0,
+     "needs": "No quotes needed",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "From $1,000, under $5,000",
+     "from": 1000,
+     "needs": "Two quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "From $5,000, up to $25,000",
+     "from": 5000,
+     "needs": "Three quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $25,000",
+     "from": 25000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": "City council"
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:elg-small",
+     "topic": "amount",
+     "text": "Under $1,000, departments use good business practice and need no quotes.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Departments use good business practices for purchases under $1,000.00",
+     "cite": null,
+     "url": "https://elginil.gov/93/Bids-Request-for-Proposals",
+     "read": "checked"
+    },
+    {
+     "id": "policy:elg-two",
+     "topic": "amount",
+     "text": "From $1,000 to $4,999.99, Elgin gets two quotes, which can be by phone.",
+     "from": 1000,
+     "above": false,
+     "quotes": 2,
+     "approver": null,
+     "quote": "Obtain two verbal quotes for purchases between $1,000.00 and $4,999.99",
+     "cite": null,
+     "url": "https://elginil.gov/93/Bids-Request-for-Proposals",
+     "read": "checked"
+    },
+    {
+     "id": "policy:elg-three",
+     "topic": "amount",
+     "text": "From $5,000 to $24,999.99, Elgin gets three written quotes.",
+     "from": 5000,
+     "above": false,
+     "quotes": 3,
+     "approver": null,
+     "quote": "Obtain three written quotes for purchases between $5,000.00 and $24,999.99",
+     "cite": null,
+     "url": "https://elginil.gov/93/Bids-Request-for-Proposals",
+     "read": "checked"
+    },
+    {
+     "id": "policy:elg-formal",
+     "topic": "amount",
+     "text": "Over $25,000, Elgin takes formal bids through its purchasing department.",
+     "from": 25000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "Issue a formal bid, through the Purchasing Department, for purchases over $25,000.00",
+     "cite": null,
+     "url": "https://elginil.gov/93/Bids-Request-for-Proposals",
+     "read": "checked"
+    },
+    {
+     "id": "policy:elg-council",
+     "topic": "approve",
+     "text": "The city council authorizes an award after a formal bid.",
+     "from": 25000,
+     "above": true,
+     "quotes": null,
+     "approver": "City council",
+     "quote": "an additional two to four weeks before an award is authorized by the City Council.",
+     "cite": null,
+     "url": "https://elginil.gov/93/Bids-Request-for-Proposals",
+     "read": "checked"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 25158",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "HGACBuy",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the HGACBuy member list",
+       "url": "https://www.hgacbuy.org",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "City of Elgin Bids and Requests for Proposals page",
+     "url": "https://elginil.gov/93/Bids-Request-for-Proposals",
+     "dated": null,
+     "saved_as": "research/documents/chicago/city-of-elgin-bids-and-requests-for-proposals.html",
+     "read": "checked"
+    },
+    {
+     "label": "City code and charter on purchasing",
+     "url": "https://library.municode.com/il/elgin/codes/code_of_ordinances?nodeId=MUCO_TIT5PR",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    }
+   ],
+   "waiting": {
+    "passages": 5,
+    "file": "seed/rules/found/gov_il_elgin.json"
+   },
+   "notes": [],
+   "missing": [
+    "Whether the city can use co-ops. Its code is on a site closed to automated readers.",
+    "City code and charter on purchasing. the code host bars AI readers"
+   ],
+   "law": {
+    "as": "IL municipality",
+    "state": {
+     "more": [],
+     "not": [
+      "route:il-ae",
+      "route:il-ae-small"
+     ]
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_il_schaumburg",
+   "name": "Village of Schaumburg",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "IL",
+    "kind": "municipality",
+    "county": "Cook",
+    "metro": "Chicago",
+    "people": 77099
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-25",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Up to $20,000",
+     "from": 0,
+     "needs": "Quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $20,000",
+     "from": 20000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:sch-quotes",
+     "topic": "amount",
+     "text": "Under $20,000, Schaumburg uses quotes. The page gives no number.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "For purchases of less than $20,000 using a fast track competitive process",
+     "cite": null,
+     "url": "https://www.villageofschaumburg.com/government/finance/bids-and-proposals/procurement-processes",
+     "read": "once"
+    },
+    {
+     "id": "policy:sch-coop",
+     "topic": "contract",
+     "text": "The village uses the State of Illinois joint purchasing agreement and municipal co-ops.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Includes the State of Illinois Joint Purchasing Agreement and Municipal Cooperatives",
+     "cite": null,
+     "url": "https://www.villageofschaumburg.com/government/finance/bids-and-proposals/procurement-processes",
+     "read": "once"
+    },
+    {
+     "id": "policy:sch-formal",
+     "topic": "amount",
+     "text": "Over $20,000, Schaumburg takes formal bids or proposals.",
+     "from": 20000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "Includes expenditures in excess of $20,000",
+     "cite": null,
+     "url": "https://www.villageofschaumburg.com/government/finance/bids-and-proposals/procurement-processes",
+     "read": "once"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 77951",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "Choice Partners",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Choice Partners member table",
+       "url": "https://www.choicepartners.org/view-members/",
+       "as_of": "2026-11-14"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Village of Schaumburg Procurement Processes page",
+     "url": "https://www.villageofschaumburg.com/government/finance/bids-and-proposals/procurement-processes",
+     "dated": null,
+     "saved_as": "research/documents/chicago/village-of-schaumburg-procurement-processes.html",
+     "read": "once"
+    }
+   ],
+   "waiting": {
+    "passages": 4,
+    "file": "seed/rules/found/gov_il_schaumburg.json"
+   },
+   "notes": [],
+   "missing": [
+    "The amount above which the village board approves."
+   ],
+   "law": {
+    "as": "IL municipality",
+    "state": {
+     "more": [],
+     "not": [
+      "route:il-ae",
+      "route:il-ae-small"
+     ]
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_il_evanston",
+   "name": "City of Evanston",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "IL",
+    "kind": "municipality",
+    "county": "Out of State",
+    "metro": "Chicago",
+    "people": 76006
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-25",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Up to $25,000",
+     "from": 0,
+     "needs": "Not on file: ask purchasing",
+     "set_by": [],
+     "approver": null
+    },
+    {
+     "amount": "Over $25,000",
+     "from": 25000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:evn-formal",
+     "topic": "amount",
+     "text": "Over $25,000, Evanston takes sealed bids.",
+     "from": 25000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "when it is anticipated that the amount of the resulting contract will be in excess of its formal bid limit of $25,000.",
+     "cite": null,
+     "url": "https://cityofevanston.org/home/showpublisheddocument/97979/638671086830070000",
+     "read": "once"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 18496",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "HGACBuy",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the HGACBuy member list",
+       "url": "https://www.hgacbuy.org",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "City of Evanston Bid 24-65",
+     "url": "https://cityofevanston.org/home/showpublisheddocument/97979/638671086830070000",
+     "dated": "November 14, 2024",
+     "saved_as": null,
+     "read": "once"
+    }
+   ],
+   "waiting": {
+    "passages": 2,
+    "file": "seed/rules/found/gov_il_evanston.json"
+   },
+   "notes": [
+    "The research says the city council awards formal bids."
+   ],
+   "missing": [
+    "The city's purchasing policy. This line comes from a bid package.",
+    "Quotes for smaller purchases, and whether the city can use co-ops."
+   ],
+   "law": {
+    "as": "IL municipality",
+    "state": {
+     "more": [],
+     "not": [
+      "route:il-ae",
+      "route:il-ae-small"
+     ]
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_il_city-colleges-of-chicago",
+   "name": "City Colleges of Chicago",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "IL",
+    "kind": "school_district",
+    "county": "Cook",
+    "metro": "Chicago",
+    "people": 57604
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Under $1,000",
+     "from": 0,
+     "needs": "No quotes needed",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "From $1,000, under $2,500",
+     "from": 1000,
+     "needs": "Three quotes",
+     "set_by": [
+      "state",
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "From $2,500, up to $25,000",
+     "from": 2500,
+     "needs": "Three quotes",
+     "set_by": [
+      "state",
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $25,000, up to $35,000",
+     "from": 25000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": "Board of trustees"
+    },
+    {
+     "amount": "Over $35,000",
+     "from": 35000,
+     "needs": "A formal bid",
+     "set_by": [
+      "state",
+      "local"
+     ],
+     "approver": "Board of trustees"
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:ccc-small",
+     "topic": "amount",
+     "text": "Under $1,000, no competition is needed. Comparing prices is advised.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Purchases of less than $1,000: Competitive bidding is not required.",
+     "cite": null,
+     "url": "https://www.ccc.edu/departments/Documents/Board%20Office/BOARD%20POLICIES%20AND%20PROCEDURES.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:ccc-coop",
+     "topic": "contract",
+     "text": "The board allows joint buying, including on State of Illinois contracts that permit it.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "The Board has authorized joint procurement when it has been determined to be advantageous to the District under the following circumstances: A. Contracts awarded by agencies of the State of Illinois, if such contracts permit this practice",
+     "cite": null,
+     "url": "https://www.ccc.edu/departments/Documents/Board%20Office/BOARD%20POLICIES%20AND%20PROCEDURES.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:ccc-three",
+     "topic": "amount",
+     "text": "From $1,000 to just under $2,500, the department gets three price quotes.",
+     "from": 1000,
+     "above": false,
+     "quotes": 3,
+     "approver": null,
+     "quote": "Purchases of $1,000 but less than $2,500: The department making the purchase must obtain three price quotations",
+     "cite": null,
+     "url": "https://www.ccc.edu/departments/Documents/Board%20Office/BOARD%20POLICIES%20AND%20PROCEDURES.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:ccc-written",
+     "topic": "amount",
+     "text": "From $2,500 to $25,000, the department gets three written quotes, one from a certified minority-owned or woman-owned business.",
+     "from": 2500,
+     "above": false,
+     "quotes": 3,
+     "approver": null,
+     "quote": "Purchases of $2,500 and up to $25,000: Informal competitive bidding is required and therefore each user department must obtain three written bid quotations, with at least one being a certified MBE or WBE vendor",
+     "cite": null,
+     "url": "https://www.ccc.edu/departments/Documents/Board%20Office/BOARD%20POLICIES%20AND%20PROCEDURES.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:ccc-formal",
+     "topic": "amount",
+     "text": "Over $25,000, the colleges take competitive bids.",
+     "from": 25000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "In accordance with State Law, all single purchases exceeding $25,000 require competitive bidding.",
+     "cite": null,
+     "url": "https://www.ccc.edu/departments/Documents/Board%20Office/BOARD%20POLICIES%20AND%20PROCEDURES.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:ccc-board",
+     "topic": "approve",
+     "text": "The board approves purchases from one supplier that pass $25,000 in a year.",
+     "from": 25000,
+     "above": true,
+     "quotes": null,
+     "approver": "Board of trustees",
+     "quote": "All purchases from a single vendor exceeding $25,000 during a fiscal year must be approved by the Board.",
+     "cite": null,
+     "url": "https://www.ccc.edu/departments/Documents/Board%20Office/BOARD%20POLICIES%20AND%20PROCEDURES.pdf",
+     "read": "checked"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 105842",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "E&I Cooperative Services",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the E&I member directory",
+       "url": "https://www.eandi.org/member-center/member-locator/",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "City Colleges of Chicago Board Policies and Procedures",
+     "url": "https://www.ccc.edu/departments/Documents/Board%20Office/BOARD%20POLICIES%20AND%20PROCEDURES.pdf",
+     "dated": "May 9, 2019",
+     "saved_as": "seed/rules/source/il-city-colleges-of-chicago-board-policies-and-procedures.pdf",
+     "read": "checked"
+    }
+   ],
+   "waiting": {
+    "passages": 7,
+    "file": "seed/rules/found/gov_il_city-colleges-of-chicago.json"
+   },
+   "notes": [],
+   "missing": [
+    "A newer policy than this one, from 2019."
+   ],
+   "law": {
+    "as": "IL school_district",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_il_chicago-park-district",
+   "name": "Chicago Park District",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "IL",
+    "kind": "special_district",
+    "county": "Cook",
+    "metro": "Chicago",
+    "people": null
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Under $15,000",
+     "from": 0,
+     "needs": "No quotes needed",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "From $15,000, up to $20,000",
+     "from": 15000,
+     "needs": "Three quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $20,000, up to $200,000",
+     "from": 20000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $200,000",
+     "from": 200000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": "Board of commissioners"
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:cpd-coop",
+     "topic": "contract",
+     "text": "The director of purchasing can join another government's contract when that is in the district's interest.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "may use Cooperative Purchasing to join in another governmental entity’s contract",
+     "cite": null,
+     "url": "https://www.chicagoparkdistrict.com/media/49521/download?inline",
+     "read": "checked"
+    },
+    {
+     "id": "policy:cpd-quotes",
+     "topic": "amount",
+     "text": "From $15,000 to $20,000, the park district gets three written quotes.",
+     "from": 15000,
+     "above": false,
+     "quotes": 3,
+     "approver": null,
+     "quote": "All purchases or contract values involving an expenditure between $15,000 and $20,000 shall be awarded pursuant to a procurement process whereby three competitive written quotations are obtained.",
+     "cite": null,
+     "url": "https://www.chicagoparkdistrict.com/media/49521/download?inline",
+     "read": "once"
+    },
+    {
+     "id": "policy:cpd-formal",
+     "topic": "amount",
+     "text": "Over $20,000, the park district takes sealed bids.",
+     "from": 20000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "All contracts for labor, services, work, property, materials and supplies for the use of the Park District, the expense of which will exceed $20,000, except as otherwise provided by this Section, shall be awarded, upon advertisement for sealed bids",
+     "cite": null,
+     "url": "https://www.chicagoparkdistrict.com/media/49521/download?inline",
+     "read": "once"
+    },
+    {
+     "id": "policy:cpd-board",
+     "topic": "approve",
+     "text": "The general superintendent signs up to $200,000. Above that, the board approves.",
+     "from": 200000,
+     "above": true,
+     "quotes": null,
+     "approver": "Board of commissioners",
+     "quote": "where the contract value or change order does not exceed $200,000.",
+     "cite": null,
+     "url": "https://www.chicagoparkdistrict.com/media/49521/download?inline",
+     "read": "checked"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 49383",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Chicago Park District Code, chapter 11",
+     "url": "https://www.chicagoparkdistrict.com/media/49521/download?inline",
+     "dated": "January 25, 2023",
+     "saved_as": "research/documents/chicago/chicago-park-district-chicago-park-district-code-chapter-xi-purchasing-and-contracting.pdf",
+     "read": "checked"
+    },
+    {
+     "label": "Another page to save by hand",
+     "url": "https://stage20.chicagoparkdistrict.com/sites/default/files/images/page/PURCHASING_PROCESS_OVERVIEW1.pdf",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    },
+    {
+     "label": "Another page to save by hand",
+     "url": "https://stage20.chicagoparkdistrict.com/sites/default/files/images/page/GLOSSARY_OF_PURCHASING_TERMS1.pdf",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    }
+   ],
+   "waiting": {
+    "passages": 7,
+    "file": "seed/rules/found/gov_il_chicago-park-district.json"
+   },
+   "notes": [
+    "Changes introduced on September 9, 2026 would raise these lines to $20,000 and $50,000. The posted copy is a marked-up draft, so Agora uses the figures it strikes out, in force since January 25, 2023. Ask whether the changes have passed."
+   ],
+   "missing": [
+    "What a purchase under $15,000 needs.",
+    "Another page to save by hand. Save by hand. Found by search, not read. The site's reader rules were not checked",
+    "Another page to save by hand. Save by hand. Found by search, not read. The site's reader rules were not checked"
+   ],
+   "law": {
+    "as": "IL special_district",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_il_chicago-transit-authority",
+   "name": "Chicago Transit Authority",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "IL",
+    "kind": "special_district",
+    "county": "Cook",
+    "metro": "Chicago",
+    "people": null
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Up to $40,000",
+     "from": 0,
+     "needs": "Quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $40,000",
+     "from": 40000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": "Vice president of purchasing"
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:cta-quotes",
+     "topic": "amount",
+     "text": "Up to $40,000, the CTA buys competitively whenever possible. The policy gives no number of quotes.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "All contracts or purchase orders that do not exceed $40,000 will be awarded competitively whenever possible",
+     "cite": null,
+     "url": "https://www.transitchicago.com/assets/1/28/CTA_Procurement_Policies_and_Procedures.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:cta-coop",
+     "topic": "contract",
+     "text": "The CTA can buy on State of Illinois contracts. It can't use another government's contract for services.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "under any contract let by the State of Illinois pursuant to lawful procurement procedures.",
+     "cite": null,
+     "url": "https://www.transitchicago.com/assets/1/28/CTA_Procurement_Policies_and_Procedures.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:cta-formal",
+     "topic": "amount",
+     "text": "Over $40,000, the CTA takes competitive bids and advertises them.",
+     "from": 40000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "that exceed $40,000 will comply with the Competitive Bidding and Public Advertisement requirements",
+     "cite": null,
+     "url": "https://www.transitchicago.com/assets/1/28/CTA_Procurement_Policies_and_Procedures.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:cta-vp",
+     "topic": "approve",
+     "text": "The vice president of purchasing signs contracts up to $50,000.",
+     "from": 40000,
+     "above": true,
+     "quotes": null,
+     "approver": "Vice president of purchasing",
+     "quote": "may authorize and execute contracts up to a maximum of $50,000.",
+     "cite": null,
+     "url": "https://www.transitchicago.com/assets/1/28/CTA_Procurement_Policies_and_Procedures.pdf",
+     "read": "checked"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 232840",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "CTA Procurement Policies and Procedures, version 7.07",
+     "url": "https://www.transitchicago.com/assets/1/28/CTA_Procurement_Policies_and_Procedures.pdf",
+     "dated": "May 7, 2026",
+     "saved_as": "research/documents/chicago/chicago-transit-authority-cta-procurement-policies-and-procedures-version-7-07.pdf",
+     "read": "checked"
+    },
+    {
+     "label": "Another page to save by hand",
+     "url": "https://lapi.transitchicago.com/procurement/process",
+     "dated": null,
+     "saved_as": "research/documents/chicago/chicago-transit-authority-procurement-process-page.html",
+     "read": "not_opened"
+    },
+    {
+     "label": "Another page to save by hand",
+     "url": "https://lapi.transitchicago.com/procurement/faq/",
+     "dated": null,
+     "saved_as": "research/documents/chicago/chicago-transit-authority-procurement-faq.html",
+     "read": "not_opened"
+    },
+    {
+     "label": "Another page to save by hand",
+     "url": "https://lapi.transitchicago.com/assets/1/6/CTA_Buying_Plan.pdf",
+     "dated": null,
+     "saved_as": "research/documents/chicago/chicago-transit-authority-cta-buying-plan.pdf",
+     "read": "not_opened"
+    }
+   ],
+   "waiting": {
+    "passages": 8,
+    "file": "seed/rules/found/gov_il_chicago-transit-authority.json"
+   },
+   "notes": [],
+   "missing": [
+    "The amount above which the board approves a contract that was bid.",
+    "Another page to save by hand. Save by hand. Found by search, not read. The site's reader rules were not checked",
+    "Another page to save by hand. Save by hand. Found by search, not read. The site's reader rules were not checked",
+    "Another page to save by hand. Save by hand. Found by search, not read. The site's reader rules were not checked"
+   ],
+   "law": {
+    "as": "IL special_district",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "il.cook-county-health",
+   "name": "Cook County Health",
+   "also_called": [
+    "Cook County Health and Hospitals System"
+   ],
+   "jurisdiction": {
+    "state": "IL",
+    "kind": "special_district",
+    "county": null,
+    "metro": "Chicago",
+    "people": null
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Up to $5,000",
+     "from": 0,
+     "needs": "No quotes needed",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $5,000, under $150,000",
+     "from": 5000,
+     "needs": "Quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "$150,000 or more",
+     "from": 150000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": "System board"
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:cch-small",
+     "topic": "amount",
+     "text": "Under $5,000 a year with one supplier, no competitive method is needed.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "in an aggregate amount from the same vendor of less than $5,000 in the same fiscal year does not require a competitive method.",
+     "cite": null,
+     "url": "https://cookcountyhealth.org/wp-content/uploads/CCHHS-Procurement-Policy-1.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:cch-coop",
+     "topic": "contract",
+     "text": "The system can join in another government's contract. Its board approves at $150,000 or more.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "subject to System Board approval if the amount applicable to the System is $150,000 or greater.",
+     "cite": null,
+     "url": "https://cookcountyhealth.org/wp-content/uploads/CCHHS-Procurement-Policy-1.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:cch-quotes",
+     "topic": "amount",
+     "text": "Over $5,000 and under $150,000, the system can ask for bids by posting on its website.",
+     "from": 5000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "The competitive Bidding process for procurements with an estimated Bid Price of more than $5,000 and less than $150,000 may consist of a solicitation posted on the System website.",
+     "cite": null,
+     "url": "https://cookcountyhealth.org/wp-content/uploads/CCHHS-Procurement-Policy-1.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:cch-formal",
+     "topic": "amount",
+     "text": "At $150,000 or more, the system takes formal competitive bids.",
+     "from": 150000,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "If a Purchase is estimated to result in a Bid Price of $150,000 or more and is to be procured by means of a Bid",
+     "cite": null,
+     "url": "https://cookcountyhealth.org/wp-content/uploads/CCHHS-Procurement-Policy-1.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:cch-board",
+     "topic": "approve",
+     "text": "The system's board approves contracts of $150,000 or more.",
+     "from": 150000,
+     "above": false,
+     "quotes": null,
+     "approver": "System board",
+     "quote": "All Contracts for Purchases of $150,000.00 or more shall be approved by the System Board",
+     "cite": null,
+     "url": "https://cookcountyhealth.org/wp-content/uploads/CCHHS-Procurement-Policy-1.pdf",
+     "read": "checked"
+    }
+   ],
+   "disagreements": [],
+   "coops": [],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Cook County Health and Hospitals System Procurement Policy",
+     "url": "https://cookcountyhealth.org/wp-content/uploads/CCHHS-Procurement-Policy-1.pdf",
+     "dated": "October 27, 2011",
+     "saved_as": "research/documents/chicago/cook-county-health-cook-county-health-and-hospitals-system-procurement-policy.pdf",
+     "read": "checked"
+    }
+   ],
+   "waiting": {
+    "passages": 7,
+    "file": "seed/rules/found/gov_il_cook-county-health.json"
+   },
+   "notes": [],
+   "missing": [
+    "A newer policy than this one, from 2011. It may have been replaced."
+   ],
+   "law": {
+    "as": "IL special_district",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_il_dupage-airport-authority",
+   "name": "DuPage Airport Authority",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "IL",
+    "kind": "special_district",
+    "county": "Dupage",
+    "metro": "Chicago",
+    "people": null
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-25",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Under $2,000",
+     "from": 0,
+     "needs": "No quotes needed",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "From $2,000, under $30,000",
+     "from": 2000,
+     "needs": "Quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "$30,000 or more",
+     "from": 30000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": "Board of commissioners"
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:dpa-small",
+     "topic": "amount",
+     "text": "Up to $1,999.99, no competitive quotes are needed.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "The maximum dollar amount for a requirement that does not require competitive quotes ($1,999.99).",
+     "cite": null,
+     "url": "https://dupageairport.gov/wp-content/uploads/2024/01/DAAProcurementCode011724.pdf",
+     "read": "once"
+    },
+    {
+     "id": "policy:dpa-coop",
+     "topic": "contract",
+     "text": "A purchase from a joint purchasing alliance's contract needs no competition of the authority's own.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Purchases made off of Contracts awarded through a joint purchasing alliance",
+     "cite": null,
+     "url": "https://dupageairport.gov/wp-content/uploads/2024/01/DAAProcurementCode011724.pdf",
+     "read": "once"
+    },
+    {
+     "id": "policy:dpa-quotes",
+     "topic": "amount",
+     "text": "From $2,000 to $29,999.99, the authority gets competitive quotes. The number wasn't found.",
+     "from": 2000,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "The maximum dollar amount for a requirement that does not require competitive quotes ($1,999.99).",
+     "cite": null,
+     "url": "https://dupageairport.gov/wp-content/uploads/2024/01/DAAProcurementCode011724.pdf",
+     "read": "once"
+    },
+    {
+     "id": "policy:dpa-formal",
+     "topic": "amount",
+     "text": "At $30,000 or more, the authority takes formal bids.",
+     "from": 30000,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "The process used for soliciting and awarding contracts that exceed $29,999.99.",
+     "cite": null,
+     "url": "https://dupageairport.gov/wp-content/uploads/2024/01/DAAProcurementCode011724.pdf",
+     "read": "once"
+    },
+    {
+     "id": "policy:dpa-board",
+     "topic": "approve",
+     "text": "The board of commissioners approves every contract over $29,999.99.",
+     "from": 30000,
+     "above": false,
+     "quotes": null,
+     "approver": "Board of commissioners",
+     "quote": "The Board of Commissioners shall approve all Contracts that exceed $29,999.99.",
+     "cite": null,
+     "url": "https://dupageairport.gov/wp-content/uploads/2024/01/DAAProcurementCode011724.pdf",
+     "read": "once"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 47752",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "DuPage Airport Authority Procurement Code",
+     "url": "https://dupageairport.gov/wp-content/uploads/2024/01/DAAProcurementCode011724.pdf",
+     "dated": "January 17, 2024",
+     "saved_as": null,
+     "read": "once"
+    }
+   ],
+   "waiting": {
+    "passages": 7,
+    "file": "seed/rules/found/gov_il_dupage-airport-authority.json"
+   },
+   "notes": [],
+   "missing": [],
+   "law": {
+    "as": "IL special_district",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_il_lake-county-health-department-and-community-health-center",
+   "name": "Lake County Health Department and Community Health Center",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "IL",
+    "kind": "special_district",
+    "county": null,
+    "metro": "Chicago",
+    "people": null
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Under $5,000",
+     "from": 0,
+     "needs": "No quotes needed",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "From $5,000, under $30,000",
+     "from": 5000,
+     "needs": "Three quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Exactly $30,000",
+     "from": 30000,
+     "needs": "Three quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": "Board of health"
+    },
+    {
+     "amount": "Over $30,000",
+     "from": 30000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": "Board of health"
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:lch-small",
+     "topic": "amount",
+     "text": "Under $5,000, the department decides whether to get quotes.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Quotes at department discretion",
+     "cite": null,
+     "url": "https://www.lakecountyil.gov/DocumentCenter/View/4447",
+     "read": "once"
+    },
+    {
+     "id": "policy:lch-coop",
+     "topic": "contract",
+     "text": "The department can join or run a co-op under the state's joint purchasing act.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "may either participate in, sponsor, conduct, or administer a cooperative purchasing agreement",
+     "cite": null,
+     "url": "https://www.lakecountyil.gov/DocumentCenter/View/4447",
+     "read": "checked"
+    },
+    {
+     "id": "policy:lch-quotes",
+     "topic": "amount",
+     "text": "From $5,000 to $30,000, the department gets three quotes whenever possible.",
+     "from": 5000,
+     "above": false,
+     "quotes": 3,
+     "approver": null,
+     "quote": "Purchases between $5,000 - $30,000",
+     "cite": null,
+     "url": "https://www.lakecountyil.gov/DocumentCenter/View/4447",
+     "read": "once"
+    },
+    {
+     "id": "policy:lch-formal",
+     "topic": "amount",
+     "text": "Over $30,000, the department takes sealed bids or a reverse auction.",
+     "from": 30000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "in excess of $30,000 or where multiple purchases within a year are likely to exceed $30,000",
+     "cite": null,
+     "url": "https://www.lakecountyil.gov/DocumentCenter/View/4447",
+     "read": "checked"
+    },
+    {
+     "id": "policy:lch-board",
+     "topic": "approve",
+     "text": "The board of health acts on contracts of $30,000 or more.",
+     "from": 30000,
+     "above": false,
+     "quotes": null,
+     "approver": "Board of health",
+     "quote": "shall present a recommendation on the award of a contract of $30,000 or more",
+     "cite": null,
+     "url": "https://www.lakecountyil.gov/DocumentCenter/View/4447",
+     "read": "checked"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "E&I Cooperative Services",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the E&I member directory",
+       "url": "https://www.eandi.org/member-center/member-locator/",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Lake County Health Department Purchasing Ordinance",
+     "url": "https://www.lakecountyil.gov/DocumentCenter/View/4447",
+     "dated": "October 28, 2026",
+     "saved_as": "seed/rules/source/il-lake-county-health-department-purchasing-ordinance.pdf",
+     "read": "once"
+    }
+   ],
+   "waiting": {
+    "passages": 8,
+    "file": "seed/rules/found/gov_il_lake-county-health-department-and-community-health-center.json"
+   },
+   "notes": [
+    "Section 4-101 also names a $35,000 line. Agora uses the lower one: ask which purchases the other covers."
+   ],
+   "missing": [],
+   "law": {
+    "as": "IL special_district",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_il_metropolitan-water-reclamation-district-of-greater-chicago",
+   "name": "Metropolitan Water Reclamation District of Greater Chicago",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "IL",
+    "kind": "special_district",
+    "county": "Cook",
+    "metro": "Chicago",
+    "people": null
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Up to $60,000",
+     "from": 0,
+     "needs": "Quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $60,000",
+     "from": 60000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": "Board of commissioners"
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:mwr-quotes",
+     "topic": "amount",
+     "text": "Up to $60,000, the district can ask for offers without formal advertising. The page gives no number.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "all purchases of $60,000 or less for commodities and services, may be bid in the open competitive market",
+     "cite": null,
+     "url": "https://mwrd.org/doing-business/procurement-and-materials-management/how-mwrd-procures-goods-and-services",
+     "read": "checked"
+    },
+    {
+     "id": "policy:mwr-formal",
+     "topic": "amount",
+     "text": "Over $60,000, the district takes open competitive bids.",
+     "from": 60000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "all purchases exceeding $60,000 for commodities and services are bid by free and open competitive bidding",
+     "cite": null,
+     "url": "https://mwrd.org/doing-business/procurement-and-materials-management/how-mwrd-procures-goods-and-services",
+     "read": "checked"
+    },
+    {
+     "id": "policy:mwr-board",
+     "topic": "approve",
+     "text": "The board of commissioners approves formal contracts before they are awarded.",
+     "from": 60000,
+     "above": true,
+     "quotes": null,
+     "approver": "Board of commissioners",
+     "quote": "The MWRD’s Board of Commissioners must approve formal contracts and purchase orders before they are awarded.",
+     "cite": null,
+     "url": "https://mwrd.org/sites/default/files/2025-02/Procurement_Quick_Guide_250220.pdf",
+     "read": "checked"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 42098",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "How the MWRD Procures Goods and Services",
+     "url": "https://mwrd.org/doing-business/procurement-and-materials-management/how-mwrd-procures-goods-and-services",
+     "dated": null,
+     "saved_as": "research/documents/chicago/metropolitan-water-reclamation-district-of-greater-how-the-mwrd-procures-goods-and-services.html",
+     "read": "checked"
+    },
+    {
+     "label": "MWRD Procurement Quick Guide",
+     "url": "https://mwrd.org/sites/default/files/2025-02/Procurement_Quick_Guide_250220.pdf",
+     "dated": "February 2025",
+     "saved_as": "research/documents/chicago/metropolitan-water-reclamation-district-of-greater-procurement-quick-guide.pdf",
+     "read": "checked"
+    }
+   ],
+   "waiting": {
+    "passages": 4,
+    "file": "seed/rules/found/gov_il_metropolitan-water-reclamation-district-of-greater-chicago.json"
+   },
+   "notes": [
+    "The district's February 2025 guide still says its board awards goods over $25,000 and services over $10,000. The web page, which says $60,000, is newer."
+   ],
+   "missing": [
+    "Whether the district can use co-ops."
+   ],
+   "law": {
+    "as": "IL special_district",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_il_pace-bus",
+   "name": "Pace Suburban Bus",
+   "also_called": [
+    "Pace Bus",
+    "Pace Suburban Bus Division of the Regional Transportation Authority",
+    "Pace"
+   ],
+   "jurisdiction": {
+    "state": "IL",
+    "kind": "special_district",
+    "county": "Cook",
+    "metro": "Chicago",
+    "people": null
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Up to $250,000",
+     "from": 0,
+     "needs": "Not on file: ask purchasing",
+     "set_by": [],
+     "approver": null
+    },
+    {
+     "amount": "Over $250,000, up to $500,000",
+     "from": 250000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": "Executive director"
+    },
+    {
+     "amount": "Over $500,000",
+     "from": 500000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": "Board of directors"
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:pac-coop",
+     "topic": "contract",
+     "text": "A co-op purchase needs no bid of Pace's own. The State of Illinois joint purchasing program is its example.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "cooperative purchases, including a contract awarded utilizing a schedule type joint procurement program procured/administered by another governmental entity (e.g., the State of Illinois Joint Purchasing Program",
+     "cite": null,
+     "url": "https://www.pacebus.com/sites/default/files/2024-03/SBD%2023-74%20Ordinance%20Public%20Bidding%20Regulations%20rev.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:pac-formal",
+     "topic": "amount",
+     "text": "Over $250,000, Pace takes open bids or proposals. For construction the line is $40,000.",
+     "from": 250000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "involving a cost of more than $250,000, or construction-related services",
+     "cite": null,
+     "url": "https://www.pacebus.com/sites/default/files/2024-03/SBD%2023-74%20Ordinance%20Public%20Bidding%20Regulations%20rev.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:pac-director",
+     "topic": "approve",
+     "text": "The executive director signs contracts from $250,001 to $500,000.",
+     "from": 250000,
+     "above": true,
+     "quotes": null,
+     "approver": "Executive director",
+     "quote": "by Pace’s Executive Director if the contract is $250,001 to $500,000",
+     "cite": null,
+     "url": "https://www.pacebus.com/sites/default/files/2024-03/SBD%2023-74%20Ordinance%20Public%20Bidding%20Regulations%20rev.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:pac-board",
+     "topic": "approve",
+     "text": "Over $500,000, the board approves a contract that was bid.",
+     "from": 500000,
+     "above": true,
+     "quotes": null,
+     "approver": "Board of directors",
+     "quote": "after Board approval if the contract is more than $500,000.",
+     "cite": null,
+     "url": "https://www.pacebus.com/sites/default/files/2024-03/SBD%2023-74%20Ordinance%20Public%20Bidding%20Regulations%20rev.pdf",
+     "read": "checked"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 249122",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Pace Ordinance SBD 23-74, Public Bidding Regulations",
+     "url": "https://www.pacebus.com/sites/default/files/2024-03/SBD%2023-74%20Ordinance%20Public%20Bidding%20Regulations%20rev.pdf",
+     "dated": "October 18, 2023",
+     "saved_as": "research/documents/chicago/pace-suburban-bus-ordinance-sbd-23-74-public-bidding-regulations.pdf",
+     "read": "checked"
+    },
+    {
+     "label": "Guide to doing business with Pace",
+     "url": "https://pacebus.com/guide-doing-business-pace",
+     "dated": "",
+     "saved_as": "research/documents/chicago/pace-suburban-bus-guide-to-doing-business-with-pace.html",
+     "read": "once"
+    }
+   ],
+   "waiting": {
+    "passages": 7,
+    "file": "seed/rules/found/gov_il_pace-suburban-bus.json"
+   },
+   "notes": [
+    "Pace's guide for suppliers now says $350,000. Its 2023 ordinance and another page say $250,000. Agora uses the ordinance: ask Pace whether a newer one raised it."
+   ],
+   "missing": [
+    "The exact words on quotes. The research reads quotes as enough up to the bid limit."
+   ],
+   "law": {
+    "as": "IL special_district",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_il_regional-transportation-authority",
+   "name": "Northern Illinois Transit Authority",
+   "also_called": [
+    "Regional Transportation Authority"
+   ],
+   "jurisdiction": {
+    "state": "IL",
+    "kind": "special_district",
+    "county": "Cook",
+    "metro": "Chicago",
+    "people": null
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-25",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Up to $10,000",
+     "from": 0,
+     "needs": "One quote",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $10,000, up to $100,000",
+     "from": 10000,
+     "needs": "Three quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $100,000",
+     "from": 100000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": "Board of directors"
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:nit-one",
+     "topic": "amount",
+     "text": "Up to $10,000, one quote is enough.",
+     "from": null,
+     "above": false,
+     "quotes": 1,
+     "approver": null,
+     "quote": "Contracts that do not exceed $10,000 may be executed after receiving at least one (1) quote.",
+     "cite": null,
+     "url": "https://www.rtachicago.org/uploads/files/general/About-RTA/Procurement-Rules-Regulations-2025.pdf",
+     "read": "once"
+    },
+    {
+     "id": "policy:nit-coop",
+     "topic": "contract",
+     "text": "The authority can use another government's contract that was publicly bid.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "existing, publicly solicited Contract with another government agency",
+     "cite": null,
+     "url": "https://www.rtachicago.org/uploads/files/general/About-RTA/Procurement-Rules-Regulations-2025.pdf",
+     "read": "once"
+    },
+    {
+     "id": "policy:nit-three",
+     "topic": "amount",
+     "text": "Over $10,000 and up to $100,000, the authority asks at least three sources for quotes.",
+     "from": 10000,
+     "above": true,
+     "quotes": 3,
+     "approver": null,
+     "quote": "Competitive quotes should be solicited from at least three (3) sources",
+     "cite": null,
+     "url": "https://www.rtachicago.org/uploads/files/general/About-RTA/Procurement-Rules-Regulations-2025.pdf",
+     "read": "once"
+    },
+    {
+     "id": "policy:nit-formal",
+     "topic": "amount",
+     "text": "Over $100,000, the authority takes bids or proposals.",
+     "from": 100000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "IFBs are used when the Contract value is expected to be greater than $100,000",
+     "cite": null,
+     "url": "https://www.rtachicago.org/uploads/files/general/About-RTA/Procurement-Rules-Regulations-2025.pdf",
+     "read": "once"
+    },
+    {
+     "id": "policy:nit-board",
+     "topic": "approve",
+     "text": "The board approves every contract over $100,000.",
+     "from": 100000,
+     "above": true,
+     "quotes": null,
+     "approver": "Board of directors",
+     "quote": "All Contracts valued greater than $100,000 require Board approval.",
+     "cite": null,
+     "url": "https://www.rtachicago.org/uploads/files/general/About-RTA/Procurement-Rules-Regulations-2025.pdf",
+     "read": "once"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 154273",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Regional Transportation Authority Procurement Rules and Regulations",
+     "url": "https://www.rtachicago.org/uploads/files/general/About-RTA/Procurement-Rules-Regulations-2025.pdf",
+     "dated": "September 2021",
+     "saved_as": null,
+     "read": "once"
+    },
+    {
+     "label": "Another page to save by hand",
+     "url": "https://nita.illinois.gov/uploads/files/general/About-RTA/Updated-8.28.26-Procurement-Rules-Regulations-2025.docx",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    }
+   ],
+   "waiting": {
+    "passages": 7,
+    "file": "seed/rules/found/gov_il_northern-illinois-transit-authority.json"
+   },
+   "notes": [
+    "This is the former Regional Transportation Authority, renamed in 2026."
+   ],
+   "missing": [
+    "The rules as updated on August 28, 2026. They are posted only as a Word file that wasn't read.",
+    "Another page to save by hand. a Word file that could not be read as text here"
+   ],
+   "law": {
+    "as": "IL special_district",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_il_chicago-housing-authority",
+   "name": "Chicago Housing Authority",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "IL",
+    "kind": "special_district",
+    "county": "Cook",
+    "metro": "Chicago",
+    "people": null
+   },
+   "local": {
+    "status": "not_found",
+    "read_on": null,
+    "looked_on": "2026-12-25",
+    "found": "The authority's site bars automated readers. Its 2022 procurement policy is posted there for a person to save."
+   },
+   "limits": null,
+   "local_rules": [],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 126277",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Its purchasing page",
+     "url": "https://thecha.org/sites/default/files/2024-09/2022ProcurementPolicy_11.22_BoardApprovedPolicies.pdf",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    },
+    {
+     "label": "Another page to save by hand",
+     "url": "https://thecha.org/sites/default/files/2025-01/DiversityInclusionRequirements-1.23-Procurement.pdf",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    }
+   ],
+   "waiting": null,
+   "notes": [],
+   "missing": [
+    "Chicago Housing Authority's purchasing page. The authority's site bars automated readers. Its 2022 procurement policy is posted there for a person to save.",
+    "The law that set it up, and its board's rules. Nothing turned up on the agency's own site or in its published code.",
+    "Who can sign and approve, by amount. Nothing turned up on the agency's own site or in its published code.",
+    "The vote or agreement to use each co-op. Nothing turned up on the agency's own site or in its published code.",
+    "Rules for spending federal grants. Nothing turned up on the agency's own site or in its published code.",
+    "Purchasing card policy. Nothing turned up on the agency's own site or in its published code.",
+    "Another page to save by hand. the site bars AI readers"
+   ],
+   "law": {
+    "as": "IL special_district",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  }
+ ]
+}

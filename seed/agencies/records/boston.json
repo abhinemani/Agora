@@ -1,0 +1,892 @@
+{
+ "metro": "Boston",
+ "agencies": [
+  {
+   "id": "gov_ma_boston",
+   "name": "City of Boston",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "MA",
+    "kind": "municipality",
+    "county": "Out of State",
+    "metro": "Boston",
+    "people": 673458
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Under $10,000",
+     "from": 0,
+     "needs": "No quotes needed",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "From $10,000, up to $50,000",
+     "from": 10000,
+     "needs": "Three quotes",
+     "set_by": [
+      "state",
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $50,000",
+     "from": 50000,
+     "needs": "A formal bid",
+     "set_by": [
+      "state",
+      "local"
+     ],
+     "approver": null
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:bos-small",
+     "topic": "amount",
+     "text": "Under $10,000, staff use sound business practices to find the best value.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "For work below $10,000, the City uses “sound business practices” to find the suppliers that give us the best",
+     "cite": null,
+     "url": "https://www.boston.gov/departments/procurement/how-bostons-bidding-process-works",
+     "read": "checked"
+    },
+    {
+     "id": "policy:bos-quotes",
+     "topic": "amount",
+     "text": "From $10,000 to $50,000, Boston asks at least three suppliers for written quotes, one of them certified as diverse.",
+     "from": 10000,
+     "above": false,
+     "quotes": 3,
+     "approver": null,
+     "quote": "From $10,000 to $50,000 the city asks at least three suppliers for written quotes, including one certified as diverse",
+     "cite": null,
+     "url": "https://www.boston.gov/departments/procurement/how-bostons-bidding-process-works",
+     "read": "once"
+    },
+    {
+     "id": "policy:bos-formal",
+     "topic": "amount",
+     "text": "Over $50,000, Boston advertises for bids or proposals.",
+     "from": 50000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "For work above $50,000 ($100,000 for Boston Public Schools), the City publicly advertises",
+     "cite": null,
+     "url": "https://www.boston.gov/departments/procurement/how-bostons-bidding-process-works",
+     "read": "checked"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 98869",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "HGACBuy",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the HGACBuy member list",
+       "url": "https://www.hgacbuy.org",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "City of Boston, How Boston's Bidding Process Works",
+     "url": "https://www.boston.gov/departments/procurement/how-bostons-bidding-process-works",
+     "dated": "October 30, 2025",
+     "saved_as": "research/documents/boston/city-of-boston-how-boston-s-bidding-process-works.html",
+     "read": "checked"
+    }
+   ],
+   "waiting": null,
+   "notes": [
+    "Quotes can be used up to $250,000 when they come only from certified small or diverse suppliers. The page says all construction uses the bid process."
+   ],
+   "missing": [
+    "Who approves by amount, and whether the city can use co-ops."
+   ],
+   "law": {
+    "as": "MA municipality",
+    "state": {
+     "more": [],
+     "not": [
+      "route:ma-photo"
+     ]
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_nh_rockingham-county",
+   "name": "Rockingham County",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "NH",
+    "kind": "county",
+    "county": "Rockingham",
+    "metro": "Boston",
+    "people": 322433
+   },
+   "local": {
+    "status": "not_found",
+    "read_on": null,
+    "looked_on": "2026-12-25",
+    "found": "No purchasing policy turned up for the county. Its bids page is here."
+   },
+   "limits": [
+    {
+     "amount": "Up to $10,000",
+     "from": 0,
+     "needs": "No state bid",
+     "set_by": [
+      "state"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $10,000",
+     "from": 10000,
+     "needs": "A formal bid",
+     "set_by": [
+      "state"
+     ],
+     "approver": null
+    }
+   ],
+   "local_rules": [],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 42885",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Its purchasing page",
+     "url": "https://rockinghamcountynh.org/rfpbidding/",
+     "dated": null,
+     "saved_as": "research/documents/boston/rockingham-county-rfp-bid-page.html",
+     "read": "not_opened"
+    }
+   ],
+   "waiting": null,
+   "notes": [],
+   "missing": [
+    "Rockingham County's purchasing page. No purchasing policy turned up for the county. Its bids page is here.",
+    "Purchasing policy or manual",
+    "Court or board orders on purchasing",
+    "Who can sign and approve, by amount",
+    "The vote or agreement to use each co-op",
+    "Rules for spending federal grants",
+    "Purchasing card policy"
+   ],
+   "law": {
+    "as": "NH county",
+    "state": {
+     "more": [],
+     "not": [
+      "route:nhk-h-state",
+      "route:nhk-h-sole",
+      "route:nhk-h-price",
+      "route:nhk-h-emergency"
+     ]
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_ma_cambridge",
+   "name": "City of Cambridge",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "MA",
+    "kind": "municipality",
+    "county": "Out of State",
+    "metro": "Boston",
+    "people": 121186
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Under $10,000",
+     "from": 0,
+     "needs": "No quotes needed",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "From $10,000, up to $50,000",
+     "from": 10000,
+     "needs": "Three quotes",
+     "set_by": [
+      "state",
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $50,000",
+     "from": 50000,
+     "needs": "A formal bid",
+     "set_by": [
+      "state",
+      "local"
+     ],
+     "approver": null
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:cbr-small",
+     "topic": "amount",
+     "text": "Under $10,000, staff use sound business practices.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Purchases under $10,000 – Sound Business Practices",
+     "cite": null,
+     "url": "https://cambridgema.gov/Departments/communitydevelopment/supplierdiversityprogram/guidetoprocurementpractices2024",
+     "read": "checked"
+    },
+    {
+     "id": "policy:cbr-quotes",
+     "topic": "amount",
+     "text": "From $10,000 to $50,000, Cambridge asks at least three suppliers for written quotes.",
+     "from": 10000,
+     "above": false,
+     "quotes": 3,
+     "approver": null,
+     "quote": "the City must solicit, or ask for written quotes from at least three (3) different suppliers.",
+     "cite": null,
+     "url": "https://cambridgema.gov/Departments/communitydevelopment/supplierdiversityprogram/guidetoprocurementpractices2024",
+     "read": "checked"
+    },
+    {
+     "id": "policy:cbr-formal",
+     "topic": "amount",
+     "text": "Over $50,000, Cambridge takes bids or proposals. For its public schools the line is $100,000.",
+     "from": 50000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "Purchases above $50,000 ($100,000 for Cambridge Public Schools) – Invitation for Bids/Request for Proposals.",
+     "cite": null,
+     "url": "https://cambridgema.gov/Departments/communitydevelopment/supplierdiversityprogram/guidetoprocurementpractices2024",
+     "read": "checked"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 43080",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "HGACBuy",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the HGACBuy member list",
+       "url": "https://www.hgacbuy.org",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "City of Cambridge Guide to Procurement Practices",
+     "url": "https://cambridgema.gov/Departments/communitydevelopment/supplierdiversityprogram/guidetoprocurementpractices2024",
+     "dated": "September 2024",
+     "saved_as": "research/documents/boston/city-of-cambridge-city-of-cambridge-guide-to-procurement-practices.html",
+     "read": "checked"
+    }
+   ],
+   "waiting": null,
+   "notes": [],
+   "missing": [
+    "Who approves by amount, and whether the city can use co-ops."
+   ],
+   "law": {
+    "as": "MA municipality",
+    "state": {
+     "more": [],
+     "not": [
+      "route:ma-photo"
+     ]
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_ma_quincy",
+   "name": "City of Quincy",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "MA",
+    "kind": "municipality",
+    "county": "Out of State",
+    "metro": "Boston",
+    "people": 103434
+   },
+   "local": {
+    "status": "not_found",
+    "read_on": null,
+    "looked_on": "2026-12-25",
+    "found": "No purchasing policy turned up in a search. This is the city's website."
+   },
+   "limits": [
+    {
+     "amount": "Under $10,000",
+     "from": 0,
+     "needs": "No state bid",
+     "set_by": [
+      "state"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "From $10,000, up to $50,000",
+     "from": 10000,
+     "needs": "3 quotes",
+     "set_by": [
+      "state"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $50,000",
+     "from": 50000,
+     "needs": "A formal bid",
+     "set_by": [
+      "state"
+     ],
+     "approver": null
+    }
+   ],
+   "local_rules": [],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 100590",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "HGACBuy",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the HGACBuy member list",
+       "url": "https://www.hgacbuy.org",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Its purchasing page",
+     "url": "https://www.quincyma.gov",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    }
+   ],
+   "waiting": null,
+   "notes": [],
+   "missing": [
+    "City of Quincy's purchasing page. No purchasing policy turned up in a search. This is the city's website.",
+    "Purchasing policy or manual",
+    "City code and charter on purchasing",
+    "Who can sign and approve, by amount",
+    "The vote or agreement to use each co-op",
+    "Rules for spending federal grants",
+    "Purchasing card policy"
+   ],
+   "law": {
+    "as": "MA municipality",
+    "state": {
+     "more": [],
+     "not": [
+      "route:ma-photo"
+     ]
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_ma_boston-public-schools",
+   "name": "Boston Public Schools",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "MA",
+    "kind": "school_district",
+    "county": "Suffolk",
+    "metro": "Boston",
+    "people": 45742
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Under $10,000",
+     "from": 0,
+     "needs": "No quotes needed",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "From $10,000, up to $100,000",
+     "from": 10000,
+     "needs": "Three quotes",
+     "set_by": [
+      "state",
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $100,000",
+     "from": 100000,
+     "needs": "A formal bid",
+     "set_by": [
+      "state",
+      "local"
+     ],
+     "approver": null
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:bps-small",
+     "topic": "amount",
+     "text": "Under $10,000, staff use sound business practices to find the best value.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "For work below $10,000, the City uses “sound business practices” to find the suppliers that give us the best",
+     "cite": null,
+     "url": "https://www.boston.gov/departments/procurement/how-bostons-bidding-process-works",
+     "read": "checked"
+    },
+    {
+     "id": "policy:bps-quotes",
+     "topic": "amount",
+     "text": "From $10,000 to $100,000, at least three suppliers are asked for written quotes, one of them certified as diverse.",
+     "from": 10000,
+     "above": false,
+     "quotes": 3,
+     "approver": null,
+     "quote": "From $10,000 to $100,000 at least three suppliers are asked for written quotes, including one certified as diverse.",
+     "cite": null,
+     "url": "https://www.boston.gov/departments/procurement/how-bostons-bidding-process-works",
+     "read": "once"
+    },
+    {
+     "id": "policy:bps-formal",
+     "topic": "amount",
+     "text": "Over $100,000, the schools advertise for bids or proposals.",
+     "from": 100000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "For work above $50,000 ($100,000 for Boston Public Schools), the City publicly advertises",
+     "cite": null,
+     "url": "https://www.boston.gov/departments/procurement/how-bostons-bidding-process-works",
+     "read": "checked"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 81479",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "BuyBoard National",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the BuyBoard National member list",
+       "url": "https://app.buyboard.com/Reports/CurrentCustomers_National.pdf",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "Choice Partners",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Choice Partners member table",
+       "url": "https://www.choicepartners.org/view-members/",
+       "as_of": "2026-11-14"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "City of Boston, How Boston's Bidding Process Works",
+     "url": "https://www.boston.gov/departments/procurement/how-bostons-bidding-process-works",
+     "dated": "October 30, 2025",
+     "saved_as": "research/documents/boston/city-of-boston-how-boston-s-bidding-process-works.html",
+     "read": "checked"
+    }
+   ],
+   "waiting": null,
+   "notes": [],
+   "missing": [
+    "Who approves by amount, and whether the schools can use co-ops."
+   ],
+   "law": {
+    "as": "MA school_district",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_nh_londonderry",
+   "name": "Town of Londonderry",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "NH",
+    "kind": "municipality",
+    "county": "Rockingham",
+    "metro": "Boston",
+    "people": 27101
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Up to $2,500",
+     "from": 0,
+     "needs": "No quotes needed",
+     "set_by": [
+      "local"
+     ],
+     "approver": "Purchasing agent, by purchase order over $2,500"
+    },
+    {
+     "amount": "Over $2,500, up to $5,000",
+     "from": 2500,
+     "needs": "Three quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": "Purchasing agent, by purchase order over $2,500"
+    },
+    {
+     "amount": "Over $5,000, up to $10,000",
+     "from": 5000,
+     "needs": "Three quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": "Town manager"
+    },
+    {
+     "amount": "Over $10,000, under $100,000",
+     "from": 10000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": "Town manager"
+    },
+    {
+     "amount": "$100,000 or more",
+     "from": 100000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": "Town Council"
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:lond-small",
+     "topic": "amount",
+     "text": "Up to $2,500, the town doesn't ask for competing prices.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "competitive purchasing is required only for purchases over $2,500",
+     "cite": null,
+     "url": "https://londonderrynh.gov/DocumentCenter/View/2450/TC-910-Purchasing-Policy-PDF",
+     "read": "checked"
+    },
+    {
+     "id": "policy:lond-agent",
+     "topic": "approve",
+     "text": "The purchasing agent, who is the finance director, approves a purchase order over $2,500.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "Purchasing agent, by purchase order over $2,500",
+     "quote": "Purchase orders shall be required for individual purchases of more than $2,500.00.",
+     "cite": null,
+     "url": "https://londonderrynh.gov/DocumentCenter/View/2450/TC-910-Purchasing-Policy-PDF",
+     "read": "checked"
+    },
+    {
+     "id": "policy:lond-coop",
+     "topic": "contract",
+     "text": "The town may join a co-op purchase. A department can ask to use a state or federal contract in place of quotes.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "The Town may participate in, sponsor, conduct or administer a cooperative purchasing agreement for the procurement of any supplies, services or constructions with one or more government entities.",
+     "cite": null,
+     "url": "https://londonderrynh.gov/DocumentCenter/View/2450/TC-910-Purchasing-Policy-PDF",
+     "read": "checked"
+    },
+    {
+     "id": "policy:lond-software",
+     "topic": "paper",
+     "text": "Computers and software need the town's technology office to agree first.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Computer and computer-related purchases must be approved beforehand by the Information Services Division.",
+     "cite": null,
+     "url": "https://londonderrynh.gov/DocumentCenter/View/2450/TC-910-Purchasing-Policy-PDF",
+     "read": "checked"
+    },
+    {
+     "id": "policy:lond-verbal",
+     "topic": "amount",
+     "text": "Over $2,500, it gets three quotes. They can be spoken up to $5,000.",
+     "from": 2500,
+     "above": true,
+     "quotes": 3,
+     "approver": null,
+     "quote": "Verbal quotations from at least three (3) qualified vendors are required for individual purchases from $2,500 - $5,000.",
+     "cite": null,
+     "url": "https://londonderrynh.gov/DocumentCenter/View/2450/TC-910-Purchasing-Policy-PDF",
+     "read": "checked"
+    },
+    {
+     "id": "policy:lond-written",
+     "topic": "amount",
+     "text": "Over $5,000 and up to $10,000, the three quotes are in writing.",
+     "from": 5000,
+     "above": true,
+     "quotes": 3,
+     "approver": null,
+     "quote": "Written quotations from at least three (3) qualified vendors are required for individual purchases of $5,001 - $10,000.",
+     "cite": null,
+     "url": "https://londonderrynh.gov/DocumentCenter/View/2450/TC-910-Purchasing-Policy-PDF",
+     "read": "checked"
+    },
+    {
+     "id": "policy:lond-manager",
+     "topic": "approve",
+     "text": "Over $5,000, the town manager signs.",
+     "from": 5000,
+     "above": true,
+     "quotes": null,
+     "approver": "Town manager",
+     "quote": "Purchase orders over $5,000 shall require the signature of the Town Manager.",
+     "cite": null,
+     "url": "https://londonderrynh.gov/DocumentCenter/View/2450/TC-910-Purchasing-Policy-PDF",
+     "read": "checked"
+    },
+    {
+     "id": "policy:lond-formal",
+     "topic": "amount",
+     "text": "Over $10,000, the town advertises for bids.",
+     "from": 10000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "Competitive Bid Selection Process should be followed for purchases over $10,000.",
+     "cite": null,
+     "url": "https://londonderrynh.gov/DocumentCenter/View/2450/TC-910-Purchasing-Policy-PDF",
+     "read": "checked"
+    },
+    {
+     "id": "policy:lond-council",
+     "topic": "approve",
+     "text": "At $100,000 or more, the Town Council votes. So does anything over $25,000 that wasn't in the budget.",
+     "from": 100000,
+     "above": false,
+     "quotes": null,
+     "approver": "Town Council",
+     "quote": "Purchases over $25,000 that were not budgeted and require budgetary transfers, and all purchases over $100,000 or more shall require a vote of the Council.",
+     "cite": null,
+     "url": "https://londonderrynh.gov/DocumentCenter/View/2450/TC-910-Purchasing-Policy-PDF",
+     "read": "checked"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 245379",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Town of Londonderry Municipal Code, chapter VI, Purchasing Policy",
+     "url": "https://londonderrynh.gov/DocumentCenter/View/2450/TC-910-Purchasing-Policy-PDF",
+     "dated": "April 1, 2013",
+     "saved_as": "seed/rules/source/nh-londonderry-purchasing-policy.pdf",
+     "read": "checked"
+    }
+   ],
+   "waiting": null,
+   "notes": [
+    "Utility bills, fuel, equipment repairs and professional services such as engineers, auditors and lawyers are left out of these steps (section IV.B)."
+   ],
+   "missing": [
+    "A newer edition. This one was last changed April 1, 2013."
+   ],
+   "law": {
+    "as": "NH municipality",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  }
+ ]
+}

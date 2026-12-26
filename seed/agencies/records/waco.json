@@ -1,0 +1,395 @@
+{
+ "metro": "Waco",
+ "agencies": [
+  {
+   "id": "gov_tx_mclennan-county",
+   "name": "McLennan County",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "TX",
+    "kind": "county",
+    "county": "McLennan",
+    "metro": "Waco",
+    "people": 270358
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Under $5,000",
+     "from": 0,
+     "needs": "No quotes needed",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "From $5,000, up to $50,000",
+     "from": 5000,
+     "needs": "Three quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": "Commissioners Court"
+    },
+    {
+     "amount": "Over $50,000, up to $100,000",
+     "from": 50000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": "Commissioners Court"
+    },
+    {
+     "amount": "Over $100,000",
+     "from": 100000,
+     "needs": "A formal bid",
+     "set_by": [
+      "state",
+      "local"
+     ],
+     "approver": "Commissioners Court"
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:mcl-small",
+     "topic": "amount",
+     "text": "Under $5,000, the county needs no quotes and no vote.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Purchase does not require prior approval of the Commissioners Court.",
+     "cite": null,
+     "url": "https://mclennan.gov/DocumentCenter/View/13022/Purchasing-Policy-and-Procedures-Revised-04-2022-PDF?bidId=",
+     "read": "once"
+    },
+    {
+     "id": "policy:mcl-coop",
+     "topic": "contract",
+     "text": "The county uses state contracts and local co-op agreements when that is in its best interest.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "If it is in the best interest of the County to do so, the County will participate in such existing contracts.",
+     "cite": null,
+     "url": "https://mclennan.gov/DocumentCenter/View/13022/Purchasing-Policy-and-Procedures-Revised-04-2022-PDF?bidId=",
+     "read": "once"
+    },
+    {
+     "id": "policy:mcl-three",
+     "topic": "amount",
+     "text": "From $5,000 to $50,000, the county gets at least three informal written quotes.",
+     "from": 5000,
+     "above": false,
+     "quotes": 3,
+     "approver": null,
+     "quote": "Will receive a minimum of three informal written quotes",
+     "cite": null,
+     "url": "https://mclennan.gov/DocumentCenter/View/13022/Purchasing-Policy-and-Procedures-Revised-04-2022-PDF?bidId=",
+     "read": "once"
+    },
+    {
+     "id": "policy:mcl-court",
+     "topic": "approve",
+     "text": "The Commissioners Court approves in advance from $5,000.",
+     "from": 5000,
+     "above": false,
+     "quotes": null,
+     "approver": "Commissioners Court",
+     "quote": "Purchase must have prior approval of the Commissioners Court.",
+     "cite": null,
+     "url": "https://mclennan.gov/DocumentCenter/View/13022/Purchasing-Policy-and-Procedures-Revised-04-2022-PDF?bidId=",
+     "read": "once"
+    },
+    {
+     "id": "policy:mcl-formal",
+     "topic": "amount",
+     "text": "Over $50,000, the county takes competitive bids or proposals.",
+     "from": 50000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "the Commissioners Court of McLennan County must comply with the competitive bidding, alternate competitive proposal or alternate multi-step competitive proposal procedure",
+     "cite": null,
+     "url": "https://mclennan.gov/DocumentCenter/View/13022/Purchasing-Policy-and-Procedures-Revised-04-2022-PDF?bidId=",
+     "read": "once"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 39579",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "BuyBoard",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the BuyBoard Texas member list",
+       "url": "https://app.buyboard.com/Reports/CurrentCustomers_TX.pdf",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "HGACBuy",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the HGACBuy member list",
+       "url": "https://www.hgacbuy.org",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "Choice Partners",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Choice Partners member table",
+       "url": "https://www.choicepartners.org/view-members/",
+       "as_of": "2026-11-14"
+      }
+     }
+    },
+    {
+     "name": "TXShare",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the TXShare list of participating organizations as \"McLennan\"",
+       "url": "https://www.txshare.org/participating-organizations",
+       "as_of": "2026-12-26"
+      }
+     }
+    },
+    {
+     "name": "Tarrant County Cooperative Purchasing Program",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Tarrant County list of participating entities as \"McLennan County\"",
+       "url": "https://www.tarrantcountytx.gov/content/dam/main/purchasing/Cooperative_Purchasing/ParticipatingEntities.pdf",
+       "as_of": "2026-11"
+      }
+     }
+    },
+    {
+     "name": "Texas DIR contracts",
+     "facts": {
+      "bought": {
+       "status": "yes",
+       "proof": "Suppliers reported $1,286,177 of sales to it, September 2025 to September 2026",
+       "url": "https://data.texas.gov/resource/a743-wj72.json",
+       "as_of": "2026-09"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "McLennan County Purchasing Procedures",
+     "url": "https://mclennan.gov/DocumentCenter/View/13022/Purchasing-Policy-and-Procedures-Revised-04-2022-PDF?bidId=",
+     "dated": "November 3, 2015",
+     "saved_as": null,
+     "read": "once"
+    }
+   ],
+   "waiting": null,
+   "notes": [
+    "The link says the procedures were revised in April 2022, and the document shows nothing after November 2015.",
+    "The state's own bidding line rose to $100,000 on September 1, 2025. Ask whether this one has."
+   ],
+   "missing": [],
+   "law": {
+    "as": "TX county",
+    "state": {
+     "more": [],
+     "not": [
+      "route:txk-golf"
+     ]
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_tx_waco",
+   "name": "City of Waco",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "TX",
+    "kind": "municipality",
+    "county": "McLennan",
+    "metro": "Waco",
+    "people": 146608
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Up to $100,000",
+     "from": 0,
+     "needs": "Not on file: ask purchasing",
+     "set_by": [],
+     "approver": null
+    },
+    {
+     "amount": "Over $100,000",
+     "from": 100000,
+     "needs": "A formal bid",
+     "set_by": [
+      "state"
+     ],
+     "approver": null
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:wac-coop",
+     "topic": "contract",
+     "text": "The city buys through co-ops and lists ten, HGACBuy, Sourcewell, OMNIA Partners and TIPS among them.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "The City of Waco relies on its cooperative partners to pool our purchasing power.",
+     "cite": null,
+     "url": "https://www.waco-texas.com/purchasing-rules.asp",
+     "read": "once"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 167598",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "BuyBoard",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the BuyBoard Texas member list",
+       "url": "https://app.buyboard.com/Reports/CurrentCustomers_TX.pdf",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "HGACBuy",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the HGACBuy member list",
+       "url": "https://www.hgacbuy.org",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "TXShare",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the TXShare list of participating organizations as \"Waco\"",
+       "url": "https://www.txshare.org/participating-organizations",
+       "as_of": "2026-12-26"
+      }
+     }
+    },
+    {
+     "name": "Tarrant County Cooperative Purchasing Program",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Tarrant County list of participating entities as \"City of Waco\"",
+       "url": "https://www.tarrantcountytx.gov/content/dam/main/purchasing/Cooperative_Purchasing/ParticipatingEntities.pdf",
+       "as_of": "2026-11"
+      }
+     }
+    },
+    {
+     "name": "Texas DIR contracts",
+     "facts": {
+      "bought": {
+       "status": "yes",
+       "proof": "Suppliers reported $4,442,796 of sales to it, September 2025 to September 2026",
+       "url": "https://data.texas.gov/resource/a743-wj72.json",
+       "as_of": "2026-09"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "City of Waco Purchasing page",
+     "url": "https://www.waco-texas.com/purchasing-rules.asp",
+     "dated": null,
+     "saved_as": "research/documents/waco/city-of-waco-purchasing-city-of-waco-web-page.html",
+     "read": "once"
+    }
+   ],
+   "waiting": null,
+   "notes": [
+    "The page shows no date."
+   ],
+   "missing": [
+    "Every amount. The page mentions formal projects over $100,000 only in passing.",
+    "Who approves by amount."
+   ],
+   "law": {
+    "as": "TX municipality",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  }
+ ]
+}

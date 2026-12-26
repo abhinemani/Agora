@@ -1,0 +1,642 @@
+{
+ "metro": "Nashville",
+ "agencies": [
+  {
+   "id": "gov_tn_williamson-county",
+   "name": "Williamson County",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "TN",
+    "kind": "county",
+    "county": "Williamson",
+    "metro": "Nashville",
+    "people": 269136
+   },
+   "local": {
+    "status": "not_found",
+    "read_on": null,
+    "looked_on": "2026-12-25",
+    "found": "No purchasing rules with dollar limits were found for the county."
+   },
+   "limits": [
+    {
+     "amount": "Up to $50,000",
+     "from": 0,
+     "needs": "3 quotes",
+     "set_by": [
+      "state"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $50,000",
+     "from": 50000,
+     "needs": "A formal bid",
+     "set_by": [
+      "state"
+     ],
+     "approver": null
+    }
+   ],
+   "local_rules": [],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 32237",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "BuyBoard National",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the BuyBoard National member list",
+       "url": "https://app.buyboard.com/Reports/CurrentCustomers_National.pdf",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "HGACBuy",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the HGACBuy member list",
+       "url": "https://www.hgacbuy.org",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Its purchasing page",
+     "url": "https://public.destinyhosted.com/wilcodocs/2026/COM/20260421_1971/39533_Williamson_County_Purchasing_Policy_2026_CLEAN.pdf",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    }
+   ],
+   "waiting": null,
+   "notes": [],
+   "missing": [
+    "Williamson County's purchasing page. No purchasing rules with dollar limits were found for the county.",
+    "Purchasing policy or manual",
+    "Court or board orders on purchasing",
+    "Who can sign and approve, by amount",
+    "The vote or agreement to use each co-op",
+    "Rules for spending federal grants",
+    "Purchasing card policy"
+   ],
+   "law": {
+    "as": "TN county",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_tn_murfreesboro",
+   "name": "City of Murfreesboro",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "TN",
+    "kind": "municipality",
+    "county": "Out of State",
+    "metro": "Nashville",
+    "people": 168387
+   },
+   "local": {
+    "status": "not_found",
+    "read_on": null,
+    "looked_on": "2026-12-25",
+    "found": "No purchasing rules with dollar limits were found for the city."
+   },
+   "limits": [
+    {
+     "amount": "Up to $50,000",
+     "from": 0,
+     "needs": "3 quotes",
+     "set_by": [
+      "state"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $50,000",
+     "from": 50000,
+     "needs": "A formal bid",
+     "set_by": [
+      "state"
+     ],
+     "approver": null
+    }
+   ],
+   "local_rules": [],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 20562",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "BuyBoard National",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the BuyBoard National member list",
+       "url": "https://app.buyboard.com/Reports/CurrentCustomers_National.pdf",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "HGACBuy",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the HGACBuy member list",
+       "url": "https://www.hgacbuy.org",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [],
+   "waiting": null,
+   "notes": [],
+   "missing": [
+    "City of Murfreesboro's purchasing page. No purchasing rules with dollar limits were found for the city.",
+    "Purchasing policy or manual",
+    "City code and charter on purchasing",
+    "Who can sign and approve, by amount",
+    "The vote or agreement to use each co-op",
+    "Rules for spending federal grants",
+    "Purchasing card policy"
+   ],
+   "law": {
+    "as": "TN municipality",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_tn_metro-nashville-public-schools",
+   "name": "Metro Nashville Public Schools",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "TN",
+    "kind": "school_district",
+    "county": "Davidson",
+    "metro": "Nashville",
+    "people": 80468
+   },
+   "local": {
+    "status": "not_found",
+    "read_on": null,
+    "looked_on": "2026-12-25",
+    "found": "The district's procurement page says it uses co-op and interlocal agreements, and gives no dollar limits."
+   },
+   "limits": [
+    {
+     "amount": "Any amount",
+     "from": 0,
+     "needs": "Not on file: ask purchasing",
+     "set_by": [],
+     "approver": null
+    }
+   ],
+   "local_rules": [],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 53644",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "BuyBoard National",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the BuyBoard National member list",
+       "url": "https://app.buyboard.com/Reports/CurrentCustomers_National.pdf",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "Choice Partners",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Choice Partners member table",
+       "url": "https://www.choicepartners.org/view-members/",
+       "as_of": "2026-11-14"
+      }
+     }
+    },
+    {
+     "name": "E&I Cooperative Services",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the E&I member directory",
+       "url": "https://www.eandi.org/member-center/member-locator/",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Its purchasing page",
+     "url": "https://www.mnps.org/about/departments/doing-business-with-mnps/procurement",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    }
+   ],
+   "waiting": null,
+   "notes": [],
+   "missing": [
+    "Metro Nashville Public Schools's purchasing page. The district's procurement page says it uses co-op and interlocal agreements, and gives no dollar limits.",
+    "Board policy on purchasing",
+    "Purchasing policy or manual",
+    "Who can sign and approve, by amount",
+    "The vote or agreement to use each co-op",
+    "Rules for spending federal grants",
+    "Purchasing card policy"
+   ],
+   "law": {
+    "as": "TN school_district",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_tn_metro-government-of-nashville-and-davidson-county",
+   "name": "Metropolitan Government of Nashville & Davidson County",
+   "also_called": [
+    "Metropolitan Government of Nashville & Davidson County, Tennessee",
+    "Metro Government of Nashville and Davidson County",
+    "Metropolitan Government of Nashville and Davidson County"
+   ],
+   "jurisdiction": {
+    "state": "TN",
+    "kind": "county",
+    "county": null,
+    "metro": "Nashville",
+    "people": null
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Under $1,000",
+     "from": 0,
+     "needs": "One quote",
+     "set_by": [
+      "state",
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "From $1,000, up to $50,000",
+     "from": 1000,
+     "needs": "Quotes",
+     "set_by": [
+      "state",
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $50,000",
+     "from": 50000,
+     "needs": "A formal bid",
+     "set_by": [
+      "state"
+     ],
+     "approver": null
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:nsh-one",
+     "topic": "amount",
+     "text": "Under $1,000, one quote is enough.",
+     "from": null,
+     "above": false,
+     "quotes": 1,
+     "approver": null,
+     "quote": "No more than one quote is required on small purchases of less than $1,000 in value.",
+     "cite": null,
+     "url": "https://filetransfer.nashville.gov/portals/0/sitecontent/Finance/Purchasing/Procurement%20Standard/Procurement-Regulations.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:nsh-coop",
+     "topic": "contract",
+     "text": "A department may order from current Metro or state contracts.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "In making such purchases through current Metro or state contracts, the Department shall issue directly to the vendor a Purchase Order",
+     "cite": null,
+     "url": "https://filetransfer.nashville.gov/portals/0/sitecontent/Finance/Purchasing/Procurement%20Standard/Procurement-Regulations.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:nsh-other",
+     "topic": "amount",
+     "text": "From $1,000, the other methods in the regulations apply. Agora hasn't found their number of quotes.",
+     "from": 1000,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "If these methods are not used, the other methods of",
+     "cite": null,
+     "url": "https://filetransfer.nashville.gov/portals/0/sitecontent/Finance/Purchasing/Procurement%20Standard/Procurement-Regulations.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:nsh-publish",
+     "topic": "paper",
+     "text": "Over $10,000, the purchase is published.",
+     "from": 10000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "Every procurement of goods or services in excess of $10,000 shall be published to the public",
+     "cite": null,
+     "url": "https://filetransfer.nashville.gov/portals/0/sitecontent/Finance/Purchasing/Procurement%20Standard/Procurement-Regulations.pdf",
+     "read": "checked"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Choice Partners",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Choice Partners member table",
+       "url": "https://www.choicepartners.org/view-members/",
+       "as_of": "2026-11-14"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Metro Nashville Regulations to the Procurement Code",
+     "url": "https://filetransfer.nashville.gov/portals/0/sitecontent/Finance/Purchasing/Procurement%20Standard/Procurement-Regulations.pdf",
+     "dated": "November 2020",
+     "saved_as": "seed/rules/source/tn-metro-nashville-davidson-county-procurement-regulations.pdf",
+     "read": "checked"
+    }
+   ],
+   "waiting": null,
+   "notes": [
+    "A purchase can't be split to stay under $25,000, the regulations say."
+   ],
+   "missing": [
+    "The amount where sealed bids start, which is in Metro's own code.",
+    "Who approves at each amount."
+   ],
+   "law": {
+    "as": "TN county",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_tn_metropolitan-nashville-airport-authority",
+   "name": "Metropolitan Nashville Airport Authority",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "TN",
+    "kind": "special_district",
+    "county": "Davidson",
+    "metro": "Nashville",
+    "people": null
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Up to $15,000",
+     "from": 0,
+     "needs": "No quotes needed",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $15,000, under $100,000",
+     "from": 15000,
+     "needs": "Three quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "$100,000 or more",
+     "from": 100000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": "President"
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:mna-small",
+     "topic": "amount",
+     "text": "Up to $15,000, the authority needs no competition, but the choice must be justifiable.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Competition is not required, but the selection should be justifiable as the best overall solution",
+     "cite": null,
+     "url": "https://flynashville.com/wp-content/uploads/2020/02/MNAA-Procurement-Policy-2025-12-08.docx.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:mna-coop",
+     "topic": "contract",
+     "text": "The authority can use a co-op contract that was awarded through an open competition, once the procurement director approves the co-op agreement.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "must have been solicited and awarded through an open and competitive sourcing process",
+     "cite": null,
+     "url": "https://flynashville.com/wp-content/uploads/2020/02/MNAA-Procurement-Policy-2025-12-08.docx.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:mna-three",
+     "topic": "amount",
+     "text": "Over $15,000 and up to $100,000, the procurement department asks at least three businesses.",
+     "from": 15000,
+     "above": true,
+     "quotes": 3,
+     "approver": null,
+     "quote": "be solicited solely by the Department of Procurement from no less than three (3) businesses",
+     "cite": null,
+     "url": "https://flynashville.com/wp-content/uploads/2020/02/MNAA-Procurement-Policy-2025-12-08.docx.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:mna-formal",
+     "topic": "amount",
+     "text": "At $100,000 or more, the authority takes sealed bids or proposals.",
+     "from": 100000,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "competitive selection is required for the procurement of all Goods or Services that are $100,000.00 or more",
+     "cite": null,
+     "url": "https://flynashville.com/wp-content/uploads/2020/02/MNAA-Procurement-Policy-2025-12-08.docx.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:mna-president",
+     "topic": "approve",
+     "text": "The president approves purchases over $100,000, up to a limit in the bylaws. Above that, the Board approves.",
+     "from": 100000,
+     "above": false,
+     "quotes": null,
+     "approver": "President",
+     "quote": "The President shall approve or deny procurements between $100,000 and the threshold established in the Bylaws.",
+     "cite": null,
+     "url": "https://flynashville.com/wp-content/uploads/2020/02/MNAA-Procurement-Policy-2025-12-08.docx.pdf",
+     "read": "checked"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 97423",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Metropolitan Nashville Airport Authority Procurement Policy 35-001",
+     "url": "https://flynashville.com/wp-content/uploads/2020/02/MNAA-Procurement-Policy-2025-12-08.docx.pdf",
+     "dated": "December 8, 2025",
+     "saved_as": "research/documents/nashville/metropolitan-nashville-airport-authority-procurement-policy-policy-35-001.pdf",
+     "read": "checked"
+    }
+   ],
+   "waiting": null,
+   "notes": [],
+   "missing": [
+    "The amount above which the Board approves. It is in the authority's bylaws."
+   ],
+   "law": {
+    "as": "TN special_district",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  }
+ ]
+}

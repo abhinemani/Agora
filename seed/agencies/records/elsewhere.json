@@ -1,0 +1,2688 @@
+{
+ "metro": null,
+ "agencies": [
+  {
+   "id": "gov_nh_goffstown",
+   "name": "Town of Goffstown",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "NH",
+    "kind": "municipality",
+    "county": "Out of State",
+    "metro": null,
+    "people": 18488
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Under $10,000",
+     "from": 0,
+     "needs": "No quotes needed",
+     "set_by": [
+      "local"
+     ],
+     "approver": "Department head"
+    },
+    {
+     "amount": "From $10,000, under $25,000",
+     "from": 10000,
+     "needs": "Three quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": "Department head, and the finance director or town administrator"
+    },
+    {
+     "amount": "$25,000 or more",
+     "from": 25000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": "Select Board"
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:goff-small",
+     "topic": "amount",
+     "text": "Under $10,000, the department compares price and quality and buys.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Compare pricing and",
+     "cite": null,
+     "url": "https://goffstownnh.gov/DocumentCenter/View/1453/PurchasingPolicyAmended01242022",
+     "read": "checked"
+    },
+    {
+     "id": "policy:goff-head",
+     "topic": "approve",
+     "text": "The department head approves under $10,000.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "Department head",
+     "quote": "$0.01 up to Compare pricing and Department Department Head",
+     "cite": null,
+     "url": "https://goffstownnh.gov/DocumentCenter/View/1453/PurchasingPolicyAmended01242022",
+     "read": "checked"
+    },
+    {
+     "id": "policy:goff-coop",
+     "topic": "contract",
+     "text": "With a state contract or a co-op, the town needs no sealed bid.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "If a state contract or cooperative purchasing is used, no sealed bid or RFP will be required.",
+     "cite": null,
+     "url": "https://goffstownnh.gov/DocumentCenter/View/1453/PurchasingPolicyAmended01242022",
+     "read": "checked"
+    },
+    {
+     "id": "policy:goff-grant",
+     "topic": "paper",
+     "text": "Anything paid with a grant needs a purchase order, at any amount.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "ALL purchases that are pre-funded by, or funded through reimbursement by, a grant shall be accompanied by a purchase order",
+     "cite": null,
+     "url": "https://goffstownnh.gov/DocumentCenter/View/1453/PurchasingPolicyAmended01242022",
+     "read": "checked"
+    },
+    {
+     "id": "policy:goff-official",
+     "topic": "paper",
+     "text": "Buying from one of the town's own elected officials takes open bids over $200.",
+     "from": 200,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "no financial transaction to buy or sell goods, commodities, real estate, or other personal property in excess of $200 shall occur without first conducting an open and competitive bid process",
+     "cite": null,
+     "url": "https://goffstownnh.gov/DocumentCenter/View/1453/PurchasingPolicyAmended01242022",
+     "read": "checked"
+    },
+    {
+     "id": "policy:goff-quotes",
+     "topic": "amount",
+     "text": "From $10,000 and under $25,000, it gets three quotes, or shows the co-op's price.",
+     "from": 10000,
+     "above": false,
+     "quotes": 3,
+     "approver": null,
+     "quote": "contact as many vendors as necessary in order to obtain at least three (3) written or verbal quotations for each different item being purchased",
+     "cite": null,
+     "url": "https://goffstownnh.gov/DocumentCenter/View/1453/PurchasingPolicyAmended01242022",
+     "read": "checked"
+    },
+    {
+     "id": "policy:goff-finance",
+     "topic": "approve",
+     "text": "From $10,000, the finance director or town administrator approves too.",
+     "from": 10000,
+     "above": false,
+     "quotes": null,
+     "approver": "Department head, and the finance director or town administrator",
+     "quote": "Department Head, Finance",
+     "cite": null,
+     "url": "https://goffstownnh.gov/DocumentCenter/View/1453/PurchasingPolicyAmended01242022",
+     "read": "checked"
+    },
+    {
+     "id": "policy:goff-formal",
+     "topic": "amount",
+     "text": "At $25,000 or more, the town asks for bids or proposals and opens them in public.",
+     "from": 25000,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "The Department Head, per Appendix A, shall put out to bid or RFP all items over their appropriate level.",
+     "cite": null,
+     "url": "https://goffstownnh.gov/DocumentCenter/View/1453/PurchasingPolicyAmended01242022",
+     "read": "checked"
+    },
+    {
+     "id": "policy:goff-board",
+     "topic": "approve",
+     "text": "At $25,000 or more, the governing board votes. It is the Select Board for most departments, and the library, parks and sewer boards for theirs.",
+     "from": 25000,
+     "above": false,
+     "quotes": null,
+     "approver": "Select Board",
+     "quote": "In all other departments the governing board shall be the Select Board.",
+     "cite": null,
+     "url": "https://goffstownnh.gov/DocumentCenter/View/1453/PurchasingPolicyAmended01242022",
+     "read": "checked"
+    },
+    {
+     "id": "policy:goff-funds",
+     "topic": "paper",
+     "text": "Over $25,000, the finance director first certifies that the money is there.",
+     "from": 25000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "All purchases over $25,000 may only be made after certification by the Finance Director as to the availability of funds.",
+     "cite": null,
+     "url": "https://goffstownnh.gov/DocumentCenter/View/1453/PurchasingPolicyAmended01242022",
+     "read": "checked"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 104123",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "HGACBuy",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the HGACBuy member list",
+       "url": "https://www.hgacbuy.org",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Town of Goffstown Purchasing Policy",
+     "url": "https://goffstownnh.gov/DocumentCenter/View/1453/PurchasingPolicyAmended01242022",
+     "dated": "December 9, 2024",
+     "saved_as": "seed/rules/source/nh-goffstown-purchasing-policy-amended-january-2022.pdf",
+     "read": "checked"
+    }
+   ],
+   "waiting": null,
+   "notes": [
+    "The policy lists its own exceptions: critical technology, one supplier, repairs that start with a diagnosis, emergencies, and repairs only the maker's shops may do. Each needs its own memo.",
+    "The town's link still names the January 2022 edition. The policy it opens was adopted December 9, 2024."
+   ],
+   "missing": [
+    "Which co-ops the town belongs to."
+   ],
+   "law": {
+    "as": "NH municipality",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_ak_matanuska-susitna",
+   "name": "Matanuska-Susitna Borough",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "AK",
+    "kind": "county",
+    "county": "Matanuska Susitna",
+    "metro": null,
+    "people": 117613
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Up to $25,000",
+     "from": 0,
+     "needs": "Three quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $25,000, up to $100,000",
+     "from": 25000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $100,000",
+     "from": 100000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": "Borough Assembly"
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:msb-quotes",
+     "topic": "amount",
+     "text": "Up to $25,000, the borough asks at least three suppliers where it can, by phone or in writing.",
+     "from": null,
+     "above": false,
+     "quotes": 3,
+     "approver": null,
+     "quote": "may be purchased through a Request for Quotations (RFQ) Process, at least three responsible vendors where practicable.",
+     "cite": null,
+     "url": "https://matsugov.us/docs/general/18842/how-to-do-business-with-the-msb-purchasing-division.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:msb-formal",
+     "topic": "amount",
+     "text": "Over $25,000, it asks for formal bids or proposals.",
+     "from": 25000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "Purchasing will issue formal Invitations to Bid (ITB’s) or Requests for Proposals (RFP’s).",
+     "cite": null,
+     "url": "https://matsugov.us/docs/general/18842/how-to-do-business-with-the-msb-purchasing-division.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:msb-assembly",
+     "topic": "approve",
+     "text": "Over $100,000, the Borough Assembly votes on the award.",
+     "from": 100000,
+     "above": true,
+     "quotes": null,
+     "approver": "Borough Assembly",
+     "quote": "over $100,000 will be recommended to the Borough Assembly at the next available assembly meeting",
+     "cite": null,
+     "url": "https://matsugov.us/docs/general/18842/how-to-do-business-with-the-msb-purchasing-division.pdf",
+     "read": "checked"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 100542",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "BuyBoard National",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the BuyBoard National member list",
+       "url": "https://app.buyboard.com/Reports/CurrentCustomers_National.pdf",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "HGACBuy",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the HGACBuy member list",
+       "url": "https://www.hgacbuy.org",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "How to Do Business With the Matanuska-Susitna Borough Purchasing Division",
+     "url": "https://matsugov.us/docs/general/18842/how-to-do-business-with-the-msb-purchasing-division.pdf",
+     "dated": "December 2017",
+     "saved_as": "seed/rules/source/ak-matanuska-susitna-borough-how-to-do-business-with-the-purchasing-division.pdf",
+     "read": "checked"
+    }
+   ],
+   "waiting": null,
+   "notes": [
+    "The guide is from December 2017, and amounts may have gone up since.",
+    "Bids within $2,000 or 5% of each other, whichever is less, can go to a local bidder, depending on where the money comes from."
+   ],
+   "missing": [
+    "The borough's own code, MSB 3.08, which the guide points to.",
+    "Who approves up to $100,000.",
+    "Any rule on co-ops."
+   ],
+   "law": {
+    "as": "AK county",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_ar_little-rock",
+   "name": "City of Little Rock",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "AR",
+    "kind": "municipality",
+    "county": "Out of State",
+    "metro": null,
+    "people": 204774
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Under $5,000",
+     "from": 0,
+     "needs": "No quotes needed",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "From $5,000, up to $25,000",
+     "from": 5000,
+     "needs": "Quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $25,000, up to $35,000",
+     "from": 25000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $35,000, up to $42,921",
+     "from": 35000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": "City manager or mayor"
+    },
+    {
+     "amount": "Over $42,921, up to $50,000",
+     "from": 42921,
+     "needs": "A formal bid",
+     "set_by": [
+      "state",
+      "local"
+     ],
+     "approver": "City manager or mayor"
+    },
+    {
+     "amount": "Over $50,000",
+     "from": 50000,
+     "needs": "A formal bid",
+     "set_by": [
+      "state",
+      "local"
+     ],
+     "approver": "Board of Directors"
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:lr-small",
+     "topic": "amount",
+     "text": "Under $5,000, the city doesn't ask for competing prices.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Purchases $5,000 and up require competitive bidding unless an exemption applies.",
+     "cite": null,
+     "url": "https://littlerock.gov/wp-content/uploads/procurment-policies-and-procedures.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:lr-coop",
+     "topic": "contract",
+     "text": "The city uses state contracts and several co-ops: Sourcewell, OMNIA Partners, NPP, H-GAC and Texas DIR.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "currently utilizes the following partnerships for cooperative procurement",
+     "cite": null,
+     "url": "https://littlerock.gov/wp-content/uploads/procurment-policies-and-procedures.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:lr-quick",
+     "topic": "amount",
+     "text": "From $5,000 and under $25,000, an informal Quick Quote is enough. The guide sets no number of quotes.",
+     "from": 5000,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Procurements of goods and services reasonably estimated to cost less than $25,000 may be procured either by formal process, or an informal Quick Quote.",
+     "cite": null,
+     "url": "https://littlerock.gov/wp-content/uploads/procurment-policies-and-procedures.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:lr-formal",
+     "topic": "amount",
+     "text": "Over $25,000, the city runs a formal bid or asks for proposals.",
+     "from": 25000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "Procurement of goods and services that are reasonably estimated to exceed $25,000 require a formal competitive solicitation process",
+     "cite": null,
+     "url": "https://littlerock.gov/wp-content/uploads/procurment-policies-and-procedures.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:lr-manager",
+     "topic": "approve",
+     "text": "Over $35,000, the city manager or mayor approves.",
+     "from": 35000,
+     "above": true,
+     "quotes": null,
+     "approver": "City manager or mayor",
+     "quote": "Any purchases over $35,000 will need the approval of the City Manager/Mayor.",
+     "cite": null,
+     "url": "https://littlerock.gov/wp-content/uploads/procurment-policies-and-procedures.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:lr-board",
+     "topic": "approve",
+     "text": "Over $50,000, the Board of Directors approves.",
+     "from": 50000,
+     "above": true,
+     "quotes": null,
+     "approver": "Board of Directors",
+     "quote": "Any purchases over $50,000 will need the approval of the Board of Directors.",
+     "cite": null,
+     "url": "https://littlerock.gov/wp-content/uploads/procurment-policies-and-procedures.pdf",
+     "read": "checked"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 32478",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "BuyBoard National",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the BuyBoard National member list",
+       "url": "https://app.buyboard.com/Reports/CurrentCustomers_National.pdf",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "HGACBuy",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the HGACBuy member list",
+       "url": "https://www.hgacbuy.org",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "Choice Partners",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Choice Partners member table",
+       "url": "https://www.choicepartners.org/view-members/",
+       "as_of": "2026-11-14"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "City of Little Rock Purchasing Guidelines",
+     "url": "https://littlerock.gov/wp-content/uploads/procurment-policies-and-procedures.pdf",
+     "dated": "October 2022",
+     "saved_as": "seed/rules/source/ar-little-rock-purchasing-guidelines-october-2022.pdf",
+     "read": "checked"
+    }
+   ],
+   "waiting": null,
+   "notes": [
+    "The two approval amounts are printed in the guide's section on Dell computers. The guide gives no others.",
+    "The guide's own table starts formal bids for goods and services at $50,000, while its text says $25,000. Agora uses the lower one.",
+    "Professional services go through a request for qualifications from $5,000."
+   ],
+   "missing": [
+    "Who approves under $35,000."
+   ],
+   "law": {
+    "as": "AR municipality",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_id_boise-county",
+   "name": "Boise County",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "ID",
+    "kind": "county",
+    "county": "Boise",
+    "metro": null,
+    "people": 8581
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Under $2,500",
+     "from": 0,
+     "needs": "No quotes needed",
+     "set_by": [
+      "local"
+     ],
+     "approver": "Elected official or department head"
+    },
+    {
+     "amount": "Exactly $2,500",
+     "from": 2500,
+     "needs": "Three quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": "Elected official or department head"
+    },
+    {
+     "amount": "Over $2,500, under $50,000",
+     "from": 2500,
+     "needs": "Three quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": "Board of County Commissioners"
+    },
+    {
+     "amount": "From $50,000, under $100,000",
+     "from": 50000,
+     "needs": "Three quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": "Board of County Commissioners"
+    },
+    {
+     "amount": "Exactly $100,000",
+     "from": 100000,
+     "needs": "Three quotes",
+     "set_by": [
+      "state",
+      "local"
+     ],
+     "approver": "Board of County Commissioners"
+    },
+    {
+     "amount": "Over $100,000, up to $250,000",
+     "from": 100000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": "Board of County Commissioners"
+    },
+    {
+     "amount": "Over $250,000",
+     "from": 250000,
+     "needs": "A formal bid",
+     "set_by": [
+      "state",
+      "local"
+     ],
+     "approver": "Board of County Commissioners"
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:boi-small",
+     "topic": "amount",
+     "text": "Under $2,500, competing prices are encouraged and not required.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Evidence of competition is encouraged, but not required, for all purchases less than $2,500.",
+     "cite": null,
+     "url": "https://www.boisecounty.us/wp-content/uploads/2023/01/Res-2023-01-Procurement-Policy-Procedure-Manual.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:boi-head",
+     "topic": "approve",
+     "text": "Up to $2,500, an elected official or department head buys within the budget.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "Elected official or department head",
+     "quote": "may be purchased by the Elected Official/Department Head without Board approval",
+     "cite": null,
+     "url": "https://www.boisecounty.us/wp-content/uploads/2023/01/Res-2023-01-Procurement-Policy-Procedure-Manual.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:boi-coop",
+     "topic": "contract",
+     "text": "With the commissioners' approval, the county may use co-op contracts.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "With approval of the BOCC, the County may purchase goods and services when they are participants in cooperative purchasing agreements",
+     "cite": null,
+     "url": "https://www.boisecounty.us/wp-content/uploads/2023/01/Res-2023-01-Procurement-Policy-Procedure-Manual.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:boi-quotes",
+     "topic": "amount",
+     "text": "At $2,500 or more, the county gets three quotes.",
+     "from": 2500,
+     "above": false,
+     "quotes": 3,
+     "approver": null,
+     "quote": "The Board requires that three (3) quotes be obtained for purchases of $2,500 or greater",
+     "cite": null,
+     "url": "https://www.boisecounty.us/wp-content/uploads/2023/01/Res-2023-01-Procurement-Policy-Procedure-Manual.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:boi-board",
+     "topic": "approve",
+     "text": "Over $2,500, the Board of County Commissioners approves.",
+     "from": 2500,
+     "above": true,
+     "quotes": null,
+     "approver": "Board of County Commissioners",
+     "quote": "Any item with a value or cost equal to or under $2,500, and which is covered through the appropriated budget, may be purchased by the Elected Official/Department Head without Board approval.",
+     "cite": null,
+     "url": "https://www.boisecounty.us/wp-content/uploads/2023/01/Res-2023-01-Procurement-Policy-Procedure-Manual.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:boi-informal",
+     "topic": "amount",
+     "text": "From $50,000 up to $100,000, the county commissioners get at least three informal bids, asked for in writing.",
+     "from": 50000,
+     "above": false,
+     "quotes": 3,
+     "approver": null,
+     "quote": "three (3) informal bids, preferably from vendors",
+     "cite": null,
+     "url": "https://www.boisecounty.us/wp-content/uploads/2023/01/Res-2023-01-Procurement-Policy-Procedure-Manual.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:boi-formal",
+     "topic": "amount",
+     "text": "Over $100,000, the commissioners run a formal sealed bid.",
+     "from": 100000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "Purchases and personal property leases in excess of $100,000 require a formal bid process.",
+     "cite": null,
+     "url": "https://www.boisecounty.us/wp-content/uploads/2023/01/Res-2023-01-Procurement-Policy-Procedure-Manual.pdf",
+     "read": "checked"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 124594",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Boise County Procurement Policy and Procedure Manual, Resolution 2023-01",
+     "url": "https://www.boisecounty.us/wp-content/uploads/2023/01/Res-2023-01-Procurement-Policy-Procedure-Manual.pdf",
+     "dated": "2023",
+     "saved_as": "seed/rules/source/id-boise-county-procurement-policy-and-procedure-manual-2023.pdf",
+     "read": "checked"
+    }
+   ],
+   "waiting": null,
+   "notes": [
+    "Public works have higher steps: informal bids from $50,000 to $200,000, and sealed bids above that.",
+    "The county's copy is a scan, so check a figure against the page before relying on it."
+   ],
+   "missing": [],
+   "law": {
+    "as": "ID county",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_ia_polk-county",
+   "name": "Polk County",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "IA",
+    "kind": "county",
+    "county": "Polk",
+    "metro": null,
+    "people": 516185
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Under $10,000",
+     "from": 0,
+     "needs": "No quotes needed",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "From $10,000, under $50,000",
+     "from": 10000,
+     "needs": "Quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "$50,000 or more",
+     "from": 50000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:polk-micro",
+     "topic": "amount",
+     "text": "Under $10,000, the county may buy without quotes if the price is reasonable.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Micro-purchases may be awarded without soliciting competitive price or rate quotations if Polk County considers the price to be reasonable",
+     "cite": null,
+     "url": "https://www.polkcountyiowa.gov/media/itjlvsob/internal-procurement-policies.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:polk-coop",
+     "topic": "contract",
+     "text": "The county may use another government's current contract without more competition.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "The County may utilize a current contract issued by another governmental agency to make a purchase without further competition.",
+     "cite": null,
+     "url": "https://www.polkcountyiowa.gov/media/itjlvsob/internal-procurement-policies.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:polk-quotes",
+     "topic": "amount",
+     "text": "From $10,000 and under $50,000, it gets informal quotes.",
+     "from": 10000,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Informal Procurement Methods may be used for small purchases of property and services including Professional Services, costing between $10,000 and $49,999.",
+     "cite": null,
+     "url": "https://www.polkcountyiowa.gov/media/itjlvsob/internal-procurement-policies.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:polk-formal",
+     "topic": "amount",
+     "text": "At $50,000 or more, the county runs a formal bid. For public improvements the line is $100,000.",
+     "from": 50000,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "shall be used for the purchase of any property or service costing $50,000 or more ($100,000 for Public Improvement projects)",
+     "cite": null,
+     "url": "https://www.polkcountyiowa.gov/media/itjlvsob/internal-procurement-policies.pdf",
+     "read": "checked"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 160349",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "BuyBoard National",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the BuyBoard National member list",
+       "url": "https://app.buyboard.com/Reports/CurrentCustomers_National.pdf",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Polk County Internal Procurement Policies",
+     "url": "https://www.polkcountyiowa.gov/media/itjlvsob/internal-procurement-policies.pdf",
+     "dated": "June 2023",
+     "saved_as": "seed/rules/source/ia-polk-county-internal-procurement-policies.pdf",
+     "read": "checked"
+    }
+   ],
+   "waiting": null,
+   "notes": [
+    "County purchasing cards stop at $5,000 unless a department head has a higher limit approved."
+   ],
+   "missing": [
+    "Who approves at each amount."
+   ],
+   "law": {
+    "as": "IA county",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_mt_billings",
+   "name": "City of Billings",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "MT",
+    "kind": "municipality",
+    "county": "Yellowstone",
+    "metro": null,
+    "people": 121483
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Under $10,000",
+     "from": 0,
+     "needs": "No quotes needed",
+     "set_by": [
+      "local"
+     ],
+     "approver": "Purchasing agent, and the finance director from $1,000"
+    },
+    {
+     "amount": "From $10,000, under $25,000",
+     "from": 10000,
+     "needs": "No quotes needed",
+     "set_by": [
+      "local"
+     ],
+     "approver": "City administrator"
+    },
+    {
+     "amount": "From $25,000, up to $80,000",
+     "from": 25000,
+     "needs": "Three quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": "City administrator"
+    },
+    {
+     "amount": "Over $80,000",
+     "from": 80000,
+     "needs": "A formal bid",
+     "set_by": [
+      "state",
+      "local"
+     ],
+     "approver": "City Council"
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:bil-small",
+     "topic": "amount",
+     "text": "Under $25,000, the city doesn't usually need quotes.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Procurement of less than $25,000 generally does not require price quotes or bids",
+     "cite": null,
+     "url": "https://billingsmt.gov/DocumentCenter/View/53808/2025-PURCHASING-PROCEDURES",
+     "read": "checked"
+    },
+    {
+     "id": "policy:bil-agent",
+     "topic": "approve",
+     "text": "The purchasing agent approves a purchase order. The finance director joins from $1,000.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "Purchasing agent, and the finance director from $1,000",
+     "quote": "$1,000 to $9,999.99 → Department Designee → Purchasing Agent → Finance Director",
+     "cite": null,
+     "url": "https://billingsmt.gov/DocumentCenter/View/53808/2025-PURCHASING-PROCEDURES",
+     "read": "checked"
+    },
+    {
+     "id": "policy:bil-coop",
+     "topic": "contract",
+     "text": "The city may use state contracts without more competition, and co-ops it belongs to, such as NASPO ValuePoint, Sourcewell and OMNIA Partners.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "City staff may utilize term contracts listed by the State without further competition. However, Council approval and a contract may still be required.",
+     "cite": null,
+     "url": "https://billingsmt.gov/DocumentCenter/View/53808/2025-PURCHASING-PROCEDURES",
+     "read": "checked"
+    },
+    {
+     "id": "policy:bil-admin",
+     "topic": "approve",
+     "text": "At $10,000 or more, the city administrator approves the purchase order too.",
+     "from": 10000,
+     "above": false,
+     "quotes": null,
+     "approver": "City administrator",
+     "quote": "$10,000 and above → Department Designee → Purchasing Agent → Finance Director→City Administrator",
+     "cite": null,
+     "url": "https://billingsmt.gov/DocumentCenter/View/53808/2025-PURCHASING-PROCEDURES",
+     "read": "checked"
+    },
+    {
+     "id": "policy:bil-quotes",
+     "topic": "amount",
+     "text": "From $25,000 and under $80,000, it gets three written quotes.",
+     "from": 25000,
+     "above": false,
+     "quotes": 3,
+     "approver": null,
+     "quote": "Procurement from $25,000 to $79,999.99 for goods, construction, etc. (other than what is outlined below), require three (3) written quotes.",
+     "cite": null,
+     "url": "https://billingsmt.gov/DocumentCenter/View/53808/2025-PURCHASING-PROCEDURES",
+     "read": "checked"
+    },
+    {
+     "id": "policy:bil-contract",
+     "topic": "paper",
+     "text": "Services over $25,000 need a written contract.",
+     "from": 25000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "Written contracts are required for all services in excess of $25,000.",
+     "cite": null,
+     "url": "https://billingsmt.gov/DocumentCenter/View/53808/2025-PURCHASING-PROCEDURES",
+     "read": "checked"
+    },
+    {
+     "id": "policy:bil-formal",
+     "topic": "amount",
+     "text": "Over $80,000, the city takes sealed bids.",
+     "from": 80000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "in excess of $80,000, requires a competitive, sealed bid process",
+     "cite": null,
+     "url": "https://billingsmt.gov/DocumentCenter/View/53808/2025-PURCHASING-PROCEDURES",
+     "read": "checked"
+    },
+    {
+     "id": "policy:bil-council",
+     "topic": "approve",
+     "text": "The City Council approves the award of a sealed bid.",
+     "from": 80000,
+     "above": true,
+     "quotes": null,
+     "approver": "City Council",
+     "quote": "The bid award recommendation is submitted to City Council for final approval.",
+     "cite": null,
+     "url": "https://billingsmt.gov/DocumentCenter/View/53808/2025-PURCHASING-PROCEDURES",
+     "read": "checked"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 18488",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "City of Billings Purchasing Procedures",
+     "url": "https://billingsmt.gov/DocumentCenter/View/53808/2025-PURCHASING-PROCEDURES",
+     "dated": "June 19, 2025",
+     "saved_as": "seed/rules/source/mt-billings-purchasing-procedures-2025.pdf",
+     "read": "checked"
+    }
+   ],
+   "waiting": null,
+   "notes": [
+    "Professional services can be negotiated directly up to $49,999.99. Above that, the city asks for proposals or qualifications."
+   ],
+   "missing": [],
+   "law": {
+    "as": "MT municipality",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_mt_yellowstone-county",
+   "name": "Yellowstone County",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "MT",
+    "kind": "county",
+    "county": "Yellowstone",
+    "metro": null,
+    "people": 171583
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Up to $50,000",
+     "from": 0,
+     "needs": "Not on file: ask purchasing",
+     "set_by": [],
+     "approver": null
+    },
+    {
+     "amount": "Over $50,000, up to $80,000",
+     "from": 50000,
+     "needs": "Not on file: ask purchasing",
+     "set_by": [],
+     "approver": "Board of County Commissioners"
+    },
+    {
+     "amount": "Over $80,000",
+     "from": 80000,
+     "needs": "A formal bid",
+     "set_by": [
+      "state",
+      "local"
+     ],
+     "approver": "Board of County Commissioners"
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:yel-coop",
+     "topic": "contract",
+     "text": "The county may buy from a government's contract without bidding, as Montana law allows. Staff can't go over their own approval limits.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "an agreement for Cooperative Purchasing may be entered into without procurement with",
+     "cite": null,
+     "url": "https://www.yellowstonecountymt.gov/BOCCDocs/2025/BOCCREG/20251230_1525/15899_Yellowstone_County_Purchasing_Policy_25-139.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:yel-rte",
+     "topic": "paper",
+     "text": "Equipment of $5,000 or more that lasts a year needs a request to expend.",
+     "from": 5000,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "for all requests (costing $5,000 or more with a useful life of at least one year)",
+     "cite": null,
+     "url": "https://www.yellowstonecountymt.gov/BOCCDocs/2025/BOCCREG/20251230_1525/15899_Yellowstone_County_Purchasing_Policy_25-139.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:yel-sole",
+     "topic": "paper",
+     "text": "Over $10,000 with no bid or proposals, the department fills in a sole source form.",
+     "from": 10000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "if the purchase of goods/services exceeds $10,000, and no competitive bid or proposal process is used, a Sole Source Procurement Justification Form",
+     "cite": null,
+     "url": "https://www.yellowstonecountymt.gov/BOCCDocs/2025/BOCCREG/20251230_1525/15899_Yellowstone_County_Purchasing_Policy_25-139.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:yel-board",
+     "topic": "approve",
+     "text": "Over $50,000, the Board of County Commissioners approves.",
+     "from": 50000,
+     "above": true,
+     "quotes": null,
+     "approver": "Board of County Commissioners",
+     "quote": "Any individual expenditures exceeding $50,000 shall be submitted to the Board of County Commissioners for approval.",
+     "cite": null,
+     "url": "https://www.yellowstonecountymt.gov/BOCCDocs/2025/BOCCREG/20251230_1525/15899_Yellowstone_County_Purchasing_Policy_25-139.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:yel-formal",
+     "topic": "amount",
+     "text": "Over $80,000, the county follows Montana's bidding law.",
+     "from": 80000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "Purchases exceeding $80,000, in line with MCA limits.",
+     "cite": null,
+     "url": "https://www.yellowstonecountymt.gov/BOCCDocs/2025/BOCCREG/20251230_1525/15899_Yellowstone_County_Purchasing_Policy_25-139.pdf",
+     "read": "checked"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 9211",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Yellowstone County Purchasing Policy 25-139",
+     "url": "https://www.yellowstonecountymt.gov/BOCCDocs/2025/BOCCREG/20251230_1525/15899_Yellowstone_County_Purchasing_Policy_25-139.pdf",
+     "dated": "December 30, 2025",
+     "saved_as": "seed/rules/source/mt-yellowstone-county-purchasing-policy-25-139-2025.pdf",
+     "read": "checked"
+    }
+   ],
+   "waiting": null,
+   "notes": [
+    "For a building project the commissioners already approved, the finance director may approve up to $50,000."
+   ],
+   "missing": [
+    "Whether the county asks for quotes under $80,000."
+   ],
+   "law": {
+    "as": "MT county",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_mt_missoula-county",
+   "name": "Missoula County",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "MT",
+    "kind": "county",
+    "county": "Missoula",
+    "metro": null,
+    "people": 122546
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Up to $20,000",
+     "from": 0,
+     "needs": "No quotes needed",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $20,000, up to $40,000",
+     "from": 20000,
+     "needs": "Three quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $40,000, up to $80,000",
+     "from": 40000,
+     "needs": "Three quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $80,000",
+     "from": 80000,
+     "needs": "A formal bid",
+     "set_by": [
+      "state",
+      "local"
+     ],
+     "approver": null
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:mis-small",
+     "topic": "amount",
+     "text": "Under $20,000, the department chooses how to buy, from a reputable county vendor.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "For purchases of goods and services less than $20,000, any purchasing technique may be used that best meets the needs of a department.",
+     "cite": null,
+     "url": "https://www.missoulacounty.us/media/yi4p4wko/purchasing-policy-20222.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:mis-quotes",
+     "topic": "amount",
+     "text": "Over $20,000 and under $40,000, it gets written quotes from at least three suppliers.",
+     "from": 20000,
+     "above": true,
+     "quotes": 3,
+     "approver": null,
+     "quote": "For purchases of goods or services more than $20,000 but less than $40,000, a written quote process is used.",
+     "cite": null,
+     "url": "https://www.missoulacounty.us/media/yi4p4wko/purchasing-policy-20222.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:mis-sole",
+     "topic": "paper",
+     "text": "Over $20,000 from a single source, the county auditor approves a form first.",
+     "from": 20000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "For sole source purchases over $20,000, the department shall complete a sole source justification form prior to purchase and submit it to the County Auditor for approval.",
+     "cite": null,
+     "url": "https://www.missoulacounty.us/media/yi4p4wko/purchasing-policy-20222.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:mis-limited",
+     "topic": "amount",
+     "text": "Over $40,000 and under $80,000, it writes out what it needs and asks at least three suppliers.",
+     "from": 40000,
+     "above": true,
+     "quotes": 3,
+     "approver": null,
+     "quote": "A limited solicitation process is used for the procurement of goods and services greater than $40,000 but less than $80,000",
+     "cite": null,
+     "url": "https://www.missoulacounty.us/media/yi4p4wko/purchasing-policy-20222.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:mis-formal",
+     "topic": "amount",
+     "text": "Over $80,000, the county invites bids.",
+     "from": 80000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "For procurement of goods, services, and equipment greater than $80,000 where vendor selection is determined primarily on price",
+     "cite": null,
+     "url": "https://www.missoulacounty.us/media/yi4p4wko/purchasing-policy-20222.pdf",
+     "read": "checked"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 5536",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Missoula County Purchasing Policy 2022-2",
+     "url": "https://www.missoulacounty.us/media/yi4p4wko/purchasing-policy-20222.pdf",
+     "dated": "April 12, 2022",
+     "saved_as": "seed/rules/source/mt-missoula-county-purchasing-policy-2022.pdf",
+     "read": "checked"
+    }
+   ],
+   "waiting": null,
+   "notes": [],
+   "missing": [
+    "Who approves at each amount.",
+    "Any rule on co-ops."
+   ],
+   "law": {
+    "as": "MT county",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_nm_albuquerque",
+   "name": "City of Albuquerque",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "NM",
+    "kind": "municipality",
+    "county": "Out of State",
+    "metro": null,
+    "people": 560326
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Up to $10,000",
+     "from": 0,
+     "needs": "No quotes needed",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $10,000, up to $20,000",
+     "from": 10000,
+     "needs": "Three quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $20,000, up to $60,000",
+     "from": 20000,
+     "needs": "Three quotes",
+     "set_by": [
+      "state",
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $60,000, up to $100,000",
+     "from": 60000,
+     "needs": "Three quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $100,000",
+     "from": 100000,
+     "needs": "A formal bid",
+     "set_by": [
+      "state",
+      "local"
+     ],
+     "approver": null
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:abq-small",
+     "topic": "amount",
+     "text": "Up to $10,000, the department buys a one-time need itself after checking prices.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Is the purchase a one-time purchase under $10,000? You can use the small purchase method.",
+     "cite": null,
+     "url": "https://www.cabq.gov/dfa/documents/city-of-albuquerque-procurement-manual_final-oct2025.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:abq-coop",
+     "topic": "contract",
+     "text": "The city may use another public contract or a co-op's when the price is as good or better.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Goods or services may be purchased from an entity under a contract with a public agency or cooperative procurement agency at prices that are equal or better",
+     "cite": null,
+     "url": "https://www.cabq.gov/dfa/documents/city-of-albuquerque-procurement-manual_final-oct2025.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:abq-quotes",
+     "topic": "amount",
+     "text": "Over $10,000 and up to $100,000, it gets at least three quotes.",
+     "from": 10000,
+     "above": true,
+     "quotes": 3,
+     "approver": null,
+     "quote": "A minimum of three quotes shall be obtained.",
+     "cite": null,
+     "url": "https://www.cabq.gov/dfa/documents/city-of-albuquerque-procurement-manual_final-oct2025.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:abq-formal",
+     "topic": "amount",
+     "text": "Over $100,000, the city takes sealed bids or proposals.",
+     "from": 100000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "Items over the RFQ limits as defined in § 5-5-28 of the Ordinance shall be made by competitive sealed bid.",
+     "cite": null,
+     "url": "https://www.cabq.gov/dfa/documents/city-of-albuquerque-procurement-manual_final-oct2025.pdf",
+     "read": "checked"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 39619",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "BuyBoard National",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the BuyBoard National member list",
+       "url": "https://app.buyboard.com/Reports/CurrentCustomers_National.pdf",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "HGACBuy",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the HGACBuy member list",
+       "url": "https://www.hgacbuy.org",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "Choice Partners",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Choice Partners member table",
+       "url": "https://www.choicepartners.org/view-members/",
+       "as_of": "2026-11-14"
+      }
+     }
+    },
+    {
+     "name": "1GPA",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the 1GPA member list, an old copy",
+       "url": "https://1gpa.org/about-us/faq/",
+       "as_of": "2023-08-28"
+      }
+     }
+    },
+    {
+     "name": "E&I Cooperative Services",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the E&I member directory",
+       "url": "https://www.eandi.org/member-center/member-locator/",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "City of Albuquerque Procurement Manual",
+     "url": "https://www.cabq.gov/dfa/documents/city-of-albuquerque-procurement-manual_final-oct2025.pdf",
+     "dated": "October 2025",
+     "saved_as": "seed/rules/source/nm-albuquerque-procurement-manual-2025.pdf",
+     "read": "checked"
+    }
+   ],
+   "waiting": null,
+   "notes": [
+    "The city is home rule and says its own ordinance replaces New Mexico's Procurement Code.",
+    "Professional and technical services under $100,000 can be contracted without competition."
+   ],
+   "missing": [
+    "Who approves at each amount. The manual sends a single-source purchase over the ordinance's limit to the City Council, and doesn't give that amount."
+   ],
+   "law": {
+    "as": "NM municipality",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_nm_santa-fe",
+   "name": "City of Santa Fe",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "NM",
+    "kind": "municipality",
+    "county": "Out of State",
+    "metro": null,
+    "people": 90551
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Up to $20,000",
+     "from": 0,
+     "needs": "One quote",
+     "set_by": [
+      "local"
+     ],
+     "approver": "City manager"
+    },
+    {
+     "amount": "Over $20,000, up to $60,000",
+     "from": 20000,
+     "needs": "Three quotes",
+     "set_by": [
+      "state",
+      "local"
+     ],
+     "approver": "City manager"
+    },
+    {
+     "amount": "Over $60,000",
+     "from": 60000,
+     "needs": "A formal bid",
+     "set_by": [
+      "state",
+      "local"
+     ],
+     "approver": "Governing Body"
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:sfe-one",
+     "topic": "amount",
+     "text": "Up to $20,000 before tax, the department gets one written quote.",
+     "from": null,
+     "above": false,
+     "quotes": 1,
+     "approver": null,
+     "quote": "shall submit one (1) valid written quote (best obtainable) for issuance of a direct purchase order",
+     "cite": null,
+     "url": "https://santafenm.gov/2020_Procurement_Manual.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:sfe-manager",
+     "topic": "approve",
+     "text": "The city manager can approve up to $60,000.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "City manager",
+     "quote": "For purchases that exceed the approval authority for the City Manager, above $60,000",
+     "cite": null,
+     "url": "https://santafenm.gov/2020_Procurement_Manual.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:sfe-coop",
+     "topic": "contract",
+     "text": "The city may use existing contracts, federal supply contracts among them, but not for professional services.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "The City may contract for goods, services or construction using existing contracts as follows with the exception of professional services",
+     "cite": null,
+     "url": "https://santafenm.gov/2020_Procurement_Manual.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:sfe-three",
+     "topic": "amount",
+     "text": "Over $20,000 and up to $60,000, it gets at least three written quotes.",
+     "from": 20000,
+     "above": true,
+     "quotes": 3,
+     "approver": null,
+     "quote": "above $20,000 and up to $60,000, not including gross receipts taxes, the Requesting Department shall obtain at least three (3) valid written quotes",
+     "cite": null,
+     "url": "https://santafenm.gov/2020_Procurement_Manual.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:sfe-formal",
+     "topic": "amount",
+     "text": "Over $60,000, the city asks for formal proposals.",
+     "from": 60000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "construction over $60,000 the Requesting Department, upon determination from the Central Purchasing Office, shall solicit a formal request for proposal before entering into a contract",
+     "cite": null,
+     "url": "https://santafenm.gov/2020_Procurement_Manual.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:sfe-body",
+     "topic": "approve",
+     "text": "Over $60,000, the Governing Body approves.",
+     "from": 60000,
+     "above": true,
+     "quotes": null,
+     "approver": "Governing Body",
+     "quote": "Any amount exceeding the purchase amount permitted for the City Manager’s approval must be approved by the Governing Body",
+     "cite": null,
+     "url": "https://santafenm.gov/2020_Procurement_Manual.pdf",
+     "read": "checked"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 97348",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "BuyBoard National",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the BuyBoard National member list",
+       "url": "https://app.buyboard.com/Reports/CurrentCustomers_National.pdf",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "HGACBuy",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the HGACBuy member list",
+       "url": "https://www.hgacbuy.org",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "City of Santa Fe Procurement Manual",
+     "url": "https://santafenm.gov/2020_Procurement_Manual.pdf",
+     "dated": "2020",
+     "saved_as": "seed/rules/source/nm-santa-fe-procurement-manual-2020.pdf",
+     "read": "checked"
+    }
+   ],
+   "waiting": null,
+   "notes": [
+    "The sentence on the Governing Body sits in the manual's section on emergencies. Its section on contracts sets the same $60,000 line."
+   ],
+   "missing": [
+    "A newer edition. This one is from 2020."
+   ],
+   "law": {
+    "as": "NM municipality",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_ks_sedgwick-county",
+   "name": "Sedgwick County",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "KS",
+    "kind": "county",
+    "county": "Sedgwick",
+    "metro": null,
+    "people": 536081
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Under $10,000",
+     "from": 0,
+     "needs": "No quotes needed",
+     "set_by": [
+      "local"
+     ],
+     "approver": "Division director"
+    },
+    {
+     "amount": "From $10,000, under $25,000",
+     "from": 10000,
+     "needs": "Quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": "Division director"
+    },
+    {
+     "amount": "$25,000 or more",
+     "from": 25000,
+     "needs": "A formal bid",
+     "set_by": [
+      "state",
+      "local"
+     ],
+     "approver": "Division director"
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:sgw-small",
+     "topic": "amount",
+     "text": "Under $10,000 for a one-time need, the county buys on the open market.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "may be made without competition on the open market by any County employee upon pre-approval of his or her Division Director",
+     "cite": null,
+     "url": "https://sedgwickcounty.org/media/66401/2401-charter-68-purchasing-and-contracting-procedures.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:sgw-director",
+     "topic": "approve",
+     "text": "The division director approves under $10,000 beforehand.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "Division director",
+     "quote": "upon pre-approval of his or her Division Director",
+     "cite": null,
+     "url": "https://sedgwickcounty.org/media/66401/2401-charter-68-purchasing-and-contracting-procedures.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:sgw-coop",
+     "topic": "contract",
+     "text": "The county may use other governments' contracts and groups of governments when that serves it best.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "when it is in the best interest of the County to purchase supplies, services and equipment from contracts and agreement of other governmental agencies or consortiums thereof",
+     "cite": null,
+     "url": "https://sedgwickcounty.org/media/66401/2401-charter-68-purchasing-and-contracting-procedures.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:sgw-informal",
+     "topic": "amount",
+     "text": "From $10,000 and under $25,000, it offers the purchase publicly by informal bid or request for quotes.",
+     "from": 10000,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Purchases between $10,000 and $24,999.99 shall be offered by means of an RFQ/informal bid/proposal process",
+     "cite": null,
+     "url": "https://sedgwickcounty.org/media/66401/2401-charter-68-purchasing-and-contracting-procedures.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:sgw-formal",
+     "topic": "amount",
+     "text": "At $25,000 or more, it takes sealed bids or proposals.",
+     "from": 25000,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Purchases of $25,000 or more shall be offered by means of a sealed bid/proposal process",
+     "cite": null,
+     "url": "https://sedgwickcounty.org/media/66401/2401-charter-68-purchasing-and-contracting-procedures.pdf",
+     "read": "checked"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 3103",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "BuyBoard National",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the BuyBoard National member list",
+       "url": "https://app.buyboard.com/Reports/CurrentCustomers_National.pdf",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "HGACBuy",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the HGACBuy member list",
+       "url": "https://www.hgacbuy.org",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "Choice Partners",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Choice Partners member table",
+       "url": "https://www.choicepartners.org/view-members/",
+       "as_of": "2026-11-14"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Sedgwick County Charter Resolution 68, Purchasing and Contracting Procedures",
+     "url": "https://sedgwickcounty.org/media/66401/2401-charter-68-purchasing-and-contracting-procedures.pdf",
+     "dated": "April 10, 2017",
+     "saved_as": "seed/rules/source/ks-sedgwick-county-purchasing-and-contracting-procedures-charter-resolution-68-2017.pdf",
+     "read": "checked"
+    }
+   ],
+   "waiting": null,
+   "notes": [
+    "The county opted out of parts of Kansas's county bidding law by this charter resolution."
+   ],
+   "missing": [
+    "A newer edition. This one took effect April 10, 2017.",
+    "Who approves from $10,000. The resolution sends bids to a Bid Board and the county commissioners."
+   ],
+   "law": {
+    "as": "KS county",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_sc_charleston-county",
+   "name": "Charleston County",
+   "also_called": [
+    "Charleston County Government"
+   ],
+   "jurisdiction": {
+    "state": "SC",
+    "kind": "county",
+    "county": "Charleston",
+    "metro": null,
+    "people": 431001
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Up to $100,000",
+     "from": 0,
+     "needs": "Not on file: ask purchasing",
+     "set_by": [],
+     "approver": null
+    },
+    {
+     "amount": "Over $100,000",
+     "from": 100000,
+     "needs": "Not on file: ask purchasing",
+     "set_by": [],
+     "approver": "County Council, for equipment and construction"
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:chs-coop",
+     "topic": "contract",
+     "text": "The county may use co-op contracts, and South Carolina's own.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "may participate in, sponsor, conduct or administer a cooperative purchasing agreement for the procurement of supplies, services, or construction with one or more public procurement units",
+     "cite": null,
+     "url": "https://charlestoncounty.org/departments/procurement/files/ProcurementOrdinance.pdf?v2",
+     "read": "checked"
+    },
+    {
+     "id": "policy:chs-council",
+     "topic": "approve",
+     "text": "Over $100,000 for one piece of equipment or a construction project, the County Council approves.",
+     "from": 100000,
+     "above": true,
+     "quotes": null,
+     "approver": "County Council, for equipment and construction",
+     "quote": "Bids exceeding $100,000.00 on all single items of capital goods or construction projects (to be performed by outside contractors), shall be subject to review and approval by county council.",
+     "cite": null,
+     "url": "https://charlestoncounty.org/departments/procurement/files/ProcurementOrdinance.pdf?v2",
+     "read": "checked"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 18240",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "BuyBoard National",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the BuyBoard National member list",
+       "url": "https://app.buyboard.com/Reports/CurrentCustomers_National.pdf",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "HGACBuy",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the HGACBuy member list",
+       "url": "https://www.hgacbuy.org",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Charleston County Procurement Ordinance",
+     "url": "https://charlestoncounty.org/departments/procurement/files/ProcurementOrdinance.pdf?v2",
+     "dated": "May 10, 2022",
+     "saved_as": "seed/rules/source/sc-charleston-county-charleston-county-procurement-ordinance-2022.pdf",
+     "read": "checked"
+    }
+   ],
+   "waiting": null,
+   "notes": [],
+   "missing": [
+    "The county's small purchase amount and when bidding starts. The ordinance leaves both to its regulations.",
+    "Who approves other purchases."
+   ],
+   "law": {
+    "as": "SC county",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_wy_cheyenne",
+   "name": "City of Cheyenne",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "WY",
+    "kind": "municipality",
+    "county": "Laramie",
+    "metro": null,
+    "people": 65704
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Under $10,000",
+     "from": 0,
+     "needs": "No quotes needed",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "From $10,000, under $75,000",
+     "from": 10000,
+     "needs": "Three quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "$75,000 or more",
+     "from": 75000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": "Governing Body"
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:chy-small",
+     "topic": "amount",
+     "text": "Under $10,000, the department looks for the best price it can.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "It is each department’s responsibility to make every effort to obtain the best price possible for any expenditure of public funds.",
+     "cite": null,
+     "url": "https://www.cheyennecity.org/files/sharedassets/public/v/1/departments/city-treasurer/purchasing/city-of-cheyenne-purchasing-policy.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:chy-quotes",
+     "topic": "amount",
+     "text": "From $10,000 and under $75,000, it gets three quotes.",
+     "from": 10000,
+     "above": false,
+     "quotes": 3,
+     "approver": null,
+     "quote": "There is a $10,000.00 to $74,999.99 limit for which departments may purchase goods and services with three (3) competitive price quotes.",
+     "cite": null,
+     "url": "https://www.cheyennecity.org/files/sharedassets/public/v/1/departments/city-treasurer/purchasing/city-of-cheyenne-purchasing-policy.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:chy-po",
+     "topic": "paper",
+     "text": "From $10,000, the city issues a purchase order.",
+     "from": 10000,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "The award of goods or services from $10,000.00 to $74,999.99 shall be encumbered via a City of Cheyenne issued Purchase Order.",
+     "cite": null,
+     "url": "https://www.cheyennecity.org/files/sharedassets/public/v/1/departments/city-treasurer/purchasing/city-of-cheyenne-purchasing-policy.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:chy-formal",
+     "topic": "amount",
+     "text": "At $75,000 or more, the city advertises for bids.",
+     "from": 75000,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Purchases of goods and services less than $75,000.00 do not require formally advertised bids",
+     "cite": null,
+     "url": "https://www.cheyennecity.org/files/sharedassets/public/v/1/departments/city-treasurer/purchasing/city-of-cheyenne-purchasing-policy.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:chy-council",
+     "topic": "approve",
+     "text": "The Governing Body approves the award of a bid.",
+     "from": 75000,
+     "above": false,
+     "quotes": null,
+     "approver": "Governing Body",
+     "quote": "After Governing Body approval of the award of a bid, a requisition shall be entered",
+     "cite": null,
+     "url": "https://www.cheyennecity.org/files/sharedassets/public/v/1/departments/city-treasurer/purchasing/city-of-cheyenne-purchasing-policy.pdf",
+     "read": "checked"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 1954",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "City of Cheyenne Purchasing Policy",
+     "url": "https://www.cheyennecity.org/files/sharedassets/public/v/1/departments/city-treasurer/purchasing/city-of-cheyenne-purchasing-policy.pdf",
+     "dated": "May 2023",
+     "saved_as": "seed/rules/source/wy-cheyenne-purchasing-policy.pdf",
+     "read": "checked"
+    }
+   ],
+   "waiting": null,
+   "notes": [
+    "New motor vehicles need the Governing Body's approval at any amount."
+   ],
+   "missing": [
+    "Who approves under $75,000.",
+    "Any rule on co-ops."
+   ],
+   "law": {
+    "as": "WY municipality",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_nm_albuquerque-bernalillo-county-water-utility-authority",
+   "name": "Albuquerque Bernalillo County Water Utility Authority",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "NM",
+    "kind": "special_district",
+    "county": "BERNALILLO COUNTY",
+    "metro": null,
+    "people": null
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Up to $20,000",
+     "from": 0,
+     "needs": "No quotes needed",
+     "set_by": [
+      "local"
+     ],
+     "approver": "Executive director"
+    },
+    {
+     "amount": "Over $20,000, up to $60,000",
+     "from": 20000,
+     "needs": "Three quotes",
+     "set_by": [
+      "state",
+      "local"
+     ],
+     "approver": "Executive director"
+    },
+    {
+     "amount": "Over $60,000, up to $100,000",
+     "from": 60000,
+     "needs": "Three quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": "Executive director"
+    },
+    {
+     "amount": "Over $100,000, up to $500,000",
+     "from": 100000,
+     "needs": "A formal bid",
+     "set_by": [
+      "state",
+      "local"
+     ],
+     "approver": "Executive director"
+    },
+    {
+     "amount": "Over $500,000",
+     "from": 500000,
+     "needs": "A formal bid",
+     "set_by": [
+      "state",
+      "local"
+     ],
+     "approver": "Governing board"
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:abw-small",
+     "topic": "amount",
+     "text": "Up to $20,000 before tax, the authority buys at the best price it can get.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "based upon the Best Obtainable Price",
+     "cite": null,
+     "url": "https://www.abcwua.org/wp-content/uploads/Builders_Info/Water_Authority_Purchasing_Rules_Eff070118.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:abw-director",
+     "topic": "approve",
+     "text": "The executive director or someone they name approves up to $500,000.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "Executive director",
+     "quote": "All other purchases shall be approved by the Executive Director or his/her designee",
+     "cite": null,
+     "url": "https://www.abcwua.org/wp-content/uploads/Builders_Info/Water_Authority_Purchasing_Rules_Eff070118.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:abw-coop",
+     "topic": "contract",
+     "text": "The authority can use another public agency’s or a co-op’s contract that was competed under that agency’s rules, and state price agreements.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "at a current Contract price obtained by any other public agency, Local Public Body, External Procurement Unit or cooperative purchasing agency using competitive solicitation processes",
+     "cite": null,
+     "url": "https://www.abcwua.org/wp-content/uploads/Builders_Info/Water_Authority_Purchasing_Rules_Eff070118.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:abw-quotes",
+     "topic": "amount",
+     "text": "Over $20,000 and up to $100,000, it asks at least three businesses in writing.",
+     "from": 20000,
+     "above": true,
+     "quotes": 3,
+     "approver": null,
+     "quote": "no fewer than three businesses shall be solicited via written requests",
+     "cite": null,
+     "url": "https://www.abcwua.org/wp-content/uploads/Builders_Info/Water_Authority_Purchasing_Rules_Eff070118.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:abw-pro",
+     "topic": "paper",
+     "text": "Professional services can be bought at the best price up to $80,000. Engineers and architects follow their own steps.",
+     "from": 80000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "may procure Professional Services having a value not exceeding $80,000",
+     "cite": null,
+     "url": "https://www.abcwua.org/wp-content/uploads/Builders_Info/Water_Authority_Purchasing_Rules_Eff070118.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:abw-formal",
+     "topic": "amount",
+     "text": "Its small purchase steps stop at $100,000. Above that, it takes sealed bids or proposals.",
+     "from": 100000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "having a value not exceeding $100,000, excluding applicable state and local gross receipts taxes, in accordance with the applicable small purchase rules",
+     "cite": null,
+     "url": "https://www.abcwua.org/wp-content/uploads/Builders_Info/Water_Authority_Purchasing_Rules_Eff070118.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:abw-board",
+     "topic": "approve",
+     "text": "The authority’s board approves any purchase over $500,000.",
+     "from": 500000,
+     "above": true,
+     "quotes": null,
+     "approver": "Governing board",
+     "quote": "in an amount exceeding $500,000",
+     "cite": null,
+     "url": "https://www.abcwua.org/wp-content/uploads/Builders_Info/Water_Authority_Purchasing_Rules_Eff070118.pdf",
+     "read": "checked"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 110202",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "BuyBoard National",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the BuyBoard National member list",
+       "url": "https://app.buyboard.com/Reports/CurrentCustomers_National.pdf",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "HGACBuy",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the HGACBuy member list",
+       "url": "https://www.hgacbuy.org",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Albuquerque Bernalillo County Water Utility Authority Purchasing Rules",
+     "url": "https://www.abcwua.org/wp-content/uploads/Builders_Info/Water_Authority_Purchasing_Rules_Eff070118.pdf",
+     "dated": "July 1, 2018",
+     "saved_as": "seed/rules/source/nm-albuquerque-bernalillo-county-water-purchasing-rules-2018.pdf",
+     "read": "checked"
+    }
+   ],
+   "waiting": null,
+   "notes": [
+    "It can also buy at or below a supplier’s federal schedule price if the supplier agrees in writing (section 2-371)."
+   ],
+   "missing": [
+    "A newer edition. This one took effect July 1, 2018."
+   ],
+   "law": {
+    "as": "NM special_district",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  }
+ ]
+}

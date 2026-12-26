@@ -1,0 +1,520 @@
+{
+ "metro": "Salt Lake City",
+ "agencies": [
+  {
+   "id": "gov_ut_salt-lake-county",
+   "name": "Salt Lake County",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "UT",
+    "kind": "county",
+    "county": "Salt Lake",
+    "metro": "Salt Lake City",
+    "people": 1216274
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Up to $5,000",
+     "from": 0,
+     "needs": "No quotes needed",
+     "set_by": [
+      "local"
+     ],
+     "approver": "Mayor or a delegate"
+    },
+    {
+     "amount": "Over $5,000, up to $50,000",
+     "from": 5000,
+     "needs": "Three quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": "Mayor or a delegate"
+    },
+    {
+     "amount": "Over $50,000",
+     "from": 50000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": "Mayor or a delegate"
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:slc-small",
+     "topic": "amount",
+     "text": "Small purchases are left to the county's agencies.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "County agencies may make small-cost purchases to acquire goods or services below the small-cost limit.",
+     "cite": null,
+     "url": "https://prod.saltlakecounty.gov/globalassets/1-site-files/policiesordinances/countywide/7021.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:slc-mayor",
+     "topic": "approve",
+     "text": "Only the mayor or someone the mayor names can sign a contract.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "Mayor or a delegate",
+     "quote": "only the Mayor or her Designee",
+     "cite": null,
+     "url": "https://prod.saltlakecounty.gov/globalassets/1-site-files/contracts---new/county-employees/training-resources/procurement-101-2025-01-27-slides.pdf",
+     "read": "once"
+    },
+    {
+     "id": "policy:slc-coop",
+     "topic": "contract",
+     "text": "The county may use state contracts and co-ops, once it has the reviews and signatures its ordinance asks for.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "or by cooperative associations of government entities within the scope of the contract",
+     "cite": null,
+     "url": "https://prod.saltlakecounty.gov/globalassets/1-site-files/policiesordinances/countywide/7020.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:slc-quotes",
+     "topic": "amount",
+     "text": "Over $5,000 and under the amount for a formal bid, the county should ask at least three suppliers for written quotes.",
+     "from": 5000,
+     "above": true,
+     "quotes": 3,
+     "approver": null,
+     "quote": "should solicit written quotes from at least three",
+     "cite": null,
+     "url": "https://prod.saltlakecounty.gov/globalassets/1-site-files/policiesordinances/countywide/7021.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:slc-formal",
+     "topic": "amount",
+     "text": "Over $50,000, the county runs a formal solicitation.",
+     "from": 50000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "Formal Bid Limit requires formal solicitation.",
+     "cite": null,
+     "url": "https://prod.saltlakecounty.gov/globalassets/1-site-files/contracts---new/county-employees/training-resources/procurement-101-2025-01-27-slides.pdf",
+     "read": "once"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 73866",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Salt Lake County Policy 7021, Small Cost Purchasing Procedures",
+     "url": "https://prod.saltlakecounty.gov/globalassets/1-site-files/policiesordinances/countywide/7021.pdf",
+     "dated": null,
+     "saved_as": "seed/rules/source/ut-salt-lake-county-policy-7021-small-cost-purchasing-procedures.pdf",
+     "read": "checked"
+    },
+    {
+     "label": "Salt Lake County Procurement 101 training slides",
+     "url": "https://prod.saltlakecounty.gov/globalassets/1-site-files/contracts---new/county-employees/training-resources/procurement-101-2025-01-27-slides.pdf",
+     "dated": "January 27, 2025",
+     "saved_as": null,
+     "read": "once"
+    },
+    {
+     "label": "Salt Lake County Policy 7020, State Contracts and Cooperative Agreements",
+     "url": "https://prod.saltlakecounty.gov/globalassets/1-site-files/policiesordinances/countywide/7020.pdf",
+     "dated": null,
+     "saved_as": "seed/rules/source/ut-salt-lake-county-policy-7020-state-contracts-and-cooperative-agreements.pdf",
+     "read": "checked"
+    }
+   ],
+   "waiting": null,
+   "notes": [
+    "The $50,000 line comes from the county's own training slides, read once. Policy 7021 leaves that limit to the county's ordinance."
+   ],
+   "missing": [
+    "Whether the county council approves any purchase."
+   ],
+   "law": {
+    "as": "UT county",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_ut_salt-lake-city",
+   "name": "City of Salt Lake City",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "UT",
+    "kind": "municipality",
+    "county": "Salt Lake",
+    "metro": "Salt Lake City",
+    "people": 217783
+   },
+   "local": {
+    "status": "not_found",
+    "read_on": null,
+    "looked_on": "2026-12-26",
+    "found": "The rules are in chapter 3.24 of the city's code. The city's site and its code site are both closed to automated readers."
+   },
+   "limits": [
+    {
+     "amount": "Any amount",
+     "from": 0,
+     "needs": "Not on file: ask purchasing",
+     "set_by": [],
+     "approver": null
+    }
+   ],
+   "local_rules": [],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 99318",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Its purchasing page",
+     "url": "https://codelibrary.amlegal.com/codes/saltlakecityut/latest/saltlakecity_ut/0-0-0-44758",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    }
+   ],
+   "waiting": null,
+   "notes": [],
+   "missing": [
+    "City of Salt Lake City's purchasing page. The rules are in chapter 3.24 of the city's code. The city's site and its code site are both closed to automated readers.",
+    "Purchasing policy or manual",
+    "City code and charter on purchasing",
+    "Who can sign and approve, by amount",
+    "The vote or agreement to use each co-op",
+    "Rules for spending federal grants",
+    "Purchasing card policy"
+   ],
+   "law": {
+    "as": "UT municipality",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_ut_west-valley-city",
+   "name": "City of West Valley City",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "UT",
+    "kind": "municipality",
+    "county": "Salt Lake",
+    "metro": "Salt Lake City",
+    "people": 138144
+   },
+   "local": {
+    "status": "not_found",
+    "read_on": null,
+    "looked_on": "2026-12-26",
+    "found": "The rules are in the city's code, on a site closed to automated readers."
+   },
+   "limits": [
+    {
+     "amount": "Any amount",
+     "from": 0,
+     "needs": "Not on file: ask purchasing",
+     "set_by": [],
+     "approver": null
+    }
+   ],
+   "local_rules": [],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 147763",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "HGACBuy",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the HGACBuy member list",
+       "url": "https://www.hgacbuy.org",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Its purchasing page",
+     "url": "https://westvalleycity.municipal.codes/Code/5-3-101",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    }
+   ],
+   "waiting": null,
+   "notes": [],
+   "missing": [
+    "City of West Valley City's purchasing page. The rules are in the city's code, on a site closed to automated readers.",
+    "Purchasing policy or manual",
+    "City code and charter on purchasing",
+    "Who can sign and approve, by amount",
+    "The vote or agreement to use each co-op",
+    "Rules for spending federal grants",
+    "Purchasing card policy"
+   ],
+   "law": {
+    "as": "UT municipality",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_ut_granite-school-district",
+   "name": "Granite School District",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "UT",
+    "kind": "school_district",
+    "county": "Salt Lake",
+    "metro": "Salt Lake City",
+    "people": 60270
+   },
+   "local": {
+    "status": "not_found",
+    "read_on": null,
+    "looked_on": "2026-12-26",
+    "found": "The district's site couldn't be reached, so its purchasing policy wasn't read."
+   },
+   "limits": [
+    {
+     "amount": "Any amount",
+     "from": 0,
+     "needs": "Not on file: ask purchasing",
+     "set_by": [],
+     "approver": null
+    }
+   ],
+   "local_rules": [],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 10091",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Its purchasing page",
+     "url": "https://graniteschools.org/purchasingwarehouse/policy-and-procedure",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    }
+   ],
+   "waiting": null,
+   "notes": [],
+   "missing": [
+    "Granite School District's purchasing page. The district's site couldn't be reached, so its purchasing policy wasn't read.",
+    "Board policy on purchasing",
+    "Purchasing policy or manual",
+    "Who can sign and approve, by amount",
+    "The vote or agreement to use each co-op",
+    "Rules for spending federal grants",
+    "Purchasing card policy"
+   ],
+   "law": {
+    "as": "UT school_district",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_ut_utah-transit-authority",
+   "name": "Utah Transit Authority",
+   "also_called": [
+    "UTA"
+   ],
+   "jurisdiction": {
+    "state": "UT",
+    "kind": "special_district",
+    "county": "Salt Lake",
+    "metro": "Salt Lake City",
+    "people": null
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Up to $250,000",
+     "from": 0,
+     "needs": "Not on file: ask purchasing",
+     "set_by": [],
+     "approver": null
+    },
+    {
+     "amount": "Over $250,000",
+     "from": 250000,
+     "needs": "Not on file: ask purchasing",
+     "set_by": [],
+     "approver": "Board of Trustees"
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:uta-board",
+     "topic": "approve",
+     "text": "The Board of Trustees approves contracts over $250,000 in total.",
+     "from": 250000,
+     "above": true,
+     "quotes": null,
+     "approver": "Board of Trustees",
+     "quote": "The Board of Trustees will review and approve contracts that exceed a total value of $250,000",
+     "cite": null,
+     "url": "https://accounts.rideuta.com/-/media/Files/Board-of-Trustees/Policies/MASTER_Board_Policies_May_2025.pdf",
+     "read": "once"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 182980",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Utah Transit Authority Board Policy 2.2, Contract Authority, Procurement and Grants",
+     "url": "https://accounts.rideuta.com/-/media/Files/Board-of-Trustees/Policies/MASTER_Board_Policies_May_2025.pdf",
+     "dated": "May 28, 2025",
+     "saved_as": null,
+     "read": "once"
+    }
+   ],
+   "waiting": null,
+   "notes": [],
+   "missing": [
+    "Quote and bid amounts, and co-ops. They are in a separate policy, UTA.02.05 Procurement, which wasn't found.",
+    "Who approves up to $250,000."
+   ],
+   "law": {
+    "as": "UT special_district",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  }
+ ]
+}

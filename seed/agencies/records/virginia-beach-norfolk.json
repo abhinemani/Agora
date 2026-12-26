@@ -1,0 +1,767 @@
+{
+ "metro": "Virginia Beach–Norfolk",
+ "agencies": [
+  {
+   "id": "gov_va_virginia-beach",
+   "name": "City of Virginia Beach",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "VA",
+    "kind": "municipality",
+    "county": "Out of State",
+    "metro": "Virginia Beach–Norfolk",
+    "people": 454808
+   },
+   "local": {
+    "status": "not_found",
+    "read_on": null,
+    "looked_on": "2026-12-25",
+    "found": "No city document with limits turned up. Slides on a contractor's site, undated, say the city takes quotes under $100,000 and formal bids above it. Ask the city to confirm."
+   },
+   "limits": [
+    {
+     "amount": "Up to $200,000",
+     "from": 0,
+     "needs": "No state bid",
+     "set_by": [
+      "state"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $200,000",
+     "from": 200000,
+     "needs": "A formal bid",
+     "set_by": [
+      "state"
+     ],
+     "approver": null
+    }
+   ],
+   "local_rules": [],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 18121",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "BuyBoard National",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the BuyBoard National member list",
+       "url": "https://app.buyboard.com/Reports/CurrentCustomers_National.pdf",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "HGACBuy",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the HGACBuy member list",
+       "url": "https://www.hgacbuy.org",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Its purchasing page",
+     "url": "https://finance.virginiabeach.gov/swam-business/vendor-information-and-opportunities",
+     "dated": null,
+     "saved_as": "research/documents/virginia-beach-norfolk/city-of-virginia-beach-vendor-information-and-opportunities.html",
+     "read": "not_opened"
+    }
+   ],
+   "waiting": null,
+   "notes": [],
+   "missing": [
+    "City of Virginia Beach's purchasing page. No city document with limits turned up. Slides on a contractor's site, undated, say the city takes quotes under $100,000 and formal bids above it. Ask the city to confirm.",
+    "Purchasing policy or manual",
+    "City code and charter on purchasing",
+    "Who can sign and approve, by amount",
+    "The vote or agreement to use each co-op",
+    "Rules for spending federal grants",
+    "Purchasing card policy"
+   ],
+   "law": {
+    "as": "VA municipality",
+    "state": {
+     "more": [],
+     "not": [
+      "route:vac-town"
+     ]
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_va_chesapeake",
+   "name": "City of Chesapeake",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "VA",
+    "kind": "municipality",
+    "county": "Out of State",
+    "metro": "Virginia Beach–Norfolk",
+    "people": 254997
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Up to $50,000",
+     "from": 0,
+     "needs": "Not on file: ask purchasing",
+     "set_by": [],
+     "approver": null
+    },
+    {
+     "amount": "Over $50,000, up to $200,000",
+     "from": 50000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $200,000",
+     "from": 200000,
+     "needs": "A formal bid",
+     "set_by": [
+      "state",
+      "local"
+     ],
+     "approver": null
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:chs-department",
+     "topic": "amount",
+     "text": "Under $5,000, departments handle their own purchases. The guide doesn't say whether these need quotes.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "The individual depart- ments handle procurements estimated at less than $5,000.",
+     "cite": null,
+     "url": "https://chesapeakeva.biz/wp-content/uploads/2024/12/Guide-to-Procurement-Opportunities.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:chs-formal",
+     "topic": "amount",
+     "text": "Over $50,000, the city posts the purchase publicly and can ask for proposals. The guide names no amount for sealed bids.",
+     "from": 50000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "Those estimated at more than $50,000 are posted in the Purchasing office and on the City’s web-site.",
+     "cite": null,
+     "url": "https://chesapeakeva.biz/wp-content/uploads/2024/12/Guide-to-Procurement-Opportunities.pdf",
+     "read": "checked"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 52056",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "BuyBoard National",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the BuyBoard National member list",
+       "url": "https://app.buyboard.com/Reports/CurrentCustomers_National.pdf",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "HGACBuy",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the HGACBuy member list",
+       "url": "https://www.hgacbuy.org",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "Choice Partners",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Choice Partners member table",
+       "url": "https://www.choicepartners.org/view-members/",
+       "as_of": "2026-11-14"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "City of Chesapeake, A Guide to Procurement Information and Opportunities",
+     "url": "https://chesapeakeva.biz/wp-content/uploads/2024/12/Guide-to-Procurement-Opportunities.pdf",
+     "dated": "September 2010",
+     "saved_as": "research/documents/virginia-beach-norfolk/city-of-chesapeake-a-guide-to-procurement-information-and-opportunities.pdf",
+     "read": "checked"
+    }
+   ],
+   "waiting": null,
+   "notes": [
+    "This guide for vendors is from 2010, so its amounts may have changed."
+   ],
+   "missing": [
+    "Quote steps, who approves by amount, and whether the city can use co-ops."
+   ],
+   "law": {
+    "as": "VA municipality",
+    "state": {
+     "more": [],
+     "not": [
+      "route:vac-town"
+     ]
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_va_norfolk",
+   "name": "City of Norfolk",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "VA",
+    "kind": "municipality",
+    "county": "Out of State",
+    "metro": "Virginia Beach–Norfolk",
+    "people": 231105
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-25",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Up to $1,000",
+     "from": 0,
+     "needs": "One quote",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $1,000, up to $15,000",
+     "from": 1000,
+     "needs": "Three quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $15,000, up to $50,000",
+     "from": 15000,
+     "needs": "Three quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $50,000, up to $200,000",
+     "from": 50000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $200,000",
+     "from": 200000,
+     "needs": "A formal bid",
+     "set_by": [
+      "state",
+      "local"
+     ],
+     "approver": null
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:nfk-one",
+     "topic": "amount",
+     "text": "Up to $1,000, one written or phone quote is enough.",
+     "from": null,
+     "above": false,
+     "quotes": 1,
+     "approver": null,
+     "quote": "purchases may be made upon receipt of one written or telephone quotation",
+     "cite": null,
+     "url": "https://dhcd.ko.virginia.gov/sites/default/files/Docx/procurement/norfolks-procurement-policy-and-procedures.pdf",
+     "read": "once"
+    },
+    {
+     "id": "policy:nfk-coop",
+     "topic": "contract",
+     "text": "The city can use another public body's contract if that body bought on behalf of others too. This isn't for architects and engineers.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "specified that the procurement was being conducted on behalf of other public bodies",
+     "cite": null,
+     "url": "https://dhcd.ko.virginia.gov/sites/default/files/Docx/procurement/norfolks-procurement-policy-and-procedures.pdf",
+     "read": "once"
+    },
+    {
+     "id": "policy:nfk-three",
+     "topic": "amount",
+     "text": "Over $1,000 and up to $15,000, Norfolk gets three quotes, which can be spoken.",
+     "from": 1000,
+     "above": true,
+     "quotes": 3,
+     "approver": null,
+     "quote": "three quotes must be obtained and documented",
+     "cite": null,
+     "url": "https://dhcd.ko.virginia.gov/sites/default/files/Docx/procurement/norfolks-procurement-policy-and-procedures.pdf",
+     "read": "once"
+    },
+    {
+     "id": "policy:nfk-written",
+     "topic": "amount",
+     "text": "Over $15,000 and up to $50,000, Norfolk asks at least three sources for written quotes.",
+     "from": 15000,
+     "above": true,
+     "quotes": 3,
+     "approver": null,
+     "quote": "at least three valid sources to submit written quotes",
+     "cite": null,
+     "url": "https://dhcd.ko.virginia.gov/sites/default/files/Docx/procurement/norfolks-procurement-policy-and-procedures.pdf",
+     "read": "once"
+    },
+    {
+     "id": "policy:nfk-formal",
+     "topic": "amount",
+     "text": "Over $50,000, Norfolk takes sealed bids unless its code says otherwise.",
+     "from": 50000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "All contracts of the city shall be awarded by competitive sealed bidding",
+     "cite": null,
+     "url": "https://dhcd.ko.virginia.gov/sites/default/files/Docx/procurement/norfolks-procurement-policy-and-procedures.pdf",
+     "read": "once"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 25524",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "HGACBuy",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the HGACBuy member list",
+       "url": "https://www.hgacbuy.org",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "City of Norfolk Procurement Manual",
+     "url": "https://dhcd.ko.virginia.gov/sites/default/files/Docx/procurement/norfolks-procurement-policy-and-procedures.pdf",
+     "dated": "July 1, 2009",
+     "saved_as": null,
+     "read": "once"
+    }
+   ],
+   "waiting": null,
+   "notes": [
+    "This copy is from 2009. The state's lines have risen since, so ask for the current chapter 33.1."
+   ],
+   "missing": [
+    "Whether the city council approves by amount."
+   ],
+   "law": {
+    "as": "VA municipality",
+    "state": {
+     "more": [],
+     "not": [
+      "route:vac-town"
+     ]
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_va_hampton-roads-transit",
+   "name": "Hampton Roads Transit",
+   "also_called": [
+    "Transportation District Commission of Hampton Roads"
+   ],
+   "jurisdiction": {
+    "state": "VA",
+    "kind": "special_district",
+    "county": "Norfolk City",
+    "metro": "Virginia Beach–Norfolk",
+    "people": null
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Up to $50,000",
+     "from": 0,
+     "needs": "No quotes needed",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $50,000, up to $100,000",
+     "from": 50000,
+     "needs": "Quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $100,000, up to $200,000",
+     "from": 100000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": "Board of Commissioners"
+    },
+    {
+     "amount": "Over $200,000",
+     "from": 200000,
+     "needs": "A formal bid",
+     "set_by": [
+      "state",
+      "local"
+     ],
+     "approver": "Board of Commissioners"
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:hrt-small",
+     "topic": "amount",
+     "text": "Up to $50,000, HRT can buy without competitive quotes if the price is reasonable.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Micro-purchases are those purchases in which the aggregate dollar amount of the procurement transaction does not exceed $50,000 without obtaining competitive quotations if the price is determined reasonable",
+     "cite": null,
+     "url": "https://gohrt.com/wp-content/uploads/2021/10/PRO-001-Procurement-Policy-and-Procedures-Manual-Rev.-16.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:hrt-coop",
+     "topic": "contract",
+     "text": "HRT can join other agencies in one solicitation. It can take over another agency's contract only after the checks its manual lists.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "HRT may use the contractual rights through assignment after determining",
+     "cite": null,
+     "url": "https://gohrt.com/wp-content/uploads/2021/10/PRO-001-Procurement-Policy-and-Procedures-Manual-Rev.-16.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:hrt-quotes",
+     "topic": "amount",
+     "text": "Over $50,000 and up to $100,000, HRT gets quotes from an adequate number of sources. The line for professional services is $30,000.",
+     "from": 50000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "aggregated dollar amount is more than $50,000 but does not exceed the small purchase limits established by HRT’s Procurement Policy and Procedures (currently $100,000)",
+     "cite": null,
+     "url": "https://gohrt.com/wp-content/uploads/2021/10/PRO-001-Procurement-Policy-and-Procedures-Manual-Rev.-16.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:hrt-formal",
+     "topic": "amount",
+     "text": "Over $100,000, HRT gives public notice and takes bids or proposals.",
+     "from": 100000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "Procurements expected to exceed $100,000 require public notice",
+     "cite": null,
+     "url": "https://gohrt.com/wp-content/uploads/2021/10/PRO-001-Procurement-Policy-and-Procedures-Manual-Rev.-16.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:hrt-board",
+     "topic": "approve",
+     "text": "The HRT Board of Commissioners approves contracts over $100,000, or over $30,000 for professional services.",
+     "from": 100000,
+     "above": true,
+     "quotes": null,
+     "approver": "Board of Commissioners",
+     "quote": "may be awarded without the advance written approval of the HRT Board",
+     "cite": null,
+     "url": "https://gohrt.com/wp-content/uploads/2021/10/PRO-001-Procurement-Policy-and-Procedures-Manual-Rev.-16.pdf",
+     "read": "checked"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 47916",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Hampton Roads Transit Procurement Policy and Procedures Manual",
+     "url": "https://gohrt.com/wp-content/uploads/2021/10/PRO-001-Procurement-Policy-and-Procedures-Manual-Rev.-16.pdf",
+     "dated": "May 1, 2025",
+     "saved_as": "research/documents/virginia-beach-norfolk/hampton-roads-transit-procurement-policy-and-procedures-manual-pro-001-rev-16.pdf",
+     "read": "checked"
+    }
+   ],
+   "waiting": null,
+   "notes": [],
+   "missing": [
+    "Whether HRT can use an ordinary purchasing co-op's contracts. The manual speaks only to joint buying and contracts another agency assigns to it."
+   ],
+   "law": {
+    "as": "VA special_district",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_va_school-board-of-city-of-virginia-beach",
+   "name": "Virginia Beach City Public Schools",
+   "also_called": [
+    "The School Board of the City of Virginia Beach",
+    "Virginia Beach Public Schools"
+   ],
+   "jurisdiction": {
+    "state": "VA",
+    "kind": "school_district",
+    "county": null,
+    "metro": "Virginia Beach–Norfolk",
+    "people": null
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-25",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Under $50,000",
+     "from": 0,
+     "needs": "No quotes needed",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "From $50,000, under $200,000",
+     "from": 50000,
+     "needs": "Three quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Exactly $200,000",
+     "from": 200000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $200,000",
+     "from": 200000,
+     "needs": "A formal bid",
+     "set_by": [
+      "state",
+      "local"
+     ],
+     "approver": null
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:vbs-three",
+     "topic": "amount",
+     "text": "From $50,000 to $200,000, the schools seek three informal offers when practicable.",
+     "from": 50000,
+     "above": false,
+     "quotes": 3,
+     "approver": null,
+     "quote": "the purchasing authority will, when practicable, obtain three informal solicitations or proposals.",
+     "cite": null,
+     "url": "https://schoolboard.vbschools.com/policies/section-3/3-32",
+     "read": "once"
+    },
+    {
+     "id": "policy:vbs-formal",
+     "topic": "amount",
+     "text": "At $200,000 or more, the schools take sealed bids or negotiate competitively. Under that, a purchase is exempt from both.",
+     "from": 200000,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "less than $200,000 in value",
+     "cite": null,
+     "url": "https://schoolboard.vbschools.com/policies/section-3/3-32",
+     "read": "once"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "1GPA",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the 1GPA member list, an old copy",
+       "url": "https://1gpa.org/about-us/faq/",
+       "as_of": "2023-08-28"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Virginia Beach City Public Schools Policy 3-32",
+     "url": "https://schoolboard.vbschools.com/policies/section-3/3-32",
+     "dated": "May 27, 2025",
+     "saved_as": null,
+     "read": "once"
+    }
+   ],
+   "waiting": null,
+   "notes": [],
+   "missing": [
+    "What a purchase under $50,000 needs, the School Board's approval line, and co-ops."
+   ],
+   "law": {
+    "as": "VA school_district",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  }
+ ]
+}

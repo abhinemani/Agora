@@ -1,0 +1,802 @@
+{
+ "metro": "Riverside–San Bernardino",
+ "agencies": [
+  {
+   "id": "gov_ca_riverside-county",
+   "name": "Riverside County",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "CA",
+    "kind": "county",
+    "county": "Out of State",
+    "metro": "Riverside–San Bernardino",
+    "people": 2529933
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-25",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Up to $50,000",
+     "from": 0,
+     "needs": "Not on file: ask purchasing",
+     "set_by": [],
+     "approver": null
+    },
+    {
+     "amount": "Over $50,000, up to $200,000",
+     "from": 50000,
+     "needs": "Not on file: ask purchasing",
+     "set_by": [],
+     "approver": "Board of Supervisors"
+    },
+    {
+     "amount": "Over $200,000",
+     "from": 200000,
+     "needs": "A formal bid",
+     "set_by": [
+      "state"
+     ],
+     "approver": "Board of Supervisors"
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:rvc-small",
+     "topic": "amount",
+     "text": "Up to $50,000, the purchasing agent can buy without notice or competitive bids.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "without notice, advertisement or securing competitive bids up to an amount of $50,000.",
+     "cite": null,
+     "url": "https://rivcocob.org/sites/g/files/aldnop311/files/migrated/wp-content-uploads-2019-02-459.6.pdf",
+     "read": "once"
+    },
+    {
+     "id": "policy:rvc-coop",
+     "topic": "contract",
+     "text": "The purchasing agent can use co-op agreements, including state contracts, to get lower prices.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Utilize cooperative purchasing arrangements",
+     "cite": null,
+     "url": "https://rivcocob.org/sites/g/files/aldnop311/files/migrated/wp-content-uploads-2019-02-459.6.pdf",
+     "read": "once"
+    },
+    {
+     "id": "policy:rvc-board",
+     "topic": "approve",
+     "text": "The Board of Supervisors approves a purchase over $50,000 made without competitive bids.",
+     "from": 50000,
+     "above": true,
+     "quotes": null,
+     "approver": "Board of Supervisors",
+     "quote": "Board of Supervisors approval is required for purchase of any item or service costing more than $50,000",
+     "cite": null,
+     "url": "https://rivcocob.org/sites/g/files/aldnop311/files/migrated/wp-content-uploads-2019-02-459.6.pdf",
+     "read": "once"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 26000",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "HGACBuy",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the HGACBuy member list",
+       "url": "https://www.hgacbuy.org",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "E&I Cooperative Services",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the E&I member directory",
+       "url": "https://www.eandi.org/member-center/member-locator/",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Riverside County Ordinance 459",
+     "url": "https://rivcocob.org/sites/g/files/aldnop311/files/migrated/wp-content-uploads-2019-02-459.6.pdf",
+     "dated": "February 5, 2019",
+     "saved_as": null,
+     "read": "once"
+    }
+   ],
+   "waiting": null,
+   "notes": [
+    "The Board also approves a purchase over $5,000 from anyone but the lowest qualified bidder."
+   ],
+   "missing": [
+    "The amount above which formal bids are required, and any quote steps. They may be in the county's purchasing manual, which wasn't found."
+   ],
+   "law": {
+    "as": "CA county",
+    "state": {
+     "more": [],
+     "not": [
+      "route:cak-repair-9m",
+      "route:cak-services-50k",
+      "route:cak-no-bids",
+      "route:cak-rejected",
+      "route:cak-small-informal"
+     ]
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_ca_san-bernardino-county",
+   "name": "San Bernardino County",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "CA",
+    "kind": "county",
+    "county": "San Bernardino",
+    "metro": "Riverside–San Bernardino",
+    "people": 2214281
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Under $1,000",
+     "from": 0,
+     "needs": "No quotes needed",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "From $1,000, up to $100,000",
+     "from": 1000,
+     "needs": "Quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $100,000, up to $200,000",
+     "from": 100000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $200,000",
+     "from": 200000,
+     "needs": "A formal bid",
+     "set_by": [
+      "state",
+      "local"
+     ],
+     "approver": "Board of Supervisors"
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:sbc-small",
+     "topic": "amount",
+     "text": "Under $1,000, the county needs no competition.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Purchases under $1,000 do not require a competitive process.",
+     "cite": null,
+     "url": "https://wp.sbcounty.gov/purchasing/wp-content/uploads/sites/3/2017/04/11-04-Remediated_01142026.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:sbc-compete",
+     "topic": "amount",
+     "text": "From $1,000, the county uses a competitive process. At $5,000 or more, the department gives the purchasing agent proof of it.",
+     "from": 1000,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "must be provided to the Purchasing Agent for all purchases of $5,000 or more.",
+     "cite": null,
+     "url": "https://wp.sbcounty.gov/purchasing/wp-content/uploads/sites/3/2017/04/11-04-Remediated_01142026.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:sbc-rfp",
+     "topic": "amount",
+     "text": "Services over $100,000 a year need a request for proposals. The policy names no such amount for goods.",
+     "from": 100000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "in excess of $100,000 annually must submit a Request for Proposal (RFP) for approval by the County Executive Officer (CEO) or designee prior to release.",
+     "cite": null,
+     "url": "https://wp.sbcounty.gov/purchasing/wp-content/uploads/sites/3/2017/04/11-04-Remediated_01142026.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:sbc-board",
+     "topic": "approve",
+     "text": "The Board of Supervisors approves services over $200,000 a year. The purchasing agent can approve goods of any amount bought through a competition.",
+     "from": 200000,
+     "above": true,
+     "quotes": null,
+     "approver": "Board of Supervisors",
+     "quote": "The Board approves services above $200,000 a year and goods bought without competition above $200,000.",
+     "cite": null,
+     "url": "https://wp.sbcounty.gov/purchasing/wp-content/uploads/sites/3/2017/04/11-04-Remediated_01142026.pdf",
+     "read": "once"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 54347",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "HGACBuy",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the HGACBuy member list",
+       "url": "https://www.hgacbuy.org",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "San Bernardino County Policy 11-04, Procurement",
+     "url": "https://wp.sbcounty.gov/purchasing/wp-content/uploads/sites/3/2017/04/11-04-Remediated_01142026.pdf",
+     "dated": "June 28, 2022",
+     "saved_as": "research/documents/riverside-san-bernardino/san-bernardino-county-policy-manual-no-11-04-procurement-of-goods-supplies-equipment-and-ser.pdf",
+     "read": "checked"
+    }
+   ],
+   "waiting": null,
+   "notes": [],
+   "missing": [
+    "How many quotes a competition takes, and whether the county can use co-ops."
+   ],
+   "law": {
+    "as": "CA county",
+    "state": {
+     "more": [],
+     "not": [
+      "route:cak-repair-9m",
+      "route:cak-services-50k",
+      "route:cak-no-bids",
+      "route:cak-rejected",
+      "route:cak-small-informal"
+     ]
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_ca_riverside",
+   "name": "City of Riverside",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "CA",
+    "kind": "municipality",
+    "county": "Out of State",
+    "metro": "Riverside–San Bernardino",
+    "people": 323757
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Under $10,000",
+     "from": 0,
+     "needs": "No quotes needed",
+     "set_by": [
+      "local"
+     ],
+     "approver": "City manager"
+    },
+    {
+     "amount": "From $10,000, up to $50,000",
+     "from": 10000,
+     "needs": "Three quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": "City manager"
+    },
+    {
+     "amount": "Over $50,000, up to $100,000",
+     "from": 50000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": "City manager"
+    },
+    {
+     "amount": "Over $100,000",
+     "from": 100000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": "City council"
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:rvs-small",
+     "topic": "amount",
+     "text": "Under $10,000, Riverside needs no competition.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "When the Procurement involved is less than $10,000.00",
+     "cite": null,
+     "url": "https://www.RiversideCa.gov/finance/investor/pdf/otherreports/Purchasing%20Resolution%2024101%20Searchable%20(1).pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:rvs-manager",
+     "topic": "approve",
+     "text": "The city manager approves goods and services of $100,000 or less.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "City manager",
+     "quote": "Contracts and purchase orders for Goods, Services, and Professional Services, of $100,000 or less.",
+     "cite": null,
+     "url": "https://www.RiversideCa.gov/finance/investor/pdf/otherreports/Purchasing%20Resolution%2024101%20Searchable%20(1).pdf",
+     "read": "once"
+    },
+    {
+     "id": "policy:rvs-coop",
+     "topic": "contract",
+     "text": "A co-op purchase needs no competition of the city's own.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "When Cooperative Purchasing is available and undertaken",
+     "cite": null,
+     "url": "https://www.RiversideCa.gov/finance/investor/pdf/otherreports/Purchasing%20Resolution%2024101%20Searchable%20(1).pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:rvs-three",
+     "topic": "amount",
+     "text": "From $10,000 to $50,000, Riverside takes informal bids from at least three vendors if possible.",
+     "from": 10000,
+     "above": false,
+     "quotes": 3,
+     "approver": null,
+     "quote": "shall obtain Informal Bids from at least three different Persons, if possible.",
+     "cite": null,
+     "url": "https://www.RiversideCa.gov/finance/investor/pdf/otherreports/Purchasing%20Resolution%2024101%20Searchable%20(1).pdf",
+     "read": "once"
+    },
+    {
+     "id": "policy:rvs-formal",
+     "topic": "amount",
+     "text": "Over $50,000, goods and services need formal procurement.",
+     "from": 50000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "is estimated to be more than Fifty Thousand Dollars ($50,000.00).",
+     "cite": null,
+     "url": "https://www.RiversideCa.gov/finance/investor/pdf/otherreports/Purchasing%20Resolution%2024101%20Searchable%20(1).pdf",
+     "read": "once"
+    },
+    {
+     "id": "policy:rvs-council",
+     "topic": "approve",
+     "text": "The city council, or a city board, approves goods and services over $100,000.",
+     "from": 100000,
+     "above": true,
+     "quotes": null,
+     "approver": "City council",
+     "quote": "City Manager for goods, services and professional services of $100,000 or less, and construction of $50,000 or less. City Council or a board approves the rest.",
+     "cite": null,
+     "url": "https://www.RiversideCa.gov/finance/investor/pdf/otherreports/Purchasing%20Resolution%2024101%20Searchable%20(1).pdf",
+     "read": "once"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 2410",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "BuyBoard National",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the BuyBoard National member list",
+       "url": "https://app.buyboard.com/Reports/CurrentCustomers_National.pdf",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "HGACBuy",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the HGACBuy member list",
+       "url": "https://www.hgacbuy.org",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "City of Riverside Resolution 24101, Purchasing Resolution",
+     "url": "https://www.RiversideCa.gov/finance/investor/pdf/otherreports/Purchasing%20Resolution%2024101%20Searchable%20(1).pdf",
+     "dated": "March 19, 2024",
+     "saved_as": "research/documents/riverside-san-bernardino/city-of-riverside-resolution-no-24101-purchasing-resolution-rules-and-regulations.pdf",
+     "read": "checked"
+    }
+   ],
+   "waiting": null,
+   "notes": [],
+   "missing": [],
+   "law": {
+    "as": "CA municipality",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_ca_corona-norco-usd",
+   "name": "Corona-Norco Unified School District",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "CA",
+    "kind": "school_district",
+    "county": "Riverside",
+    "metro": "Riverside–San Bernardino",
+    "people": 50256
+   },
+   "local": {
+    "status": "not_found",
+    "read_on": null,
+    "looked_on": "2026-12-25",
+    "found": "No purchasing policy with limits turned up. The district's page on construction bidding is here."
+   },
+   "limits": [
+    {
+     "amount": "Up to $119,100",
+     "from": 0,
+     "needs": "No state bid",
+     "set_by": [
+      "state"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $119,100",
+     "from": 119100,
+     "needs": "A formal bid",
+     "set_by": [
+      "state"
+     ],
+     "approver": null
+    }
+   ],
+   "local_rules": [],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 76544",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "BuyBoard National",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the BuyBoard National member list",
+       "url": "https://app.buyboard.com/Reports/CurrentCustomers_National.pdf",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "Choice Partners",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Choice Partners member table",
+       "url": "https://www.choicepartners.org/view-members/",
+       "as_of": "2026-11-14"
+      }
+     }
+    },
+    {
+     "name": "E&I Cooperative Services",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the E&I member directory",
+       "url": "https://www.eandi.org/member-center/member-locator/",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Its purchasing page",
+     "url": "https://cnusdk12.ss18.sharpschool.com/departments/business_services/purchasing/cupccaa",
+     "dated": null,
+     "saved_as": "research/documents/riverside-san-bernardino/corona-norco-unified-school-district-purchasing-page-construction-cost-accounting-act-not-opened.html",
+     "read": "not_opened"
+    }
+   ],
+   "waiting": null,
+   "notes": [],
+   "missing": [
+    "Corona-Norco Unified School District's purchasing page. No purchasing policy with limits turned up. The district's page on construction bidding is here.",
+    "Board policy on purchasing",
+    "Purchasing policy or manual",
+    "Who can sign and approve, by amount",
+    "The vote or agreement to use each co-op",
+    "Rules for spending federal grants",
+    "Purchasing card policy"
+   ],
+   "law": {
+    "as": "CA school_district",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_ca_omnitrans",
+   "name": "Omnitrans",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "CA",
+    "kind": "special_district",
+    "county": "San Bernardino",
+    "metro": "Riverside–San Bernardino",
+    "people": null
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Up to $5,000",
+     "from": 0,
+     "needs": "No quotes needed",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $5,000, up to $150,000",
+     "from": 5000,
+     "needs": "Quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $150,000",
+     "from": 150000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": "Board of Directors"
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:omn-small",
+     "topic": "amount",
+     "text": "At $5,000 or less, a purchase needs only a fair and reasonable price.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Micro-procurements may be used for goods/services costing up to a $5,000 award amount.",
+     "cite": null,
+     "url": "https://intranet.omnitrans.org/sites/default/files/policies-procedures/2000%20Purchasing%20Thresholds.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:omn-quotes",
+     "topic": "amount",
+     "text": "Over $5,000 and up to $150,000, Omnitrans gets price quotes. The policy gives no number.",
+     "from": 5000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "Price or rate quotations obtained for small procurements shall be documented and filed",
+     "cite": null,
+     "url": "https://intranet.omnitrans.org/sites/default/files/policies-procedures/2000%20Purchasing%20Thresholds.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:omn-formal",
+     "topic": "amount",
+     "text": "Over $150,000, Omnitrans uses a formal competitive process.",
+     "from": 150000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "Above $150,000 a formal competitive process is used.",
+     "cite": null,
+     "url": "https://intranet.omnitrans.org/sites/default/files/policies-procedures/2000%20Purchasing%20Thresholds.pdf",
+     "read": "once"
+    },
+    {
+     "id": "policy:omn-board",
+     "topic": "approve",
+     "text": "The Board of Directors approves purchases over $150,000.",
+     "from": 150000,
+     "above": true,
+     "quotes": null,
+     "approver": "Board of Directors",
+     "quote": "Board of Directors above $150,000. Small and micro purchases do not need the Board.",
+     "cite": null,
+     "url": "https://intranet.omnitrans.org/sites/default/files/policies-procedures/2000%20Purchasing%20Thresholds.pdf",
+     "read": "once"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 54359",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Omnitrans Policy 2000, Purchasing Thresholds",
+     "url": "https://intranet.omnitrans.org/sites/default/files/policies-procedures/2000%20Purchasing%20Thresholds.pdf",
+     "dated": "October 7, 2020",
+     "saved_as": "research/documents/riverside-san-bernardino/omnitrans-procurement-procedures-manual-policy-2000-purchasing-thresholds-policy.pdf",
+     "read": "checked"
+    }
+   ],
+   "waiting": null,
+   "notes": [],
+   "missing": [
+    "Whether Omnitrans can use co-ops."
+   ],
+   "law": {
+    "as": "CA special_district",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  }
+ ]
+}

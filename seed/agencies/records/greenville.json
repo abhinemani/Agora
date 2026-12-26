@@ -1,0 +1,629 @@
+{
+ "metro": "Greenville",
+ "agencies": [
+  {
+   "id": "gov_sc_greenville-county",
+   "name": "Greenville County",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "SC",
+    "kind": "county",
+    "county": "Greenville",
+    "metro": "Greenville",
+    "people": 570745
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Up to $2,000",
+     "from": 0,
+     "needs": "No quotes needed",
+     "set_by": [
+      "local"
+     ],
+     "approver": "Procurement director"
+    },
+    {
+     "amount": "Over $2,000, up to $7,500",
+     "from": 2000,
+     "needs": "Two quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": "Procurement director"
+    },
+    {
+     "amount": "Over $7,500, up to $35,000",
+     "from": 7500,
+     "needs": "Three quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": "Procurement director"
+    },
+    {
+     "amount": "Over $35,000, up to $70,000",
+     "from": 35000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": "Procurement director"
+    },
+    {
+     "amount": "Over $70,000",
+     "from": 70000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": "Deputy county administrator"
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:gvl-small",
+     "topic": "amount",
+     "text": "Up to $2,000, the county needs no quotes if the price is fair.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Any purchase not exceeding $2,000 may be accomplished without securing competitive quotations if the prices are considered to be fair and reasonable.",
+     "cite": null,
+     "url": "https://greenvillecountysc.gov/Procurement/pdf/ProcurementOrdinance.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:gvl-director",
+     "topic": "approve",
+     "text": "The procurement director approves awards up to $70,000.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "Procurement director",
+     "quote": "The Procurement Director shall approve the award of contracts up to $70,000",
+     "cite": null,
+     "url": "https://greenvillecountysc.gov/Procurement/pdf/ProcurementOrdinance.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:gvl-coop",
+     "topic": "contract",
+     "text": "The county may use co-op contracts, such as South Carolina's own and GSA's.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Examples of such cooperative purchasing is State of South Carolina contracts, General Services Administration (GSA) contracts",
+     "cite": null,
+     "url": "https://greenvillecountysc.gov/Procurement/pdf/ProcurementOrdinance.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:gvl-two",
+     "topic": "amount",
+     "text": "Over $2,000 and up to $7,500, it asks at least two suppliers.",
+     "from": 2000,
+     "above": true,
+     "quotes": 2,
+     "approver": null,
+     "quote": "solicitations of verbal or written quotes from a minimum of 2 qualified sources of supply shall be made",
+     "cite": null,
+     "url": "https://greenvillecountysc.gov/Procurement/pdf/ProcurementOrdinance.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:gvl-written",
+     "topic": "amount",
+     "text": "Over $7,500 and up to $35,000, it asks at least three.",
+     "from": 7500,
+     "above": true,
+     "quotes": 3,
+     "approver": null,
+     "quote": "solicitations of verbal or written quotes from a minimum of 3 qualified sources of supply shall be made",
+     "cite": null,
+     "url": "https://greenvillecountysc.gov/Procurement/pdf/ProcurementOrdinance.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:gvl-formal",
+     "topic": "amount",
+     "text": "Over $35,000, the county takes sealed bids or proposals.",
+     "from": 35000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "Any contract not exceeding $35,000 may be made in accordance with the small purchase procedures",
+     "cite": null,
+     "url": "https://greenvillecountysc.gov/Procurement/pdf/ProcurementOrdinance.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:gvl-deputy",
+     "topic": "approve",
+     "text": "Over $70,000, the deputy county administrator approves.",
+     "from": 70000,
+     "above": true,
+     "quotes": null,
+     "approver": "Deputy county administrator",
+     "quote": "The Deputy County Administrator shall approve the award of contracts over $70,000",
+     "cite": null,
+     "url": "https://greenvillecountysc.gov/Procurement/pdf/ProcurementOrdinance.pdf",
+     "read": "checked"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 4044",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "HGACBuy",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the HGACBuy member list",
+       "url": "https://www.hgacbuy.org",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Greenville County Procurement Ordinance",
+     "url": "https://greenvillecountysc.gov/Procurement/pdf/ProcurementOrdinance.pdf",
+     "dated": "2019",
+     "saved_as": "seed/rules/source/sc-greenville-county-greenville-county-procurement-ordinance-2019.pdf",
+     "read": "checked"
+    }
+   ],
+   "waiting": null,
+   "notes": [],
+   "missing": [],
+   "law": {
+    "as": "SC county",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_sc_spartanburg-county",
+   "name": "Spartanburg County",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "SC",
+    "kind": "county",
+    "county": "Spartanburg",
+    "metro": "Greenville",
+    "people": 369256
+   },
+   "local": {
+    "status": "not_found",
+    "read_on": null,
+    "looked_on": "2026-12-26",
+    "found": "The link to the county's procurement ordinance didn't load."
+   },
+   "limits": [
+    {
+     "amount": "Any amount",
+     "from": 0,
+     "needs": "Not on file: ask purchasing",
+     "set_by": [],
+     "approver": null
+    }
+   ],
+   "local_rules": [],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 64409",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "HGACBuy",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the HGACBuy member list",
+       "url": "https://www.hgacbuy.org",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Its purchasing page",
+     "url": "https://spartanburgcounty.gov/DocumentCenter/View/1721/Procurement-Ordinance?bidId=",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    }
+   ],
+   "waiting": null,
+   "notes": [],
+   "missing": [
+    "Spartanburg County's purchasing page. The link to the county's procurement ordinance didn't load.",
+    "Purchasing policy or manual",
+    "Court or board orders on purchasing",
+    "Who can sign and approve, by amount",
+    "The vote or agreement to use each co-op",
+    "Rules for spending federal grants",
+    "Purchasing card policy"
+   ],
+   "law": {
+    "as": "SC county",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_sc_greenville-county-school-district",
+   "name": "Greenville County School District",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "SC",
+    "kind": "school_district",
+    "county": "Greenville",
+    "metro": "Greenville",
+    "people": 78371
+   },
+   "local": {
+    "status": "not_found",
+    "read_on": null,
+    "looked_on": "2026-12-26",
+    "found": "A procurement code was proposed to the board on September 17, 2024. The file didn't open, and nobody has seen whether it was adopted."
+   },
+   "limits": [
+    {
+     "amount": "Up to $10,000",
+     "from": 0,
+     "needs": "No state bid",
+     "set_by": [
+      "state"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $10,000, up to $25,000",
+     "from": 10000,
+     "needs": "3 quotes",
+     "set_by": [
+      "state"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $25,000, up to $100,000",
+     "from": 25000,
+     "needs": "Quotes",
+     "set_by": [
+      "state"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $100,000",
+     "from": 100000,
+     "needs": "A formal bid",
+     "set_by": [
+      "state"
+     ],
+     "approver": null
+    }
+   ],
+   "local_rules": [],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 10305",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Its purchasing page",
+     "url": "https://go.boarddocs.com/sc/greenville/Board.nsf/files/D93PT6661D58/$file/2024.09.17%20Proposed%20GCS%202021%20Model%20SD%20Code.pdf",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    }
+   ],
+   "waiting": null,
+   "notes": [],
+   "missing": [
+    "Greenville County School District's purchasing page. A procurement code was proposed to the board on September 17, 2024. The file didn't open, and nobody has seen whether it was adopted.",
+    "Board policy on purchasing",
+    "Purchasing policy or manual",
+    "Who can sign and approve, by amount",
+    "The vote or agreement to use each co-op",
+    "Rules for spending federal grants",
+    "Purchasing card policy"
+   ],
+   "law": {
+    "as": "SC school_district",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_sc_greenville",
+   "name": "City of Greenville",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "SC",
+    "kind": "municipality",
+    "county": "Greenville",
+    "metro": "Greenville",
+    "people": 74371
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Up to $5,000",
+     "from": 0,
+     "needs": "One quote",
+     "set_by": [
+      "local"
+     ],
+     "approver": "Purchasing Division"
+    },
+    {
+     "amount": "Over $5,000, up to $50,000",
+     "from": 5000,
+     "needs": "Three quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": "Purchasing Division"
+    },
+    {
+     "amount": "Over $50,000, up to $250,000",
+     "from": 50000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": "Chief financial officer"
+    },
+    {
+     "amount": "Over $250,000",
+     "from": 250000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": "City manager"
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:grvc-one",
+     "topic": "amount",
+     "text": "Up to $5,000, one quote is enough if the cost is reasonable.",
+     "from": null,
+     "above": false,
+     "quotes": 1,
+     "approver": null,
+     "quote": "the cost for same are objectively reasonable",
+     "cite": null,
+     "url": "https://www.greenvillesc.gov/asset/84af6046-9877-4092-8cfe-96a6b508055b",
+     "read": "once"
+    },
+    {
+     "id": "policy:grvc-purchasing",
+     "topic": "approve",
+     "text": "The Purchasing Division approves awards up to $50,000.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "Purchasing Division",
+     "quote": "The Purchasing Division approves awards up to $50,000.",
+     "cite": null,
+     "url": "https://www.greenvillesc.gov/asset/84af6046-9877-4092-8cfe-96a6b508055b",
+     "read": "once"
+    },
+    {
+     "id": "policy:grvc-coop",
+     "topic": "contract",
+     "text": "The city can use state, federal and co-op contracts once the Purchasing Division approves.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Using state, federal, GSA or cooperative contracts needs Purchasing Division approval.",
+     "cite": null,
+     "url": "https://www.greenvillesc.gov/asset/84af6046-9877-4092-8cfe-96a6b508055b",
+     "read": "once"
+    },
+    {
+     "id": "policy:grvc-three",
+     "topic": "amount",
+     "text": "Over $5,000 and up to $50,000, the city gets three written quotes.",
+     "from": 5000,
+     "above": true,
+     "quotes": 3,
+     "approver": null,
+     "quote": "$5,001 to $50,000: three written quotes from qualified vendors.",
+     "cite": null,
+     "url": "https://www.greenvillesc.gov/asset/84af6046-9877-4092-8cfe-96a6b508055b",
+     "read": "once"
+    },
+    {
+     "id": "policy:grvc-formal",
+     "topic": "amount",
+     "text": "Over $50,000, the city takes formal bids or proposals.",
+     "from": 50000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "shall be used, when applicable, for the procurement of goods and services in excess of $50,000",
+     "cite": null,
+     "url": "https://www.greenvillesc.gov/asset/84af6046-9877-4092-8cfe-96a6b508055b",
+     "read": "once"
+    },
+    {
+     "id": "policy:grvc-cfo",
+     "topic": "approve",
+     "text": "The chief financial officer also approves awards over $50,000.",
+     "from": 50000,
+     "above": true,
+     "quotes": null,
+     "approver": "Chief financial officer",
+     "quote": "The CFO also approves awards over $50,000, and the City Manager also approves awards over $250,000.",
+     "cite": null,
+     "url": "https://www.greenvillesc.gov/asset/84af6046-9877-4092-8cfe-96a6b508055b",
+     "read": "once"
+    },
+    {
+     "id": "policy:grvc-manager",
+     "topic": "approve",
+     "text": "The city manager also approves awards over $250,000.",
+     "from": 250000,
+     "above": true,
+     "quotes": null,
+     "approver": "City manager",
+     "quote": "The CFO also approves awards over $50,000, and the City Manager also approves awards over $250,000.",
+     "cite": null,
+     "url": "https://www.greenvillesc.gov/asset/84af6046-9877-4092-8cfe-96a6b508055b",
+     "read": "once"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 4052",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "BuyBoard National",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the BuyBoard National member list",
+       "url": "https://app.buyboard.com/Reports/CurrentCustomers_National.pdf",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "HGACBuy",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the HGACBuy member list",
+       "url": "https://www.hgacbuy.org",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "City of Greenville Administrative Procedures Manual, Finance 4, Procurement",
+     "url": "https://www.greenvillesc.gov/asset/84af6046-9877-4092-8cfe-96a6b508055b",
+     "dated": "June 8, 2026",
+     "saved_as": "research/documents/greenville/city-of-greenville-administrative-procedures-manual-finance-4-procurement.pdf",
+     "read": "once"
+    }
+   ],
+   "waiting": null,
+   "notes": [
+    "The city's purchasing web page still shows older amounts: no quotes up to $2,500, and bids from $50,000."
+   ],
+   "missing": [
+    "Whether the city council approves any award. The policy gives no amount."
+   ],
+   "law": {
+    "as": "SC municipality",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  }
+ ]
+}

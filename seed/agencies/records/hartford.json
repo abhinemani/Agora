@@ -1,0 +1,388 @@
+{
+ "metro": "Hartford",
+ "agencies": [
+  {
+   "id": "gov_ct_hartford",
+   "name": "City of Hartford",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "CT",
+    "kind": "municipality",
+    "county": "Hartford",
+    "metro": "Hartford",
+    "people": 122129
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Under $5,000",
+     "from": 0,
+     "needs": "No quotes needed",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "From $5,000, under $25,000",
+     "from": 5000,
+     "needs": "Three quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "From $25,000, up to $35,000",
+     "from": 25000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $35,000",
+     "from": 35000,
+     "needs": "A formal bid",
+     "set_by": [
+      "state",
+      "local"
+     ],
+     "approver": null
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:hfd-small",
+     "topic": "amount",
+     "text": "Under $5,000, staff use sound business judgment and need no quotes.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Sound business practices & judgment",
+     "cite": null,
+     "url": "https://www.hartfordct.gov/files/assets/public/v/1/finance/procurement/procurement-documents/procurement_regulations.pdf",
+     "read": "once"
+    },
+    {
+     "id": "policy:hfd-coop",
+     "topic": "contract",
+     "text": "A co-op can replace the city's own solicitation when the purchasing agent finds it in the city's best interest.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "in the best interest of the city",
+     "cite": null,
+     "url": "https://www.hartfordct.gov/files/assets/public/v/1/finance/procurement/procurement-documents/procurement_regulations.pdf",
+     "read": "once"
+    },
+    {
+     "id": "policy:hfd-three",
+     "topic": "amount",
+     "text": "From $5,000 to $25,000, the city gets three informal quotes.",
+     "from": 5000,
+     "above": false,
+     "quotes": 3,
+     "approver": null,
+     "quote": "Three (3) informal quotes, selecting the lowest responsible respondent",
+     "cite": null,
+     "url": "https://www.hartfordct.gov/files/assets/public/v/1/finance/procurement/procurement-documents/procurement_regulations.pdf",
+     "read": "once"
+    },
+    {
+     "id": "policy:hfd-formal",
+     "topic": "amount",
+     "text": "At $25,000 or more, the city runs an open competitive solicitation.",
+     "from": 25000,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Open Competitive Solicitation - RFR (Award Justification Required)",
+     "cite": null,
+     "url": "https://www.hartfordct.gov/files/assets/public/v/1/finance/procurement/procurement-documents/procurement_regulations.pdf",
+     "read": "once"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 69952",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "BuyBoard National",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the BuyBoard National member list",
+       "url": "https://app.buyboard.com/Reports/CurrentCustomers_National.pdf",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "HGACBuy",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the HGACBuy member list",
+       "url": "https://www.hgacbuy.org",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "City of Hartford Procurement Regulations",
+     "url": "https://www.hartfordct.gov/files/assets/public/v/1/finance/procurement/procurement-documents/procurement_regulations.pdf",
+     "dated": null,
+     "saved_as": "research/documents/hartford/city-of-hartford-city-of-hartford-procurement-regulations.pdf",
+     "read": "once"
+    }
+   ],
+   "waiting": null,
+   "notes": [
+    "The regulations show no date, so ask whether the amounts have changed.",
+    "Buying from a state contract takes three price quotes from its vendors."
+   ],
+   "missing": [
+    "Who approves by amount."
+   ],
+   "law": {
+    "as": "CT municipality",
+    "state": {
+     "more": [],
+     "not": [
+      "route:ct-state-agent"
+     ]
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_ct_west-hartford",
+   "name": "Town of West Hartford",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "CT",
+    "kind": "municipality",
+    "county": "Out of State",
+    "metro": "Hartford",
+    "people": 64184
+   },
+   "local": {
+    "status": "not_found",
+    "read_on": null,
+    "looked_on": "2026-12-26",
+    "found": "The town's purchasing page gives no limits. The town code may, on a site closed to automated readers."
+   },
+   "limits": [
+    {
+     "amount": "Up to $35,000",
+     "from": 0,
+     "needs": "No state bid",
+     "set_by": [
+      "state"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $35,000",
+     "from": 35000,
+     "needs": "A formal bid",
+     "set_by": [
+      "state"
+     ],
+     "approver": null
+    }
+   ],
+   "local_rules": [],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 141563",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "HGACBuy",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the HGACBuy member list",
+       "url": "https://www.hgacbuy.org",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Its purchasing page",
+     "url": "https://www.westhartfordct.gov/town-departments/purchasing-procurement",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    }
+   ],
+   "waiting": null,
+   "notes": [],
+   "missing": [
+    "Town of West Hartford's purchasing page. The town's purchasing page gives no limits. The town code may, on a site closed to automated readers.",
+    "Purchasing policy or manual",
+    "City code and charter on purchasing",
+    "Who can sign and approve, by amount",
+    "The vote or agreement to use each co-op",
+    "Rules for spending federal grants",
+    "Purchasing card policy"
+   ],
+   "law": {
+    "as": "CT municipality",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_ct_hartford-county-metropolitan-district",
+   "name": "Metropolitan District Commission",
+   "also_called": [
+    "Hartford County Metropolitan District",
+    "The Metropolitan District",
+    "The Metropolitan District Commission"
+   ],
+   "jurisdiction": {
+    "state": "CT",
+    "kind": "special_district",
+    "county": "Capitol",
+    "metro": "Hartford",
+    "people": null
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Up to $25,000",
+     "from": 0,
+     "needs": "Not on file: ask purchasing",
+     "set_by": [],
+     "approver": null
+    },
+    {
+     "amount": "Over $25,000",
+     "from": 25000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:mdch-coop",
+     "topic": "contract",
+     "text": "The district can use state, federal and co-op contracts when they save more than they cost to run.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "the District shall be allowed to participate in and utilize such contract for the purchase of goods and/or services",
+     "cite": null,
+     "url": "https://themdc.org/app/uploads/2024/02/General-Ordinances-2024.pdf",
+     "read": "once"
+    },
+    {
+     "id": "policy:mdch-formal",
+     "topic": "amount",
+     "text": "Over $25,000, the district buys supplies and services after public bids.",
+     "from": 25000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "if the expenditure for such supplies and services exceeds twenty-five thousand dollars",
+     "cite": null,
+     "url": "https://themdc.org/app/uploads/2024/02/General-Ordinances-2024.pdf",
+     "read": "once"
+    }
+   ],
+   "disagreements": [],
+   "coops": [],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "General Ordinances of the Metropolitan District",
+     "url": "https://themdc.org/app/uploads/2024/02/General-Ordinances-2024.pdf",
+     "dated": "2024",
+     "saved_as": null,
+     "read": "once"
+    }
+   ],
+   "waiting": null,
+   "notes": [],
+   "missing": [
+    "Quote steps up to $25,000.",
+    "When the District Board approves an ordinary purchase."
+   ],
+   "law": {
+    "as": "CT special_district",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  }
+ ]
+}

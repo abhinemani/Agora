@@ -1,0 +1,928 @@
+{
+ "metro": "Philadelphia",
+ "agencies": [
+  {
+   "id": "gov_pa_philadelphia",
+   "name": "City of Philadelphia",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "PA",
+    "kind": "municipality",
+    "county": "Out of State",
+    "metro": "Philadelphia",
+    "people": 1573916
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Up to $500",
+     "from": 0,
+     "needs": "No quotes needed",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $500, under $34,000",
+     "from": 500,
+     "needs": "Quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "$34,000 or more",
+     "from": 34000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:phc-informal",
+     "topic": "amount",
+     "text": "Over $500 and under $34,000, the city takes informal bids.",
+     "from": 500,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "Bids with an expected value less than $34,000, but greater than $500.",
+     "cite": null,
+     "url": "https://www.phila.gov/departments/procurement-department/contracts-information/types-of-contracts/",
+     "read": "once"
+    },
+    {
+     "id": "policy:phc-formal",
+     "topic": "amount",
+     "text": "At $34,000 or more, the city takes sealed bids.",
+     "from": 34000,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Competitive, sealed bids with an expected value of $34,000 or more.",
+     "cite": null,
+     "url": "https://www.phila.gov/departments/procurement-department/contracts-information/types-of-contracts/",
+     "read": "once"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 21131",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "HGACBuy",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the HGACBuy member list",
+       "url": "https://www.hgacbuy.org",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "Choice Partners",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Choice Partners member table",
+       "url": "https://www.choicepartners.org/view-members/",
+       "as_of": "2026-11-14"
+      }
+     }
+    },
+    {
+     "name": "TXShare",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the TXShare list of participating organizations as \"Philadelphia, PA\"",
+       "url": "https://www.txshare.org/participating-organizations",
+       "as_of": "2026-12-26"
+      }
+     }
+    },
+    {
+     "name": "COSTARS",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the COSTARS member list, member 4808",
+       "url": "https://www.dgs.pa.gov/COSTARS",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "City of Philadelphia Types of Contracts page",
+     "url": "https://www.phila.gov/departments/procurement-department/contracts-information/types-of-contracts/",
+     "dated": "September 6, 2019",
+     "saved_as": null,
+     "read": "once"
+    }
+   ],
+   "waiting": null,
+   "notes": [
+    "The page is from 2019. Ask whether its amounts have changed."
+   ],
+   "missing": [
+    "Whether a purchase of $500 or less needs a quote.",
+    "Who approves by amount, and whether the city can use co-ops. The charter and code are on a site closed to automated readers."
+   ],
+   "law": {
+    "as": "PA municipality",
+    "state": {
+     "more": [],
+     "not": [
+      "route:pa-city-small",
+      "route:pa-city-works",
+      "route:pa-city-patent",
+      "route:pa-city-insurance",
+      "route:pa-city-utility",
+      "route:pa-city-govs",
+      "route:pa-city-prof",
+      "route:pa-city-emergency",
+      "route:pa-city-used",
+      "route:pa-boro-small",
+      "route:pa-boro-works",
+      "route:pa-boro-emergworks",
+      "route:pa-boro-emergency",
+      "route:pa-boro-emergsupply",
+      "route:pa-boro-patent",
+      "route:pa-boro-used",
+      "route:pa-boro-insurance",
+      "route:pa-boro-utility",
+      "route:pa-boro-govs",
+      "route:pa-boro-prof",
+      "route:pa-boro-power",
+      "route:pa-boro-quotes"
+     ]
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_pa_montgomery-county",
+   "name": "Montgomery County",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "PA",
+    "kind": "county",
+    "county": "Out of State",
+    "metro": "Philadelphia",
+    "people": 879190
+   },
+   "local": {
+    "status": "not_found",
+    "read_on": null,
+    "looked_on": "2026-12-25",
+    "found": "The county's site is closed to automated readers, and no purchasing policy turned up in a search."
+   },
+   "limits": [
+    {
+     "amount": "Any amount",
+     "from": 0,
+     "needs": "Not on file: ask purchasing",
+     "set_by": [],
+     "approver": null
+    }
+   ],
+   "local_rules": [],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 5614",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "HGACBuy",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the HGACBuy member list",
+       "url": "https://www.hgacbuy.org",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "COSTARS",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the COSTARS member list, member 2186",
+       "url": "https://www.dgs.pa.gov/COSTARS",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Its purchasing page",
+     "url": "https://www.montgomerycountypa.gov/495/Procurement",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    }
+   ],
+   "waiting": null,
+   "notes": [],
+   "missing": [
+    "Montgomery County's purchasing page. The county's site is closed to automated readers, and no purchasing policy turned up in a search.",
+    "Purchasing policy or manual",
+    "Court or board orders on purchasing",
+    "Who can sign and approve, by amount",
+    "The vote or agreement to use each co-op",
+    "Rules for spending federal grants",
+    "Purchasing card policy"
+   ],
+   "law": {
+    "as": "PA county",
+    "state": {
+     "more": [],
+     "not": [
+      "route:pa-county-small",
+      "route:pa-county-quotes"
+     ]
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_de_new-castle-county",
+   "name": "New Castle County",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "DE",
+    "kind": "county",
+    "county": "New Castle",
+    "metro": "Philadelphia",
+    "people": 588093
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-25",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Under $50,000",
+     "from": 0,
+     "needs": "Quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "From $50,000, under $100,000",
+     "from": 50000,
+     "needs": "Quotes",
+     "set_by": [
+      "state",
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "$100,000 or more",
+     "from": 100000,
+     "needs": "A formal bid",
+     "set_by": [
+      "state",
+      "local"
+     ],
+     "approver": null
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:ncc-quotes",
+     "topic": "amount",
+     "text": "Under $100,000, goods and nonprofessional services are bought on quotes. The page gives no number.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "QUOTES are Submitted for Projects UNDER the New Thresholds",
+     "cite": null,
+     "url": "https://www.newcastlede.gov/2694/New-Bid-Thresholds",
+     "read": "once"
+    },
+    {
+     "id": "policy:ncc-formal",
+     "topic": "amount",
+     "text": "At $100,000 or more, goods and nonprofessional services need formal bids. The line is $150,000 for professional services and $250,000 for construction.",
+     "from": 100000,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "$100,000 or greater",
+     "cite": null,
+     "url": "https://www.newcastlede.gov/2694/New-Bid-Thresholds",
+     "read": "once"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 30909",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "BuyBoard National",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the BuyBoard National member list",
+       "url": "https://app.buyboard.com/Reports/CurrentCustomers_National.pdf",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "HGACBuy",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the HGACBuy member list",
+       "url": "https://www.hgacbuy.org",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "New Castle County New Bid Thresholds page",
+     "url": "https://www.newcastlede.gov/2694/New-Bid-Thresholds",
+     "dated": null,
+     "saved_as": null,
+     "read": "once"
+    }
+   ],
+   "waiting": null,
+   "notes": [],
+   "missing": [
+    "Who approves by amount, and whether the county can use co-ops."
+   ],
+   "law": {
+    "as": "DE county",
+    "state": {
+     "more": [],
+     "not": [
+      "route:desx-courthouse"
+     ]
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_pa_school-district-of-philadelphia",
+   "name": "School District of Philadelphia",
+   "also_called": [
+    "Philadelphia City School District",
+    "Philadelphia School District"
+   ],
+   "jurisdiction": {
+    "state": "PA",
+    "kind": "school_district",
+    "county": "Philadelphia",
+    "metro": "Philadelphia",
+    "people": 117907
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Under $10,000",
+     "from": 0,
+     "needs": "One quote",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "From $10,000, under $13,200",
+     "from": 10000,
+     "needs": "Three quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "From $13,200, up to $18,500",
+     "from": 13200,
+     "needs": "Three quotes",
+     "set_by": [
+      "state",
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $18,500, under $24,500",
+     "from": 18500,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "$24,500 or more",
+     "from": 24500,
+     "needs": "A formal bid",
+     "set_by": [
+      "state",
+      "local"
+     ],
+     "approver": null
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:phs-one",
+     "topic": "amount",
+     "text": "Goods and construction under $10,000 need one quote, which can be spoken. Services up to $20,000 need no competition.",
+     "from": null,
+     "above": false,
+     "quotes": 1,
+     "approver": null,
+     "quote": "Contracts up to $9,999 require at least one (1) verbal price quote from a vendor",
+     "cite": null,
+     "url": "https://www.philasd.org/schoolboard/wp-content/uploads/sites/892/2019/06/610_Purchases-Subject-to-Competitive-Process_Adminstrative-Procedures.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:phs-three",
+     "topic": "amount",
+     "text": "From $10,000 to $18,500, goods and construction need at least three documented quotes.",
+     "from": 10000,
+     "above": false,
+     "quotes": 3,
+     "approver": null,
+     "quote": "Contracts in aggregate value of $10,000* to $18,500* require soliciting a minimum of three (3) documented quotes.",
+     "cite": null,
+     "url": "https://www.philasd.org/schoolboard/wp-content/uploads/sites/892/2019/06/610_Purchases-Subject-to-Competitive-Process_Adminstrative-Procedures.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:phs-formal",
+     "topic": "amount",
+     "text": "Over $18,500, goods and construction need a formal solicitation. Services need one at $100,000.",
+     "from": 18500,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "Contracts in aggregate value of $18,500* to $99,999 require a formal solicitation",
+     "cite": null,
+     "url": "https://www.philasd.org/schoolboard/wp-content/uploads/sites/892/2019/06/610_Purchases-Subject-to-Competitive-Process_Adminstrative-Procedures.pdf",
+     "read": "checked"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 9405",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "BuyBoard National",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the BuyBoard National member list",
+       "url": "https://app.buyboard.com/Reports/CurrentCustomers_National.pdf",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "Choice Partners",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Choice Partners member table",
+       "url": "https://www.choicepartners.org/view-members/",
+       "as_of": "2026-11-14"
+      }
+     }
+    },
+    {
+     "name": "E&I Cooperative Services",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the E&I member directory",
+       "url": "https://www.eandi.org/member-center/member-locator/",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "COSTARS",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the COSTARS member list, member 12883",
+       "url": "https://www.dgs.pa.gov/COSTARS",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "School District of Philadelphia Procedures for Policy 610",
+     "url": "https://www.philasd.org/schoolboard/wp-content/uploads/sites/892/2019/06/610_Purchases-Subject-to-Competitive-Process_Adminstrative-Procedures.pdf",
+     "dated": "May 2019",
+     "saved_as": "research/documents/philadelphia/school-district-of-philadelphia-administrative-procedures-for-purchases-subject-to-a-competitive-proce.pdf",
+     "read": "checked"
+    }
+   ],
+   "waiting": null,
+   "notes": [
+    "The $10,000 and $18,500 lines rise each year with inflation, so today's are higher than these from 2019."
+   ],
+   "missing": [
+    "The board's approval line, and whether the district can use co-ops."
+   ],
+   "law": {
+    "as": "PA school_district",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_de_newark",
+   "name": "City of Newark",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "DE",
+    "kind": "municipality",
+    "county": "New Castle",
+    "metro": "Philadelphia",
+    "people": 30506
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Under $10,000",
+     "from": 0,
+     "needs": "No quotes needed",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "From $10,000, under $25,000",
+     "from": 10000,
+     "needs": "Two quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "From $25,000, under $35,000",
+     "from": 25000,
+     "needs": "Three quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "From $35,000, under $50,000",
+     "from": 35000,
+     "needs": "Quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "$50,000 or more",
+     "from": 50000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": "City Council"
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:nwk-small",
+     "topic": "amount",
+     "text": "Under $10,000, the department buys on the open market.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Less than $10,000: Open Market purchase",
+     "cite": null,
+     "url": "https://newarkde.gov/DocumentCenter/View/19323/Newark-Purchasing-Manual_FINAL",
+     "read": "checked"
+    },
+    {
+     "id": "policy:nwk-coop",
+     "topic": "contract",
+     "text": "The city uses state and New Castle County contracts where they serve it best. The council still approves at its usual amounts.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "While purchases made through state or New Castle County contracts are presented to City Council as bid waive recommendations, these purchases are subject to the same requirements as ITBs and RFPs put together by staff.",
+     "cite": null,
+     "url": "https://newarkde.gov/DocumentCenter/View/19323/Newark-Purchasing-Manual_FINAL",
+     "read": "checked"
+    },
+    {
+     "id": "policy:nwk-two",
+     "topic": "amount",
+     "text": "From $10,000 and under $25,000, it gets two written quotes.",
+     "from": 10000,
+     "above": false,
+     "quotes": 2,
+     "approver": null,
+     "quote": "$10,000 to $24,999.99: 2 written quotes required",
+     "cite": null,
+     "url": "https://newarkde.gov/DocumentCenter/View/19323/Newark-Purchasing-Manual_FINAL",
+     "read": "checked"
+    },
+    {
+     "id": "policy:nwk-three",
+     "topic": "amount",
+     "text": "From $25,000 and under $35,000, it gets three written quotes.",
+     "from": 25000,
+     "above": false,
+     "quotes": 3,
+     "approver": null,
+     "quote": "$25,000 to $34,999.99: 3 written quotes required",
+     "cite": null,
+     "url": "https://newarkde.gov/DocumentCenter/View/19323/Newark-Purchasing-Manual_FINAL",
+     "read": "checked"
+    },
+    {
+     "id": "policy:nwk-rfq",
+     "topic": "amount",
+     "text": "From $35,000 and under $50,000, it runs a formal request for quotes.",
+     "from": 35000,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "$35,000 to $49,999.99: Formal Request for Quote (RFQ) process",
+     "cite": null,
+     "url": "https://newarkde.gov/DocumentCenter/View/19323/Newark-Purchasing-Manual_FINAL",
+     "read": "checked"
+    },
+    {
+     "id": "policy:nwk-formal",
+     "topic": "amount",
+     "text": "At $50,000 or more, the city takes formal bids.",
+     "from": 50000,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "$50,000 to $99,999.99: Formal bid and Council approval process (consent agenda)",
+     "cite": null,
+     "url": "https://newarkde.gov/DocumentCenter/View/19323/Newark-Purchasing-Manual_FINAL",
+     "read": "checked"
+    },
+    {
+     "id": "policy:nwk-council",
+     "topic": "approve",
+     "text": "At $50,000 or more, the City Council approves. From $100,000, staff present it.",
+     "from": 50000,
+     "above": false,
+     "quotes": null,
+     "approver": "City Council",
+     "quote": "$100,000 and over: Formal bid and Council approval process (staff presentation)",
+     "cite": null,
+     "url": "https://newarkde.gov/DocumentCenter/View/19323/Newark-Purchasing-Manual_FINAL",
+     "read": "checked"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 29420",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "City of Newark Purchasing Manual",
+     "url": "https://newarkde.gov/DocumentCenter/View/19323/Newark-Purchasing-Manual_FINAL",
+     "dated": "2024",
+     "saved_as": "seed/rules/source/de-newark-purchasing-manual.pdf",
+     "read": "checked"
+    }
+   ],
+   "waiting": null,
+   "notes": [
+    "Public works have their own steps: open market under $25,000, two quotes under $50,000, three under $75,000, a formal request for quotes under $100,000, then formal bids."
+   ],
+   "missing": [
+    "Who approves under $50,000."
+   ],
+   "law": {
+    "as": "DE municipality",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_pa_southeastern-pennsylvania-transportation-authority",
+   "name": "Southeastern Pennsylvania Transportation Authority",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "PA",
+    "kind": "special_district",
+    "county": "Philadelphia",
+    "metro": "Philadelphia",
+    "people": null
+   },
+   "local": {
+    "status": "not_found",
+    "read_on": null,
+    "looked_on": "2026-12-25",
+    "found": "No procurement manual or dollar limit turned up."
+   },
+   "limits": null,
+   "local_rules": [],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 58298",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "COSTARS",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the COSTARS member list, member 4781",
+       "url": "https://www.dgs.pa.gov/COSTARS",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Its purchasing page",
+     "url": "https://www.septa.org/procurement/",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    }
+   ],
+   "waiting": null,
+   "notes": [],
+   "missing": [
+    "Southeastern Pennsylvania Transportation Authority's purchasing page. No procurement manual or dollar limit turned up.",
+    "Purchasing policy or manual",
+    "The law that set it up, and its board's rules",
+    "Who can sign and approve, by amount",
+    "The vote or agreement to use each co-op",
+    "Rules for spending federal grants",
+    "Purchasing card policy"
+   ],
+   "law": {
+    "as": "PA special_district",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  }
+ ]
+}

@@ -1214,6 +1214,8 @@ const insights = {
   },
   txshare: txSummary && {
     ...txSummary,
+    // Companies, once names that belong to one are merged, as its program page counts them.
+    suppliers: perCoop.find((c) => c.coop === "TXShare")?.suppliers ?? 0,
     suppliers_shared_with_coops: suppliers.filter((s) => s.coops.includes("TXShare") && s.coops.some((c) => c !== "TXShare" && !STATE_PROGRAMS.has(c))).length,
   },
   oregon: orSummary && {

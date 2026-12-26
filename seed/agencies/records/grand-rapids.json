@@ -193,15 +193,15 @@
    },
    "limits": [
     {
-     "amount": "Under $20,959",
+     "amount": "Under $31,321",
      "from": 0,
      "needs": "Not on file: ask purchasing",
      "set_by": [],
      "approver": null
     },
     {
-     "amount": "$20,959 or more",
-     "from": 20959,
+     "amount": "$31,321 or more",
+     "from": 31321,
      "needs": "A formal bid",
      "set_by": [
       "state"
@@ -225,7 +225,7 @@
     }
    ],
    "disagreements": [
-    "Michigan's school law prints $20,959 and raises it every year. Agora's 50-state research found $32,306 for 2026–27, from a second-hand source."
+    "Michigan's school law prints $20,959 and raises it every year. The state's memo of October 2, 2025 says $31,321 until the next one. Agora's 50-state research found $32,306 for 2026–27, from a second-hand source."
    ],
    "coops": [
     {

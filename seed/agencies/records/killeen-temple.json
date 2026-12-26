@@ -225,6 +225,32 @@
      "read": "checked"
     },
     {
+     "id": "route:kilb-coop",
+     "topic": "contract",
+     "text": "Under $50,000, a vendor on a co-op contract can take the place of three quotes.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "is on a cooperative contract or",
+     "cite": "Informal vs. Formal Procurement",
+     "url": "https://www.killeentexas.gov/627/How-to-do-Business-with-the-City",
+     "read": "checked"
+    },
+    {
+     "id": "route:kilb-sole",
+     "topic": "special",
+     "text": "Under $50,000, Killeen can skip three quotes when only one source exists.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "a sole source",
+     "cite": "Informal vs. Formal Procurement",
+     "url": "https://www.killeentexas.gov/627/How-to-do-Business-with-the-City",
+     "read": "checked"
+    },
+    {
      "id": "policy:kil-formal",
      "topic": "amount",
      "text": "Over $50,000, the city takes bids, proposals or qualifications.",

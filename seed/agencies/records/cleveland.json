@@ -454,6 +454,32 @@
      "read": "checked"
     },
     {
+     "id": "route:gcrt-sole",
+     "topic": "special",
+     "text": "The authority can skip competition for a sole source that state and federal law allow.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Must be justified under state and federal law",
+     "cite": "Chapter 410, Non-Competitive Procurements",
+     "url": "https://www.riderta.com/sites/default/files/pdf/presentations/2017-11-14BoardPolicyUpdate.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:gcrt-emergency",
+     "topic": "special",
+     "text": "The authority can skip competition in an emergency that state and federal law allow.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Must be justified under state and federal law",
+     "cite": "Chapter 410, Non-Competitive Procurements",
+     "url": "https://www.riderta.com/sites/default/files/pdf/presentations/2017-11-14BoardPolicyUpdate.pdf",
+     "read": "checked"
+    },
+    {
      "id": "policy:rta-formal",
      "topic": "amount",
      "text": "Over $100,000, a purchase is past the small purchase limit, and sealed bids or proposals apply.",
@@ -506,7 +532,7 @@
      "read": "checked"
     },
     {
-     "label": "Greater Cleveland RTA board policy presentation",
+     "label": "Greater Cleveland RTA, Code of Regulations Update",
      "url": "https://www.riderta.com/sites/default/files/pdf/presentations/2017-11-14BoardPolicyUpdate.pdf",
      "dated": "November 14, 2017",
      "saved_as": "research/documents/cleveland/greater-cleveland-regional-transit-authority-code-of-regulations-update.pdf",

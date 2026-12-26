@@ -27,10 +27,20 @@
      "approver": null
     },
     {
-     "amount": "$25,000 or more",
+     "amount": "From $25,000, up to $30,000",
      "from": 25000,
      "needs": "A formal bid",
      "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $30,000",
+     "from": 30000,
+     "needs": "A formal bid",
+     "set_by": [
+      "state",
       "local"
      ],
      "approver": null
@@ -60,6 +70,58 @@
      "approver": null,
      "quote": "the Board has approved the membership or participation",
      "cite": null,
+     "url": "https://www.cookcountyil.gov/service/procurement-process",
+     "read": "checked"
+    },
+    {
+     "id": "route:cokp-coop",
+     "topic": "contract",
+     "text": "Cook County can buy through a purchasing group it belongs to.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "These are procurements made pursuant to the County’s membership or participation in a purchasing consortium",
+     "cite": "The Procurement Process, Non-Competitive Process",
+     "url": "https://www.cookcountyil.gov/service/procurement-process",
+     "read": "checked"
+    },
+    {
+     "id": "route:cokp-piggyback",
+     "topic": "contract",
+     "text": "Cook County can use the prices, terms and scope of another public agency’s contract.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "the county is utilizing the pricing, terms, and scope of work of another public agency’s (lead agency) contract",
+     "cite": "The Procurement Process, Non-Competitive Process",
+     "url": "https://www.cookcountyil.gov/service/procurement-process",
+     "read": "checked"
+    },
+    {
+     "id": "route:cokp-sole",
+     "topic": "special",
+     "text": "Cook County can go to one supplier when no other can do the work.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Typically, there is one vendor or supplier who possesses the unique skills or capacity to meet the particular requirements",
+     "cite": "The Procurement Process, Non-Competitive Process",
+     "url": "https://www.cookcountyil.gov/service/procurement-process",
+     "read": "checked"
+    },
+    {
+     "id": "route:cokp-emergency",
+     "topic": "special",
+     "text": "Cook County can skip competition for a threat to health or safety, urgent repairs, or to keep services running.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The chief procurement officer can also decide it is in the county’s best interests.",
+     "quote": "Used when necessary due to a threat to public health or safety, for repairs to County property",
+     "cite": "The Procurement Process, Non-Competitive Process",
      "url": "https://www.cookcountyil.gov/service/procurement-process",
      "read": "checked"
     },
@@ -2205,6 +2267,32 @@
      "read": "checked"
     },
     {
+     "id": "route:schb-emergency",
+     "topic": "special",
+     "text": "Schaumburg can skip formal bids over $20,000 in an emergency.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "unless special circumstances exist such as emergencies, and contracts for professional services",
+     "cite": "Procurement Processes, Bid/Proposal",
+     "url": "https://www.villageofschaumburg.com/government/finance/bids-and-proposals/procurement-processes",
+     "read": "checked"
+    },
+    {
+     "id": "route:schb-professional",
+     "topic": "exempt",
+     "text": "Schaumburg can hire professionals without formal bids.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "unless special circumstances exist such as emergencies, and contracts for professional services",
+     "cite": "Procurement Processes, Bid/Proposal",
+     "url": "https://www.villageofschaumburg.com/government/finance/bids-and-proposals/procurement-processes",
+     "read": "checked"
+    },
+    {
      "id": "policy:sch-formal",
      "topic": "amount",
      "text": "Over $20,000, Schaumburg takes formal bids or proposals.",
@@ -2835,7 +2923,7 @@
     },
     {
      "id": "route:cpark-notpractical",
-     "topic": "exempt",
+     "topic": "special",
      "text": "Up to $200,000, the general superintendent can decide that sealed bids aren’t practical or don’t help the district.",
      "from": null,
      "above": false,

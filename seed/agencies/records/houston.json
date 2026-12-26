@@ -4395,7 +4395,6 @@
      "from": 100000,
      "needs": "A formal bid",
      "set_by": [
-      "state",
       "local"
      ],
      "approver": null
@@ -4405,7 +4404,6 @@
      "from": 250000,
      "needs": "A formal bid",
      "set_by": [
-      "state",
       "local"
      ],
      "approver": "Board of trustees"
@@ -4422,6 +4420,71 @@
      "approver": null,
      "quote": "The System may participate in cooperative purchasing programs with a local cooperative organization.",
      "cite": null,
+     "url": "https://www.lonestar.edu/purchasing-acquisitions.htm",
+     "read": "checked"
+    },
+    {
+     "id": "route:lscs-sole",
+     "topic": "special",
+     "text": "The college can buy without a formal competition when only one source has the item.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The chancellor or a delegate. The board approves or ratifies it at $250,000 or more.",
+     "quote": "A formal competitive process is not required to purchase an item available from only one source",
+     "cite": "Policy Manual § III.D.2.6(d)",
+     "url": "https://www.lonestar.edu/purchasing-acquisitions.htm",
+     "read": "checked"
+    },
+    {
+     "id": "route:lscs-emergency",
+     "topic": "special",
+     "text": "The college can skip its usual methods when a facility or equipment is destroyed or fails and waiting would stop classes.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The chancellor or a delegate. The board approves or ratifies it at $250,000 or more.",
+     "quote": "Emergency purchases may be made by a method other than those provided in this policy",
+     "cite": "Policy Manual § III.D.2.6(c)",
+     "url": "https://www.lonestar.edu/purchasing-acquisitions.htm",
+     "read": "checked"
+    },
+    {
+     "id": "route:lscs-library",
+     "topic": "exempt",
+     "text": "The college can buy library goods and services in any way Texas law allows.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "purchases, licenses, or otherwise acquires library goods and services in any manner",
+     "cite": "Policy Manual § III.D.2.6(f)",
+     "url": "https://www.lonestar.edu/purchasing-acquisitions.htm",
+     "read": "checked"
+    },
+    {
+     "id": "route:lscs-computers",
+     "topic": "contract",
+     "text": "The college can buy computers and software from state DIR contracts.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "may acquire computers and computer-related equipment, including computer software, through the Department of Information Resources (DIR)",
+     "cite": "Policy Manual § III.D.2.6(g)",
+     "url": "https://www.lonestar.edu/purchasing-acquisitions.htm",
+     "read": "checked"
+    },
+    {
+     "id": "route:lscs-professional",
+     "topic": "exempt",
+     "text": "The college hires licensed professionals on competence and qualifications, not bids.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The chancellor or a delegate, and the board at $250,000 or more.",
+     "quote": "these contracts must be awarded on the basis of demonstrated competence and qualifications to perform the services",
+     "cite": "Policy Manual § III.D.3.3",
      "url": "https://www.lonestar.edu/purchasing-acquisitions.htm",
      "read": "checked"
     },
@@ -4571,7 +4634,9 @@
     "passages": 3,
     "file": "seed/rules/found/gov_tx_lone-star-college-system.json"
    },
-   "notes": [],
+   "notes": [
+    "Contracts, renewals included, can’t run past five years."
+   ],
    "missing": [
     "Quotes for smaller purchases, which are in the chancellor's procedures.",
     "Another page to save by hand. Save by hand. Found by search, not read. The site limits automated reading in places",
@@ -6735,7 +6800,6 @@
      "from": 100000,
      "needs": "A formal bid",
      "set_by": [
-      "state",
       "local"
      ],
      "approver": "Board of regents"
@@ -6765,6 +6829,45 @@
      "approver": null,
      "quote": "Purchases at or over $100,000 Competitively Bid or Cooperative and President Approval",
      "cite": null,
+     "url": "https://lee.edu/purchasing/po-thresholds",
+     "read": "checked"
+    },
+    {
+     "id": "route:leec-professional",
+     "topic": "exempt",
+     "text": "Lee College’s quote and bid steps don’t cover the nine professions Texas law names.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Different procurement rules apply to professional services.",
+     "cite": "Purchasing Thresholds FAQ 6",
+     "url": "https://lee.edu/purchasing/po-thresholds",
+     "read": "checked"
+    },
+    {
+     "id": "route:leec-emergency",
+     "topic": "special",
+     "text": "Lee College’s quote and bid steps don’t cover a true emergency as Texas law defines it.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "true emergency procurements as defined by Texas law",
+     "cite": "Purchasing Thresholds FAQ 1",
+     "url": "https://lee.edu/purchasing/po-thresholds",
+     "read": "checked"
+    },
+    {
+     "id": "route:leec-coop",
+     "topic": "contract",
+     "text": "Lee College can use a co-op’s competition in place of its own once it has checked it.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Lee College must verify that the Co-Op has done so",
+     "cite": "Purchasing Thresholds FAQ 8",
      "url": "https://lee.edu/purchasing/po-thresholds",
      "read": "checked"
     },

@@ -7925,7 +7925,7 @@
     },
     {
      "id": "route:planp-auction",
-     "topic": "exempt",
+     "topic": "special",
      "text": "Plano can buy goods without bids at a licensed auction, or from another Texas government or a federal agency.",
      "from": null,
      "above": false,
@@ -14627,7 +14627,6 @@
      "from": 100000,
      "needs": "A formal bid",
      "set_by": [
-      "state",
       "local"
      ],
      "approver": "Chancellor, chief financial officer or a delegate"
@@ -14637,7 +14636,6 @@
      "from": 250000,
      "needs": "A formal bid",
      "set_by": [
-      "state",
       "local"
      ],
      "approver": "Board of trustees"
@@ -14682,6 +14680,19 @@
      "cite": null,
      "url": "https://www.dallascollege.edu/business-industry/purchasing/faq/",
      "read": "once"
+    },
+    {
+     "id": "route:dcolf-sole",
+     "topic": "special",
+     "text": "From $50,000 and under $100,000, a sole source reason can take the place of three quotes.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Purchases between $50,000 - $99,000 require three (3) quotes, the use of a cooperative contract or a sole source justification.",
+     "cite": "Small-dollar purchases",
+     "url": "https://www.dallascollege.edu/business-industry/purchasing/faq/",
+     "read": "checked"
     },
     {
      "id": "policy:dcol-three",
@@ -22698,7 +22709,7 @@
     },
     {
      "id": "route:trwdp-auction",
-     "topic": "exempt",
+     "topic": "special",
      "text": "The district can buy equipment, materials or machinery at a public auction.",
      "from": null,
      "above": false,

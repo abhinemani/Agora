@@ -66,7 +66,7 @@ Atlanta,GA,Atlanta Housing Authority,special_district,,not_found,0,GA special_di
 Atlanta,GA,Atlanta Public Schools,school_district,49660,not_looked,0,GA school_district,Sourcewell; BuyBoard National; Choice Partners; 1GPA; E&I Cooperative Services,gov_ga_atlanta-public-schools
 Atlanta,GA,Atlanta Regional Commission,special_district,,read,2,GA special_district,Sourcewell,gov_ga_atlanta-regional-commission
 Atlanta,GA,Atlanta-region Transit Link Authority,special_district,,read,10,GA special_district,,ga.atlanta-region-transit-link-authority
-Atlanta,GA,Barrow County,county,96294,read,6,GA county,Sourcewell,gov_ga_barrow-county
+Atlanta,GA,Barrow County,county,96294,read,11,GA county,Sourcewell,gov_ga_barrow-county
 Atlanta,GA,Barrow County School District,school_district,15277,not_looked,0,GA school_district,Sourcewell; E&I Cooperative Services,gov_ga_barrow-county-school-district
 Atlanta,GA,Bartow County,county,117508,not_looked,0,GA county,Sourcewell; HGACBuy,gov_ga_bartow-county
 Atlanta,GA,Bartow County Schools,school_district,14156,not_looked,0,GA school_district,Sourcewell; BuyBoard National,gov_ga_bartow-county-school-district
@@ -217,7 +217,7 @@ Atlanta,GA,Dawson County,county,33748,not_looked,0,GA county,Sourcewell; BuyBoar
 Atlanta,GA,Dawson County School District,school_district,4069,not_looked,0,GA school_district,Sourcewell; BuyBoard National,gov_ga_dawson-county-school-district
 Atlanta,GA,DeKalb County,county,770307,read,6,GA county,Texas DIR contracts; Sourcewell; BuyBoard National; HGACBuy,gov_ga_dekalb-county
 Atlanta,GA,DeKalb County School District,school_district,91398,read,4,GA school_district,Sourcewell; Choice Partners; E&I Cooperative Services,gov_ga_dekalb-county-school-district
-Atlanta,GA,Douglas County,county,151887,read,7,GA county,Sourcewell; BuyBoard National; HGACBuy,gov_ga_douglas-county
+Atlanta,GA,Douglas County,county,151887,read,12,GA county,Sourcewell; BuyBoard National; HGACBuy,gov_ga_douglas-county
 Atlanta,GA,Douglas County School District,school_district,25770,not_looked,0,GA school_district,Sourcewell,gov_ga_douglas-county-school-district
 Atlanta,GA,Fayette County,county,125107,not_found,0,GA county,Sourcewell,gov_ga_fayette-county
 Atlanta,GA,Fayette County Public Schools,school_district,19869,not_looked,0,GA school_district,Sourcewell; E&I Cooperative Services,gov_ga_fayette-county-public-schools
@@ -578,7 +578,7 @@ Boston,MA,Chelmsford Public Schools,school_district,5130,not_looked,0,MA school_
 Boston,MA,Chelsea Public Schools,school_district,6148,not_looked,0,MA school_district,Sourcewell; Massachusetts Higher Education Consortium (MHEC),gov_ma_chelsea-public-schools
 Boston,MA,City of Amesbury,municipality,17617,not_looked,0,MA municipality,Sourcewell; HGACBuy,gov_ma_amesbury
 Boston,MA,City of Beverly,municipality,43223,not_looked,0,MA municipality,Sourcewell; Massachusetts Higher Education Consortium (MHEC),gov_ma_beverly
-Boston,MA,City of Boston,municipality,673458,read,3,MA municipality,Sourcewell; HGACBuy; Massachusetts Higher Education Consortium (MHEC),gov_ma_boston
+Boston,MA,City of Boston,municipality,673458,read,4,MA municipality,Sourcewell; HGACBuy; Massachusetts Higher Education Consortium (MHEC),gov_ma_boston
 Boston,MA,City of Braintree Town,municipality,39134,not_looked,0,MA municipality,,gov_ma_braintree-town
 Boston,MA,City of Brockton,municipality,105788,not_looked,0,MA municipality,Sourcewell; HGACBuy; Massachusetts Higher Education Consortium (MHEC),gov_ma_brockton
 Boston,MA,City of Cambridge,municipality,121186,read,3,MA municipality,Sourcewell; HGACBuy; Massachusetts Higher Education Consortium (MHEC),gov_ma_cambridge
@@ -1297,7 +1297,7 @@ Chicago,IL,Community High School District 99,school_district,4708,not_looked,0,I
 Chicago,IL,Community Unit School District 200,school_district,11632,not_looked,0,IL school_district,Sourcewell; E&I Cooperative Services,gov_il_community-unit-school-district-200
 Chicago,IL,Community Unit School District 300,school_district,20488,not_looked,0,IL school_district,Sourcewell; BuyBoard National; Choice Partners; E&I Cooperative Services,gov_il_community-unit-school-district-300
 Chicago,IL,Consolidated High School District 230,school_district,7719,not_looked,0,IL school_district,Sourcewell; Choice Partners; E&I Cooperative Services,gov_il_consolidated-high-school-district-230
-Chicago,IL,Cook County,county,5182617,read,3,IL county,Texas DIR contracts; Sourcewell,gov_il_cook-county
+Chicago,IL,Cook County,county,5182617,read,7,IL county,Texas DIR contracts; Sourcewell,gov_il_cook-county
 Chicago,IL,Cook County Health,special_district,,read,9,IL special_district,,il.cook-county-health
 Chicago,IL,Cook County School District 130,school_district,2945,not_looked,0,IL school_district,Sourcewell; E&I Cooperative Services,gov_il_cook-county-school-district-130
 Chicago,IL,Country Club Hills School District 160,school_district,1011,not_looked,0,IL school_district,Sourcewell; Choice Partners,gov_il_country-club-hills-school-district-160
@@ -1875,7 +1875,7 @@ Chicago,IL,Village of Round Lake Beach,municipality,27091,not_looked,0,IL munici
 Chicago,IL,Village of Round Lake Heights,municipality,2599,not_looked,0,IL municipality,Sourcewell,gov_il_round-lake-heights
 Chicago,IL,Village of Round Lake Park,municipality,7836,not_looked,0,IL municipality,Sourcewell,gov_il_round-lake-park
 Chicago,IL,Village of Sauk Village,municipality,9627,not_looked,0,IL municipality,Sourcewell; Suburban Purchasing Cooperative (SPC),gov_il_sauk-village
-Chicago,IL,Village of Schaumburg,municipality,77099,read,3,IL municipality,Sourcewell; Choice Partners,gov_il_schaumburg
+Chicago,IL,Village of Schaumburg,municipality,77099,read,5,IL municipality,Sourcewell; Choice Partners,gov_il_schaumburg
 Chicago,IL,Village of Shabbona,municipality,852,not_looked,0,IL municipality,Sourcewell,gov_il_shabbona
 Chicago,IL,Village of Shorewood,municipality,18522,not_looked,0,IL municipality,Sourcewell; HGACBuy; Suburban Purchasing Cooperative (SPC),gov_il_shorewood
 Chicago,IL,Village of Skokie,municipality,65850,not_looked,0,IL municipality,Sourcewell; HGACBuy; Suburban Purchasing Cooperative (SPC),gov_il_skokie
@@ -2388,7 +2388,7 @@ Cleveland,OH,Firelands Local School District,school_district,1727,not_looked,0,O
 Cleveland,OH,Garfield Heights City Schools,school_district,2920,not_looked,0,OH school_district,Sourcewell; Ohio Schools Council,gov_oh_garfield-heights-city-schools
 Cleveland,OH,Geauga County,county,95362,not_looked,0,OH county,Sourcewell,gov_oh_geauga-county
 Cleveland,OH,Geneva Area City School District,school_district,2003,not_looked,0,OH school_district,Sourcewell; E&I Cooperative Services; Ohio Schools Council,gov_oh_geneva-area-city-school-district
-Cleveland,OH,Greater Cleveland Regional Transit Authority,special_district,,read,2,OH special_district,Sourcewell; CPV Cooperative Purchasing Venture,gov_oh_greater-cleveland-regional-transit-authority
+Cleveland,OH,Greater Cleveland Regional Transit Authority,special_district,,read,4,OH special_district,Sourcewell; CPV Cooperative Purchasing Venture,gov_oh_greater-cleveland-regional-transit-authority
 Cleveland,OH,"Highland Local School District, Medina County",school_district,3390,not_looked,0,OH school_district,Sourcewell,gov_oh_highland-local-school-district-medina-county
 Cleveland,OH,Independence Local School District,school_district,1058,not_looked,0,OH school_district,Sourcewell; Ohio Schools Council,gov_oh_independence-local-school-district
 Cleveland,OH,Jefferson Area Local School District,school_district,1686,not_looked,0,OH school_district,Sourcewell; E&I Cooperative Services; Ohio Schools Council,gov_oh_jefferson-area-local-school-district
@@ -3163,7 +3163,7 @@ Dallas–Fort Worth,TX,Coppell Independent School District,school_district,13414
 Dallas–Fort Worth,TX,Crandall ISD,school_district,6443,not_looked,0,TX school_district,Sourcewell; BuyBoard; Choice Partners; 1GPA; Educational Purchasing Cooperative of North Texas; E&I Cooperative Services; Central Texas Purchasing Alliance; Region 6 EPIC6; ESC Region 7 Purchasing Cooperative,gov_tx_crandall-isd
 Dallas–Fort Worth,TX,Crowley ISD,school_district,16956,not_looked,0,TX school_district,Sourcewell; BuyBoard; Choice Partners; Tarrant County Cooperative Purchasing Program; Educational Purchasing Cooperative of North Texas; CPV Cooperative Purchasing Venture,gov_tx_crowley-isd
 Dallas–Fort Worth,TX,Dallas Area Rapid Transit,special_district,,read,4,TX special_district,Sourcewell; BuyBoard; HGACBuy; TXShare,gov_tx_dallas-area-rapid-transit
-Dallas–Fort Worth,TX,Dallas College,higher_education,74781,read,6,TX higher_education,Texas Interlocal Purchasing Cooperative (TIPC); Sourcewell; BuyBoard; HGACBuy; 1GPA; Tarrant County Cooperative Purchasing Program; E&I Cooperative Services; Region 6 EPIC6; ESC Region 7 Purchasing Cooperative,gov_tx_dallas-college
+Dallas–Fort Worth,TX,Dallas College,higher_education,74781,read,7,TX higher_education,Texas Interlocal Purchasing Cooperative (TIPC); Sourcewell; BuyBoard; HGACBuy; 1GPA; Tarrant County Cooperative Purchasing Program; E&I Cooperative Services; Region 6 EPIC6; ESC Region 7 Purchasing Cooperative,gov_tx_dallas-college
 Dallas–Fort Worth,TX,Dallas County,county,2656028,read,43,TX county,Sourcewell; BuyBoard; HGACBuy; Tarrant County Cooperative Purchasing Program; CPV Cooperative Purchasing Venture,gov_tx_dallas-county
 Dallas–Fort Worth,TX,Dallas Fort Worth International Airport,special_district,,read,2,TX special_district,Allied States Cooperative (Region 19); Sourcewell; BuyBoard; HGACBuy; Choice Partners; TXShare; Tarrant County Cooperative Purchasing Program,gov_tx_dallas-ft-worth-international-airport
 Dallas–Fort Worth,TX,Dallas Independent School District,school_district,139246,read,10,TX school_district,BuyBoard; Choice Partners; Educational Purchasing Cooperative of North Texas; Central Texas Purchasing Alliance; Sourcewell; HGACBuy; Tarrant County Cooperative Purchasing Program; E&I Cooperative Services,gov_tx_dallas-isd
@@ -3311,7 +3311,7 @@ Denver,CO,Boulder County,county,330262,read,3,CO county,Sourcewell; BuyBoard Nat
 Denver,CO,Byers School District 32J,school_district,6456,not_looked,0,CO school_district,Sourcewell,gov_co_byers-school-district-32j
 Denver,CO,Centennial Water and Sanitation District,special_district,,read,10,CO special_district,Sourcewell,gov_co_centennial-water-and-sanitation-district
 Denver,CO,Cherry Creek School District,school_district,51808,read,4,CO school_district,Sourcewell; BuyBoard National; E&I Cooperative Services; CPV Cooperative Purchasing Venture; KCDA (King County Directors' Association),gov_co_cherry-creek-school-district
-Denver,CO,City and County of Broomfield,municipality,78323,read,4,CO municipality,Sourcewell; BuyBoard National; HGACBuy; E&I Cooperative Services,gov_co_broomfield
+Denver,CO,City and County of Broomfield,municipality,78323,read,5,CO municipality,Sourcewell; BuyBoard National; HGACBuy; E&I Cooperative Services,gov_co_broomfield
 Denver,CO,City and County of Denver,municipality,729019,read,41,CO municipality,Texas DIR contracts; Sourcewell; BuyBoard National; HGACBuy; TXShare; CPV Cooperative Purchasing Venture,gov_co_denver
 Denver,CO,City of Arvada,municipality,121873,read,3,CO municipality,Sourcewell; BuyBoard National; HGACBuy,gov_co_arvada
 Denver,CO,City of Aurora,municipality,403130,read,87,CO municipality,Sourcewell; 1GPA; BuyBoard National; HGACBuy; Choice Partners; CPV Cooperative Purchasing Venture,gov_co_aurora
@@ -3330,7 +3330,7 @@ Denver,CO,City of Glendale,municipality,4465,not_looked,0,CO municipality,Source
 Denver,CO,City of Golden,municipality,20151,not_found,0,CO municipality,Texas DIR contracts; Sourcewell; HGACBuy,gov_co_golden
 Denver,CO,City of Greenwood Village,municipality,15288,not_looked,0,CO municipality,Sourcewell; CPV Cooperative Purchasing Venture,gov_co_greenwood-village
 Denver,CO,City of Idaho Springs,municipality,1699,not_looked,0,CO municipality,Sourcewell,gov_co_idaho-springs
-Denver,CO,City of Lakewood,municipality,156868,read,4,CO municipality,Texas DIR contracts; Sourcewell; BuyBoard National; HGACBuy; Choice Partners,gov_co_lakewood
+Denver,CO,City of Lakewood,municipality,156868,read,6,CO municipality,Texas DIR contracts; Sourcewell; BuyBoard National; HGACBuy; Choice Partners,gov_co_lakewood
 Denver,CO,City of Littleton,municipality,44879,read,7,CO municipality,Texas DIR contracts; Sourcewell; HGACBuy,gov_co_littleton
 Denver,CO,City of Lone Tree,municipality,14061,not_found,0,CO municipality,Sourcewell,gov_co_lone-tree
 Denver,CO,City of Longmont,municipality,99818,read,4,CO municipality,Sourcewell; BuyBoard National; HGACBuy; 1GPA,gov_co_longmont
@@ -3346,7 +3346,7 @@ Denver,CO,Denver Health and Hospital Authority,special_district,,read,11,CO spec
 Denver,CO,Denver Housing Authority,special_district,,read,3,CO special_district,Sourcewell; CPV Cooperative Purchasing Venture,gov_co_denver-housing-authority
 Denver,CO,Denver Public Schools,school_district,88258,read,2,CO school_district,Sourcewell; BuyBoard National; HGACBuy; Choice Partners; E&I Cooperative Services,gov_co_denver-public-schools
 Denver,CO,Denver Regional Council of Governments,special_district,,read,8,CO special_district,,co.denver-regional-council-of-governments
-Denver,CO,Denver Regional Transportation District,special_district,,read,4,CO special_district,NASPO ValuePoint; Sourcewell; HGACBuy,gov_co_denver-regional-transportation-district
+Denver,CO,Denver Regional Transportation District,special_district,,read,5,CO special_district,NASPO ValuePoint; Sourcewell; HGACBuy,gov_co_denver-regional-transportation-district
 Denver,CO,Denver Water,special_district,,read,1,CO special_district,Sourcewell,gov_co_denver-water
 Denver,CO,Douglas County,county,393995,read,22,CO county,Sourcewell; BuyBoard National; HGACBuy,gov_co_douglas-county
 Denver,CO,Douglas County School District,school_district,61409,read,11,CO school_district,Sourcewell; BuyBoard National; Choice Partners; 1GPA; E&I Cooperative Services,gov_co_douglas-county-school-district-re-1
@@ -3375,7 +3375,7 @@ Denver,CO,Strasburg School District 31J,school_district,1187,not_looked,0,CO sch
 Denver,CO,Town of Alma,municipality,316,not_looked,0,CO municipality,Sourcewell,gov_co_alma
 Denver,CO,Town of Bennett,municipality,3916,not_looked,0,CO municipality,Sourcewell,gov_co_bennett
 Denver,CO,Town of Bow Mar,municipality,833,not_looked,0,CO municipality,,gov_co_bow-mar
-Denver,CO,Town of Castle Rock,municipality,83213,read,6,CO municipality,Sourcewell; HGACBuy,gov_co_castle-rock
+Denver,CO,Town of Castle Rock,municipality,83213,read,9,CO municipality,Sourcewell; HGACBuy,gov_co_castle-rock
 Denver,CO,Town of Columbine Valley,municipality,1683,not_looked,0,CO municipality,,gov_co_columbine-valley
 Denver,CO,Town of Deer Trail,municipality,1624,not_looked,0,CO municipality,,gov_co_deer-trail
 Denver,CO,Town of Elizabeth,municipality,2773,not_looked,0,CO municipality,Sourcewell,gov_co_elizabeth
@@ -3527,7 +3527,7 @@ Detroit,MI,Crestwood School District,school_district,3692,not_looked,0,MI school
 Detroit,MI,Dearborn Heights School District 7,school_district,2459,not_looked,0,MI school_district,Sourcewell,gov_mi_dearborn-heights-school-district-7
 Detroit,MI,Dearborn Public Schools,school_district,19621,not_looked,0,MI school_district,Sourcewell; BuyBoard National; HGACBuy; E&I Cooperative Services; MITN Purchasing Cooperative,gov_mi_dearborn-public-schools
 Detroit,MI,Detroit City School District,school_district,,not_looked,0,MI school_district,,gov_mi_detroit-city-school-district
-Detroit,MI,Detroit Public Schools Community District,school_district,48271,not_found,0,MI school_district,Sourcewell; BuyBoard National,gov_mi_detroit-public-schools-community-district
+Detroit,MI,Detroit Public Schools,school_district,,read,4,MI school_district,Choice Partners; E&I Cooperative Services,gov_mi_detroit-public-schools
 Detroit,MI,Dryden Community Schools,school_district,459,not_looked,0,MI school_district,Sourcewell; BuyBoard National; MITN Purchasing Cooperative,gov_mi_dryden-community-schools
 Detroit,MI,East China School District,school_district,3541,not_looked,0,MI school_district,Sourcewell; E&I Cooperative Services,gov_mi_east-china-school-district
 Detroit,MI,Eastpointe Community Schools,school_district,2223,not_looked,0,MI school_district,,gov_mi_eastpointe-community-schools
@@ -4313,10 +4313,10 @@ Houston,TX,Katy Independent School District,school_district,94785,read,5,TX scho
 Houston,TX,Klein ISD,school_district,53093,not_looked,0,TX school_district,Sourcewell; BuyBoard; HGACBuy; Choice Partners; 1GPA; Central Texas Purchasing Alliance; Region 6 EPIC6,gov_tx_klein-isd
 Houston,TX,La Porte Independent School District,school_district,7115,not_looked,0,TX school_district,Sourcewell; BuyBoard; HGACBuy; Choice Partners; Central Texas Purchasing Alliance; Region 6 EPIC6,gov_tx_la-porte-isd
 Houston,TX,Lamar Consolidated Independent School District,school_district,44512,not_looked,0,TX school_district,Sourcewell; BuyBoard; HGACBuy; Choice Partners; Central Texas Purchasing Alliance; Region 6 EPIC6,gov_tx_lamar-cisd
-Houston,TX,Lee College,higher_education,8143,read,5,TX higher_education,Sourcewell; BuyBoard; HGACBuy; Choice Partners; 1GPA; E&I Cooperative Services; Region 6 EPIC6,gov_tx_lee-college-baytown
+Houston,TX,Lee College,higher_education,8143,read,8,TX higher_education,Sourcewell; BuyBoard; HGACBuy; Choice Partners; 1GPA; E&I Cooperative Services; Region 6 EPIC6,gov_tx_lee-college-baytown
 Houston,TX,Liberty County,county,115042,not_looked,0,TX county,Sourcewell; BuyBoard; HGACBuy; Choice Partners; Tarrant County Cooperative Purchasing Program,gov_tx_liberty-county
 Houston,TX,Liberty ISD,school_district,2424,not_looked,0,TX school_district,Sourcewell; BuyBoard; HGACBuy; Choice Partners; Region 6 EPIC6; ESC Region 7 Purchasing Cooperative,gov_tx_liberty-isd
-Houston,TX,Lone Star College System,higher_education,70991,read,3,TX higher_education,Sourcewell; BuyBoard; HGACBuy; Choice Partners; E&I Cooperative Services; Region 6 EPIC6,gov_tx_lone-star-college-system
+Houston,TX,Lone Star College System,higher_education,70991,read,8,TX higher_education,Sourcewell; BuyBoard; HGACBuy; Choice Partners; E&I Cooperative Services; Region 6 EPIC6,gov_tx_lone-star-college-system
 Houston,TX,Magnolia Independent School District,school_district,14468,not_looked,0,TX school_district,Sourcewell; BuyBoard; HGACBuy; Choice Partners; 1GPA; E&I Cooperative Services; Central Texas Purchasing Alliance; Region 6 EPIC6,gov_tx_magnolia-isd
 Houston,TX,Metropolitan Transit Authority of Harris County,special_district,,read,1,TX special_district,Sourcewell; BuyBoard; HGACBuy,gov_tx_metropolitan-transit-authority-of-harris-county
 Houston,TX,Montgomery County,county,749613,not_found,0,TX county,Sourcewell; BuyBoard; HGACBuy; Choice Partners; Tarrant County Cooperative Purchasing Program; Region 6 EPIC6; Texas Coalition for Affordable Power (TCAP),gov_tx_montgomery-county
@@ -4989,7 +4989,7 @@ Killeen–Temple,TX,City of Gatesville,municipality,16388,not_looked,0,TX munici
 Killeen–Temple,TX,City of Harker Heights,municipality,35263,not_looked,0,TX municipality,Sourcewell; BuyBoard; HGACBuy; TXShare,gov_tx_harker-heights
 Killeen–Temple,TX,City of Holland,municipality,1129,not_looked,0,TX municipality,Sourcewell; BuyBoard; HGACBuy,gov_tx_holland
 Killeen–Temple,TX,City of Kempner,municipality,1283,not_looked,0,TX municipality,BuyBoard; HGACBuy,gov_tx_kempner
-Killeen–Temple,TX,City of Killeen,municipality,160616,read,4,TX municipality,Sourcewell; BuyBoard; HGACBuy; Tarrant County Cooperative Purchasing Program,gov_tx_killeen
+Killeen–Temple,TX,City of Killeen,municipality,160616,read,6,TX municipality,Sourcewell; BuyBoard; HGACBuy; Tarrant County Cooperative Purchasing Program,gov_tx_killeen
 Killeen–Temple,TX,City of Lampasas,municipality,7936,not_looked,0,TX municipality,Sourcewell; BuyBoard; HGACBuy; TXShare,gov_tx_lampasas
 Killeen–Temple,TX,City of Little River-Academy,municipality,2025,not_looked,0,TX municipality,,gov_tx_little-river-academy
 Killeen–Temple,TX,City of Lometa,municipality,801,not_looked,0,TX municipality,BuyBoard; HGACBuy,gov_tx_lometa
@@ -5109,7 +5109,7 @@ Los Angeles,CA,Charter Oak Unified School District,school_district,4248,not_look
 Los Angeles,CA,City of Agoura Hills,municipality,19429,not_looked,0,CA municipality,Sourcewell,gov_ca_agoura-hills
 Los Angeles,CA,City of Alhambra,municipality,80279,not_looked,0,CA municipality,Sourcewell,gov_ca_alhambra
 Los Angeles,CA,City of Aliso Viejo,municipality,50457,not_looked,0,CA municipality,Sourcewell,gov_ca_aliso-viejo
-Los Angeles,CA,City of Anaheim,municipality,344561,read,6,CA municipality,Sourcewell; BuyBoard National; HGACBuy,gov_ca_anaheim
+Los Angeles,CA,City of Anaheim,municipality,344561,read,10,CA municipality,Sourcewell; BuyBoard National; HGACBuy,gov_ca_anaheim
 Los Angeles,CA,City of Arcadia,municipality,54472,not_looked,0,CA municipality,Sourcewell,gov_ca_arcadia
 Los Angeles,CA,City of Artesia,municipality,15662,not_looked,0,CA municipality,Sourcewell,gov_ca_artesia
 Los Angeles,CA,City of Avalon,municipality,3267,not_looked,0,CA municipality,Sourcewell; HGACBuy,gov_ca_avalon
@@ -5151,7 +5151,7 @@ Los Angeles,CA,City of Huntington Beach,municipality,193151,not_looked,0,CA muni
 Los Angeles,CA,City of Huntington Park,municipality,52166,not_looked,0,CA municipality,Sourcewell; BuyBoard National,gov_ca_huntington-park
 Los Angeles,CA,City of Industry,municipality,256,not_looked,0,CA municipality,Sourcewell,gov_ca_industry
 Los Angeles,CA,City of Inglewood,municipality,102774,not_looked,0,CA municipality,Sourcewell; BuyBoard National; HGACBuy,gov_ca_inglewood
-Los Angeles,CA,City of Irvine,municipality,318683,read,4,CA municipality,Sourcewell; BuyBoard National; HGACBuy,gov_ca_irvine
+Los Angeles,CA,City of Irvine,municipality,318683,read,6,CA municipality,Sourcewell; BuyBoard National; HGACBuy,gov_ca_irvine
 Los Angeles,CA,City of Irwindale,municipality,1459,not_looked,0,CA municipality,Sourcewell,gov_ca_irwindale
 Los Angeles,CA,City of La Habra,municipality,61391,not_looked,0,CA municipality,Sourcewell; BuyBoard National,gov_ca_la-habra
 Los Angeles,CA,City of La Habra Heights,municipality,5382,not_looked,0,CA municipality,Sourcewell,gov_ca_la-habra-heights
@@ -5308,7 +5308,7 @@ Los Angeles,CA,Santa Ana Unified School District,school_district,38031,read,1,CA
 Los Angeles,CA,Santa Monica Malibu Unified School District,school_district,8641,not_looked,0,CA school_district,Sourcewell; E&I Cooperative Services; Education Technology Joint Powers Authority (Ed Tech JPA); Super Co-Op Joint Powers Authority,gov_ca_santa-monica-malibu-usd
 Los Angeles,CA,Saugus Union School District,school_district,9192,not_looked,0,CA school_district,Sourcewell; BuyBoard National; Choice Partners; E&I Cooperative Services,gov_ca_saugus-union-school-district
 Los Angeles,CA,Savanna Elementary School District,school_district,1735,not_looked,0,CA school_district,Sourcewell,gov_ca_savanna-elementary-school-district
-Los Angeles,CA,South Orange County Community College District,higher_education,27841,read,8,CA higher_education,Sourcewell; E&I Cooperative Services,gov_ca_south-orange-county-community-college-district
+Los Angeles,CA,South Orange County Community College District,higher_education,27841,read,13,CA higher_education,Sourcewell; E&I Cooperative Services,gov_ca_south-orange-county-community-college-district
 Los Angeles,CA,South Pasadena Unified,school_district,4687,not_looked,0,CA school_district,Super Co-Op Joint Powers Authority,gov_ca_south-pasadena-unified
 Los Angeles,CA,South Whittier School District,school_district,2272,not_looked,0,CA school_district,Sourcewell; Super Co-Op Joint Powers Authority,gov_ca_south-whittier-school-district
 Los Angeles,CA,Southern California Association of Governments,special_district,,read,8,CA special_district,Sourcewell,gov_ca_southern-california-association-of-governments
@@ -5728,7 +5728,7 @@ Miami,FL,City of Florida City,municipality,13157,not_looked,0,FL municipality,Mi
 Miami,FL,City of Fort Lauderdale,municipality,190641,read,5,FL municipality,Miami-Dade County User Access Program; Sourcewell; BuyBoard National; HGACBuy; Choice Partners; Southeast Florida Governmental Purchasing Cooperative Group,gov_fl_ft-lauderdale
 Miami,FL,City of Greenacres,municipality,45197,not_looked,0,FL municipality,Sourcewell; HGACBuy; Southeast Florida Governmental Purchasing Cooperative Group,gov_fl_greenacres
 Miami,FL,City of Hallandale Beach,municipality,43043,not_looked,0,FL municipality,Miami-Dade County User Access Program; Sourcewell; Southeast Florida Governmental Purchasing Cooperative Group,gov_fl_hallandale-beach
-Miami,FL,City of Hialeah,municipality,235388,read,2,FL municipality,Miami-Dade County User Access Program; Sourcewell; BuyBoard National; HGACBuy; Southeast Florida Governmental Purchasing Cooperative Group,gov_fl_hialeah
+Miami,FL,City of Hialeah,municipality,235388,read,17,FL municipality,Miami-Dade County User Access Program; Sourcewell; BuyBoard National; HGACBuy; Southeast Florida Governmental Purchasing Cooperative Group,gov_fl_hialeah
 Miami,FL,City of Hialeah Gardens,municipality,23328,not_looked,0,FL municipality,Sourcewell,gov_fl_hialeah-gardens
 Miami,FL,City of Hollywood,municipality,159073,not_found,0,FL municipality,Miami-Dade County User Access Program; Texas DIR contracts; Sourcewell; BuyBoard National; HGACBuy; Southeast Florida Governmental Purchasing Cooperative Group,gov_fl_hollywood
 Miami,FL,City of Homestead,municipality,85796,not_looked,0,FL municipality,Miami-Dade County User Access Program; Sourcewell; BuyBoard National; HGACBuy; Southeast Florida Governmental Purchasing Cooperative Group,gov_fl_homestead
@@ -5768,13 +5768,13 @@ Miami,FL,City of Wilton Manors,municipality,11788,not_looked,0,FL municipality,S
 Miami,FL,Fort Lauderdale-Hollywood International Airport,special_district,,not_found,0,FL special_district,,fl.fort-lauderdale-hollywood-international-airport
 Miami,FL,Health Care District of Palm Beach County,special_district,,not_found,0,FL special_district,Sourcewell,gov_fl_health-care-district-of-palm-beach-county
 Miami,FL,Jackson Health System,special_district,,read,17,FL special_district,Miami-Dade County User Access Program,fl.jackson-health-system
-Miami,FL,Miami Dade College,higher_education,39139,read,2,FL higher_education,Sourcewell; Choice Partners; E&I Cooperative Services,gov_fl_miami-dade-college
+Miami,FL,Miami Dade College,higher_education,39139,read,6,FL higher_education,Sourcewell; Choice Partners; E&I Cooperative Services,gov_fl_miami-dade-college
 Miami,FL,Miami Dade County Public School District,school_district,335500,not_found,0,FL school_district,Miami-Dade County User Access Program; Sourcewell; BuyBoard National; E&I Cooperative Services,gov_fl_miami-dade-county-public-school-district
 Miami,FL,Miami International Airport (Miami-Dade Aviation Department),special_district,,not_found,0,FL special_district,,fl.miami-international-airport-miami-dade-aviation-department
 Miami,FL,Miami Parking Authority,special_district,,not_found,0,FL special_district,Miami-Dade County User Access Program; Sourcewell,gov_fl_miami-parking-authority
 Miami,FL,Miami-Dade County,county,2838461,read,11,FL county,Texas DIR contracts; NASPO ValuePoint; Sourcewell; BuyBoard National; Choice Partners; CPV Cooperative Purchasing Venture,gov_fl_miami-dade-county
 Miami,FL,Miami-Dade Transit (Department of Transportation and Public Works),special_district,,not_found,0,FL special_district,,fl.miami-dade-transit-department-of-transportation-and-public-works
-Miami,FL,Palm Beach County,county,1582055,read,4,FL county,Sourcewell; CPV Cooperative Purchasing Venture,gov_fl_palm-beach-county
+Miami,FL,Palm Beach County,county,1582055,read,11,FL county,Sourcewell; CPV Cooperative Purchasing Venture,gov_fl_palm-beach-county
 Miami,FL,Palm Beach County Housing Authority,special_district,,read,4,FL special_district,E&I Cooperative Services,gov_fl_palm-beach-county-housing-authority
 Miami,FL,Palm Beach Metropolitan Planning Organization dba Palm Beach Transporation Planning Agency,special_district,,read,5,FL special_district,Sourcewell,gov_fl_palm-beach-metropolitan-planning-organization-dba-palm-beach
 Miami,FL,Palm Beach State College,higher_education,24369,not_found,0,FL higher_education,Sourcewell; BuyBoard National; HGACBuy; Choice Partners; E&I Cooperative Services,gov_fl_palm-beach-state-college
@@ -5782,7 +5782,7 @@ Miami,FL,Port Everglades Authority,special_district,,not_found,0,FL special_dist
 Miami,FL,School District of Palm Beach County,school_district,189777,read,5,FL school_district,Sourcewell; BuyBoard National; HGACBuy; Choice Partners; E&I Cooperative Services,gov_fl_palm-beach-county-school-district
 Miami,FL,Solid Waste Authority of Palm Beach County,special_district,,not_found,0,FL special_district,HGACBuy; Southeast Florida Governmental Purchasing Cooperative Group,gov_fl_solid-waste-authority-of-palm-beach-county
 Miami,FL,South Broward Hospital District,special_district,,read,5,FL special_district,,gov_fl_south-broward-hospital-district
-Miami,FL,South Florida Water Management District,special_district,,read,4,FL special_district,Miami-Dade County User Access Program; Sourcewell; Southeast Florida Governmental Purchasing Cooperative Group,gov_fl_south-florida-water-management-district
+Miami,FL,South Florida Water Management District,special_district,,read,5,FL special_district,Miami-Dade County User Access Program; Sourcewell; Southeast Florida Governmental Purchasing Cooperative Group,gov_fl_south-florida-water-management-district
 Miami,FL,Town of Bay Harbor Islands,municipality,5937,not_looked,0,FL municipality,Sourcewell; BuyBoard National; Southeast Florida Governmental Purchasing Cooperative Group,gov_fl_bay-harbor-islands
 Miami,FL,Town of Briny Breezes,municipality,532,not_looked,0,FL municipality,,gov_fl_briny-breezes
 Miami,FL,Town of Cloud Lake,municipality,141,not_looked,0,FL municipality,,gov_fl_cloud-lake
@@ -6215,7 +6215,7 @@ Minneapolis–St. Paul,MN,Le Sueur Henderson Public Schools,school_district,898,
 Minneapolis–St. Paul,MN,Lexington Township,municipality,774,not_looked,0,MN municipality,Sourcewell; CPV Cooperative Purchasing Venture,gov_mn_lexington-township
 Minneapolis–St. Paul,MN,Mahtomedi Independent School District 832,school_district,3194,not_looked,0,MN school_district,Sourcewell; E&I Cooperative Services; CPV Cooperative Purchasing Venture; Big 8 Buying Group; Cooperative Purchasing Connection (CPC),gov_mn_mahtomedi-isd-832
 Minneapolis–St. Paul,MN,Maple Lake Independent School District 881,school_district,786,not_looked,0,MN school_district,Sourcewell; E&I Cooperative Services; CPV Cooperative Purchasing Venture; Cooperative Purchasing Connection (CPC),gov_mn_maple-lake-isd-881
-Minneapolis–St. Paul,MN,Metropolitan Council,special_district,,read,6,MN special_district,Texas DIR contracts; Sourcewell; TXShare; CPV Cooperative Purchasing Venture,gov_mn_metropolitan-council
+Minneapolis–St. Paul,MN,Metropolitan Council,special_district,,read,9,MN special_district,Texas DIR contracts; Sourcewell; TXShare; CPV Cooperative Purchasing Venture,gov_mn_metropolitan-council
 Minneapolis–St. Paul,MN,Milaca Public School District 912,school_district,1627,not_looked,0,MN school_district,Sourcewell; CPV Cooperative Purchasing Venture; Cooperative Purchasing Connection (CPC),gov_mn_milaca-public-school-district-912
 Minneapolis–St. Paul,MN,Mille Lacs County,county,27577,not_looked,0,MN county,Sourcewell; CPV Cooperative Purchasing Venture; Cooperative Purchasing Connection (CPC),gov_mn_mille-lacs-county
 Minneapolis–St. Paul,MN,Minneapolis Public Schools,school_district,29063,not_found,0,MN school_district,Texas DIR contracts; Sourcewell; BuyBoard National; Choice Partners; E&I Cooperative Services; CPV Cooperative Purchasing Venture,gov_mn_minneapolis-public-schools
@@ -11654,7 +11654,7 @@ Wichita Falls,TX,Windthorst Independent School District,school_district,516,not_
 ,ID,City of Meridian,municipality,139740,read,17,ID municipality,Sourcewell; HGACBuy; KCDA (King County Directors' Association),gov_id_meridian
 ,KS,Sedgwick County,county,536081,read,15,KS county,Texas DIR contracts; Sourcewell; BuyBoard National; HGACBuy; Choice Partners,gov_ks_sedgwick-county
 ,MT,City of Billings,municipality,121483,read,12,MT municipality,Sourcewell,gov_mt_billings
-,MT,Missoula County,county,122546,read,7,MT county,Sourcewell,gov_mt_missoula-county
+,MT,Missoula County,county,122546,read,15,MT county,Sourcewell,gov_mt_missoula-county
 ,MT,Yellowstone County,county,171583,read,7,MT county,Sourcewell,gov_mt_yellowstone-county
 ,NH,Town of Goffstown,municipality,18488,read,13,NH municipality,Sourcewell; HGACBuy,gov_nh_goffstown
 ,NM,Albuquerque Bernalillo County Water Utility Authority,special_district,,read,10,NM special_district,Texas DIR contracts; Sourcewell; BuyBoard National; HGACBuy,gov_nm_albuquerque-bernalillo-county-water-utility-authority

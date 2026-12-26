@@ -2,7 +2,7 @@
 
 The laws, codes, manuals, policies and contract papers Agora has collected, and the research done on them. Written by `npm run index:documents` from the README beside each set, so change those and run it again.
 
-**814 documents**, 723 of them read for a rule or a contract, and **321 research files**. **2267 more** were saved from the research's links and [nobody has read them yet](#saved-and-not-read-yet).
+**814 documents**, 723 of them read for a rule or a contract, and **322 research files**. **2267 more** were saved from the research's links and [nobody has read them yet](#saved-and-not-read-yet).
 
 What couldn't be stored, with its link and the reason, is under [Not kept here](seed/rules/source/README.md#not-kept-here).
 
@@ -92,6 +92,7 @@ What each file is, who made it and how far to trust it: [research/README.md](res
 - [download-results/2026-12-26-run-51915316318.csv](research/download-results/2026-12-26-run-51915316318.csv)
 - [download-results/2026-12-26-run-51916978902.csv](research/download-results/2026-12-26-run-51916978902.csv)
 - [download-results/2026-12-26-run-51917722039.csv](research/download-results/2026-12-26-run-51917722039.csv)
+- [download-results/2026-12-26-run-51933599204.csv](research/download-results/2026-12-26-run-51933599204.csv)
 - [download-results/2026-12-26-states-and-coops.csv](research/download-results/2026-12-26-states-and-coops.csv)
 - [found-links.csv](research/found-links.csv)
 - [handoff-2026-12-26/agencies.csv](research/handoff-2026-12-26/agencies.csv)

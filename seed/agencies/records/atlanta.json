@@ -1780,16 +1780,34 @@
      "set_by": [
       "local"
      ],
-     "approver": null
+     "approver": "Purchasing agent"
     },
     {
-     "amount": "Over $1,000, up to $50,000",
+     "amount": "Over $1,000, under $10,000",
      "from": 1000,
      "needs": "Three quotes",
      "set_by": [
       "local"
      ],
-     "approver": null
+     "approver": "One commissioner, or the county manager"
+    },
+    {
+     "amount": "From $10,000, up to $25,000",
+     "from": 10000,
+     "needs": "Three quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": "County manager with a commissioner, or most of the commissioners"
+    },
+    {
+     "amount": "Over $25,000, up to $50,000",
+     "from": 25000,
+     "needs": "Three quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": "Most of the commissioners and the county manager"
     },
     {
      "amount": "Over $50,000",
@@ -1798,7 +1816,7 @@
      "set_by": [
       "local"
      ],
-     "approver": null
+     "approver": "Board of commissioners"
     }
    ],
    "local_rules": [
@@ -1813,6 +1831,19 @@
      "quote": "$0 to $1,000 One (1) quote acceptable",
      "cite": null,
      "url": "https://douglascountyga.gov/DocumentCenter/View/1185",
+     "read": "checked"
+    },
+    {
+     "id": "policy:dga-agent",
+     "topic": "approve",
+     "text": "The purchasing agent alone approves up to $1,000.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "Purchasing agent",
+     "quote": "one thousand dollars ($1,000) or less shall be reviewed and approved or denied solely by the purchasing agent.",
+     "cite": null,
+     "url": "https://douglascountyga.gov/DocumentCenter/View/1958/01-06-2009-Adopted-Revisions-to-the-Purchasing-Section-of-the-Code-of-Ordinances-PDF",
      "read": "checked"
     },
     {
@@ -1881,6 +1912,45 @@
      "read": "checked"
     },
     {
+     "id": "policy:dga-manager",
+     "topic": "approve",
+     "text": "Over $1,000 and up to $10,000, one commissioner or the county manager approves.",
+     "from": 1000,
+     "above": true,
+     "quotes": null,
+     "approver": "One commissioner, or the county manager",
+     "quote": "up to ten thousand dollars ($10,000.00) shall be approved or denied either by a member of the board of commissioners or the county manager/administrator.",
+     "cite": null,
+     "url": "https://douglascountyga.gov/DocumentCenter/View/1958/01-06-2009-Adopted-Revisions-to-the-Purchasing-Section-of-the-Code-of-Ordinances-PDF",
+     "read": "checked"
+    },
+    {
+     "id": "policy:dga-both",
+     "topic": "approve",
+     "text": "From $10,000 to $25,000, it takes the county manager and at least one commissioner, or a majority of the commissioners.",
+     "from": 10000,
+     "above": false,
+     "quotes": null,
+     "approver": "County manager with a commissioner, or most of the commissioners",
+     "quote": "Requisitions of ten thousand dollars ($10,000.00) up to twenty five thousand dollars ($25,000) shall be approved or denied by either a majority of the commissioners or the county manager/administrator and one or more of the commissioners.",
+     "cite": null,
+     "url": "https://douglascountyga.gov/DocumentCenter/View/1958/01-06-2009-Adopted-Revisions-to-the-Purchasing-Section-of-the-Code-of-Ordinances-PDF",
+     "read": "checked"
+    },
+    {
+     "id": "policy:dga-majority",
+     "topic": "approve",
+     "text": "Over $25,000 and up to $50,000, it takes a majority of the commissioners and the county manager.",
+     "from": 25000,
+     "above": true,
+     "quotes": null,
+     "approver": "Most of the commissioners and the county manager",
+     "quote": "requisitions over twenty-five thousand dollars ($25,000.00) up to fifty thousand dollars ($50,000) shall be approved or denied by a majority of the commissioners and the county manager/administrator.",
+     "cite": null,
+     "url": "https://douglascountyga.gov/DocumentCenter/View/1958/01-06-2009-Adopted-Revisions-to-the-Purchasing-Section-of-the-Code-of-Ordinances-PDF",
+     "read": "checked"
+    },
+    {
      "id": "policy:dga-formal",
      "topic": "amount",
      "text": "Over $50,000, the county takes sealed bids or proposals.",
@@ -1891,6 +1961,19 @@
      "quote": "$50,001 and over Sealed Bids/Proposals",
      "cite": null,
      "url": "https://douglascountyga.gov/DocumentCenter/View/1185",
+     "read": "checked"
+    },
+    {
+     "id": "policy:dga-board",
+     "topic": "approve",
+     "text": "Over $50,000, the board of commissioners awards the bid at a public meeting.",
+     "from": 50000,
+     "above": true,
+     "quotes": null,
+     "approver": "Board of commissioners",
+     "quote": "at a public meeting, the award of the bid shall be made by the board of commissioners.",
+     "cite": null,
+     "url": "https://douglascountyga.gov/DocumentCenter/View/1958/01-06-2009-Adopted-Revisions-to-the-Purchasing-Section-of-the-Code-of-Ordinances-PDF",
      "read": "checked"
     }
    ],
@@ -1944,9 +2027,9 @@
      "read": "checked"
     },
     {
-     "label": "Douglas County, revisions to the purchasing article of its code",
+     "label": "Douglas County, Adopted Revisions to the Purchasing Section of the Code of Ordinances",
      "url": "https://douglascountyga.gov/DocumentCenter/View/1958/01-06-2009-Adopted-Revisions-to-the-Purchasing-Section-of-the-Code-of-Ordinances-PDF",
-     "dated": null,
+     "dated": "January 6, 2009",
      "saved_as": "research/documents/atlanta/douglas-county-adopted-revisions-to-the-purchasing-section-of-the-code-of-ordinances.pdf",
      "read": "checked"
     }
@@ -1956,10 +2039,12 @@
     "file": "seed/rules/found/gov_ga_douglas-county.json"
    },
    "notes": [
-    "The research reads commissioners' approval starting at $10,000, and a majority of three commissioners after a bid over $50,000."
+    "Who approves comes from the county's 2009 ordinance, which also lets the county manager approve every emergency.",
+    "A majority of the commissioners approves professional services at any amount.",
+    "In a bid, a local company can win with a price up to 3 percent higher, except on construction."
    ],
    "missing": [
-    "Whether the county can use co-ops.",
+    "Whether the county can use co-ops. Its ordinance speaks only of state and federal contracts.",
     "A newer guide than this one, from 2017."
    ],
    "law": {
@@ -2634,6 +2719,71 @@
      "read": "checked"
     },
     {
+     "id": "route:barrp-state",
+     "topic": "contract",
+     "text": "Barrow County can buy from a State of Georgia contract without its own bid.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "Over $25,000, the Board of Commissioners approves it.",
+     "quote": "competitive bidding will not be required if these contracts are utilized",
+     "cite": "Purchasing Policy § 1-7(1)",
+     "url": "https://barrowga.org/251/Purchasing-Policy-PDF",
+     "read": "checked"
+    },
+    {
+     "id": "route:barrp-local",
+     "topic": "special",
+     "text": "Barrow County can negotiate with a local supplier that matches a state contract’s price and terms, when no other local supplier sells the item.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "may be negotiated directly with such local vendor without advertising the opportunity and conducting a competitive solicitation",
+     "cite": "Purchasing Policy § 1-7(1)(b)",
+     "url": "https://barrowga.org/251/Purchasing-Policy-PDF",
+     "read": "checked"
+    },
+    {
+     "id": "route:barrp-sole",
+     "topic": "special",
+     "text": "The purchasing office can name an item a sole source, which takes it out of the quote step.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The Board of Commissioners, for a contract of $25,000 or more.",
+     "quote": "The purchasing office shall be authorized to designate any item as a sole source item",
+     "cite": "Purchasing Policy § 1-11",
+     "url": "https://barrowga.org/251/Purchasing-Policy-PDF",
+     "read": "checked"
+    },
+    {
+     "id": "route:barrp-used",
+     "topic": "special",
+     "text": "Barrow County can buy used equipment without advertising.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "Over $25,000, the Board of Commissioners approves it.",
+     "quote": "used equipment and personal property may be purchased without advertisement",
+     "cite": "Purchasing Policy § 1-7(6)",
+     "url": "https://barrowga.org/251/Purchasing-Policy-PDF",
+     "read": "checked"
+    },
+    {
+     "id": "route:barrp-professional",
+     "topic": "exempt",
+     "text": "Barrow County’s bid steps don’t cover professional services.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "Over $25,000, the Board of Commissioners approves it.",
+     "quote": "Procurement of professional services is exempted by state law from bidding requirements and from this Policy",
+     "cite": "Purchasing Policy § 1-7(12)",
+     "url": "https://barrowga.org/251/Purchasing-Policy-PDF",
+     "read": "checked"
+    },
+    {
      "id": "policy:brw-two",
      "topic": "amount",
      "text": "From $3,000 to $24,999.99, the county gets written quotes from at least two approved suppliers.",
@@ -2705,7 +2855,9 @@
     "passages": 8,
     "file": "seed/rules/found/gov_ga_barrow-county.json"
    },
-   "notes": [],
+   "notes": [
+    "On a bid of $25,000 or more, a local supplier within 4% of the lowest offer gets three business days to match it. Construction and roads are left out."
+   ],
    "missing": [],
    "law": {
     "as": "GA county",

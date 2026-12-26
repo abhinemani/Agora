@@ -209,9 +209,10 @@ export const MORE_POLICIES: LocalPolicy[] = [
       { id: "mis-limited", kind: "quotes", from: 40_000, above: true, quotes: 3, text: "Over $40,000 and under $80,000, it writes out what it needs and asks at least three suppliers.", quote: "A limited solicitation process is used for the procurement of goods and services greater than $40,000 but less than $80,000", source: MISSOULA_COUNTY },
       { id: "mis-formal", kind: "formal", from: 80_000, above: true, text: "Over $80,000, the county invites bids.", quote: "For procurement of goods, services, and equipment greater than $80,000 where vendor selection is determined primarily on price", source: MISSOULA_COUNTY },
       { id: "mis-sole", kind: "paperwork", from: 20_000, above: true, text: "Over $20,000 from a single source, the county auditor approves a form first.", quote: "For sole source purchases over $20,000, the department shall complete a sole source justification form prior to purchase and submit it to the County Auditor for approval.", source: MISSOULA_COUNTY },
+      { id: "mis-coop", kind: "coop", from: null, above: false, text: "The county can buy through a purchasing alliance it belongs to, or a State of Montana contract, without its own bid.", quote: "Purchases made through a membership in a purchasing alliance. Under this exception, Missoula County has a membership in a purchasing alliance that serves public agencies.", source: MISSOULA_COUNTY },
     ],
-    missing: ["Who approves at each amount.", "Any rule on co-ops."],
-    notes: [],
+    missing: ["Who approves at each amount.", "Which purchasing alliances the county belongs to."],
+    notes: ["Architects, engineers and surveyors go through a request for qualifications over $50,000, and other professionals over $80,000.", "A service contract of 12 months or more is competed again at least every seven years. A sole source contract can’t run past five years, or a technology contract past ten."],
   },
   {
     agency: "City of Albuquerque", state: "NM", entity: "municipality", metro: null, read_on: "2026-12-26", main: ALBUQUERQUE,
@@ -235,7 +236,7 @@ export const MORE_POLICIES: LocalPolicy[] = [
       { id: "sfe-coop", kind: "coop", from: null, above: false, text: "The city may use existing contracts, federal supply contracts among them, but not for professional services.", quote: "The City may contract for goods, services or construction using existing contracts as follows with the exception of professional services", source: SANTA_FE },
     ],
     missing: ["The procurement manual as it stands today. The one on file is from 2020."],
-    notes: ["An ordinance of March 2026 raised the city's limits from $20,000 and $60,000 to $60,000 and $100,000. Who approves still comes from the 2020 manual.", "The sentence on the Governing Body sits in the manual's section on emergencies. Its section on contracts sets the same $60,000 line."],
+    notes: ["An ordinance of March 2026 raised the city's limits from $20,000 and $60,000 to $60,000 and $100,000. Who approves still comes from the 2020 manual.", "The sentence on the Governing Body sits in the manual's section on emergencies. Its section on contracts sets the same $60,000 line.", "A bid from a Santa Fe business counts as 3 percent lower than it is, and up to 6 percent with local subcontractors.", "A contract for professional services can run up to eight years."],
   },
   {
     agency: "City of Portland", state: "OR", entity: "municipality", metro: "Portland", read_on: "2026-12-26", main: PORTLAND,

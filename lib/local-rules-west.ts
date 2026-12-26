@@ -248,7 +248,7 @@ export const DENVER_POLICIES: LocalPolicy[] = [
       { id: "rtd-board", kind: "approval", from: 2_000_000, above: true, who: "Board of directors", elected: true, text: "The board approves contracts over $2 million. Routine needs such as fuel, parts and software stay with the general manager at any amount.", quote: "All Contracts, Contract amendments, and change orders in excess of the amounts set forth above and all Exclusions, shall be submitted to the Board for authorization.", source: read("RTD Resolution No. 10, Series of 2022", "https://cdn.rtd-denver.com/image/upload/v1727116932/2022-010_Amended_and_Restated_Delegation_of_Authority_and_Competative_Selection_kmwjh9.pdf", "2022") },
     ],
     missing: ["Whether RTD can use co-ops. The resolution doesn't say.", "RTD's Procurement Standards Manual, which Agora couldn't find. It may let a small purchase go without quotes."],
-    notes: [],
+    notes: ["The board approves some services at any amount: transit security, lobbying, audits, and consultants on major studies. It also approves the scope of the last three before RTD asks for offers."],
   },
   {
     agency: "Denver Water", state: "CO", entity: "special_district", metro: "Denver", read_on: "2026-12-25", main: read("Denver Water Bid and Contract Opportunities page", "https://www.denverwater.org/contractors/bid-and-contract-opportunities", null),

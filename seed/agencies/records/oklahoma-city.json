@@ -399,6 +399,45 @@
      "read": "checked"
     },
     {
+     "id": "route:nrmx-sole",
+     "topic": "special",
+     "text": "Norman doesn’t have to bid what only one dealer sells, or what costs the same wherever it is bought.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "which can be furnished only by a single dealer, or which have a uniform price wherever bought",
+     "cite": "Purchasing Policies, § 4.12",
+     "url": "https://www.normanok.gov/sites/default/files/documents/2026-02/PURCHASING%20POLICIES%20AND%20PRODEDURES.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:nrmx-emergency",
+     "topic": "special",
+     "text": "Norman can buy without bids what peace, health or safety needs at once.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The city council approves it at its next meeting.",
+     "quote": "necessary for the immediate preservation of the peace, health or safety",
+     "cite": "Purchasing Policies, § 4.13",
+     "url": "https://www.normanok.gov/sites/default/files/documents/2026-02/PURCHASING%20POLICIES%20AND%20PRODEDURES.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:nrmx-professional",
+     "topic": "exempt",
+     "text": "Norman doesn’t have to bid professional services, such as engineers, architects and doctors.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The city council approves over $25,000.",
+     "quote": "contractual services of a professional nature, such as engineering, architectural, and medical services",
+     "cite": "Purchasing Policies, § 7.2",
+     "url": "https://www.normanok.gov/sites/default/files/documents/2026-02/PURCHASING%20POLICIES%20AND%20PRODEDURES.pdf",
+     "read": "checked"
+    },
+    {
      "id": "policy:nrm-verbal",
      "topic": "amount",
      "text": "Over $2,000 and up to $5,000, the city gets three quotes by phone.",

@@ -94251,6 +94251,39 @@
    "asks": null
   },
   {
+   "id": "pnyx-change",
+   "state": "NY",
+   "gov": "Port Authority of New York and New Jersey",
+   "entity": null,
+   "use": "rule",
+   "path": "change",
+   "name": "Extending or raising a contract, Port Authority of New York and New Jersey",
+   "covers": "The Port Authority’s executive director can extend or raise a contract by up to 25 percent of its first amount.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "The added amount can’t pass $2,500,000.",
+     "quote": "such excess amount is not greater than $2,500,000",
+     "cite": "By-Laws, art. X(c)"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "not in excess of 25 percent of the base amount of the original agreement, contract, or purchase order",
+   "cite": "By-Laws, art. X(c)",
+   "source": {
+    "label": "By-Laws of the Port Authority of New York and New Jersey, article X",
+    "url": "https://www.panynj.gov/content/dam/corporate/governance-&-ethics/by-laws-pdfs/by-laws-pa.pdf",
+    "dated": "September 20, 2012"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
    "id": "oh-county-small",
    "state": "OH",
    "gov": null,
@@ -97464,6 +97497,112 @@
    },
    "how": "official",
    "asks": "Has the State Purchasing Director opened this contract to state agencies?"
+  },
+  {
+   "id": "nrmx-sole",
+   "state": "OK",
+   "gov": "City of Norman",
+   "entity": null,
+   "use": "rule",
+   "path": "sole_source",
+   "name": "One dealer or one price, Norman",
+   "covers": "Norman doesn’t have to bid what only one dealer sells, or what costs the same wherever it is bought.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [
+    {
+     "text": "Records of why it is a sole source.",
+     "quote": "Department buyers are required to maintain proper documentation regarding sole source purchases",
+     "cite": "Purchasing Policies, § 4.12"
+    }
+   ],
+   "quote": "which can be furnished only by a single dealer, or which have a uniform price wherever bought",
+   "cite": "Purchasing Policies, § 4.12",
+   "source": {
+    "label": "City of Norman Purchasing Policies and Procedures",
+    "url": "https://www.normanok.gov/sites/default/files/documents/2026-02/PURCHASING%20POLICIES%20AND%20PRODEDURES.pdf",
+    "dated": "April 4, 2019"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "nrmx-emergency",
+   "state": "OK",
+   "gov": "City of Norman",
+   "entity": null,
+   "use": "rule",
+   "path": "emergency",
+   "name": "Emergency purchases, Norman",
+   "covers": "Norman can buy without bids what peace, health or safety needs at once.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "The city council approves it at its next meeting.",
+    "quote": "will be approved by the City Council at the nearest subsequent date to the event",
+    "cite": "Purchasing Policies, § 4.13"
+   },
+   "papers": [],
+   "quote": "necessary for the immediate preservation of the peace, health or safety",
+   "cite": "Purchasing Policies, § 4.13",
+   "source": {
+    "label": "City of Norman Purchasing Policies and Procedures",
+    "url": "https://www.normanok.gov/sites/default/files/documents/2026-02/PURCHASING%20POLICIES%20AND%20PRODEDURES.pdf",
+    "dated": "April 4, 2019"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "nrmx-professional",
+   "state": "OK",
+   "gov": "City of Norman",
+   "entity": null,
+   "use": "rule",
+   "path": "professional",
+   "name": "Professional services, Norman",
+   "covers": "Norman doesn’t have to bid professional services, such as engineers, architects and doctors.",
+   "things": [
+    "engineer",
+    "architect",
+    "medical services",
+    "consultant"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Over $50,000, the city asks for proposals from at least three professionals.",
+     "quote": "solicit at least three responses from professionals before selection is made for services with a cost in excess of $50,000",
+     "cite": "Purchasing Policies, § 7.3"
+    }
+   ],
+   "limits": [],
+   "approver": {
+    "text": "The city council approves over $25,000.",
+    "quote": "the City Council must approve all contracts for, or purchase of, supplies, equipment, or contractual services",
+    "cite": "Purchasing Policies, § 7.4"
+   },
+   "papers": [],
+   "quote": "contractual services of a professional nature, such as engineering, architectural, and medical services",
+   "cite": "Purchasing Policies, § 7.2",
+   "source": {
+    "label": "City of Norman Purchasing Policies and Procedures",
+    "url": "https://www.normanok.gov/sites/default/files/documents/2026-02/PURCHASING%20POLICIES%20AND%20PRODEDURES.pdf",
+    "dated": "April 4, 2019"
+   },
+   "how": "official",
+   "asks": null
   },
   {
    "id": "or-small-1",
@@ -129322,6 +129461,386 @@
    "asks": null
   },
   {
+   "id": "smhx-emergency",
+   "state": "TX",
+   "gov": "Smith County",
+   "entity": null,
+   "use": "rule",
+   "path": "emergency",
+   "name": "Emergency purchases, Smith County",
+   "covers": "Smith County can skip bids after a calamity, to protect health or safety, or after unforeseen damage to public property.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Poor planning isn’t an emergency.",
+     "quote": "Improper planning cannot be considered a true emergency",
+     "cite": "Purchasing Manual, Exemptions and Emergency Purchases"
+    }
+   ],
+   "limits": [],
+   "approver": {
+    "text": "The commissioners court orders the exemption.",
+    "quote": "Goods and services can be exempt from competitive procurement process if the commissioners court orders the purchase exempt",
+    "cite": "Purchasing Manual, Exemptions and Emergency Purchases"
+   },
+   "papers": [],
+   "quote": "An item necessary to preserve or protect the public health or safety of the residents of the county",
+   "cite": "Purchasing Manual, Exemptions and Emergency Purchases",
+   "source": {
+    "label": "Smith County Purchasing Policies and Procedures Manual",
+    "url": "https://www.smith-county.com/DocumentCenter/View/1752/Purchasing-Manual-PDF",
+    "dated": "October 26, 2021"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "smhx-sole",
+   "state": "TX",
+   "gov": "Smith County",
+   "entity": null,
+   "use": "rule",
+   "path": "sole_source",
+   "name": "Only one source, Smith County",
+   "covers": "Smith County can skip bids for something with one source, such as a patented item, films, books or captive parts.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "The commissioners court orders the exemption.",
+    "quote": "Goods and services can be exempt from competitive procurement process if the commissioners court orders the purchase exempt",
+    "cite": "Purchasing Manual, Exemptions and Emergency Purchases"
+   },
+   "papers": [
+    {
+     "text": "A statement from the purchasing agent that there is only one source.",
+     "quote": "Sole source goods and services require a statement from the Purchasing Agent as to the existence of only one source",
+     "cite": "Purchasing Manual, Sole Source Goods and Services"
+    }
+   ],
+   "quote": "Items for which competition is precluded because of the existence of patents, copyrights, secret processes, or monopolies",
+   "cite": "Purchasing Manual, Exemptions and Emergency Purchases",
+   "source": {
+    "label": "Smith County Purchasing Policies and Procedures Manual",
+    "url": "https://www.smith-county.com/DocumentCenter/View/1752/Purchasing-Manual-PDF",
+    "dated": "October 26, 2021"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "smhx-food",
+   "state": "TX",
+   "gov": "Smith County",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Food, Smith County",
+   "covers": "Smith County doesn’t have to take sealed bids for food, but it asks for three bids by phone or in writing.",
+   "things": [
+    "food"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "The commissioners court orders the exemption.",
+    "quote": "Goods and services can be exempt from competitive procurement process if the commissioners court orders the purchase exempt",
+    "cite": "Purchasing Manual, Exemptions and Emergency Purchases"
+   },
+   "papers": [],
+   "quote": "Counties shall solicit at least three bids for purchases of food items by telephone or written quotation",
+   "cite": "Purchasing Manual, Exemptions and Emergency Purchases",
+   "source": {
+    "label": "Smith County Purchasing Policies and Procedures Manual",
+    "url": "https://www.smith-county.com/DocumentCenter/View/1752/Purchasing-Manual-PDF",
+    "dated": "October 26, 2021"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "smhx-professional",
+   "state": "TX",
+   "gov": "Smith County",
+   "entity": null,
+   "use": "rule",
+   "path": "professional",
+   "name": "Licensed professionals, Smith County",
+   "covers": "Smith County picks licensed professionals on skill, and a competitive bid would make the contract void.",
+   "things": [
+    "architect",
+    "engineer",
+    "accountant",
+    "land surveyor",
+    "physician"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "contracts for the procurement of these professional services may not be awarded on the basis of bids",
+   "cite": "Purchasing Manual, Professional Services Procurement Act",
+   "source": {
+    "label": "Smith County Purchasing Policies and Procedures Manual",
+    "url": "https://www.smith-county.com/DocumentCenter/View/1752/Purchasing-Manual-PDF",
+    "dated": "October 26, 2021"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "smhx-utilities",
+   "state": "TX",
+   "gov": "Smith County",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Utilities, Smith County",
+   "covers": "Smith County can buy electricity, gas, water and other utility services without bids.",
+   "things": [
+    "electricity",
+    "natural gas",
+    "water service"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "The commissioners court orders the exemption.",
+    "quote": "Goods and services can be exempt from competitive procurement process if the commissioners court orders the purchase exempt",
+    "cite": "Purchasing Manual, Exemptions and Emergency Purchases"
+   },
+   "papers": [],
+   "quote": "Electric power, gas, water, and other utility services",
+   "cite": "Purchasing Manual, Exemptions and Emergency Purchases",
+   "source": {
+    "label": "Smith County Purchasing Policies and Procedures Manual",
+    "url": "https://www.smith-county.com/DocumentCenter/View/1752/Purchasing-Manual-PDF",
+    "dated": "October 26, 2021"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "smhx-land",
+   "state": "TX",
+   "gov": "Smith County",
+   "entity": null,
+   "use": "rule",
+   "path": "special",
+   "name": "Land and rights of way, Smith County",
+   "covers": "Smith County can buy land or a right of way without bids.",
+   "things": [
+    "land",
+    "right of way"
+   ],
+   "min": null,
+   "max": null,
+   "only": "Only land or right-of-way",
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "The commissioners court orders the exemption.",
+    "quote": "Goods and services can be exempt from competitive procurement process if the commissioners court orders the purchase exempt",
+    "cite": "Purchasing Manual, Exemptions and Emergency Purchases"
+   },
+   "papers": [],
+   "quote": "Any land or right-of-way",
+   "cite": "Purchasing Manual, Exemptions and Emergency Purchases",
+   "source": {
+    "label": "Smith County Purchasing Policies and Procedures Manual",
+    "url": "https://www.smith-county.com/DocumentCenter/View/1752/Purchasing-Manual-PDF",
+    "dated": "October 26, 2021"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "smhx-auction",
+   "state": "TX",
+   "gov": "Smith County",
+   "entity": null,
+   "use": "rule",
+   "path": "special",
+   "name": "Auctions and surplus, Smith County",
+   "covers": "Smith County can buy at a licensed auction, a closing sale or from another government without bids.",
+   "things": [
+    "used vehicle",
+    "used equipment"
+   ],
+   "min": null,
+   "max": null,
+   "only": "Only goods sold at auction, at a going out of business sale, or by another government",
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "The commissioners court orders the exemption.",
+    "quote": "Goods and services can be exempt from competitive procurement process if the commissioners court orders the purchase exempt",
+    "cite": "Purchasing Manual, Exemptions and Emergency Purchases"
+   },
+   "papers": [],
+   "quote": "At an auction by a state licensed auctioneer",
+   "cite": "Purchasing Manual, Exemptions and Emergency Purchases",
+   "source": {
+    "label": "Smith County Purchasing Policies and Procedures Manual",
+    "url": "https://www.smith-county.com/DocumentCenter/View/1752/Purchasing-Manual-PDF",
+    "dated": "October 26, 2021"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "smhx-renewal",
+   "state": "TX",
+   "gov": "Smith County",
+   "entity": null,
+   "use": "rule",
+   "path": "change",
+   "name": "Renewing a lease or maintenance agreement, Smith County",
+   "covers": "Smith County can renew an equipment lease or maintenance agreement once, for up to a year, without bids.",
+   "things": [
+    "equipment lease",
+    "equipment maintenance"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "It went through bidding within the past year.",
+     "quote": "has gone through the competitive bidding procedure within the preceding year",
+     "cite": "Purchasing Manual, Exemptions and Emergency Purchases"
+    }
+   ],
+   "limits": [],
+   "approver": {
+    "text": "The commissioners court orders the exemption.",
+    "quote": "Goods and services can be exempt from competitive procurement process if the commissioners court orders the purchase exempt",
+    "cite": "Purchasing Manual, Exemptions and Emergency Purchases"
+   },
+   "papers": [],
+   "quote": "The renewal or extension is the first renewal or extension of the lease or agreement",
+   "cite": "Purchasing Manual, Exemptions and Emergency Purchases",
+   "source": {
+    "label": "Smith County Purchasing Policies and Procedures Manual",
+    "url": "https://www.smith-county.com/DocumentCenter/View/1752/Purchasing-Manual-PDF",
+    "dated": "October 26, 2021"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "smhx-nobids",
+   "state": "TX",
+   "gov": "Smith County",
+   "entity": null,
+   "use": "rule",
+   "path": "special",
+   "name": "No usable bids, Smith County",
+   "covers": "When a formal bid draws no usable response, Smith County can buy on three written quotes for up to a year.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": "Only after a formal bid drew no usable response",
+   "conditions": [],
+   "limits": [
+    {
+     "text": "New quotes are needed every three months.",
+     "quote": "New price quotes shall be obtained every three (3) months at a minimum",
+     "cite": "Purchasing Manual, No Responsive Bids Received"
+    }
+   ],
+   "approver": {
+    "text": "The commissioners court approves the purchase.",
+    "quote": "When approved by the Commissioners Court, the necessary purchase order will be issued",
+    "cite": "Purchasing Manual, No Responsive Bids Received"
+   },
+   "papers": [],
+   "quote": "Three (3) written price quotes for the item(s) and/or service(s) to be procured shall be obtained",
+   "cite": "Purchasing Manual, No Responsive Bids Received",
+   "source": {
+    "label": "Smith County Purchasing Policies and Procedures Manual",
+    "url": "https://www.smith-county.com/DocumentCenter/View/1752/Purchasing-Manual-PDF",
+    "dated": "October 26, 2021"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "smhx-deviate",
+   "state": "TX",
+   "gov": "Smith County",
+   "entity": null,
+   "use": "rule",
+   "path": "special",
+   "name": "Setting the quote steps aside, Smith County",
+   "covers": "Under $50,000, Smith County’s judge or purchasing director can set the county’s own quote steps aside.",
+   "things": [],
+   "min": null,
+   "max": 49999.99,
+   "only": "Only with a written reason the county judge or purchasing director accepts",
+   "conditions": [
+    {
+     "text": "It is in the county’s best interest and helps the public.",
+     "quote": "if it is in the best interest of the County, provides a public benefit",
+     "cite": "Purchasing Manual, Procedures for Purchases Under $50,000"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "has the discretionary authority to deviate from the Purchasing Policy for purchases under $50,000.00",
+   "cite": "Purchasing Manual, Procedures for Purchases Under $50,000",
+   "source": {
+    "label": "Smith County Purchasing Policies and Procedures Manual",
+    "url": "https://www.smith-county.com/DocumentCenter/View/1752/Purchasing-Manual-PDF",
+    "dated": "October 26, 2021"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "smhx-state",
+   "state": "TX",
+   "gov": "Smith County",
+   "entity": null,
+   "use": "rule",
+   "path": "state",
+   "name": "Texas state contracts, Smith County",
+   "covers": "Smith County can buy from Texas state contracts, including the state’s schedules and its technology contracts.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "A local government that purchases an item under a state contract satisfies any state law requiring the local government to seek competitive bids for the purchase of the item",
+   "cite": "Purchasing Manual, State Contract and Catalog Purchases",
+   "source": {
+    "label": "Smith County Purchasing Policies and Procedures Manual",
+    "url": "https://www.smith-county.com/DocumentCenter/View/1752/Purchasing-Manual-PDF",
+    "dated": "October 26, 2021"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
    "id": "ut-building-small",
    "state": "UT",
    "gov": null,
@@ -135514,6 +136033,871 @@
     "label": "Seattle Public Schools Procedure 6220SP.D, Contracting for Services",
     "url": "https://www.seattleschools.org/wp-content/uploads/2021/08/6220SP.D.pdf",
     "dated": "June 30, 2022"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "tcmx-emergency",
+   "state": "WA",
+   "gov": "City of Tacoma",
+   "entity": null,
+   "use": "rule",
+   "path": "emergency",
+   "name": "Emergency purchases, Tacoma",
+   "covers": "Tacoma can skip a competition when equipment breaks, a needed service is about to stop, or public health or safety is at risk.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "The procurement manager approves a waiver up to $500,000. Above that, the city manager or utilities director approves an emergency one.",
+    "quote": "approves all waivers for Emergency, Sole Source, and Not Practicable to Bid of less than or equal to $500,000",
+    "cite": "Purchasing Policy, § 7.5"
+   },
+   "papers": [],
+   "quote": "breakage or loss of equipment or unforeseen circumstances in which a necessary service is or is about to be interrupted",
+   "cite": "Purchasing Policy, § 7.1",
+   "source": {
+    "label": "City of Tacoma Purchasing Policy FIN 2.1",
+    "url": "https://cms.tacoma.gov/Purchasing/COT_Purchasing_Policy_FIN_2.1_01_29_2024.pdf",
+    "dated": "January 29, 2024"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "tcmx-sole",
+   "state": "WA",
+   "gov": "City of Tacoma",
+   "entity": null,
+   "use": "rule",
+   "path": "sole_source",
+   "name": "One feasible supplier, Tacoma",
+   "covers": "Tacoma can skip a competition when only one supplier will do, including to keep up a proprietary system or a standard.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "The procurement manager approves a waiver up to $500,000. Above that, the city council or the utility board does.",
+    "quote": "Sole Source and Not Practicable to Bid Waivers above $500,000 are approved in accordance with Section 5 of this Policy",
+    "cite": "Purchasing Policy, § 7.5"
+   },
+   "papers": [],
+   "quote": "A circumstance where there is only one feasible supplier",
+   "cite": "Purchasing Policy, § 7.2",
+   "source": {
+    "label": "City of Tacoma Purchasing Policy FIN 2.1",
+    "url": "https://cms.tacoma.gov/Purchasing/COT_Purchasing_Policy_FIN_2.1_01_29_2024.pdf",
+    "dated": "January 29, 2024"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "tcmx-notpracticable",
+   "state": "WA",
+   "gov": "City of Tacoma",
+   "entity": null,
+   "use": "rule",
+   "path": "special",
+   "name": "Not practicable to bid, Tacoma",
+   "covers": "Tacoma can skip a competition when the delay would cost it money or stop a vital service, or when the market or the product is special, such as computer systems.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": "Only with a waiver that says why a competition isn’t practicable",
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "The procurement manager approves a waiver up to $500,000. Above that, the city council or the utility board does.",
+    "quote": "Sole Source and Not Practicable to Bid Waivers above $500,000 are approved in accordance with Section 5 of this Policy",
+    "cite": "Purchasing Policy, § 7.5"
+   },
+   "papers": [],
+   "quote": "purchases involving special facilities or market conditions",
+   "cite": "Purchasing Policy, § 7.3",
+   "source": {
+    "label": "City of Tacoma Purchasing Policy FIN 2.1",
+    "url": "https://cms.tacoma.gov/Purchasing/COT_Purchasing_Policy_FIN_2.1_01_29_2024.pdf",
+    "dated": "January 29, 2024"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "tcmx-professional",
+   "state": "WA",
+   "gov": "City of Tacoma",
+   "entity": null,
+   "use": "rule",
+   "path": "professional",
+   "name": "Personal and professional services, Tacoma",
+   "covers": "Tacoma can negotiate directly for personal or professional services.",
+   "things": [
+    "consultant",
+    "accountant",
+    "attorney"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "The city manager or the utilities director finds it is in the city’s best interest.",
+    "quote": "determines an action to be in the best interest of the City",
+    "cite": "Purchasing Policy, § 7.4"
+   },
+   "papers": [],
+   "quote": "contracts for personal or professional services may be directly solicited and negotiated",
+   "cite": "Purchasing Policy, § 7.4",
+   "source": {
+    "label": "City of Tacoma Purchasing Policy FIN 2.1",
+    "url": "https://cms.tacoma.gov/Purchasing/COT_Purchasing_Policy_FIN_2.1_01_29_2024.pdf",
+    "dated": "January 29, 2024"
+   },
+   "how": "official",
+   "asks": "Architects and engineers are picked on skill under state law, never on price."
+  },
+  {
+   "id": "tcmx-certified",
+   "state": "WA",
+   "gov": "City of Tacoma",
+   "entity": null,
+   "use": "rule",
+   "path": "special",
+   "name": "Certified minority-owned and women-owned firms, Tacoma",
+   "covers": "Tacoma can buy supplies or services from a state-certified minority-owned or women-owned firm without a competition, up to $200,000.",
+   "things": [],
+   "min": null,
+   "max": 200000,
+   "only": "Only from a firm in the state’s directory of certified minority-owned and women-owned businesses",
+   "conditions": [],
+   "limits": [
+    {
+     "text": "The total expected spending is $200,000 or less.",
+     "quote": "less than or equal to $200,000",
+     "cite": "Purchasing Policy, § 5.3.2"
+    },
+    {
+     "text": "Construction, architects and engineers aren’t covered.",
+     "quote": "Public works and architectural and engineering services are excluded",
+     "cite": "Purchasing Policy, § 5.3.2"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "firms certified and listed on the state Washington State Office of Minority and Women’s Business Enterprises (OMWBE) Directory of Certified Firms",
+   "cite": "Purchasing Policy, § 5.3.2",
+   "source": {
+    "label": "City of Tacoma Purchasing Policy FIN 2.1",
+    "url": "https://cms.tacoma.gov/Purchasing/COT_Purchasing_Policy_FIN_2.1_01_29_2024.pdf",
+    "dated": "January 29, 2024"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "tcmx-software",
+   "state": "WA",
+   "gov": "City of Tacoma",
+   "entity": null,
+   "use": "rule",
+   "path": "change",
+   "name": "Renewing software the city has, Tacoma",
+   "covers": "Tacoma can renew licenses, maintenance and subscriptions for software it already bought without another competition.",
+   "things": [
+    "software renewal",
+    "software license renewal",
+    "software maintenance",
+    "software subscription renewal"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "New software, hardware and major upgrades are new purchases.",
+     "quote": "Purchases of new software, hardware, or significant upgrades to operating systems are conducted as new purchases",
+     "cite": "Purchasing Policy, § 12.3"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "Further Competitive solicitation is not required when the purchase and implementation of software generates recurring license, maintenance, or subscription costs",
+   "cite": "Purchasing Policy, § 12.3",
+   "source": {
+    "label": "City of Tacoma Purchasing Policy FIN 2.1",
+    "url": "https://cms.tacoma.gov/Purchasing/COT_Purchasing_Policy_FIN_2.1_01_29_2024.pdf",
+    "dated": "January 29, 2024"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "tcmx-federal",
+   "state": "WA",
+   "gov": "City of Tacoma",
+   "entity": null,
+   "use": "rule",
+   "path": "federal",
+   "name": "Federal GSA contracts, Tacoma",
+   "covers": "Tacoma can buy some supplies and services from federal GSA contracts without asking for bids.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "GSA allows state and local governments to procure limited supplies and services under specified programs",
+   "cite": "Purchasing Policy, § 9.2",
+   "source": {
+    "label": "City of Tacoma Purchasing Policy FIN 2.1",
+    "url": "https://cms.tacoma.gov/Purchasing/COT_Purchasing_Policy_FIN_2.1_01_29_2024.pdf",
+    "dated": "January 29, 2024"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "tcmx-interagency",
+   "state": "WA",
+   "gov": "City of Tacoma",
+   "entity": null,
+   "use": "rule",
+   "path": "interlocal",
+   "name": "Services from another public agency, Tacoma",
+   "covers": "Tacoma can contract with another public agency for services without a competition.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Contracting activity is between two or more public entities and not subject to competition",
+   "cite": "Purchasing Policy, § 9.3",
+   "source": {
+    "label": "City of Tacoma Purchasing Policy FIN 2.1",
+    "url": "https://cms.tacoma.gov/Purchasing/COT_Purchasing_Policy_FIN_2.1_01_29_2024.pdf",
+    "dated": "January 29, 2024"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "tcmx-change",
+   "state": "WA",
+   "gov": "City of Tacoma",
+   "entity": null,
+   "use": "rule",
+   "path": "change",
+   "name": "Raising an approved contract, Tacoma",
+   "covers": "Tacoma’s staff can add up to $200,000 to a contract the council or the utility board approved.",
+   "things": [],
+   "min": null,
+   "max": 200000,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "contract changes or amendments in an amount less than or equal to $200,000 over the contract amount initially authorized by the City Council or Public Utility Board may be administratively approved",
+   "cite": "Purchasing Policy, § 5.2.2",
+   "source": {
+    "label": "City of Tacoma Purchasing Policy FIN 2.1",
+    "url": "https://cms.tacoma.gov/Purchasing/COT_Purchasing_Policy_FIN_2.1_01_29_2024.pdf",
+    "dated": "January 29, 2024"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "kngx-utilities",
+   "state": "WA",
+   "gov": "King County",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Utilities, King County",
+   "covers": "King County can buy water, sewer, garbage, electricity and local phone service without a competition.",
+   "things": [
+    "electricity",
+    "water service",
+    "sewer service",
+    "garbage service",
+    "telephone service"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "Federal money is not covered, except where the federal rules allow it.",
+     "quote": "These exemptions do not apply to federally funded procurements, unless one of the noncompetitive procurement circumstances apply per 2 CFR 200.320(c)",
+     "cite": "CON 7-24-1-EP, § IV.D.1"
+    }
+   ],
+   "approver": {
+    "text": "An employee the department director has authorized makes the purchase.",
+    "quote": "may be purchased by a designated King County employee who is currently authorized by their Department Director",
+    "cite": "CON 7-24-1-EP, § IV.D.2"
+   },
+   "papers": [],
+   "quote": "Utilities such as water, sewer, garbage, electricity, and local telephone",
+   "cite": "CON 7-24-1-EP, § IV.D.2.c.i",
+   "source": {
+    "label": "King County Procurement of Goods and Services, policy CON 7-24-1-EP",
+    "url": "https://kingcounty.gov/-/media/king-county/depts/executive-services/policies/documents/con-7-24-1-ep.pdf",
+    "dated": "May 6, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "kngx-postage",
+   "state": "WA",
+   "gov": "King County",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Postage, permits and licenses, King County",
+   "covers": "King County can pay for postage, shipping, permits, tolls and licenses without a competition.",
+   "things": [
+    "postage",
+    "shipping",
+    "permits",
+    "tolls"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "Federal money is not covered, except where the federal rules allow it.",
+     "quote": "These exemptions do not apply to federally funded procurements, unless one of the noncompetitive procurement circumstances apply per 2 CFR 200.320(c)",
+     "cite": "CON 7-24-1-EP, § IV.D.1"
+    }
+   ],
+   "approver": {
+    "text": "An employee the department director has authorized makes the purchase.",
+    "quote": "may be purchased by a designated King County employee who is currently authorized by their Department Director",
+    "cite": "CON 7-24-1-EP, § IV.D.2"
+   },
+   "papers": [],
+   "quote": "Postage, shipping charges, permits, fees, tolls and licenses",
+   "cite": "CON 7-24-1-EP, § IV.D.2.c.ii",
+   "source": {
+    "label": "King County Procurement of Goods and Services, policy CON 7-24-1-EP",
+    "url": "https://kingcounty.gov/-/media/king-county/depts/executive-services/policies/documents/con-7-24-1-ep.pdf",
+    "dated": "May 6, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "kngx-custody",
+   "state": "WA",
+   "gov": "King County",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Care of people in custody, King County",
+   "covers": "King County can buy care, training and goods for people in its custody or care without a competition.",
+   "things": [
+    "foster care",
+    "inmate medical care"
+   ],
+   "min": null,
+   "max": null,
+   "only": "Only for people in the county’s custody or care, or in the criminal justice system",
+   "conditions": [],
+   "limits": [
+    {
+     "text": "Federal money is not covered, except where the federal rules allow it.",
+     "quote": "These exemptions do not apply to federally funded procurements, unless one of the noncompetitive procurement circumstances apply per 2 CFR 200.320(c)",
+     "cite": "CON 7-24-1-EP, § IV.D.1"
+    }
+   ],
+   "approver": {
+    "text": "An employee the department director has authorized makes the purchase.",
+    "quote": "may be purchased by a designated King County employee who is currently authorized by their Department Director",
+    "cite": "CON 7-24-1-EP, § IV.D.2"
+   },
+   "papers": [],
+   "quote": "goods and services for the physical or mental care of persons in the custody or care of a King County agency",
+   "cite": "CON 7-24-1-EP, § IV.D.2.c.iii",
+   "source": {
+    "label": "King County Procurement of Goods and Services, policy CON 7-24-1-EP",
+    "url": "https://kingcounty.gov/-/media/king-county/depts/executive-services/policies/documents/con-7-24-1-ep.pdf",
+    "dated": "May 6, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "kngx-training",
+   "state": "WA",
+   "gov": "King County",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Standard training, King County",
+   "covers": "King County can pay for employees to join a standard class or seminar without a competition.",
+   "things": [
+    "training class",
+    "seminar registration",
+    "conference registration"
+   ],
+   "min": null,
+   "max": null,
+   "only": "Only a standard class, not one designed for the county",
+   "conditions": [],
+   "limits": [
+    {
+     "text": "Federal money is not covered, except where the federal rules allow it.",
+     "quote": "These exemptions do not apply to federally funded procurements, unless one of the noncompetitive procurement circumstances apply per 2 CFR 200.320(c)",
+     "cite": "CON 7-24-1-EP, § IV.D.1"
+    }
+   ],
+   "approver": {
+    "text": "An employee the department director has authorized makes the purchase.",
+    "quote": "may be purchased by a designated King County employee who is currently authorized by their Department Director",
+    "cite": "CON 7-24-1-EP, § IV.D.2"
+   },
+   "papers": [],
+   "quote": "Registration/tuition for King County employees to participate in standardized training classes or seminars",
+   "cite": "CON 7-24-1-EP, § IV.D.2.c.iv",
+   "source": {
+    "label": "King County Procurement of Goods and Services, policy CON 7-24-1-EP",
+    "url": "https://kingcounty.gov/-/media/king-county/depts/executive-services/policies/documents/con-7-24-1-ep.pdf",
+    "dated": "May 6, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "kngx-members",
+   "state": "WA",
+   "gov": "King County",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Memberships, King County",
+   "covers": "King County can pay for memberships without a competition.",
+   "things": [
+    "membership dues"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "Federal money is not covered, except where the federal rules allow it.",
+     "quote": "These exemptions do not apply to federally funded procurements, unless one of the noncompetitive procurement circumstances apply per 2 CFR 200.320(c)",
+     "cite": "CON 7-24-1-EP, § IV.D.1"
+    }
+   ],
+   "approver": {
+    "text": "An employee the department director has authorized makes the purchase.",
+    "quote": "may be purchased by a designated King County employee who is currently authorized by their Department Director",
+    "cite": "CON 7-24-1-EP, § IV.D.2"
+   },
+   "papers": [],
+   "quote": "Memberships and contributions",
+   "cite": "CON 7-24-1-EP, § IV.D.2.c.v",
+   "source": {
+    "label": "King County Procurement of Goods and Services, policy CON 7-24-1-EP",
+    "url": "https://kingcounty.gov/-/media/king-county/depts/executive-services/policies/documents/con-7-24-1-ep.pdf",
+    "dated": "May 6, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "kngx-publications",
+   "state": "WA",
+   "gov": "King County",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Publications, King County",
+   "covers": "King County can buy periodicals, newspapers and other subscriptions without a competition.",
+   "things": [
+    "publications",
+    "newspapers",
+    "magazine subscriptions"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "Federal money is not covered, except where the federal rules allow it.",
+     "quote": "These exemptions do not apply to federally funded procurements, unless one of the noncompetitive procurement circumstances apply per 2 CFR 200.320(c)",
+     "cite": "CON 7-24-1-EP, § IV.D.1"
+    }
+   ],
+   "approver": {
+    "text": "An employee the department director has authorized makes the purchase.",
+    "quote": "may be purchased by a designated King County employee who is currently authorized by their Department Director",
+    "cite": "CON 7-24-1-EP, § IV.D.2"
+   },
+   "papers": [],
+   "quote": "Publications and subscriptions such as periodicals and newspapers",
+   "cite": "CON 7-24-1-EP, § IV.D.2.c.viii",
+   "source": {
+    "label": "King County Procurement of Goods and Services, policy CON 7-24-1-EP",
+    "url": "https://kingcounty.gov/-/media/king-county/depts/executive-services/policies/documents/con-7-24-1-ep.pdf",
+    "dated": "May 6, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "kngx-land",
+   "state": "WA",
+   "gov": "King County",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Real estate, King County",
+   "covers": "King County can buy real estate without a competition.",
+   "things": [
+    "land",
+    "real estate"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "Federal money is not covered, except where the federal rules allow it.",
+     "quote": "These exemptions do not apply to federally funded procurements, unless one of the noncompetitive procurement circumstances apply per 2 CFR 200.320(c)",
+     "cite": "CON 7-24-1-EP, § IV.D.1"
+    }
+   ],
+   "approver": {
+    "text": "An employee the department director has authorized makes the purchase.",
+    "quote": "may be purchased by a designated King County employee who is currently authorized by their Department Director",
+    "cite": "CON 7-24-1-EP, § IV.D.2"
+   },
+   "papers": [],
+   "quote": "Real property option payments, earnest money, purchases and related costs",
+   "cite": "CON 7-24-1-EP, § IV.D.2.c.vii",
+   "source": {
+    "label": "King County Procurement of Goods and Services, policy CON 7-24-1-EP",
+    "url": "https://kingcounty.gov/-/media/king-county/depts/executive-services/policies/documents/con-7-24-1-ep.pdf",
+    "dated": "May 6, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "kngx-counsel",
+   "state": "WA",
+   "gov": "King County",
+   "entity": null,
+   "use": "rule",
+   "path": "professional",
+   "name": "Assigned defense lawyers, King County",
+   "covers": "King County can pay court-assigned defense lawyers without a competition.",
+   "things": [
+    "public defense attorney"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "Federal money is not covered, except where the federal rules allow it.",
+     "quote": "These exemptions do not apply to federally funded procurements, unless one of the noncompetitive procurement circumstances apply per 2 CFR 200.320(c)",
+     "cite": "CON 7-24-1-EP, § IV.D.1"
+    }
+   ],
+   "approver": {
+    "text": "An employee the department director has authorized makes the purchase.",
+    "quote": "may be purchased by a designated King County employee who is currently authorized by their Department Director",
+    "cite": "CON 7-24-1-EP, § IV.D.2"
+   },
+   "papers": [],
+   "quote": "Services of \"assigned counsel\" for the Office of Public Defense",
+   "cite": "CON 7-24-1-EP, § IV.D.2.c.vi",
+   "source": {
+    "label": "King County Procurement of Goods and Services, policy CON 7-24-1-EP",
+    "url": "https://kingcounty.gov/-/media/king-county/depts/executive-services/policies/documents/con-7-24-1-ep.pdf",
+    "dated": "May 6, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "kngx-entertainers",
+   "state": "WA",
+   "gov": "King County",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Entertainers at county events, King County",
+   "covers": "King County’s parks can pay entertainers and exhibitors at county events without a competition.",
+   "things": [
+    "entertainers",
+    "musicians"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "Federal money is not covered, except where the federal rules allow it.",
+     "quote": "These exemptions do not apply to federally funded procurements, unless one of the noncompetitive procurement circumstances apply per 2 CFR 200.320(c)",
+     "cite": "CON 7-24-1-EP, § IV.D.1"
+    }
+   ],
+   "approver": {
+    "text": "An employee the department director has authorized makes the purchase.",
+    "quote": "may be purchased by a designated King County employee who is currently authorized by their Department Director",
+    "cite": "CON 7-24-1-EP, § IV.D.2"
+   },
+   "papers": [],
+   "quote": "payment to exhibitors/entertainers at County-sponsored events",
+   "cite": "CON 7-24-1-EP, § IV.D.2.c.x",
+   "source": {
+    "label": "King County Procurement of Goods and Services, policy CON 7-24-1-EP",
+    "url": "https://kingcounty.gov/-/media/king-county/depts/executive-services/policies/documents/con-7-24-1-ep.pdf",
+    "dated": "May 6, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "kngx-vet",
+   "state": "WA",
+   "gov": "King County",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Veterinary care, King County",
+   "covers": "King County can pay for the care of its service dogs and the animals it holds without a competition.",
+   "things": [
+    "veterinary services"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "Federal money is not covered, except where the federal rules allow it.",
+     "quote": "These exemptions do not apply to federally funded procurements, unless one of the noncompetitive procurement circumstances apply per 2 CFR 200.320(c)",
+     "cite": "CON 7-24-1-EP, § IV.D.1"
+    }
+   ],
+   "approver": {
+    "text": "An employee the department director has authorized makes the purchase.",
+    "quote": "may be purchased by a designated King County employee who is currently authorized by their Department Director",
+    "cite": "CON 7-24-1-EP, § IV.D.2"
+   },
+   "papers": [],
+   "quote": "Veterinary costs for dogs performing service work for the County or animals under the custody of King County",
+   "cite": "CON 7-24-1-EP, § IV.D.2.c.xi",
+   "source": {
+    "label": "King County Procurement of Goods and Services, policy CON 7-24-1-EP",
+    "url": "https://kingcounty.gov/-/media/king-county/depts/executive-services/policies/documents/con-7-24-1-ep.pdf",
+    "dated": "May 6, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "kngx-ads",
+   "state": "WA",
+   "gov": "King County",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Advertising, King County",
+   "covers": "King County can buy ads directly from a media outlet without a competition.",
+   "things": [
+    "advertising"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "Federal money is not covered, except where the federal rules allow it.",
+     "quote": "These exemptions do not apply to federally funded procurements, unless one of the noncompetitive procurement circumstances apply per 2 CFR 200.320(c)",
+     "cite": "CON 7-24-1-EP, § IV.D.1"
+    }
+   ],
+   "approver": {
+    "text": "An employee the department director has authorized makes the purchase.",
+    "quote": "may be purchased by a designated King County employee who is currently authorized by their Department Director",
+    "cite": "CON 7-24-1-EP, § IV.D.2"
+   },
+   "papers": [],
+   "quote": "Media or advertisement costs with media outlets",
+   "cite": "CON 7-24-1-EP, § IV.D.2.c.xiii",
+   "source": {
+    "label": "King County Procurement of Goods and Services, policy CON 7-24-1-EP",
+    "url": "https://kingcounty.gov/-/media/king-county/depts/executive-services/policies/documents/con-7-24-1-ep.pdf",
+    "dated": "May 6, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "kngx-insurance",
+   "state": "WA",
+   "gov": "King County",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Insurance and bonds, King County",
+   "covers": "King County can buy insurance or bonds without a competition.",
+   "things": [
+    "insurance",
+    "surety bonds"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "Federal money is not covered, except where the federal rules allow it.",
+     "quote": "These exemptions do not apply to federally funded procurements, unless one of the noncompetitive procurement circumstances apply per 2 CFR 200.320(c)",
+     "cite": "CON 7-24-1-EP, § IV.D.1"
+    }
+   ],
+   "approver": {
+    "text": "An employee the department director has authorized makes the purchase.",
+    "quote": "may be purchased by a designated King County employee who is currently authorized by their Department Director",
+    "cite": "CON 7-24-1-EP, § IV.D.2"
+   },
+   "papers": [],
+   "quote": "Insurance or bonds (RCW 39.04.280)",
+   "cite": "CON 7-24-1-EP, § IV.D.2.b.vii",
+   "source": {
+    "label": "King County Procurement of Goods and Services, policy CON 7-24-1-EP",
+    "url": "https://kingcounty.gov/-/media/king-county/depts/executive-services/policies/documents/con-7-24-1-ep.pdf",
+    "dated": "May 6, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "kngx-sole",
+   "state": "WA",
+   "gov": "King County",
+   "entity": null,
+   "use": "rule",
+   "path": "sole_source",
+   "name": "Only one supplier, King County",
+   "covers": "King County can waive a competition when only one supplier can deliver, after careful research.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "The department director and the county’s finance director both approve the waiver.",
+    "quote": "All Procurement Waivers will be approved or rejected by the FBOD Director or designee",
+    "cite": "CON 7-24-1-EP, § IV.E.3",
+    "url": "https://kingcounty.gov/-/media/king-county/depts/executive-services/policies/documents/con-7-24-1-ep.pdf"
+   },
+   "papers": [],
+   "quote": "only one supplier (source), to the",
+   "cite": "Goods and Services Procurement Guide, § 2.E",
+   "source": {
+    "label": "King County Goods and Services Procurement Guide",
+    "url": "https://kingcounty.gov/-/media/king-county/depts/executive-services/finance-business-operations/procurement-payables/documents/forms/users-guide/gs-procurement-guide.pdf",
+    "dated": "May 2021"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "kngx-special",
+   "state": "WA",
+   "gov": "King County",
+   "entity": null,
+   "use": "rule",
+   "path": "special",
+   "name": "Special facilities or market conditions, King County",
+   "covers": "King County can waive a competition for a supplier’s unique site, or for unusual conditions that save money.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": "Only with a waiver the county approves",
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "The department director and the county’s finance director both approve the waiver.",
+    "quote": "All Procurement Waivers will be approved or rejected by the FBOD Director or designee",
+    "cite": "CON 7-24-1-EP, § IV.E.3",
+    "url": "https://kingcounty.gov/-/media/king-county/depts/executive-services/policies/documents/con-7-24-1-ep.pdf"
+   },
+   "papers": [],
+   "quote": "Unique circumstances resulting in cost savings",
+   "cite": "Goods and Services Procurement Guide, § 2.E",
+   "source": {
+    "label": "King County Goods and Services Procurement Guide",
+    "url": "https://kingcounty.gov/-/media/king-county/depts/executive-services/finance-business-operations/procurement-payables/documents/forms/users-guide/gs-procurement-guide.pdf",
+    "dated": "May 2021"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "kngx-emergency",
+   "state": "WA",
+   "gov": "King County",
+   "entity": null,
+   "use": "rule",
+   "path": "emergency",
+   "name": "Declared emergencies, King County",
+   "covers": "King County’s executive can waive the bidding steps when declaring an emergency.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "The waiver ends when the declaration does.",
+     "quote": "remains in effect until that proclamation expires",
+     "cite": "Goods and Services Procurement Guide, § 2.F"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "Executive may issue a waiver of the public advertising and competitive procurement requirements for goods and services",
+   "cite": "Goods and Services Procurement Guide, § 2.F",
+   "source": {
+    "label": "King County Goods and Services Procurement Guide",
+    "url": "https://kingcounty.gov/-/media/king-county/depts/executive-services/finance-business-operations/procurement-payables/documents/forms/users-guide/gs-procurement-guide.pdf",
+    "dated": "May 2021"
    },
    "how": "official",
    "asks": null

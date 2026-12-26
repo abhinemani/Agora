@@ -65,7 +65,7 @@ To add a package: `npm run store:research -- <folder>`, look at any email addres
 
 ## Documents saved from the links
 
-`documents/`, by metro area or state. Copies of the documents and web pages those links lead to, saved by `npm run fetch:documents` as they were on the day, without a page's scripts. `document-reading.csv` lists every one with how far its reading has got: `read` for its buying rules, `searched` for amounts, quotes, approvals and co-ops, `repeat` of a document already kept, `no text` where the words didn't come through, `set aside` where a word search found nothing on buying, and `to read`. A rule can rest on one where it is, so don't move or rename them.
+`documents/`, by metro area or state. Copies of the documents and web pages those links lead to, saved by `npm run fetch:documents` as they were on the day, without a page's scripts. `document-reading.csv` lists every one with how far its reading has got: `read` for its buying rules, `read in part` where the forms or some chapters were left, `searched` for amounts, quotes, approvals and co-ops, `repeat` of a document already kept, `no text` where the words didn't come through, `set aside` where a word search found nothing on buying, and `to read`. A rule can rest on one where it is, so don't move or rename them.
 
 `download-results/` says what became of each link that was tried: where it is kept, or why it isn't. The `sort` column in `document-links.csv` tells a file from a web page, a site that only a person can save from, and a link that isn't a purchasing document; `rule` marks a link that something in the app already names.
 

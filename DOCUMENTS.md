@@ -2,7 +2,7 @@
 
 The laws, codes, manuals, policies and contract papers Agora has collected, and the research done on them. Written by `npm run index:documents` from the README beside each set, so change those and run it again.
 
-**813 documents**, 722 of them read for a rule or a contract, and **316 research files**. **1639 more** were saved from the research's links and [nobody has read them yet](#saved-and-not-read-yet).
+**813 documents**, 722 of them read for a rule or a contract, and **317 research files**. **1651 more** were saved from the research's links and [nobody has read them yet](#saved-and-not-read-yet).
 
 What couldn't be stored, with its link and the reason, is under [Not kept here](seed/rules/source/README.md#not-kept-here).
 
@@ -87,6 +87,7 @@ What each file is, who made it and how far to trust it: [research/README.md](res
 - [download-results/2026-12-26-run-51907457676.csv](research/download-results/2026-12-26-run-51907457676.csv)
 - [download-results/2026-12-26-run-51908096633.csv](research/download-results/2026-12-26-run-51908096633.csv)
 - [download-results/2026-12-26-run-51908350093.csv](research/download-results/2026-12-26-run-51908350093.csv)
+- [download-results/2026-12-26-run-51915316318.csv](research/download-results/2026-12-26-run-51915316318.csv)
 - [download-results/2026-12-26-states-and-coops.csv](research/download-results/2026-12-26-states-and-coops.csv)
 - [found-links.csv](research/found-links.csv)
 - [handoff-2026-12-26/agencies.csv](research/handoff-2026-12-26/agencies.csv)
@@ -2125,6 +2126,7 @@ Documents and web pages the research links to, kept as they were on the day. No 
 - [Central Ohio Transit Authority: COTA DBE Program](research/documents/columbus/central-ohio-transit-authority-cota-dbe-program.html) ([where it came from](https://cota.com/community-business/dbe-program/))
 - [Central Ohio Transit Authority: COTA Solicitations](research/documents/columbus/central-ohio-transit-authority-procurement.html) ([where it came from](https://www.cota.com/solicitations))
 - [City of Columbus: 3-Step Process brochure](research/documents/columbus/city-of-columbus-3-step-process-brochure.pdf) ([where it came from](https://www.columbus.gov/files/sharedassets/city/v/3/finance/3-easy-steps-brochure.pdf))
+- [City of Columbus: City Bulletin, December 12, 2026 (council votes under chapter 329)](research/documents/columbus/city-of-columbus-city-bulletin-december-12-2026-council-votes-under-chapter-329.pdf) ([where it came from](https://www.columbus.gov/files/sharedassets/city/v/1/city-council/documents/city-bulletins/2026/bulletin20261212.pdf))
 - [City of Columbus: Purchasing Office and Agency Contacts Guide](research/documents/columbus/city-of-columbus-purchasing-office-and-agency-contacts-guide.pdf) ([where it came from](https://www.columbus.gov/files/sharedassets/city/v/5/finance/contact-list-purchasing-office-and-agency-contact-listing.pdf))
 - [City of Columbus: Purchasing Office page](research/documents/columbus/city-of-columbus-purchasing-office-page.html) ([where it came from](https://www.columbus.gov/Government/Departments/Finance-and-Management/Purchasing-Office))
 - [City of Columbus: Supplier Development Program Manual (weak: may only mention limits)](research/documents/columbus/city-of-columbus-supplier-development-program-manual-weak-may-only-mention-limits.pdf) ([where it came from](https://www.columbus.gov/files/sharedassets/city/v/1/diversity-and-inclusion/2026-odi-supplier-development-program-manual-march-2026.pdf))
@@ -2441,6 +2443,9 @@ Documents and web pages the research links to, kept as they were on the day. No 
 
 - [City of El Paso: City Council agenda item 6.1.1](research/documents/el-paso/city-of-el-paso-city-council-agenda-item-6-1-1.pdf) ([where it came from](https://www2.elpasotexas.gov/municipal-clerk/agenda/04-17-18/6.1.1.pdf))
 - [City of El Paso: City of El Paso Purchasing Manual](research/documents/el-paso/city-of-el-paso-city-of-el-paso-purchasing-manual.pdf) ([where it came from](https://www.elpasompo.org/media/FTASection5310/CityofElPasoPurchasingManual.pdf))
+- [El Paso County: Contracts and procurement page](research/documents/el-paso/el-paso-county-contracts-and-procurement-page.html) ([where it came from](https://www.epcounty.com/895/Contracts-Procurement))
+- [El Paso County: Doing business with the county page](research/documents/el-paso/el-paso-county-doing-business-with-the-county-page.html) ([where it came from](https://www.epcountytx.gov/891/Doing-Business-with-the-County))
+- [El Paso County: Vendor guide (DocumentCenter 1290)](research/documents/el-paso/el-paso-county-vendor-guide-documentcenter-1290.pdf) ([where it came from](https://www.epcounty.com/DocumentCenter/View/1290))
 
 ### Federal
 
@@ -3164,6 +3169,7 @@ Documents and web pages the research links to, kept as they were on the day. No 
 - [New York City Department of Education: Vendors page](research/documents/new-york/new-york-city-department-of-education-vendors-page.html) ([where it came from](https://infohub.nyced.org/in-our-schools/working-with-the-doe/vendors))
 - [Port Authority of New York and New Jersey: A Guide to Procurement at the Port Authority of New York and New Jersey](research/documents/new-york/port-authority-of-new-york-and-new-jersey-a-guide-to-procurement-at-the-port-authority-of-new-york-and-new-jerse.pdf) ([where it came from](https://www.panynj.gov/content/dam/port-authority/pdfs/become-a-vendor/guide-to-procurement.pdf))
 - [Port Authority of New York and New Jersey: Bidding and Understanding Construction Contracts](research/documents/new-york/port-authority-of-new-york-and-new-jersey-bidding-and-understanding-construction-contracts.pdf) ([where it came from](https://www.panynj.gov/business-opportunities/pdf/Understanding-Construction-Contracts.pdf))
+- [Port Authority of New York and New Jersey: By-laws](research/documents/new-york/port-authority-of-new-york-and-new-jersey-by-laws.pdf) ([where it came from](https://www.panynj.gov/content/dam/corporate/governance-&-ethics/by-laws-pdfs/by-laws-pa.pdf))
 - [Port Authority of New York and New Jersey: Guide to Procurement (older address)](research/documents/new-york/port-authority-of-new-york-and-new-jersey-guide-to-procurement-older-address.pdf) ([where it came from](https://www.panynj.gov/business-opportunities/pdf/guide-to-procurement.pdf))
 - [Port Authority of New York and New Jersey: PA3764B](research/documents/new-york/port-authority-of-new-york-and-new-jersey-pa3764b.pdf) ([where it came from](https://www.panynj.gov/content/dam/port-authority/pdfs/PA3764B.pdf))
 - [Port Authority of New York and New Jersey: Procurement process, websites and portals](research/documents/new-york/port-authority-of-new-york-and-new-jersey-procurement-process-websites-and-portals.pdf) ([where it came from](https://www.panynj.gov:443/content/dam/port-authority/business-opportunities/procurement-process-websites-and-portals.pdf))
@@ -3182,6 +3188,7 @@ Documents and web pages the research links to, kept as they were on the day. No 
 ### Oklahoma city
 
 - [City of Norman: Bids, RFPs and RFQs page](research/documents/oklahoma-city/city-of-norman-bids-rfps-and-rfqs-page.html) ([where it came from](https://www.normanok.gov/businesses/bids-rfps-rfqs))
+- [City of Norman: Purchasing policies and procedures (February 2026)](research/documents/oklahoma-city/city-of-norman-purchasing-policies-and-procedures-february-2026.pdf) ([where it came from](https://www.normanok.gov/sites/default/files/documents/2026-02/PURCHASING%20POLICIES%20AND%20PRODEDURES.pdf))
 - [City of Oklahoma City: How to Do Business with the City](research/documents/oklahoma-city/city-of-oklahoma-city-how-to-do-business-with-the-city.html) ([where it came from](https://www.okc.gov/departments/finance/bids-auctions-and-sales/how-to-do-business-with-the-city))
 - [EMBARK (Central Oklahoma Transportation and Parking Authority): DBE Policy](research/documents/oklahoma-city/embark-central-oklahoma-transportation-and-parking-dbe-policy.pdf) ([where it came from](https://www.embarkok.com/assets/documents/PROGRAMS-MMPLUSHP/DBE-Policy-20140313.pdf))
 - [EMBARK (Central Oklahoma Transportation and Parking Authority): Procurement Opportunities page](research/documents/oklahoma-city/embark-central-oklahoma-transportation-and-parking-procurement-opportunities-page.html) ([where it came from](https://www.embarkok.com/procurement-opportunities))
@@ -3189,6 +3196,7 @@ Documents and web pages the research links to, kept as they were on the day. No 
 
 ### Omaha
 
+- [City of Omaha: Register as a vendor page](research/documents/omaha/city-of-omaha-register-as-a-vendor-page.html) ([where it came from](https://onebiz.cityofomaha.org/register-as-a-vendor-page))
 - [Sarpy County: County Purchasing Act, Nebraska statute 23-3101 (state law)](research/documents/omaha/sarpy-county-county-purchasing-act-nebraska-statute-23-3101-state-law.html) ([where it came from](https://nebraskalegislature.gov/laws/statutes.php?statute=23-3101))
 - [Sarpy County: Purchasing page](research/documents/omaha/sarpy-county-purchasing-page.html) ([where it came from](https://www.sarpy.gov/270/Purchasing))
 
@@ -3251,6 +3259,7 @@ Documents and web pages the research links to, kept as they were on the day. No 
 - [School District of Philadelphia: Administrative Procedures for Purchases Subject to a Competitive Process (Policy 610)](research/documents/philadelphia/school-district-of-philadelphia-administrative-procedures-for-purchases-subject-to-a-competitive-proce.pdf) ([where it came from](https://www.philasd.org/schoolboard/wp-content/uploads/sites/892/2019/06/610_Purchases-Subject-to-Competitive-Process_Adminstrative-Procedures.pdf))
 - [SEPTA: Instructions to Bidders](research/documents/philadelphia/septa-instructions-to-bidders.pdf) ([where it came from](https://epsadmin.septa.org/handlebinary.ashx?bt=biddocument&bmdid=7667))
 - [SEPTA: SEPTA procurement page](research/documents/philadelphia/septa-septa-procurement-page.html) ([where it came from](https://wwww.septa.org/procurement/))
+- [Southeastern Pennsylvania Transportation Authority: Procurement page](research/documents/philadelphia/southeastern-pennsylvania-transportation-authority-procurement-page.html) ([where it came from](https://www5.septa.org/business/procurement/))
 
 ### Phoenix
 
@@ -3558,7 +3567,10 @@ Documents and web pages the research links to, kept as they were on the day. No 
 - [City of Seattle: FAS Rule 01-15 (CF 320017)](research/documents/seattle/city-of-seattle-fas-rule-01-15-cf-320017.pdf) ([where it came from](https://seattle.gov/documents/departments/fas/rules/cf-320017-fas-01-15.pdf))
 - [City of Seattle: Purchasing overview](research/documents/seattle/city-of-seattle-purchasing-overview.html) ([where it came from](https://thebuyline.seattle.gov/purchasing-overview/))
 - [City of Tacoma: Purchasing Policy](research/documents/seattle/city-of-tacoma-purchasing-glossary.html) ([where it came from](https://cityoftacoma.org/government/city_departments/finance/procurement_and_payables_division/purchasing/purchasing_policy))
+- [City of Tacoma: Purchasing Policy FIN 2.1 (January 29, 2024)](research/documents/seattle/city-of-tacoma-purchasing-policy-fin-2-1-january-29-2024.pdf) ([where it came from](https://cms.tacoma.gov/Purchasing/COT_Purchasing_Policy_FIN_2.1_01_29_2024.pdf))
 - [King County: CON 7-22 procurement policy page](research/documents/seattle/king-county-con-7-22-procurement-policy-page.html) ([where it came from](https://kingcounty.gov/en/dept/executive-services/data-information-services/policies/aep/contractingaep/con722ep))
+- [King County: Executive policy CON 7-24-1-EP](research/documents/seattle/king-county-executive-policy-con-7-24-1-ep.pdf) ([where it came from](https://cdn.kingcounty.gov/-/media/king-county/depts/executive-services/policies/documents/con-7-24-1-ep.pdf))
+- [King County: Goods and services procurement guide](research/documents/seattle/king-county-goods-and-services-procurement-guide.pdf) ([where it came from](https://kingcounty.gov/-/media/king-county/depts/executive-services/finance-business-operations/procurement-payables/documents/forms/users-guide/gs-procurement-guide.pdf))
 - [King County: Ordinance 17522](research/documents/seattle/king-county-ordinance-17522.pdf)
 - [King County: Ordinance 18594](research/documents/seattle/king-county-ordinance-18594.pdf)
 - [King County: Procurement Procedures Using Federal Funds (CON 7-8-2 EP)](research/documents/seattle/king-county-procurement-procedures-using-federal-funds-con-7-8-2-ep.html) ([where it came from](https://kingcounty.gov/about/policies/aep/contractingaep/CON782EP.aspx))
@@ -3680,6 +3692,10 @@ Documents and web pages the research links to, kept as they were on the day. No 
 - [City of Tulsa: Surplus policies and procedures](research/documents/tulsa/city-of-tulsa-surplus-policies-and-procedures.pdf) ([where it came from](https://cityoftulsa.org/media/15440/surplus-policies-and-procedures.pdf))
 - [City of Tulsa: Vendor FAQs (City of Tulsa Finance, Selling to the City)](research/documents/tulsa/city-of-tulsa-vendor-faqs-city-of-tulsa-finance-selling-to-the-city.html) ([where it came from](https://cityoftulsa.org/government/departments/finance/selling-to-the-city/vendor-faqs/))
 - [MetroLink Tulsa (Metropolitan Tulsa Transit Authority): Procurement page](research/documents/tulsa/metrolink-tulsa-metropolitan-tulsa-transit-authori-procurement-page.html) ([where it came from](https://www.metrolinkok.org/rfps/))
+
+### Tyler
+
+- [Smith County: Purchasing Manual](research/documents/tyler/smith-county-purchasing-manual.pdf) ([where it came from](https://www.smith-county.com/DocumentCenter/View/1752/Purchasing-Manual-PDF))
 
 ### Vermont
 

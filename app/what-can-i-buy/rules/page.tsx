@@ -10,11 +10,12 @@ import { Words } from "@/components/RuleStack";
 import { WaitingRules } from "@/components/WaitingRules";
 import { peopleIn } from "@/lib/directory";
 import { foundFor } from "@/lib/found-rules";
-import { agenciesIn, METROS, metroOf } from "@/lib/metros";
+import { agenciesIn, METROS, metroOf, readIn } from "@/lib/metros";
 import { gapsOf, regionOf, rulesIn } from "@/lib/region";
 import { theGov } from "@/lib/route-words";
 import { askerFor, askerOf, askersIn } from "@/lib/rule-lanes";
 import { bearsOn, searchRules } from "@/lib/rule-search";
+import { govSlug } from "@/lib/buy-routes";
 import { amountText, rulesReaching, TOPICS, type Fit, type Layer, type StackedRule } from "@/lib/rulebook";
 import { savedAgency } from "@/lib/session";
 import { stateRule } from "@/lib/state-rules";
@@ -81,14 +82,23 @@ export default async function RulesExplorer({ searchParams }: { searchParams: Se
   const options = asker && !metroAgencies.some((a) => a.key === asker.key) ? [{ key: asker.key, name: cap(asker.said), read: asker.read }, ...metroAgencies] : metroAgencies;
 
   const local = shown.filter((r) => r.layer === "local");
-  const groups: { id: string; layer: Layer; title: string; note: string | null; list: StackedRule[]; unread?: boolean; href?: string }[] = [
+  const groups: { id: string; layer: Layer; title: string; note: string | null; list: StackedRule[]; unread?: boolean }[] = [
     { id: "federal", layer: "federal", title: "Federal rules", note: "They count only when federal money pays.", list: shown.filter((r) => r.layer === "federal") },
     { id: "state", layer: "state", title: `${state} law`, note: topic?.id === "amount" ? (mine?.against ?? null) : null, list: shown.filter((r) => r.layer === "state") },
     ...(asker
       ? [{ id: "local", layer: "local" as const, title: asker.read ? `${asker.name}'s own rules` : `${cap(asker.said)}'s own rules`, note: null, list: local, unread: !asker.read && !local.length && (!layer || layer === "local") }]
-      : spot!.agencies.filter((a) => a.local === "read").map((a) => ({ id: a.key!, layer: "local" as const, title: `${a.name}'s own rules`, note: null, list: local.filter((r) => askerOf(a.key!)?.name === r.reach.gov), href: href({ who: a.key!, ...filters, ...(topic ? { about: topic.id } : {}) }) }))),
+      : []),
   ];
 
+  // In a metro area each agency's own rules are folded under its name, so that thirty of them stay readable.
+  const theirs = region ? readIn(region).map((p) => ({ key: `${p.state.toLowerCase()}.${govSlug(p.agency)}`, name: p.agency, list: local.filter((r) => r.reach.gov === p.agency) })).filter((g) => g.list.length) : [];
+  const rows = (list: StackedRule[], of: Layer) => (
+    <div className="mt-3 divide-y divide-base-lighter border border-base-light bg-white">
+      {list.map((r) => (
+        <Row key={r.key} rule={r} topic={topic ? null : TOPICS.find((t) => t.id === r.topic)!.label} whom={region && of === "state" && r.reach.entity?.length === 1 ? (ONLY[r.reach.entity[0]] ?? null) : null} />
+      ))}
+    </div>
+  );
   const compare = spot ? <RegionCompare region={spot} cost={cost} hrefFor={(n) => href({ ...place, ...filters, cost: String(n), ...(topic ? { about: topic.id } : {}) })} /> : null;
 
   return (
@@ -216,22 +226,33 @@ export default async function RulesExplorer({ searchParams }: { searchParams: Se
             <section key={g.id} data-layer={g.layer}>
               <h3 className="font-heading text-heading-md font-bold text-ink">{g.title}</h3>
               {g.note && g.list.length > 0 && <p className="mt-1 max-w-[65ch] text-body-sm text-base-darker">{g.note}</p>}
-              {g.list.length ? (
-                <div className="mt-3 divide-y divide-base-lighter border border-base-light bg-white">
-                  {g.list.map((r) => (
-                    <Row key={r.key} rule={r} topic={topic ? null : TOPICS.find((t) => t.id === r.topic)!.label} whom={region && r.layer === "state" && r.reach.entity?.length === 1 ? (ONLY[r.reach.entity[0]] ?? null) : null} />
-                  ))}
-                </div>
-              ) : (
-                <p className="mt-1 max-w-[62ch] text-body-sm text-ink">Agora hasn&apos;t read these. They can be stricter than anything above.</p>
-              )}
-              {g.href && g.list.length > 0 && (
-                <Link href={g.href} className={`${link} mt-1 inline-flex min-h-[44px] items-center text-ui-xs`}>
-                  Only this agency
-                </Link>
-              )}
+              {g.list.length ? rows(g.list, g.layer) : <p className="mt-1 max-w-[62ch] text-body-sm text-ink">Agora hasn&apos;t read these. They can be stricter than anything above.</p>}
             </section>
           ) : null,
+        )}
+        {theirs.length > 0 && (
+          <section data-layer="local">
+            <h3 className="font-heading text-heading-md font-bold text-ink">Each agency&apos;s own rules</h3>
+            <p className="mt-1 max-w-[62ch] text-body-sm text-base-darker">On top of the federal and state rules above, not instead of them.</p>
+            <div className="mt-3 space-y-2">
+              {theirs.map((g) => (
+                <details key={g.key} data-agency-rules={g.key} className="border border-base-light bg-white">
+                  <summary className="flex min-h-[52px] cursor-pointer flex-wrap items-center gap-x-3 px-4 py-2 text-body-sm text-ink sm:px-6">
+                    <span className="font-bold">{g.name}</span>
+                    <span className="text-base-darker">
+                      {g.list.length} rule{g.list.length === 1 ? "" : "s"}
+                    </span>
+                  </summary>
+                  <div className="px-2 pb-2">
+                    {rows(g.list, "local")}
+                    <Link href={href({ who: g.key, ...filters, ...(topic ? { about: topic.id } : {}) })} className={`${link} inline-flex min-h-[44px] items-center px-2 text-ui-xs`}>
+                      With the federal and state rules
+                    </Link>
+                  </div>
+                </details>
+              ))}
+            </div>
+          </section>
         )}
       </section>
 
@@ -265,6 +286,7 @@ export default async function RulesExplorer({ searchParams }: { searchParams: Se
                   x.name
                 )}
                 {x.holds && <span className="block text-base-darker">{x.holds}.</span>}
+                {x.url && x.why && <span className="block text-base-darker">{x.why}</span>}
               </li>
             ))}
           </ul>

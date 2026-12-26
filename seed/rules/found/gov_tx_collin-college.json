@@ -1,0 +1,305 @@
+{
+ "id": "gov_tx_collin-college",
+ "agency": "Collin College",
+ "state": "TX",
+ "entity": "higher_education",
+ "read_on": "2026-12-25",
+ "docs": [
+  {
+   "id": "e1f07881",
+   "label": "Board Policy CF (LOCAL), Purchasing and Acquisition (with the web page Procurement)",
+   "url": "https://www.collin.edu/hr/boardpolicies/september-2025/cflocal-approved-9-23-25.pdf",
+   "file": null,
+   "sha": "",
+   "chars": 0,
+   "dated": "Approved September 23, 2025",
+   "read_on": "2026-12-25",
+   "kind": "code",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  }
+ ],
+ "rules": [
+  {
+   "id": "4908452f39",
+   "about": "amount",
+   "does": "exempts",
+   "name": "No quotes",
+   "says": null,
+   "quote": "Less than $50,000, requesting department obtains one current price quote",
+   "lead": null,
+   "cite": "Web page: Procurement, page web",
+   "amount": {
+    "from": null,
+    "above": false,
+    "to": 50000,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "e1f07881",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "1573d8097b",
+   "about": "amount",
+   "does": "requires",
+   "name": "Quotes",
+   "says": null,
+   "quote": "$50,000 - $99,999, requesting department obtains three written price quotes",
+   "lead": null,
+   "cite": "Web page: Procurement, page web",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "e1f07881",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "5dbf83a1eb",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "$100,000 and over, Procurement Services solicits formal solicitation and must be approved by the Board of Trustees prior to an order being placed",
+   "lead": null,
+   "cite": "Web page: Procurement, page web",
+   "amount": {
+    "from": 100000,
+    "above": false,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "e1f07881",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "02a53bfb81",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "The Board delegates to the District President or designee the authority to make budgeted purchases for goods and services.",
+   "lead": null,
+   "cite": "Board Policy CF (LOCAL), Purchasing Authority, page 1",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "e1f07881",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "88e65192b5",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "All purchases valued at $100,000 or more in the aggregate will be taken to the Board for approval. As a part of the annual fiscal audit, the audit firm will have a plan for reviewing purchases above $100,000. In addition, a quarterly information report identifying purchases between $50,000 and $100,000 will be provided to the Board.",
+   "lead": null,
+   "cite": "Board Policy CF (LOCAL), Purchasing Authority, page 1",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "e1f07881",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "f132a3050d",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "The Board grants the District President the authority to approve amendments to contracts and purchase requests up to ten percent of the approved amount, not to exceed $100,000, and to accelerate the timing of spending within the contract when needed to conduct College District business and accomplish strategic priorities in a timely manner.",
+   "lead": null,
+   "cite": "Board Policy CF (LOCAL), Purchasing Authority, page 1",
+   "amount": {
+    "from": null,
+    "above": false,
+    "to": 100000,
+    "through": true
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "e1f07881",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "3b03ab64c2",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "In addition to bids for goods and services solicited directly by the college, Collin often uses the following cooperative contracts to satisfy their competitive solicitation requirements for various goods and services.",
+   "lead": null,
+   "cite": "Web page: Procurement, page web",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "e1f07881",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "e4a8029f2d",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "TXShare Cooperative Purchasing Program",
+   "lead": null,
+   "cite": "Web page: Procurement, page web",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "e1f07881",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "b15a4bb915",
+   "about": "exempt",
+   "does": "exempts",
+   "name": "Exceptions",
+   "says": null,
+   "quote": "The Board delegates to the District President or designee the authority to contract without prior Board approval for the replacement, construction, or repair of College District equipment or facilities if emergency replacement, construction, or repair is necessary for the health and safety of College District students and staff in the event of a catastrophe, emergency, or natural disaster.",
+   "lead": null,
+   "cite": "Board Policy CF (LOCAL), Purchasing Authority, page 1",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "e1f07881",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "6f35305ef0",
+   "about": "special",
+   "does": "adds",
+   "name": "Local preference",
+   "says": null,
+   "quote": "Collin College encourages participation in the solicitation process by small, minority, veteran, and women's businesses and labor surplus area firms.",
+   "lead": null,
+   "cite": "Web page: Procurement, page web",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "e1f07881",
+   "review": null,
+   "seen_on": "2026-12-25"
+  }
+ ],
+ "wanted": [
+  {
+   "kind": "manual",
+   "name": "Purchasing policy or manual",
+   "status": "found",
+   "url": "https://inside.collin.edu/purchasing/general_procedures.html",
+   "why": "The site's robots file could not be read, so no page on this host was opened."
+  },
+  {
+   "kind": "code",
+   "name": "The law that set it up, and its board's rules",
+   "status": "read",
+   "url": "https://www.collin.edu/hr/boardpolicies/september-2025/cflocal-approved-9-23-25.pdf",
+   "why": null
+  },
+  {
+   "kind": "signers",
+   "name": "Who can sign and approve, by amount",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "coop",
+   "name": "The vote or agreement to use each co-op",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "grants",
+   "name": "Rules for spending federal grants",
+   "status": "found",
+   "url": "https://inside.collin.edu/businessoffice/pdfs/Collin%20College%20Business%20Procedures%20Manual%202024%20FINAL.pdf",
+   "why": "Same host, not attempted. Business Procedures Manual 2024; may hold sole source and federal rules."
+  },
+  {
+   "kind": "card",
+   "name": "Purchasing card policy",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  }
+ ]
+}

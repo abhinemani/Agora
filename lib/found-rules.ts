@@ -27,6 +27,8 @@ export interface FoundDoc {
   /** Quotes the check threw out. */
   dropped: number;
   unread_parts: number;
+  /** Set when somebody's research quoted it (scripts/load-research.ts), and not the reader. */
+  by?: "research";
 }
 export interface FoundRule extends ReadRule {
   doc: string;

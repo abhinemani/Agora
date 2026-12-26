@@ -1,7 +1,7 @@
 // Finds and reads one agency's buying rules, and writes what it found to seed/rules/found/<directory id>.json for a person
 // to check. Nothing it writes changes an answer: scripts/review-rules.ts records what a person accepts.
 //
-//   npm run analyze -- --agency gov_tx_plano --find                      look for its documents online and read them
+//   npm run analyze -- --agency gov_tx_plano --find                      start from its gap list, look for those documents online and read them
 //   npm run analyze -- --agency gov_tx_dallas --doc "manual|Label|https://…|dallas-….pdf"   read a kept copy (repeatable)
 //   … --dry                                                              say what it would read and cost, and stop
 //   … --max 3                                                            stop before spending more than $3 (2 by default)
@@ -14,7 +14,7 @@ import { execFileSync } from "node:child_process";
 import { createHash } from "node:crypto";
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { basename, dirname, join } from "node:path";
-import { gatherDocs, kindOf, wantedNow, type Gathered } from "../lib/agency-docs";
+import { gatherDocs, kindOf, toSeek, wantedNow, type Gathered } from "../lib/agency-docs";
 import { aiRecords } from "../lib/ai-log";
 import { getGovernment } from "../lib/directory";
 import { readBuffer } from "../lib/doc-fetch";
@@ -29,6 +29,9 @@ const has = (name: string) => args.includes(`--${name}`);
 const PRICE = { input: 2, cache_write: 2.5, cache_read: 0.1, output: 10 };
 /** Measured on the Dallas County manual: about this much for each thousand characters, both looks included. */
 const PER_THOUSAND = 0.0047;
+/** The manual and the code first: they hold the amounts. */
+const ORDER = ["manual", "code", "signers", "coop", "grants", "card", "other"];
+const order = (kind: string) => ORDER.indexOf(kind);
 const today = () => new Date().toISOString().slice(0, 10);
 const spent = () => aiRecords().reduce((n, r) => n + (r.tokens ? (Object.keys(PRICE) as (keyof typeof PRICE)[]).reduce((m, k) => m + (r.tokens![k] * PRICE[k]) / 1e6, 0) : 0), 0);
 
@@ -61,9 +64,12 @@ async function textOf(path: string): Promise<string> {
     sources.push({ kind, label, url: url || null, file: path.startsWith("seed/rules/source") ? basename(path) : null, text: await textOf(path) });
   }
   if (has("find") && has("dry")) console.log("A search costs about $0.30, and each document it opens about $0.05 for ten pages.");
+  const path = foundPath(gov.id);
+  const had = existsSync(path) ? (JSON.parse(readFileSync(path, "utf8")) as FoundFile) : null;
+  if (has("find")) console.log(`Still to find for ${gov.name}: ${toSeek(gov.entity_type, had?.wanted).map((k) => k.name).join("; ") || "nothing"}.`);
   let gathered: Gathered | null = null;
   if (has("find") && !has("dry")) {
-    gathered = await gatherDocs(who);
+    gathered = await gatherDocs(who, had?.wanted);
     if (!gathered) throw new Error("The search didn't finish. Nothing was written.");
     const pages = join("seed/rules/found/pages", gov.id);
     mkdirSync(pages, { recursive: true });
@@ -82,7 +88,14 @@ async function textOf(path: string): Promise<string> {
   for (const s of sources) console.log(`- ${s.kind}: ${s.label} (${Math.round(s.text.length / 1000)}k characters) ${s.url ?? ""}`);
   console.log(`Reading them should cost about $${guess.toFixed(2)}.`);
   if (has("dry")) return;
-  if (spent() + guess > max) throw new Error(`That is over the $${max} limit. Pass --max with a larger one, or fewer documents. Nothing was written.`);
+  // The most telling documents are read first. One that would go over the limit is left, with its address, for another run.
+  sources.sort((a, b) => order(a.kind) - order(b.kind));
+  while (sources.length && spent() + (sources.reduce((n, s) => n + s.text.length, 0) / 1000) * PER_THOUSAND > max) {
+    const s = sources.pop()!;
+    if (!gathered || !s.url) throw new Error(`That is over the $${max} limit. Pass --max with a larger one, or fewer documents. Nothing was written.`);
+    console.log(`Left for another run, to stay under $${max}: ${s.label} ${s.url}`);
+    gathered.leads.push({ url: s.url, title: s.label, kind: s.kind, why: "It opened, and reading it would have gone over the spending limit." });
+  }
 
   const docs: FoundDoc[] = [];
   const rules: FoundRule[] = [];
@@ -109,8 +122,6 @@ async function textOf(path: string): Promise<string> {
       console.log(`  On file from this document: ${held.length}. Found again: ${c.both.length}. Missed: ${c.missed.map((m) => m.id).join(", ") || "none"}.`);
     }
   }
-  const path = foundPath(gov.id);
-  const had = existsSync(path) ? (JSON.parse(readFileSync(path, "utf8")) as FoundFile) : null;
   const read = [...(had?.docs ?? []), ...docs];
   const now: FoundFile = { id: gov.id, agency: gov.name, state: gov.state, entity: gov.entity_type, read_on: today(), docs, rules, wanted: wantedNow(gov.entity_type, read, gathered?.leads ?? null) };
   const out = mergeFound(had, now);

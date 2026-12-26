@@ -1,0 +1,459 @@
+{
+ "id": "gov_tx_ellis-county",
+ "agency": "Ellis County",
+ "state": "TX",
+ "entity": "county",
+ "read_on": "2026-12-25",
+ "docs": [
+  {
+   "id": "6ce40380",
+   "label": "Ellis County, Texas Purchasing Policies and Procedures Manual, with the county's 'How to do Business' page",
+   "url": "http://www.elliscountytx.gov/DocumentCenter/View/13816/Ellis-County-Purchasing-Manual",
+   "file": null,
+   "sha": "",
+   "chars": 0,
+   "dated": "Adopted July 22, 2013; effective October 1, 2013 (web page is current)",
+   "read_on": "2026-12-25",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  }
+ ],
+ "rules": [
+  {
+   "id": "a5d4079748",
+   "about": "amount",
+   "does": "exempts",
+   "name": "No quotes",
+   "says": null,
+   "quote": "A. From $1.00 to $999.99 – If the County is purchasing items covered by this policy costing at least $1.00 but less than $1,000.00, the county shall obtain one (1) quote by informal telephone, email, fax, or internet quotes, or solicit previously approved vendors and purchase from that vendor.",
+   "lead": null,
+   "cite": "Quotations, tier A, page 11",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "6ce40380",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "934bb211ea",
+   "about": "amount",
+   "does": "requires",
+   "name": "Quotes",
+   "says": null,
+   "quote": "B. From $1,000.00 to $4,999.99 – If the County is purchasing personal property costing at least $1,000.00 but less than $5,000.00, the county must solicit vendors by phone, fax, internet or email to supply the particular item(s). In the procurement of these item(s), the county must document price quoted from at least two (2) vendors.",
+   "lead": null,
+   "cite": "Quotations, tier B, page 11",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "6ce40380",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "7cf7d9227a",
+   "about": "amount",
+   "does": "requires",
+   "name": "Quotes",
+   "says": null,
+   "quote": "C. From $5,000.00 to $9,999.99 – If the County is purchasing personal property costing at least $5,000.00 but less than $10,000.00, the county must solicit vendors through written quotations, to supply the particular item(s). In the procurement of these item(s), the county must obtain written price quotations from at least two (2) vendors.",
+   "lead": null,
+   "cite": "Quotations, tier C, page 11",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "6ce40380",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "e4014addf4",
+   "about": "amount",
+   "does": "requires",
+   "name": "Quotes",
+   "says": null,
+   "quote": "D. From $10,000.00 to $49,999.99 – If the County is purchasing personal property costing at least $10,000.00 but less than $50,000.00, the county must solicit vendors through written quotations, to supply the particular item(s). The originator will send their request to the Purchasing Department, the Purchasing Department will send out Request for Quotation forms with the specifications, date needed, quantity, etc.",
+   "lead": null,
+   "cite": "Quotations, tier D, page 11",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "6ce40380",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "ab7e48f071",
+   "about": "amount",
+   "does": "requires",
+   "name": "Quotes",
+   "says": null,
+   "quote": "The determination of which procedure is utilized for each request under $100,000 is made by the buying staff in accordance with the policies and procedures established by the Purchasing Director and approved by the Ellis County Commissioners Court.",
+   "lead": null,
+   "cite": "How to do Business web page, page web page",
+   "amount": {
+    "from": null,
+    "above": false,
+    "to": 100000,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "6ce40380",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "3780fd7d73",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "All expenditures in excess of $100,000 must be handled by the formal sealed bid process in accordance with the State of Texas; County Purchasing Act.",
+   "lead": null,
+   "cite": "How to do Business web page, page web page",
+   "amount": {
+    "from": 100000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "6ce40380",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "54e3575cf8",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "These regulations and procedures apply to all purchases as follows: The County as a whole if cost exceeds $50,000 in the aggregate for a twelve (12) month period.",
+   "lead": null,
+   "cite": "Bids/Proposals, page 10",
+   "amount": {
+    "from": 50000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "6ce40380",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "0bbd6ce1ff",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "Contracts resulting from the formal sealed bid process are awarded only by the Ellis Commissioners Court during their regularly scheduled meetings.",
+   "lead": null,
+   "cite": "How to do Business web page, page web page",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "6ce40380",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "8bd7345577",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "The commissioners court must approve all contracts exceeding the statutory limit for supplies, materials, and equipment required or used, and contract for all repairs, the purchasing agent must approve all contracts under the statutory limit.",
+   "lead": null,
+   "cite": "Purchasing Acts, page 8",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "6ce40380",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "45837760df",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "A local government may participate in a cooperative purchasing program with another local government or a local cooperative organization (§271.102). A local government that is participating in a cooperative purchasing program may sign an agreement with another participating local government or a local cooperative organization stating that the signing local government will: 1. designate a person to act in all matters relating to the program; 2. make payments provided in the agreement; and 3. be responsible for a vendor's compliance with provisions relating to the quality of items and terms of delivery.",
+   "lead": null,
+   "cite": "Cooperative Purchasing, page 9",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "6ce40380",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "6bebf76b10",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "A local government that purchases goods or services under this subchapter satisfies any state law requiring the local government to seek competitive bids for the purchase of the goods or service.",
+   "lead": null,
+   "cite": "Cooperative Purchasing, page 9",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "6ce40380",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "f1a9ee4e3d",
+   "about": "exempt",
+   "does": "exempts",
+   "name": "Exceptions",
+   "says": null,
+   "quote": "Some goods and services can be exempt from competitive procurement process if the commissioners court orders the purchase exempt. Section 262.024 of the Texas Local Government Code lists all the circumstances when exemptions are available for purchases made out of current funds, bond funds, or through time warrants.",
+   "lead": null,
+   "cite": "Exemptions, page 10",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "6ce40380",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "b94b564aba",
+   "about": "exempt",
+   "does": "exempts",
+   "name": "Exceptions",
+   "says": null,
+   "quote": "(C) electric power, gas, water, and other utility services; and (D) captive replacement parts or components for equipment; [...] (11) vehicle and equipment repairs, according to LGC,",
+   "lead": null,
+   "cite": "Exemptions, page 10",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "6ce40380",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "dc6fb68c3b",
+   "about": "exempt",
+   "does": "exempts",
+   "name": "Exceptions",
+   "says": null,
+   "quote": "If an \"EMERGENCY\" purchase order is needed, approval must be obtained first.",
+   "lead": null,
+   "cite": "Emergency Purchases, page 10",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "6ce40380",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "2f5844a603",
+   "about": "special",
+   "does": "adds",
+   "name": "Local preference",
+   "says": null,
+   "quote": "Vendors operating within Ellis County may be given a 5% local preference when all other criteria are equal.",
+   "lead": null,
+   "cite": "Quotations, page 10",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "6ce40380",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "d13adf5887",
+   "about": "fit",
+   "does": "adds",
+   "name": "Federal money",
+   "says": null,
+   "quote": "Items purchased by Federal Funds, Grant Funds or Asset Forfeitures shall be handled in accordance with their respective regulations.",
+   "lead": null,
+   "cite": "Inventory and Disposition, page 13",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": true,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "6ce40380",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "62932994d2",
+   "about": "fit",
+   "does": "adds",
+   "name": "Federal money",
+   "says": null,
+   "quote": "Counties must comply with a host of procurement and financial requirements, including federal procurement requirements which flow through to states and localities receiving federal funds (grants).",
+   "lead": null,
+   "cite": "Purchasing Acts, page 9",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": true,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "6ce40380",
+   "review": null,
+   "seen_on": "2026-12-25"
+  }
+ ],
+ "wanted": [
+  {
+   "kind": "manual",
+   "name": "Purchasing policy or manual",
+   "status": "read",
+   "url": "http://www.elliscountytx.gov/DocumentCenter/View/13816/Ellis-County-Purchasing-Manual",
+   "why": null
+  },
+  {
+   "kind": "code",
+   "name": "Court or board orders on purchasing",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "signers",
+   "name": "Who can sign and approve, by amount",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "coop",
+   "name": "The vote or agreement to use each co-op",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "grants",
+   "name": "Rules for spending federal grants",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "card",
+   "name": "Purchasing card policy",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  }
+ ]
+}

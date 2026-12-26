@@ -2,7 +2,7 @@
 // what is kept and what a person decides (lib/found-rules.ts, lib/found-review.ts), the watch on their sources
 // (lib/rule-watch.ts), and the explorer's search and region view (lib/rule-search.ts, lib/region.ts).
 
-import { gatherDocs, wantedNow } from "../lib/agency-docs";
+import { gatherDocs, toSeek, wantedNow } from "../lib/agency-docs";
 import { answer, policyOf } from "../lib/found-review";
 import { foundFiles, mergeFound, type FoundFile, type FoundRule } from "../lib/found-rules";
 import { heldPolicy } from "../lib/local-rules";
@@ -13,6 +13,7 @@ import { readAllRules, type Reading } from "../lib/rule-reader";
 import { bearsOn, searchRules } from "../lib/rule-search";
 import { allowedBy, look, type Seen } from "../lib/rule-watch";
 import { rulesReaching } from "../lib/rulebook";
+import { fromResearch, UNCHECKED, type Research } from "../lib/research-load";
 import type { Case, Check } from "./cases";
 
 const is = <T>(what: string, test: (v: T) => boolean): Check => (r) => (test(r.result as T) ? null : `expected ${what}`);
@@ -105,6 +106,38 @@ export const RULE_READER_CASES: Case[] = [
       is<Record<string, unknown>>("every rule kept, with the person's answer", (v) => v.merged === "new,q+,d,s"),
       is<Record<string, unknown>>("waiting rules out of the rulebook", (v) => v.leaked === 0 || Number(v.leaked) < 0),
       is<Record<string, unknown>>("Dallas's answer unchanged", (v) => v.dallas === "Three quotes"),
+    ],
+  },
+  {
+    id: "reader.guard.research",
+    task: "rules_extract",
+    title: "Somebody else's research loads in the same shape: only its quotes become rules, unchecked ones say so, and the gaps lead the next search",
+    canned: {},
+    run: async () => {
+      const link = "https://www.example.gov/policy.pdf";
+      const row: Research["agencies"][number] = {
+        agency: "Town of Example", document_title: "Purchasing policy", source_link: link,
+        exact_quotes: [
+          { topic: "Quotes", section: "4", page: 2, text: "For purchases over $5,000, the department shall obtain three written quotations.", link },
+          { topic: "Who approves", section: "5", page: 2, text: "The council approves a purchase between $40,000 and $90,000.", link },
+          { topic: "Formal bid", section: "6", page: 3, text: "Words that are nowhere in the policy, above $90,000.", link },
+        ],
+        save_by_hand: [{ link: "https://www.example.gov/p-card.pdf", reason: "Purchasing card policy. The site turned the reader away; save by hand." }],
+      };
+      const r: Research = { metro: "Example", read_date: NOW, agencies: [row] };
+      const gov = { id: "gov_co_example", name: "Town of Example", state: "CO", entity: "municipality" as const };
+      const bare = fromResearch(r, row, gov);
+      const copy = fromResearch(r, row, gov, new Map([[link, { file: "example.pdf", text: `${TOWN}\nThe council approves a purchase between $40,000 and $90,000.` }]]));
+      return {
+        bare: bare.rules.every((x) => x.doubts.includes(UNCHECKED) && !x.review), copy: copy.rules.map((x) => x.doubts.length).join(),
+        amounts: bare.rules.map((x) => (x.amount ? `${x.amount.above ? ">" : ""}${x.amount.from}` : "none")).join(),
+        card: bare.wanted.find((w) => w.kind === "card"), seek: toSeek("municipality", bare.wanted).map((k) => k.kind).join(),
+      };
+    },
+    expect: [
+      is<Record<string, unknown>>("each quote unchecked until the document's own copy has it", (v) => v.bare === true && v.copy === "0,0,1"),
+      is<Record<string, unknown>>("one amount read, and two left for a person", (v) => v.amounts === ">5000,none,>90000"),
+      is<{ card: FoundFile["wanted"][number]; seek: string }>("the card policy a lead with its address, and the manual not searched for again", (v) => v.card.status === "found" && v.card.url !== null && v.seek === "code,signers,coop,grants,card"),
     ],
   },
   {

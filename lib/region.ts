@@ -7,7 +7,7 @@ import data from "@/seed/rules/regions.json";
 import { wantedFor } from "./agency-docs";
 import { govSlug } from "./buy-routes";
 import { getGovernment } from "./directory";
-import { foundFor } from "./found-rules";
+import { foundFor, type Wanted } from "./found-rules";
 import { heldPolicy, stateLaw } from "./local-rules";
 import { membershipsOf, shownToBelong } from "./memberships";
 import { agenciesIn, METROS, readIn, type Metro } from "./metros";
@@ -85,8 +85,9 @@ export function gapsOf(state: string, name: string, entity: EntityType): RegionA
   const found = foundFor(state, name);
   const kinds = wantedFor(entity);
   // For an agency read by hand, a person has already written down what is missing.
-  if (held) return held.missing.map((m) => ({ name: m, holds: null, url: null, why: null }));
-  if (found) return found.wanted.filter((w) => w.status !== "read").map((w) => ({ name: w.name, holds: kinds.find((k) => k.kind === w.kind)?.holds ?? null, url: w.url, why: w.why }));
+  const lead = (w: Wanted) => ({ name: w.name, holds: kinds.find((k) => k.kind === w.kind)?.holds ?? null, url: w.url, why: w.why });
+  if (held) return [...held.missing.map((m) => ({ name: m, holds: null, url: null, why: null })), ...(found?.wanted.filter((w) => w.status === "found").map(lead) ?? [])];
+  if (found) return found.wanted.filter((w) => w.status !== "read").map(lead);
   return kinds.map((k) => ({ name: k.name, holds: k.holds, url: null, why: null }));
 }
 
@@ -96,8 +97,9 @@ function agency(m: Metro, a: { id: string | null; name: string; entity: EntityTy
   const waiting = found?.rules.filter((r) => !r.review).length ?? 0;
   const mine = membershipsOf({ name: a.name, state: m.state, entity: a.entity });
   const state = STATE_READ.includes(a.entity) && a.kind === undefined;
+  const key = held ? `${m.state.toLowerCase()}.${govSlug(held.agency)}` : state ? a.id : null;
   return {
-    key: !state ? null : held ? `${m.state.toLowerCase()}.${govSlug(held.agency)}` : a.id,
+    key: key && askerOf(key) ? key : null,
     name: a.name, entity: a.entity, kind: a.kind ?? KIND[a.entity] ?? "District", size: a.size, state,
     regional: mine.filter((r) => local.includes(r.coop.id) && shownToBelong(r)).map((r) => r.coop.name),
     local: held ? "read" : waiting ? "check" : "unread", waiting,
@@ -187,5 +189,5 @@ export function spread(xs: Outcome[], amount: string): string {
   const by = new Map<string, string[]>();
   for (const x of xs) by.set(x.takes, [...(by.get(x.takes) ?? []), x.name]);
   if (by.size === 1) return xs.length === 1 ? `Only ${xs[0].name}'s own rules are read here.` : `At ${amount}, ${xs.length === 2 ? "both" : `all ${xs.length}`} agencies read so far ask for the same step.${new Set(xs.map((x) => x.vote)).size > 1 ? ` It goes to a vote only in ${xs.filter((x) => x.vote).map((x) => x.name).join(" and ")}.` : ""}`;
-  return `At ${amount}, the same purchase takes ${by.size === 2 ? "two" : "three or more"} different steps, depending on which agency is buying.`;
+  return `At ${amount}, the same purchase comes out ${by.size === 2 ? "two" : by.size === 3 ? "three" : by.size} different ways across the ${xs.length} agencies read so far.`;
 }

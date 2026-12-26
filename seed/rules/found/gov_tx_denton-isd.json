@@ -1,0 +1,462 @@
+{
+ "id": "gov_tx_denton-isd",
+ "agency": "Denton ISD",
+ "state": "TX",
+ "entity": "school_district",
+ "read_on": "2026-12-25",
+ "docs": [
+  {
+   "id": "052c54a7",
+   "label": "Denton ISD Purchasing Manual 2022-2023 (with the web page Doing Business with DISD)",
+   "url": "https://resources.finalsite.net/images/v1753909914/dentonisdorg/owa65zvd6kmmsxnkdvkg/102822PurchasingManual2022-2023.pdf",
+   "file": null,
+   "sha": "",
+   "chars": 0,
+   "dated": "2022-2023 (file name dated October 28, 2022)",
+   "read_on": "2026-12-25",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  }
+ ],
+ "rules": [
+  {
+   "id": "4627b142dc",
+   "about": "amount",
+   "does": "exempts",
+   "name": "No quotes",
+   "says": null,
+   "quote": "Micro-purchases, of like-type commodities, totaling less than $3,500, across all federal grant funds, in the aggregate across the fiscal year may be awarded without soliciting competitive quotations if the non-Federal entity considers the price to be reasonable.",
+   "lead": null,
+   "cite": "Purchasing Manual 2022-2023, Section 6, page 15",
+   "amount": {
+    "from": null,
+    "above": false,
+    "to": 3500,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "052c54a7",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "55b00ac847",
+   "about": "amount",
+   "does": "exempts",
+   "name": "No quotes",
+   "says": null,
+   "quote": "Micro-purchases, of like-type commodities, totaling less than $10,000, across all federal grant funds, in the aggregate across the fiscal year may be awarded without soliciting competitive quotations if the non-Federal entity considers the price to be reasonable.",
+   "lead": null,
+   "cite": "Purchasing Manual 2022-2023, Section 14, Micro-Purchase Procurement, page 28",
+   "amount": {
+    "from": null,
+    "above": false,
+    "to": 10000,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "052c54a7",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "bb979c04e6",
+   "about": "amount",
+   "does": "requires",
+   "name": "Quotes",
+   "says": null,
+   "quote": "If small purchase procedures are used, price or rate quotations must be obtained from an adequate number of qualified sources.",
+   "lead": null,
+   "cite": "Purchasing Manual 2022-2023, Section 14, Small Purchase Procurement, page 29",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "052c54a7",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "4b9dd7265a",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "Except as provided by this subchapter, all school district contracts, except contracts for the purchase of produce or vehicle fuel, valued at $50,000 or more in the aggregate for each 12-month period shall be made by the method, of the following methods, that provides the best value for the district.",
+   "lead": null,
+   "cite": "Purchasing Manual 2022-2023, Section 6, page 15",
+   "amount": {
+    "from": 50000,
+    "above": false,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "052c54a7",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "d322116ff1",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "Except for contracts for the purchase of produce or vehicle fuel, all contracts for goods and non-professional services valued at $50,000 or more in the aggregate, for each 12-month period, are made by the procurement method that provides the best value to the District, in accordance with Texas Education Code 44.031(a).",
+   "lead": null,
+   "cite": "Web page: Doing Business with DISD (August 21, 2026), page web",
+   "amount": {
+    "from": 50000,
+    "above": false,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "052c54a7",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "5d3f09ca02",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "Any single, budgeted purchase of goods or services that costs $150,000 or more, regardless of whether the goods or services are competitively purchased, shall require Board approval before a transaction may take place, except as otherwise provided in Board policy. The Superintendent is not required to obtain Board approval for the following types of budgeted purchases costing less than $150,000 but shall subsequently report them to the Board:",
+   "lead": null,
+   "cite": "Purchasing Manual 2022-2023, Section 14, Purchases over $150,000, page 26",
+   "amount": {
+    "from": 150000,
+    "above": false,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "052c54a7",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "c037b757db",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "All contracts based on bids or proposals are presented to the Board of Trustees prior to the issuance of a contract by the Purchasing Department.",
+   "lead": null,
+   "cite": "Web page: Doing Business with DISD (August 21, 2026), page web",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "052c54a7",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "fa238a81ae",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "Denton ISD gives preference to the use of cooperative or state contracts where goods and services can be purchased at competitive prices. This is done to reduce administrative costs.",
+   "lead": null,
+   "cite": "Web page: Doing Business with DISD (August 21, 2026), page web",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "052c54a7",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "a7c81e968d",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "If the district participates in a cooperative purchasing program, it satisfies any law requiring it to seek competitive bids.",
+   "lead": null,
+   "cite": "Purchasing Manual 2022-2023, Section 14, page 30",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "052c54a7",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "7620534bc7",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "A purchase made through a cooperative purchasing program or state purchasing program that satisfies the District’s obligation for competitive purchasing [see CH(LEGAL)]",
+   "lead": null,
+   "cite": "Purchasing Manual 2022-2023, Section 14, Purchases over $150,000, page 26",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "052c54a7",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "18e350945c",
+   "about": "exempt",
+   "does": "exempts",
+   "name": "Exceptions",
+   "says": null,
+   "quote": "Additionally, sole source purchases that exceed $150,000 require Board approval prior to the transaction taking place.",
+   "lead": null,
+   "cite": "Purchasing Manual 2022-2023, Section 14, Sole Source Purchases, page 28",
+   "amount": {
+    "from": 150000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "052c54a7",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "97ad2db491",
+   "about": "exempt",
+   "does": "exempts",
+   "name": "Exceptions",
+   "says": null,
+   "quote": "Under Texas Education Code 44.031, if school equipment, a school facility, or a portion of a school facility is destroyed, severely damaged, or experiences a major unforeseen operational or structural failure, and the board of trustees determines that the delay posed by the contract methods required by this section would prevent or substantially impair the conduct of classes or other essential school activities, then contracts for the replacement or repair of the equipment, school facility, or portion of the school facility may be made by a method other than the methods required by this section.",
+   "lead": null,
+   "cite": "Purchasing Manual 2022-2023, Section 14, Emergency Purchases, page 27",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "052c54a7",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "471ad961cd",
+   "about": "exempt",
+   "does": "exempts",
+   "name": "Exceptions",
+   "says": null,
+   "quote": "this section (Competitive Bidding) does not apply to a contract for professional services rendered",
+   "lead": null,
+   "cite": "Purchasing Manual 2022-2023, Section 14, page 27",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "052c54a7",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "777d964ee7",
+   "about": "special",
+   "does": "adds",
+   "name": "Local preference",
+   "says": null,
+   "quote": "If only one of the bidders submitting identical bids is a resident of the District, that bidder shall be selected.",
+   "lead": null,
+   "cite": "Purchasing Manual 2022-2023, Section 14, tie bids, page 29",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "052c54a7",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "3b6ec73498",
+   "about": "fit",
+   "does": "adds",
+   "name": "Federal money",
+   "says": null,
+   "quote": "Purchases less than $3,500 in the aggregate across the fiscal year are considered micro-purchases.",
+   "lead": null,
+   "cite": "Purchasing Manual 2022-2023, Section 14, Micro-Purchase Procurement, page 28",
+   "amount": {
+    "from": null,
+    "above": false,
+    "to": 3500,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": true,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "052c54a7",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "d133a2d4a0",
+   "about": "fit",
+   "does": "adds",
+   "name": "Federal money",
+   "says": null,
+   "quote": "Purchases up to $150,000 in the aggregate across the fiscal year are considered small purchases.",
+   "lead": null,
+   "cite": "Purchasing Manual 2022-2023, Section 14, Small Purchase Procurement, page 29",
+   "amount": {
+    "from": null,
+    "above": false,
+    "to": 150000,
+    "through": true
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": true,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "052c54a7",
+   "review": null,
+   "seen_on": "2026-12-25"
+  }
+ ],
+ "wanted": [
+  {
+   "kind": "code",
+   "name": "Board policy on purchasing",
+   "status": "found",
+   "url": "https://meetings.boardbook.org/Public/Organization/949",
+   "why": "Denton ISD board agendas. The site's robots file bars ClaudeBot from the whole site, so it was skipped. A person can look there for current CH (LOCAL) changes and the purchase list."
+  },
+  {
+   "kind": "manual",
+   "name": "Purchasing policy or manual",
+   "status": "read",
+   "url": "https://resources.finalsite.net/images/v1753909914/dentonisdorg/owa65zvd6kmmsxnkdvkg/102822PurchasingManual2022-2023.pdf",
+   "why": null
+  },
+  {
+   "kind": "signers",
+   "name": "Who can sign and approve, by amount",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "coop",
+   "name": "The vote or agreement to use each co-op",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "grants",
+   "name": "Rules for spending federal grants",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "card",
+   "name": "Purchasing card policy",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  }
+ ]
+}

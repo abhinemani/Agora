@@ -3,7 +3,7 @@
  "agency": "City of Dallas",
  "state": "TX",
  "entity": "municipality",
- "read_on": "2026-12-26",
+ "read_on": "2026-12-25",
  "docs": [
   {
    "id": "acc4256a",
@@ -22,9 +22,123 @@
    ],
    "dropped": 0,
    "unread_parts": 0
+  },
+  {
+   "id": "ff9f9a66",
+   "label": "Ordinance amending City Code sections 2-30 to 2-32",
+   "url": "https://files.amlegal.com/pdffiles/Dallas/33255.pdf",
+   "file": "dallas-ordinance-33255.pdf",
+   "sha": "509000f3d840369e",
+   "chars": 11219,
+   "dated": "Adopted October 8, 2025",
+   "read_on": "2026-12-25",
+   "kind": "code",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  },
+  {
+   "id": "8af7ddf8",
+   "label": "Second source: S.B. 1173, section 4",
+   "url": "https://capitol.texas.gov/tlodocs/89R/billtext/html/SB01173F.htm",
+   "file": null,
+   "sha": "",
+   "chars": 0,
+   "dated": "",
+   "read_on": "2026-12-25",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  },
+  {
+   "id": "8c67d089",
+   "label": "Second source: Monthly procurement report, November 17, 2026",
+   "url": "https://dallascityhall.com/government/citymanager/Documents/Council%20Materials/Monthly%20Procurement%20Accountability%20Report%20-%20Information%20as%20of%20October%2031,%202026.pdf",
+   "file": "dallas-procurement-accountability-report-2026-10.pdf",
+   "sha": "66987b34800b4478",
+   "chars": 24181,
+   "dated": "",
+   "read_on": "2026-12-25",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
   }
  ],
  "rules": [
+  {
+   "id": "b67a48819e",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "No city expenditure exceeding $100,000 may be made without advertising for competitive bids or competitive sealed proposals",
+   "lead": null,
+   "cite": "Ordinance amending 2-30 to 2-32",
+   "amount": {
+    "from": 100000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "These words aren't in the copy Agora keeps."
+   ],
+   "doc": "ff9f9a66",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "8994b56d1a",
+   "about": "amount",
+   "does": "requires",
+   "name": "Quotes",
+   "says": null,
+   "quote": "shall contact at least two historically underutilized businesses on a rotating basis",
+   "lead": null,
+   "cite": "S.B. 1173, section 4",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "8af7ddf8",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "a9b185dc98",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "Authorize a 1-year service contract for data center migration support with 22nd Century Technologies, Inc. through Sourcewell Cooperative Agreement.",
+   "lead": null,
+   "cite": "Monthly procurement report, November 17, 2026",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [],
+   "doc": "8c67d089",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
   {
    "id": "fdec676739",
    "does": "adds",
@@ -2261,44 +2375,44 @@
   {
    "kind": "manual",
    "name": "Purchasing policy or manual",
-   "status": "unsearched",
-   "url": null,
-   "why": "Nobody has looked for it yet."
+   "status": "read",
+   "url": "https://capitol.texas.gov/tlodocs/89R/billtext/html/SB01173F.htm",
+   "why": null
   },
   {
    "kind": "code",
    "name": "City code and charter on purchasing",
    "status": "read",
-   "url": "https://codelibrary.amlegal.com/codes/dallas/latest/dallas_tx/0-0-0-134138",
+   "url": "https://files.amlegal.com/pdffiles/Dallas/33255.pdf",
    "why": null
   },
   {
    "kind": "signers",
    "name": "Who can sign and approve, by amount",
-   "status": "unsearched",
+   "status": "missing",
    "url": null,
-   "why": "Nobody has looked for it yet."
+   "why": "Nothing turned up on the agency's own site or in its published code."
   },
   {
    "kind": "coop",
    "name": "The vote or agreement to use each co-op",
-   "status": "unsearched",
+   "status": "missing",
    "url": null,
-   "why": "Nobody has looked for it yet."
+   "why": "Nothing turned up on the agency's own site or in its published code."
   },
   {
    "kind": "grants",
    "name": "Rules for spending federal grants",
-   "status": "unsearched",
+   "status": "missing",
    "url": null,
-   "why": "Nobody has looked for it yet."
+   "why": "Nothing turned up on the agency's own site or in its published code."
   },
   {
    "kind": "card",
    "name": "Purchasing card policy",
-   "status": "unsearched",
+   "status": "missing",
    "url": null,
-   "why": "Nobody has looked for it yet."
+   "why": "Nothing turned up on the agency's own site or in its published code."
   }
  ]
 }

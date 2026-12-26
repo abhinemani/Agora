@@ -17,7 +17,7 @@ export function WaitingRules({ file, said, q, cost }: { file: FoundFile; said: s
     <section data-rules-waiting>
       <h2 className="font-heading text-heading-lg font-bold text-ink">Found, not checked</h2>
       <p className="mt-1 max-w-[62ch] text-body-sm text-base-darker">
-        Agora read {file.docs.length === 1 ? `the ${file.docs[0].label}` : `${file.docs.length} of ${said}'s documents`} from end to end and marked {all.length} passages. Many repeat a rule above. None counts until a person checks it.
+        {all.length} passage{all.length === 1 ? "" : "s"} from {file.docs.length === 1 ? file.docs[0].label : `${file.docs.length} of ${said}'s documents`}. Many repeat a rule above. None counts until a person checks it.
       </p>
       <details className="mt-3 border border-base-light bg-white px-4 sm:px-6">
         <summary className="flex min-h-[52px] cursor-pointer items-center py-2 text-body-sm font-bold text-ink">

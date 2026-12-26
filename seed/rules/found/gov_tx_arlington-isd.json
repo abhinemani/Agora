@@ -1,0 +1,185 @@
+{
+ "id": "gov_tx_arlington-isd",
+ "agency": "Arlington Independent School District",
+ "state": "TX",
+ "entity": "school_district",
+ "read_on": "2026-12-25",
+ "docs": [
+  {
+   "id": "4fd0f007",
+   "label": "Board of Trustees 2025-26 Handbook (consent agenda list), with the purchasing web page. No purchasing manual found.",
+   "url": "https://www.aisd.net/wp-content/files/Arlington-ISD-Board-Trustees-Handbook-2025-26.pdf",
+   "file": null,
+   "sha": "",
+   "chars": 0,
+   "dated": "2025-26",
+   "read_on": "2026-12-25",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  }
+ ],
+ "rules": [
+  {
+   "id": "92232cdf03",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "Approval of Purchases Greater Than $50,000",
+   "lead": null,
+   "cite": "Regular Meeting Agenda, February 20, 2025, consent item B, page 3",
+   "amount": {
+    "from": 50000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "4fd0f007",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "c558738015",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "Purchases greater than $50K exempt from bid.",
+   "lead": null,
+   "cite": "Board of Trustees 2025-26 Handbook, Section 3B, consent agenda list, page 10",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "4fd0f007",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "3fb1114893",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "The Arlington Independent School District and the City of Arlington have an inter-local agreement in place for the purchase of goods and services.",
+   "lead": null,
+   "cite": "Web page: Purchasing (last modified September 17, 2026), page web",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "4fd0f007",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "c5b79abcdd",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "Approval of Interlocal Agreement with Region X ESC Multi-Region Purchasing Cooperative",
+   "lead": null,
+   "cite": "Regular Meeting Agenda, February 20, 2025, item H, page 3",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "4fd0f007",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "723ab74d78",
+   "about": "special",
+   "does": "adds",
+   "name": "Local preference",
+   "says": null,
+   "quote": "The AISD encourages local, small and HUB businesses to bid for district projects.",
+   "lead": null,
+   "cite": "Web page: Purchasing (last modified September 17, 2026), page web",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "4fd0f007",
+   "review": null,
+   "seen_on": "2026-12-25"
+  }
+ ],
+ "wanted": [
+  {
+   "kind": "code",
+   "name": "Board policy on purchasing",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "manual",
+   "name": "Purchasing policy or manual",
+   "status": "read",
+   "url": "https://www.aisd.net/wp-content/files/Arlington-ISD-Board-Trustees-Handbook-2025-26.pdf",
+   "why": null
+  },
+  {
+   "kind": "signers",
+   "name": "Who can sign and approve, by amount",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "coop",
+   "name": "The vote or agreement to use each co-op",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "grants",
+   "name": "Rules for spending federal grants",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "card",
+   "name": "Purchasing card policy",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  }
+ ]
+}

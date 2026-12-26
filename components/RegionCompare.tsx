@@ -2,7 +2,7 @@
 // asking for more, which layers are read, and what the region itself adds. Server components.
 
 import Link from "next/link";
-import { lineUp, outcomesIn, spread, stateLines, type Region, type RegionAgency } from "@/lib/region";
+import { lineUp, outcomesIn, spread, stateLines, type Outcome, type Region, type RegionAgency } from "@/lib/region";
 
 const h2 = "font-heading text-heading-lg font-bold text-ink";
 const h3 = "text-ui-xs font-bold text-ink";
@@ -18,6 +18,11 @@ const MIDDLE = 75_000;
 export function RegionCompare({ region: r, cost, hrefFor }: { region: Region; cost: number | null; hrefFor: (n: number) => string }) {
   const total = cost ?? MIDDLE;
   const rows = outcomesIn(r.metro, total, false);
+  const steps = [...rows.reduce((by, o) => by.set(o.takes, [...(by.get(o.takes) ?? []), o]), new Map<string, Outcome[]>())].sort((a, b) => b[1].length - a[1].length);
+  const votes = (list: Outcome[]) => {
+    const n = list.filter((o) => o.vote).length;
+    return !n ? "" : n === list.length ? (n === 1 ? ", by vote" : ", all by vote") : `, ${n} by vote`;
+  };
   const starts = lineUp(r.metro);
   const cell = (n: number | null, above: boolean) => (n === null ? <span className="text-base-darker">Not found</span> : n === 0 ? "Any amount" : `${above ? "Over" : "From"} ${usd(n)}`);
   return (
@@ -35,15 +40,30 @@ export function RegionCompare({ region: r, cost, hrefFor }: { region: Region; co
           </li>
         ))}
       </ul>
-      <ul className="mt-3 grid gap-2 sm:grid-cols-2">
-        {rows.map((o) => (
-          <li key={o.key} data-outcome={o.key} className={`${box} px-4 py-3`}>
-            <Link href={`/what-can-i-buy?who=${encodeURIComponent(o.key)}`} className={`${link} inline-flex min-h-[44px] items-center text-ui-xs`}>
-              {o.name}
-            </Link>
-            <p className="text-body-md font-bold text-ink">{o.takes}</p>
-            <p className="mt-1 text-ui-xs text-ink">{o.who ? `Approval: ${o.who}${o.vote ? " (a vote)" : ""}` : "Who approves isn't on file"}</p>
-            <p className="mt-1 text-ui-2xs text-base-darker">{o.why}</p>
+      <ul className="mt-3 space-y-2">
+        {steps.map(([takes, list]) => (
+          <li key={takes}>
+            {/* A few agencies are easier to read in view; a long list is folded under its count. */}
+            <details open={rows.length <= 4} data-outcome-step={takes} className={`${box} px-4 sm:px-6`}>
+              <summary className="cursor-pointer py-3">
+                <span className="text-body-md font-bold text-ink">{takes}</span>
+                <span className="block text-ui-xs text-base-darker">
+                  {list.length === 1 ? list[0].name : `${list.length} agencies`}
+                  {votes(list)}
+                </span>
+              </summary>
+              <ul className="divide-y divide-base-lighter border-t border-base-lighter">
+                {list.map((o) => (
+                  <li key={o.key} data-outcome={o.key} className="py-2 text-ui-xs text-ink">
+                    <Link href={`/what-can-i-buy?who=${encodeURIComponent(o.key)}`} className={`${link} inline-flex min-h-[44px] items-center`}>
+                      {o.name}
+                    </Link>
+                    <p>{o.who ? `Approval: ${o.who}${o.vote ? " (a vote)" : ""}` : "Who approves isn't on file"}</p>
+                    <p className="max-w-[65ch] text-ui-2xs text-base-darker">{o.why}</p>
+                  </li>
+                ))}
+              </ul>
+            </details>
           </li>
         ))}
       </ul>
@@ -90,7 +110,7 @@ export function RegionShares({ region: r }: { region: Region }) {
               <details>
                 <summary className="cursor-pointer py-3 text-body-sm text-ink">
                   <span className="font-bold">{g.name}</span>
-                  <span className="block text-ui-xs text-base-darker">{g.members ? `Lists name ${g.members.listed} of the ${g.members.of} agencies here it is open to` : "Member list not loaded yet"}</span>
+                  <span className="block text-ui-xs text-base-darker">{g.members ? `On its lists: ${g.members.listed} of ${g.members.of} agencies here` : "Member list not loaded yet"}</span>
                 </summary>
                 <div className="max-w-[65ch] pb-4 text-ui-xs leading-relaxed text-ink">
                   <p>
@@ -115,7 +135,7 @@ export function RegionShares({ region: r }: { region: Region }) {
       </section>
       <section data-region-layers>
         <h2 className={h2}>What is read, and what is missing</h2>
-        <p className="mt-1 max-w-[62ch] text-body-sm text-base-darker">Each layer for the agencies read so far and the largest others: ✓ is on file, – isn&apos;t. Open one to see which documents to find.</p>
+        <p className="mt-1 max-w-[62ch] text-body-sm text-base-darker">Each layer for the agencies read so far and the largest others: ✓ is on file, – isn&apos;t. Regional means a local co-op names it. Open one to see which documents to find.</p>
         <Layers list={r.agencies} state={r.metro.state} />
         <details className={`${box} mt-2 px-4 sm:px-6`}>
           <summary className={fold}>Regional bodies ({r.bodies.length})</summary>

@@ -3,31 +3,70 @@
  "agency": "Dallas County",
  "state": "TX",
  "entity": "county",
- "read_on": "2026-12-26",
+ "read_on": "2026-12-25",
  "docs": [
   {
    "id": "cb3ae6c5",
-   "label": "Dallas County Purchasing Manual",
+   "label": "Purchasing Manual",
    "url": "https://www.dallascounty.org/Assets/uploads/docs/purchasing/Purchasing-Manual-Revised-2022.pdf",
    "file": "dallas-county-purchasing-manual-2022.pdf",
-   "sha": "33ee955946aa3fdb",
-   "chars": 253701,
-   "dated": "Adopted September 20, 2016",
-   "read_on": "2026-12-26",
+   "sha": "14a4d2cc0ddef1ca",
+   "chars": 284729,
+   "dated": "Modified September 7, 2022",
+   "read_on": "2026-12-25",
    "kind": "manual",
-   "unturned": [
-    "(a) In determining whether the contract amount exceeds $50,000, and must be procured through a competitive process, certain purchases must be added together to determine the amount of purchase.",
-    "(1) 20 percent of the county's budget for the fiscal year in which the county enters into the contract; or (2) $10 million.",
-    "For construction or facility improvement contracts or subcontracts exceeding the Simplified Acquisition Threshold (i.e., $150,000), the Federal awarding agency or pass- through entity may accept the bonding policy and requirements of the Non-Federal Entity provided that the Federal awarding agency or pass-through entit…",
-    "The County Purchasing Agent shall furnish to the County Auditor a list of transferred supplies, materials, and equipment. 5. Definition Fixed assets are defined as items that possess all of the following characteristics: an original unit cost of $5,000 or more (including costs to install and implement the asset), physi…",
-    "Dallas County also tracks and reports assets classified as “Controlled Assets.” Controlled Assets are those items with a purchase cost between $500 and $5,000. Additionally, the County tracks and reports other assets considered “High Risk Controlled Assets.” These assets generally have a purchase cost below or at those…",
-    "In no event may the purchase limit of a single transaction exceed $500.00 including freight."
-   ],
-   "dropped": 1,
-   "unread_parts": 0
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
   }
  ],
  "rules": [
+  {
+   "id": "33c0cfce74",
+   "about": "amount",
+   "does": "requires",
+   "name": "Quotes",
+   "says": null,
+   "quote": "$3,001 - $49,999. The Purchasing Department will advertise a Request for Quote",
+   "lead": null,
+   "cite": "Section 7",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [],
+   "doc": "cb3ae6c5",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "6998a2d1a4",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "Offices and Departments utilizing Cooperative Contracts through the Purchasing Department exceeding $50,000 will require Commissioners Court approval.",
+   "lead": null,
+   "cite": "Section 13",
+   "amount": {
+    "from": 50000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [],
+   "doc": "cb3ae6c5",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
   {
    "id": "d0be61adbf",
    "does": "conflict",
@@ -8253,37 +8292,37 @@
   {
    "kind": "code",
    "name": "Court or board orders on purchasing",
-   "status": "unsearched",
+   "status": "missing",
    "url": null,
-   "why": "Nobody has looked for it yet."
+   "why": "Nothing turned up on the agency's own site or in its published code."
   },
   {
    "kind": "signers",
    "name": "Who can sign and approve, by amount",
-   "status": "unsearched",
+   "status": "missing",
    "url": null,
-   "why": "Nobody has looked for it yet."
+   "why": "Nothing turned up on the agency's own site or in its published code."
   },
   {
    "kind": "coop",
    "name": "The vote or agreement to use each co-op",
-   "status": "unsearched",
+   "status": "missing",
    "url": null,
-   "why": "Nobody has looked for it yet."
+   "why": "Nothing turned up on the agency's own site or in its published code."
   },
   {
    "kind": "grants",
    "name": "Rules for spending federal grants",
-   "status": "unsearched",
+   "status": "missing",
    "url": null,
-   "why": "Nobody has looked for it yet."
+   "why": "Nothing turned up on the agency's own site or in its published code."
   },
   {
    "kind": "card",
    "name": "Purchasing card policy",
-   "status": "unsearched",
+   "status": "missing",
    "url": null,
-   "why": "Nobody has looked for it yet."
+   "why": "Nothing turned up on the agency's own site or in its published code."
   }
  ]
 }

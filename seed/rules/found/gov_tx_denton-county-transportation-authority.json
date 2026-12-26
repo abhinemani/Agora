@@ -1,0 +1,687 @@
+{
+ "id": "gov_tx_denton-county-transportation-authority",
+ "agency": "Denton County Transportation Authority",
+ "state": "TX",
+ "entity": "special_district",
+ "read_on": "2026-12-25",
+ "docs": [
+  {
+   "id": "c1e091ff",
+   "label": "Denton County Transportation Authority Procurement Policy and Procedures Manual",
+   "url": "https://www.dcta.net/sites/default/files/2022-01/Procurement%20Policy%20and%20Procedures%20Manual%2012-29-21.pdf",
+   "file": null,
+   "sha": "",
+   "chars": 0,
+   "dated": "Revised December 2021",
+   "read_on": "2026-12-25",
+   "kind": "signers",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  }
+ ],
+ "rules": [
+  {
+   "id": "89f56ed8b9",
+   "about": "amount",
+   "does": "exempts",
+   "name": "No quotes",
+   "says": null,
+   "quote": "The Manager of Contracts and Procurement shall adopt operational procedures for making micro-purchases of $10,000 or less.",
+   "lead": null,
+   "cite": "2-108(2), page 20",
+   "amount": {
+    "from": null,
+    "above": false,
+    "to": 10000,
+    "through": true
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "c1e091ff",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "0a90954430",
+   "about": "amount",
+   "does": "exempts",
+   "name": "No quotes",
+   "says": null,
+   "quote": "If competitive quotes are not obtained for the purchase an equitable distribution must be made to qualified suppliers.",
+   "lead": null,
+   "cite": "2-108(2), page 20",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "c1e091ff",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "5cf972390d",
+   "about": "amount",
+   "does": "exempts",
+   "name": "No quotes",
+   "says": null,
+   "quote": "The Department shall document the determination that the price is fair and reasonable and the methodology of the determination.",
+   "lead": null,
+   "cite": "2-108(2), page 20",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "c1e091ff",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "ef70ff9609",
+   "about": "amount",
+   "does": "requires",
+   "name": "Quotes",
+   "says": null,
+   "quote": "Any contract not exceeding $49,999 may be made in accordance with the small purchase procedures authorized in this Section.",
+   "lead": null,
+   "cite": "2-108(1), page 20",
+   "amount": {
+    "from": null,
+    "above": false,
+    "to": 49999,
+    "through": true
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "c1e091ff",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "fa020371cd",
+   "about": "amount",
+   "does": "requires",
+   "name": "Quotes",
+   "says": null,
+   "quote": "Small Purchases $10,001 - $49,999 [...] Procurement shall conduct a request for quotes and include all required contract clauses, federal clauses and certifications as required. The process for small purchases shall follow a process similar to the sealed bid or proposal processes.",
+   "lead": null,
+   "cite": "2-108(3), page 20-21",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "c1e091ff",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "a4bf8512ca",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "Pursuant to Section 460.406 of the Texas Transportation Code, DCTA may not award a contract for construction, services, or property, other than real property, except through the solicitation of competitive sealed bids or proposals ensuring full and open competition.",
+   "lead": null,
+   "cite": "2-101(1), page 10",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "c1e091ff",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "d76402f56d",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "All procurements estimated at a cost of $50,000 or greater shall be awarded by competitive sealed bidding except as otherwise provided in Section 2-101.",
+   "lead": null,
+   "cite": "2-102(1), page 11",
+   "amount": {
+    "from": 50000,
+    "above": false,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "c1e091ff",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "eda7e49fd7",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "When Procurement determines in writing that the use of competitive sealed bidding is either not practicable or not advantageous to DCTA, a contract may be entered into by use of the competitive sealed proposals or request for proposal method.",
+   "lead": null,
+   "cite": "2-103(1), page 12",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "c1e091ff",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "48b7a88d4f",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "$75,000 or less and within approved budget limit [...] Chief Executive Officer or designee",
+   "lead": null,
+   "cite": "2-301 table, page 28",
+   "amount": {
+    "from": null,
+    "above": false,
+    "to": 75000,
+    "through": true
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "c1e091ff",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "31a1b85f0b",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "More than $75,000 [...] Board of Directors",
+   "lead": null,
+   "cite": "2-301 table, page 28",
+   "amount": {
+    "from": 75000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "c1e091ff",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "a4d9d47043",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "Personal or Professional services $50,000 or less [...] Chief Executive Officer or designee",
+   "lead": null,
+   "cite": "2-301 table, page 28",
+   "amount": {
+    "from": null,
+    "above": false,
+    "to": 50000,
+    "through": true
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "c1e091ff",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "3552c1dd24",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "Emergency Procurement [...] Chief Executive Officer with approval at subsequent Board meeting",
+   "lead": null,
+   "cite": "2-301 table, page 28",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "c1e091ff",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "a98f59dfc9",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "(Refer to Resolution No. R 19-03 as amended for additional authority of the Chief Executive Officer.)",
+   "lead": null,
+   "cite": "2-301(1), page 28",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "c1e091ff",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "0964009aab",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "DCTA may find it advantageous to use existing contract rights and may use existing contracts if certain conditions are met. DCTA encourages the use of existing contracts with the state and other local intergovernmental agreements",
+   "lead": null,
+   "cite": "2-120, page 25",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "c1e091ff",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "88548325c9",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "DCTA may use contract options held by another agency with the following limitations: (a) DCTA shall ensure the terms and conditions of the options sought are substantially similar to the terms and conditions as stated in the original contract at the time it was awarded. (b) DCTA shall determine that the option price is better than pricing available in the marketplace. (c) Award shall be treated as sole source procurement if the awarding agency failed to evaluate the options at the time the original contract was awarded.",
+   "lead": null,
+   "cite": "2-120(1), page 25-26",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "c1e091ff",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "c927bb60be",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "DCTA may enter into agreements with other businesses, state governments, federal governments, local and city governments for procurements made jointly, so long as purchases executed are in the best interest of DCTA. All such purchases shall comply with this policy, and all applicable local, state, and/or federal requirements.",
+   "lead": null,
+   "cite": "6-101, page 36",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "c1e091ff",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "05eb19545f",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "using The Interlocal Purchasing System (TIPS) Cooperative Contract #220105 with Vertosoft, LLC",
+   "lead": null,
+   "cite": "Board packet, Oct 23, 2025 (Sept 24 minutes), page 16 of packet",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "c1e091ff",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "f23d4b0316",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "The procurement method for these vehicles utilizes Washington State's Contract #06719-01.",
+   "lead": null,
+   "cite": "Board packet, Oct 23, 2025, Regular Agenda Item 2, page 26 of packet",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "c1e091ff",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "1a8d86d995",
+   "about": "exempt",
+   "does": "exempts",
+   "name": "Exceptions",
+   "says": null,
+   "quote": "However, the Board may authorize the negotiation of a contract without competitive sealed bids or proposals if: (a) the aggregate amount involved in the contract is $50,000 or less; (b) the contract is for services or property for which there is only one source or for which it is otherwise impracticable to obtain competition; (c) the contract is to respond to an emergency for which the public exigency does not permit the delay incident to the competitive process; (d) the contract is for personal or professional services or services which competitive bidding is precluded by law;",
+   "lead": null,
+   "cite": "2-101(1), page 10",
+   "amount": {
+    "from": null,
+    "above": false,
+    "to": 50000,
+    "through": true
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "c1e091ff",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "c930881cbf",
+   "about": "exempt",
+   "does": "exempts",
+   "name": "Exceptions",
+   "says": null,
+   "quote": "(f) the contract is for the purchase of land or a right-of-way; [...] (j) the contract is for the purchase of electricity; or",
+   "lead": null,
+   "cite": "2-101(1), page 10",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "c1e091ff",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "c445bc7ffe",
+   "about": "exempt",
+   "does": "exempts",
+   "name": "Exceptions",
+   "says": null,
+   "quote": "A contract may be awarded without competition when the Manager of Contracts and Procurement determines in writing, after conducting a good faith review of available sources, that there is only one source due to patents, copyright, secret processes, or natural monopolies for the required supply, service, or construction item.",
+   "lead": null,
+   "cite": "2-109, page 21",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "c1e091ff",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "f252be1cc0",
+   "about": "exempt",
+   "does": "exempts",
+   "name": "Exceptions",
+   "says": null,
+   "quote": "Emergency procurements at or above Board approval shall be approved by the Board as soon as possible.",
+   "lead": null,
+   "cite": "2-113, page 22",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "c1e091ff",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "f45d9dd641",
+   "about": "special",
+   "does": "adds",
+   "name": "Local preference",
+   "says": null,
+   "quote": "Federal guidelines prohibit the use of statutorily or administratively imposed in-state or local geographical preferences in the evaluation of bids or proposals unless federal statues expressly mandate or encourage preference.",
+   "lead": null,
+   "cite": "2-115(6), page 23",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "c1e091ff",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "9ec7c1f44e",
+   "about": "special",
+   "does": "adds",
+   "name": "Local preference",
+   "says": null,
+   "quote": "If the award is for architectural, engineering and related services a geographic location may be a selection criterion if an appropriate number of qualified firms are eligible to compete for the contract in view of the nature and size of the project.",
+   "lead": null,
+   "cite": "2-104(7)(d), page 16",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "c1e091ff",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "201dcd8e9b",
+   "about": "fit",
+   "does": "adds",
+   "name": "Federal money",
+   "says": null,
+   "quote": "The Micro-purchase limit does not apply to federally funded construction related purchases of $2,000 or greater.",
+   "lead": null,
+   "cite": "2-108(2), page 20",
+   "amount": {
+    "from": 2000,
+    "above": false,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": true,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "c1e091ff",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "2c436fc88c",
+   "about": "fit",
+   "does": "adds",
+   "name": "Federal money",
+   "says": null,
+   "quote": "Independent costs estimates must be developed and documented in the procurement file prior to the receipt of bids, pricing for sole source and based on the requirements of the guiding FTA Circulars and federal regulations for any purchase exceeding $250,000.00.",
+   "lead": null,
+   "cite": "2-115(2), page 23",
+   "amount": {
+    "from": 250000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": true,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "c1e091ff",
+   "review": null,
+   "seen_on": "2026-12-25"
+  }
+ ],
+ "wanted": [
+  {
+   "kind": "manual",
+   "name": "Purchasing policy or manual",
+   "status": "found",
+   "url": "https://www.dcta.net/sites/default/files/2026-10/2026-10-22%20FINAL%20Board%20Agenda%20Meeting%20Packet%20804am.pdf",
+   "why": "Site returned an error; may show newer procurement limits"
+  },
+  {
+   "kind": "code",
+   "name": "The law that set it up, and its board's rules",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "signers",
+   "name": "Who can sign and approve, by amount",
+   "status": "read",
+   "url": "https://www.dcta.net/sites/default/files/2022-01/Procurement%20Policy%20and%20Procedures%20Manual%2012-29-21.pdf",
+   "why": null
+  },
+  {
+   "kind": "coop",
+   "name": "The vote or agreement to use each co-op",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "grants",
+   "name": "Rules for spending federal grants",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "card",
+   "name": "Purchasing card policy",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  }
+ ]
+}

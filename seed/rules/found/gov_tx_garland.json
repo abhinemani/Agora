@@ -1,0 +1,215 @@
+{
+ "id": "gov_tx_garland",
+ "agency": "City of Garland",
+ "state": "TX",
+ "entity": "municipality",
+ "read_on": "2026-12-25",
+ "docs": [
+  {
+   "id": "77c6d79b",
+   "label": "2026 City Council Rules and Policies (approval level), read with City Auditor report 202303 (April 2023)",
+   "url": "https://www.garlandtx.gov/DocumentCenter/View/23163/2026-Council-rules-of-order-and-policies-FINAL-APPROVED",
+   "file": null,
+   "sha": "",
+   "chars": 0,
+   "dated": "Council policies: 2026. Audit: April 27, 2023",
+   "read_on": "2026-12-25",
+   "kind": "signers",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  },
+  {
+   "id": "9d55e924",
+   "label": "Second source: Audit report 202303",
+   "url": "https://www.garlandtx.gov/DocumentCenter/View/14084/Contract-Procurement-Audit-PDF",
+   "file": null,
+   "sha": "",
+   "chars": 0,
+   "dated": "",
+   "read_on": "2026-12-25",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  }
+ ],
+ "rules": [
+  {
+   "id": "1178775ca5",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "The City Manager is authorized to approve and execute by and on behalf of the City purchases or other contracts requiring expenditures up to and including the amount of $250,000.00.",
+   "lead": null,
+   "cite": "Art. II, Div. 3, Sec. 2(B)",
+   "amount": {
+    "from": 250000,
+    "above": false,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "77c6d79b",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "fe1c1fc37f",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "purchases above $50,000 must be presented for competitive bidding.",
+   "lead": null,
+   "cite": "Audit report 202303",
+   "amount": {
+    "from": 50000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "9d55e924",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "7fac4b9ee0",
+   "about": "amount",
+   "does": "requires",
+   "name": "Quotes",
+   "says": null,
+   "quote": "purchases $50,000 and below require notification to two historically underutilized businesses.",
+   "lead": null,
+   "cite": "Audit report 202303",
+   "amount": {
+    "from": null,
+    "above": false,
+    "to": 50000,
+    "through": true
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "9d55e924",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "433b03ccc0",
+   "about": "amount",
+   "does": "requires",
+   "name": "Quotes",
+   "says": null,
+   "quote": "all purchases above $3,000.",
+   "lead": null,
+   "cite": "Audit report 202303",
+   "amount": {
+    "from": 3000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "9d55e924",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "95e3f51705",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "Competitive bid and HUB notification exemptions include interlocal and cooperative purchase agreements",
+   "lead": null,
+   "cite": "Audit report 202303, page 4",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "9d55e924",
+   "review": null,
+   "seen_on": "2026-12-25"
+  }
+ ],
+ "wanted": [
+  {
+   "kind": "manual",
+   "name": "Purchasing policy or manual",
+   "status": "read",
+   "url": "https://www.garlandtx.gov/DocumentCenter/View/14084/Contract-Procurement-Audit-PDF",
+   "why": null
+  },
+  {
+   "kind": "code",
+   "name": "City code and charter on purchasing",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "signers",
+   "name": "Who can sign and approve, by amount",
+   "status": "read",
+   "url": "https://www.garlandtx.gov/DocumentCenter/View/23163/2026-Council-rules-of-order-and-policies-FINAL-APPROVED",
+   "why": null
+  },
+  {
+   "kind": "coop",
+   "name": "The vote or agreement to use each co-op",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "grants",
+   "name": "Rules for spending federal grants",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "card",
+   "name": "Purchasing card policy",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  }
+ ]
+}

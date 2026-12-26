@@ -1,0 +1,332 @@
+{
+ "id": "gov_tx_collin-county",
+ "agency": "Collin County",
+ "state": "TX",
+ "entity": "county",
+ "read_on": "2026-12-25",
+ "docs": [
+  {
+   "id": "d5f473ec",
+   "label": "Purchasing Policies and Procedures Manual",
+   "url": "https://www.collincountytx.gov/docs/default-source/purchasing/documents/collin-county-purchasing-manual.pdf?sfvrsn=18b463e0_3",
+   "file": null,
+   "sha": "",
+   "chars": 0,
+   "dated": "Revisions adopted by Commissioners Court Order 2025-1108-10-6 (2025)",
+   "read_on": "2026-12-25",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  }
+ ],
+ "rules": [
+  {
+   "id": "c8f19e8125",
+   "about": "amount",
+   "does": "exempts",
+   "name": "No quotes",
+   "says": null,
+   "quote": "For the purchase of Goods and/or Services at or below $5,000.00, only one price quote is required.",
+   "lead": null,
+   "cite": "V.C",
+   "amount": {
+    "from": null,
+    "above": false,
+    "to": 5000,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "d5f473ec",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "82b4469742",
+   "about": "amount",
+   "does": "requires",
+   "name": "Quotes",
+   "says": null,
+   "quote": "Purchasing will typically solicit a minimum of three (3) quotes to include written confirmation of prices.",
+   "lead": null,
+   "cite": "V.C, page 13",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "d5f473ec",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "0b1c32ea7e",
+   "about": "amount",
+   "does": "requires",
+   "name": "Quotes",
+   "says": null,
+   "quote": "Written Quotes are obtained for these purchases. [...] This process does not require submission to Commissions Court, yet may follow an abbreviated parallel to the Sealed Bid process.",
+   "lead": null,
+   "cite": "V.C, page 14",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "d5f473ec",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "bc754d87a3",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "All expenditures exceeding the statutory bid limit of $100,000.00 shall be made in accordance with Local Government Code, and Chapter 262.",
+   "lead": null,
+   "cite": "V.C",
+   "amount": {
+    "from": 100000,
+    "above": false,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "d5f473ec",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "11537b1815",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "In accordance with LGC §262.011, only the Purchasing Agent of a County can make a purchase for the County.",
+   "lead": null,
+   "cite": "V.C, page 13",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "d5f473ec",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "006f9f3eb5",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "Prepare final Specifications, Advertisement, and award for Commissioners Court approval.",
+   "lead": null,
+   "cite": "VI.C.4, page 15",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "d5f473ec",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "4de32dc7e2",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "A County which purchases under State contract satisfies all Competitive Bidding laws.",
+   "lead": null,
+   "cite": "X.B",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "d5f473ec",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "741eb1a58a",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "A local government may participate in a Cooperative Purchasing Program with another local government or a local cooperative organization. [...] A local government that purchases Goods or Services under this subchapter satisfies any State law requiring the local government to seek competitive bids for the purchase of the Goods or service.",
+   "lead": null,
+   "cite": "X.I",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "d5f473ec",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "4685e0a6d6",
+   "about": "exempt",
+   "does": "exempts",
+   "name": "Exceptions",
+   "says": null,
+   "quote": "Purchasing shall receive quotes on all items that may otherwise be exempt from Competitive Bidding. A Contract for the purchase of any of the following items is exempt from Competitive Bidding if the Commissioners Court by order grants the exemption (LGC §262.024 (a)).",
+   "lead": null,
+   "cite": "VII.G.1",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "d5f473ec",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "41cbfe0a5e",
+   "about": "exempt",
+   "does": "exempts",
+   "name": "Exceptions",
+   "says": null,
+   "quote": "Emergency requests greater than $100,000 must be approved by Commissioners Court either as a special session, or on the next available agenda date.",
+   "lead": null,
+   "cite": "VII.D",
+   "amount": {
+    "from": 100000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "d5f473ec",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "30622109e6",
+   "about": "exempt",
+   "does": "exempts",
+   "name": "Exceptions",
+   "says": null,
+   "quote": "Sole-Source purchases with an expenditure of $100,000 or less does not require the County to follow a competitive procurement procedure as defined by LGC §262.003(a).",
+   "lead": null,
+   "cite": "VII.E",
+   "amount": {
+    "from": null,
+    "above": false,
+    "to": 100000,
+    "through": true
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "d5f473ec",
+   "review": null,
+   "seen_on": "2026-12-25"
+  }
+ ],
+ "wanted": [
+  {
+   "kind": "manual",
+   "name": "Purchasing policy or manual",
+   "status": "read",
+   "url": "https://www.collincountytx.gov/docs/default-source/purchasing/documents/collin-county-purchasing-manual.pdf?sfvrsn=18b463e0_3",
+   "why": null
+  },
+  {
+   "kind": "code",
+   "name": "Court or board orders on purchasing",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "signers",
+   "name": "Who can sign and approve, by amount",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "coop",
+   "name": "The vote or agreement to use each co-op",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "grants",
+   "name": "Rules for spending federal grants",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "card",
+   "name": "Purchasing card policy",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  }
+ ]
+}

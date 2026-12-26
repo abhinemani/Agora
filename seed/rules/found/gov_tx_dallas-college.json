@@ -1,0 +1,332 @@
+{
+ "id": "gov_tx_dallas-college",
+ "agency": "Dallas College",
+ "state": "TX",
+ "entity": "higher_education",
+ "read_on": "2026-12-25",
+ "docs": [
+  {
+   "id": "85ba22dd",
+   "label": "Frequently Asked Questions About Purchasing (web page), with the purchasing pages of the FY2025-2026 Approved Budget Book",
+   "url": "https://www.dallascollege.edu/business-industry/purchasing/faq/",
+   "file": null,
+   "sha": "",
+   "chars": 0,
+   "dated": "December 15, 2026",
+   "read_on": "2026-12-25",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  }
+ ],
+ "rules": [
+  {
+   "id": "d8169c21cd",
+   "about": "amount",
+   "does": "exempts",
+   "name": "No quotes",
+   "says": null,
+   "quote": "Purchases of less than $49,999.99 can be processed by obtaining a single quote.",
+   "lead": null,
+   "cite": "Web page: Frequently Asked Questions About Purchasing, page web",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "85ba22dd",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "f30d90806b",
+   "about": "amount",
+   "does": "requires",
+   "name": "Quotes",
+   "says": null,
+   "quote": "Purchases between $50,000 - $99,000 require three (3) quotes, the use of a cooperative contract or a sole source justification.",
+   "lead": null,
+   "cite": "Web page: Frequently Asked Questions About Purchasing, page web",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "85ba22dd",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "caf62bfb55",
+   "about": "amount",
+   "does": "requires",
+   "name": "Quotes",
+   "says": null,
+   "quote": "Informal quotes are for purchases of less than $100,000.",
+   "lead": null,
+   "cite": "Web page: Frequently Asked Questions About Purchasing, page web",
+   "amount": {
+    "from": null,
+    "above": false,
+    "to": 100000,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "85ba22dd",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "0a18c25bab",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "Formal advertised bids or proposals are required for goods or services valued at $100,000 or more.",
+   "lead": null,
+   "cite": "Web page: Frequently Asked Questions About Purchasing, page web",
+   "amount": {
+    "from": 100000,
+    "above": false,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "85ba22dd",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "1ac4ee9ac8",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "According to the Board policy CF (Local) Purchasing and Acquisition: The Board delegates to the Chancellor, Chief Financial Officer, or designee the authority to approve any purchase or contract of $250,000 or less.",
+   "lead": null,
+   "cite": "FY2025-2026 Approved Budget Book (revised February 5, 2026), Purchasing and Acquisition, page 78",
+   "amount": {
+    "from": null,
+    "above": false,
+    "to": 250000,
+    "through": true
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "85ba22dd",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "be6e1cee69",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "The Board shall approve all purchases or contracts of more than $250,000, unless the Board has previously approved a budget line item listing the purchase expenditure.",
+   "lead": null,
+   "cite": "FY2025-2026 Approved Budget Book (revised February 5, 2026), Purchasing and Acquisition, page 78",
+   "amount": {
+    "from": 250000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "85ba22dd",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "3c716f5715",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "Campuses may issue purchase orders up to $49,999.99 for these selected contracted goods and services, including inventoriable items as applicable, or blanket purchase orders up to $49,999.99, excluding inventoriable items.",
+   "lead": null,
+   "cite": "FY2025-2026 Approved Budget Book (revised February 5, 2026), Collegewide pricing agreements, page 93",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "85ba22dd",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "b34c4f8afd",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "In accordance with the provisions of Chapter 791 of the Texas Government Code, which is known as the Inter-Local Cooperation Contracts Act, the Board of Trustees has previously authorized the College to participate in cooperative purchasing programs with Allied States Cooperative, Texas Local Government State-wide Purchasing Cooperative (Buy Board), Choice Partners, Educational & Institutional Cooperative Services, Inc. (E & I), The Cooperative Purchasing Network (TCPN), The Texas Community College Cooperative Purchasing Network (TCCCPN), TIPS/TAPS, and The U.S. Communities Government Purchasing Alliance (U.S. Communities).",
+   "lead": null,
+   "cite": "FY2025-2026 Approved Budget Book (revised February 5, 2026), Cooperative Purchasing Agreements, page 79",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "85ba22dd",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "9b946a6c3c",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "In accordance with Local Government Code Chapter 271, Subchapter D, the College has a cooperative agreement with the State of Texas, which permits it to take advantage of contracts established by the State Comptroller's Office and the Department of Informational Resources.",
+   "lead": null,
+   "cite": "FY2025-2026 Approved Budget Book (revised February 5, 2026), State Contracts, page 79",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "85ba22dd",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "6605e1cfe0",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "Purchases via this cooperative agreement meet competitive bid requirements but do not preclude the use of the advertised bid process when more favorable terms or pricing can be identified.",
+   "lead": null,
+   "cite": "FY2025-2026 Approved Budget Book (revised February 5, 2026), State Contracts, page 79",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "85ba22dd",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "179ebfd3aa",
+   "about": "exempt",
+   "does": "exempts",
+   "name": "Exceptions",
+   "says": null,
+   "quote": "Purchases between $50,000 - $99,000 require three (3) quotes, the use of a cooperative contract or a sole source justification.",
+   "lead": null,
+   "cite": "Web page: Frequently Asked Questions About Purchasing, page web",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "85ba22dd",
+   "review": null,
+   "seen_on": "2026-12-25"
+  }
+ ],
+ "wanted": [
+  {
+   "kind": "manual",
+   "name": "Purchasing policy or manual",
+   "status": "read",
+   "url": "https://www.dallascollege.edu/business-industry/purchasing/faq/",
+   "why": null
+  },
+  {
+   "kind": "code",
+   "name": "The law that set it up, and its board's rules",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "signers",
+   "name": "Who can sign and approve, by amount",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "coop",
+   "name": "The vote or agreement to use each co-op",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "grants",
+   "name": "Rules for spending federal grants",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "card",
+   "name": "Purchasing card policy",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  }
+ ]
+}

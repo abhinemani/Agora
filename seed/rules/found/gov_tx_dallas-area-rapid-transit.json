@@ -1,0 +1,53 @@
+{
+ "id": "gov_tx_dallas-area-rapid-transit",
+ "agency": "Dallas Area Rapid Transit",
+ "state": "TX",
+ "entity": "special_district",
+ "read_on": "2026-12-25",
+ "docs": [],
+ "rules": [],
+ "wanted": [
+  {
+   "kind": "manual",
+   "name": "Purchasing policy or manual",
+   "status": "found",
+   "url": "https://www.dart.org/docs/default-source/procurement/dartprocurementregulations.pdf",
+   "why": "Robots file disallows /docs/ for all automated readers; the main document to save by hand"
+  },
+  {
+   "kind": "code",
+   "name": "The law that set it up, and its board's rules",
+   "status": "found",
+   "url": "https://dartorgcmsblob.dart.org/prod/docs/default-source/about-dart/(item-16)-dpr-mods-chapters-5-11_board-presentation.pdf?sfvrsn=e60ffae1_1",
+   "why": "Same document library, not read; board presentation on changes to the regulations"
+  },
+  {
+   "kind": "signers",
+   "name": "Who can sign and approve, by amount",
+   "status": "found",
+   "url": "https://dartorgcmsblob.dart.org/prod/docs/default-source/about-dart/(item-4)-contracting-officer-authority_cotw-presentation.pdf?sfvrsn=b508273b_1",
+   "why": "Same document library, not read; presentation on contracting officer authority"
+  },
+  {
+   "kind": "coop",
+   "name": "The vote or agreement to use each co-op",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "grants",
+   "name": "Rules for spending federal grants",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "card",
+   "name": "Purchasing card policy",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  }
+ ]
+}

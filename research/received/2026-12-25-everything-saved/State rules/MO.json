@@ -1,0 +1,79 @@
+{
+ "rows": [
+  [
+   "Missouri",
+   "Cities",
+   "No state dollar limit for goods and services was found. Charter and ordinance decide.",
+   "Rules page, researched November 13, 2026",
+   "https://agora.ethoslabs.us/rules/mo"
+  ],
+  [
+   "Missouri",
+   "Counties",
+   "Bids are not needed for purchases of $12,000 or less from one vendor in any 90 days. Above that, bids are required.",
+   "RSMo 50.660, in force August 28, 2021",
+   "https://revisor.mo.gov/main/OneSection.aspx?section=50.660"
+  ],
+  [
+   "Missouri",
+   "Jackson County",
+   "Purchases above $25,000 need bids.",
+   "RSMo 67.2555, in force August 28, 2007",
+   "https://revisor.mo.gov/main/OneSection.aspx?section=67.2555"
+  ],
+  [
+   "Missouri",
+   "School districts",
+   "No state limit for goods and services was found. Construction that may exceed $50,000 needs advertised sealed bids.",
+   "RSMo 177.086; read December 26, 2026",
+   "https://revisor.mo.gov/main/OneSection.aspx?section=177.086"
+  ],
+  [
+   "Missouri",
+   "Local governments",
+   "May take part in state cooperative purchasing when the state permits it.",
+   "RSMo 34.046 and 67.360; read December 26, 2026",
+   "https://revisor.mo.gov/main/OneSection.aspx?section=34.046"
+  ],
+  [
+   "Missouri",
+   "To check in the state record",
+   "The law does not settle whether charter counties may replace the $12,000 limit.",
+   "Read December 26, 2026",
+   "https://agora.ethoslabs.us/rules/mo"
+  ],
+  [
+   "Missouri",
+   "To check in the state record",
+   "RSMo 229.050 still asks for advertising of county road work above $500, which conflicts with the $12,000 rule.",
+   "Read December 26, 2026",
+   "https://agora.ethoslabs.us/rules/mo"
+  ]
+ ],
+ "types": {
+  "city": {
+   "text": "Missouri sets no dollar limit for city goods and services. Charter and ordinance decide. State cooperative contracts are open to members of the state program (RSMo 34.046). No state law was found that lets a local government use another government's contract on its own.",
+   "formal": null,
+   "nolimit": "Missouri sets no dollar limit for city goods and services. Charter and ordinance decide."
+  },
+  "county": {
+   "text": "Bids are required above $12,000 from one vendor in any 90 days. Jackson County has its own $25,000 rule, and it is not settled whether charter counties may set another limit. State cooperative contracts are open to members of the state program (RSMo 34.046). No state law was found that lets a local government use another government's contract on its own.",
+   "formal": null,
+   "nolimit": "Counties must bid above $12,000. Jackson County has a $25,000 rule, and charter counties may differ."
+  },
+  "school district": {
+   "text": "Missouri sets no dollar limit for school goods and services. Board policy decides. Construction above $50,000 needs sealed bids. State cooperative contracts are open to members of the state program (RSMo 34.046). No state law was found that lets a local government use another government's contract on its own.",
+   "formal": null,
+   "nolimit": "Missouri sets no dollar limit for school goods and services. Board policy decides."
+  },
+  "default": {
+   "text": "The Missouri rules page does not cover this kind of agency, so its state bid limit was not checked.",
+   "formal": null,
+   "nolimit": "The Missouri limit for this kind of agency was not checked."
+  }
+ },
+ "flags": [
+  "The law does not settle whether charter counties may replace the $12,000 limit.",
+  "RSMo 229.050 still asks for advertising of county road work above $500, which conflicts with the $12,000 rule."
+ ]
+}

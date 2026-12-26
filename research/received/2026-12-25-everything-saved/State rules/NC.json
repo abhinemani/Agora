@@ -1,0 +1,97 @@
+{
+ "rows": [
+  [
+   "North Carolina",
+   "Cities, counties, school districts and other political subdivisions",
+   "Goods under $30,000 need no state bids. From $30,000 to under $90,000, take informal bids. Formal bids from $90,000.",
+   "G.S. 143-129(a) and 143-131(a); history runs through S.L. 2026-9",
+   "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_143/GS_143-129.html"
+  ],
+  [
+   "North Carolina",
+   "Same buyers: services",
+   "State bid law does not name service contracts, so no state bids are required. Local policy decides.",
+   "G.S. 143-129, read December 26, 2026",
+   "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_143/GS_143-129.html"
+  ],
+  [
+   "North Carolina",
+   "Same buyers: construction and repair",
+   "Informal bids from $30,000 to under $500,000. Formal bids from $500,000.",
+   "G.S. 143-129(a) and 143-131(a)",
+   "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_143/GS_143-129.html"
+  ],
+  [
+   "North Carolina",
+   "Same buyers: co-ops and other governments' contracts",
+   "Allowed through a formally organized group purchasing program with competitive prices. Another government's contract can be used for goods if it was formally bid within the last 12 months, with 10 days' published notice and board approval. State and federal contracts are open at the same or better terms.",
+   "G.S. 143-129(e)(3), (e)(9), (e)(9a) and (g)",
+   "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_143/GS_143-129.html"
+  ],
+  [
+   "To check in the state record",
+   "North Carolina",
+   "The page says it did not confirm what two recent laws changed in G.S. 143-129. The state's own text, read December 26, 2026, still shows $90,000 for goods and $500,000 for construction.",
+   "Checked December 26, 2026",
+   "https://agora.ethoslabs.us/rules/nc"
+  ],
+  [
+   "To check in the state record",
+   "North Carolina",
+   "The page gives no school figure. The statute covers all political subdivisions and names school superintendents, so the same $90,000 applies.",
+   "Checked December 26, 2026",
+   "https://agora.ethoslabs.us/rules/nc"
+  ],
+  [
+   "To check in the state record",
+   "North Carolina",
+   "A 2026 law requires at least two bids on water and sewer construction contracts awarded from July 7, 2026 until 2031.",
+   "Checked December 26, 2026",
+   "https://agora.ethoslabs.us/rules/nc"
+  ]
+ ],
+ "types": {
+  "city": {
+   "text": "North Carolina requires formal bids for goods from $90,000 and informal bids from $30,000 to under $90,000. State bid law does not cover service contracts. Goods may be bought through a competitively bid group purchasing program, or from another government's bid contract from the last 12 months with public notice and board approval (G.S. 143-129(e)(3) and (g)).",
+   "formal": 90000
+  },
+  "county": {
+   "text": "North Carolina requires formal bids for goods from $90,000 and informal bids from $30,000 to under $90,000. State bid law does not cover service contracts. Goods may be bought through a competitively bid group purchasing program, or from another government's bid contract from the last 12 months with public notice and board approval (G.S. 143-129(e)(3) and (g)).",
+   "formal": 90000
+  },
+  "city and county": {
+   "text": "North Carolina requires formal bids for goods from $90,000 and informal bids from $30,000 to under $90,000. State bid law does not cover service contracts. Goods may be bought through a competitively bid group purchasing program, or from another government's bid contract from the last 12 months with public notice and board approval (G.S. 143-129(e)(3) and (g)).",
+   "formal": 90000
+  },
+  "school district": {
+   "text": "North Carolina requires formal bids for goods from $90,000 and informal bids from $30,000 to under $90,000. State bid law does not cover service contracts. Goods may be bought through a competitively bid group purchasing program, or from another government's bid contract from the last 12 months with public notice and board approval (G.S. 143-129(e)(3) and (g)).",
+   "formal": 90000
+  },
+  "transit": {
+   "text": "North Carolina requires formal bids for goods from $90,000 and informal bids from $30,000 to under $90,000. State bid law does not cover service contracts. Goods may be bought through a competitively bid group purchasing program, or from another government's bid contract from the last 12 months with public notice and board approval (G.S. 143-129(e)(3) and (g)).",
+   "formal": 90000
+  },
+  "hospital": {
+   "text": "North Carolina requires formal bids for goods from $90,000 and informal bids from $30,000 to under $90,000. State bid law does not cover service contracts. Goods may be bought through a competitively bid group purchasing program, or from another government's bid contract from the last 12 months with public notice and board approval (G.S. 143-129(e)(3) and (g)).",
+   "formal": 90000
+  },
+  "special district": {
+   "text": "North Carolina requires formal bids for goods from $90,000 and informal bids from $30,000 to under $90,000. State bid law does not cover service contracts. Goods may be bought through a competitively bid group purchasing program, or from another government's bid contract from the last 12 months with public notice and board approval (G.S. 143-129(e)(3) and (g)).",
+   "formal": 90000
+  },
+  "water": {
+   "text": "North Carolina requires formal bids for goods from $90,000 and informal bids from $30,000 to under $90,000. State bid law does not cover service contracts. Goods may be bought through a competitively bid group purchasing program, or from another government's bid contract from the last 12 months with public notice and board approval (G.S. 143-129(e)(3) and (g)).",
+   "formal": 90000
+  },
+  "default": {
+   "text": "North Carolina state law for this kind of agency was not checked. The page covers cities and counties. G.S. 143-129 covers political subdivisions of the state, so $90,000 for goods is likely, but coverage of this kind of agency was not confirmed.",
+   "formal": null,
+   "nolimit": "No North Carolina state dollar limit for this kind of agency was checked."
+  }
+ },
+ "flags": [
+  "The page says it did not confirm what two recent laws changed in G.S. 143-129. The state's own text, read December 26, 2026, still shows $90,000 for goods and $500,000 for construction.",
+  "The page gives no school figure. The statute covers all political subdivisions and names school superintendents, so the same $90,000 applies.",
+  "A 2026 law requires at least two bids on water and sewer construction contracts awarded from July 7, 2026 until 2031."
+ ]
+}

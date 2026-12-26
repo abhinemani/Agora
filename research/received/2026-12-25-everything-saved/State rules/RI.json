@@ -1,0 +1,60 @@
+{
+ "rows": [
+  [
+   "Rhode Island",
+   "Cities and towns",
+   "Formal bids above a base of $5,000 for goods and services and $10,000 for construction. Both rise or fall each year with the Boston area price index. The current figures were not found. Local small purchase rules apply below the line.",
+   "R.I. Gen. Laws 45-55-9 (1992)",
+   "https://webserver.rilegislature.gov/Statutes/TITLE45/45-55/45-55-9.htm"
+  ],
+  [
+   "Rhode Island",
+   "School districts",
+   "A town's own school department buys as part of the town. Whether the same limits bind regional school districts was not settled.",
+   "R.I. Gen. Laws ch. 45-55",
+   "https://webserver.rilegislature.gov/Statutes/TITLE45/45-55/45-55-13.3.htm"
+  ],
+  [
+   "Rhode Island",
+   "Cities, towns and regional school districts: state contracts",
+   "They may use state master price agreements if the vendor agrees. No law was found on national co-ops or other governments' contracts.",
+   "R.I. Gen. Laws 37-2-56",
+   "https://webserver.rilegislature.gov/Statutes/TITLE37/37-2/37-2-56.htm"
+  ],
+  [
+   "To check in the state record",
+   "Rhode Island",
+   "The current adjusted dollar figures were not found.",
+   "Checked December 26, 2026",
+   "https://agora.ethoslabs.us/rules/ri"
+  ],
+  [
+   "To check in the state record",
+   "Rhode Island",
+   "A 2026 bill (H 7224) would raise the bases to $25,000 for construction and $10,000 for other purchases. The state's page shows it only as introduced and sent to committee.",
+   "Checked December 26, 2026",
+   "https://agora.ethoslabs.us/rules/ri"
+  ]
+ ],
+ "types": {
+  "city": {
+   "text": "Rhode Island needs formal bids above a 1992 base of $5,000 for goods and services, adjusted each year to the Boston price index. The current figure was not found. State price agreements are open; national co-ops are not covered in law.",
+   "formal": null,
+   "nolimit": "Rhode Island's line is $5,000 in 1992 dollars, adjusted yearly. The current figure was not found."
+  },
+  "school district": {
+   "text": "A town's school department follows the town's limits, from a 1992 base of $5,000 adjusted each year. Whether they bind regional school districts was not settled. State price agreements are open.",
+   "formal": null,
+   "nolimit": "Rhode Island's line is $5,000 in 1992 dollars, adjusted yearly, and may not bind regional districts."
+  },
+  "default": {
+   "text": "Rhode Island state law for this kind of agency was not checked. The page covers cities, towns and school districts. County rules were not confirmed.",
+   "formal": null,
+   "nolimit": "No Rhode Island state dollar limit for this kind of agency was checked."
+  }
+ },
+ "flags": [
+  "The current adjusted dollar figures were not found.",
+  "A 2026 bill (H 7224) would raise the bases to $25,000 for construction and $10,000 for other purchases. The state's page shows it only as introduced and sent to committee."
+ ]
+}

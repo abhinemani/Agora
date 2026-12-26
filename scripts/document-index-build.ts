@@ -55,8 +55,11 @@ function rowsOf(folder: string): Row[] {
 const filesIn = (folder: string): string[] =>
   readdirSync(join(process.cwd(), folder), { withFileTypes: true }).flatMap((e) => (e.isDirectory() ? filesIn(`${folder}/${e.name}`).map((f) => `${e.name}/${f}`) : [e.name])).filter((f) => f !== "README.md").sort();
 
+/** Every document held, as the READMEs beside them list it. */
+export const heldDocuments = () => [RULES, AGENCIES].flatMap(rowsOf);
+
 export function documentIndex() {
-  const rows = [RULES, AGENCIES].flatMap(rowsOf);
+  const rows = heldDocuments();
   const listed = new Set(rows.map((r) => r.path));
   const problems = [
     ...[RULES, AGENCIES].flatMap((d) => filesIn(d).map((f) => `${d}/${f}`)).filter((p) => !listed.has(p)).map((p) => `${p} is in no README table`),
@@ -65,7 +68,7 @@ export function documentIndex() {
   ];
   const told = readFileSync(join(process.cwd(), RESEARCH, "README.md"), "utf8");
   const research = filesIn(RESEARCH);
-  problems.push(...research.filter((f) => !f.includes("/raw/") && !told.includes(`\`${f.split("/").at(-1)}\``)).map((f) => `${RESEARCH}/${f} isn't described in its README`));
+  problems.push(...research.filter((f) => !f.includes("/raw/") && !f.startsWith("received/") && !told.includes(`\`${f.split("/").at(-1)}\``)).map((f) => `${RESEARCH}/${f} isn't described in its README`));
 
   const states = [...new Set(rows.map((r) => r.state))].sort((a, b) => (a === "US" ? -1 : b === "US" ? 1 : (NAMES.get(a) ?? a).localeCompare(NAMES.get(b) ?? b)));
   const line = (r: Row) => `- [${r.title.replaceAll("[", "(").replaceAll("]", ")")}](${encodeURI(r.path)})${/^https?:\S+$/.test(r.link) ? ` ([official source](${r.link.replaceAll("(", "%28").replaceAll(")", "%29")}))` : ""}${r.read ? "" : ". Not yet used by a rule"}`;
@@ -87,7 +90,7 @@ export function documentIndex() {
     "",
     "## Research and analysis",
     "",
-    "What each file is, who made it and how far to trust it: [research/README.md](research/README.md).",
+    "What each file is, who made it and how far to trust it: [research/README.md](research/README.md). Every document link the research names, and whether it is stored: [research/document-links.csv](research/document-links.csv).",
     "",
     ...research.map((f) => `- [${f}](${encodeURI(`${RESEARCH}/${f}`)})`),
     `- [What each agency's documents were found to say](seed/rules/found/): ${filesIn("seed/rules/found").length} agencies, waiting for a person to check`,

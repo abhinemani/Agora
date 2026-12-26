@@ -1,0 +1,84 @@
+{
+ "rows": [
+  [
+   "Arkansas",
+   "First-class cities",
+   "Bids are required at $42,921 or more. Below that, city ordinance sets the steps.",
+   "Ark. Code 14-58-303; adjusted January 1, 2025",
+   "https://dfa.arkansas.gov/wp-content/uploads/01012025_adjustment_notice.pdf"
+  ],
+  [
+   "Arkansas",
+   "Second-class cities and towns",
+   "No state dollar limit. Ordinance sets the steps.",
+   "Ark. Code 14-58-303(b)(1)(B)",
+   "https://agora.ethoslabs.us/rules/ar"
+  ],
+  [
+   "Arkansas",
+   "Counties",
+   "Bids are required at $42,921 or more.",
+   "Ark. Code 14-22-104; adjusted January 1, 2025",
+   "https://dfa.arkansas.gov/wp-content/uploads/01012025_adjustment_notice.pdf"
+  ],
+  [
+   "Arkansas",
+   "School districts",
+   "No bids below $27,300 for 2026 to 2027. The 2025 to 2026 limit was $26,500.",
+   "Ark. Code 6-21-304, as given by the state education department, May 2026",
+   "https://dese.ade.arkansas.gov/Files/Tier_I_Resource_Guide_for_2026-2027_FAS.pdf"
+  ],
+  [
+   "Arkansas",
+   "Cities and counties",
+   "May use contracts bid by the federal government, another state or an association of governments if the governing body approves by resolution.",
+   "Ark. Code 14-58-104(20) and 14-22-106(21); Act 435 of 2021",
+   "https://agora.ethoslabs.us/rules/ar"
+  ],
+  [
+   "Arkansas",
+   "Cities, counties and schools",
+   "May join a cooperative purchasing agreement. Construction is capped at $1,000,000 a year.",
+   "Ark. Code 19-61-802; 2026 compilation",
+   "https://sas.arkansas.gov/wp-content/uploads/Procurement-Laws-and-Rules-Compilation-2026v.pdf"
+  ],
+  [
+   "Arkansas",
+   "To check in the state record",
+   "For 2026 to 2027 the rules page lists no school bid limit, only a no-bid line of $27,300. That line is used here as the bid limit.",
+   "Read December 26, 2026",
+   "https://agora.ethoslabs.us/rules/ar"
+  ],
+  [
+   "Arkansas",
+   "To check in the state record",
+   "The city and county figure of $42,921 is adjusted every five years, next in 2030.",
+   "Read December 26, 2026",
+   "https://agora.ethoslabs.us/rules/ar"
+  ]
+ ],
+ "types": {
+  "city": {
+   "text": "First-class cities, which include the large ones, must bid at $42,921 or more. Smaller classes set their own steps. State law sets no quote tier. Cities may join co-op agreements (19-61-802) and may use other governments' contracts by resolution.",
+   "formal": null,
+   "nolimit": "First-class cities must bid at $42,921 or more. Smaller classes set their own limit."
+  },
+  "county": {
+   "text": "Bids are required at $42,921 or more. State law sets no quote tier. Counties may join co-op agreements (19-61-802) and may use other governments' contracts by resolution.",
+   "formal": 42921
+  },
+  "school district": {
+   "text": "Bids are not needed below $27,300 for 2026 to 2027. State law sets no quote tier. Districts may use statewide contracts and other governments' purchasing agreements.",
+   "formal": 27300
+  },
+  "default": {
+   "text": "The Arkansas rules page does not cover this kind of agency, so its state bid limit was not checked.",
+   "formal": null,
+   "nolimit": "The Arkansas limit for this kind of agency was not checked."
+  }
+ },
+ "flags": [
+  "For 2026 to 2027 the rules page lists no school bid limit, only a no-bid line of $27,300. That line is used here as the bid limit.",
+  "The city and county figure of $42,921 is adjusted every five years, next in 2030."
+ ]
+}

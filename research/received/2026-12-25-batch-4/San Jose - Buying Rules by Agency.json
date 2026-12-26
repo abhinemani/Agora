@@ -1,0 +1,561 @@
+{
+ "metro": "San Jose",
+ "read_date": "2026-12-26",
+ "federal_and_state": [
+  {
+   "layer": "Federal",
+   "covers": "No quotes needed",
+   "rule": "$15,000 or less. An agency may certify its own limit up to $50,000 each year, in writing, if it meets the rule's conditions and state or local law allows it.",
+   "citation": "2 CFR 200.320(a)(1); amount from FAR 2.101, effective October 1, 2025",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.320"
+  },
+  {
+   "layer": "Federal",
+   "covers": "Quotes",
+   "rule": "Above $15,000 to $350,000: price or rate quotes from an adequate number of qualified sources",
+   "citation": "2 CFR 200.320(a)(2); amount from FAR 2.101",
+   "link": "https://www.federalregister.gov/documents/2025/08/27/2025-16412/"
+  },
+  {
+   "layer": "Federal",
+   "covers": "Formal",
+   "rule": "Above $350,000: public notice and formal competition",
+   "citation": "2 CFR 200.320(b)",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.320"
+  },
+  {
+   "layer": "Federal",
+   "covers": "Contracts already in place",
+   "rule": "Agencies are encouraged to use intergovernmental and inter-entity agreements, and documented use of them meets the federal competition rules",
+   "citation": "2 CFR 200.318(e)",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.318"
+  },
+  {
+   "layer": "Federal",
+   "covers": "When it applies",
+   "rule": "Only when the purchase uses federal grant money, including money passed through a state. The agency follows its own written rules and the federal ones, so the stricter line decides.",
+   "citation": "2 CFR 200.318(a)",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.318"
+  },
+  {
+   "layer": "California",
+   "covers": "Cities",
+   "rule": "No state dollar limit for goods and services. Local policy decides.",
+   "citation": "Rules page, researched November 13, 2026",
+   "link": "https://agora.ethoslabs.us/rules/ca"
+  },
+  {
+   "layer": "California",
+   "covers": "Counties",
+   "rule": "No state dollar limit for supplies. The county ordinance governs. A purchasing agent may contract for services up to $200,000 a year per contractor in counties of 200,000 people or more.",
+   "citation": "Gov. Code 25502, 25502.5, 54202; read December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/ca"
+  },
+  {
+   "layer": "California",
+   "covers": "School districts",
+   "rule": "Bids are required above $119,100 for goods, repairs and non-construction services through December 31, 2026. The limit rises to $123,500 on January 1, 2027.",
+   "citation": "Pub. Contract Code 20111(a); state letter of December 3, 2026",
+   "link": "https://www.cde.ca.gov/fg/ac/co/bidthreshold2026.asp"
+  },
+  {
+   "layer": "California",
+   "covers": "School districts",
+   "rule": "Bids are required above $15,000 for building work. This limit is not adjusted.",
+   "citation": "Pub. Contract Code 20111(b); state letter of December 3, 2026",
+   "link": "https://www.cde.ca.gov/fg/ac/co/bidthreshold2026.asp"
+  },
+  {
+   "layer": "California",
+   "covers": "Cities, counties and schools",
+   "rule": "State contracts may be used without another bid.",
+   "citation": "Pub. Contract Code 10298, 10299; read December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/ca"
+  },
+  {
+   "layer": "California",
+   "covers": "School districts",
+   "rule": "A board may buy goods from another public agency's contract on the same terms if it finds that is in the district's best interest. Services and construction are not covered.",
+   "citation": "Pub. Contract Code 20118; read December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/ca"
+  },
+  {
+   "layer": "California",
+   "covers": "County hospitals",
+   "rule": "A county purchasing agent may buy medical supplies, equipment and professional services for a county hospital without bids if the budget includes the money.",
+   "citation": "Pub. Contract Code 20131(c); read December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/ca"
+  },
+  {
+   "layer": "California",
+   "covers": "Community college districts",
+   "rule": "A separate section sets a bid limit that is adjusted each year. The 2027 figure was not yet announced on December 11, 2026.",
+   "citation": "Pub. Contract Code 20651(a); Lozano Smith notice, December 11, 2026",
+   "link": "https://www.lozanosmith.com/news-clientnewsbriefdetail.php?news_id=3531"
+  },
+  {
+   "layer": "California",
+   "covers": "To check in the state record",
+   "rule": "The rules page shows only the 2026 school limit of $119,100 and says the 2027 figure was not read. The state education department's letter of December 3, 2026 sets $123,500 from January 1, 2027.",
+   "citation": "Read December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/ca"
+  },
+  {
+   "layer": "California",
+   "covers": "To check in the state record",
+   "rule": "The current inflation-adjusted figure for service contracts in counties under 200,000 people was not found.",
+   "citation": "Read December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/ca"
+  },
+  {
+   "layer": "California",
+   "covers": "To check in the state record",
+   "rule": "No state law that lets cities or counties use another government's contract was found on the rules page. Their authority rests on local ordinance.",
+   "citation": "Read December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/ca"
+  }
+ ],
+ "agencies": [
+  {
+   "metro": "San Jose",
+   "agency": "City of San José",
+   "type": "city",
+   "county": "Santa Clara",
+   "completeness": "Partial",
+   "contracts_it_can_use": "Not found",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": null,
+   "no_quote_rule": "Not found",
+   "quote_rule": "Informal requests for quotes cover $15,000 to $380,000. Award may go to lowest price or best value.",
+   "formal_bid_starts_at": 380000,
+   "formal_rule": "Formal bids and formal proposals are for estimated values above $380,000. Bids are awarded on cost, proposals on best value.",
+   "elected_or_board_approval_above": null,
+   "who_approves": "Not found",
+   "exceptions": "Not found",
+   "local_preference": "Chapter 4.12 of the Municipal Code. Best value awards: 5% for a local business, 10% if it is also small. Lowest price awards: 2.5% local, 5% local and small. Local means a presence in Santa Clara County. May not apply where grant rules bar it.",
+   "local_document_on_federal_money": "The purchasing card policy says federal grant purchases under the Competitive Procurement Threshold may be made without a competitive method. It gives no amount in the part read.",
+   "state_rule": "California sets no dollar limit for city goods and services. The city's own purchasing code decides quotes and bids. Cities, counties and schools may buy from state contracts without its own bid (Public Contract Code 10298 and 10299).",
+   "which_rule_decides_local_money": "Local rule: formal at about $380,000. California sets no dollar limit for city goods and services. The city's own code decides.",
+   "with_federal_grant_money": "Quotes: local start not found; needed above $15,000 at the latest. Formal above $350,000, the federal line.",
+   "document_title": "Vendor Guide to Doing Business with the City of San José",
+   "document_number": "",
+   "effective_or_revision_date": "",
+   "source_link": "https://www.sanjoseca.gov/home/showpublisheddocument/115630/639052009081130000",
+   "read_date": "2026-12-26",
+   "pages_cited": "5, 6",
+   "not_confirmed": [
+    "no-quote limit",
+    "who approves",
+    "co-op rules",
+    "council dollar line"
+   ],
+   "notes": "The guide is undated; its link was stamped January 2026. It is a vendor guide, not the code. It does not say outright that no quotes are needed below $15,000. The purchasing card policy, CPM 5.1.2, effective February 18, 2026, sets the card limit at $15,000. The exact sentence with the $380,000 figure was not copied, so check it before quoting.",
+   "document_has_personal_details": false,
+   "exact_quotes": [
+    {
+     "topic": "Quotes",
+     "section": "Solicitation Types",
+     "page": "",
+     "text": "The basis for award may be lowest price or best value.",
+     "link": "https://www.sanjoseca.gov/home/showpublisheddocument/115630/639052009081130000"
+    },
+    {
+     "topic": "No-quote limit",
+     "section": "III.C",
+     "page": "5",
+     "text": "The 'P-Card Threshold' is $15,000",
+     "link": "https://www.sanjoseca.gov/home/showpublisheddocument/17847/639070005617130000"
+    },
+    {
+     "topic": "Federal money",
+     "section": "III.E.1",
+     "page": "6",
+     "text": "Purchases funded by federal grants valued under the Competitive Procurement Threshold",
+     "link": "https://www.sanjoseca.gov/home/showpublisheddocument/17847/639070005617130000"
+    }
+   ],
+   "save_by_hand": []
+  },
+  {
+   "metro": "San Jose",
+   "agency": "City of Santa Clara",
+   "type": "city",
+   "county": "Santa Clara",
+   "completeness": "Partial",
+   "contracts_it_can_use": "Not found",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": null,
+   "no_quote_rule": "Not found",
+   "quote_rule": "Informal requests for quotes are generally used under $100,000 for supplies and equipment and under $50,000 for services.",
+   "formal_bid_starts_at": 100000,
+   "formal_rule": "Formal bids are for supplies and equipment above $100,000. Formal proposals are typically for services, with no amount given.",
+   "elected_or_board_approval_above": null,
+   "who_approves": "Not found",
+   "exceptions": "Not found",
+   "local_preference": "Not found",
+   "local_document_on_federal_money": "Not found",
+   "state_rule": "California sets no dollar limit for city goods and services. The city's own purchasing code decides quotes and bids. Cities, counties and schools may buy from state contracts without its own bid (Public Contract Code 10298 and 10299).",
+   "which_rule_decides_local_money": "Local rule: formal at about $100,000. California sets no dollar limit for city goods and services. The city's own code decides. The local document is old, so confirm it.",
+   "with_federal_grant_money": "Quotes: local start not found; needed above $15,000 at the latest. Formal at about $100,000: stricter than the federal $350,000.",
+   "document_title": "Doing Business with the City of Santa Clara",
+   "document_number": "",
+   "effective_or_revision_date": "",
+   "source_link": "https://santaclaraca.gov/home/showpublisheddocument/71183/637436171911970000",
+   "read_date": "2026-12-26",
+   "pages_cited": "",
+   "not_confirmed": [
+    "no-quote limit",
+    "who approves",
+    "co-op rules",
+    "council dollar line",
+    "local preference",
+    "federal money"
+   ],
+   "notes": "The $100,000 formal line is for supplies and equipment only; informal service quotes stop at $50,000. The guide is undated; its link was stamped December 2020, so it may be out of date. The code, Chapter 2.105, is on a site not opened here.",
+   "document_has_personal_details": false,
+   "exact_quotes": [
+    {
+     "topic": "Formal bid",
+     "section": "Types of Solicitations and Basis of Award",
+     "page": "",
+     "text": "Formal solicitation for supplies and equipment greater than $100,000.",
+     "link": "https://santaclaraca.gov/home/showpublisheddocument/71183/637436171911970000"
+    },
+    {
+     "topic": "Quotes",
+     "section": "Types of Solicitations and Basis of Award",
+     "page": "",
+     "text": "Informal solicitation generally less than $100,000 for supplies and equipment and $50,000 for services.",
+     "link": "https://santaclaraca.gov/home/showpublisheddocument/71183/637436171911970000"
+    }
+   ],
+   "save_by_hand": [
+    {
+     "link": "https://codepublishing.com/CA/SantaClara/html/SantaClara02/SantaClara02105.html",
+     "reason": "code site not opened here"
+    }
+   ]
+  },
+  {
+   "metro": "San Jose",
+   "agency": "Santa Clara County",
+   "type": "county",
+   "county": "Santa Clara",
+   "completeness": "Rules not found",
+   "contracts_it_can_use": "Not found",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": null,
+   "no_quote_rule": "Not found",
+   "quote_rule": "Not found",
+   "formal_bid_starts_at": null,
+   "formal_rule": "Not found",
+   "elected_or_board_approval_above": null,
+   "who_approves": "Not found",
+   "exceptions": "Not found",
+   "local_preference": "Not found",
+   "local_document_on_federal_money": "Not found",
+   "state_rule": "California sets no dollar limit for county supplies. The county ordinance decides. Large counties may let the purchasing agent sign service contracts up to $200,000 a year per contractor. Cities, counties and schools may buy from state contracts without its own bid (Public Contract Code 10298 and 10299).",
+   "which_rule_decides_local_money": "Not settled: the local formal limit was not found, and it is the rule that decides.",
+   "with_federal_grant_money": "Can't be worked out until the local limits are found. Federal lines: quotes above $15,000, formal above $350,000.",
+   "document_title": "Board Policy Manual, Chapter 5",
+   "document_number": "",
+   "effective_or_revision_date": "",
+   "source_link": "",
+   "read_date": "2026-12-26",
+   "pages_cited": "",
+   "not_confirmed": [
+    "no-quote limit",
+    "quote rules",
+    "formal bid limit",
+    "who approves",
+    "co-op rules",
+    "link to the governing document",
+    "local preference",
+    "federal money"
+   ],
+   "notes": "No dollar limits found. Two searches did not show the policy itself. A Civil Grand Jury report dated June 7, 2024 says the rules are in Chapter 5 of the Board Policy Manual and the Procurement Department's internal guidelines (page 11), with contracting policy in Section 5.4 (page 12). The part of the report that was read gives no amounts.",
+   "document_has_personal_details": false,
+   "exact_quotes": [],
+   "save_by_hand": []
+  },
+  {
+   "metro": "San Jose",
+   "agency": "East Side Union High School District",
+   "type": "school district",
+   "county": "Santa Clara",
+   "completeness": "Partial",
+   "contracts_it_can_use": "Not found",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": null,
+   "no_quote_rule": "Not found",
+   "quote_rule": "Not found",
+   "formal_bid_starts_at": null,
+   "formal_rule": "Not found",
+   "elected_or_board_approval_above": null,
+   "who_approves": "Only the Purchasing Department may sign and issue purchase orders. No board dollar line is given.",
+   "exceptions": "Not found",
+   "local_preference": "Not found",
+   "local_document_on_federal_money": "Not found",
+   "state_rule": "Bids are required above $119,100 for goods and non-construction services in 2026, and above $123,500 from January 1, 2027. State law sets no quote tier. A board may use another public agency's contract for goods (Public Contract Code 20118), and may use state contracts.",
+   "which_rule_decides_local_money": "Not settled: the local formal limit was not found. State law sets the line at $119,100, and the agency may be stricter.",
+   "with_federal_grant_money": "Can't be worked out until the local limits are found. Federal lines: quotes above $15,000, formal above $350,000.",
+   "document_title": "General Purchasing page",
+   "document_number": "",
+   "effective_or_revision_date": "",
+   "source_link": "https://www.esuhsd.org/Community/Purchasing/General-Purchasing/index.html",
+   "read_date": "2026-12-26",
+   "pages_cited": "",
+   "not_confirmed": [
+    "no-quote limit",
+    "quote rules",
+    "formal bid limit",
+    "co-op rules",
+    "governing document",
+    "board dollar line",
+    "local preference",
+    "federal money"
+   ],
+   "notes": "No limits found. The page was read and has none. The district brochure was found but not opened.",
+   "document_has_personal_details": false,
+   "exact_quotes": [
+    {
+     "topic": "Who approves",
+     "section": "General Purchasing",
+     "page": "",
+     "text": "The Purchasing Department is the only department authorized to sign and issue purchase orders.",
+     "link": "https://www.esuhsd.org/Community/Purchasing/General-Purchasing/index.html"
+    }
+   ],
+   "save_by_hand": []
+  },
+  {
+   "metro": "San Jose",
+   "agency": "Santa Clara Valley Transportation Authority",
+   "type": "transit",
+   "county": "Santa Clara",
+   "completeness": "Rules not found",
+   "contracts_it_can_use": "Not found",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": null,
+   "no_quote_rule": "Not found",
+   "quote_rule": "Not found",
+   "formal_bid_starts_at": null,
+   "formal_rule": "Not found",
+   "elected_or_board_approval_above": null,
+   "who_approves": "Not found",
+   "exceptions": "Not found",
+   "local_preference": "Not found",
+   "local_document_on_federal_money": "Not found",
+   "state_rule": "The California rules page does not cover this kind of agency, so its state bid limit was not checked.",
+   "which_rule_decides_local_money": "Not settled: the local formal limit was not found, and it is the rule that decides.",
+   "with_federal_grant_money": "Can't be worked out until the local limits are found. Federal lines: quotes above $15,000, formal above $350,000.",
+   "document_title": "Policy: Procurement",
+   "document_number": "555.001",
+   "effective_or_revision_date": "2025-08-01",
+   "source_link": "https://www.vta.org/media/41736",
+   "read_date": "2026-12-26",
+   "pages_cited": "",
+   "not_confirmed": [
+    "no-quote limit",
+    "quote rules",
+    "formal bid limit",
+    "who approves",
+    "co-op rules",
+    "local preference",
+    "federal money"
+   ],
+   "notes": "This is the governing policy, version 1, first issued August 1, 2024. The text that came back held no buying limits. The Administrative Code is on a host whose access rules could not be read. Open both by hand to look for the limits.",
+   "document_has_personal_details": false,
+   "exact_quotes": [],
+   "save_by_hand": [
+    {
+     "link": "https://vta.gov/sites/default/files/2024-04/VTA_Administrative_Code_2024-2-1.pdf",
+     "reason": "site access rules could not be read"
+    }
+   ]
+  }
+ ],
+ "coop_memberships": [],
+ "documents": [
+  {
+   "agency": "City of San José",
+   "document": "Vendor Guide to Doing Business with the City of San José",
+   "date": "",
+   "link": "https://www.sanjoseca.gov/home/showpublisheddocument/115630/639052009081130000",
+   "kind": "PDF",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of San José",
+   "document": "Procurement Cards policy, CPM 5.1.2",
+   "date": "2026-02-18",
+   "link": "https://www.sanjoseca.gov/home/showpublisheddocument/17847/639070005617130000",
+   "kind": "PDF",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of San José",
+   "document": "City of San José document (title not shown in search)",
+   "date": "",
+   "link": "https://sanjoseca.gov/home/showpublisheddocument/17967/638617387604070000",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of San José",
+   "document": "City of San José document (title not shown in search)",
+   "date": "",
+   "link": "https://sanjoseca.gov/home/showpublisheddocument/17961/638617388269670000",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of San José",
+   "document": "City of San José document (title not shown in search)",
+   "date": "",
+   "link": "https://www.sanjoseca.gov/home/showpublisheddocument/17969/639050989815730000",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of San José",
+   "document": "City of San José document (title not shown in search)",
+   "date": "",
+   "link": "https://sanjoseca.gov/home/showpublisheddocument/17829/638617386662600000",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of San José",
+   "document": "City of San José document (title not shown in search)",
+   "date": "",
+   "link": "https://sanjoseca.gov/home/showpublisheddocument/51673/637672909719370000",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of San José",
+   "document": "City of San José document (title not shown in search)",
+   "date": "",
+   "link": "https://sanjoseca.gov/home/showpublisheddocument/19569/637697992754630000",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Santa Clara",
+   "document": "Doing Business with the City of Santa Clara",
+   "date": "",
+   "link": "https://santaclaraca.gov/home/showpublisheddocument/71183/637436171911970000",
+   "kind": "PDF",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Santa Clara",
+   "document": "City Code Chapter 2.105",
+   "date": "",
+   "link": "https://codepublishing.com/CA/SantaClara/html/SantaClara02/SantaClara02105.html",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Code site not opened here",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Santa Clara",
+   "document": "Purchasing page",
+   "date": "",
+   "link": "https://www.santaclaraca.gov/our-city/departments-a-f/finance/purchasing",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Santa Clara",
+   "document": "Procurement Ethics and Professional Standards",
+   "date": "",
+   "link": "https://www.santaclaraca.gov/our-city/departments-a-f/finance/purchasing/procurement-ethics-and-professional-standards",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Santa Clara County",
+   "document": "Civil Grand Jury report: No Single Source of Truth",
+   "date": "2024-06-07",
+   "link": "https://santaclara.courts.ca.gov/system/files/civil/no-single-source-truth-county-santa-clara-countywide-procurement.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "East Side Union High School District",
+   "document": "General Purchasing page",
+   "date": "",
+   "link": "https://www.esuhsd.org/Community/Purchasing/General-Purchasing/index.html",
+   "kind": "Web page",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "East Side Union High School District",
+   "document": "Doing Business with EastSide brochure",
+   "date": "",
+   "link": "https://home.esuhsd.org/documents/Business_Services/Purchasing/Doing Business with EastSide brochure.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Save by hand. Found by search, not read. The site's reader rules were not checked",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "East Side Union High School District",
+   "document": "Purchasing page",
+   "date": "",
+   "link": "https://esuhsd.org/Community/Purchasing",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Santa Clara Valley Transportation Authority",
+   "document": "Policy: Procurement",
+   "date": "2025-08-01",
+   "link": "https://www.vta.org/media/41736",
+   "kind": "Web page",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Santa Clara Valley Transportation Authority",
+   "document": "VTA Administrative Code",
+   "date": "2024-02-01",
+   "link": "https://vta.gov/sites/default/files/2024-04/VTA_Administrative_Code_2024-2-1.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Save by hand. Site access rules could not be read",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Santa Clara Valley Transportation Authority",
+   "document": "VTA document (title not shown in search)",
+   "date": "",
+   "link": "https://www.vta.org/media/47616",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Santa Clara Valley Transportation Authority",
+   "document": "DBE Program Plan",
+   "date": "",
+   "link": "https://www.vta.org/sites/default/files/2026-07/DBE_PROGRAM_PLAN.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  }
+ ]
+}

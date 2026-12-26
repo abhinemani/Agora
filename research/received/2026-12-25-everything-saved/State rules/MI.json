@@ -1,0 +1,85 @@
+{
+ "rows": [
+  [
+   "Michigan",
+   "Cities and counties",
+   "No state dollar limit for goods and services. Charter or policy decides.",
+   "Rules page, researched November 13, 2026",
+   "https://agora.ethoslabs.us/rules/mi"
+  ],
+  [
+   "Michigan",
+   "School districts",
+   "Bids are required at $31,321 or more for supplies, equipment and building work in fiscal year 2026.",
+   "MCL 380.1267 and 380.1274; state letter of October 2, 2025",
+   "https://www.michigan.gov/mde/-/media/Project/Websites/mde/OFM/State-Aid/Chad/Thresholds-for-Competitive-Bids-Posting.pdf"
+  ],
+  [
+   "Michigan",
+   "School districts",
+   "The limit for fiscal year 2026 to 2027 is reported as $32,306.",
+   "Clark Hill law firm notice, second-hand",
+   "https://www.clarkhill.com/news-events/news/michigan-school-bidding-threshold-2026-27/"
+  ],
+  [
+   "Michigan",
+   "School districts",
+   "Food bought in one transaction needs bids only at $100,000 or more.",
+   "MCL 380.1274(5); read December 26, 2026",
+   "https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-380-1274"
+  ],
+  [
+   "Michigan",
+   "Cities",
+   "Road building work above $100,000 must be bid unless the city finds another method serves the public.",
+   "MCL 247.661c(2); read December 25, 2026",
+   "https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-247-661c"
+  ],
+  [
+   "Michigan",
+   "School districts",
+   "Purchases through the state's MiDEAL program need no bid.",
+   "MCL 380.1274(4); read December 26, 2026",
+   "https://agora.ethoslabs.us/rules/mi"
+  ],
+  [
+   "Michigan",
+   "To check in the state record",
+   "The $32,306 school limit for 2026 to 2027 comes from a law firm. The state letter that could be opened still shows $31,321.",
+   "Read December 26, 2026",
+   "https://agora.ethoslabs.us/rules/mi"
+  ],
+  [
+   "Michigan",
+   "To check in the state record",
+   "The statute prints an old base figure of $20,959, which is not the current limit.",
+   "Read December 26, 2026",
+   "https://agora.ethoslabs.us/rules/mi"
+  ]
+ ],
+ "types": {
+  "city": {
+   "text": "Michigan sets no dollar limit for city goods and services. Charter or policy decides. The state's extended purchasing program is open to local units (MCL 18.1263). Joint buying needs an interlocal agreement.",
+   "formal": null,
+   "nolimit": "Michigan sets no dollar limit for city goods and services. Charter or policy decides."
+  },
+  "county": {
+   "text": "Michigan sets no dollar limit for county goods and services. Charter or policy decides. The state's extended purchasing program is open to local units (MCL 18.1263). Joint buying needs an interlocal agreement.",
+   "formal": null,
+   "nolimit": "Michigan sets no dollar limit for county goods and services. Charter or policy decides."
+  },
+  "school district": {
+   "text": "Bids are required at a figure the state adjusts each year. It is reported as $32,306 for 2026 to 2027, after $31,321 in fiscal year 2026. State law sets no quote tier below it. MiDEAL state contracts need no bid. Whether a national co-op's bid counts is not settled.",
+   "formal": 32306
+  },
+  "default": {
+   "text": "The Michigan rules page does not cover this kind of agency, so its state bid limit was not checked.",
+   "formal": null,
+   "nolimit": "The Michigan limit for this kind of agency was not checked."
+  }
+ },
+ "flags": [
+  "The $32,306 school limit for 2026 to 2027 comes from a law firm. The state letter that could be opened still shows $31,321.",
+  "The statute prints an old base figure of $20,959, which is not the current limit."
+ ]
+}

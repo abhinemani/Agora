@@ -1,0 +1,752 @@
+{
+ "metro": "St. Louis",
+ "read_date": "2026-12-26",
+ "federal_and_state": [
+  {
+   "layer": "Federal",
+   "covers": "No quotes needed",
+   "rule": "$15,000 or less. An agency may certify its own limit up to $50,000 each year, in writing, if it meets the rule's conditions and state or local law allows it.",
+   "citation": "2 CFR 200.320(a)(1); amount from FAR 2.101, effective October 1, 2025",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.320"
+  },
+  {
+   "layer": "Federal",
+   "covers": "Quotes",
+   "rule": "Above $15,000 to $350,000: price or rate quotes from an adequate number of qualified sources",
+   "citation": "2 CFR 200.320(a)(2); amount from FAR 2.101",
+   "link": "https://www.federalregister.gov/documents/2025/08/27/2025-16412/"
+  },
+  {
+   "layer": "Federal",
+   "covers": "Formal",
+   "rule": "Above $350,000: public notice and formal competition",
+   "citation": "2 CFR 200.320(b)",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.320"
+  },
+  {
+   "layer": "Federal",
+   "covers": "Contracts already in place",
+   "rule": "Agencies are encouraged to use intergovernmental and inter-entity agreements, and documented use of them meets the federal competition rules",
+   "citation": "2 CFR 200.318(e)",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.318"
+  },
+  {
+   "layer": "Federal",
+   "covers": "When it applies",
+   "rule": "Only when the purchase uses federal grant money, including money passed through a state. The agency follows its own written rules and the federal ones, so the stricter line decides.",
+   "citation": "2 CFR 200.318(a)",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.318"
+  },
+  {
+   "layer": "Missouri",
+   "covers": "Cities",
+   "rule": "No state dollar limit for goods and services was found. Charter and ordinance decide.",
+   "citation": "Rules page, researched November 13, 2026",
+   "link": "https://agora.ethoslabs.us/rules/mo"
+  },
+  {
+   "layer": "Missouri",
+   "covers": "Counties",
+   "rule": "Bids are not needed for purchases of $12,000 or less from one vendor in any 90 days. Above that, bids are required.",
+   "citation": "RSMo 50.660, in force August 28, 2021",
+   "link": "https://revisor.mo.gov/main/OneSection.aspx?section=50.660"
+  },
+  {
+   "layer": "Missouri",
+   "covers": "Jackson County",
+   "rule": "Purchases above $25,000 need bids.",
+   "citation": "RSMo 67.2555, in force August 28, 2007",
+   "link": "https://revisor.mo.gov/main/OneSection.aspx?section=67.2555"
+  },
+  {
+   "layer": "Missouri",
+   "covers": "School districts",
+   "rule": "No state limit for goods and services was found. Construction that may exceed $50,000 needs advertised sealed bids.",
+   "citation": "RSMo 177.086; read December 26, 2026",
+   "link": "https://revisor.mo.gov/main/OneSection.aspx?section=177.086"
+  },
+  {
+   "layer": "Missouri",
+   "covers": "Local governments",
+   "rule": "May take part in state cooperative purchasing when the state permits it.",
+   "citation": "RSMo 34.046 and 67.360; read December 26, 2026",
+   "link": "https://revisor.mo.gov/main/OneSection.aspx?section=34.046"
+  },
+  {
+   "layer": "Missouri",
+   "covers": "To check in the state record",
+   "rule": "The law does not settle whether charter counties may replace the $12,000 limit.",
+   "citation": "Read December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/mo"
+  },
+  {
+   "layer": "Missouri",
+   "covers": "To check in the state record",
+   "rule": "RSMo 229.050 still asks for advertising of county road work above $500, which conflicts with the $12,000 rule.",
+   "citation": "Read December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/mo"
+  }
+ ],
+ "agencies": [
+  {
+   "metro": "St. Louis",
+   "agency": "City of St. Louis",
+   "type": "city",
+   "county": "independent city",
+   "completeness": "Partial",
+   "contracts_it_can_use": "Not found",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": null,
+   "no_quote_rule": "Not found",
+   "quote_rule": "Not found",
+   "formal_bid_starts_at": null,
+   "formal_rule": "Not found",
+   "elected_or_board_approval_above": null,
+   "who_approves": "The Supply Commissioner's office buys for city departments. Departments make purchases under $500 themselves. No council dollar line was found.",
+   "exceptions": "Not found",
+   "local_preference": "Not found",
+   "local_document_on_federal_money": "Not found",
+   "state_rule": "Missouri sets no dollar limit for city goods and services. Charter and ordinance decide. State cooperative contracts are open to members of the state program (RSMo 34.046). No state law was found that lets a local government use another government's contract on its own.",
+   "which_rule_decides_local_money": "Not settled: the local formal limit was not found, and it is the rule that decides.",
+   "with_federal_grant_money": "Can't be worked out until the local limits are found. Federal lines: quotes above $15,000, formal above $350,000.",
+   "document_title": "About the Office of the Supply Commissioner",
+   "document_number": "",
+   "effective_or_revision_date": "",
+   "source_link": "https://www.stlouis-mo.gov/government/departments/supply/Office-of-the-Supply-Commissioner.cfm",
+   "read_date": "2026-12-26",
+   "pages_cited": "",
+   "not_confirmed": [
+    "no-quote limit",
+    "quote rules",
+    "formal bid limit",
+    "co-op rules",
+    "City Charter Article XV and City Code chapters 5.56 to 5.64 text",
+    "local preference details (Ordinance 69431 not opened)"
+   ],
+   "notes": "The rules sit in City Charter Article XV, sections 1 and 26 to 30, and City Code Title 5, chapters 5.56 to 5.64, as cited on the Supply Commissioner's page. Those texts were not opened. No quote or sealed bid limit was found on the pages read. The SLATE policy is for the city's training and employment agency only.",
+   "document_has_personal_details": false,
+   "exact_quotes": [
+    {
+     "topic": "Who approves",
+     "section": "About the office",
+     "page": "",
+     "text": "are made directly by individual departments.",
+     "link": "https://www.stlouis-mo.gov/government/departments/supply/Office-of-the-Supply-Commissioner.cfm"
+    }
+   ],
+   "save_by_hand": [
+    {
+     "link": "https://www.stlouis-mo.gov/government/departments/slate/documents/upload/1-Procurement-Policy-24.pdf",
+     "reason": "the site's robots file bars automatic reading of this folder"
+    }
+   ]
+  },
+  {
+   "metro": "St. Louis",
+   "agency": "St. Louis County",
+   "type": "county",
+   "county": "St. Louis County",
+   "completeness": "Rules not found",
+   "contracts_it_can_use": "Not found",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": null,
+   "no_quote_rule": "Not found",
+   "quote_rule": "Not found",
+   "formal_bid_starts_at": null,
+   "formal_rule": "Not found",
+   "elected_or_board_approval_above": null,
+   "who_approves": "Not found",
+   "exceptions": "Not found",
+   "local_preference": "Not found",
+   "local_document_on_federal_money": "Not found",
+   "state_rule": "Bids are required above $12,000 from one vendor in any 90 days. Jackson County has its own $25,000 rule, and it is not settled whether charter counties may set another limit. State cooperative contracts are open to members of the state program (RSMo 34.046). No state law was found that lets a local government use another government's contract on its own.",
+   "which_rule_decides_local_money": "Not settled: the local formal limit was not found, and it is the rule that decides.",
+   "with_federal_grant_money": "Can't be worked out until the local limits are found. Federal lines: quotes above $15,000, formal above $350,000.",
+   "document_title": "Procurement Code, Chapter 107 (draft page)",
+   "document_number": "",
+   "effective_or_revision_date": "",
+   "source_link": "https://stlouiscountymo.gov/st-louis-county-government/county-executive/procurement-code-section-107/draft-procurement-code/chapter-107-draft/",
+   "read_date": "2026-12-26",
+   "pages_cited": "",
+   "not_confirmed": [
+    "no-quote limit",
+    "quote rules",
+    "formal bid limit",
+    "who approves",
+    "co-op rules"
+   ],
+   "notes": "The county site refused the automatic reader, so no limit was read. The page the search found is titled a draft of Chapter 107. The adopted chapter should be checked by hand.",
+   "document_has_personal_details": false,
+   "exact_quotes": [],
+   "save_by_hand": [
+    {
+     "link": "https://stlouiscountymo.gov/st-louis-county-government/county-executive/procurement-code-section-107/draft-procurement-code/chapter-107-draft/",
+     "reason": "site refused the automatic reader"
+    },
+    {
+     "link": "https://stlouiscountymo.gov/st-louis-county-departments/administration/open-bids/cone-of-silence/cone-of-silence-ordinance/",
+     "reason": "site refused the automatic reader"
+    },
+    {
+     "link": "https://stlouiscountymo.gov/st-louis-county-departments/administration/open-bids/",
+     "reason": "site refused the automatic reader"
+    }
+   ]
+  },
+  {
+   "metro": "St. Louis",
+   "agency": "St. Charles County",
+   "type": "county",
+   "county": "St. Charles County",
+   "completeness": "Rules not found",
+   "contracts_it_can_use": "Not found",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": null,
+   "no_quote_rule": "Not found",
+   "quote_rule": "Not found",
+   "formal_bid_starts_at": null,
+   "formal_rule": "Not found",
+   "elected_or_board_approval_above": null,
+   "who_approves": "Not found",
+   "exceptions": "Not found",
+   "local_preference": "Not found",
+   "local_document_on_federal_money": "Not found",
+   "state_rule": "Bids are required above $12,000 from one vendor in any 90 days. Jackson County has its own $25,000 rule, and it is not settled whether charter counties may set another limit. State cooperative contracts are open to members of the state program (RSMo 34.046). No state law was found that lets a local government use another government's contract on its own.",
+   "which_rule_decides_local_money": "Not settled: the local formal limit was not found, and it is the rule that decides.",
+   "with_federal_grant_money": "Can't be worked out until the local limits are found. Federal lines: quotes above $15,000, formal above $350,000.",
+   "document_title": "County code, purchasing sections (Ord. No. 16-030)",
+   "document_number": "",
+   "effective_or_revision_date": "",
+   "source_link": "https://ecode360.com/27751441",
+   "read_date": "2026-12-26",
+   "pages_cited": "",
+   "not_confirmed": [
+    "no-quote limit",
+    "quote rules",
+    "formal bid limit",
+    "who approves",
+    "co-op rules"
+   ],
+   "notes": "The purchasing rules appear to be only on ecode360.com, which was not opened. The search matched these sections to the county, but the county name was not confirmed on the page. No limit was read.",
+   "document_has_personal_details": false,
+   "exact_quotes": [],
+   "save_by_hand": [
+    {
+     "link": "https://ecode360.com/27751441",
+     "reason": "code host bars automatic reading"
+    },
+    {
+     "link": "https://ecode360.com/27751442",
+     "reason": "code host bars automatic reading"
+    },
+    {
+     "link": "https://ecode360.com/27751449",
+     "reason": "code host bars automatic reading"
+    },
+    {
+     "link": "https://ecode360.com/27751458",
+     "reason": "code host bars automatic reading"
+    },
+    {
+     "link": "https://ecode360.com/27751472",
+     "reason": "code host bars automatic reading"
+    },
+    {
+     "link": "https://ecode360.com/27751474",
+     "reason": "code host bars automatic reading"
+    },
+    {
+     "link": "https://ecode360.com/27751516",
+     "reason": "code host bars automatic reading"
+    },
+    {
+     "link": "https://www.ecode360.com/27751529",
+     "reason": "code host bars automatic reading"
+    },
+    {
+     "link": "https://www.ecode360.com/27751568",
+     "reason": "code host bars automatic reading"
+    },
+    {
+     "link": "https://ecode360.com/27751574",
+     "reason": "code host bars automatic reading"
+    },
+    {
+     "link": "https://ecode360.com/31334823",
+     "reason": "code host bars automatic reading"
+    }
+   ]
+  },
+  {
+   "metro": "St. Louis",
+   "agency": "St. Louis Public Schools",
+   "type": "school district",
+   "county": "independent city",
+   "completeness": "Rules not found",
+   "contracts_it_can_use": "Not found",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": null,
+   "no_quote_rule": "Not found",
+   "quote_rule": "Not found",
+   "formal_bid_starts_at": null,
+   "formal_rule": "Not found",
+   "elected_or_board_approval_above": null,
+   "who_approves": "Not found",
+   "exceptions": "Not found",
+   "local_preference": "Not found",
+   "local_document_on_federal_money": "Not found",
+   "state_rule": "Missouri sets no dollar limit for school goods and services. Board policy decides. Construction above $50,000 needs sealed bids. State cooperative contracts are open to members of the state program (RSMo 34.046). No state law was found that lets a local government use another government's contract on its own.",
+   "which_rule_decides_local_money": "Not settled: the local formal limit was not found, and it is the rule that decides.",
+   "with_federal_grant_money": "Can't be worked out until the local limits are found. Federal lines: quotes above $15,000, formal above $350,000.",
+   "document_title": "SLPS Procurement Manual",
+   "document_number": "",
+   "effective_or_revision_date": "2025-10-20 (from file name)",
+   "source_link": "https://www.slps.org/cms/lib/MO01001157/Centricity/Domain/101/Procurement%20Manual_10_20_2025_2.pdf",
+   "read_date": "2026-12-26",
+   "pages_cited": "",
+   "not_confirmed": [
+    "no-quote limit",
+    "quote rules",
+    "formal bid limit",
+    "who approves",
+    "co-op rules"
+   ],
+   "notes": "The district site refused the automatic reader for both the manual and the purchase grid. No limit was read. The October 2025 manual and purchase grid look like the current ones, going by their file names.",
+   "document_has_personal_details": false,
+   "exact_quotes": [],
+   "save_by_hand": [
+    {
+     "link": "https://www.slps.org/cms/lib/MO01001157/Centricity/Domain/101/Procurement%20Manual_10_20_2025_2.pdf",
+     "reason": "site refused the automatic reader"
+    },
+    {
+     "link": "https://www.slps.org/cms/lib/MO01001157/Centricity/Domain/101/Procurement%20Manual_10_2025.pdf",
+     "reason": "site refused the automatic reader"
+    },
+    {
+     "link": "https://www.slps.org/cms/lib/MO01001157/Centricity/Domain/101/Purchase%20grid%2010_3_2025.pdf",
+     "reason": "site refused the automatic reader"
+    },
+    {
+     "link": "https://www.slps.org/cms/lib/MO01001157/Centricity/Domain/101/Purchase%20grid%206_2025.pdf",
+     "reason": "site refused the automatic reader"
+    },
+    {
+     "link": "https://www.slps.org/cms/lib/MO01001157/Centricity/Domain/101/SLPS%20Purchasing%20Manual%20FY25%20Final-%20PDF-%20conflict%20of%20interest%2009.01.2024.pdf",
+     "reason": "site refused the automatic reader"
+    },
+    {
+     "link": "https://www.slps.org/cms/lib/MO01001157/Centricity/Domain/101/SLPS%20Purchasing%20Manual%202022-2023AB10.31%20-%20Final%20-%2011.07.22%20-%20PDF.pdf",
+     "reason": "site refused the automatic reader"
+    },
+    {
+     "link": "https://www.slps.org/cms/lib/MO01001157/Centricity/Domain/101/SLPS-Procurement-Manual-2020-2021.pdf",
+     "reason": "site refused the automatic reader"
+    }
+   ]
+  },
+  {
+   "metro": "St. Louis",
+   "agency": "Bi-State Development Agency (Metro Transit)",
+   "type": "transit",
+   "county": "",
+   "completeness": "Partial",
+   "contracts_it_can_use": "Not found",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": null,
+   "no_quote_rule": "Not found",
+   "quote_rule": "Not found",
+   "formal_bid_starts_at": null,
+   "formal_rule": "Not found",
+   "elected_or_board_approval_above": 500000,
+   "who_approves": "The Board approves competitive negotiation purchases over $500,000 and non-competitive purchases over $100,000. The President and CEO may approve competitive bid purchases and smaller negotiated and non-competitive ones, if the term is five years or less and the money is in the budget.",
+   "exceptions": "Not found",
+   "local_preference": "Not found",
+   "local_document_on_federal_money": "Purchases must follow federal laws, rules and guidelines. No federal dollar limit is given.",
+   "state_rule": "The Missouri rules page does not cover this kind of agency, so its state bid limit was not checked.",
+   "which_rule_decides_local_money": "Not settled: the local formal limit was not found, and it is the rule that decides.",
+   "with_federal_grant_money": "Can't be worked out until the local limits are found. Federal lines: quotes above $15,000, formal above $350,000.",
+   "document_title": "Collected Board Policies, Chapter 50, Purchasing",
+   "document_number": "Chapter 50",
+   "effective_or_revision_date": "2022-06-24",
+   "source_link": "https://www.bistatedev.org/wp-content/uploads/Chapter-50-Purchasing-REVISED-CLEAN-06-24-22.pdf",
+   "read_date": "2026-12-26",
+   "pages_cited": "50-3, 50-2",
+   "not_confirmed": [
+    "no-quote limit",
+    "quote rules",
+    "formal bid limit",
+    "co-op rules"
+   ],
+   "notes": "The board policy sets no dollar limit for quotes or sealed bids. Staff procedures that may hold them were not found. The agency's Board Policies 50 page now sends readers to ecode360.com, which may hold a newer version. The agency serves both Missouri and Illinois.",
+   "document_has_personal_details": false,
+   "exact_quotes": [
+    {
+     "topic": "Who approves",
+     "section": "50.010 E.1",
+     "page": "50-3",
+     "text": "Competitive Negotiation Procurements which exceed $500,000",
+     "link": "https://www.bistatedev.org/wp-content/uploads/Chapter-50-Purchasing-REVISED-CLEAN-06-24-22.pdf"
+    },
+    {
+     "topic": "Federal money",
+     "section": "50.010 B.3",
+     "page": "50-2",
+     "text": "Procurement practices shall comply with laws, regulations and guidelines of the federal government.",
+     "link": "https://www.bistatedev.org/wp-content/uploads/Chapter-50-Purchasing-REVISED-CLEAN-06-24-22.pdf"
+    }
+   ],
+   "save_by_hand": [
+    {
+     "link": "https://ecode360.com/45012828",
+     "reason": "code host bars automatic reading"
+    }
+   ]
+  }
+ ],
+ "coop_memberships": [],
+ "documents": [
+  {
+   "agency": "City of St. Louis",
+   "document": "About the Office of the Supply Commissioner",
+   "date": "",
+   "link": "https://www.stlouis-mo.gov/government/departments/supply/Office-of-the-Supply-Commissioner.cfm",
+   "kind": "Web page",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of St. Louis",
+   "document": "Supply Division Documents and Forms",
+   "date": "",
+   "link": "https://www.stlouis-mo.gov/government/departments/supply/documents/index.cfm",
+   "kind": "Web page",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of St. Louis",
+   "document": "Cooperative Purchasing",
+   "date": "",
+   "link": "https://www.stlouis-mo.gov/government/departments/supply/documents/cooperative-purchasing.cfm",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Found by search, not read. The site limits automated reading in places",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of St. Louis",
+   "document": "Ordinance 69431, Local Preference",
+   "date": "",
+   "link": "https://www.stlouis-mo.gov/government/departments/supply/documents/ordinance-No-69431-local-preference.cfm",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Found by search, not read. The site limits automated reading in places",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of St. Louis",
+   "document": "Living Wage Ordinance",
+   "date": "",
+   "link": "https://www.stlouis-mo.gov/government/departments/supply/documents/st-louis-living-wage-ordinance.cfm",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Found by search, not read. The site limits automated reading in places",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of St. Louis",
+   "document": "Domestic Products Procurement Act (Buy American)",
+   "date": "",
+   "link": "https://www.stlouis-mo.gov/government/departments/supply/documents/st-louis-domestic-products-procurement-act-buy-american.cfm",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Found by search, not read. The site limits automated reading in places",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of St. Louis",
+   "document": "Instructions to Bidders, general",
+   "date": "",
+   "link": "https://www.stlouis-mo.gov/government/departments/supply/instructions-bidders.cfm",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Found by search, not read. The site limits automated reading in places",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of St. Louis",
+   "document": "Instructions to Bidders for Contracts",
+   "date": "",
+   "link": "https://www.stlouis-mo.gov/government/departments/supply/documents/contract.cfm",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Found by search, not read. The site limits automated reading in places",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of St. Louis",
+   "document": "Instructions to Bidders for RFQs",
+   "date": "",
+   "link": "https://www.stlouis-mo.gov/government/departments/supply/documents/instruction-to-bidders-for-rfqs.cfm",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Found by search, not read. The site limits automated reading in places",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of St. Louis",
+   "document": "Right to Audit Clause",
+   "date": "",
+   "link": "https://www.stlouis-mo.gov/government/departments/supply/documents/right-to-audit.cfm",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Found by search, not read. The site limits automated reading in places",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of St. Louis",
+   "document": "SLATE Purchasing and Procurement Procedures (landing page)",
+   "date": "2023-09-11",
+   "link": "https://www.stlouis-mo.gov/government/departments/slate/documents/01-purchasing-policy-and-procurement-procedures.cfm",
+   "kind": "Web page",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of St. Louis",
+   "document": "SLATE Purchasing and Procurement Procedures (PDF)",
+   "date": "2023-09-11",
+   "link": "https://www.stlouis-mo.gov/government/departments/slate/documents/upload/1-Procurement-Policy-24.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Save by hand. The site's robots file bars automatic reading of this folder",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of St. Louis",
+   "document": "Quotes and Contracts, City Treasurer",
+   "date": "2020-08",
+   "link": "https://www.stltreasurer.org/wp-content/uploads/2020/08/QUOTES-AND-CONTRACTS.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Save by hand. Found by search, not read. The site's reader rules were not checked",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "St. Louis County",
+   "document": "Procurement Code, Chapter 107 (draft page)",
+   "date": "",
+   "link": "https://stlouiscountymo.gov/st-louis-county-government/county-executive/procurement-code-section-107/draft-procurement-code/chapter-107-draft/",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Site refused the automatic reader",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "St. Louis County",
+   "document": "Cone of Silence Ordinance",
+   "date": "",
+   "link": "https://stlouiscountymo.gov/st-louis-county-departments/administration/open-bids/cone-of-silence/cone-of-silence-ordinance/",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Site refused the automatic reader",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "St. Louis County",
+   "document": "Open Bids",
+   "date": "",
+   "link": "https://stlouiscountymo.gov/st-louis-county-departments/administration/open-bids/",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Site refused the automatic reader",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "St. Charles County",
+   "document": "County code, purchasing sections (Ord. No. 16-030)",
+   "date": "",
+   "link": "https://ecode360.com/27751441",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Code host bars automatic reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "St. Charles County",
+   "document": "Code section, Ord. No. 16-030",
+   "date": "2016-05-09",
+   "link": "https://ecode360.com/27751442",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Code host bars automatic reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "St. Charles County",
+   "document": "Code section, Ord. No. 16-030",
+   "date": "2016-05-09",
+   "link": "https://ecode360.com/27751449",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Code host bars automatic reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "St. Charles County",
+   "document": "Code section, Ord. No. 16-030",
+   "date": "2016-05-09",
+   "link": "https://ecode360.com/27751458",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Code host bars automatic reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "St. Charles County",
+   "document": "Code section, Ord. No. 16-030",
+   "date": "2016-05-09",
+   "link": "https://ecode360.com/27751472",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Code host bars automatic reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "St. Charles County",
+   "document": "Code section, Ord. No. 16-030",
+   "date": "2016-05-09",
+   "link": "https://ecode360.com/27751474",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Code host bars automatic reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "St. Charles County",
+   "document": "Code section, Ord. No. 16-030",
+   "date": "2016-05-09",
+   "link": "https://ecode360.com/27751516",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Code host bars automatic reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "St. Charles County",
+   "document": "Code section, Ord. No. 16-030",
+   "date": "2016-05-09",
+   "link": "https://www.ecode360.com/27751529",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Code host bars automatic reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "St. Charles County",
+   "document": "Code section, Ord. No. 16-030",
+   "date": "2016-05-09",
+   "link": "https://www.ecode360.com/27751568",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Code host bars automatic reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "St. Charles County",
+   "document": "Code section, Ord. No. 16-030",
+   "date": "2016-05-09",
+   "link": "https://ecode360.com/27751574",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Code host bars automatic reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "St. Charles County",
+   "document": "Code section, Ord. No. 16-030",
+   "date": "2016-05-09",
+   "link": "https://ecode360.com/31334823",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Code host bars automatic reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "St. Louis Public Schools",
+   "document": "SLPS Procurement Manual",
+   "date": "2025-10-20 (from file name)",
+   "link": "https://www.slps.org/cms/lib/MO01001157/Centricity/Domain/101/Procurement%20Manual_10_20_2025_2.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Save by hand. Site refused the automatic reader",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "St. Louis Public Schools",
+   "document": "Procurement Manual, October 2025",
+   "date": "2025-10",
+   "link": "https://www.slps.org/cms/lib/MO01001157/Centricity/Domain/101/Procurement%20Manual_10_2025.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Save by hand. Site refused the automatic reader",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "St. Louis Public Schools",
+   "document": "Purchase grid, October 3, 2025",
+   "date": "2025-10-03",
+   "link": "https://www.slps.org/cms/lib/MO01001157/Centricity/Domain/101/Purchase%20grid%2010_3_2025.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Save by hand. Site refused the automatic reader",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "St. Louis Public Schools",
+   "document": "Purchase grid, June 2025",
+   "date": "2025-06",
+   "link": "https://www.slps.org/cms/lib/MO01001157/Centricity/Domain/101/Purchase%20grid%206_2025.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Save by hand. Site refused the automatic reader",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "St. Louis Public Schools",
+   "document": "Purchasing Manual FY25",
+   "date": "2024-09-01",
+   "link": "https://www.slps.org/cms/lib/MO01001157/Centricity/Domain/101/SLPS%20Purchasing%20Manual%20FY25%20Final-%20PDF-%20conflict%20of%20interest%2009.01.2024.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Save by hand. Site refused the automatic reader",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "St. Louis Public Schools",
+   "document": "Purchasing Manual 2022-2023",
+   "date": "2022-11-07",
+   "link": "https://www.slps.org/cms/lib/MO01001157/Centricity/Domain/101/SLPS%20Purchasing%20Manual%202022-2023AB10.31%20-%20Final%20-%2011.07.22%20-%20PDF.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Save by hand. Site refused the automatic reader",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "St. Louis Public Schools",
+   "document": "Procurement Manual 2020-2021",
+   "date": "2020",
+   "link": "https://www.slps.org/cms/lib/MO01001157/Centricity/Domain/101/SLPS-Procurement-Manual-2020-2021.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Save by hand. Site refused the automatic reader",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Bi-State Development Agency (Metro Transit)",
+   "document": "Collected Board Policies, Chapter 50, Purchasing",
+   "date": "2022-06-24",
+   "link": "https://www.bistatedev.org/wp-content/uploads/Chapter-50-Purchasing-REVISED-CLEAN-06-24-22.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Bi-State Development Agency (Metro Transit)",
+   "document": "Procurement Policies page",
+   "date": "2023-11-16",
+   "link": "https://www.bistatedev.org/vendor-resources/procurement/procurement-policies/",
+   "kind": "Web page",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Bi-State Development Agency (Metro Transit)",
+   "document": "Procurement page",
+   "date": "",
+   "link": "https://bistatedev.org/vendor-resources/procurement",
+   "kind": "Web page",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Bi-State Development Agency (Metro Transit)",
+   "document": "Board Policies 50, online code",
+   "date": "",
+   "link": "https://ecode360.com/45012828",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Code host bars automatic reading",
+   "personal_details": "None seen in the parts read"
+  }
+ ]
+}

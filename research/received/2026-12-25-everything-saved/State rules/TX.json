@@ -1,0 +1,88 @@
+{
+ "rows": [
+  [
+   "Texas",
+   "Cities",
+   "Competitive bids or proposals for spending above $100,000. From more than $3,000 to under $100,000, contact at least two historically underutilized businesses on a rotating basis. No quotes step under $3,000.",
+   "Local Gov't Code 252.021(a) and 252.0215, as amended by S.B. 1173, effective September 1, 2025",
+   "https://tcss.legis.texas.gov/resources/LG/htm/LG.252.htm"
+  ],
+  [
+   "Texas",
+   "Counties",
+   "Competitive bids or proposals for spending above $100,000. No state quotes step was found below that.",
+   "Local Gov't Code 262.023(a), limit raised by S.B. 1173, effective September 1, 2025",
+   "https://tcss.legis.texas.gov/resources/LG/htm/LG.262.htm"
+  ],
+  [
+   "Texas",
+   "School districts",
+   "A competitive method is required at $100,000 or more in total over 12 months. School buses need competitive bids at $20,000 or more. Local board policy often asks for quotes well below $100,000.",
+   "Educ. Code 44.031(a) and (l), limit raised by S.B. 1173, effective September 1, 2025",
+   "https://tcss.legis.texas.gov/resources/ED/htm/ED.44.htm"
+  ],
+  [
+   "Texas",
+   "Junior college districts",
+   "The school district purchasing law applies, so a competitive method is required at $100,000 or more in total over 12 months. Library goods and services are exempt.",
+   "Educ. Code 44.031(a) and 44.0311, limit effective September 1, 2025",
+   "https://tcss.legis.texas.gov/resources/ED/htm/ED.44.htm"
+  ],
+  [
+   "Texas",
+   "Cities, counties and school districts: co-ops",
+   "A purchase through a co-op or an interlocal contract satisfies state bid law. Each governing body approves the interlocal contract. No architect or engineer services through a co-op. Construction co-op buys above $50,000 need a written certification. Schools must report fees on co-op contracts of $25,000 or more.",
+   "Local Gov't Code 271.083 and 271.102; Gov't Code 791.011 and 791.025; Educ. Code 44.031(a)(4) and 44.0331",
+   "https://tcss.legis.texas.gov/resources/GV/htm/GV.791.htm"
+  ],
+  [
+   "To check in the state record",
+   "Texas",
+   "Many local policies still show the old $50,000 state limit. That is allowed, since a local rule can be stricter, but confirm it is still in force.",
+   "Checked December 26, 2026",
+   "https://agora.ethoslabs.us/rules/tx"
+  ],
+  [
+   "To check in the state record",
+   "Texas",
+   "The page read the new $100,000 limits from the bill analysis. The state's own current text confirms them for cities, counties and school districts.",
+   "Checked December 26, 2026",
+   "https://agora.ethoslabs.us/rules/tx"
+  ],
+  [
+   "To check in the state record",
+   "Texas",
+   "The page says nothing on transit, water, hospital or housing agencies, which have their own Texas bid laws.",
+   "Checked December 26, 2026",
+   "https://agora.ethoslabs.us/rules/tx"
+  ]
+ ],
+ "types": {
+  "city": {
+   "text": "Texas cities must take bids or proposals above $100,000, raised from $50,000 on September 1, 2025. From $3,000 to $100,000 they must contact at least two historically underutilized businesses. Contracts from a co-op or another government satisfy state bid law (Local Gov't Code ch. 271, Gov't Code ch. 791).",
+   "formal": 100000
+  },
+  "county": {
+   "text": "Texas counties must take bids or proposals above $100,000, raised from $50,000 on September 1, 2025. The state sets no quotes step. Contracts from a co-op or another government satisfy state bid law (Local Gov't Code ch. 271, Gov't Code ch. 791).",
+   "formal": 100000
+  },
+  "school district": {
+   "text": "Texas school districts must use a competitive method at $100,000 or more in total over 12 months, raised from $50,000 on September 1, 2025. The state sets no quotes step, but board policy often does. Contracts from a co-op or another government satisfy state bid law (Local Gov't Code ch. 271, Gov't Code ch. 791).",
+   "formal": 100000
+  },
+  "college district": {
+   "text": "Texas junior college districts follow the same law as school districts: a competitive method at $100,000 or more in total over 12 months, raised from $50,000 on September 1, 2025. Library goods and services are exempt. Interlocal and co-op contracts are allowed.",
+   "formal": 100000
+  },
+  "default": {
+   "text": "Texas state law for this kind of agency was not checked. The page covers cities, counties and school districts. Transit, water, hospital and housing agencies have bid laws of their own. The interlocal law (Gov't Code ch. 791) covers local governments in general.",
+   "formal": null,
+   "nolimit": "No Texas state dollar limit for this kind of agency was checked."
+  }
+ },
+ "flags": [
+  "Many local policies still show the old $50,000 state limit. That is allowed, since a local rule can be stricter, but confirm it is still in force.",
+  "The page read the new $100,000 limits from the bill analysis. The state's own current text confirms them for cities, counties and school districts.",
+  "The page says nothing on transit, water, hospital or housing agencies, which have their own Texas bid laws."
+ ]
+}

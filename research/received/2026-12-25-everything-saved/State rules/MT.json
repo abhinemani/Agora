@@ -1,0 +1,72 @@
+{
+ "rows": [
+  [
+   "Montana",
+   "Counties",
+   "Advertised bids are required above $80,000 for goods, vehicles, equipment and construction. No quote tier was found.",
+   "MCA 7-5-2301(1), 2025 edition",
+   "https://mca.legmt.gov/bills/mca/title_0070/chapter_0050/part_0230/section_0010/0070-0050-0230-0010.html"
+  ],
+  [
+   "Montana",
+   "Cities and towns",
+   "Advertised bids are required above $80,000 for goods and construction. No quote tier was found.",
+   "MCA 7-5-4302(1), 2025 edition",
+   "https://mca.legmt.gov/bills/mca/title_0070/chapter_0050/part_0430/section_0020/0070-0050-0430-0020.html"
+  ],
+  [
+   "Montana",
+   "School districts",
+   "Advertised bids are required above $80,000 for supplies, furnishings and building work.",
+   "MCA 20-9-204(3), 2025 edition",
+   "https://mca.legmt.gov/bills/mca/title_0200/chapter_0090/part_0020/section_0040/0200-0090-0020-0040.html"
+  ],
+  [
+   "Montana",
+   "Counties",
+   "May buy through a cooperative agreement with the state or a local government of any state.",
+   "MCA 7-5-2310; read December 25, 2026",
+   "https://mca.legmt.gov/bills/mca/title_0070/chapter_0050/part_0230/section_0100/0070-0050-0230-0100.html"
+  ],
+  [
+   "Montana",
+   "School districts",
+   "May use a cooperative purchasing group that keeps a public price list and lets vendors compete at least twice a year.",
+   "MCA 20-9-204(4); read December 26, 2026",
+   "https://mca.legmt.gov/bills/mca/title_0200/chapter_0090/part_0020/section_0040/0200-0090-0020-0040.html"
+  ],
+  [
+   "Montana",
+   "To check in the state record",
+   "Whether Montana cities and counties with self-governing powers may set a different limit is not settled.",
+   "Read December 26, 2026",
+   "https://agora.ethoslabs.us/rules/mt"
+  ]
+ ],
+ "types": {
+  "city": {
+   "text": "Advertised bids are required above $80,000 for goods and construction. State law sets no quote tier. Cities may buy goods from government agencies without bids when it saves money. No co-op law for cities was found.",
+   "formal": 80000
+  },
+  "county": {
+   "text": "Advertised bids are required above $80,000 for goods and construction. State law sets no quote tier. Counties may use cooperative agreements with governments of any state (MCA 7-5-2310).",
+   "formal": 80000
+  },
+  "city and county": {
+   "text": "Advertised bids are required above $80,000 for goods and construction, under both the city and the county law. State law sets no quote tier. The county law allows cooperative agreements (MCA 7-5-2310).",
+   "formal": 80000
+  },
+  "school district": {
+   "text": "Advertised bids are required above $80,000 for supplies and building work. State law sets no quote tier. A district may use a co-op group that lets vendors compete at least twice a year (MCA 20-9-204).",
+   "formal": 80000
+  },
+  "default": {
+   "text": "The Montana rules page does not cover this kind of agency, so its state bid limit was not checked.",
+   "formal": null,
+   "nolimit": "The Montana limit for this kind of agency was not checked."
+  }
+ },
+ "flags": [
+  "Whether Montana cities and counties with self-governing powers may set a different limit is not settled."
+ ]
+}

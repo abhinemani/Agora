@@ -1,0 +1,58 @@
+{
+ "rows": [
+  [
+   "Vermont",
+   "School districts",
+   "Above $40,000 the board must advertise or invite three or more bids. No state quotes step below that.",
+   "16 V.S.A. 559(a), last amended June 18, 2026",
+   "https://legislature.vermont.gov/statutes/section/16/009/00559"
+  ],
+  [
+   "Vermont",
+   "Cities and towns",
+   "No state dollar limit was found. The charter or local policy decides.",
+   "Page reading, November 13, 2026",
+   "https://agora.ethoslabs.us/rules/vt"
+  ],
+  [
+   "Vermont",
+   "School districts: joint buying",
+   "Joint bids with other districts and purchases through the state buildings commissioner need no separate bids. National co-ops are not exempt.",
+   "16 V.S.A. 559(e)",
+   "https://legislature.vermont.gov/statutes/section/16/009/00559"
+  ],
+  [
+   "Vermont",
+   "Cities and towns: joint buying",
+   "The state may buy supplies for a city or town at its request. The only law that names cooperative purchasing covers town highway purchases.",
+   "29 V.S.A. 902(a) and 19 V.S.A. 304(a)(18)",
+   "https://legislature.vermont.gov/statutes/fullchapter/29/049"
+  ],
+  [
+   "To check in the state record",
+   "Vermont",
+   "No official text was found for Vermont county purchases.",
+   "Checked December 26, 2026",
+   "https://agora.ethoslabs.us/rules/vt"
+  ]
+ ],
+ "types": {
+  "city": {
+   "text": "Vermont sets no dollar limit for city and town purchases that the page could find. Local policy decides. The state may buy supplies for a town at its request (29 V.S.A. 902).",
+   "formal": null,
+   "nolimit": "Vermont sets no dollar limit for city and town purchases."
+  },
+  "school district": {
+   "text": "Vermont school districts must advertise or invite three or more bids above $40,000. The state sets no quotes step. Joint district bids and state purchasing are exempt, but national co-ops are not.",
+   "formal": 40000
+  },
+  "default": {
+   "text": "Vermont state law for this kind of agency was not checked. The page covers cities, towns and school districts.",
+   "formal": null,
+   "nolimit": "No Vermont state dollar limit for this kind of agency was checked."
+  }
+ },
+ "flags": [
+  "No official text was found for Vermont county purchases."
+ ]
+}

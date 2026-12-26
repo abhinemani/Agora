@@ -1,0 +1,84 @@
+{
+ "rows": [
+  [
+   "Indiana",
+   "Cities, towns, counties and schools",
+   "Supplies under $50,000 follow the small purchase policy. Three quotes from $50,000 to under $150,000. Formal bids at $150,000 or more.",
+   "IC 5-22-8-2 and 5-22-8-3; read December 25, 2026",
+   "https://iga.in.gov/ic/2026/Title_5.html"
+  ],
+  [
+   "Indiana",
+   "Cities, towns, counties and schools",
+   "Services have no state dollar limit. The buyer may use any procedure it finds fit.",
+   "IC 5-22-6-1 and 5-22-6-2; read December 25, 2026",
+   "https://iga.in.gov/ic/2026/Title_5.html"
+  ],
+  [
+   "Indiana",
+   "Cities, towns and counties",
+   "Public works need formal bids at $300,000 or more. Three invited quotes apply below that.",
+   "IC 36-1-12-4.7 and 36-1-12-5; read December 25, 2026",
+   "https://iga.in.gov/ic/2026/Title_36.html"
+  ],
+  [
+   "Indiana",
+   "Special districts",
+   "The state board gives the same supply limits: small purchase policy under $50,000, three quotes, then bids at $150,000 or more.",
+   "State Board of Accounts bulletin, June 2026",
+   "https://www.in.gov/sboa/files/Special%20Districts%20June%202026%20Bulletin_final.pdf"
+  ],
+  [
+   "Indiana",
+   "Cities and towns",
+   "A cooperative contract may be used only if its original bid fully met Indiana law. The state board advises a written attorney opinion.",
+   "IC 5-22-4-7; State Board of Accounts bulletin, September 2025",
+   "https://www.in.gov/sboa/files/September-2025_Cities-and-Towns.pdf"
+  ],
+  [
+   "Indiana",
+   "To check in the state record",
+   "One section of the statute says not more than $150,000 for quotes and another says less than. The stricter reading is used, so exactly $150,000 goes to bid.",
+   "Read December 26, 2026",
+   "https://agora.ethoslabs.us/rules/in"
+  ],
+  [
+   "Indiana",
+   "To check in the state record",
+   "The school figures are listed as the same as the city figures and were not checked separately.",
+   "Read December 26, 2026",
+   "https://agora.ethoslabs.us/rules/in"
+  ]
+ ],
+ "types": {
+  "city": {
+   "text": "Supplies under $50,000 follow the buyer's small purchase policy. From $50,000 to under $150,000, ask three suppliers for quotes. At $150,000 or more, formal bids are required. Services have no state dollar limit. Co-op contracts are safe only if the original bid met Indiana law.",
+   "formal": 150000
+  },
+  "county": {
+   "text": "Supplies under $50,000 follow the buyer's small purchase policy. From $50,000 to under $150,000, ask three suppliers for quotes. At $150,000 or more, formal bids are required. Services have no state dollar limit. Co-op contracts are safe only if the original bid met Indiana law.",
+   "formal": 150000
+  },
+  "city and county": {
+   "text": "Supplies under $50,000 follow the buyer's small purchase policy. From $50,000 to under $150,000, ask three suppliers for quotes. At $150,000 or more, formal bids are required. Services have no state dollar limit. Co-op contracts are safe only if the original bid met Indiana law.",
+   "formal": 150000
+  },
+  "school district": {
+   "text": "Supplies under $50,000 follow the buyer's small purchase policy. From $50,000 to under $150,000, ask three suppliers for quotes. At $150,000 or more, formal bids are required. Services have no state dollar limit. Co-op contracts are safe only if the original bid met Indiana law.",
+   "formal": 150000
+  },
+  "special district": {
+   "text": "Supplies under $50,000 follow the buyer's small purchase policy. From $50,000 to under $150,000, ask three suppliers for quotes. At $150,000 or more, formal bids are required. Services have no state dollar limit. Co-op contracts are safe only if the original bid met Indiana law.",
+   "formal": 150000
+  },
+  "default": {
+   "text": "The Indiana rules page does not cover this kind of agency, so its state bid limit was not checked.",
+   "formal": null,
+   "nolimit": "The Indiana limit for this kind of agency was not checked."
+  }
+ },
+ "flags": [
+  "One section of the statute says not more than $150,000 for quotes and another says less than. The stricter reading is used, so exactly $150,000 goes to bid.",
+  "The school figures are listed as the same as the city figures and were not checked separately."
+ ]
+}

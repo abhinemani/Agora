@@ -1,0 +1,695 @@
+{
+ "metro": "Tampa",
+ "read_date": "2026-12-26",
+ "federal_and_state": [
+  {
+   "layer": "Federal",
+   "covers": "No quotes needed",
+   "rule": "$15,000 or less. An agency may certify its own limit up to $50,000 each year, in writing, if it meets the rule's conditions and state or local law allows it.",
+   "citation": "2 CFR 200.320(a)(1); amount from FAR 2.101, effective October 1, 2025",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.320"
+  },
+  {
+   "layer": "Federal",
+   "covers": "Quotes",
+   "rule": "Above $15,000 to $350,000: price or rate quotes from an adequate number of qualified sources",
+   "citation": "2 CFR 200.320(a)(2); amount from FAR 2.101",
+   "link": "https://www.federalregister.gov/documents/2025/08/27/2025-16412/"
+  },
+  {
+   "layer": "Federal",
+   "covers": "Formal",
+   "rule": "Above $350,000: public notice and formal competition",
+   "citation": "2 CFR 200.320(b)",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.320"
+  },
+  {
+   "layer": "Federal",
+   "covers": "Contracts already in place",
+   "rule": "Agencies are encouraged to use intergovernmental and inter-entity agreements, and documented use of them meets the federal competition rules",
+   "citation": "2 CFR 200.318(e)",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.318"
+  },
+  {
+   "layer": "Federal",
+   "covers": "When it applies",
+   "rule": "Only when the purchase uses federal grant money, including money passed through a state. The agency follows its own written rules and the federal ones, so the stricter line decides.",
+   "citation": "2 CFR 200.318(a)",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.318"
+  },
+  {
+   "layer": "Florida",
+   "covers": "Cities and counties",
+   "rule": "No state dollar limit for ordinary goods and services was found. Local rules decide.",
+   "citation": "Rules page, researched November 13, 2026",
+   "link": "https://agora.ethoslabs.us/rules/fl"
+  },
+  {
+   "layer": "Florida",
+   "covers": "City utilities",
+   "rule": "Materials and equipment for a city utility project above $10,000 must be advertised for bids.",
+   "citation": "s. 180.24(2), 2026 Florida Statutes",
+   "link": "https://agora.ethoslabs.us/rules/fl"
+  },
+  {
+   "layer": "Florida",
+   "covers": "School districts",
+   "rule": "Purchases above $50,000 need competitive solicitations from three or more sources. A board may set a lower limit.",
+   "citation": "Rule 6A-1.012(7), in force December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/fl"
+  },
+  {
+   "layer": "Florida",
+   "covers": "Cities, counties and special districts",
+   "rule": "Building work above $300,000 must be competitively awarded, or $75,000 for electrical work. Both figures are indexed and the current amounts are higher.",
+   "citation": "s. 255.20(1), 2026 Florida Statutes",
+   "link": "https://agora.ethoslabs.us/rules/fl"
+  },
+  {
+   "layer": "Florida",
+   "covers": "Special districts",
+   "rule": "May buy from contracts that other special districts, cities or counties bid.",
+   "citation": "s. 189.053; read December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/fl"
+  },
+  {
+   "layer": "Florida",
+   "covers": "School districts",
+   "rule": "May use other governments' contracts when the vendor extends the same terms.",
+   "citation": "Rule 6A-1.012(6); read December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/fl"
+  },
+  {
+   "layer": "Florida",
+   "covers": "Any buyer of voting equipment",
+   "rule": "Purchases above $35,000 must be bid, with single-source and emergency exceptions.",
+   "citation": "s. 101.293, 2026 Florida Statutes",
+   "link": "https://agora.ethoslabs.us/rules/fl"
+  },
+  {
+   "layer": "Florida",
+   "covers": "To check in the state record",
+   "rule": "The current indexed amounts for the $300,000 and $75,000 construction limits were not found.",
+   "citation": "Read December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/fl"
+  },
+  {
+   "layer": "Florida",
+   "covers": "To check in the state record",
+   "rule": "The special district contract law (s. 189.053) was read on a mirror site, not the official one.",
+   "citation": "Read December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/fl"
+  }
+ ],
+ "agencies": [
+  {
+   "metro": "Tampa",
+   "agency": "City of Tampa",
+   "type": "city",
+   "county": "Hillsborough",
+   "completeness": "Partial",
+   "contracts_it_can_use": "Not found",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": null,
+   "no_quote_rule": "There is no quote-free level. Purchases up to $1,999.99 go on a purchasing card with one phone or written quote.",
+   "quote_rule": "$2,000 to $24,999.99: posted through QuoteWire, or one or more written quotes if that fails.",
+   "formal_bid_starts_at": 25000,
+   "formal_rule": "$25,000 and up: formal competitive bid or request for proposal.",
+   "elected_or_board_approval_above": 100000,
+   "who_approves": "Purchasing approves up to $99,999.99. City Council approves $100,000 and greater by resolution, and purchases with a formal agreement.",
+   "exceptions": "Not found",
+   "local_preference": "If three or more eligible small local or women and minority firms provide the item, the solicitation is set aside for them.",
+   "local_document_on_federal_money": "Not found",
+   "state_rule": "Florida sets no dollar limit for ordinary city goods and services. The local code decides. City utility materials above $10,000 must be advertised for bids. No Florida law naming cooperative buying for cities and counties was found, so the local code decides. Purchases from state contracts are exempt from bidding (s. 287.042).",
+   "which_rule_decides_local_money": "Local rule: formal at about $25,000. Florida sets no dollar limit for ordinary city goods and services. The local code decides.",
+   "with_federal_grant_money": "Quotes: local start not found; needed above $15,000 at the latest. Formal at about $25,000: stricter than the federal $350,000.",
+   "document_title": "How to Do Business with the City of Tampa",
+   "document_number": "",
+   "effective_or_revision_date": "rev. September 2024",
+   "source_link": "https://tampa.gov/sites/default/files/document/2024/how-to-do-business-with-cot-digital-12-18.pdf",
+   "read_date": "2026-12-26",
+   "pages_cited": "4, 5",
+   "not_confirmed": [
+    "co-op rules"
+   ],
+   "notes": "This is the city's vendor guide, not the internal policy. The table says $100,000 and greater goes to Council; page 5 says over $100,000.",
+   "document_has_personal_details": true,
+   "exact_quotes": [
+    {
+     "topic": "Formal bid",
+     "section": "Dollar Thresholds table, $25,000.00 to $99,999.99 row",
+     "page": "4",
+     "text": "Formal Competitive Bid",
+     "link": "https://tampa.gov/sites/default/files/document/2024/how-to-do-business-with-cot-digital-12-18.pdf"
+    },
+    {
+     "topic": "Who approves",
+     "section": "",
+     "page": "5",
+     "text": "All purchases over $100,000, or those with a formal agreement, require City Council Approval by Resolution",
+     "link": "https://tampa.gov/sites/default/files/document/2024/how-to-do-business-with-cot-digital-12-18.pdf"
+    },
+    {
+     "topic": "No-quote limit",
+     "section": "Dollar Thresholds table",
+     "page": "4",
+     "text": "One phone/written quote",
+     "link": "https://tampa.gov/sites/default/files/document/2024/how-to-do-business-with-cot-digital-12-18.pdf"
+    },
+    {
+     "topic": "Local preference",
+     "section": "",
+     "page": "4",
+     "text": "the solicitation shall be set aside and only offered to SLBE/WMBE firms for quote or bid.",
+     "link": "https://tampa.gov/sites/default/files/document/2024/how-to-do-business-with-cot-digital-12-18.pdf"
+    }
+   ],
+   "save_by_hand": []
+  },
+  {
+   "metro": "Tampa",
+   "agency": "City of St. Petersburg",
+   "type": "city",
+   "county": "Pinellas",
+   "completeness": "Rules not found",
+   "contracts_it_can_use": "Not found",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": null,
+   "no_quote_rule": "Not found",
+   "quote_rule": "Not found",
+   "formal_bid_starts_at": null,
+   "formal_rule": "Not found",
+   "elected_or_board_approval_above": null,
+   "who_approves": "Not found",
+   "exceptions": "Not found",
+   "local_preference": "Not found",
+   "local_document_on_federal_money": "Not found",
+   "state_rule": "Florida sets no dollar limit for ordinary city goods and services. The local code decides. City utility materials above $10,000 must be advertised for bids. No Florida law naming cooperative buying for cities and counties was found, so the local code decides. Purchases from state contracts are exempt from bidding (s. 287.042).",
+   "which_rule_decides_local_money": "Not settled: the local formal limit was not found, and it is the rule that decides.",
+   "with_federal_grant_money": "Can't be worked out until the local limits are found. Federal lines: quotes above $15,000, formal above $350,000.",
+   "document_title": "Supplier Resources (city procurement pages, not read)",
+   "document_number": "",
+   "effective_or_revision_date": "",
+   "source_link": "https://stpete.org/business/procurement/supplier_resources.php",
+   "read_date": "2026-12-26",
+   "pages_cited": "",
+   "not_confirmed": [
+    "no-quote limit",
+    "quote rules",
+    "formal bid limit",
+    "who approves",
+    "co-op rules",
+    "all dollar limits"
+   ],
+   "notes": "The city site bars automated reading, so no limits were recorded.",
+   "document_has_personal_details": false,
+   "exact_quotes": [],
+   "save_by_hand": [
+    {
+     "link": "https://stpete.org/business/procurement/supplier_resources.php",
+     "reason": "site bars automated reading"
+    },
+    {
+     "link": "https://www.stpete.org/procurement",
+     "reason": "site bars automated reading"
+    },
+    {
+     "link": "https://www.stpete.org/business/procurement/small_business_enterprise_program.php",
+     "reason": "site bars automated reading"
+    }
+   ]
+  },
+  {
+   "metro": "Tampa",
+   "agency": "Hillsborough County",
+   "type": "county",
+   "county": "Hillsborough",
+   "completeness": "Partial",
+   "contracts_it_can_use": "Not found",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": null,
+   "no_quote_rule": "Not found",
+   "quote_rule": "Above $10,000 up to $50,000: invitation to quote, an informal method, usually posted seven business days.",
+   "formal_bid_starts_at": 50000,
+   "formal_rule": "Over $50,000: invitation to bid.",
+   "elected_or_board_approval_above": 250000,
+   "who_approves": "The Director of Procurement, Chief Financial Administrator and County Administrator can each award up to $250,000. The Board of County Commissioners approves above $250,000 unless the policy exempts it.",
+   "exceptions": "Not found",
+   "local_preference": "Only as a tie-break: a bidder with its principal place of business in the county, then one with any place of business there.",
+   "local_document_on_federal_money": "Not found",
+   "state_rule": "Florida sets no dollar limit for ordinary county goods and services. The local code decides. No Florida law naming cooperative buying for cities and counties was found, so the local code decides. Purchases from state contracts are exempt from bidding (s. 287.042).",
+   "which_rule_decides_local_money": "Local rule: formal at about $50,000. Florida sets no dollar limit for ordinary county goods and services. The local code decides.",
+   "with_federal_grant_money": "Quotes: local start not found; needed above $15,000 at the latest. Formal at about $50,000: stricter than the federal $350,000.",
+   "document_title": "Procurement Procedures Chapter 5 (price based) and Procurement Policy Chapter 13 (award authority)",
+   "document_number": "",
+   "effective_or_revision_date": "October 14, 2026",
+   "source_link": "https://hcfl.gov/businesses/doing-business-with-hillsborough/vendors/procurement-procedures/procurement-procedures-chapter-5-price-based-procurement",
+   "read_date": "2026-12-26",
+   "pages_cited": "",
+   "not_confirmed": [
+    "no-quote limit",
+    "co-op rules"
+   ],
+   "notes": "Chapter 13 page last changed 7/29/2025. Cooperative purchasing is in Chapter 10 and federal money in Chapter 17; neither was read.",
+   "document_has_personal_details": false,
+   "exact_quotes": [
+    {
+     "topic": "Formal bid",
+     "section": "PB 3",
+     "page": "",
+     "text": "Invitation to Bid (ITB) - Bids over $50,000",
+     "link": "https://hcfl.gov/businesses/doing-business-with-hillsborough/vendors/procurement-procedures/procurement-procedures-chapter-5-price-based-procurement"
+    },
+    {
+     "topic": "Quotes",
+     "section": "PB 2",
+     "page": "",
+     "text": "Invitation to Quote (ITQ) (Informal/Small procurement greater than $10,000 and up to $50,000)",
+     "link": "https://hcfl.gov/businesses/doing-business-with-hillsborough/vendors/procurement-procedures/procurement-procedures-chapter-5-price-based-procurement"
+    },
+    {
+     "topic": "Who approves",
+     "section": "13-101(6)",
+     "page": "",
+     "text": "the Board of County Commissioners shall approve procurements that exceed $250,000.00",
+     "link": "https://hcfl.gov/businesses/doing-business-with-hillsborough/vendors/procurement-policy/chapter-13-award-authority"
+    },
+    {
+     "topic": "Local preference",
+     "section": "PB 3.3",
+     "page": "",
+     "text": "A bidder who has its principal place of business in the County",
+     "link": "https://hcfl.gov/businesses/doing-business-with-hillsborough/vendors/procurement-procedures/procurement-procedures-chapter-5-price-based-procurement"
+    }
+   ],
+   "save_by_hand": []
+  },
+  {
+   "metro": "Tampa",
+   "agency": "Pinellas County",
+   "type": "county",
+   "county": "Pinellas",
+   "completeness": "Complete",
+   "contracts_it_can_use": "May use state, federal (GSA), other governments' and cooperative contracts when in the county's best interest. Piggybacking needs a price advantage, and the Purchasing Director decides.",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": 5000,
+   "no_quote_rule": "Up to $5,000: the department buys on a county purchasing card.",
+   "quote_rule": "$5,000 to $25,000: compare prices, then order on a single quote. $25,000 to $100,000: two quotes, with local preference. Over $100,000 to $150,000: formal quotes or a formal solicitation, as the Purchasing Director decides.",
+   "formal_bid_starts_at": 150000,
+   "formal_rule": "Above $150,000 in a fiscal or calendar year: formal sealed bids.",
+   "elected_or_board_approval_above": 250000,
+   "who_approves": "Purchasing Director up to $150,000. County Administrator above $150,000 up to $250,000. Board of County Commissioners above $250,000.",
+   "exceptions": "Certain professional services, emergency purchases, sole source, and purchases under some state law chapters.",
+   "local_preference": "Local preference is required on two-quote purchases of $25,000 to $100,000.",
+   "local_document_on_federal_money": "Not found",
+   "state_rule": "Florida sets no dollar limit for ordinary county goods and services. The local code decides. No Florida law naming cooperative buying for cities and counties was found, so the local code decides. Purchases from state contracts are exempt from bidding (s. 287.042).",
+   "which_rule_decides_local_money": "Local rule: formal at about $150,000. Florida sets no dollar limit for ordinary county goods and services. The local code decides.",
+   "with_federal_grant_money": "Quotes above $5,000: the local rule is stricter than the federal $15,000. Formal at about $150,000: stricter than the federal $350,000.",
+   "document_title": "Purchasing Procedure Manual",
+   "document_number": "",
+   "effective_or_revision_date": "rev. 03/2025",
+   "source_link": "https://pinellas.gov/wp-content/uploads/2025/04/Purchasing-Manual_03-2025-1.pdf",
+   "read_date": "2026-12-26",
+   "pages_cited": "10-11, 17, 12, 20-21",
+   "not_confirmed": [],
+   "notes": "Federal money is in Section 17 (page 94), which was not read.",
+   "document_has_personal_details": true,
+   "exact_quotes": [
+    {
+     "topic": "Who approves",
+     "section": "1.3.B.5",
+     "page": "10-11",
+     "text": "exceeding $150,000 but not exceeding $250,000",
+     "link": "https://pinellas.gov/wp-content/uploads/2025/04/Purchasing-Manual_03-2025-1.pdf"
+    },
+    {
+     "topic": "Quotes",
+     "section": "3.3.B.1",
+     "page": "17",
+     "text": "Two quotes and local preference is required",
+     "link": "https://pinellas.gov/wp-content/uploads/2025/04/Purchasing-Manual_03-2025-1.pdf"
+    },
+    {
+     "topic": "Co-ops and other governments' contracts",
+     "section": "1.8",
+     "page": "12",
+     "text": "the State of Florida, Federal Government (GSA), other governmental entity contracts and purchasing cooperatives",
+     "link": "https://pinellas.gov/wp-content/uploads/2025/04/Purchasing-Manual_03-2025-1.pdf"
+    },
+    {
+     "topic": "Co-ops and other governments' contracts",
+     "section": "3.6",
+     "page": "20-21",
+     "text": "The Director will make the final determination.",
+     "link": "https://pinellas.gov/wp-content/uploads/2025/04/Purchasing-Manual_03-2025-1.pdf"
+    }
+   ],
+   "save_by_hand": [
+    {
+     "link": "https://library.municode.com/fl/pinellas_county/codes/code_of_ordinances?nodeId=PTIIPICOCO_CH2AD_ARTVFI_DIV2PU",
+     "reason": "code site does not allow automated reading"
+    }
+   ]
+  },
+  {
+   "metro": "Tampa",
+   "agency": "Hillsborough County Public Schools",
+   "type": "school district",
+   "county": "Hillsborough",
+   "completeness": "Complete",
+   "contracts_it_can_use": "May buy off another public agency's contract, and off competitively bid cooperative contracts, without its own bid.",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": 5000,
+   "no_quote_rule": "Under $5,000: use good business practices; quotes are optional.",
+   "quote_rule": "$5,000 to $9,999.99: three telephone quotes (non-federal money). $10,000 to $49,999.99: three written quotes obtained by Procurement.",
+   "formal_bid_starts_at": 50000,
+   "formal_rule": "$50,000 or higher: invitation to bid or request for proposals.",
+   "elected_or_board_approval_above": 50000,
+   "who_approves": "School board approval for all spending over $50,000. Principals approve up to $5,000. The Superintendent approves consultant agreements from $5,000 to $10,000.",
+   "exceptions": "Not found",
+   "local_preference": "No preference, apart from county businesses as a tie-break.",
+   "local_document_on_federal_money": "The district self-certified its federal micro-purchase limit at $50,000. Contract value counts all optional renewals.",
+   "state_rule": "Purchases above $50,000 need competitive solicitations from three or more sources. At or below that, board policy decides. Districts may use other governments' contracts when the vendor extends the same terms (Rule 6A-1.012).",
+   "which_rule_decides_local_money": "State and local rules match: formal at about $50,000. Below that, the local quote and approval rules decide.",
+   "with_federal_grant_money": "Quotes above $5,000: the local rule is stricter than the federal $15,000. Formal at about $50,000: stricter than the federal $350,000.",
+   "document_title": "6320 - Procurement Procedures",
+   "document_number": "6320",
+   "effective_or_revision_date": "",
+   "source_link": "https://www.hillsboroughschools.org/Page/8636",
+   "read_date": "2026-12-26",
+   "pages_cited": "",
+   "not_confirmed": [],
+   "notes": "The page shows no date.",
+   "document_has_personal_details": false,
+   "exact_quotes": [
+    {
+     "topic": "Formal bid",
+     "section": "Applicability",
+     "page": "",
+     "text": "estimated to exceed $50,000 shall be processed formally",
+     "link": "https://www.hillsboroughschools.org/Page/8636"
+    },
+    {
+     "topic": "Who approves",
+     "section": "Procurement Thresholds",
+     "page": "",
+     "text": "All District spend over $50,000 requires Board approval.",
+     "link": "https://www.hillsboroughschools.org/Page/8636"
+    },
+    {
+     "topic": "No-quote limit",
+     "section": "Small Purchases and Informal Bids",
+     "page": "",
+     "text": "Use good business practices.",
+     "link": "https://www.hillsboroughschools.org/Page/8636"
+    },
+    {
+     "topic": "Co-ops and other governments' contracts",
+     "section": "Competition Exceptions, item 1",
+     "page": "",
+     "text": "Purchases made off of another contract or agreement written by another governmental or public agency.",
+     "link": "https://www.hillsboroughschools.org/Page/8636"
+    },
+    {
+     "topic": "Federal money",
+     "section": "Procurement Thresholds",
+     "page": "",
+     "text": "self-certified the micro-purchase threshold at $50,000",
+     "link": "https://www.hillsboroughschools.org/Page/8636"
+    },
+    {
+     "topic": "Local preference",
+     "section": "Local Business Preferences",
+     "page": "",
+     "text": "No provision is made in these rules for dollar percentage or other types of preferential considerations.",
+     "link": "https://www.hillsboroughschools.org/Page/8636"
+    }
+   ],
+   "save_by_hand": []
+  }
+ ],
+ "coop_memberships": [],
+ "documents": [
+  {
+   "agency": "City of Tampa",
+   "document": "How to Do Business with the City of Tampa",
+   "date": "rev. September 2024",
+   "link": "https://tampa.gov/sites/default/files/document/2024/how-to-do-business-with-cot-digital-12-18.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "Yes: check before posting"
+  },
+  {
+   "agency": "City of Tampa",
+   "document": "How to Do Business with the City of Tampa, earlier version",
+   "date": "4/18/2024",
+   "link": "https://www.tampa.gov/sites/default/files/document/2024/how_to_do_business_with_cot_4_18_24.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Tampa",
+   "document": "How to do business with the City (web page)",
+   "date": "",
+   "link": "https://www.tampa.gov/purchasing/how-do-business-city",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of St. Petersburg",
+   "document": "Supplier Resources (city procurement pages, not read)",
+   "date": "",
+   "link": "https://stpete.org/business/procurement/supplier_resources.php",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Site bars automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of St. Petersburg",
+   "document": "Procurement home",
+   "date": "",
+   "link": "https://www.stpete.org/procurement",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Site bars automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of St. Petersburg",
+   "document": "Small Business Enterprise Program",
+   "date": "",
+   "link": "https://www.stpete.org/business/procurement/small_business_enterprise_program.php",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Site bars automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Hillsborough County",
+   "document": "Procurement Procedures Chapter 5 (price based) and Procurement Policy Chapter 13 (award authority)",
+   "date": "October 14, 2026",
+   "link": "https://hcfl.gov/businesses/doing-business-with-hillsborough/vendors/procurement-procedures/procurement-procedures-chapter-5-price-based-procurement",
+   "kind": "Web page",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Hillsborough County",
+   "document": "Procurement Policy Chapter 13: Award Authority",
+   "date": "7/29/2025",
+   "link": "https://hcfl.gov/businesses/doing-business-with-hillsborough/vendors/procurement-policy/chapter-13-award-authority",
+   "kind": "Web page",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Hillsborough County",
+   "document": "Procurement Policy (all chapters)",
+   "date": "",
+   "link": "https://hcfl.gov/businesses/doing-business-with-hillsborough/vendors/procurement-policy",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Hillsborough County",
+   "document": "Procurement Policy Chapter 1: General Provisions",
+   "date": "",
+   "link": "https://hcfl.gov/businesses/doing-business-with-hillsborough/vendors/procurement-policy/procurement-policy-chapter-1-general-provisions",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Hillsborough County",
+   "document": "Procurement Policy Chapter 3: Source Selection",
+   "date": "",
+   "link": "https://hcfl.gov/businesses/doing-business-with-hillsborough/vendors/procurement-policy/procurement-policy-chapter-3-source-selection-and-contract-formation",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Hillsborough County",
+   "document": "Procurement Policy 3-102 to 3-107",
+   "date": "",
+   "link": "https://hcfl.gov/businesses/doing-business-with-hillsborough/vendors/procurement-policy/procurement-policy-chapter-3-source-selection-and-contract-formation/3-102-to-3-107",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Hillsborough County",
+   "document": "Procurement Policy 3-201 to 3-203",
+   "date": "",
+   "link": "https://hcfl.gov/businesses/doing-business-with-hillsborough/vendors/procurement-policy/procurement-policy-chapter-3-source-selection-and-contract-formation/3-201-to-3-203",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Hillsborough County",
+   "document": "Procurement Policy Chapter 14: Definitions",
+   "date": "",
+   "link": "https://hcfl.gov/businesses/doing-business-with-hillsborough/vendors/procurement-policy/chapter-14-definitions",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Hillsborough County",
+   "document": "Procurement Procedures Chapter 1: Introduction",
+   "date": "",
+   "link": "https://hcfl.gov/businesses/doing-business-with-hillsborough/vendors/procurement-procedures/procurement-procedures-chapter-1-introduction",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Hillsborough County",
+   "document": "Procurement Procedures Chapter 4: Initiating the Process",
+   "date": "",
+   "link": "https://hcfl.gov/businesses/doing-business-with-hillsborough/vendors/procurement-procedures/procurement-procedures-chapter-4-initiating-the-procurement-process",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Hillsborough County",
+   "document": "Procurement Procedures Chapter 7: Construction",
+   "date": "",
+   "link": "https://hcfl.gov/businesses/doing-business-with-hillsborough/vendors/procurement-procedures/procurement-procedures-chapter-7-construction-procurement",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Hillsborough County",
+   "document": "Procurement Procedures Chapter 17: Federally Funded Procurement",
+   "date": "",
+   "link": "https://hcfl.gov/businesses/doing-business-with-hillsborough/vendors/procurement-procedures/procurement-procedures-chapter-17-federally-funded-procurement",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Hillsborough County",
+   "document": "Board Policy 03.06.00.00 Procurement Policy",
+   "date": "",
+   "link": "https://hcfl.gov/policies/board-policy---section-number-03-06-00-00",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Hillsborough County",
+   "document": "Board Policy 03.01.06.00 Direct Purchase of Construction Material",
+   "date": "",
+   "link": "https://hcfl.gov/policies/board-policy---section-number-03-01-06-00",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Pinellas County",
+   "document": "Purchasing Procedure Manual",
+   "date": "rev. 03/2025",
+   "link": "https://pinellas.gov/wp-content/uploads/2025/04/Purchasing-Manual_03-2025-1.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "Yes: check before posting"
+  },
+  {
+   "agency": "Pinellas County",
+   "document": "Purchasing Policy and Procedures (web page)",
+   "date": "July 28, 2026",
+   "link": "https://pinellas.gov/purchasing-and-risk-management-division-policy-and-procedures/",
+   "kind": "Web page",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "Yes: check before posting"
+  },
+  {
+   "agency": "Pinellas County",
+   "document": "Purchasing Authority (web page)",
+   "date": "Nov 2, 2026",
+   "link": "https://pinellas.gov/purchasing-links/",
+   "kind": "Web page",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "Yes: check before posting"
+  },
+  {
+   "agency": "Pinellas County",
+   "document": "Small Business Enterprise Program",
+   "date": "",
+   "link": "https://pinellas.gov/small-business-enterprise-program/",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Pinellas County",
+   "document": "SBE procedure for professional services (CCNA)",
+   "date": "2026",
+   "link": "https://pinellas.gov/wp-content/uploads/2026/05/SBE_CCNA_SOP.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Pinellas County",
+   "document": "Purchase Order Standard Terms and Conditions",
+   "date": "",
+   "link": "https://pinellas.gov/pinellas-county-purchase-order-standard-terms-conditions/",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Pinellas County",
+   "document": "Purchasing Ordinance (county code)",
+   "date": "",
+   "link": "https://library.municode.com/fl/pinellas_county/codes/code_of_ordinances?nodeId=PTIIPICOCO_CH2AD_ARTVFI_DIV2PU",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Code site does not allow automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Hillsborough County Public Schools",
+   "document": "6320 - Procurement Procedures",
+   "date": "",
+   "link": "https://www.hillsboroughschools.org/Page/8636",
+   "kind": "Web page",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Hillsborough County Public Schools",
+   "document": "Federal micro-purchase self-certification FY24-25",
+   "date": "2024",
+   "link": "https://www.hillsboroughschools.org/cms/lib/FL50000635/Centricity/Domain/3005/HCPS CFR Self Certification FY2425.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "who_may_join": "Counties; incorporated cities, municipalities, towns or villages; authorities, districts or other political subdivisions of the state; and non-profit organizations providing governmental services.",
+ "how_to_join": "Download the membership Interlocal Agreement linked on the Membership page, fill it out and email it to the TXShare team's shared mailbox shown on that page. A member directory on the site (/participating-organizations) shows who has already joined.",
+ "buyer_cost": "None: the Membership page lists 'No Cost Membership'.",
+ "supplier_fee": "Not stated. Neither the Membership page nor the Vendors page gives a supplier fee figure; the agreements and the supplier orientation slides linked there were not opened.",
+ "quotes": [
+  {
+   "text": "No Cost Membership",
+   "link": "https://www.txshare.org/membership"
+  },
+  {
+   "text": "Who can participate? Counties",
+   "link": "https://www.txshare.org/membership"
+  },
+  {
+   "text": "Incorporated cities, municipalities, towns, or villages",
+   "link": "https://www.txshare.org/membership"
+  },
+  {
+   "text": "Authorities, districts or other political subdivisions of the state",
+   "link": "https://www.txshare.org/membership"
+  },
+  {
+   "text": "Non-profit organizations providing governmental services",
+   "link": "https://www.txshare.org/membership"
+  },
+  {
+   "text": "Simply click on the contract to download the membership Interlocal Agreement, fill it out",
+   "link": "https://www.txshare.org/membership"
+  },
+  {
+   "text": "Download a New TXShare Member Interlocal Agreement",
+   "link": "https://www.txshare.org/vendors"
+  }
+ ],
+ "documents_linked_not_opened": [
+  {
+   "name": "Membership Interlocal Agreement (Membership page)",
+   "link": "https://www.txshare.org/getContentAsset/4ba4a6e7-726a-48a5-a965-dcdd68bdba4d/dfc3d011-8f63-43f6-9ed8-4b444333a1d0/TXShare_ILA_Final_110426.pdf"
+  },
+  {
+   "name": "Master Interlocal Purchasing Agreement, Rev Sept 2026 (Vendors page)",
+   "link": "https://www.txshare.org/getContentAsset/917b86d8-d7cc-4e96-84cb-449ef796abb9/dfc3d011-8f63-43f6-9ed8-4b444333a1d0/TXShare-Master-Interlocal-Purchasing-Agreement-Rev-Sept-2026.pdf"
+  }
+ ],
+ "note": "Both pages show their content as pictures; read from the screen on 2026-12-26."
+}

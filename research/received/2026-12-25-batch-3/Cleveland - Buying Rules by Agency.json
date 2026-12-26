@@ -1,0 +1,635 @@
+{
+ "metro": "Cleveland",
+ "read_date": "2026-12-26",
+ "federal_and_state": [
+  {
+   "layer": "Federal",
+   "covers": "No quotes needed",
+   "rule": "$15,000 or less. An agency may certify its own limit up to $50,000 each year, in writing, if it meets the rule's conditions and state or local law allows it.",
+   "citation": "2 CFR 200.320(a)(1); amount from FAR 2.101, effective October 1, 2025",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.320"
+  },
+  {
+   "layer": "Federal",
+   "covers": "Quotes",
+   "rule": "Above $15,000 to $350,000: price or rate quotes from an adequate number of qualified sources",
+   "citation": "2 CFR 200.320(a)(2); amount from FAR 2.101",
+   "link": "https://www.federalregister.gov/documents/2025/08/27/2025-16412/"
+  },
+  {
+   "layer": "Federal",
+   "covers": "Formal",
+   "rule": "Above $350,000: public notice and formal competition",
+   "citation": "2 CFR 200.320(b)",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.320"
+  },
+  {
+   "layer": "Federal",
+   "covers": "Contracts already in place",
+   "rule": "Agencies are encouraged to use intergovernmental and inter-entity agreements, and documented use of them meets the federal competition rules",
+   "citation": "2 CFR 200.318(e)",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.318"
+  },
+  {
+   "layer": "Federal",
+   "covers": "When it applies",
+   "rule": "Only when the purchase uses federal grant money, including money passed through a state. The agency follows its own written rules and the federal ones, so the stricter line decides.",
+   "citation": "2 CFR 200.318(a)",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.318"
+  },
+  {
+   "layer": "Ohio",
+   "covers": "Cities (public service departments)",
+   "rule": "Formal bids above $79,568 in 2026. The figure rises 3% each January 1. A city charter can set different rules. No state quotes step.",
+   "citation": "R.C. 735.05 and 9.17, version of September 30, 2025",
+   "link": "https://codes.ohio.gov/ohio-revised-code/section-735.05"
+  },
+  {
+   "layer": "Ohio",
+   "covers": "Counties",
+   "rule": "Formal bids above $79,568 in 2026. The figure rises 3% each January 1. Emergency buys under $125,000 need three informal estimates and a unanimous vote.",
+   "citation": "R.C. 307.86 and 9.17, version of September 30, 2025",
+   "link": "https://codes.ohio.gov/ohio-revised-code/section-307.86"
+  },
+  {
+   "layer": "Ohio",
+   "covers": "Villages",
+   "rule": "Formal bids above $79,568 in 2026.",
+   "citation": "R.C. 731.14 and 9.17",
+   "link": "https://codes.ohio.gov/ohio-revised-code/section-731.14"
+  },
+  {
+   "layer": "Ohio",
+   "covers": "School districts",
+   "rule": "Building, repair and demolition work needs bids above $79,568 in 2026. No state limit was found for ordinary goods and services, so board policy decides. School buses need bids at any price.",
+   "citation": "R.C. 3313.46(A) and 3327.08",
+   "link": "https://codes.ohio.gov/ohio-revised-code/section-3313.46"
+  },
+  {
+   "layer": "Ohio",
+   "covers": "All local buyers: co-ops",
+   "rule": "Joint purchasing programs and other governments' contracts may be used if they came from a public solicitation. Once a buyer has its own bids, the program price must be lower on the same terms. State contracts are open after a filing with the state. Construction services are excluded.",
+   "citation": "R.C. 9.48 and 125.04",
+   "link": "https://codes.ohio.gov/ohio-revised-code/section-9.48"
+  },
+  {
+   "layer": "To check in the state record",
+   "covers": "Ohio",
+   "rule": "The 2026 figure of $79,568 was seen only in a search result. It fits the law: $75,000 raised 3% twice is $79,567.50.",
+   "citation": "Checked December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/oh"
+  },
+  {
+   "layer": "To check in the state record",
+   "covers": "Ohio",
+   "rule": "The limit rises again on January 1, 2027. Three percent more is about $81,955, but no official figure was found.",
+   "citation": "Checked December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/oh"
+  },
+  {
+   "layer": "To check in the state record",
+   "covers": "Ohio",
+   "rule": "Regional transit authorities have their own bid law (R.C. 306.43), with a version dated September 23, 2026. It was not read, because the state code site bars automated reading.",
+   "citation": "Checked December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/oh"
+  },
+  {
+   "layer": "To check in the state record",
+   "covers": "Ohio",
+   "rule": "School districts have a dollar limit only for building and repair work, not for goods.",
+   "citation": "Checked December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/oh"
+  }
+ ],
+ "agencies": [
+  {
+   "metro": "Cleveland",
+   "agency": "City of Cleveland",
+   "type": "city",
+   "county": "Cuyahoga",
+   "completeness": "Partial",
+   "contracts_it_can_use": "Not found",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": 1000,
+   "no_quote_rule": "Up to $1,000 the Commissioner may buy without competition at the best price obtainable.",
+   "quote_rule": "From $1,000 to $50,000, a minimum of three bidders.",
+   "formal_bid_starts_at": 50000,
+   "formal_rule": "Sealed bids are required above $50,000.",
+   "elected_or_board_approval_above": null,
+   "who_approves": "The Board of Control must approve every contract award. The page gives no council dollar line.",
+   "exceptions": "Not found",
+   "local_preference": "Not found",
+   "local_document_on_federal_money": "Not found",
+   "state_rule": "Ohio cities need formal bids above $79,568 in 2026, rising 3% each January. A city charter can set different rules. The state sets no quotes step. Buyers may use joint purchasing programs and other governments' contracts that came from a public solicitation, plus state contracts (R.C. 9.48 and 125.04).",
+   "which_rule_decides_local_money": "Local rule: its $50,000 formal limit is stricter than the state's $79,568.",
+   "with_federal_grant_money": "Quotes above $1,000: the local rule is stricter than the federal $15,000. Formal at about $50,000: stricter than the federal $350,000.",
+   "document_title": "Bidding Process, Division of Purchases and Supplies",
+   "document_number": "",
+   "effective_or_revision_date": "undated web page, read December 2026",
+   "source_link": "https://www.clevelandohio.gov/city-hall/departments/finance/divisions/purchases-supplies/bidding-process",
+   "read_date": "2026-12-26",
+   "pages_cited": "web page",
+   "not_confirmed": [
+    "co-op rules",
+    "council approval amount",
+    "local preference",
+    "federal money"
+   ],
+   "notes": "This is the city's own web page. The city code is on a host not opened here.",
+   "document_has_personal_details": false,
+   "exact_quotes": [
+    {
+     "topic": "No-quote limit",
+     "section": "Purchases Not Exceeding $1,000",
+     "page": "web page",
+     "text": "is authorized to procure these items by non-competitive purchase for the best price obtainable.",
+     "link": "https://www.clevelandohio.gov/city-hall/departments/finance/divisions/purchases-supplies/bidding-process"
+    },
+    {
+     "topic": "Quotes",
+     "section": "Purchases Not Exceeding $50,000",
+     "page": "web page",
+     "text": "will be based on a minimum of three (3) bidders.",
+     "link": "https://www.clevelandohio.gov/city-hall/departments/finance/divisions/purchases-supplies/bidding-process"
+    },
+    {
+     "topic": "Formal bid",
+     "section": "Purchases Exceeding $50,000",
+     "page": "web page",
+     "text": "Bids must be submitted in a sealed envelope.",
+     "link": "https://www.clevelandohio.gov/city-hall/departments/finance/divisions/purchases-supplies/bidding-process"
+    },
+    {
+     "topic": "Who approves",
+     "section": "B-7 Award of Contract",
+     "page": "web page",
+     "text": "No contract shall be awarded without the approval of the Board of Control.",
+     "link": "https://www.clevelandohio.gov/city-hall/departments/finance/divisions/purchases-supplies/bidding-process"
+    }
+   ],
+   "save_by_hand": [
+    {
+     "link": "https://codelibrary.amlegal.com/codes/cleveland/latest/cleveland_oh/0-0-0-5813",
+     "reason": "code host not read by automated tools"
+    }
+   ]
+  },
+  {
+   "metro": "Cleveland",
+   "agency": "Cuyahoga County",
+   "type": "county",
+   "county": "Cuyahoga",
+   "completeness": "Rules not found",
+   "contracts_it_can_use": "Not found",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": null,
+   "no_quote_rule": "Not found",
+   "quote_rule": "Not found",
+   "formal_bid_starts_at": null,
+   "formal_rule": "Not found",
+   "elected_or_board_approval_above": null,
+   "who_approves": "Not found",
+   "exceptions": "Not found",
+   "local_preference": "Not found",
+   "local_document_on_federal_money": "Not found",
+   "state_rule": "Ohio counties need formal bids above $79,568 in 2026, rising 3% each January. The state sets no quotes step. Buyers may use joint purchasing programs and other governments' contracts that came from a public solicitation, plus state contracts (R.C. 9.48 and 125.04).",
+   "which_rule_decides_local_money": "Not settled: the local formal limit was not found. State law sets the line at $79,568, and the agency may be stricter.",
+   "with_federal_grant_money": "Can't be worked out until the local limits are found. Federal lines: quotes above $15,000, formal above $350,000.",
+   "document_title": "County Code Chapter 501: Contracts and Purchasing Procedures",
+   "document_number": "",
+   "effective_or_revision_date": "",
+   "source_link": "https://cuyahogacounty.gov/code/titles/title-5-contracts-and-purchasing/chapter-501-contracts-and-purchasing-procedures",
+   "read_date": "2026-12-26",
+   "pages_cited": "",
+   "not_confirmed": [
+    "no-quote limit",
+    "quote rules",
+    "formal bid limit",
+    "who approves",
+    "co-op rules"
+   ],
+   "notes": "Not read. The county site rejected the automated request, so its pages were not opened. Open and save by hand.",
+   "document_has_personal_details": false,
+   "exact_quotes": [],
+   "save_by_hand": [
+    {
+     "link": "https://cuyahogacounty.gov/code/titles/title-5-contracts-and-purchasing/chapter-501-contracts-and-purchasing-procedures",
+     "reason": "site refused the automated request"
+    },
+    {
+     "link": "https://cuyahogacounty.gov/code/titles/title-5-contracts-and-purchasing/chapter-503-small-business-enterprise-program-policies-and-procedures",
+     "reason": "site refused the automated request"
+    },
+    {
+     "link": "https://www.cuyahogacounty.gov/code/titles/title-5-contracts-and-purchasing/chapter-507-risk-management-procedures",
+     "reason": "site refused the automated request"
+    },
+    {
+     "link": "https://it.cuyahogacounty.gov/code/titles/title-5-contracts-and-purchasing",
+     "reason": "site refused the automated request"
+    }
+   ]
+  },
+  {
+   "metro": "Cleveland",
+   "agency": "Cleveland Metropolitan School District",
+   "type": "school district",
+   "county": "Cuyahoga",
+   "completeness": "Partial",
+   "contracts_it_can_use": "Not found",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": null,
+   "no_quote_rule": "Not found",
+   "quote_rule": "Not found",
+   "formal_bid_starts_at": null,
+   "formal_rule": "Not found",
+   "elected_or_board_approval_above": null,
+   "who_approves": "The Chief Financial Officer must certify funds for every contract. Under $3,000 the CFO may authorize payment without Board ratification.",
+   "exceptions": "Not found",
+   "local_preference": "Not found",
+   "local_document_on_federal_money": "Purchases with federal funds must follow the Uniform Guidance (2 CFR Part 200). No dollar limits are listed.",
+   "state_rule": "Ohio sets no dollar limit for ordinary school goods and services. Only building and repair work has one, at $79,568 in 2026. Board policy decides the rest. Buyers may use joint purchasing programs and other governments' contracts that came from a public solicitation, plus state contracts (R.C. 9.48 and 125.04).",
+   "which_rule_decides_local_money": "Not settled: the local formal limit was not found, and it is the rule that decides.",
+   "with_federal_grant_money": "Can't be worked out until the local limits are found. Federal lines: quotes above $15,000, formal above $350,000.",
+   "document_title": "DJF: Purchasing Procedures",
+   "document_number": "DJF",
+   "effective_or_revision_date": "December 17, 2019",
+   "source_link": "https://www.clevelandmetroschools.org/Page/19854",
+   "read_date": "2026-12-26",
+   "pages_cited": "web page",
+   "not_confirmed": [
+    "no-quote limit",
+    "quote rules",
+    "formal bid limit",
+    "co-op rules"
+   ],
+   "notes": "The policy gives no quote or formal bid amounts. It calls for price quotations on items not put out to bid. Sister policy pages were found but not opened.",
+   "document_has_personal_details": false,
+   "exact_quotes": [
+    {
+     "topic": "Who approves",
+     "section": "DJF, paragraph 2",
+     "page": "web page",
+     "text": "may authorize it to be paid without the ratification or affirmation of the Board",
+     "link": "https://www.clevelandmetroschools.org/Page/19854"
+    },
+    {
+     "topic": "Federal money",
+     "section": "DJF",
+     "page": "web page",
+     "text": "must be conducted in accordance with all applicable Federal, State and local laws.",
+     "link": "https://www.clevelandmetroschools.org/Page/19854"
+    }
+   ],
+   "save_by_hand": []
+  },
+  {
+   "metro": "Cleveland",
+   "agency": "Greater Cleveland Regional Transit Authority",
+   "type": "transit",
+   "county": "Cuyahoga",
+   "completeness": "Partial",
+   "contracts_it_can_use": "Not found",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": null,
+   "no_quote_rule": "Not found",
+   "quote_rule": "Not found",
+   "formal_bid_starts_at": 100000,
+   "formal_rule": "Small purchases are those not exceeding $100,000. Sealed bids or proposals apply above that. The page does not state the second point in dollars; it follows from the small purchase limit.",
+   "elected_or_board_approval_above": null,
+   "who_approves": "Buying follows policies set by the Board of Trustees. A 2017 board presentation says non-competitive purchases above the small purchase limit need Board approval.",
+   "exceptions": "Not found",
+   "local_preference": "Not found",
+   "local_document_on_federal_money": "Not found",
+   "state_rule": "Ohio state law for this kind of agency was not checked. The page covers cities, villages, counties and school districts. Regional transit authorities have their own bid law (R.C. 306.43), which was not read.",
+   "which_rule_decides_local_money": "Local rule: formal at about $100,000. No Ohio state dollar limit for this kind of agency was checked.",
+   "with_federal_grant_money": "Quotes: local start not found; needed above $15,000 at the latest. Formal at about $100,000: stricter than the federal $350,000.",
+   "document_title": "Procurement page",
+   "document_number": "",
+   "effective_or_revision_date": "undated web page, read December 2026",
+   "source_link": "https://www.riderta.com/node/3317",
+   "read_date": "2026-12-26",
+   "pages_cited": "web page",
+   "not_confirmed": [
+    "no-quote limit",
+    "quote rules",
+    "co-op rules",
+    "Board approval amount for competitive contracts"
+   ],
+   "notes": "A 2017 presentation gives the same $100,000 limit and ties it to Ohio R.C. 306.43. Newer versions of that law (2025 and 2026) were found but not read, so check whether the amount has changed.",
+   "document_has_personal_details": false,
+   "exact_quotes": [
+    {
+     "topic": "Formal bid",
+     "section": "Small Purchase Procurements",
+     "page": "web page",
+     "text": "Procurements not exceeding $100,000.",
+     "link": "https://www.riderta.com/node/3317"
+    },
+    {
+     "topic": "Formal bid",
+     "section": "Small Purchases slide",
+     "page": "",
+     "text": "The small purchase limit remains $100,000.00",
+     "link": "https://www.riderta.com/sites/default/files/pdf/presentations/2017-11-14BoardPolicyUpdate.pdf"
+    },
+    {
+     "topic": "Who approves",
+     "section": "Non-Competitive Procurements slide",
+     "page": "",
+     "text": "Board approval above small purchase threshold.",
+     "link": "https://www.riderta.com/sites/default/files/pdf/presentations/2017-11-14BoardPolicyUpdate.pdf"
+    }
+   ],
+   "save_by_hand": []
+  },
+  {
+   "metro": "Cleveland",
+   "agency": "Northeast Ohio Regional Sewer District",
+   "type": "water",
+   "county": "Cuyahoga",
+   "completeness": "Partial",
+   "contracts_it_can_use": "Not found",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": null,
+   "no_quote_rule": "Not found",
+   "quote_rule": "Under $79,568 Purchasing asks vendors for quotations and orders from the lowest and best quoter. No number of quotes is given.",
+   "formal_bid_starts_at": 79568,
+   "formal_rule": "Above $79,568 materials are advertised for bids and services go out by RFP. Bids are opened in public.",
+   "elected_or_board_approval_above": 79568,
+   "who_approves": "The Board of Trustees must authorize materials and services above $79,568.",
+   "exceptions": "Not found",
+   "local_preference": "Not found",
+   "local_document_on_federal_money": "Not found",
+   "state_rule": "Ohio state law for this kind of agency was not checked. The page covers cities, villages, counties and school districts. Regional transit authorities have their own bid law (R.C. 306.43), which was not read.",
+   "which_rule_decides_local_money": "Local rule: formal at about $79,568. No Ohio state dollar limit for this kind of agency was checked.",
+   "with_federal_grant_money": "Quotes: local start not found; needed above $15,000 at the latest. Formal at about $79,568: stricter than the federal $350,000.",
+   "document_title": "Procurement page",
+   "document_number": "",
+   "effective_or_revision_date": "undated web page, read December 2026",
+   "source_link": "https://www.neorsd.org/business-home/procurement/",
+   "read_date": "2026-12-26",
+   "pages_cited": "web page",
+   "not_confirmed": [
+    "no-quote limit",
+    "co-op rules"
+   ],
+   "notes": "",
+   "document_has_personal_details": false,
+   "exact_quotes": [
+    {
+     "topic": "Formal bid",
+     "section": "Doing business with us",
+     "page": "web page",
+     "text": "Materials and services costing more than $79,568 are processed only after the Board of Trustees' authorization.",
+     "link": "https://www.neorsd.org/business-home/procurement/"
+    },
+    {
+     "topic": "Quotes",
+     "section": "Doing business with us",
+     "page": "web page",
+     "text": "lowest and best quoter",
+     "link": "https://www.neorsd.org/business-home/procurement/"
+    }
+   ],
+   "save_by_hand": []
+  }
+ ],
+ "coop_memberships": [],
+ "documents": [
+  {
+   "agency": "City of Cleveland",
+   "document": "Bidding Process, Division of Purchases and Supplies",
+   "date": "undated web page, read December 2026",
+   "link": "https://www.clevelandohio.gov/city-hall/departments/finance/divisions/purchases-supplies/bidding-process",
+   "kind": "Web page",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Cleveland",
+   "document": "Division of Purchases and Supplies page",
+   "date": "",
+   "link": "https://clevelandohio.gov/city-hall/departments/finance/divisions/purchases-supplies",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Cleveland",
+   "document": "Bidding Instructions (older site)",
+   "date": "",
+   "link": "https://www.clevelandohio.gov/CityofCleveland/Home/Government/CityAgencies/Finance/PurchasesSupplies/Bidding-Instructions",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Cleveland",
+   "document": "Contracts Bid Procedure (Cleveland airport)",
+   "date": "",
+   "link": "https://Clevelandairport.com/sites/default/files/Contracts-BidProcedure.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Save by hand. Found by search, not read. The site's reader rules were not checked",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Cleveland",
+   "document": "City code section",
+   "date": "",
+   "link": "https://codelibrary.amlegal.com/codes/cleveland/latest/cleveland_oh/0-0-0-5813",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Code host not read by automated tools",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Cuyahoga County",
+   "document": "County Code Chapter 501: Contracts and Purchasing Procedures",
+   "date": "",
+   "link": "https://cuyahogacounty.gov/code/titles/title-5-contracts-and-purchasing/chapter-501-contracts-and-purchasing-procedures",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Site refused the automated request",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Cuyahoga County",
+   "document": "Chapter 503: Small Business Enterprise Program",
+   "date": "",
+   "link": "https://cuyahogacounty.gov/code/titles/title-5-contracts-and-purchasing/chapter-503-small-business-enterprise-program-policies-and-procedures",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Site refused the automated request",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Cuyahoga County",
+   "document": "Chapter 507: Risk Management Procedures",
+   "date": "",
+   "link": "https://www.cuyahogacounty.gov/code/titles/title-5-contracts-and-purchasing/chapter-507-risk-management-procedures",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Site refused the automated request",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Cuyahoga County",
+   "document": "Title 5: Contracts and Purchasing",
+   "date": "",
+   "link": "https://it.cuyahogacounty.gov/code/titles/title-5-contracts-and-purchasing",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Site refused the automated request",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Cleveland Metropolitan School District",
+   "document": "DJF: Purchasing Procedures",
+   "date": "December 17, 2019",
+   "link": "https://www.clevelandmetroschools.org/Page/19854",
+   "kind": "Web page",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Cleveland Metropolitan School District",
+   "document": "Purchasing policy page 19850",
+   "date": "",
+   "link": "https://www.clevelandmetroschools.org/Page/19850",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Cleveland Metropolitan School District",
+   "document": "Purchasing policy page 19852",
+   "date": "",
+   "link": "https://www.clevelandmetroschools.org/Page/19852",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Cleveland Metropolitan School District",
+   "document": "Purchasing policy page 19853",
+   "date": "",
+   "link": "https://www.clevelandmetroschools.org/Page/19853",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Cleveland Metropolitan School District",
+   "document": "Procurement and purchasing page",
+   "date": "",
+   "link": "https://www.clevelandmetroschools.org/division-of-finance/procurement-purchasing",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Cleveland Metropolitan School District",
+   "document": "CMSD Bid Protest Process",
+   "date": "",
+   "link": "https://www.clevelandmetroschools.org/cms/lib/OH01915844/Centricity/Domain/120/CMSD Bid Protest Process.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Greater Cleveland Regional Transit Authority",
+   "document": "Procurement page",
+   "date": "undated web page, read December 2026",
+   "link": "https://www.riderta.com/node/3317",
+   "kind": "Web page",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Greater Cleveland Regional Transit Authority",
+   "document": "Code of Regulations Update",
+   "date": "November 14, 2017",
+   "link": "https://www.riderta.com/sites/default/files/pdf/presentations/2017-11-14BoardPolicyUpdate.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Greater Cleveland Regional Transit Authority",
+   "document": "Small purchase construction terms",
+   "date": "",
+   "link": "https://www.procurement.riderta.com/sites/default/files/terms/smallpurchaseconstructionterms.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Save by hand. Found by search, not read. The site's reader rules were not checked",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Greater Cleveland Regional Transit Authority",
+   "document": "Non-construction small purchase terms",
+   "date": "",
+   "link": "https://www.procurement.riderta.com/pdf/procurement/terms.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Save by hand. Found by search, not read. The site's reader rules were not checked",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Greater Cleveland Regional Transit Authority",
+   "document": "Ohio R.C. 306.43",
+   "date": "9/23/2026",
+   "link": "https://codes.ohio.gov/assets/laws/revised-code/authenticated/3/306/306.43/9-23-2026/306.43-9-23-2026.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Save by hand. Found by search, not read. Site rules could not be read or bar it (barred)",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Northeast Ohio Regional Sewer District",
+   "document": "Procurement page",
+   "date": "undated web page, read December 2026",
+   "link": "https://www.neorsd.org/business-home/procurement/",
+   "kind": "Web page",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Northeast Ohio Regional Sewer District",
+   "document": "Bids and proposals page",
+   "date": "",
+   "link": "https://www.neorsd.org/business-home/bids/",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Northeast Ohio Regional Sewer District",
+   "document": "Business Opportunity Program page",
+   "date": "",
+   "link": "https://www.neorsd.org/business-home/business-opportunity-program/",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Northeast Ohio Regional Sewer District",
+   "document": "Small Business Enterprise Program policy",
+   "date": "February 2016",
+   "link": "https://www.neorsd.org/wordpress/wp-content/uploads/2017/01/SBE-Policy-rev-02_08_16-1.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Northeast Ohio Regional Sewer District",
+   "document": "Procurement Ethics Policy",
+   "date": "",
+   "link": "https://www.neorsd.org/I_Library.php?SOURCE=library/Procurement%20Ethics%20Policy.pdf&a=download_file&LIBRARY_RECORD_ID=7533",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Northeast Ohio Regional Sewer District",
+   "document": "Ohio R.C. 6119.10",
+   "date": "",
+   "link": "https://codes.ohio.gov/ohio-revised-code/section-6119.10",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Found by search, not read. Site rules could not be read or bar it (barred)",
+   "personal_details": "None seen in the parts read"
+  }
+ ]
+}

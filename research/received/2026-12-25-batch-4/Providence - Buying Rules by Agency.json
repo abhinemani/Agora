@@ -1,0 +1,506 @@
+{
+ "metro": "Providence",
+ "read_date": "2026-12-26",
+ "federal_and_state": [
+  {
+   "layer": "Federal",
+   "covers": "No quotes needed",
+   "rule": "$15,000 or less. An agency may certify its own limit up to $50,000 each year, in writing, if it meets the rule's conditions and state or local law allows it.",
+   "citation": "2 CFR 200.320(a)(1); amount from FAR 2.101, effective October 1, 2025",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.320"
+  },
+  {
+   "layer": "Federal",
+   "covers": "Quotes",
+   "rule": "Above $15,000 to $350,000: price or rate quotes from an adequate number of qualified sources",
+   "citation": "2 CFR 200.320(a)(2); amount from FAR 2.101",
+   "link": "https://www.federalregister.gov/documents/2025/08/27/2025-16412/"
+  },
+  {
+   "layer": "Federal",
+   "covers": "Formal",
+   "rule": "Above $350,000: public notice and formal competition",
+   "citation": "2 CFR 200.320(b)",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.320"
+  },
+  {
+   "layer": "Federal",
+   "covers": "Contracts already in place",
+   "rule": "Agencies are encouraged to use intergovernmental and inter-entity agreements, and documented use of them meets the federal competition rules",
+   "citation": "2 CFR 200.318(e)",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.318"
+  },
+  {
+   "layer": "Federal",
+   "covers": "When it applies",
+   "rule": "Only when the purchase uses federal grant money, including money passed through a state. The agency follows its own written rules and the federal ones, so the stricter line decides.",
+   "citation": "2 CFR 200.318(a)",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.318"
+  },
+  {
+   "layer": "Rhode Island",
+   "covers": "Cities and towns",
+   "rule": "Formal bids above a base of $5,000 for goods and services and $10,000 for construction. Both rise or fall each year with the Boston area price index. The current figures were not found. Local small purchase rules apply below the line.",
+   "citation": "R.I. Gen. Laws 45-55-9 (1992)",
+   "link": "https://webserver.rilegislature.gov/Statutes/TITLE45/45-55/45-55-9.htm"
+  },
+  {
+   "layer": "Rhode Island",
+   "covers": "School districts",
+   "rule": "A town's own school department buys as part of the town. Whether the same limits bind regional school districts was not settled.",
+   "citation": "R.I. Gen. Laws ch. 45-55",
+   "link": "https://webserver.rilegislature.gov/Statutes/TITLE45/45-55/45-55-13.3.htm"
+  },
+  {
+   "layer": "Rhode Island",
+   "covers": "Cities, towns and regional school districts: state contracts",
+   "rule": "They may use state master price agreements if the vendor agrees. No law was found on national co-ops or other governments' contracts.",
+   "citation": "R.I. Gen. Laws 37-2-56",
+   "link": "https://webserver.rilegislature.gov/Statutes/TITLE37/37-2/37-2-56.htm"
+  },
+  {
+   "layer": "To check in the state record",
+   "covers": "Rhode Island",
+   "rule": "The current adjusted dollar figures were not found.",
+   "citation": "Checked December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/ri"
+  },
+  {
+   "layer": "To check in the state record",
+   "covers": "Rhode Island",
+   "rule": "A 2026 bill (H 7224) would raise the bases to $25,000 for construction and $10,000 for other purchases. The state's page shows it only as introduced and sent to committee.",
+   "citation": "Checked December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/ri"
+  },
+  {
+   "layer": "Massachusetts",
+   "covers": "Cities, towns and counties",
+   "rule": "Sound business practices below $10,000. Three written quotes from $10,000 to $50,000. Sealed bids or proposals above $50,000.",
+   "citation": "M.G.L. c. 30B, s. 4; read December 26, 2026",
+   "link": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleIII/Chapter30B/Section4"
+  },
+  {
+   "layer": "Massachusetts",
+   "covers": "City, town and regional school districts",
+   "rule": "Sound business practices below $10,000. Three written quotes from $10,000 to $100,000. Sealed bids or proposals above $100,000.",
+   "citation": "M.G.L. c. 30B, s. 4; read December 26, 2026",
+   "link": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleIII/Chapter30B/Section4"
+  },
+  {
+   "layer": "Massachusetts",
+   "covers": "Cities, towns, counties and schools",
+   "rule": "May buy from state contracts and from GSA schedules open to local governments.",
+   "citation": "M.G.L. c. 30B, s. 1(c) and 1(f); read December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/ma"
+  },
+  {
+   "layer": "Massachusetts",
+   "covers": "Cities, towns, counties and schools",
+   "rule": "May join cooperative agreements for supplies only, when the lead agency ran a full and open competition.",
+   "citation": "M.G.L. c. 30B, s. 22; read December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/ma"
+  },
+  {
+   "layer": "Massachusetts",
+   "covers": "To check in the state record",
+   "rule": "The rules page says the start date of the current $50,000 and $100,000 limits is not confirmed.",
+   "citation": "Read December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/ma"
+  },
+  {
+   "layer": "Massachusetts",
+   "covers": "To check in the state record",
+   "rule": "House Bill 5131 was still in House Ways and Means when its page was last read, on a copy from October 23, 2026. The statute page read December 26, 2026 still shows $50,000 and $100,000.",
+   "citation": "Read December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/ma"
+  }
+ ],
+ "agencies": [
+  {
+   "metro": "Providence",
+   "agency": "City of Providence",
+   "type": "city",
+   "county": "Providence (RI)",
+   "completeness": "Partial",
+   "contracts_it_can_use": "Not found",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": null,
+   "no_quote_rule": "Not found",
+   "quote_rule": "Not found",
+   "formal_bid_starts_at": null,
+   "formal_rule": "Not found",
+   "elected_or_board_approval_above": null,
+   "who_approves": "Department directors take a bid recommendation to the Board of Contract and Supply for approval. No dollar line is shown on the pages read.",
+   "exceptions": "Not found",
+   "local_preference": "Not found",
+   "local_document_on_federal_money": "Not found",
+   "state_rule": "Rhode Island needs formal bids above a 1992 base of $5,000 for goods and services, adjusted each year to the Boston price index. The current figure was not found. State price agreements are open; national co-ops are not covered in law.",
+   "which_rule_decides_local_money": "Not settled: the local formal limit was not found, and it is the rule that decides.",
+   "with_federal_grant_money": "Can't be worked out until the local limits are found. Federal lines: quotes above $15,000, formal above $350,000.",
+   "document_title": "Purchasing policies page (points to the Code of Ordinances, Chapter 21, Article II, Contracts, Purchases and Sales)",
+   "document_number": "",
+   "effective_or_revision_date": "2022-08-09",
+   "source_link": "https://www.providenceri.gov/purchasing/policies/",
+   "read_date": "2026-12-26",
+   "pages_cited": "",
+   "not_confirmed": [
+    "no-quote limit",
+    "quote rules",
+    "formal bid limit",
+    "co-op rules",
+    "dollar limits: they sit in the city code, not opened"
+   ],
+   "notes": "The city's own pages give no dollar limits. The limits are in the city code on Municode, which has to be opened by hand.",
+   "document_has_personal_details": false,
+   "exact_quotes": [
+    {
+     "topic": "Who approves",
+     "section": "How to Submit a Bid",
+     "page": "",
+     "text": "Department Directors then share their bid recommendation with the Board of Contract and Supply and ask for their approval.",
+     "link": "https://www.providenceri.gov/purchasing/how-to-submit-a-bid/"
+    }
+   ],
+   "save_by_hand": [
+    {
+     "link": "https://library.municode.com/ri/providence/codes/code_of_ordinances?nodeId=PTIICOOR_CH21REFI_ARTIICOPUSA",
+     "reason": "Municode is a code site we do not open"
+    },
+    {
+     "link": "https://library.municode.com/ri/providence/codes/code_of_ordinances?nodeId=PTIHORUCH_ARTXIIGEPR_1206PRACCOIN",
+     "reason": "Municode is a code site we do not open"
+    }
+   ]
+  },
+  {
+   "metro": "Providence",
+   "agency": "City of Warwick",
+   "type": "city",
+   "county": "Kent (RI)",
+   "completeness": "Rules not found",
+   "contracts_it_can_use": "Not found",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": null,
+   "no_quote_rule": "Not found",
+   "quote_rule": "Not found",
+   "formal_bid_starts_at": null,
+   "formal_rule": "Not found",
+   "elected_or_board_approval_above": null,
+   "who_approves": "Not found",
+   "exceptions": "Not found",
+   "local_preference": "Not found",
+   "local_document_on_federal_money": "Not found",
+   "state_rule": "Rhode Island needs formal bids above a 1992 base of $5,000 for goods and services, adjusted each year to the Boston price index. The current figure was not found. State price agreements are open; national co-ops are not covered in law.",
+   "which_rule_decides_local_money": "Not settled: the local formal limit was not found, and it is the rule that decides.",
+   "with_federal_grant_money": "Can't be worked out until the local limits are found. Federal lines: quotes above $15,000, formal above $350,000.",
+   "document_title": "",
+   "document_number": "",
+   "effective_or_revision_date": "",
+   "source_link": "",
+   "read_date": "2026-12-26",
+   "pages_cited": "",
+   "not_confirmed": [
+    "no-quote limit",
+    "quote rules",
+    "formal bid limit",
+    "who approves",
+    "co-op rules",
+    "the purchasing ordinance or policy"
+   ],
+   "notes": "Search showed only two purchasing ordinance changes and a bid file. Neither shows the main limits by title. Not opened.",
+   "document_has_personal_details": false,
+   "exact_quotes": [],
+   "save_by_hand": []
+  },
+  {
+   "metro": "Providence",
+   "agency": "City of Fall River",
+   "type": "city",
+   "county": "Bristol (MA)",
+   "completeness": "Complete",
+   "contracts_it_can_use": "Massachusetts statewide contracts, with the contract number and category on the purchase order.",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": 10000,
+   "no_quote_rule": "Under $10,000: sound business practices, no quotes required. Under $500 a department head can buy with a requisition.",
+   "quote_rule": "$10,000 to $50,000: written quotes from at least three. Public works construction under $10,000 also asks for written quotes.",
+   "formal_bid_starts_at": 50000,
+   "formal_rule": "$50,000 or more: sealed bid or sealed proposal.",
+   "elected_or_board_approval_above": null,
+   "who_approves": "Emergency purchases need written approval from the Purchasing Agent or Mayor. No council dollar line is shown.",
+   "exceptions": "Emergency purchases, with written approval.",
+   "local_preference": "Not found",
+   "local_document_on_federal_money": "Not found",
+   "state_rule": "Three written quotes are needed from $10,000 to $50,000. Sealed bids or proposals are required above $50,000. State contracts and federal GSA schedules open to local governments count as compliant. Cooperative agreements cover supplies only (chapter 30B, section 22).",
+   "which_rule_decides_local_money": "State and local rules match: formal at about $50,000. Below that, the local quote and approval rules decide.",
+   "with_federal_grant_money": "Quotes above $10,000: the local rule is stricter than the federal $15,000. Formal at about $50,000: stricter than the federal $350,000.",
+   "document_title": "Purchasing Policies and Procedures (web page)",
+   "document_number": "",
+   "effective_or_revision_date": "",
+   "source_link": "https://fallriverma.gov/departments/city_administration/purchasing/resources/policies_and_procedures.php",
+   "read_date": "2026-12-26",
+   "pages_cited": "",
+   "not_confirmed": [],
+   "notes": "The page has no date. Bids of $100,000 or more must also be advertised in the state Goods and Services Bulletin.",
+   "document_has_personal_details": false,
+   "exact_quotes": [
+    {
+     "topic": "Formal bid",
+     "section": "Purchases $50,000 or more",
+     "page": "",
+     "text": "Purchases $50,000 or more require a sealed bid or sealed proposal process",
+     "link": "https://fallriverma.gov/departments/city_administration/purchasing/resources/policies_and_procedures.php"
+    },
+    {
+     "topic": "No-quote limit",
+     "section": "Purchases less than $10,000",
+     "page": "",
+     "text": "must use Sound business practices",
+     "link": "https://fallriverma.gov/departments/city_administration/purchasing/resources/policies_and_procedures.php"
+    },
+    {
+     "topic": "Quotes",
+     "section": "Purchases between $10,000 and $50,000",
+     "page": "",
+     "text": "no fewer than 3 persons",
+     "link": "https://fallriverma.gov/departments/city_administration/purchasing/resources/policies_and_procedures.php"
+    },
+    {
+     "topic": "Formal bid",
+     "section": "The Bid Process",
+     "page": "",
+     "text": "Contracts estimated to be $100,000 or more must be advertised in the Goods and Services Bulletin",
+     "link": "https://fallriverma.gov/departments/city_administration/purchasing/resources/bid_process.php"
+    }
+   ],
+   "save_by_hand": []
+  },
+  {
+   "metro": "Providence",
+   "agency": "Providence Public Schools",
+   "type": "school district",
+   "county": "Providence (RI)",
+   "completeness": "Rules not found",
+   "contracts_it_can_use": "Not found",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": null,
+   "no_quote_rule": "Not found",
+   "quote_rule": "Not found",
+   "formal_bid_starts_at": null,
+   "formal_rule": "Not found",
+   "elected_or_board_approval_above": null,
+   "who_approves": "Not found",
+   "exceptions": "Not found",
+   "local_preference": "Not found",
+   "local_document_on_federal_money": "Not found",
+   "state_rule": "A town's school department follows the town's limits, from a 1992 base of $5,000 adjusted each year. Whether they bind regional school districts was not settled. State price agreements are open.",
+   "which_rule_decides_local_money": "Not settled: the local formal limit was not found, and it is the rule that decides.",
+   "with_federal_grant_money": "Can't be worked out until the local limits are found. Federal lines: quotes above $15,000, formal above $350,000.",
+   "document_title": "Bids and Contracts page",
+   "document_number": "",
+   "effective_or_revision_date": "",
+   "source_link": "https://www.providenceschools.org/Page/4633",
+   "read_date": "2026-12-26",
+   "pages_cited": "",
+   "not_confirmed": [
+    "no-quote limit",
+    "quote rules",
+    "formal bid limit",
+    "who approves",
+    "co-op rules",
+    "a purchasing policy or manual"
+   ],
+   "notes": "Search showed only bid documents and the bids page, no purchasing policy. Nothing was opened. City purchasing pages may also apply.",
+   "document_has_personal_details": false,
+   "exact_quotes": [],
+   "save_by_hand": []
+  },
+  {
+   "metro": "Providence",
+   "agency": "Rhode Island Public Transit Authority",
+   "type": "transit",
+   "county": " (RI)",
+   "completeness": "Partial",
+   "contracts_it_can_use": "Old policy: use the State's Master Pricing Agreement list to the fullest extent.",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": null,
+   "no_quote_rule": "Old policy: up to $250 without quotes. Repealed in 2017.",
+   "quote_rule": "Old policy: over $250, quotes from at least three vendors; over $1,000, written confirmation of all offers. Repealed in 2017.",
+   "formal_bid_starts_at": null,
+   "formal_rule": "Old policy: competitive sealed bids over $5,000 ($10,000 for construction). It was repealed as a state regulation on April 17, 2017, so do not use this as the current limit. The current limit was not found.",
+   "elected_or_board_approval_above": null,
+   "who_approves": "Old policy: the General Manager could approve purchases; those above $25,000 went to the Board of Directors.",
+   "exceptions": "Not found",
+   "local_preference": "Old policy: no in-state or local preference, though its Appendix C says to ask local vendors for small purchases whenever possible.",
+   "local_document_on_federal_money": "Old policy: transit capital grants normally need a 15 to 20 percent match. No federal dollar thresholds.",
+   "state_rule": "Rhode Island state law for this kind of agency was not checked. The page covers cities, towns and school districts. County rules were not confirmed.",
+   "which_rule_decides_local_money": "Not settled: the local formal limit was not found, and it is the rule that decides.",
+   "with_federal_grant_money": "Can't be worked out until the local limits are found. Federal lines: quotes above $15,000, formal above $350,000.",
+   "document_title": "Procurement Policy Statement (repealed as a state regulation in 2017)",
+   "document_number": "",
+   "effective_or_revision_date": "2017-03-16",
+   "source_link": "https://risos-apa-production-public.s3.amazonaws.com/RIPTA/8516.pdf",
+   "read_date": "2026-12-26",
+   "pages_cited": "",
+   "not_confirmed": [
+    "the current procurement policy and its limits"
+   ],
+   "notes": "The number fields are left empty on purpose because the only policy found was repealed on April 17, 2017 (state register page, inactive).",
+   "document_has_personal_details": false,
+   "exact_quotes": [
+    {
+     "topic": "Formal bid",
+     "section": "Section A, Competitive Sealed Bids",
+     "page": "",
+     "text": "Contracts that exceed $5,000 ($10,000 for construction) must be awarded by competitive sealed bidding.",
+     "link": "https://risos-apa-production-public.s3.amazonaws.com/RIPTA/8516.pdf"
+    },
+    {
+     "topic": "No-quote limit",
+     "section": "Section C, Small Purchases",
+     "page": "",
+     "text": "Procurements which do not exceed $250.00 may be accomplished without securing competitive quotations.",
+     "link": "https://risos-apa-production-public.s3.amazonaws.com/RIPTA/8516.pdf"
+    }
+   ],
+   "save_by_hand": []
+  }
+ ],
+ "coop_memberships": [],
+ "documents": [
+  {
+   "agency": "City of Providence",
+   "document": "Purchasing policies page (points to the Code of Ordinances, Chapter 21, Article II, Contracts, Purchases and Sales)",
+   "date": "2022-08-09",
+   "link": "https://www.providenceri.gov/purchasing/policies/",
+   "kind": "Web page",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Providence",
+   "document": "How to Submit a Bid",
+   "date": "2024-03-05",
+   "link": "https://www.providenceri.gov/purchasing/how-to-submit-a-bid/",
+   "kind": "Web page",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Providence",
+   "document": "Code of Ordinances, Chapter 21, Article II, Contracts, Purchases and Sales",
+   "date": "",
+   "link": "https://library.municode.com/ri/providence/codes/code_of_ordinances?nodeId=PTIICOOR_CH21REFI_ARTIICOPUSA",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Municode is a code site we do not open",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Providence",
+   "document": "Home Rule Charter, section 1206",
+   "date": "",
+   "link": "https://library.municode.com/ri/providence/codes/code_of_ordinances?nodeId=PTIHORUCH_ARTXIIGEPR_1206PRACCOIN",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Municode is a code site we do not open",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Warwick",
+   "document": "PCO 35-17, purchasing, bidder list update",
+   "date": "2017",
+   "link": "https://www.warwickri.gov/sites/g/files/vyhlif12206/f/agendas/pco-35-17_purchasing_update_bidder_list_0.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Save by hand. Found by search, not read. The site's reader rules were not checked",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Warwick",
+   "document": "PCO 6-16, purchasing, good standing certificate",
+   "date": "2016",
+   "link": "https://www.warwickri.gov/sites/g/files/vyhlif12206/f/agendas/pco-6-16_purchasing_good_standing_cert.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Save by hand. Found by search, not read. The site's reader rules were not checked",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Fall River",
+   "document": "Purchasing Policies and Procedures (web page)",
+   "date": "",
+   "link": "https://fallriverma.gov/departments/city_administration/purchasing/resources/policies_and_procedures.php",
+   "kind": "Web page",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Fall River",
+   "document": "Bid Process",
+   "date": "",
+   "link": "https://fallriverma.gov/departments/city_administration/purchasing/resources/bid_process.php",
+   "kind": "Web page",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Fall River",
+   "document": "Purchasing department page",
+   "date": "",
+   "link": "https://fallriverma.gov/departments/city_administration/purchasing/",
+   "kind": "Web page",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Fall River",
+   "document": "Sustainable Purchasing Policy",
+   "date": "",
+   "link": "https://fallriverma.gov/Document%20Center/Departments/City%20Administration/Purchasing/Sustainable_Purchasing_Policy.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Fall River",
+   "document": "Minority Business Enterprise Program and Policy",
+   "date": "",
+   "link": "https://fallriverma.gov/departments/city_administration/purchasing/resources/minority_business_enterprise_program_and_policy.php",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Providence Public Schools",
+   "document": "Bids and Contracts page",
+   "date": "",
+   "link": "https://www.providenceschools.org/Page/4633",
+   "kind": "Web page",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Providence Public Schools",
+   "document": "Archive Bids and Contracts",
+   "date": "",
+   "link": "https://www.providenceschools.org/about-us/bids-contracts/archive-bids-and-contracts",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Found by search, not read. The site's reader rules were not checked",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Rhode Island Public Transit Authority",
+   "document": "Procurement Policy Statement (repealed as a state regulation in 2017)",
+   "date": "2017-03-16",
+   "link": "https://risos-apa-production-public.s3.amazonaws.com/RIPTA/8516.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Rhode Island Public Transit Authority",
+   "document": "State register page for the policy (inactive, repealed 04/17/2017)",
+   "date": "2017-04-17",
+   "link": "https://rules.sos.ri.gov/regulations/part/840-XXX-XX-1309",
+   "kind": "Web page",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  }
+ ]
+}

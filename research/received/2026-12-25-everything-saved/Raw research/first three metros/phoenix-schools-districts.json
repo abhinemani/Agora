@@ -1,0 +1,1451 @@
+[
+ {
+  "metro": "Phoenix",
+  "agency": "Arizona school district rules (statewide)",
+  "type": "other",
+  "county": "Statewide",
+  "doc_title": "FY 2025 Uniform System of Financial Records (USFR) Compliance Questionnaire, Procurement section, with A.R.S. 15-213",
+  "doc_url": "https://www.azauditor.gov/sites/default/files/2025-09/FY_2025_USFR_Compliance_Questionnaire.pdf",
+  "doc_date": "Revised July 2025 (revised 7/25)",
+  "doc_number": "A.R.S. 15-213; A.A.C. R7-2-1001 and following",
+  "read_date": "2026-12-25",
+  "no_quote_limit": "Under $10,000: the state questionnaire asks for quotes only from $10,000 up. A district may set a lower limit.",
+  "quotes_rule": "$10,000 to under $100,000: at least 3 written quotes, following the USFR guidelines",
+  "formal_rule": "Over $100,000, for one purchase or added up: must be properly procured under the State Board of Education rules (invitation for bids, request for proposals or qualifications). The statute ties the limit to the amounts in A.R.S. 41-2535.",
+  "approver": "The governing board must approve every sole-source purchase before it is made, and must authorize use of federal GSA schedule contracts in writing. The documents read set no general dollar level for board approval; each district sets its own.",
+  "coops": "Yes. (1) School co-op contracts: the district must be a member of the co-op. (2) A lead district's contract: the district must have been listed as a member in the solicitation, or show that its purchases would not materially raise the volume in the original solicitation. (3) Before use, the district must do due diligence on each co-op or lead-district contract, and prepare a written determination for specified professional services, construction, construction services or materials bought through a school co-op. (4) Federal GSA contracts: allowed without following the state procurement rules if the board determines in writing that the price is no higher than the GSA price, the contractor agrees in writing to extend it, the order names the federal contract, and it is cost effective.",
+  "exceptions": "Sole source: board approval first and a written determination kept on file. Emergency: signed written statement on the basis, the contractor chosen and why the price was reasonable. Construction up to $150,000 can use the simplified school construction program.",
+  "local_preference": "Not found in the parts read (questionnaire procurement items; A.R.S. 15-213 A, B, K, O and Q)",
+  "federal_rule": "Not found in the parts read",
+  "note": "These limits apply to every Arizona school district in this file. The questionnaire is the state audit checklist, so it states what auditors test. The text of the rules themselves (A.A.C. R7-2-1001 and following) could not be read: the Secretary of State's PDF is current to December 31, 2025, but Article 10 lies beyond the part the reader can open. The newest USFR manual (issued June 30, 2026) was found; the part reached did not include its purchasing guidelines, which the questionnaire cites at pages VI-G-9 through 11. An older vendor guide still posted by Chandler Unified shows oral quotes from $10,000 to $50,000; the July 2025 state questionnaire asks for written quotes from $10,000.",
+  "personal_info": false,
+  "quotes": [
+   {
+    "topic": "Quotes",
+    "section": "USFR Compliance Questionnaire, PRO01",
+    "page": "19",
+    "text": "The District requested at least 3 written quotes for purchases costing at least $10,000 but less than $100,000 and followed the guidelines prescribed by the USFR."
+   },
+   {
+    "topic": "Formal bid",
+    "section": "USFR Compliance Questionnaire, PRO02",
+    "page": "19",
+    "text": "The District properly procured expenditures that individually or cumulatively totaled over $100,000."
+   },
+   {
+    "topic": "Formal bid",
+    "section": "A.R.S. 15-213(A)(1)",
+    "page": "web page",
+    "text": "The rules shall specify the total cost of a procurement that is subject to invitations for bids, requests for proposals and requests for clarification, using the aggregate dollar amount limits for procurements prescribed in section 41-2535."
+   },
+   {
+    "topic": "Formal bid",
+    "section": "A.R.S. 15-213(A)(2)",
+    "page": "web page",
+    "text": "The state board of education shall adopt rules for procurements involving construction not exceeding $150,000, which shall be known as the simplified school construction procurement program."
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "USFR Compliance Questionnaire, PRO18",
+    "page": "22",
+    "text": "The District used only school district purchasing cooperatives contracts from cooperatives it was a member of or used only lead district contracts that it was listed as a member of in the solicitation or ensured its additional purchases would not have materially increased the volume stated in the original solicitation."
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "USFR Compliance Questionnaire, PRO19",
+    "page": "22",
+    "text": "The District performed due diligence to support the use of each cooperative or lead district contract the District made purchases from during the audit period."
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "USFR Compliance Questionnaire, PRO20",
+    "page": "23",
+    "text": "The District prepared written determinations for any specified professional services, construction, construction services, or materials purchased through a school purchasing cooperative."
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "USFR Compliance Questionnaire, PRO26",
+    "page": "24",
+    "text": "For purchases the District made from General Services Administration (GSA) schedules 70-IT and 84-Law Enforcement, the governing board first authorized the contracts in writing."
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "A.R.S. 15-213(K)",
+    "page": "web page",
+    "text": "The governing board or governing body may authorize purchases under a current contract for materials or services without complying with the requirements of the procurement rules adopted by the state board of education if the governing board or governing body determines in writing that all of the following apply: 1. The price for materials or services is equal to or less than the contractor's current federal supply contract price with the general services administration. 2. The contractor has indicated in writing that the contractor is willing to extend the current federal supply contract pricing, terms and conditions to the school district or charter school. 3. The purchase order adequately identifies the federal supply contract on which the order is based. 4. The purchase contract is cost effective and is in the best interests of the school district or charter school."
+   },
+   {
+    "topic": "Who approves",
+    "section": "USFR Compliance Questionnaire, PRO23",
+    "page": "23",
+    "text": "The District's governing board approved all sole-source procurements before any purchases were made, and the written determinations were retained in the procurement files."
+   },
+   {
+    "topic": "Exceptions",
+    "section": "USFR Compliance Questionnaire, PRO22",
+    "page": "23",
+    "text": "For all emergency procurements, the District retained a written statement documenting the basis for the emergency, the selection of the particular contractor, and why the price paid was reasonable, and this statement was signed by the individual authorized to initiate emergency procurements."
+   }
+  ],
+  "not_found": [
+   "Text of A.A.C. R7-2-1001 and following (beyond the readable part of apps.azsos.gov/public_services/title_07/7-02.pdf)",
+   "USFR purchasing guidelines, pages VI-G-9 through 11",
+   "local_preference",
+   "federal_rule",
+   "general dollar level for board approval"
+  ],
+  "blocked": [
+   {
+    "link": "https://apps.azsos.gov/public_services/title_07/7-02.pdf",
+    "reason": "opens, but is too long: Article 10 (R7-2-1001 and following) lies past the part that can be read; a person can save that article"
+   },
+   {
+    "link": "https://www.azauditor.gov/sites/default/files/2026-10/USFR_Issued_63026_0.pdf",
+    "reason": "opens, but section VI-G was not in the part reached; a person can save pages VI-G-9 through 11"
+   }
+  ]
+ },
+ {
+  "metro": "Phoenix",
+  "agency": "Mesa Public Schools",
+  "type": "school district",
+  "county": "Maricopa",
+  "doc_title": "Purchasing page",
+  "doc_url": "https://departments.mpsaz.org/o/departments/page/purchasing/",
+  "doc_date": "No date shown",
+  "doc_number": "None shown",
+  "read_date": "2026-12-25",
+  "no_quote_limit": "Not found",
+  "quotes_rule": "No district figure on the page. See the statewide row.",
+  "formal_rule": "No district figure on the page. Solicitations are received electronically through OpenGov.",
+  "approver": "Not found",
+  "coops": "Not found",
+  "exceptions": "Not found",
+  "local_preference": "Not found",
+  "federal_rule": "Not found",
+  "note": "The page says purchases follow state law and the governing board's policies but states no limits. Three searches found no board purchasing policy on the district's own sites. State limits apply. The page links to a list of awarded contracts.",
+  "personal_info": false,
+  "quotes": [
+   {
+    "topic": "Formal bid",
+    "section": "Guiding principles",
+    "page": "web page",
+    "text": "Conducting all procurement in accordance with Arizona State Law, rules, regulations"
+   },
+   {
+    "topic": "Formal bid",
+    "section": "Electronic bidding",
+    "page": "web page",
+    "text": "transitioned to an electronic bidding system."
+   }
+  ],
+  "not_found": [
+   "no_quote_limit",
+   "quotes_rule",
+   "formal_rule dollar level",
+   "approver",
+   "coops",
+   "exceptions",
+   "local_preference",
+   "federal_rule",
+   "governing board purchasing policy"
+  ],
+  "blocked": [
+   {
+    "link": "https://departments.mpsaz.org/o/departments/page/doing-business/",
+    "reason": "page opens without its text; a person can open and save it"
+   },
+   {
+    "link": "https://departments.mpsaz.org/o/departments/page/buyer-resources",
+    "reason": "page opens without its text; a person can open and save it"
+   }
+  ]
+ },
+ {
+  "metro": "Phoenix",
+  "agency": "Chandler Unified School District",
+  "type": "school district",
+  "county": "Maricopa",
+  "doc_title": "Vendor Guide for Understanding AZ Procurement Practices",
+  "doc_url": "https://www.cusd80.com/fs/resource-manager/view/dfde85c7-4467-4912-922b-6338d40ee4cc",
+  "doc_date": "No date shown; the web address suggests it was uploaded in December 2024",
+  "doc_number": "None shown",
+  "read_date": "2026-12-25",
+  "no_quote_limit": "Under $10,000 (the guide starts quotes at $10,000)",
+  "quotes_rule": "As the guide states: $10,000 to under $50,000, three oral quotes; $50,000 to $100,000, written quotes from at least three vendors. The July 2025 state questionnaire asks for 3 written quotes from $10,000, so use the statewide row for current purchases.",
+  "formal_rule": "Over $100,000 in total: formal solicitation, with notice at least fourteen days before the deadline",
+  "approver": "The governing board must make the written determination for a sole-source purchase. No dollar level for board approval was found.",
+  "coops": "Yes, in general terms: Arizona school districts may use master contracts solicited by the state or by local co-ops instead of running their own solicitation. The guide names no co-op and no district condition.",
+  "exceptions": "Sole source: written determination by the governing board that there is only one source. Emergency: only for a serious and imminent threat to public health, welfare or safety, limited to what the emergency needs.",
+  "local_preference": "Not found",
+  "federal_rule": "Not found",
+  "note": "This is a general guide to Arizona practice that the district posts for vendors, not its board policy, and its quote limits appear older than the current state ones. The district's purchasing page itself states no dollar limits.",
+  "personal_info": false,
+  "quotes": [
+   {
+    "topic": "Quotes",
+    "section": "Informal solicitations",
+    "page": "11",
+    "text": "For purchases costing at least $10,000 but less than $50,000, a school district must obtain three oral price quotations."
+   },
+   {
+    "topic": "Quotes",
+    "section": "Informal solicitations",
+    "page": "11",
+    "text": "These guidelines, set forth in the Uniform System of Financial Records for Arizona School Districts, require a school district to obtain written price quotations from at least three vendors for purchases costing at least $50,000 but not more than $100,000."
+   },
+   {
+    "topic": "Formal bid",
+    "section": "Formal solicitations",
+    "page": "9",
+    "text": "Purchases of materials or services that exceed the aggregate amount of $100,000 must be procured through the use of a formal solicitation, such as an invitation for bids, a request for proposals, or a request for qualifications."
+   },
+   {
+    "topic": "Formal bid",
+    "section": "Formal solicitations",
+    "page": "9",
+    "text": "Notice of a formal solicitation should be issued at least fourteen days before the submission deadline."
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "Cooperative purchasing",
+    "page": "5",
+    "text": "Cooperative purchasing allows school districts to purchase materials or services using master contracts solicited by the State or by local purchasing cooperatives."
+   },
+   {
+    "topic": "Exceptions",
+    "section": "Sole Source Procurements",
+    "page": "11",
+    "text": "A contract may be awarded without competition if the Director of the Department of Administration (for the state) or the Governing Board (for a school district) makes a written determination that there is only one source for the required material, service or construction item."
+   },
+   {
+    "topic": "Exceptions",
+    "section": "Emergency Procurements",
+    "page": "11",
+    "text": "An emergency only exists if there is a serious and imminent threat to public health, welfare or safety."
+   }
+  ],
+  "not_found": [
+   "board approval level",
+   "local_preference",
+   "federal_rule",
+   "governing board purchasing policy (section D)",
+   "co-ops the district belongs to"
+  ],
+  "blocked": []
+ },
+ {
+  "metro": "Phoenix",
+  "agency": "Gilbert Public Schools",
+  "type": "school district",
+  "county": "Maricopa",
+  "doc_title": "Purchasing page",
+  "doc_url": "https://www.gilbertschools.net/about/purchasing",
+  "doc_date": "No date shown",
+  "doc_number": "None shown",
+  "read_date": "2026-12-25",
+  "no_quote_limit": "Not found",
+  "quotes_rule": "No district figure on the page; it points to the state rules (R7-2-1001 and following). See the statewide row.",
+  "formal_rule": "No district figure on the page. Bids and proposals are issued by the district and posted on OpenGov.",
+  "approver": "Not found",
+  "coops": "The page lists three co-ops with contracts vendors can look up: Greater Phoenix Purchasing Consortium of Schools (GPPCS), Mohave Educational Services Cooperative (MESC) and Strategic Alliance for Volume Expenditures (S.A.V.E.), and links to state contracts. It states no conditions for using them.",
+  "exceptions": "Not found",
+  "local_preference": "Not found",
+  "federal_rule": "Not found",
+  "note": "Only a public web page was found; it states no purchasing limits. State limits apply.",
+  "personal_info": false,
+  "quotes": [
+   {
+    "topic": "Formal bid",
+    "section": "Bids",
+    "page": "web page",
+    "text": "Invitation for Bids (IFB) and Request for Proposals (RFP) are officially issued by the District."
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "GPPCS",
+    "page": "web page",
+    "text": "Find out information on what GPPCS is, and see a listing of available contracts."
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "MESC",
+    "page": "web page",
+    "text": "Find information on the cooperative, as well as contracts awarded and more."
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "S.A.V.E.",
+    "page": "web page",
+    "text": "Find out more about this purchasing cooperative, and see a listing of available contracts."
+   }
+  ],
+  "not_found": [
+   "no_quote_limit",
+   "quotes_rule",
+   "formal_rule dollar level",
+   "approver",
+   "exceptions",
+   "local_preference",
+   "federal_rule",
+   "governing board purchasing policy (section D)"
+  ],
+  "blocked": [
+   {
+    "link": "https://policy.azsba.org/asba/diff/diffFullnepn1gilbert.html",
+    "reason": "the policy host's robots file could not be read, so the site was skipped; it is the host for Arizona school board policies"
+   }
+  ]
+ },
+ {
+  "metro": "Phoenix",
+  "agency": "Deer Valley Unified School District",
+  "type": "school district",
+  "county": "Maricopa",
+  "doc_title": "USFR Compliance Questionnaire for fiscal year 2021 (auditor's checklist posted by the district)",
+  "doc_url": "https://resources.finalsite.net/images/v1733168455/dvusdorg/avleugo4syc3gz4ipwmg/DeerValleyUSDUSFRCQ211.pdf",
+  "doc_date": "Fiscal year ended June 30, 2021",
+  "doc_number": "None shown",
+  "read_date": "2026-12-25",
+  "no_quote_limit": "Not found",
+  "quotes_rule": "$10,000 to under $100,000 was the band auditors tested in 2021. See the statewide row for the current rule.",
+  "formal_rule": "Over $100,000 was the level auditors tested in 2021. See the statewide row for the current rule.",
+  "approver": "Not found",
+  "coops": "The 2021 checklist names S.A.V.E., City of Tucson and GPPCS among the co-op and lead-district arrangements the district used. No district condition found.",
+  "exceptions": "Not found",
+  "local_preference": "Not found",
+  "federal_rule": "Not found",
+  "note": "This is the district's completed state audit checklist for fiscal year 2021, not its policy; it shows which state limits auditors tested and which co-ops the district used that year. The district's purchasing page states no limits, and its policy manual could not be read. For current limits use the statewide row.",
+  "personal_info": false,
+  "quotes": [
+   {
+    "topic": "Quotes",
+    "section": "Procurement, question 1",
+    "page": "not shown",
+    "text": "at least $10,000 but less than $100,000"
+   },
+   {
+    "topic": "Formal bid",
+    "section": "Procurement, question 2",
+    "page": "not shown",
+    "text": "over $100,000"
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "Procurement, question 19 (co-op or lead district contracts)",
+    "page": "not shown",
+    "text": "SAVE (City of Tucson"
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "Procurement, question 21 (district acting as lead)",
+    "page": "not shown",
+    "text": "SAVE, GPPCS"
+   },
+   {
+    "topic": "Formal bid",
+    "section": "Purchasing Services page, vendor notice",
+    "page": "web page",
+    "text": "If you do not register at AZPurchasing.org you will not be notified of solicitations for commodities and services you provide."
+   }
+  ],
+  "not_found": [
+   "no_quote_limit",
+   "approver",
+   "district conditions for co-ops",
+   "exceptions",
+   "local_preference",
+   "federal_rule",
+   "governing board purchasing policy (section D)"
+  ],
+  "blocked": [
+   {
+    "link": "https://policies.sparqdata.com/asba/browse/deervalley",
+    "reason": "the district's policy manual shows only 'Loading' to the reader; a person can open section D (DJ, DJE, DJG)"
+   },
+   {
+    "link": "https://portal.dvusd.org/cms/browser/file/secure/45022",
+    "reason": "an administrative guideline; the site's robots file bars Claude, so it was skipped"
+   },
+   {
+    "link": "https://portal.dvusd.org/cms/browser/file/secure/44279",
+    "reason": "Finance and Accounting Handbook; the site's robots file bars Claude, so it was skipped"
+   }
+  ]
+ },
+ {
+  "metro": "Phoenix",
+  "agency": "Peoria Unified School District",
+  "type": "school district",
+  "county": "Maricopa",
+  "doc_title": "Purchase Order Terms & Conditions page",
+  "doc_url": "https://www.peoriaunified.org/page/purchase-order-terms-conditions/",
+  "doc_date": "No date shown",
+  "doc_number": "None shown",
+  "read_date": "2026-12-25",
+  "no_quote_limit": "Not found",
+  "quotes_rule": "Not found at the district. See the statewide row.",
+  "formal_rule": "Not found at the district. See the statewide row.",
+  "approver": "Not found",
+  "coops": "Not found",
+  "exceptions": "Not found",
+  "local_preference": "Not found",
+  "federal_rule": "Not found",
+  "note": "The page opens without its text. A 2022 vendor guide turned up in search but no longer opens. State limits apply.",
+  "personal_info": false,
+  "quotes": [],
+  "not_found": [
+   "no_quote_limit",
+   "quotes_rule",
+   "formal_rule",
+   "approver",
+   "coops",
+   "exceptions",
+   "local_preference",
+   "federal_rule"
+  ],
+  "blocked": [
+   {
+    "link": "https://www.peoriaunified.org/page/purchase-order-terms-conditions/",
+    "reason": "page opens without its text; a person can open and save it"
+   },
+   {
+    "link": "https://www.peoriaunified.org//cms/lib/AZ01924969/Centricity//Domain/63/Vendor Information - How to do Business with Peoria Unified 2022.pdf",
+    "reason": "would not open (error from the site)"
+   },
+   {
+    "link": "https://policy.azsba.org/asba/diff/diffFullnepn1peoria.html",
+    "reason": "the policy host's robots file could not be read, so the site was skipped"
+   }
+  ]
+ },
+ {
+  "metro": "Phoenix",
+  "agency": "Paradise Valley Unified School District",
+  "type": "school district",
+  "county": "Maricopa",
+  "doc_title": "PVUSD Terms, Conditions and Instructions (purchase order terms)",
+  "doc_url": "https://www.pvschools.net/fs/resource-manager/view/3073020b-322d-44a2-8a26-5ded1caec7e3",
+  "doc_date": "Revised August 2022",
+  "doc_number": "None shown",
+  "read_date": "2026-12-25",
+  "no_quote_limit": "Not found",
+  "quotes_rule": "No district figure found. The terms mention a quote threshold but do not state it. See the statewide row.",
+  "formal_rule": "No district figure found. Solicitations are posted on Bonfire.",
+  "approver": "Not found",
+  "coops": "Not found",
+  "exceptions": "Not found",
+  "local_preference": "No award preference stated. The purchasing page asks bidders to show whether they are in Maricopa County when they register.",
+  "federal_rule": "The terms have a federal section for all purchases below $100,000: a termination clause for contracts over $10,000, a debarment check for spending over $25,000, and a clause for prime construction contracts over $2,000. The micro-purchase limit itself is not stated.",
+  "note": "Purchase order terms, not a purchasing policy. State limits apply.",
+  "personal_info": false,
+  "quotes": [
+   {
+    "topic": "Federal money",
+    "section": "Federal section heading",
+    "page": "not shown",
+    "text": "Applies to ALL Purchases Below $100,000"
+   },
+   {
+    "topic": "Federal money",
+    "section": "Federal section, item 2",
+    "page": "not shown",
+    "text": "Termination Clause or Convenience (Contracts over $10,000)"
+   },
+   {
+    "topic": "Federal money",
+    "section": "Federal section, item 6",
+    "page": "not shown",
+    "text": "Debarment and Suspension (Expenditures over $25,000}"
+   },
+   {
+    "topic": "Federal money",
+    "section": "Federal section, item 4",
+    "page": "not shown",
+    "text": "for all prime construction contracts in excessof $2,000"
+   },
+   {
+    "topic": "Local preference",
+    "section": "Purchasing page, registration",
+    "page": "web page",
+    "text": "It is critical to indicate that the business is located in Maricopa County"
+   }
+  ],
+  "not_found": [
+   "no_quote_limit",
+   "quotes_rule",
+   "formal_rule dollar level",
+   "approver",
+   "coops",
+   "exceptions",
+   "governing board purchasing policy (section D)"
+  ],
+  "blocked": []
+ },
+ {
+  "metro": "Phoenix",
+  "agency": "Phoenix Union High School District",
+  "type": "school district",
+  "county": "Maricopa",
+  "doc_title": "Purchasing page",
+  "doc_url": "https://www.pxu.org/page/purchasing/",
+  "doc_date": "No date shown",
+  "doc_number": "None shown",
+  "read_date": "2026-12-25",
+  "no_quote_limit": "Not found",
+  "quotes_rule": "Not found at the district. See the statewide row.",
+  "formal_rule": "Not found at the district. See the statewide row.",
+  "approver": "Not found",
+  "coops": "Not found",
+  "exceptions": "Not found",
+  "local_preference": "Not found",
+  "federal_rule": "Not found",
+  "note": "The page opens without its text, and the public Bids & RFPs folder is empty. State limits apply.",
+  "personal_info": false,
+  "quotes": [],
+  "not_found": [
+   "no_quote_limit",
+   "quotes_rule",
+   "formal_rule",
+   "approver",
+   "coops",
+   "exceptions",
+   "local_preference",
+   "federal_rule"
+  ],
+  "blocked": [
+   {
+    "link": "https://www.pxu.org/page/purchasing/",
+    "reason": "page opens without its text; a person can open and save it"
+   },
+   {
+    "link": "https://www.phoenixunion.org/Page/4503",
+    "reason": "the district's older site; its robots file could not be read, so it was skipped"
+   }
+  ]
+ },
+ {
+  "metro": "Phoenix",
+  "agency": "Scottsdale Unified School District",
+  "type": "school district",
+  "county": "Maricopa",
+  "doc_title": "Purchasing page, with purchase order terms",
+  "doc_url": "https://www.susd.org/departments/purchasing",
+  "doc_date": "No date shown; copy stored December 25, 2026",
+  "doc_number": "None shown",
+  "read_date": "2026-12-25",
+  "no_quote_limit": "Not found",
+  "quotes_rule": "No district figure on the page. See the statewide row.",
+  "formal_rule": "No district figure on the page. Solicitations are posted on Bonfire.",
+  "approver": "Only agents authorized by the governing board may sign agreements. No dollar level found.",
+  "coops": "The page links to the co-op contracts of Greater Phoenix Purchasing Consortium of Schools (GPPCS), Mohave Educational Services, the State of Arizona and S.A.V.E. It states no conditions for using them.",
+  "exceptions": "Not found",
+  "local_preference": "None found. A federal term prefers goods made in the United States.",
+  "federal_rule": "No micro-purchase or simplified-acquisition limit stated. Federal terms on the page: contracts over $10,000 may be terminated; a clause that applies where an item's price exceeds $10,000; wage rules for projects with more than $2,000 in labor.",
+  "note": "Only a public web page was found; it states no purchasing limits. State limits apply.",
+  "personal_info": true,
+  "quotes": [
+   {
+    "topic": "Who approves",
+    "section": "Purchase order terms, term 24",
+    "page": "web page",
+    "text": "only Governing Board authorized agents have the authority to execute agreements."
+   },
+   {
+    "topic": "Federal money",
+    "section": "Federal terms, term 15",
+    "page": "web page",
+    "text": "federally assisted contracts that exceed $10,000 may be terminated"
+   },
+   {
+    "topic": "Federal money",
+    "section": "Federal terms, term 18",
+    "page": "web page",
+    "text": "where the purchase price of the item exceeds $10,000"
+   },
+   {
+    "topic": "Federal money",
+    "section": "Federal terms, term 13",
+    "page": "web page",
+    "text": "when working on any federally assisted projects with more than $2,000 in labor costs"
+   },
+   {
+    "topic": "Federal money",
+    "section": "Federal terms, term 20",
+    "page": "web page",
+    "text": "prefers the purchase, acquisition, or use of goods, products, or materials produced in the United States"
+   }
+  ],
+  "not_found": [
+   "no_quote_limit",
+   "quotes_rule",
+   "formal_rule dollar level",
+   "board approval level",
+   "exceptions",
+   "local_preference",
+   "governing board purchasing policy (section D)"
+  ],
+  "blocked": [
+   {
+    "link": "https://policies.sparqdata.com/asba/browse/scottsdale/scottsdale/DKA",
+    "reason": "the district's online policy manual shows only 'Loading' to the reader; a person can open section D (DJ, DJE, DJG)"
+   }
+  ]
+ },
+ {
+  "metro": "Phoenix",
+  "agency": "Dysart Unified School District",
+  "type": "school district",
+  "county": "Maricopa",
+  "doc_title": "How to Do Business with DUSD",
+  "doc_url": "https://dysart.org/cms/uploads/files/35/How%20to%20do%20Business%20with%20DUSD%205.9.24.pdf",
+  "doc_date": "May 9, 2024 (from the file name)",
+  "doc_number": "None shown",
+  "read_date": "2026-12-25",
+  "no_quote_limit": "Under $10,000 a year with one vendor or in one commodity (quotes start once that total is reached)",
+  "quotes_rule": "Once $10,000 is reached with a vendor or in a commodity in the fiscal year, written quotes from at least 3 vendors for each later purchase, up to the bid limit",
+  "formal_rule": "Over $100,000 expected with one vendor or in one commodity in the fiscal year: formal competitive sealed solicitation; usually eight to twelve weeks",
+  "approver": "Not found",
+  "coops": "Yes. Own Dysart contracts and co-op contracts both count as contracted vendors, and the district encourages using them first. Member of Arizona State Procurement Office (SPO), Mohave Educational Services Cooperative (MESC), OMNIA Partners, Greater Phoenix Purchasing Consortium of Schools (GPPCS), S.A.V.E. and 1Government Procurement Alliance (1GPA). The document names no approval, comparison or amount condition of its own; the statewide row gives the membership and due-diligence conditions.",
+  "exceptions": "Not found",
+  "local_preference": "None stated. The vendor page says it encourages local businesses, among others, to take part in solicitations.",
+  "federal_rule": "Not found",
+  "note": "The guide predates the July 2025 state questionnaire but uses the same limits. What the district adds to the state rules: limits count the year's total by vendor or by commodity.",
+  "personal_info": false,
+  "quotes": [
+   {
+    "topic": "Quotes",
+    "section": "Written Quotations",
+    "page": "3",
+    "text": "Once the District reaches $10,000.00 in expenditures with any given vendor or in any given commodity during the fiscal year, each subsequent purchase must be covered by written price quotations until the District reaches the threshold for bids."
+   },
+   {
+    "topic": "Quotes",
+    "section": "Written Quotations",
+    "page": "3",
+    "text": "Written price quotations must be obtained from at least three (3) vendors."
+   },
+   {
+    "topic": "Formal bid",
+    "section": "Formal Solicitations",
+    "page": "4",
+    "text": "The District conducts a formal competitive sealed solicitation for purchases of goods or services that are anticipated to exceed $100,000.00 with any given vendor or in any given commodity during the fiscal year."
+   },
+   {
+    "topic": "Formal bid",
+    "section": "Formal Solicitations",
+    "page": "4",
+    "text": "The bid/proposal process generally takes eight to twelve weeks from issuance of the solicitation to formal contract award."
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "Contracted Vendors",
+    "page": "4",
+    "text": "The District encourages the use of Contracted Vendors before utilization of non-Contracted Vendors."
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "Contracted Vendors",
+    "page": "4",
+    "text": "Contracted Vendors can receive awards from Dysart-issued solicitations, or from one of the cooperative groups listed below."
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "Cooperative Purchasing",
+    "page": "4",
+    "text": "DUSD is a member of and participates in the following purchasing consortiums:"
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "Vendor information page, membership list",
+    "page": "web page",
+    "text": "Dysart Unified School District is a member of the purchasing consortiums listed below. [...] Arizona State Procurement Office (SPO) [...] Greater Phoenix Purchasing Consortium of Schools (GPPCS) [...] Strategic Alliance for Volume Expenditures (SAVE) [...] Mohave Educational Services Cooperative (MESC) [...] 1Government Procurement Alliance (1GPA) [...] OMNIA Partners (OMNIA)"
+   },
+   {
+    "topic": "Local preference",
+    "section": "Vendor information page",
+    "page": "web page",
+    "text": "encourages participation by all businesses in our solicitation process, including but not limited to: local businesses, small businesses, minority-owned firms, and women's business enterprises."
+   }
+  ],
+  "not_found": [
+   "approver",
+   "exceptions",
+   "federal_rule",
+   "governing board purchasing policy (section D)"
+  ],
+  "blocked": []
+ },
+ {
+  "metro": "Phoenix",
+  "agency": "Maricopa County Community College District",
+  "type": "college district",
+  "county": "Maricopa",
+  "doc_title": "Purchasing Procedures Manual",
+  "doc_url": "https://procurement.maricopa.edu/sites/default/files/documents/pb-fft-file/purchasing-procedures-manual-1132026.pdf",
+  "doc_date": "Revised November 2, 2026",
+  "doc_number": "Administrative Regulation 1.9; Appendix FM-2",
+  "read_date": "2026-12-25",
+  "no_quote_limit": "Under $10,000. Also no multiple quotes for: software licensing under $25,000; professional services under $25,000 on the district's own agreement form; district-awarded or approved co-op contracts at any amount.",
+  "quotes_rule": "Over $10,000 to under $100,000: at least 3 written quotes (two bands, split at $50,000, with the same minimum). Construction, remodeling and maintenance projects: 3 written quotes from $10,000 to $500,000 (Appendix FM-2, amended August 2023).",
+  "formal_rule": "$100,000 and greater: sealed bids (IFB), or sealed proposals (RFP) where bidding is not practical or advantageous",
+  "approver": "Governing Board for most contracts and purchases over $250,000 (construction and architect or engineer contracts, a single piece of technology or software, and services other than recurring support of districtwide systems), and before any purchase order is issued",
+  "coops": "Yes. Co-op contracts approved by Procurement may be used at any dollar amount without more quotes. Purchasing must review each one before use. Over $250,000, Governing Board approval may be needed. Co-op agreements that need a significant commitment of district money, or may impair bonding capacity, need board approval. The manual's own co-op section (1001) could not be read, so other conditions may exist.",
+  "exceptions": "Competition waiver with documentation that suitable options are limited; publisher-direct library and educational materials, utilities, building leases, cell service, intergovernmental agreements and memberships. Emergency: threat to safety, health or welfare, or to protect facilities and keep operating; the director may authorize and waive the usual process.",
+  "local_preference": "Not found in the part read",
+  "federal_rule": "Follow the grant's award letter; for federal grants this may include the federal Uniform Guidance. No dollar limits stated.",
+  "note": "The newest manual raised the no-quote limit to $10,000; the 2022 manual still online had $5,000. The 2022 co-op guide also still says $5,000. The manual says both 'exceeding $100,000' and '$100,000 and greater' for formal bids. College districts are not under the school district rules in the statewide row.",
+  "personal_info": false,
+  "quotes": [
+   {
+    "topic": "No quotes",
+    "section": "104.5",
+    "page": "not shown",
+    "text": "Purchasing transactions of less than $10,000 are not subject to the competitive process."
+   },
+   {
+    "topic": "No quotes",
+    "section": "104.4A, exceptions",
+    "page": "not shown",
+    "text": "Software licensing under $25,000 does not require multiple quotes"
+   },
+   {
+    "topic": "No quotes",
+    "section": "104.4A, exceptions",
+    "page": "not shown",
+    "text": "Professional services contracts under $25,000 do not require multiple quotes when using standard MCCCD Professional Services Agreement or MCCCD Speaker Agreement."
+   },
+   {
+    "topic": "Quotes",
+    "section": "104.4A",
+    "page": "not shown",
+    "text": "The procurement of goods and services in amounts greater than $10,000 and under $50,000 shall be made with as much competition as is practical and deemed necessary by the Director of Procurement and Auxiliary Services or authorized designee."
+   },
+   {
+    "topic": "Quotes",
+    "section": "104.4",
+    "page": "not shown",
+    "text": "The procurement of goods and services in amounts greater than $50,000 and under$100,000 shall be made with as much competition as is practical and deemed necessary by the Director of Procurement and Auxiliary Services or authorized designee."
+   },
+   {
+    "topic": "Quotes",
+    "section": "104.4",
+    "page": "not shown",
+    "text": "The definition of as much competition as practical, for the purpose of this manual, has been determined to be acquiring a minimum of three (3) written quotations."
+   },
+   {
+    "topic": "Quotes",
+    "section": "Appendix FM-2 (regulation, amended August 3, 2023)",
+    "page": "web page",
+    "text": "Purchasing transactions for construction, remodeling and maintenance projects from $10,000 - $500,000 [...] shall require a minimum of three (3) written quotations."
+   },
+   {
+    "topic": "Formal bid",
+    "section": "104.1",
+    "page": "not shown",
+    "text": "Procurement transactions exceeding $100,000 require competitive, sealed bidding utilizing the Invitation for Bid (IFB) process."
+   },
+   {
+    "topic": "Formal bid",
+    "section": "104.2",
+    "page": "not shown",
+    "text": "Procurement transactions exceeding $100,000 in which it is determined not to be advantageous or practical to use the sealed bidding process, may be purchased through the use of sealed competitive proposals."
+   },
+   {
+    "topic": "Who approves",
+    "section": "104.3",
+    "page": "not shown",
+    "text": "Most contracts/purchases that exceed $250,000 require Governing Board approval prior to award of a contract or issuance of a Purchase Order."
+   },
+   {
+    "topic": "Who approves",
+    "section": "104.3",
+    "page": "not shown",
+    "text": "A construction contract or construction consulting services contract, including those for architects and engineers, exceeding $250,000."
+   },
+   {
+    "topic": "Who approves",
+    "section": "104.3",
+    "page": "not shown",
+    "text": "Any purchase of a single piece of information technology equipment or software exceeding $250,000."
+   },
+   {
+    "topic": "Who approves",
+    "section": "104.3",
+    "page": "not shown",
+    "text": "Any purchase of services exceeding $250,000, other than recurring annual services for support of District-wide systems or operations such as utilities, equipment, or software maintenance."
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "104.4A, exceptions",
+    "page": "not shown",
+    "text": "MCCCD IFB/RFP awarded contracts and Cooperative contracts previously approved by Procurement may be used at any dollar amount and would not require additional quotes"
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "104.3",
+    "page": "not shown",
+    "text": "Cooperative agreements with outside entities requiring a significant commitment of District funds or that may impair the District's bonding capacity"
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "Reference Guide for Cooperative Purchasing, July 2022",
+    "page": "not shown",
+    "text": "All cooperative contracts must be reviewed by purchasing prior to use."
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "Reference Guide for Cooperative Purchasing, July 2022",
+    "page": "not shown",
+    "text": "Be aware that if a cooperative purchase of services exceeds $250,000 or a single good/item is purchased that exceeds $250,000, an approval by the Governing Board may be necessary before the purchase can proceed."
+   },
+   {
+    "topic": "Exceptions",
+    "section": "304",
+    "page": "not shown",
+    "text": "Products or services may be procured without competition if there is documentation that there is limited suitable options available."
+   },
+   {
+    "topic": "Exceptions",
+    "section": "305",
+    "page": "not shown",
+    "text": "In these instances, the customary quotation, proposal or bid process may be waived."
+   },
+   {
+    "topic": "Federal money",
+    "section": "108",
+    "page": "not shown",
+    "text": "For federal grants this may include, but is not limited to, following the guidelines as detailed in the US Office of Management and Budget (OMB) Uniform Guidance."
+   }
+  ],
+  "not_found": [
+   "Section 1001, Cooperative and Joint Procurement (beyond the readable part)",
+   "Section 1100, Supplier Development Program (beyond the readable part)",
+   "local_preference",
+   "federal dollar limits"
+  ],
+  "blocked": [
+   {
+    "link": "https://procurement.maricopa.edu/sites/default/files/documents/pb-fft-file/purchasing-procedures-manual-1132026.pdf",
+    "reason": "opens, but Chapter Ten (section 1001) and section 1100 lie past the part that can be read; a person can save those pages"
+   }
+  ]
+ },
+ {
+  "metro": "Phoenix",
+  "agency": "Valley Metro (Regional Public Transportation Authority and Valley Metro Rail)",
+  "type": "transit",
+  "county": "Maricopa",
+  "doc_title": "Invitation for Bid: Buy America Bus Inspection Services (one solicitation, not the policy)",
+  "doc_url": "https://procurement.opengov.com/portal/valleymetro/projects/288760/document",
+  "doc_date": "Released September 28, 2026; later canceled, to be rebid",
+  "doc_number": "2026-IFB-100",
+  "read_date": "2026-12-25",
+  "no_quote_limit": "Not found",
+  "quotes_rule": "Not found",
+  "formal_rule": "Dollar level not found. Solicitations are posted on OpenGov.",
+  "approver": "The Board of Directors awards the contract in the solicitation read. The dollar level that needs the board was not found.",
+  "coops": "Not found",
+  "exceptions": "Not found",
+  "local_preference": "Not found",
+  "federal_rule": "Follows the Federal Transit Administration's procurement circular (FTA C 4220.1G). Protests are not allowed on small purchases at or below the simplified acquisition threshold; its amount is not stated.",
+  "note": "No procurement policy or manual was found on valleymetro.org after three searches; its procurement FAQ page carries no readable text. What is recorded comes from one solicitation and should not be read as the policy.",
+  "personal_info": false,
+  "quotes": [
+   {
+    "topic": "Who approves",
+    "section": "1.1",
+    "page": "web page",
+    "text": "upon award by the Board of Directors of Valley Metro, conditioned upon signature by an authorized representative, whichever is later."
+   },
+   {
+    "topic": "Federal money",
+    "section": "1.19",
+    "page": "web page",
+    "text": "small purchases at or below the Simplified Acquisition Threshold."
+   },
+   {
+    "topic": "Federal money",
+    "section": "1.19",
+    "page": "web page",
+    "text": "Availability of FTA review of protests of Valley Metro procurement decisions is described in FTA Circular 4220.1G"
+   }
+  ],
+  "not_found": [
+   "no_quote_limit",
+   "quotes_rule",
+   "formal_rule dollar level",
+   "board approval level",
+   "coops",
+   "exceptions",
+   "local_preference",
+   "procurement policy or manual"
+  ],
+  "blocked": [
+   {
+    "link": "https://www.valleymetro.org/about/working-valley-metro/contracts-and-procurement/contracts-and-procurement-faq",
+    "reason": "page opens without its text; a person can open and save it"
+   }
+  ]
+ },
+ {
+  "metro": "Phoenix",
+  "agency": "Maricopa Association of Governments",
+  "type": "other",
+  "county": "Maricopa",
+  "doc_title": "Not found",
+  "doc_url": "https://azmag.gov/",
+  "doc_date": "No date shown",
+  "doc_number": "None shown",
+  "read_date": "2026-12-25",
+  "no_quote_limit": "Not found",
+  "quotes_rule": "Not found",
+  "formal_rule": "Not found",
+  "approver": "Not found",
+  "coops": "Not found",
+  "exceptions": "Not found",
+  "local_preference": "Not found",
+  "federal_rule": "Not found",
+  "note": "No purchasing policy was read. Search found only solicitations, reports and minutes, all in a folder the site's robots file closes to automated readers.",
+  "personal_info": false,
+  "quotes": [],
+  "not_found": [
+   "no_quote_limit",
+   "quotes_rule",
+   "formal_rule",
+   "approver",
+   "coops",
+   "exceptions",
+   "local_preference",
+   "federal_rule"
+  ],
+  "blocked": [
+   {
+    "link": "https://azmag.gov/Portals/0/Documents/MagContent/MAG-SARP-2024.pdf",
+    "reason": "Single Audit Report 2024; folder closed to automated readers by the site's robots file; may describe procurement rules"
+   },
+   {
+    "link": "https://azmag.gov/Portals/0/Documents/MagContent/1333-FY2026-28-Transportation-Planning-and-Projects-Federal-On-Call.pdf",
+    "reason": "federal on-call request for qualifications; same reason"
+   }
+  ]
+ },
+ {
+  "metro": "Phoenix",
+  "agency": "Central Arizona Project (Central Arizona Water Conservation District)",
+  "type": "water",
+  "county": "Maricopa, Pinal, Pima",
+  "doc_title": "Doing Business with Central Arizona Project",
+  "doc_url": "https://www.cap-az.com/doing-business-with-cap/",
+  "doc_date": "No date shown; copy stored December 25, 2026",
+  "doc_number": "None shown",
+  "read_date": "2026-12-25",
+  "no_quote_limit": "Under $10,000: usually bought by staff with a purchasing card",
+  "quotes_rule": "$10,000 to $100,000: request for quotations, usually three days to two weeks, awarded to the lowest responsive, responsible bidder. The number of quotes is not stated.",
+  "formal_rule": "Over $100,000: invitation for bids or request for proposals, advertised in newspapers and on OpenGov",
+  "approver": "Not found",
+  "coops": "Yes. CAP uses contracts competitively solicited by other public entities and then runs no solicitation of its own. Member of Strategic Alliance for Volume Expenditures (SAVE); may also use contracts from the State of Arizona, GSA, OMNIA Partners and Sourcewell when appropriate. No approval or amount condition stated.",
+  "exceptions": "Not found",
+  "local_preference": "Not found",
+  "federal_rule": "Not found",
+  "note": "This is CAP's public vendor page, not the board policy. No procurement policy was found in its online library after two searches.",
+  "personal_info": false,
+  "quotes": [
+   {
+    "topic": "No quotes",
+    "section": "Purchasing Cards",
+    "page": "web page",
+    "text": "Purchasing Cards are typically used by CAP staff for purchases less than $10,000."
+   },
+   {
+    "topic": "Quotes",
+    "section": "Purchases between $10,000 to $100,000",
+    "page": "web page",
+    "text": "The quotation process takes from three (3) days to two (2) weeks to complete."
+   },
+   {
+    "topic": "Quotes",
+    "section": "Purchases between $10,000 to $100,000",
+    "page": "web page",
+    "text": "Awards are made to the lowest responsive, responsible bidder meeting specifications."
+   },
+   {
+    "topic": "Quotes",
+    "section": "Purchases between $10,000 to $100,000",
+    "page": "web page",
+    "text": "Purchases between $10,000 to $100,000 [...] Generally handled through Requests for Quotations (RFQs)."
+   },
+   {
+    "topic": "Formal bid",
+    "section": "Purchases Over $100,000",
+    "page": "web page",
+    "text": "Purchases Over $100,000 [...] These are typically conducted through: Invitations for Bids (IFBs) [...] Requests for Proposals (RFPs)"
+   },
+   {
+    "topic": "Formal bid",
+    "section": "Purchases Over $100,000",
+    "page": "web page",
+    "text": "All IFBs and RFPs are publicly advertised in newspapers (Maricopa County, and if necessary, Pinal or Pima counties) and posted on CAP's OpenGov e-Procurement Portal."
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "Cooperative Purchasing",
+    "page": "web page",
+    "text": "These agreements allow CAP to use competitively solicited contracts developed by other public entities for commonly needed goods and services, helping to reduce duplication of effort and achieve better pricing."
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "Cooperative Purchasing",
+    "page": "web page",
+    "text": "CAP is a member of the Strategic Alliance for Volume Expenditures (SAVE) and may also utilize contracts available through organizations such as the State of Arizona, GSA, OMNIA Partners, and Sourcewell when appropriate."
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "Cooperative Purchasing",
+    "page": "web page",
+    "text": "When using cooperative contracts, CAP does not conduct a separate solicitation process."
+   }
+  ],
+  "not_found": [
+   "approver",
+   "exceptions",
+   "local_preference",
+   "federal_rule",
+   "board procurement policy"
+  ],
+  "blocked": []
+ },
+ {
+  "metro": "Phoenix",
+  "agency": "Salt River Project",
+  "type": "water",
+  "county": "Maricopa, Pinal",
+  "doc_title": "Public Requests for Proposals page",
+  "doc_url": "https://www.srpnet.com/doing-business/suppliers/proposal-request",
+  "doc_date": "No date shown; copy stored December 25, 2026",
+  "doc_number": "None shown",
+  "read_date": "2026-12-25",
+  "no_quote_limit": "Not found",
+  "quotes_rule": "Not found",
+  "formal_rule": "No dollar limit published. SRP says most of its bidding is closed and not made public.",
+  "approver": "Not found",
+  "coops": "Not found",
+  "exceptions": "Not found",
+  "local_preference": "Not found",
+  "federal_rule": "No purchase limits stated. One current bid carries a Buy America preference (more than 55 percent of component cost made in the United States).",
+  "note": "SRP is a power and water district that publishes no purchasing policy or limits on its supplier pages. A seller has to register as a supplier to be considered for closed bids.",
+  "personal_info": false,
+  "quotes": [
+   {
+    "topic": "Formal bid",
+    "section": "Bidding",
+    "page": "web page",
+    "text": "The majority of SRP bidding opportunities are subject to a closed bidding process."
+   },
+   {
+    "topic": "Formal bid",
+    "section": "Bidding",
+    "page": "web page",
+    "text": "These closed bidding opportunities are not posted on this site nor made public."
+   },
+   {
+    "topic": "Formal bid",
+    "section": "Purchasing services page",
+    "page": "web page",
+    "text": "Prospective suppliers are invited to register."
+   },
+   {
+    "topic": "Federal money",
+    "section": "Current bid, Buy America Preference",
+    "page": "web page",
+    "text": "is greater than 55 percent of the total cost of all the components of the manufactured product."
+   }
+  ],
+  "not_found": [
+   "no_quote_limit",
+   "quotes_rule",
+   "formal_rule dollar level",
+   "approver",
+   "coops",
+   "exceptions",
+   "local_preference",
+   "purchasing policy"
+  ],
+  "blocked": []
+ },
+ {
+  "metro": "Phoenix",
+  "agency": "Valleywise Health (Maricopa County Special Health Care District)",
+  "type": "hospital",
+  "county": "Maricopa",
+  "doc_title": "Maricopa County Special Health Care District Procurement Code",
+  "doc_url": "https://valleywisehealth.org/wp-content/uploads/2026/08/Valleywise-Health-Procurement-Code.pdf",
+  "doc_date": "Updated August 27, 2025 (effective June 28, 2017)",
+  "doc_number": "HS-101 and following",
+  "read_date": "2026-12-25",
+  "no_quote_limit": "Under $50,000: single source allowed, with as much competition as possible",
+  "quotes_rule": "$50,001 to $100,000: oral quotes from at least 3 vendors, confirmed by email. $100,001 to $250,000: written quotes from at least 3 vendors. $250,001 up to the CEO approval level is also under the request-for-quotes rule, but that level sits in a separate approval matrix not in the code.",
+  "formal_rule": "Above the CEO approval level (dollar amount not stated in the code): formal bids or proposals. Proposals stay open at least 7 days.",
+  "approver": "Board of Directors for all contracts unless delegated. Director: up to $50,000 a year in total. President and CEO: up to the CEO approval level (amount not in the code). The board also approves surplus disposals over $250,000.",
+  "coops": "Yes. The district may join, sponsor or run a co-op purchase with one or more governmental entities, under an agreement between the parties. The Board of Directors must approve those agreements, including intergovernmental agreements. Contracts with other political subdivisions and co-op agreements are outside the rest of the code. Group purchasing organization (GPO) sub-contracts: the director may sign non-capital ones that cut price or widen scope up to $250,000 more, where the GPO was already competitively chosen and awarded by the board. No co-op or GPO is named in the parts read.",
+  "exceptions": "Not covered by the code, among others: blood and tissue, expert witnesses, healthcare compliance needs, real property, legal settlements, contracts with educational institutions, memberships and medical research, travel. Sole source: written documentation that no reasonable alternative exists. Emergency: over $50,000 needs the CEO's approval, otherwise the director's.",
+  "local_preference": "Not found in the parts read",
+  "federal_rule": "The code covers spending of federal assistance money. No micro-purchase or simplified-acquisition limit stated in the parts read.",
+  "note": "The no-quote limit is far higher than the $10,000 used by Arizona school districts. The amount of the CEO approval level is in the Approval, Authorization and Responsibility Matrix, which is not in the code.",
+  "personal_info": false,
+  "quotes": [
+   {
+    "topic": "No quotes",
+    "section": "HS-327",
+    "page": "3-14",
+    "text": "Purchases of less than $50,000 may utilize single source selection with as much competition as possible."
+   },
+   {
+    "topic": "Quotes",
+    "section": "HS-327(B)",
+    "page": "3-14",
+    "text": "$50,001 to $100,000, Oral quotes requested from at least three vendors followed by electronic (e-mail) verification."
+   },
+   {
+    "topic": "Quotes",
+    "section": "HS-327(B)",
+    "page": "3-14",
+    "text": "$100,001 to $250,000, the Request For Quotations will be issued to at least three vendors for written quotes."
+   },
+   {
+    "topic": "Quotes",
+    "section": "HS-327(B)",
+    "page": "3-14",
+    "text": "$250,001 and the CEO approval level within the Approval, Authorization and Responsibility Matrix"
+   },
+   {
+    "topic": "Formal bid",
+    "section": "HS-320(C)",
+    "page": "3-8",
+    "text": "A Request For Proposals shall be issued at least seven (7) Days before the closing date."
+   },
+   {
+    "topic": "Who approves",
+    "section": "HS-201(A)",
+    "page": "2-1",
+    "text": "all Contracts must be approved by the Board of Directors"
+   },
+   {
+    "topic": "Who approves",
+    "section": "HS-201(E)",
+    "page": "2-1",
+    "text": "aggregate annual dollar amounts up to fifty thousand ($50,000)"
+   },
+   {
+    "topic": "Who approves",
+    "section": "HS-202",
+    "page": "2-2",
+    "text": "aggregate annual dollar amounts up to the CEO approval level"
+   },
+   {
+    "topic": "Who approves",
+    "section": "HS-601(A), surplus",
+    "page": "6-1",
+    "text": "exceeds $250,000."
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "HS-803",
+    "page": "8-1",
+    "text": "The District may participate in, sponsor, conduct or administer a Cooperative Purchasing agreement for the Procurement of any materials or Services with one or more governmental entities in accordance with an agreement entered into between the parties."
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "HS-802",
+    "page": "8-1",
+    "text": "The Board of Directors shall approve all agreements (including IGA’s) entered into pursuant to this article of this Code."
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "HS-102(B)",
+    "page": "1-6",
+    "text": "This Code does not apply to: 1. Contracts between the District and other political subdivisions, Cooperative Purchasing agreements with other governmental entities or other governments, except as provided in Article 8 of this Code."
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "HS-201(F)",
+    "page": "2-1 to 2-2",
+    "text": "The Director shall have the authority to Award and execute all non-capital Group Purchasing Organization (“GPO”) Supplier Sub-Contracts that also involve reduction in price or expansion of scope of work with estimated incremental up to $250,000 and exercise all provisions, rights, and remedies of the District Contracts available through any GPO previously competitively solicited and Awarded by the Maricopa County Special Health Care District Board of Directors."
+   },
+   {
+    "topic": "Exceptions",
+    "section": "HS-328(A)",
+    "page": "3-15",
+    "text": "A Contract may be Awarded for a material, Service, or Construction without competition based on written documentation submitted by the applicable Maricopa County Special Health Care District department that no reasonable alternative source exists."
+   },
+   {
+    "topic": "Exceptions",
+    "section": "HS-329(B)",
+    "page": "3-16",
+    "text": "All emergency Procurements in excess of $50,000 must be approved by the Valleywise Health President and Chief Executive Officer. Those emergency Procurements not exceeding $50,000 must be approved by the Director."
+   },
+   {
+    "topic": "Federal money",
+    "section": "HS-102(A)",
+    "page": "1-6",
+    "text": "This Code applies to: 1. Every expenditure of public monies, including federal assistance monies, except as otherwise specified in Article 8, by the District."
+   }
+  ],
+  "not_found": [
+   "CEO approval level (dollar amount)",
+   "local_preference",
+   "federal dollar limits",
+   "names of co-ops or GPOs"
+  ],
+  "blocked": []
+ },
+ {
+  "metro": "Phoenix",
+  "agency": "Mesa Gateway Airport Authority (Phoenix-Mesa Gateway Airport)",
+  "type": "airport",
+  "county": "Maricopa",
+  "doc_title": "Procurement Policy",
+  "doc_url": "https://www.gatewayairport.com/wp-content/uploads/2026/07/procurement_policy.pdf",
+  "doc_date": "Effective December 17, 2024",
+  "doc_number": "Resolution No. 24-59 (replaces 22-01)",
+  "read_date": "2026-12-25",
+  "no_quote_limit": "Up to $10,000: buy without further formality. The airport's vendor guide says staff get at least one quote.",
+  "quotes_rule": "Over $10,000 to $50,000: at least 3 written price quotes",
+  "formal_rule": "Over $50,000: competitive process. Architects and engineers over $500,000: advertised request for qualifications.",
+  "approver": "Board of Directors, before award, for purchases or contracts over $50,000, except as the policy provides. Below that, the Executive Director/CEO sets staff spending limits each fiscal year.",
+  "coops": "Yes. Intergovernmental and co-op agreements with state and local governments and other procurement units are allowed and count as meeting the competition rule when documented. Before use, the Purchasing Director makes reasonable efforts to check that the original contract was solicited for co-op use, that its process was consistent with this policy, and that it is the best value. The vendor guide names the State of Arizona, National Cooperative Purchasing Alliance and Strategic Alliance for Volume Expenditures (SAVE), plus other governments whose bids have co-op language.",
+  "exceptions": "Listed exemptions, including hardware and software upgrades, license renewals, maintenance support, memberships and advertising. Sole source: documented; the Purchasing Director may authorize it. Emergency: written determination, and a report to the board if over $10,000.",
+  "local_preference": "None found in the policy. A federal clause prefers goods made in the United States.",
+  "federal_rule": "Micro-purchase limit $10,000; from there to $50,000, at least 3 price or rate quotes; simplified acquisition limit stated as $250,000",
+  "note": "The authority now calls itself Mesa Gateway Airport Authority; the policy still uses PMGAA. A separate 2016 policy (Resolution 16-47) covers agreements that bring in revenue: board approval over $50,000 a year or over three years. The policy's simplified acquisition figure is the one printed in the document; check current federal limits.",
+  "personal_info": false,
+  "quotes": [
+   {
+    "topic": "No quotes",
+    "section": "V(C)(1)",
+    "page": "11",
+    "text": "For purchases up to $10,000, PMGAA may obtain the goods or general services as needed without further formality."
+   },
+   {
+    "topic": "No quotes",
+    "section": "How to Do Business With Gateway (vendor guide)",
+    "page": "not shown",
+    "text": "For purchases under $10,000, airport staff obtain at least one quote, where that price is fair and reasonable."
+   },
+   {
+    "topic": "Quotes",
+    "section": "V(C)(2)",
+    "page": "11",
+    "text": "Purchases exceeding $10,000 and up to $50,000. [...] the authorized employee shall obtain at least three written price quotes for the same or substantially similar items or services."
+   },
+   {
+    "topic": "Formal bid",
+    "section": "V(C)(3)",
+    "page": "12",
+    "text": "For purchases of goods or general services that will exceed $50,000, the Purchasing Director shall require a Competitive Procurement process, except as otherwise provided in this Policy."
+   },
+   {
+    "topic": "Formal bid",
+    "section": "V(D)(2)",
+    "page": "12",
+    "text": "contracts with architects or engineers in excess of $500,000 require advertising and selection through an RFQ."
+   },
+   {
+    "topic": "Who approves",
+    "section": "IV",
+    "page": "9",
+    "text": "Except as provided in this policy, purchases or contracts that exceed $50,000 may not be awarded without the Board's prior approval."
+   },
+   {
+    "topic": "Who approves",
+    "section": "IV",
+    "page": "9",
+    "text": "The Executive Director/CEO will delegate purchasing authorizations, including spending limits to designated PMGAA staff at the beginning of each fiscal year."
+   },
+   {
+    "topic": "Who approves",
+    "section": "Resolution 16-47, Agreement Approval Authority",
+    "page": "1",
+    "text": "leases and amendments where rent exceeds $50,000 annually require the approval of the Board."
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "VI(G)",
+    "page": "20",
+    "text": "When appropriate for the procurement or use of common or shared goods and services, PMGAA may, where appropriate, enter into intergovernmental agreements or cooperative purchasing agreements with state and local governments and other procurement units for the procurement transactions."
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "VI(G)",
+    "page": "20",
+    "text": "Documented procurement actions of this type will meet the competition requirements of this policy."
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "VI(G)",
+    "page": "21",
+    "text": "The Purchasing Director or designee shall exercise reasonable efforts to ensure that the original contract was solicited with the intent to be used for cooperative procurement, that the process was conducted in a manner consistent with this policy, and that the contract provides the best value for PMGAA."
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "How to Do Business With Gateway (vendor guide)",
+    "page": "not shown",
+    "text": "MGAA participates in many cooperative purchase agreements, including the State of Arizona [...] National Cooperative Purchasing Alliance, [...] other political subdivisions with cooperative language in their bids."
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "How to Do Business With Gateway (vendor guide)",
+    "page": "not shown",
+    "text": "MGAA is also a member of the Strategic Alliance for Volume Expenditures (SAVE),"
+   },
+   {
+    "topic": "Exceptions",
+    "section": "V(K)",
+    "page": "14",
+    "text": "The following items are excluded from the requirement of multiple quotes or competitive selection."
+   },
+   {
+    "topic": "Exceptions",
+    "section": "V(K)",
+    "page": "14",
+    "text": "11. Hardware and software upgrades, licensing renewals and maintenance support."
+   },
+   {
+    "topic": "Exceptions",
+    "section": "VI(B)",
+    "page": "16",
+    "text": "When there is only one person or entity capable of providing a particular good or service, or when sole source procurement is needed to maintain program continuity or compatibility with existing equipment, these circumstances must be documented."
+   },
+   {
+    "topic": "Exceptions",
+    "section": "V(I)",
+    "page": "13",
+    "text": "A written determination of the basis for the emergency must be included in the procurement file, and if the procurement exceeds 10,000, a report explaining the emergency and the procurement's outcome must be made to the Board at the next scheduled Board meeting."
+   },
+   {
+    "topic": "Federal money",
+    "section": "V(B)(1)",
+    "page": "10",
+    "text": "do not exceed the micro-purchase threshold of $10,000"
+   },
+   {
+    "topic": "Federal money",
+    "section": "V(B)(2)",
+    "page": "10-11",
+    "text": "Purchases exceeding the Micro-purchase threshold and up to $50,000. [...] the authorized employee will obtain at least three price or rate quotes from qualified sources"
+   },
+   {
+    "topic": "Federal money",
+    "section": "V(B)(5)",
+    "page": "11",
+    "text": "For procurements under the Simplified Acquisition Threshold (SAT), set at 2 CFR Part 2, Subpart 2.1, which is currently set at $250,000, PMGAA shall obtain an adequate number of price quotes for the same or substantially similar services."
+   }
+  ],
+  "not_found": [],
+  "blocked": []
+ },
+ {
+  "metro": "Phoenix",
+  "agency": "Maricopa Water District",
+  "type": "water",
+  "county": "Maricopa",
+  "doc_title": "Home page",
+  "doc_url": "https://mwdaz.com/",
+  "doc_date": "No date shown",
+  "doc_number": "None shown",
+  "read_date": "2026-12-25",
+  "no_quote_limit": "Not found",
+  "quotes_rule": "Not found",
+  "formal_rule": "Not found",
+  "approver": "Not found",
+  "coops": "Not found",
+  "exceptions": "Not found",
+  "local_preference": "Not found",
+  "federal_rule": "Not found",
+  "note": "The home page says nothing about purchasing, bids or board policies. Two searches found no purchasing policy.",
+  "personal_info": false,
+  "quotes": [],
+  "not_found": [
+   "no_quote_limit",
+   "quotes_rule",
+   "formal_rule",
+   "approver",
+   "coops",
+   "exceptions",
+   "local_preference",
+   "federal_rule"
+  ],
+  "blocked": []
+ },
+ {
+  "metro": "Phoenix",
+  "agency": "Arizona Fire and Medical Authority",
+  "type": "special district",
+  "county": "Maricopa",
+  "doc_title": "Not found",
+  "doc_url": "https://www.afma.az.gov/",
+  "doc_date": "No date shown",
+  "doc_number": "None shown",
+  "read_date": "2026-12-25",
+  "no_quote_limit": "Not found",
+  "quotes_rule": "Not found",
+  "formal_rule": "Not found",
+  "approver": "Not found",
+  "coops": "Not found",
+  "exceptions": "Not found",
+  "local_preference": "Not found",
+  "federal_rule": "Not found",
+  "note": "The site's robots file bars Claude, so nothing was read.",
+  "personal_info": false,
+  "quotes": [],
+  "not_found": [
+   "no_quote_limit",
+   "quotes_rule",
+   "formal_rule",
+   "approver",
+   "coops",
+   "exceptions",
+   "local_preference",
+   "federal_rule"
+  ],
+  "blocked": [
+   {
+    "link": "https://www.afma.az.gov/",
+    "reason": "the site's robots file bars Claude; a person can look for the procurement policy, for example in the August 10, 2023 Governance and Legislative Committee packet"
+   }
+  ]
+ },
+ {
+  "metro": "Phoenix",
+  "agency": "Housing Authority of Maricopa County",
+  "type": "other",
+  "county": "Maricopa",
+  "doc_title": "2025 board minutes (archived)",
+  "doc_url": "https://maricopahousing.org/wp-content/uploads/2025/12/2025-Archived-BOC-Minutes.pdf",
+  "doc_date": "2025",
+  "doc_number": "None shown",
+  "read_date": "2026-12-25",
+  "no_quote_limit": "Not found",
+  "quotes_rule": "Not found",
+  "formal_rule": "Not found",
+  "approver": "Not found",
+  "coops": "Not found",
+  "exceptions": "Not found",
+  "local_preference": "Not found",
+  "federal_rule": "Not found",
+  "note": "The minutes set out no purchasing rules, and two searches of the site found no procurement policy. Federal housing money makes federal purchasing rules likely to apply, but no document of the authority's own was read that says so.",
+  "personal_info": false,
+  "quotes": [],
+  "not_found": [
+   "no_quote_limit",
+   "quotes_rule",
+   "formal_rule",
+   "approver",
+   "coops",
+   "exceptions",
+   "local_preference",
+   "federal_rule"
+  ],
+  "blocked": []
+ }
+]

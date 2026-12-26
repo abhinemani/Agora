@@ -1,0 +1,118 @@
+{
+ "rows": [
+  [
+   "Louisiana",
+   "Cities and parishes",
+   "No quotes needed below $30,000. Three quotes from $30,000 to $60,000. Sealed bids above $60,000 for materials and supplies.",
+   "R.S. 38:2212.1(A)(1); read December 25, 2026",
+   "https://legis.la.gov/legis/Law.aspx?d=94917"
+  ],
+  [
+   "Louisiana",
+   "Cities and parishes",
+   "Public works above $260,000 must be bid from February 1, 2026.",
+   "R.S. 38:2212; Legislative Auditor, August 2026",
+   "https://app.lla.state.la.us/llala.nsf/87BD5C74CB17E03686257AB8006F37DE/$FILE/Public%20Bid%20Law%20FAQ.pdf"
+  ],
+  [
+   "Louisiana",
+   "Cities and parishes",
+   "May use another Louisiana government's bid within one year, for goods only, with its written consent and at the same price.",
+   "R.S. 38:321.1; read December 26, 2026",
+   "https://legis.la.gov/legis/Law.aspx?d=762917"
+  ],
+  [
+   "Louisiana",
+   "Cities and parishes",
+   "A national contract that no Louisiana public body bid may not be used.",
+   "Legislative Auditor, August 2026, citing attorney general opinions",
+   "https://app.lla.state.la.us/llala.nsf/87BD5C74CB17E03686257AB8006F37DE/$FILE/Public%20Bid%20Law%20FAQ.pdf"
+  ],
+  [
+   "Louisiana",
+   "Cities and parishes",
+   "GSA schedules may be used through a Louisiana licensed dealer, at no more than the state contract price.",
+   "R.S. 38:2212.1(E); read December 26, 2026",
+   "https://legis.la.gov/legis/Law.aspx?d=94917"
+  ],
+  [
+   "Louisiana",
+   "All political subdivisions",
+   "Three quotes from $30,000 to $60,000 for materials and supplies. Advertised bids above $60,000. The auditor suggests three written quotes from $1,000.",
+   "Legislative Auditor flow charts, revised August 2026",
+   "https://app.lla.la.gov/llala.nsf/124B7252A7BF539186258485004DF3F6/$FILE/Public%20Bid%20Flow%20Charts.pdf"
+  ],
+  [
+   "Louisiana",
+   "Public hospitals and school districts",
+   "May buy through qualified group purchasing organizations.",
+   "Legislative Auditor flow charts, revised August 2026",
+   "https://app.lla.la.gov/llala.nsf/124B7252A7BF539186258485004DF3F6/$FILE/Public%20Bid%20Flow%20Charts.pdf"
+  ],
+  [
+   "Louisiana",
+   "To check in the state record",
+   "The state auditor reports a new group purchasing rule in force August 1, 2026 (Act 665). The official statute text the rules page read did not show it yet.",
+   "Read December 26, 2026",
+   "https://agora.ethoslabs.us/rules/la"
+  ],
+  [
+   "Louisiana",
+   "To check in the state record",
+   "The statute text shows $250,000 for public works, while the state auditor gives $260,000 from February 1, 2026.",
+   "Read December 26, 2026",
+   "https://agora.ethoslabs.us/rules/la"
+  ],
+  [
+   "Louisiana",
+   "To check in the state record",
+   "The law also has a $25,000 limit for road equipment that conflicts with the general $60,000 limit.",
+   "Read December 26, 2026",
+   "https://agora.ethoslabs.us/rules/la"
+  ],
+  [
+   "Louisiana",
+   "To check in the state record",
+   "The rules page lists no school limit. The $60,000 used here for schools, special districts and hospitals comes from the state auditor's charts, which speak of political subdivisions in general.",
+   "Read December 26, 2026",
+   "https://agora.ethoslabs.us/rules/la"
+  ]
+ ],
+ "types": {
+  "city": {
+   "text": "Three quotes are needed from $30,000 to $60,000 for materials and supplies. Sealed bids are required above $60,000. Another Louisiana government's bid may be used within one year with its consent. A national contract that no Louisiana public body bid may not be used, by the state auditor's reading.",
+   "formal": 60000
+  },
+  "county": {
+   "text": "Three quotes are needed from $30,000 to $60,000 for materials and supplies. Sealed bids are required above $60,000. Another Louisiana government's bid may be used within one year with its consent. A national contract that no Louisiana public body bid may not be used, by the state auditor's reading.",
+   "formal": 60000
+  },
+  "city and county": {
+   "text": "Three quotes are needed from $30,000 to $60,000 for materials and supplies. Sealed bids are required above $60,000. Another Louisiana government's bid may be used within one year with its consent. A national contract that no Louisiana public body bid may not be used, by the state auditor's reading.",
+   "formal": 60000
+  },
+  "school district": {
+   "text": "Three quotes are needed from $30,000 to $60,000 for materials and supplies. Sealed bids are required above $60,000. Another Louisiana government's bid may be used within one year with its consent. A national contract that no Louisiana public body bid may not be used, by the state auditor's reading. Districts may also use qualified group purchasing organizations.",
+   "formal": 60000
+  },
+  "special district": {
+   "text": "Three quotes are needed from $30,000 to $60,000 for materials and supplies. Sealed bids are required above $60,000. Another Louisiana government's bid may be used within one year with its consent. A national contract that no Louisiana public body bid may not be used, by the state auditor's reading.",
+   "formal": 60000
+  },
+  "hospital": {
+   "text": "Three quotes are needed from $30,000 to $60,000 for materials and supplies. Sealed bids are required above $60,000. Another Louisiana government's bid may be used within one year with its consent. A national contract that no Louisiana public body bid may not be used, by the state auditor's reading. Public hospitals may buy through qualified group purchasing organizations.",
+   "formal": 60000
+  },
+  "default": {
+   "text": "The Louisiana rules page does not cover this kind of agency, so its state bid limit was not checked.",
+   "formal": null,
+   "nolimit": "The Louisiana limit for this kind of agency was not checked."
+  }
+ },
+ "flags": [
+  "The state auditor reports a new group purchasing rule in force August 1, 2026 (Act 665). The official statute text the rules page read did not show it yet.",
+  "The statute text shows $250,000 for public works, while the state auditor gives $260,000 from February 1, 2026.",
+  "The law also has a $25,000 limit for road equipment that conflicts with the general $60,000 limit.",
+  "The rules page lists no school limit. The $60,000 used here for schools, special districts and hospitals comes from the state auditor's charts, which speak of political subdivisions in general."
+ ]
+}

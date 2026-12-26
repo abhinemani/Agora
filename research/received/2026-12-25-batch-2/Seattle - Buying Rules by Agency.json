@@ -1,0 +1,728 @@
+{
+ "metro": "Seattle",
+ "read_date": "2026-12-26",
+ "federal_and_state": [
+  {
+   "layer": "Federal",
+   "covers": "No quotes needed",
+   "rule": "$15,000 or less. An agency may certify its own limit up to $50,000 each year, in writing, if it meets the rule's conditions and state or local law allows it.",
+   "citation": "2 CFR 200.320(a)(1); amount from FAR 2.101, effective October 1, 2025",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.320"
+  },
+  {
+   "layer": "Federal",
+   "covers": "Quotes",
+   "rule": "Above $15,000 to $350,000: price or rate quotes from an adequate number of qualified sources",
+   "citation": "2 CFR 200.320(a)(2); amount from FAR 2.101",
+   "link": "https://www.federalregister.gov/documents/2025/08/27/2025-16412/"
+  },
+  {
+   "layer": "Federal",
+   "covers": "Formal",
+   "rule": "Above $350,000: public notice and formal competition",
+   "citation": "2 CFR 200.320(b)",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.320"
+  },
+  {
+   "layer": "Federal",
+   "covers": "Contracts already in place",
+   "rule": "Agencies are encouraged to use intergovernmental and inter-entity agreements, and documented use of them meets the federal competition rules",
+   "citation": "2 CFR 200.318(e)",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.318"
+  },
+  {
+   "layer": "Federal",
+   "covers": "When it applies",
+   "rule": "Only when the purchase uses federal grant money, including money passed through a state. The agency follows its own written rules and the federal ones, so the stricter line decides.",
+   "citation": "2 CFR 200.318(a)",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.318"
+  },
+  {
+   "layer": "Washington",
+   "covers": "Counties",
+   "rule": "Goods under $10,000 can skip bids by county order. From $10,000 to $50,000, get phone or written quotes from at least three vendors when possible. Formal sealed bids from $50,000.",
+   "citation": "RCW 36.32.245 and 36.32.250, read December 25, 2026",
+   "link": "https://agora.ethoslabs.us/rules/wa"
+  },
+  {
+   "layer": "Washington",
+   "covers": "Smaller cities and towns (second class cities, towns, and code cities under 20,000 people)",
+   "rule": "Goods up to $40,000 need no formal bids. From $40,000 to $50,000 the page could not settle whether quotes are enough. Formal bids above that.",
+   "citation": "RCW 35.23.352(7), read December 25, 2026",
+   "link": "https://agora.ethoslabs.us/rules/wa"
+  },
+  {
+   "layer": "Washington",
+   "covers": "First class cities and code cities of 20,000 people or more",
+   "rule": "No state dollar limit for goods was found. The city charter and code decide.",
+   "citation": "Page reading, December 25, 2026",
+   "link": "https://agora.ethoslabs.us/rules/wa"
+  },
+  {
+   "layer": "Washington",
+   "covers": "School districts",
+   "rule": "Goods under $40,000 need no state process. From $40,000 to $75,000, get quotes from at least three sources. Sealed bids above $75,000. Books and Washington-grown food are exempt.",
+   "citation": "RCW 28A.335.190, read December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/wa"
+  },
+  {
+   "layer": "Washington",
+   "covers": "Public works, small works roster",
+   "rule": "The roster can be used up to $350,000 through December 31, 2026, then up to $530,000 from January 1, 2027. The limit rises each July 1 after that, to $650,000 in 2030.",
+   "citation": "RCW 39.04.152, as amended by SHB 2420 (2026)",
+   "link": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bills/House%20Passed%20Legislature/2420-S.PL.htm"
+  },
+  {
+   "layer": "Washington",
+   "covers": "Cities and counties: other governments' contracts",
+   "rule": "A contract awarded by another public agency, in Washington or elsewhere, may be used if that agency followed its own law and posted the bid online. The governing body approves an interlocal agreement first. State contracts are also open.",
+   "citation": "RCW 39.34.030(5)(b) and 39.26.050",
+   "link": "https://agora.ethoslabs.us/rules/wa"
+  },
+  {
+   "layer": "To check in the state record",
+   "covers": "Washington",
+   "rule": "The page cannot settle whether small cities may use quotes between $40,000 and $50,000 for goods.",
+   "citation": "Checked December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/wa"
+  },
+  {
+   "layer": "To check in the state record",
+   "covers": "Washington",
+   "rule": "A 2026 bill to raise the school figures to $75,000 and $150,000 (SB 6263) had a committee hearing on January 28, 2026. The state's report shows no action after that.",
+   "citation": "Checked December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/wa"
+  },
+  {
+   "layer": "To check in the state record",
+   "covers": "Washington",
+   "rule": "The page read the interlocal purchasing law through State Auditor guidance, not the statute text.",
+   "citation": "Checked December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/wa"
+  },
+  {
+   "layer": "To check in the state record",
+   "covers": "Washington",
+   "rule": "Limits for transit, port, water, hospital and housing agencies are not on the page. Those agencies have their own bid laws in Washington.",
+   "citation": "Checked December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/wa"
+  }
+ ],
+ "agencies": [
+  {
+   "metro": "Seattle",
+   "agency": "City of Seattle",
+   "type": "city",
+   "county": "King",
+   "completeness": "Partial",
+   "contracts_it_can_use": "Not found",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": 10000,
+   "no_quote_rule": "Direct voucher: $10,000 or less before sales tax, no competition. Limit of $69,000 a year per vendor per department.",
+   "quote_rule": "Over $10,000 with total expected spend under $69,000: three quotes.",
+   "formal_bid_starts_at": 69000,
+   "formal_rule": "Above $69,000 the central Purchasing office runs the buy. The table does not use the words sealed bid or RFP.",
+   "elected_or_board_approval_above": null,
+   "who_approves": "Not found",
+   "exceptions": "Blanket contracts must be used if available and appropriate.",
+   "local_preference": "Not found",
+   "local_document_on_federal_money": "Not found",
+   "state_rule": "Washington sets no goods limit for first class cities and code cities of 20,000 people or more. Smaller cities need formal bids above $40,000 to $50,000. A contract awarded by another public agency may be used if that agency followed its own law and posted the bid online, after an interlocal agreement (RCW 39.34.030).",
+   "which_rule_decides_local_money": "Local rule: formal at about $69,000. Washington sets no dollar limit for goods in larger cities. Smaller cities have a state line at $40,000 to $50,000.",
+   "with_federal_grant_money": "Quotes above $10,000: the local rule is stricter than the federal $15,000. Formal at about $69,000: stricter than the federal $350,000.",
+   "document_title": "2025 Bid Limits and Thresholds",
+   "document_number": "",
+   "effective_or_revision_date": "2025",
+   "source_link": "https://www.seattle.gov/documents/Departments/FAS/PurchasingAndContracting/Purchasing/fascpcsbidsthresholdstable.pdf",
+   "read_date": "2026-12-26",
+   "pages_cited": "no page number",
+   "not_confirmed": [
+    "who approves",
+    "co-op rules",
+    "council dollar line",
+    "co-op rules",
+    "federal money rules"
+   ],
+   "notes": "The table says 2025 and that limits stay in effect until changes are announced. The purchasing code (SMC 20.60) was not opened. its robots.txt gave a client error (no readable rules); the document itself opened.",
+   "document_has_personal_details": false,
+   "exact_quotes": [
+    {
+     "topic": "No-quote limit",
+     "section": "",
+     "page": "no page number",
+     "text": "Direct Voucher: $10,000 or less (excluding sales tax) without competition.",
+     "link": "https://www.seattle.gov/documents/Departments/FAS/PurchasingAndContracting/Purchasing/fascpcsbidsthresholdstable.pdf"
+    },
+    {
+     "topic": "Quotes",
+     "section": "",
+     "page": "no page number",
+     "text": "For acquisitions above $10,000 (excluding sales tax) with a total anticipated spend under $69,000, obtain 3 quotes.",
+     "link": "https://www.seattle.gov/documents/Departments/FAS/PurchasingAndContracting/Purchasing/fascpcsbidsthresholdstable.pdf"
+    },
+    {
+     "topic": "Formal bid",
+     "section": "",
+     "page": "no page number",
+     "text": "Acquisitions above $69,000 require Purchasing to conduct acquisition process.",
+     "link": "https://www.seattle.gov/documents/Departments/FAS/PurchasingAndContracting/Purchasing/fascpcsbidsthresholdstable.pdf"
+    },
+    {
+     "topic": "Exceptions",
+     "section": "",
+     "page": "no page number",
+     "text": "Blanket contracts must be used if available and appropriate.",
+     "link": "https://www.seattle.gov/documents/Departments/FAS/PurchasingAndContracting/Purchasing/fascpcsbidsthresholdstable.pdf"
+    }
+   ],
+   "save_by_hand": []
+  },
+  {
+   "metro": "Seattle",
+   "agency": "City of Tacoma",
+   "type": "city",
+   "county": "Pierce",
+   "completeness": "Rules not found",
+   "contracts_it_can_use": "Not found",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": null,
+   "no_quote_rule": "Not found",
+   "quote_rule": "Not found",
+   "formal_bid_starts_at": null,
+   "formal_rule": "Not found",
+   "elected_or_board_approval_above": null,
+   "who_approves": "Not found",
+   "exceptions": "Not found",
+   "local_preference": "Not found",
+   "local_document_on_federal_money": "Not found",
+   "state_rule": "Washington sets no goods limit for first class cities and code cities of 20,000 people or more. Smaller cities need formal bids above $40,000 to $50,000. A contract awarded by another public agency may be used if that agency followed its own law and posted the bid online, after an interlocal agreement (RCW 39.34.030).",
+   "which_rule_decides_local_money": "Not settled: the local formal limit was not found, and it is the rule that decides.",
+   "with_federal_grant_money": "Can't be worked out until the local limits are found. Federal lines: quotes above $15,000, formal above $350,000.",
+   "document_title": "Purchasing Policy",
+   "document_number": "",
+   "effective_or_revision_date": "",
+   "source_link": "https://cityoftacoma.org/government/city_departments/finance/procurement_and_payables_division/purchasing/purchasing_policy",
+   "read_date": "2026-12-26",
+   "pages_cited": "",
+   "not_confirmed": [
+    "no-quote limit",
+    "quote rules",
+    "formal bid limit",
+    "who approves",
+    "co-op rules"
+   ],
+   "notes": "No limits recorded. The page tool would not open the city site because its rules file could not be read. Tacoma Public Utilities documents were found but not opened before the call limit.",
+   "document_has_personal_details": false,
+   "exact_quotes": [],
+   "save_by_hand": [
+    {
+     "link": "https://cityoftacoma.org/government/city_departments/finance/procurement_and_payables_division/purchasing/purchasing_policy",
+     "reason": "site rules file could not be read, so the page tool will not open it"
+    },
+    {
+     "link": "https://cityoftacoma.org/government/city_departments/finance/procurement_and_payables_division/purchasing/purchasing_glossary",
+     "reason": "site rules file could not be read, so the page tool will not open it"
+    }
+   ]
+  },
+  {
+   "metro": "Seattle",
+   "agency": "King County",
+   "type": "county",
+   "county": "King",
+   "completeness": "Rules not found",
+   "contracts_it_can_use": "Not found",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": null,
+   "no_quote_rule": "Not found",
+   "quote_rule": "Not found",
+   "formal_bid_starts_at": null,
+   "formal_rule": "Not found",
+   "elected_or_board_approval_above": null,
+   "who_approves": "Not found",
+   "exceptions": "Not found",
+   "local_preference": "Not found",
+   "local_document_on_federal_money": "Not found",
+   "state_rule": "Washington counties need quotes from three vendors from $10,000 to $50,000 and formal sealed bids for goods from $50,000. A contract awarded by another public agency may be used if that agency followed its own law and posted the bid online, after an interlocal agreement (RCW 39.34.030).",
+   "which_rule_decides_local_money": "Not settled: the local formal limit was not found. State law sets the line at $50,000, and the agency may be stricter.",
+   "with_federal_grant_money": "Can't be worked out until the local limits are found. Federal lines: quotes above $15,000, formal above $350,000.",
+   "document_title": "Procurement Procedures Using Federal Funds (CON 7-8-2 EP)",
+   "document_number": "",
+   "effective_or_revision_date": "",
+   "source_link": "https://kingcounty.gov/about/policies/aep/contractingaep/CON782EP.aspx",
+   "read_date": "2026-12-26",
+   "pages_cited": "",
+   "not_confirmed": [
+    "no-quote limit",
+    "quote rules",
+    "formal bid limit",
+    "who approves",
+    "co-op rules"
+   ],
+   "notes": "No limits recorded. Tried twice; the page tool would not open kingcounty.gov because its rules file could not be read.",
+   "document_has_personal_details": false,
+   "exact_quotes": [],
+   "save_by_hand": [
+    {
+     "link": "https://kingcounty.gov/about/policies/aep/contractingaep/CON782EP.aspx",
+     "reason": "site rules file could not be read, so the page tool will not open it"
+    },
+    {
+     "link": "https://kingcounty.gov/en/dept/executive-services/data-information-services/policies/aep/contractingaep/con782ep",
+     "reason": "site rules file could not be read, so the page tool will not open it"
+    },
+    {
+     "link": "https://kingcounty.gov/depts/finance-business-operations/procurement/for-government/GAS/Direct-Buys.aspx",
+     "reason": "site rules file could not be read, so the page tool will not open it"
+    },
+    {
+     "link": "https://kingcounty.gov/depts/finance-business-operations/procurement/for-government/GAS/how-to-3-quotes.aspx",
+     "reason": "site rules file could not be read, so the page tool will not open it"
+    },
+    {
+     "link": "https://kingcounty.gov:443/depts/finance-business-operations/procurement/for-government/federal.aspx",
+     "reason": "site rules file could not be read, so the page tool will not open it"
+    },
+    {
+     "link": "https://kingcounty.gov/about/policies/executive/conaeo/con712aeo.aspx",
+     "reason": "site rules file could not be read, so the page tool will not open it"
+    }
+   ]
+  },
+  {
+   "metro": "Seattle",
+   "agency": "Seattle Public Schools",
+   "type": "school district",
+   "county": "King",
+   "completeness": "Partial",
+   "contracts_it_can_use": "Not found",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": null,
+   "no_quote_rule": "Not found",
+   "quote_rule": "Not found",
+   "formal_bid_starts_at": null,
+   "formal_rule": "Not found",
+   "elected_or_board_approval_above": 500000,
+   "who_approves": "The School Board approves goods and services contracts over $500,000 before sales tax and contingencies, and amendments that push a contract over $500,000. The Superintendent holds all other buying authority.",
+   "exceptions": "Not found",
+   "local_preference": "Not found",
+   "local_document_on_federal_money": "Points to the federal micro-purchase and simplified acquisition thresholds in 2 CFR 200, with no dollar amounts.",
+   "state_rule": "Washington school districts need three quotes from $40,000 to $75,000 and sealed bids above $75,000 for goods. Using another agency's contract is likely allowed under RCW 39.34.030, but the page calls that an inference.",
+   "which_rule_decides_local_money": "Not settled: the local formal limit was not found. State law sets the line at $75,000, and the agency may be stricter.",
+   "with_federal_grant_money": "Can't be worked out until the local limits are found. Federal lines: quotes above $15,000, formal above $350,000.",
+   "document_title": "Policy No. 6220, Procurement",
+   "document_number": "6220",
+   "effective_or_revision_date": "March 11, 2026",
+   "source_link": "https://www.seattleschools.org/wp-content/uploads/2026/07/6220.pdf",
+   "read_date": "2026-12-26",
+   "pages_cited": "1, 2",
+   "not_confirmed": [
+    "no-quote limit",
+    "quote rules",
+    "formal bid limit",
+    "co-op rules",
+    "Superintendent Procedures 6220SP with the dollar limits"
+   ],
+   "notes": "The policy gives no quote or bid dollar limits. It points to Superintendent Procedure 6220SP.E for bid procedures, which was not opened. The policy asks for steps to use small, minority and women's businesses.",
+   "document_has_personal_details": false,
+   "exact_quotes": [
+    {
+     "topic": "Who approves",
+     "section": "",
+     "page": "1",
+     "text": "valued at more than $500,000 initial value, excluding sales tax and contingencies",
+     "link": "https://www.seattleschools.org/wp-content/uploads/2026/07/6220.pdf"
+    },
+    {
+     "topic": "Who approves",
+     "section": "",
+     "page": "2",
+     "text": "all other authority and responsibility for procurement within the budgets approved by the Board",
+     "link": "https://www.seattleschools.org/wp-content/uploads/2026/07/6220.pdf"
+    }
+   ],
+   "save_by_hand": []
+  },
+  {
+   "metro": "Seattle",
+   "agency": "Sound Transit",
+   "type": "transit",
+   "county": "",
+   "completeness": "Partial",
+   "contracts_it_can_use": "Another government may buy for Sound Transit under that government's own law, in place of these rules.",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": null,
+   "no_quote_rule": "Not found",
+   "quote_rule": "Not found",
+   "formal_bid_starts_at": 350000,
+   "formal_rule": "Sealed bids for non-professional goods and services over the federal simplified acquisition threshold when price alone decides. Best-value proposals are allowed. That threshold is $350,000 from January 1, 2026; the policy text still says $250,000. Professional services use competitive requests for proposals or qualifications.",
+   "elected_or_board_approval_above": 50000000,
+   "who_approves": "CEO up to $10 million for competitive contracts, $5 million for sole source. Committees up to $50 million. Full Board over $50 million. All before taxes.",
+   "exceptions": "Not found",
+   "local_preference": "Not found",
+   "local_document_on_federal_money": "Where federal or state grant money is used, mandatory federal or state rules win. The limit follows the federal simplified acquisition threshold.",
+   "state_rule": "Washington state law for this kind of agency was not checked. The page covers cities, counties and school districts. Ports, transit, water and hospital districts have bid laws of their own.",
+   "which_rule_decides_local_money": "Local rule: formal at about $350,000. No Washington state dollar limit for this kind of agency was checked.",
+   "with_federal_grant_money": "Quotes: local start not found; needed above $15,000 at the latest. Formal above $350,000, the federal line.",
+   "document_title": "Procurement, Agreements, and Delegated Authority Policy",
+   "document_number": "Resolution R2023-30",
+   "effective_or_revision_date": "Adopted October 26, 2023, amended March 27, 2025",
+   "source_link": "https://soundtransit.org/st_sharepoint/download/sites/PRDA/FinalRecords/2023/Resolution%20R2023-30.pdf",
+   "read_date": "2026-12-26",
+   "pages_cited": "no page number, 4, 3, 5",
+   "not_confirmed": [
+    "no-quote limit",
+    "quote rules",
+    "micro-purchase amount",
+    "small purchase quote steps"
+   ],
+   "notes": "The policy (R2023-30) says $250,000. A December 4, 2025 CEO memo raises it to $350,000 for the procurement division from January 1, 2026. The newer figure is used.",
+   "document_has_personal_details": false,
+   "exact_quotes": [
+    {
+     "topic": "Formal bid",
+     "section": "",
+     "page": "no page number",
+     "text": "the federal SAT was raised from $250,000 to $350,000",
+     "link": "https://www.soundtransit.org/st_sharepoint/download/sites/PRDA/ActiveDocuments/Memo%20-%20Standard%20Acquisition%20Threshold%20Increase%2012-18-25.pdf"
+    },
+    {
+     "topic": "Formal bid",
+     "section": "2.3.1 and 2.4",
+     "page": "no page number",
+     "text": "must be awarded through publicly advertised solicitations",
+     "link": "https://www.soundtransit.org/st_sharepoint/download/sites/PRDA/ActiveDocuments/Memo%20-%20Standard%20Acquisition%20Threshold%20Increase%2012-18-25.pdf"
+    },
+    {
+     "topic": "Formal bid",
+     "section": "2.2.6",
+     "page": "4",
+     "text": "The federal simplified acquisition threshold is currently $250,000.",
+     "link": "https://soundtransit.org/st_sharepoint/download/sites/PRDA/FinalRecords/2023/Resolution%20R2023-30.pdf"
+    },
+    {
+     "topic": "Who approves",
+     "section": "2.2.1",
+     "page": "3",
+     "text": "when the contract value exceeds $50,000,000, excluding taxes",
+     "link": "https://soundtransit.org/st_sharepoint/download/sites/PRDA/FinalRecords/2023/Resolution%20R2023-30.pdf"
+    },
+    {
+     "topic": "Who approves",
+     "section": "2.2.3.a",
+     "page": "3",
+     "text": "does not exceed $10,000,000, excluding taxes",
+     "link": "https://soundtransit.org/st_sharepoint/download/sites/PRDA/FinalRecords/2023/Resolution%20R2023-30.pdf"
+    },
+    {
+     "topic": "Federal money",
+     "section": "2.2.7.f",
+     "page": "5",
+     "text": "When a procurement involves the expenditure of federal or state grant or contract funds",
+     "link": "https://soundtransit.org/st_sharepoint/download/sites/PRDA/FinalRecords/2023/Resolution%20R2023-30.pdf"
+    }
+   ],
+   "save_by_hand": []
+  }
+ ],
+ "coop_memberships": [],
+ "documents": [
+  {
+   "agency": "City of Seattle",
+   "document": "2025 Bid Limits and Thresholds",
+   "date": "2025",
+   "link": "https://www.seattle.gov/documents/Departments/FAS/PurchasingAndContracting/Purchasing/fascpcsbidsthresholdstable.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Seattle",
+   "document": "FAS Rule 01-15 (CF 320017)",
+   "date": "",
+   "link": "https://seattle.gov/documents/departments/fas/rules/cf-320017-fas-01-15.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Seattle",
+   "document": "Consultant Contract Guidelines",
+   "date": "",
+   "link": "https://www.seattle.gov/documents/Departments/FAS/PurchasingAndContracting/Consulting/fas-cpcs-consultant-contract-guidelines.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Seattle",
+   "document": "City Purchasing page",
+   "date": "",
+   "link": "https://www.seattle.gov/city-purchasing-and-contracting/city-purchasing",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Seattle",
+   "document": "Purchasing overview",
+   "date": "",
+   "link": "https://thebuyline.seattle.gov/purchasing-overview/",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Found by search, not read. The site's reader rules were not checked",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Seattle",
+   "document": "Doing Business with the City of Seattle",
+   "date": "",
+   "link": "https://www.seattle.gov/documents/Departments/FAS/PurchasingAndContracting/doing-business-with-the-city-of-seattle.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Tacoma",
+   "document": "Purchasing Policy",
+   "date": "",
+   "link": "https://cityoftacoma.org/government/city_departments/finance/procurement_and_payables_division/purchasing/purchasing_policy",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Site rules file could not be read, so the page tool will not open it",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Tacoma",
+   "document": "Purchasing Glossary",
+   "date": "",
+   "link": "https://cityoftacoma.org/government/city_departments/finance/procurement_and_payables_division/purchasing/purchasing_glossary",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Site rules file could not be read, so the page tool will not open it",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Tacoma",
+   "document": "Tacoma Public Utilities Procurement",
+   "date": "",
+   "link": "https://www.mytpu.org/wp-content/uploads/Procurement.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Save by hand. Found by search, not read. The site's reader rules were not checked",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Tacoma",
+   "document": "Tacoma Public Utilities Procurement Overview",
+   "date": "",
+   "link": "https://www.mytpu.org/wp-content/uploads/ProcurementOverview.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Save by hand. Found by search, not read. The site's reader rules were not checked",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "King County",
+   "document": "Procurement Procedures Using Federal Funds (CON 7-8-2 EP)",
+   "date": "",
+   "link": "https://kingcounty.gov/about/policies/aep/contractingaep/CON782EP.aspx",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Site rules file could not be read, so the page tool will not open it",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "King County",
+   "document": "Same policy, newer address",
+   "date": "",
+   "link": "https://kingcounty.gov/en/dept/executive-services/data-information-services/policies/aep/contractingaep/con782ep",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Site rules file could not be read, so the page tool will not open it",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "King County",
+   "document": "Direct Buys",
+   "date": "",
+   "link": "https://kingcounty.gov/depts/finance-business-operations/procurement/for-government/GAS/Direct-Buys.aspx",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Site rules file could not be read, so the page tool will not open it",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "King County",
+   "document": "How to do 3 quotes",
+   "date": "",
+   "link": "https://kingcounty.gov/depts/finance-business-operations/procurement/for-government/GAS/how-to-3-quotes.aspx",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Site rules file could not be read, so the page tool will not open it",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "King County",
+   "document": "Federal Procurement Requirements",
+   "date": "",
+   "link": "https://kingcounty.gov:443/depts/finance-business-operations/procurement/for-government/federal.aspx",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Site rules file could not be read, so the page tool will not open it",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "King County",
+   "document": "Reform of Procurement and Contract Business Processes",
+   "date": "",
+   "link": "https://kingcounty.gov/about/policies/executive/conaeo/con712aeo.aspx",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Site rules file could not be read, so the page tool will not open it",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "King County",
+   "document": "Ordinance 18594",
+   "date": "",
+   "link": "https://aqua.kingcounty.gov/Council/Clerk/OldOrdsMotions/Ordinance 18594.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Save by hand. Found by search, not read. The site's reader rules were not checked",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "King County",
+   "document": "Ordinance 17522",
+   "date": "",
+   "link": "https://aqua.kingcounty.gov/Council/Clerk/OldOrdsMotions/Ordinance 17522.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Save by hand. Found by search, not read. The site's reader rules were not checked",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Seattle Public Schools",
+   "document": "Policy No. 6220, Procurement",
+   "date": "March 11, 2026",
+   "link": "https://www.seattleschools.org/wp-content/uploads/2026/07/6220.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Seattle Public Schools",
+   "document": "Policy 6220 page",
+   "date": "",
+   "link": "https://www.seattleschools.org/about/school-board/policies/6220-procurement/",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Seattle Public Schools",
+   "document": "Superintendent Procedure 6220SP.A",
+   "date": "August 2021 upload",
+   "link": "https://www.seattleschools.org/wp-content/uploads/2021/08/6220SP.A.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Seattle Public Schools",
+   "document": "Superintendent Procedure 6220SP.B",
+   "date": "August 2021 upload",
+   "link": "https://www.seattleschools.org/wp-content/uploads/2021/08/6220SP.B.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Seattle Public Schools",
+   "document": "Superintendent Procedure 6220SP.D",
+   "date": "August 2021 upload",
+   "link": "https://www.seattleschools.org/wp-content/uploads/2021/08/6220SP.D.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Seattle Public Schools",
+   "document": "Superintendent Procedure 6222SP",
+   "date": "November 2025 upload",
+   "link": "https://www.seattleschools.org/wp-content/uploads/2025/11/6222SP.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Seattle Public Schools",
+   "document": "Board Policies and Superintendent Procedures, Procurement",
+   "date": "",
+   "link": "https://www.seattleschools.org/departments/procurement/policies-procedures/",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Seattle Public Schools",
+   "document": "Federal Procurement",
+   "date": "",
+   "link": "https://www.seattleschools.org/departments/grants/federal-procurement/",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Sound Transit",
+   "document": "Procurement, Agreements, and Delegated Authority Policy",
+   "date": "Adopted October 26, 2023, amended March 27, 2025",
+   "link": "https://soundtransit.org/st_sharepoint/download/sites/PRDA/FinalRecords/2023/Resolution%20R2023-30.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Sound Transit",
+   "document": "Memo, Simplified Acquisition Threshold Change",
+   "date": "December 4, 2025",
+   "link": "https://www.soundtransit.org/st_sharepoint/download/sites/PRDA/ActiveDocuments/Memo%20-%20Standard%20Acquisition%20Threshold%20Increase%2012-18-25.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Sound Transit",
+   "document": "Resolution R2025-05",
+   "date": "2025",
+   "link": "https://www.soundtransit.org/st_sharepoint/download/sites/PRDA/FinalRecords/2025/Resolution R2025-05.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Sound Transit",
+   "document": "Resolution R2018-40 Amended",
+   "date": "",
+   "link": "https://www.soundtransit.org/st_sharepoint/download/sites/PRDA/ActiveDocuments/Resolution R2018-40 Amended.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Sound Transit",
+   "document": "Resolution R2022-27",
+   "date": "2022",
+   "link": "https://www.soundtransit.org/st_sharepoint/download/sites/PRDA/FinalRecords/2022/Resolution R2022-27.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Sound Transit",
+   "document": "Agency Policy 301, Responsible Contractor",
+   "date": "",
+   "link": "https://www.soundtransit.org/sites/default/files/documents/agency-policy-301-responsible-contractor.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Sound Transit",
+   "document": "Unsolicited Proposals",
+   "date": "",
+   "link": "https://www.soundtransit.org/sites/default/files/documents/procurement-contracts-unsolicited-proposals.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  }
+ ]
+}

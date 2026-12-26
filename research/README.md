@@ -39,6 +39,24 @@ None of this is legal advice, and nothing on the site reads these files. A findi
 | `denver.xlsx` | 48 agencies around Denver | A formal-bid limit was found for 29. Littleton's row is a 2023 first reading and Douglas County School District's is from 2019 |
 | `phoenix.xlsx` | 37 agencies around Phoenix | A formal-bid limit was found for 19. Five rest on one stored page each |
 
+## Research packages, as received
+
+`received/`. Every file of each package, under the name and folder it came with. `received/files.csv` lists them all with a fingerprint and where each is kept: a file that came twice is stored once, and an older version is never replaced. Nothing here is a rule until it has been read into `seed/`.
+
+| Package | What it holds |
+|---|---|
+| `2026-12-25-second-handoff` | Eight metros, 565 TXShare contracts, and 2,542 document links |
+| `2026-12-25-everything-saved` | The same eight metros with Excel copies, one file for each of the 50 states, an earlier TXShare file, and the raw research |
+| `2026-12-25-batch-2`, `2026-12-25-batch-3`, `2026-12-25-batch-4` | The core agencies of 12 more metros each, with their document links |
+| `2026-12-25-coops-limits-contracts-v2` | The second version of the Dallas-Fort Worth handoff, with Denver and Phoenix added: memberships, dollar limits, contracts and sharing |
+| `metro-research-loose-files` | The first three metros, as first sent |
+
+Many rows in the state files cite Agora's own pages, so they aren't a second source. Quotations came through a page reader that can shorten text: check one in its document before relying on it.
+
+**Every document link** these name is in `document-links.csv`, once each: saved, with its place, or not saved, with the reason.
+
+To add a package: `npm run store:research -- <folder>`, look at any email address or phone number it prints, then `npm run index:links` and `npm run index:documents`. Results of a download go in `research/download-results/` as a CSV with the columns link, kept_at and reason.
+
 ## Agora's own notes
 
 `agora-notes/`. Written while building Agora, December 25 and 26, 2026.

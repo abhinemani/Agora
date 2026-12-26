@@ -1,0 +1,502 @@
+{
+ "metro": "Raleigh",
+ "read_date": "2026-12-26",
+ "federal_and_state": [
+  {
+   "layer": "Federal",
+   "covers": "No quotes needed",
+   "rule": "$15,000 or less. An agency may certify its own limit up to $50,000 each year, in writing, if it meets the rule's conditions and state or local law allows it.",
+   "citation": "2 CFR 200.320(a)(1); amount from FAR 2.101, effective October 1, 2025",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.320"
+  },
+  {
+   "layer": "Federal",
+   "covers": "Quotes",
+   "rule": "Above $15,000 to $350,000: price or rate quotes from an adequate number of qualified sources",
+   "citation": "2 CFR 200.320(a)(2); amount from FAR 2.101",
+   "link": "https://www.federalregister.gov/documents/2025/08/27/2025-16412/"
+  },
+  {
+   "layer": "Federal",
+   "covers": "Formal",
+   "rule": "Above $350,000: public notice and formal competition",
+   "citation": "2 CFR 200.320(b)",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.320"
+  },
+  {
+   "layer": "Federal",
+   "covers": "Contracts already in place",
+   "rule": "Agencies are encouraged to use intergovernmental and inter-entity agreements, and documented use of them meets the federal competition rules",
+   "citation": "2 CFR 200.318(e)",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.318"
+  },
+  {
+   "layer": "Federal",
+   "covers": "When it applies",
+   "rule": "Only when the purchase uses federal grant money, including money passed through a state. The agency follows its own written rules and the federal ones, so the stricter line decides.",
+   "citation": "2 CFR 200.318(a)",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.318"
+  },
+  {
+   "layer": "North Carolina",
+   "covers": "Cities, counties, school districts and other political subdivisions",
+   "rule": "Goods under $30,000 need no state bids. From $30,000 to under $90,000, take informal bids. Formal bids from $90,000.",
+   "citation": "G.S. 143-129(a) and 143-131(a); history runs through S.L. 2026-9",
+   "link": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_143/GS_143-129.html"
+  },
+  {
+   "layer": "North Carolina",
+   "covers": "Same buyers: services",
+   "rule": "State bid law does not name service contracts, so no state bids are required. Local policy decides.",
+   "citation": "G.S. 143-129, read December 26, 2026",
+   "link": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_143/GS_143-129.html"
+  },
+  {
+   "layer": "North Carolina",
+   "covers": "Same buyers: construction and repair",
+   "rule": "Informal bids from $30,000 to under $500,000. Formal bids from $500,000.",
+   "citation": "G.S. 143-129(a) and 143-131(a)",
+   "link": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_143/GS_143-129.html"
+  },
+  {
+   "layer": "North Carolina",
+   "covers": "Same buyers: co-ops and other governments' contracts",
+   "rule": "Allowed through a formally organized group purchasing program with competitive prices. Another government's contract can be used for goods if it was formally bid within the last 12 months, with 10 days' published notice and board approval. State and federal contracts are open at the same or better terms.",
+   "citation": "G.S. 143-129(e)(3), (e)(9), (e)(9a) and (g)",
+   "link": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_143/GS_143-129.html"
+  },
+  {
+   "layer": "To check in the state record",
+   "covers": "North Carolina",
+   "rule": "The page says it did not confirm what two recent laws changed in G.S. 143-129. The state's own text, read December 26, 2026, still shows $90,000 for goods and $500,000 for construction.",
+   "citation": "Checked December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/nc"
+  },
+  {
+   "layer": "To check in the state record",
+   "covers": "North Carolina",
+   "rule": "The page gives no school figure. The statute covers all political subdivisions and names school superintendents, so the same $90,000 applies.",
+   "citation": "Checked December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/nc"
+  },
+  {
+   "layer": "To check in the state record",
+   "covers": "North Carolina",
+   "rule": "A 2026 law requires at least two bids on water and sewer construction contracts awarded from July 7, 2026 until 2031.",
+   "citation": "Checked December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/nc"
+  }
+ ],
+ "agencies": [
+  {
+   "metro": "Raleigh",
+   "agency": "City of Raleigh",
+   "type": "city",
+   "county": "Wake",
+   "completeness": "Partial",
+   "contracts_it_can_use": "Not found",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": null,
+   "no_quote_rule": "None. Even the smallest goods and services purchases need at least one written quote.",
+   "quote_rule": "Goods and services under $30,000: at least one written quote. $30,000 to under $90,000: goods are an informal bid advertised on the state vendor portal; services need at least three quotes asked for, with one in writing. Construction under $5,000: department quote; $5,000 to under $500,000: informal bid.",
+   "formal_bid_starts_at": 90000,
+   "formal_rule": "Goods and general services at $90,000 and above. Construction at $500,000 and above, with sealed bids, a public opening and at least three bids.",
+   "elected_or_board_approval_above": null,
+   "who_approves": "Not found",
+   "exceptions": "Architects and engineers are chosen on qualifications at any amount, with an exemption possible under $50,000.",
+   "local_preference": "Not found",
+   "local_document_on_federal_money": "Not found",
+   "state_rule": "North Carolina requires formal bids for goods from $90,000 and informal bids from $30,000 to under $90,000. State bid law does not cover service contracts. Goods may be bought through a competitively bid group purchasing program, or from another government's bid contract from the last 12 months with public notice and board approval (G.S. 143-129(e)(3) and (g)).",
+   "which_rule_decides_local_money": "State and local rules match: formal at about $90,000. Below that, the local quote and approval rules decide.",
+   "with_federal_grant_money": "Quotes: local start not found; needed above $15,000 at the latest. Formal at about $90,000: stricter than the federal $350,000.",
+   "document_title": "Procurement Levels (web page)",
+   "document_number": "",
+   "effective_or_revision_date": "2026-11-23",
+   "source_link": "https://raleighnc.gov/doing-business/services/procurement/procurement-levels",
+   "read_date": "2026-12-26",
+   "pages_cited": "",
+   "not_confirmed": [
+    "who approves",
+    "co-op rules",
+    "council approval line",
+    "co-op rules",
+    "federal and local preference rules"
+   ],
+   "notes": "",
+   "document_has_personal_details": false,
+   "exact_quotes": [
+    {
+     "topic": "Formal bid",
+     "section": "Goods table",
+     "page": "",
+     "text": "$90,000 and above",
+     "link": "https://raleighnc.gov/doing-business/services/procurement/procurement-levels"
+    },
+    {
+     "topic": "No-quote limit",
+     "section": "Goods table",
+     "page": "",
+     "text": "Small Dollar Procurement",
+     "link": "https://raleighnc.gov/doing-business/services/procurement/procurement-levels"
+    },
+    {
+     "topic": "Quotes",
+     "section": "General Services table",
+     "page": "",
+     "text": "Department solicits at least three quotes via an informal Request for Quotes (minimum one written quote).",
+     "link": "https://raleighnc.gov/doing-business/services/procurement/procurement-levels"
+    },
+    {
+     "topic": "Formal bid",
+     "section": "Construction table",
+     "page": "",
+     "text": "sealed bids received; public bid opening; minimum three bids",
+     "link": "https://raleighnc.gov/doing-business/services/procurement/procurement-levels"
+    }
+   ],
+   "save_by_hand": []
+  },
+  {
+   "metro": "Raleigh",
+   "agency": "Town of Cary",
+   "type": "city",
+   "county": "Wake",
+   "completeness": "Partial",
+   "contracts_it_can_use": "Transit only: using another agency's contract needs a clause that lets it be assigned, and adding quantities that were not bid is not allowed (pages 16 to 17).",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": null,
+   "no_quote_rule": "Transit purchases with federal money only: under $10,000, with the file showing the price is fair.",
+   "quote_rule": "Transit purchases with federal money only: $10,000 to $89,999.99 informal bid (section II.2, page 3); another part says three quotes from $10,000 to $250,000 (page 13).",
+   "formal_bid_starts_at": null,
+   "formal_rule": "Transit purchases with federal money only: formal process above $250,000, or lower where state law says so. The town-wide limit was not found.",
+   "elected_or_board_approval_above": null,
+   "who_approves": "Not found",
+   "exceptions": "Not found",
+   "local_preference": "Transit only: no in-state or local preference (page 7).",
+   "local_document_on_federal_money": "The whole manual is for federal transit money. Cost or price analysis over $250,000 (page 20); check for barred vendors at $25,000 or more (page 11); Buy America over $150,000 of iron, steel and manufactured goods (page 27).",
+   "state_rule": "North Carolina requires formal bids for goods from $90,000 and informal bids from $30,000 to under $90,000. State bid law does not cover service contracts. Goods may be bought through a competitively bid group purchasing program, or from another government's bid contract from the last 12 months with public notice and board approval (G.S. 143-129(e)(3) and (g)).",
+   "which_rule_decides_local_money": "Not settled: the local formal limit was not found. State law sets the line at $90,000, and the agency may be stricter.",
+   "with_federal_grant_money": "Can't be worked out until the local limits are found. Federal lines: quotes above $15,000, formal above $350,000.",
+   "document_title": "Policies and Procedures for FTA Procurement (GoCary, the town's transit division)",
+   "document_number": "",
+   "effective_or_revision_date": "2024-06",
+   "source_link": "https://gocary.org/sites/default/files/publications/gocary-fta-procurement-manual_june-2024.pdf",
+   "read_date": "2026-12-26",
+   "pages_cited": "3, 12, 13",
+   "not_confirmed": [
+    "who approves",
+    "the town-wide purchasing policy and limits"
+   ],
+   "notes": "The number fields are left empty because this manual covers only the transit division's federal purchases, not the whole town.",
+   "document_has_personal_details": false,
+   "exact_quotes": [
+    {
+     "topic": "Formal bid",
+     "section": "II.2",
+     "page": "3",
+     "text": "will use a Formal Bid Process for FTA purchases that exceed $250,000,",
+     "link": "https://gocary.org/sites/default/files/publications/gocary-fta-procurement-manual_june-2024.pdf"
+    },
+    {
+     "topic": "No-quote limit",
+     "section": "V.1",
+     "page": "12",
+     "text": "This method may be used when the purchase amount is less than $10,000.00",
+     "link": "https://gocary.org/sites/default/files/publications/gocary-fta-procurement-manual_june-2024.pdf"
+    },
+    {
+     "topic": "Quotes",
+     "section": "V.2",
+     "page": "13",
+     "text": "price or rate quotations will be obtained from at least three qualified sources",
+     "link": "https://gocary.org/sites/default/files/publications/gocary-fta-procurement-manual_june-2024.pdf"
+    }
+   ],
+   "save_by_hand": []
+  },
+  {
+   "metro": "Raleigh",
+   "agency": "Wake County",
+   "type": "county",
+   "county": "Wake",
+   "completeness": "Rules not found",
+   "contracts_it_can_use": "Not found",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": null,
+   "no_quote_rule": "Not found",
+   "quote_rule": "Not found",
+   "formal_bid_starts_at": null,
+   "formal_rule": "Not found",
+   "elected_or_board_approval_above": null,
+   "who_approves": "Not found",
+   "exceptions": "Not found",
+   "local_preference": "Not found",
+   "local_document_on_federal_money": "Not found",
+   "state_rule": "North Carolina requires formal bids for goods from $90,000 and informal bids from $30,000 to under $90,000. State bid law does not cover service contracts. Goods may be bought through a competitively bid group purchasing program, or from another government's bid contract from the last 12 months with public notice and board approval (G.S. 143-129(e)(3) and (g)).",
+   "which_rule_decides_local_money": "Not settled: the local formal limit was not found. State law sets the line at $90,000, and the agency may be stricter.",
+   "with_federal_grant_money": "Can't be worked out until the local limits are found. Federal lines: quotes above $15,000, formal above $350,000.",
+   "document_title": "How to do Business with Wake County",
+   "document_number": "",
+   "effective_or_revision_date": "",
+   "source_link": "https://wake.gov/departments-government/finance/how-do-business-wake-county",
+   "read_date": "2026-12-26",
+   "pages_cited": "",
+   "not_confirmed": [
+    "no-quote limit",
+    "quote rules",
+    "formal bid limit",
+    "who approves",
+    "co-op rules",
+    "all limits: the site must be opened by hand"
+   ],
+   "notes": "The county site blocks this reader, so nothing was opened. Page titles suggest $500,000 splits informal and formal construction contracts (an older page says $300,000), but that was not confirmed.",
+   "document_has_personal_details": false,
+   "exact_quotes": [],
+   "save_by_hand": [
+    {
+     "link": "https://wake.gov/departments-government/finance/how-do-business-wake-county",
+     "reason": "wake.gov blocks ClaudeBot in robots.txt"
+    },
+    {
+     "link": "https://www.wake.gov/departments-government/facilities-design-construction/facilities-design-construction-guidelines-standards/documents-informal-contracts-under-500000",
+     "reason": "wake.gov blocks ClaudeBot in robots.txt"
+    },
+    {
+     "link": "https://www.wake.gov/departments-government/facilities-design-construction/facilities-design-construction-guidelines-standards/documents-formal-contracts-over-500000",
+     "reason": "wake.gov blocks ClaudeBot in robots.txt"
+    }
+   ]
+  },
+  {
+   "metro": "Raleigh",
+   "agency": "Wake County Public School System",
+   "type": "school district",
+   "county": "Wake",
+   "completeness": "Rules not found",
+   "contracts_it_can_use": "Not found",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": null,
+   "no_quote_rule": "Not found",
+   "quote_rule": "Not found",
+   "formal_bid_starts_at": null,
+   "formal_rule": "Not found",
+   "elected_or_board_approval_above": null,
+   "who_approves": "Not found",
+   "exceptions": "Not found",
+   "local_preference": "Not found",
+   "local_document_on_federal_money": "Purchases with federal money must also follow the federal Uniform Guidance and Policy 8305, Federal Grant Administration. No dollar thresholds shown.",
+   "state_rule": "North Carolina requires formal bids for goods from $90,000 and informal bids from $30,000 to under $90,000. State bid law does not cover service contracts. Goods may be bought through a competitively bid group purchasing program, or from another government's bid contract from the last 12 months with public notice and board approval (G.S. 143-129(e)(3) and (g)).",
+   "which_rule_decides_local_money": "Not settled: the local formal limit was not found. State law sets the line at $90,000, and the agency may be stricter.",
+   "with_federal_grant_money": "Can't be worked out until the local limits are found. Federal lines: quotes above $15,000, formal above $350,000.",
+   "document_title": "Purchasing Policy page (Policy 6430, purchasing requirements for equipment, materials and supplies)",
+   "document_number": "",
+   "effective_or_revision_date": "",
+   "source_link": "https://www.wcpss.net/Page/269",
+   "read_date": "2026-12-26",
+   "pages_cited": "",
+   "not_confirmed": [
+    "no-quote limit",
+    "quote rules",
+    "formal bid limit",
+    "who approves",
+    "co-op rules",
+    "dollar limits"
+   ],
+   "notes": "The page says purchases must follow state and federal law and gives no dollar limits.",
+   "document_has_personal_details": false,
+   "exact_quotes": [
+    {
+     "topic": "Federal money",
+     "section": "Purchasing Policy page",
+     "page": "",
+     "text": "Purchases using federal funds must also follow:",
+     "link": "https://www.wcpss.net/Page/269"
+    }
+   ],
+   "save_by_hand": [
+    {
+     "link": "https://webarchive.wcpss.net/about-us/purchasing/downloads/index.html?id=5835",
+     "reason": "the archive site's access rules could not be reached"
+    }
+   ]
+  },
+  {
+   "metro": "Raleigh",
+   "agency": "Raleigh-Durham Airport Authority",
+   "type": "airport",
+   "county": "Wake",
+   "completeness": "Rules not found",
+   "contracts_it_can_use": "Not found",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": null,
+   "no_quote_rule": "Not found",
+   "quote_rule": "Not found",
+   "formal_bid_starts_at": null,
+   "formal_rule": "Not found",
+   "elected_or_board_approval_above": null,
+   "who_approves": "Not found",
+   "exceptions": "Not found",
+   "local_preference": "Not found",
+   "local_document_on_federal_money": "Not found",
+   "state_rule": "North Carolina state law for this kind of agency was not checked. The page covers cities and counties. G.S. 143-129 covers political subdivisions of the state, so $90,000 for goods is likely, but coverage of this kind of agency was not confirmed.",
+   "which_rule_decides_local_money": "Not settled: the local formal limit was not found, and it is the rule that decides.",
+   "with_federal_grant_money": "Can't be worked out until the local limits are found. Federal lines: quotes above $15,000, formal above $350,000.",
+   "document_title": "Current Contract Opportunities page",
+   "document_number": "",
+   "effective_or_revision_date": "",
+   "source_link": "https://www.rdu.com/do-business-with-rdu/business-opportunities/",
+   "read_date": "2026-12-26",
+   "pages_cited": "",
+   "not_confirmed": [
+    "no-quote limit",
+    "quote rules",
+    "formal bid limit",
+    "who approves",
+    "co-op rules",
+    "a purchasing policy"
+   ],
+   "notes": "The page lists open contracts and sends vendors to DemandStar. It gives no limits.",
+   "document_has_personal_details": false,
+   "exact_quotes": [],
+   "save_by_hand": []
+  }
+ ],
+ "coop_memberships": [],
+ "documents": [
+  {
+   "agency": "City of Raleigh",
+   "document": "Procurement Levels (web page)",
+   "date": "2026-11-23",
+   "link": "https://raleighnc.gov/doing-business/services/procurement/procurement-levels",
+   "kind": "Web page",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Raleigh",
+   "document": "Procurement main page",
+   "date": "",
+   "link": "https://raleighnc.gov/doing-business/services/procurement",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Town of Cary",
+   "document": "Policies and Procedures for FTA Procurement (GoCary, the town's transit division)",
+   "date": "2024-06",
+   "link": "https://gocary.org/sites/default/files/publications/gocary-fta-procurement-manual_june-2024.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Town of Cary",
+   "document": "GoCary FTA procurement manual, older version",
+   "date": "2019-12",
+   "link": "https://gocary.org/sites/default/files/publications/gocary_fta_procurement_manual_december2019.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Town of Cary",
+   "document": "Doing Business page",
+   "date": "",
+   "link": "https://carync.gov/business-development/doing-business",
+   "kind": "Web page",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Town of Cary",
+   "document": "Business Opportunities",
+   "date": "",
+   "link": "https://carync.gov/business-development/business-opportunities",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Town of Cary",
+   "document": "Bids and Proposals",
+   "date": "",
+   "link": "https://carync.gov/business-development/bids-proposals",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Wake County",
+   "document": "How to do Business with Wake County",
+   "date": "",
+   "link": "https://wake.gov/departments-government/finance/how-do-business-wake-county",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Wake.gov blocks ClaudeBot in robots.txt",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Wake County",
+   "document": "Documents for Informal Contracts Under $500,000",
+   "date": "",
+   "link": "https://www.wake.gov/departments-government/facilities-design-construction/facilities-design-construction-guidelines-standards/documents-informal-contracts-under-500000",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Wake.gov blocks ClaudeBot in robots.txt",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Wake County",
+   "document": "Documents for Formal Contracts Over $500,000",
+   "date": "",
+   "link": "https://www.wake.gov/departments-government/facilities-design-construction/facilities-design-construction-guidelines-standards/documents-formal-contracts-over-500000",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Wake.gov blocks ClaudeBot in robots.txt",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Wake County Public School System",
+   "document": "Purchasing Policy page (Policy 6430, purchasing requirements for equipment, materials and supplies)",
+   "date": "",
+   "link": "https://www.wcpss.net/Page/269",
+   "kind": "Web page",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Wake County Public School System",
+   "document": "Purchasing page",
+   "date": "",
+   "link": "https://www.wcpss.net/Page/45862",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Wake County Public School System",
+   "document": "Archived purchasing downloads page",
+   "date": "",
+   "link": "https://webarchive.wcpss.net/about-us/purchasing/downloads/index.html?id=5835",
+   "kind": "PDF",
+   "how_to_get_it": "Save by hand. The archive site's access rules could not be reached",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Raleigh-Durham Airport Authority",
+   "document": "Current Contract Opportunities page",
+   "date": "",
+   "link": "https://www.rdu.com/do-business-with-rdu/business-opportunities/",
+   "kind": "Web page",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Raleigh-Durham Airport Authority",
+   "document": "Do Business with RDU",
+   "date": "",
+   "link": "https://www.rdu.com/do-business-with-rdu",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  }
+ ]
+}

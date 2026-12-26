@@ -1,0 +1,485 @@
+{
+ "metro": "Boston",
+ "read_date": "2026-12-26",
+ "federal_and_state": [
+  {
+   "layer": "Federal",
+   "covers": "No quotes needed",
+   "rule": "$15,000 or less. An agency may certify its own limit up to $50,000 each year, in writing, if it meets the rule's conditions and state or local law allows it.",
+   "citation": "2 CFR 200.320(a)(1); amount from FAR 2.101, effective October 1, 2025",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.320"
+  },
+  {
+   "layer": "Federal",
+   "covers": "Quotes",
+   "rule": "Above $15,000 to $350,000: price or rate quotes from an adequate number of qualified sources",
+   "citation": "2 CFR 200.320(a)(2); amount from FAR 2.101",
+   "link": "https://www.federalregister.gov/documents/2025/08/27/2025-16412/"
+  },
+  {
+   "layer": "Federal",
+   "covers": "Formal",
+   "rule": "Above $350,000: public notice and formal competition",
+   "citation": "2 CFR 200.320(b)",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.320"
+  },
+  {
+   "layer": "Federal",
+   "covers": "Contracts already in place",
+   "rule": "Agencies are encouraged to use intergovernmental and inter-entity agreements, and documented use of them meets the federal competition rules",
+   "citation": "2 CFR 200.318(e)",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.318"
+  },
+  {
+   "layer": "Federal",
+   "covers": "When it applies",
+   "rule": "Only when the purchase uses federal grant money, including money passed through a state. The agency follows its own written rules and the federal ones, so the stricter line decides.",
+   "citation": "2 CFR 200.318(a)",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.318"
+  },
+  {
+   "layer": "Massachusetts",
+   "covers": "Cities, towns and counties",
+   "rule": "Sound business practices below $10,000. Three written quotes from $10,000 to $50,000. Sealed bids or proposals above $50,000.",
+   "citation": "M.G.L. c. 30B, s. 4; read December 26, 2026",
+   "link": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleIII/Chapter30B/Section4"
+  },
+  {
+   "layer": "Massachusetts",
+   "covers": "City, town and regional school districts",
+   "rule": "Sound business practices below $10,000. Three written quotes from $10,000 to $100,000. Sealed bids or proposals above $100,000.",
+   "citation": "M.G.L. c. 30B, s. 4; read December 26, 2026",
+   "link": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleIII/Chapter30B/Section4"
+  },
+  {
+   "layer": "Massachusetts",
+   "covers": "Cities, towns, counties and schools",
+   "rule": "May buy from state contracts and from GSA schedules open to local governments.",
+   "citation": "M.G.L. c. 30B, s. 1(c) and 1(f); read December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/ma"
+  },
+  {
+   "layer": "Massachusetts",
+   "covers": "Cities, towns, counties and schools",
+   "rule": "May join cooperative agreements for supplies only, when the lead agency ran a full and open competition.",
+   "citation": "M.G.L. c. 30B, s. 22; read December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/ma"
+  },
+  {
+   "layer": "Massachusetts",
+   "covers": "To check in the state record",
+   "rule": "The rules page says the start date of the current $50,000 and $100,000 limits is not confirmed.",
+   "citation": "Read December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/ma"
+  },
+  {
+   "layer": "Massachusetts",
+   "covers": "To check in the state record",
+   "rule": "House Bill 5131 was still in House Ways and Means when its page was last read, on a copy from October 23, 2026. The statute page read December 26, 2026 still shows $50,000 and $100,000.",
+   "citation": "Read December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/ma"
+  },
+  {
+   "layer": "New Hampshire",
+   "covers": "Counties",
+   "rule": "Equipment or materials above $10,000 need competitive bids. The commissioners can waive this by a unanimous recorded vote. The law does not mention services.",
+   "citation": "RSA 28:8, II, last amended August 29, 2023",
+   "link": "https://gc.nh.gov/rsa/html/ii/28/28-mrg.htm"
+  },
+  {
+   "layer": "New Hampshire",
+   "covers": "Cities and towns",
+   "rule": "No state dollar limit was found. The charter, ordinance or local policy decides.",
+   "citation": "Page reading, November 13, 2026",
+   "link": "https://agora.ethoslabs.us/rules/nh"
+  },
+  {
+   "layer": "New Hampshire",
+   "covers": "School districts",
+   "rule": "No state limit was found, but the page could not confirm that none exists.",
+   "citation": "Page reading, December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/nh"
+  },
+  {
+   "layer": "New Hampshire",
+   "covers": "All local buyers: other governments' contracts",
+   "rule": "No law expressly allows using another government's contract. Joint agreements need governing body action and attorney general approval, and don't excuse local rules. Hillsborough County may buy through the state.",
+   "citation": "RSA 53-A:3 and 28:8-e",
+   "link": "https://gc.nh.gov/rsa/html/III/53-A/53-A-mrg.htm"
+  },
+  {
+   "layer": "To check in the state record",
+   "covers": "New Hampshire",
+   "rule": "The page could not confirm that New Hampshire has no school bid law.",
+   "citation": "Checked December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/nh"
+  },
+  {
+   "layer": "To check in the state record",
+   "covers": "New Hampshire",
+   "rule": "RSA 95:1, which may require bids above $200 when an official is the seller, was not read at the source.",
+   "citation": "Checked December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/nh"
+  }
+ ],
+ "agencies": [
+  {
+   "metro": "Boston",
+   "agency": "City of Boston",
+   "type": "city",
+   "county": "Suffolk (MA)",
+   "completeness": "Partial",
+   "contracts_it_can_use": "Not found",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": 10000,
+   "no_quote_rule": "Below $10,000 staff use sound business practices to find the best value.",
+   "quote_rule": "From $10,000 to $50,000 the city asks at least three suppliers for written quotes, including one certified as diverse, and the lowest price wins. Quotes may be used up to $250,000 when they come only from certified businesses.",
+   "formal_bid_starts_at": 50000,
+   "formal_rule": "Above $50,000 the city uses an Invitation for Bids or a Request for Proposals, advertised for at least two weeks. All construction uses the bid process.",
+   "elected_or_board_approval_above": null,
+   "who_approves": "Not found",
+   "exceptions": "Not found",
+   "local_preference": "The page names no local preference. The quote steps favor certified diverse suppliers.",
+   "local_document_on_federal_money": "Not found",
+   "state_rule": "Three written quotes are needed from $10,000 to $50,000. Sealed bids or proposals are required above $50,000. State contracts and federal GSA schedules open to local governments count as compliant. Cooperative agreements cover supplies only (chapter 30B, section 22).",
+   "which_rule_decides_local_money": "State and local rules match: formal at about $50,000. Below that, the local quote and approval rules decide.",
+   "with_federal_grant_money": "Quotes above $10,000: the local rule is stricter than the federal $15,000. Formal at about $50,000: stricter than the federal $350,000.",
+   "document_title": "How Boston's bidding process works",
+   "document_number": "",
+   "effective_or_revision_date": "2025-10-30",
+   "source_link": "https://www.boston.gov/departments/procurement/how-bostons-bidding-process-works",
+   "read_date": "2026-12-26",
+   "pages_cited": "",
+   "not_confirmed": [
+    "who approves",
+    "co-op rules"
+   ],
+   "notes": "",
+   "document_has_personal_details": false,
+   "exact_quotes": [
+    {
+     "topic": "No-quote limit",
+     "section": "Sound Business Practices",
+     "page": "",
+     "text": "sound business practices",
+     "link": "https://www.boston.gov/departments/procurement/how-bostons-bidding-process-works"
+    },
+    {
+     "topic": "Formal bid",
+     "section": "Services and Goods (Non-construction)",
+     "page": "",
+     "text": "Invitation for Bids/Request for Proposals",
+     "link": "https://www.boston.gov/departments/procurement/how-bostons-bidding-process-works"
+    }
+   ],
+   "save_by_hand": []
+  },
+  {
+   "metro": "Boston",
+   "agency": "City of Cambridge",
+   "type": "city",
+   "county": "Middlesex (MA)",
+   "completeness": "Partial",
+   "contracts_it_can_use": "Not found",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": 10000,
+   "no_quote_rule": "Below $10,000 staff use sound business practices and may gather prices by phone, email or website.",
+   "quote_rule": "From $10,000 to $50,000 the city must ask at least three suppliers for written quotes.",
+   "formal_bid_starts_at": 50000,
+   "formal_rule": "Above $50,000 the city uses an Invitation for Bids or a Request for Proposals. The limit is $100,000 for Cambridge Public Schools.",
+   "elected_or_board_approval_above": null,
+   "who_approves": "Not found",
+   "exceptions": "Not found",
+   "local_preference": "Not found",
+   "local_document_on_federal_money": "Not found",
+   "state_rule": "Three written quotes are needed from $10,000 to $50,000. Sealed bids or proposals are required above $50,000. State contracts and federal GSA schedules open to local governments count as compliant. Cooperative agreements cover supplies only (chapter 30B, section 22).",
+   "which_rule_decides_local_money": "State and local rules match: formal at about $50,000. Below that, the local quote and approval rules decide.",
+   "with_federal_grant_money": "Quotes above $10,000: the local rule is stricter than the federal $15,000. Formal at about $50,000: stricter than the federal $350,000.",
+   "document_title": "City of Cambridge Guide to Procurement Practices",
+   "document_number": "",
+   "effective_or_revision_date": "2024-09",
+   "source_link": "https://cambridgema.gov/Departments/communitydevelopment/supplierdiversityprogram/guidetoprocurementpractices2024",
+   "read_date": "2026-12-26",
+   "pages_cited": "",
+   "not_confirmed": [
+    "who approves",
+    "co-op rules"
+   ],
+   "notes": "",
+   "document_has_personal_details": false,
+   "exact_quotes": [
+    {
+     "topic": "No-quote limit",
+     "section": "Procurement Thresholds - Goods and Services",
+     "page": "",
+     "text": "Purchases under $10,000 - Sound Business Practices",
+     "link": "https://cambridgema.gov/Departments/communitydevelopment/supplierdiversityprogram/guidetoprocurementpractices2024"
+    },
+    {
+     "topic": "Quotes",
+     "section": "Procurement Thresholds - Goods and Services",
+     "page": "",
+     "text": "the City must solicit, or ask for written quotes from at least three (3) different suppliers",
+     "link": "https://cambridgema.gov/Departments/communitydevelopment/supplierdiversityprogram/guidetoprocurementpractices2024"
+    },
+    {
+     "topic": "Formal bid",
+     "section": "Procurement Thresholds - Goods and Services",
+     "page": "",
+     "text": "Purchases above $50,000 ($100,000 for Cambridge Public Schools) - Invitation for Bids/Request for Proposals",
+     "link": "https://cambridgema.gov/Departments/communitydevelopment/supplierdiversityprogram/guidetoprocurementpractices2024"
+    }
+   ],
+   "save_by_hand": []
+  },
+  {
+   "metro": "Boston",
+   "agency": "Rockingham County",
+   "type": "county",
+   "county": "Rockingham (NH)",
+   "completeness": "Rules not found",
+   "contracts_it_can_use": "Not found",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": null,
+   "no_quote_rule": "Not found",
+   "quote_rule": "Not found",
+   "formal_bid_starts_at": null,
+   "formal_rule": "Not found",
+   "elected_or_board_approval_above": null,
+   "who_approves": "Not found",
+   "exceptions": "Not found",
+   "local_preference": "Not found",
+   "local_document_on_federal_money": "Not found",
+   "state_rule": "New Hampshire counties need competitive bids for equipment or materials above $10,000, unless the commissioners waive it by unanimous vote. The law does not mention services. No state quotes step.",
+   "which_rule_decides_local_money": "Not settled: the local formal limit was not found. State law sets the line at $10,000, and the agency may be stricter.",
+   "with_federal_grant_money": "Can't be worked out until the local limits are found. Federal lines: quotes above $15,000, formal above $350,000.",
+   "document_title": "RFP/Bid page",
+   "document_number": "",
+   "effective_or_revision_date": "",
+   "source_link": "https://rockinghamcountynh.org/rfpbidding/",
+   "read_date": "2026-12-26",
+   "pages_cited": "",
+   "not_confirmed": [
+    "no-quote limit",
+    "quote rules",
+    "formal bid limit",
+    "who approves",
+    "co-op rules"
+   ],
+   "notes": "Two searches found no purchasing policy for Rockingham County or for the City of Quincy, MA. State law pages the search showed are listed for reference.",
+   "document_has_personal_details": false,
+   "exact_quotes": [],
+   "save_by_hand": []
+  },
+  {
+   "metro": "Boston",
+   "agency": "Boston Public Schools",
+   "type": "school district",
+   "county": "Suffolk (MA)",
+   "completeness": "Partial",
+   "contracts_it_can_use": "Not found",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": 10000,
+   "no_quote_rule": "Below $10,000 staff use sound business practices to find the best value.",
+   "quote_rule": "From $10,000 to $100,000 at least three suppliers are asked for written quotes, including one certified as diverse.",
+   "formal_bid_starts_at": 100000,
+   "formal_rule": "Above $100,000 the schools use an Invitation for Bids or a Request for Proposals, advertised for at least two weeks.",
+   "elected_or_board_approval_above": null,
+   "who_approves": "Not found",
+   "exceptions": "Not found",
+   "local_preference": "Not found",
+   "local_document_on_federal_money": "Not found",
+   "state_rule": "Three written quotes are needed from $10,000 to $100,000. Sealed bids or proposals are required above $100,000. State contracts and federal GSA schedules open to local governments count as compliant. Cooperative agreements cover supplies only (chapter 30B, section 22).",
+   "which_rule_decides_local_money": "State and local rules match: formal at about $100,000. Below that, the local quote and approval rules decide.",
+   "with_federal_grant_money": "Quotes above $10,000: the local rule is stricter than the federal $15,000. Formal at about $100,000: stricter than the federal $350,000.",
+   "document_title": "How Boston's bidding process works",
+   "document_number": "",
+   "effective_or_revision_date": "2025-10-30",
+   "source_link": "https://www.boston.gov/departments/procurement/how-bostons-bidding-process-works",
+   "read_date": "2026-12-26",
+   "pages_cited": "",
+   "not_confirmed": [
+    "who approves",
+    "co-op rules"
+   ],
+   "notes": "The city's page sets a separate $100,000 limit for the schools. The schools' own business page was not opened.",
+   "document_has_personal_details": false,
+   "exact_quotes": [
+    {
+     "topic": "No-quote limit",
+     "section": "Sound Business Practices",
+     "page": "",
+     "text": "sound business practices",
+     "link": "https://www.boston.gov/departments/procurement/how-bostons-bidding-process-works"
+    },
+    {
+     "topic": "Formal bid",
+     "section": "Services and Goods (Non-construction)",
+     "page": "",
+     "text": "Invitation for Bids/Request for Proposals",
+     "link": "https://www.boston.gov/departments/procurement/how-bostons-bidding-process-works"
+    }
+   ],
+   "save_by_hand": []
+  },
+  {
+   "metro": "Boston",
+   "agency": "Massachusetts Bay Transportation Authority (MBTA)",
+   "type": "transit",
+   "county": " (MA)",
+   "completeness": "Rules not found",
+   "contracts_it_can_use": "Not found",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": null,
+   "no_quote_rule": "Not found",
+   "quote_rule": "Not found",
+   "formal_bid_starts_at": null,
+   "formal_rule": "Not found",
+   "elected_or_board_approval_above": null,
+   "who_approves": "Not found",
+   "exceptions": "Not found",
+   "local_preference": "Not found",
+   "local_document_on_federal_money": "Not found",
+   "state_rule": "The Massachusetts rules page does not cover this kind of agency, so its state bid limit was not checked. Many public bodies follow chapter 30B, so check it first.",
+   "which_rule_decides_local_money": "Not settled: the local formal limit was not found, and it is the rule that decides.",
+   "with_federal_grant_money": "Can't be worked out until the local limits are found. Federal lines: quotes above $15,000, formal above $350,000.",
+   "document_title": "Bids and Solicitations page",
+   "document_number": "",
+   "effective_or_revision_date": "",
+   "source_link": "https://www.mbta.com/business/bids-solicitations",
+   "read_date": "2026-12-26",
+   "pages_cited": "",
+   "not_confirmed": [
+    "no-quote limit",
+    "quote rules",
+    "formal bid limit",
+    "who approves",
+    "co-op rules"
+   ],
+   "notes": "Two searches showed no MBTA procurement manual or page with dollar limits. The page was not opened.",
+   "document_has_personal_details": false,
+   "exact_quotes": [],
+   "save_by_hand": []
+  }
+ ],
+ "coop_memberships": [],
+ "documents": [
+  {
+   "agency": "City of Boston",
+   "document": "How Boston's bidding process works",
+   "date": "2025-10-30",
+   "link": "https://www.boston.gov/departments/procurement/how-bostons-bidding-process-works",
+   "kind": "Web page",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Boston",
+   "document": "Equitable Procurement Initiative",
+   "date": "",
+   "link": "https://boston.gov/departments/procurement/equitable-procurement-initiative",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Boston",
+   "document": "Procurement slides",
+   "date": "",
+   "link": "https://docs.google.com/presentation/d/1L2cu3ngOwQMaYQexAB_zve2YsrD3Y-8wt9u1Xf3_7fI/htmlpresent",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Found by search, not read. The site's reader rules were not checked",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Boston",
+   "document": "Acts of 2022, chapter 334",
+   "date": "2022",
+   "link": "https://malegislature.gov/Laws/SessionLaws/Acts/2022/Chapter334",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Cambridge",
+   "document": "City of Cambridge Guide to Procurement Practices",
+   "date": "2024-09",
+   "link": "https://cambridgema.gov/Departments/communitydevelopment/supplierdiversityprogram/guidetoprocurementpractices2024",
+   "kind": "Web page",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Cambridge",
+   "document": "Purchasing Department",
+   "date": "",
+   "link": "https://www.cambridgema.gov/Departments/Purchasing",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Cambridge",
+   "document": "Doing business with the city, slides",
+   "date": "2022",
+   "link": "https://www.cambridgema.gov:443/-/media/Files/CDD/EconDev/MWBD/fy22_cddpurchasing_doingbusinesswiththecitypresentation.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Cambridge",
+   "document": "How to do business with the city (older)",
+   "date": "2012",
+   "link": "https://cambridgema.gov/CDD/publications/alphabeticaldocumentfolders/H/howtodobusinesswithcity2012",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Rockingham County",
+   "document": "RFP/Bid page",
+   "date": "",
+   "link": "https://rockinghamcountynh.org/rfpbidding/",
+   "kind": "Web page",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Rockingham County",
+   "document": "NH RSA 28:8-e",
+   "date": "",
+   "link": "https://gc.nh.gov/rsa/html/II/28/28-8-e.htm",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Found by search, not read. The site's reader rules were not checked",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Boston Public Schools",
+   "document": "Boston Public Schools Business Services",
+   "date": "",
+   "link": "https://district.bostonpublicschools.org/Page/6849",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Found by search, not read. The site's reader rules were not checked",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Massachusetts Bay Transportation Authority (MBTA)",
+   "document": "Bids and Solicitations page",
+   "date": "",
+   "link": "https://www.mbta.com/business/bids-solicitations",
+   "kind": "Web page",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Massachusetts Bay Transportation Authority (MBTA)",
+   "document": "Business Center, design and construction solicitations",
+   "date": "",
+   "link": "https://bc.mbta.com/business_center/bidding_solicitations/current_solicitations/",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Found by search, not read. The site's reader rules were not checked",
+   "personal_details": "None seen in the parts read"
+  }
+ ]
+}

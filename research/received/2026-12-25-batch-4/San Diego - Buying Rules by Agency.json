@@ -1,0 +1,750 @@
+{
+ "metro": "San Diego",
+ "read_date": "2026-12-26",
+ "federal_and_state": [
+  {
+   "layer": "Federal",
+   "covers": "No quotes needed",
+   "rule": "$15,000 or less. An agency may certify its own limit up to $50,000 each year, in writing, if it meets the rule's conditions and state or local law allows it.",
+   "citation": "2 CFR 200.320(a)(1); amount from FAR 2.101, effective October 1, 2025",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.320"
+  },
+  {
+   "layer": "Federal",
+   "covers": "Quotes",
+   "rule": "Above $15,000 to $350,000: price or rate quotes from an adequate number of qualified sources",
+   "citation": "2 CFR 200.320(a)(2); amount from FAR 2.101",
+   "link": "https://www.federalregister.gov/documents/2025/08/27/2025-16412/"
+  },
+  {
+   "layer": "Federal",
+   "covers": "Formal",
+   "rule": "Above $350,000: public notice and formal competition",
+   "citation": "2 CFR 200.320(b)",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.320"
+  },
+  {
+   "layer": "Federal",
+   "covers": "Contracts already in place",
+   "rule": "Agencies are encouraged to use intergovernmental and inter-entity agreements, and documented use of them meets the federal competition rules",
+   "citation": "2 CFR 200.318(e)",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.318"
+  },
+  {
+   "layer": "Federal",
+   "covers": "When it applies",
+   "rule": "Only when the purchase uses federal grant money, including money passed through a state. The agency follows its own written rules and the federal ones, so the stricter line decides.",
+   "citation": "2 CFR 200.318(a)",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.318"
+  },
+  {
+   "layer": "California",
+   "covers": "Cities",
+   "rule": "No state dollar limit for goods and services. Local policy decides.",
+   "citation": "Rules page, researched November 13, 2026",
+   "link": "https://agora.ethoslabs.us/rules/ca"
+  },
+  {
+   "layer": "California",
+   "covers": "Counties",
+   "rule": "No state dollar limit for supplies. The county ordinance governs. A purchasing agent may contract for services up to $200,000 a year per contractor in counties of 200,000 people or more.",
+   "citation": "Gov. Code 25502, 25502.5, 54202; read December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/ca"
+  },
+  {
+   "layer": "California",
+   "covers": "School districts",
+   "rule": "Bids are required above $119,100 for goods, repairs and non-construction services through December 31, 2026. The limit rises to $123,500 on January 1, 2027.",
+   "citation": "Pub. Contract Code 20111(a); state letter of December 3, 2026",
+   "link": "https://www.cde.ca.gov/fg/ac/co/bidthreshold2026.asp"
+  },
+  {
+   "layer": "California",
+   "covers": "School districts",
+   "rule": "Bids are required above $15,000 for building work. This limit is not adjusted.",
+   "citation": "Pub. Contract Code 20111(b); state letter of December 3, 2026",
+   "link": "https://www.cde.ca.gov/fg/ac/co/bidthreshold2026.asp"
+  },
+  {
+   "layer": "California",
+   "covers": "Cities, counties and schools",
+   "rule": "State contracts may be used without another bid.",
+   "citation": "Pub. Contract Code 10298, 10299; read December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/ca"
+  },
+  {
+   "layer": "California",
+   "covers": "School districts",
+   "rule": "A board may buy goods from another public agency's contract on the same terms if it finds that is in the district's best interest. Services and construction are not covered.",
+   "citation": "Pub. Contract Code 20118; read December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/ca"
+  },
+  {
+   "layer": "California",
+   "covers": "County hospitals",
+   "rule": "A county purchasing agent may buy medical supplies, equipment and professional services for a county hospital without bids if the budget includes the money.",
+   "citation": "Pub. Contract Code 20131(c); read December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/ca"
+  },
+  {
+   "layer": "California",
+   "covers": "Community college districts",
+   "rule": "A separate section sets a bid limit that is adjusted each year. The 2027 figure was not yet announced on December 11, 2026.",
+   "citation": "Pub. Contract Code 20651(a); Lozano Smith notice, December 11, 2026",
+   "link": "https://www.lozanosmith.com/news-clientnewsbriefdetail.php?news_id=3531"
+  },
+  {
+   "layer": "California",
+   "covers": "To check in the state record",
+   "rule": "The rules page shows only the 2026 school limit of $119,100 and says the 2027 figure was not read. The state education department's letter of December 3, 2026 sets $123,500 from January 1, 2027.",
+   "citation": "Read December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/ca"
+  },
+  {
+   "layer": "California",
+   "covers": "To check in the state record",
+   "rule": "The current inflation-adjusted figure for service contracts in counties under 200,000 people was not found.",
+   "citation": "Read December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/ca"
+  },
+  {
+   "layer": "California",
+   "covers": "To check in the state record",
+   "rule": "No state law that lets cities or counties use another government's contract was found on the rules page. Their authority rests on local ordinance.",
+   "citation": "Read December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/ca"
+  }
+ ],
+ "agencies": [
+  {
+   "metro": "San Diego",
+   "agency": "City of San Diego",
+   "type": "city",
+   "county": "San Diego",
+   "completeness": "Complete, older document",
+   "contracts_it_can_use": "Cooperative contracts can be used for goods and services without competition if the Purchasing Agent certifies it is in the best interests of the City. They cannot be used for consultants.",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": 25000,
+   "no_quote_rule": "Contracts of $25,000 or less can be awarded without advertising or competition.",
+   "quote_rule": "Over $25,000 to $50,000: seek competitive prices, spoken or written. Over $50,000 to $150,000: written quotes from at least five potential sources.",
+   "formal_bid_starts_at": 150000,
+   "formal_rule": "Over $150,000: advertise for sealed bids or proposals in the official newspaper at least ten days before they are due.",
+   "elected_or_board_approval_above": 3000000,
+   "who_approves": "City Council above $3,000,000 for goods and services. The Purchasing Agent may award consultant contracts up to $1,000,000, with a $1,000,000 yearly total; the Council approves the rest.",
+   "exceptions": "Not found",
+   "local_preference": "Contracts over $25,000 must follow Division 36, which aims to maximize small and local business participation.",
+   "local_document_on_federal_money": "Not found",
+   "state_rule": "California sets no dollar limit for city goods and services. The city's own purchasing code decides quotes and bids. Cities, counties and schools may buy from state contracts without its own bid (Public Contract Code 10298 and 10299).",
+   "which_rule_decides_local_money": "Local rule: formal at about $150,000. California sets no dollar limit for city goods and services. The city's own code decides. The local document is old, so confirm it.",
+   "with_federal_grant_money": "Quotes above $15,000, not $25,000, unless the agency has certified a higher federal limit in writing (up to $50,000). Formal at about $150,000: stricter than the federal $350,000.",
+   "document_title": "San Diego Municipal Code, Chapter 2, Article 2, Division 32, Contracts for Goods, Services, and Consultants",
+   "document_number": "Division 32",
+   "effective_or_revision_date": "2022-11",
+   "source_link": "https://docs.sandiego.gov/municode/MuniCodeChapter02/Ch02Art02Division32.pdf",
+   "read_date": "2026-12-26",
+   "pages_cited": "6, 3, 5, 6-7, 2",
+   "not_confirmed": [
+    "federal money rules"
+   ],
+   "notes": "",
+   "document_has_personal_details": false,
+   "exact_quotes": [
+    {
+     "topic": "No-quote limit",
+     "section": "22.3208(a)",
+     "page": "6",
+     "text": "A contract that provides for an expenditure of $25,000 or less",
+     "link": "https://docs.sandiego.gov/municode/MuniCodeChapter02/Ch02Art02Division32.pdf"
+    },
+    {
+     "topic": "Quotes",
+     "section": "22.3203",
+     "page": "3",
+     "text": "solicit written price quotations from at least five potential sources",
+     "link": "https://docs.sandiego.gov/municode/MuniCodeChapter02/Ch02Art02Division32.pdf"
+    },
+    {
+     "topic": "Formal bid",
+     "section": "22.3203(c)",
+     "page": "3",
+     "text": "for sealed bids or proposals",
+     "link": "https://docs.sandiego.gov/municode/MuniCodeChapter02/Ch02Art02Division32.pdf"
+    },
+    {
+     "topic": "Who approves",
+     "section": "22.3206(e)",
+     "page": "5",
+     "text": "must be approved by the City Council",
+     "link": "https://docs.sandiego.gov/municode/MuniCodeChapter02/Ch02Art02Division32.pdf"
+    },
+    {
+     "topic": "Co-ops and other governments' contracts",
+     "section": "22.3208(c)",
+     "page": "6-7",
+     "text": "in the best interests of the City",
+     "link": "https://docs.sandiego.gov/municode/MuniCodeChapter02/Ch02Art02Division32.pdf"
+    },
+    {
+     "topic": "Co-ops and other governments' contracts",
+     "section": "22.3202(f)",
+     "page": "2",
+     "text": "A consultant shall not be retained through a cooperative procurement contract",
+     "link": "https://docs.sandiego.gov/municode/MuniCodeChapter02/Ch02Art02Division32.pdf"
+    },
+    {
+     "topic": "Local preference",
+     "section": "22.3203(d)",
+     "page": "3",
+     "text": "maximize the participation of small and local businesses",
+     "link": "https://docs.sandiego.gov/municode/MuniCodeChapter02/Ch02Art02Division32.pdf"
+    }
+   ],
+   "save_by_hand": []
+  },
+  {
+   "metro": "San Diego",
+   "agency": "County of San Diego",
+   "type": "county",
+   "county": "San Diego",
+   "completeness": "Complete",
+   "contracts_it_can_use": "May use competitively awarded government contracts or cooperative agreements. Contracts based on other agencies' competitive awards have no value cap (Admin Code 401).",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": null,
+   "no_quote_rule": "No single amount is stated. Purchase card buys above $4,000 need at least three quotes. The micro-purchase method runs to $10,000 a year ($20,000 for small local businesses).",
+   "quote_rule": "Simplified procurement and requests for quotation up to $500,000 a year, or $1,000,000 if reserved for small local businesses.",
+   "formal_bid_starts_at": 500000,
+   "formal_rule": "The manual does not name a starting amount for formal bids. Requests for quotation stop at $500,000 a year, so larger buys use formal bids or proposals.",
+   "elected_or_board_approval_above": 2000000,
+   "who_approves": "The Director of Purchasing and Contracting. Formal bids have no value limit. The Board of Supervisors approves negotiated (RFP) and qualifications-based awards above $2,000,000 a year.",
+   "exceptions": "Not found",
+   "local_preference": "Qualifying small local businesses can get a preference of 15%, up to $150,000, on bids and proposals. Not on quotations or public works.",
+   "local_document_on_federal_money": "Not found",
+   "state_rule": "California sets no dollar limit for county supplies. The county ordinance decides. Large counties may let the purchasing agent sign service contracts up to $200,000 a year per contractor. Cities, counties and schools may buy from state contracts without its own bid (Public Contract Code 10298 and 10299).",
+   "which_rule_decides_local_money": "Local rule: formal at about $500,000. California sets no dollar limit for county supplies. The county ordinance decides.",
+   "with_federal_grant_money": "Quotes: local start not found; needed above $15,000 at the latest. Formal above $350,000, the federal line.",
+   "document_title": "Procurement Manual, Department of Purchasing and Contracting",
+   "document_number": "",
+   "effective_or_revision_date": "2026-04",
+   "source_link": "https://www.sandiegocounty.gov/content/dam/sdc/purchasing/docs/dpc_procurement_manual.pdf",
+   "read_date": "2026-12-26",
+   "pages_cited": "17-18, 10, 11, 19",
+   "not_confirmed": [
+    "federal money limits"
+   ],
+   "notes": "The $500,000 formal line is drawn from where the quotation method ends, not from a stated bid limit. The Admin Code and Board policies are on a code host we do not open. Board Policy A-87 was tried and the Word file could not be read.",
+   "document_has_personal_details": false,
+   "exact_quotes": [
+    {
+     "topic": "Formal bid",
+     "section": "Doing Business page",
+     "page": "",
+     "text": "For procurements of goods and services up to $500,000 a Request for Quotation (RFQ) is typically used.",
+     "link": "https://www.sandiegocounty.gov/content/sdc/purchasing/DoingBusiness.html"
+    },
+    {
+     "topic": "Quotes",
+     "section": "",
+     "page": "17-18",
+     "text": "Cardholders are required to obtain at least three quotes for purchases",
+     "link": "https://www.sandiegocounty.gov/content/dam/sdc/purchasing/docs/dpc_procurement_manual.pdf"
+    },
+    {
+     "topic": "Who approves",
+     "section": "",
+     "page": "10",
+     "text": "no limitation on value",
+     "link": "https://www.sandiegocounty.gov/content/dam/sdc/purchasing/docs/dpc_procurement_manual.pdf"
+    },
+    {
+     "topic": "Who approves",
+     "section": "",
+     "page": "11",
+     "text": "requires Board of Supervisors approval where the annual value exceeds $2,000,000",
+     "link": "https://www.sandiegocounty.gov/content/dam/sdc/purchasing/docs/dpc_procurement_manual.pdf"
+    },
+    {
+     "topic": "Co-ops and other governments' contracts",
+     "section": "",
+     "page": "19",
+     "text": "competitively awarded government contracts or cooperative agreements",
+     "link": "https://www.sandiegocounty.gov/content/dam/sdc/purchasing/docs/dpc_procurement_manual.pdf"
+    },
+    {
+     "topic": "Local preference",
+     "section": "Doing Business page",
+     "page": "",
+     "text": "A fifteen (15) percent or not to exceed one-hundred fifty thousand dollar ($150,000) preference",
+     "link": "https://www.sandiegocounty.gov/content/sdc/purchasing/DoingBusiness.html"
+    }
+   ],
+   "save_by_hand": [
+    {
+     "link": "https://www.sandiegocounty.gov/content/dam/sdc/cob/docs/policy/A-87.doc",
+     "reason": "Word file, text could not be read here"
+    },
+    {
+     "link": "https://codelibrary.amlegal.com/codes/san_diego/latest/sandiego_admin/0-0-0-32514",
+     "reason": "code host, not opened"
+    },
+    {
+     "link": "https://codelibrary.amlegal.com/codes/san_diego/latest/sandiego_board/b_53____small__business__policy_(_s_b_p)",
+     "reason": "code host, not opened"
+    },
+    {
+     "link": "https://codelibrary.amlegal.com/codes/san_diego/latest/sandiego_board/b_39a____veteran__owned__business_(_v_o_b)_and__disabled__veterans__business__enterprise_(_d_v_b_e)__program",
+     "reason": "code host, not opened"
+    }
+   ]
+  },
+  {
+   "metro": "San Diego",
+   "agency": "San Diego Unified School District",
+   "type": "school district",
+   "county": "San Diego",
+   "completeness": "Rules not found",
+   "contracts_it_can_use": "Not found",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": null,
+   "no_quote_rule": "Not found",
+   "quote_rule": "Not found",
+   "formal_bid_starts_at": null,
+   "formal_rule": "Not found",
+   "elected_or_board_approval_above": null,
+   "who_approves": "Not found",
+   "exceptions": "Not found",
+   "local_preference": "Not found",
+   "local_document_on_federal_money": "Not found",
+   "state_rule": "Bids are required above $119,100 for goods and non-construction services in 2026, and above $123,500 from January 1, 2027. State law sets no quote tier. A board may use another public agency's contract for goods (Public Contract Code 20118), and may use state contracts.",
+   "which_rule_decides_local_money": "Not settled: the local formal limit was not found. State law sets the line at $119,100, and the agency may be stricter.",
+   "with_federal_grant_money": "Can't be worked out until the local limits are found. Federal lines: quotes above $15,000, formal above $350,000.",
+   "document_title": "AR 3300, Procurement System (school web copy, not read)",
+   "document_number": "",
+   "effective_or_revision_date": "",
+   "source_link": "https://birdrock.sandiegounified.org//UserFiles/DBFiles/server_27732394/202001/28203563/3300_ar_procurement_system.pdf",
+   "read_date": "2026-12-26",
+   "pages_cited": "",
+   "not_confirmed": [
+    "no-quote limit",
+    "quote rules",
+    "formal bid limit",
+    "who approves",
+    "co-op rules",
+    "all limits"
+   ],
+   "notes": "The link sends the reader on to another file host, and that copy was not opened before the call limit. No limits were read.",
+   "document_has_personal_details": false,
+   "exact_quotes": [],
+   "save_by_hand": []
+  },
+  {
+   "metro": "San Diego",
+   "agency": "San Diego Metropolitan Transit System",
+   "type": "transit",
+   "county": "San Diego",
+   "completeness": "Complete, older document",
+   "contracts_it_can_use": "May join other agencies in one joint solicitation and may contract with federal and State of California agencies.",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": 3500,
+   "no_quote_rule": "Micro-purchases of $3,500 or less need no competitive bids, but at least one documented quote.",
+   "quote_rule": "Over $3,500 to $100,000 for goods and services: at least three documented quotes. Construction uses this process from $1,000 to $50,000.",
+   "formal_bid_starts_at": 100000,
+   "formal_rule": "Over $100,000 for goods and services and over $50,000 for construction: formal, advertised procurement.",
+   "elected_or_board_approval_above": null,
+   "who_approves": "Set by Board Policy No. 41, Signature Authority, which was not opened.",
+   "exceptions": "Not found",
+   "local_preference": "Not found",
+   "local_document_on_federal_money": "Lists 2 CFR Part 200 among its rules. Federally funded construction over $100,000 needs a performance bond, and federal wage rules apply over $2,000.",
+   "state_rule": "The California rules page does not cover this kind of agency, so its state bid limit was not checked.",
+   "which_rule_decides_local_money": "Local rule: formal at about $100,000. The California limit for this kind of agency was not checked. The local document is old, so confirm it.",
+   "with_federal_grant_money": "Quotes above $3,500: the local rule is stricter than the federal $15,000. Formal at about $100,000: stricter than the federal $350,000.",
+   "document_title": "Policies and Procedures No. 52, Procurement of Goods and Services",
+   "document_number": "52",
+   "effective_or_revision_date": "2018-01-01",
+   "source_link": "https://www.sdmts.com/sites/default/files/policy.52.procurement_of_goods_and_services_0.pdf",
+   "read_date": "2026-12-26",
+   "pages_cited": "2-3, 3, 6, 2",
+   "not_confirmed": [
+    "board dollar line",
+    "local preference"
+   ],
+   "notes": "Board approved 2017-11-09. A second copy of Policy 52 on the same site was not opened and may be newer, so check it before relying on these amounts.",
+   "document_has_personal_details": false,
+   "exact_quotes": [
+    {
+     "topic": "No-quote limit",
+     "section": "52.3(A)",
+     "page": "2-3",
+     "text": "MTS shall solicit at least one documented quote.",
+     "link": "https://www.sdmts.com/sites/default/files/policy.52.procurement_of_goods_and_services_0.pdf"
+    },
+    {
+     "topic": "Quotes",
+     "section": "52.3(B)",
+     "page": "3",
+     "text": "more than $3,500, but does not exceed $100,000.",
+     "link": "https://www.sdmts.com/sites/default/files/policy.52.procurement_of_goods_and_services_0.pdf"
+    },
+    {
+     "topic": "Quotes",
+     "section": "52.3(B)",
+     "page": "3",
+     "text": "shall seek not less than three documented quotations/submissions",
+     "link": "https://www.sdmts.com/sites/default/files/policy.52.procurement_of_goods_and_services_0.pdf"
+    },
+    {
+     "topic": "Formal bid",
+     "section": "52.3(C)",
+     "page": "6",
+     "text": "more than $50,000 for construction services and more than $100,000 for goods and other services",
+     "link": "https://www.sdmts.com/sites/default/files/policy.52.procurement_of_goods_and_services_0.pdf"
+    },
+    {
+     "topic": "Co-ops and other governments' contracts",
+     "section": "52.2(A)",
+     "page": "2",
+     "text": "may also join other agencies in a joint procurement to issue a single solicitation",
+     "link": "https://www.sdmts.com/sites/default/files/policy.52.procurement_of_goods_and_services_0.pdf"
+    }
+   ],
+   "save_by_hand": []
+  },
+  {
+   "metro": "San Diego",
+   "agency": "SANDAG",
+   "type": "regional council",
+   "county": "San Diego",
+   "completeness": "Complete",
+   "contracts_it_can_use": "The policy does not cover using other agencies' contracts. Services done by another government body are exempt from formal proposals. Public bodies can join SANDAG job order contracts.",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": 10000,
+   "no_quote_rule": "Micro purchases up to $10,000 need no competing quotes. For goods, only the chosen vendor gives a bid.",
+   "quote_rule": "Services over $10,000 to $150,000: quotes from an adequate number of qualified sources. Goods: written or documented spoken bids from at least three suppliers.",
+   "formal_bid_starts_at": 150000,
+   "formal_rule": "Services over $150,000: written proposals. Construction over $50,000: formal process with sealed bids.",
+   "elected_or_board_approval_above": 5000000,
+   "who_approves": "The CEO approves awards. The Board approves service and job order solicitations or awards of $5,000,000 or more, and procurements outside the policy over $300,000.",
+   "exceptions": "Not found",
+   "local_preference": "No preference. It asks that micro purchases be spread fairly among qualified local providers.",
+   "local_document_on_federal_money": "Federally funded purchases over $10,000 must attach the federal clauses. Brooks Act rules apply to federally funded services of any amount.",
+   "state_rule": "The California rules page does not cover this kind of agency, so its state bid limit was not checked.",
+   "which_rule_decides_local_money": "Local rule: formal at about $150,000. The California limit for this kind of agency was not checked.",
+   "with_federal_grant_money": "Quotes above $10,000: the local rule is stricter than the federal $15,000. Formal at about $150,000: stricter than the federal $350,000.",
+   "document_title": "Board Policy No. 016, Procurement and Contracting",
+   "document_number": "016",
+   "effective_or_revision_date": "2025-04",
+   "source_link": "https://www.sandag.org/-/media/SANDAG/Documents/PDF/about/about-SANDAG/bylaws-and-policies/board-policy-no-016.pdf",
+   "read_date": "2026-12-26",
+   "pages_cited": "",
+   "not_confirmed": [],
+   "notes": "Policy 023 on equipment and supplies was folded into this one in April 2025. The $150,000 line was read for services; the upper limit for goods quotes was not confirmed.",
+   "document_has_personal_details": false,
+   "exact_quotes": [
+    {
+     "topic": "No-quote limit",
+     "section": "2.2",
+     "page": "",
+     "text": "A bid is only required from the vendor of choice.",
+     "link": "https://www.sandag.org/-/media/SANDAG/Documents/PDF/about/about-SANDAG/bylaws-and-policies/board-policy-no-016.pdf"
+    },
+    {
+     "topic": "Quotes",
+     "section": "1.2.2",
+     "page": "",
+     "text": "price or rate quotations obtained from an adequate number of qualified sources.",
+     "link": "https://www.sandag.org/-/media/SANDAG/Documents/PDF/about/about-SANDAG/bylaws-and-policies/board-policy-no-016.pdf"
+    },
+    {
+     "topic": "Quotes",
+     "section": "2.3.1",
+     "page": "",
+     "text": "written bids or document oral bids from at least three suppliers.",
+     "link": "https://www.sandag.org/-/media/SANDAG/Documents/PDF/about/about-SANDAG/bylaws-and-policies/board-policy-no-016.pdf"
+    },
+    {
+     "topic": "Formal bid",
+     "section": "1.3",
+     "page": "",
+     "text": "solicit proposals in writing",
+     "link": "https://www.sandag.org/-/media/SANDAG/Documents/PDF/about/about-SANDAG/bylaws-and-policies/board-policy-no-016.pdf"
+    },
+    {
+     "topic": "Formal bid",
+     "section": "3.4",
+     "page": "",
+     "text": "a formal procurement process",
+     "link": "https://www.sandag.org/-/media/SANDAG/Documents/PDF/about/about-SANDAG/bylaws-and-policies/board-policy-no-016.pdf"
+    },
+    {
+     "topic": "Co-ops and other governments' contracts",
+     "section": "1.3",
+     "page": "",
+     "text": "performed by another government entity.",
+     "link": "https://www.sandag.org/-/media/SANDAG/Documents/PDF/about/about-SANDAG/bylaws-and-policies/board-policy-no-016.pdf"
+    },
+    {
+     "topic": "Local preference",
+     "section": "1.1.2",
+     "page": "",
+     "text": "equitable distribution of contract awards among qualified service providers in the local area.",
+     "link": "https://www.sandag.org/-/media/SANDAG/Documents/PDF/about/about-SANDAG/bylaws-and-policies/board-policy-no-016.pdf"
+    }
+   ],
+   "save_by_hand": []
+  }
+ ],
+ "coop_memberships": [],
+ "documents": [
+  {
+   "agency": "City of San Diego",
+   "document": "San Diego Municipal Code, Chapter 2, Article 2, Division 32, Contracts for Goods, Services, and Consultants",
+   "date": "2022-11",
+   "link": "https://docs.sandiego.gov/municode/MuniCodeChapter02/Ch02Art02Division32.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of San Diego",
+   "document": "Municipal Code Chapter 2, Article 2, Division 30",
+   "date": "",
+   "link": "https://docs.sandiego.gov/municode/MuniCodeChapter02/Ch02Art02Division30.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of San Diego",
+   "document": "San Diego Procurement Manual",
+   "date": "",
+   "link": "https://www.sandiego.gov/sites/default/files/sd_procurement_manual.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Save by hand. Found by search, not read. The site's reader rules were not checked",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of San Diego",
+   "document": "Goods and Services bids page",
+   "date": "",
+   "link": "https://www.sandiego.gov/purchasing/bids-contracts/gs",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Found by search, not read. The site's reader rules were not checked",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of San Diego",
+   "document": "Contract requirements page",
+   "date": "",
+   "link": "https://www.sandiego.gov/purchasing/vendor/contractreqs",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Found by search, not read. The site's reader rules were not checked",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "County of San Diego",
+   "document": "Procurement Manual, Department of Purchasing and Contracting",
+   "date": "2026-04",
+   "link": "https://www.sandiegocounty.gov/content/dam/sdc/purchasing/docs/dpc_procurement_manual.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "County of San Diego",
+   "document": "Doing Business with the County",
+   "date": "",
+   "link": "https://www.sandiegocounty.gov/content/sdc/purchasing/DoingBusiness.html",
+   "kind": "Web page",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "County of San Diego",
+   "document": "Board Policy A-87",
+   "date": "",
+   "link": "https://www.sandiegocounty.gov/content/dam/sdc/cob/docs/policy/A-87.doc",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Word file, text could not be read here",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "County of San Diego",
+   "document": "Board Policy A-81",
+   "date": "",
+   "link": "https://www.sandiegocounty.gov/content/dam/sdc/cob/docs/policy/A-81.doc",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "County of San Diego",
+   "document": "Procurement-Related County Policies",
+   "date": "",
+   "link": "https://www.sandiegocounty.gov/content/sdc/purchasing/policies.html",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "County of San Diego",
+   "document": "Administrative Code",
+   "date": "",
+   "link": "https://codelibrary.amlegal.com/codes/san_diego/latest/sandiego_admin/0-0-0-32514",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Code host, not opened",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "County of San Diego",
+   "document": "Board Policy B-53, Small Business Policy",
+   "date": "",
+   "link": "https://codelibrary.amlegal.com/codes/san_diego/latest/sandiego_board/b_53____small__business__policy_(_s_b_p)",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Code host, not opened",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "County of San Diego",
+   "document": "Board Policy B-39a",
+   "date": "",
+   "link": "https://codelibrary.amlegal.com/codes/san_diego/latest/sandiego_board/b_39a____veteran__owned__business_(_v_o_b)_and__disabled__veterans__business__enterprise_(_d_v_b_e)__program",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Code host, not opened",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "San Diego Unified School District",
+   "document": "AR 3300, Procurement System (school web copy, not read)",
+   "date": "",
+   "link": "https://birdrock.sandiegounified.org//UserFiles/DBFiles/server_27732394/202001/28203563/3300_ar_procurement_system.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "San Diego Unified School District",
+   "document": "Administrative Procedure 2435",
+   "date": "",
+   "link": "https://audubon.sandiegounified.org/UserFiles/Servers/Server_27732394/File/About/%20Policies%20&%20Procedures/Administrative%20Procedures/2000-2999%20Fiscal%20Management/pp2435.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Save by hand. Found by search, not read. The site's reader rules were not checked",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "San Diego Unified School District",
+   "document": "District Purchasing page",
+   "date": "",
+   "link": "https://staff.sandiegounified.org/departments/strategic_sourcing_and_contracts_/District_Purchasing_",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Found by search, not read. The site's reader rules were not checked",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "San Diego Metropolitan Transit System",
+   "document": "Policies and Procedures No. 52, Procurement of Goods and Services",
+   "date": "2018-01-01",
+   "link": "https://www.sdmts.com/sites/default/files/policy.52.procurement_of_goods_and_services_0.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "San Diego Metropolitan Transit System",
+   "document": "Policy 52, second copy",
+   "date": "",
+   "link": "https://www.sdmts.com/sites/default/files/policy.52.procurement-of-goods-and-services.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "San Diego Metropolitan Transit System",
+   "document": "Policy 41, Signature Authority",
+   "date": "",
+   "link": "https://sdmts.com/sites/default/files/policy-no.-41.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "San Diego Metropolitan Transit System",
+   "document": "MTS Procurement Overview",
+   "date": "",
+   "link": "https://www.sdmts.com/sites/default/files/attachments/mts-procurement-overview.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "San Diego Metropolitan Transit System",
+   "document": "Policy 26, DBE Program",
+   "date": "",
+   "link": "https://www.sdmts.com/sites/default/files/policy.26_dbe_program_policy_0.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "San Diego Metropolitan Transit System",
+   "document": "Policies and Procedures page",
+   "date": "",
+   "link": "https://www.sdmts.com/about-mts-reports-records-and-policies/policies-and-procedures",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "SANDAG",
+   "document": "Board Policy No. 016, Procurement and Contracting",
+   "date": "2025-04",
+   "link": "https://www.sandag.org/-/media/SANDAG/Documents/PDF/about/about-SANDAG/bylaws-and-policies/board-policy-no-016.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "SANDAG",
+   "document": "Board Policy No. 017, Delegation of Authority",
+   "date": "",
+   "link": "https://www.sandag.org/-/media/SANDAG/Documents/PDF/about/about-SANDAG/bylaws-and-policies/board-policy-no-017.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "SANDAG",
+   "document": "Board Policy No. 023 (now reserved)",
+   "date": "2025-04",
+   "link": "https://www.sandag.org/-/media/SANDAG/Documents/PDF/about/about-SANDAG/bylaws-and-policies/board-policy-no-023.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "SANDAG",
+   "document": "Board Policy No. 024, Construction",
+   "date": "",
+   "link": "https://www.sandag.org/-/media/SANDAG/Documents/PDF/about/about-SANDAG/bylaws-and-policies/board-policy-no-024.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "SANDAG",
+   "document": "Standard Terms and Conditions",
+   "date": "",
+   "link": "https://www.sandag.org/-/media/SANDAG/Documents/PDF/footer/legal/SANDAG-standard-terms-conditions.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "SANDAG",
+   "document": "Bylaws and Policies page",
+   "date": "",
+   "link": "https://www.sandag.org/about/bylaws-and-policies",
+   "kind": "Web page",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  }
+ ]
+}

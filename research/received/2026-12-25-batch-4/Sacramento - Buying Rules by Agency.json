@@ -1,0 +1,732 @@
+{
+ "metro": "Sacramento",
+ "read_date": "2026-12-26",
+ "federal_and_state": [
+  {
+   "layer": "Federal",
+   "covers": "No quotes needed",
+   "rule": "$15,000 or less. An agency may certify its own limit up to $50,000 each year, in writing, if it meets the rule's conditions and state or local law allows it.",
+   "citation": "2 CFR 200.320(a)(1); amount from FAR 2.101, effective October 1, 2025",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.320"
+  },
+  {
+   "layer": "Federal",
+   "covers": "Quotes",
+   "rule": "Above $15,000 to $350,000: price or rate quotes from an adequate number of qualified sources",
+   "citation": "2 CFR 200.320(a)(2); amount from FAR 2.101",
+   "link": "https://www.federalregister.gov/documents/2025/08/27/2025-16412/"
+  },
+  {
+   "layer": "Federal",
+   "covers": "Formal",
+   "rule": "Above $350,000: public notice and formal competition",
+   "citation": "2 CFR 200.320(b)",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.320"
+  },
+  {
+   "layer": "Federal",
+   "covers": "Contracts already in place",
+   "rule": "Agencies are encouraged to use intergovernmental and inter-entity agreements, and documented use of them meets the federal competition rules",
+   "citation": "2 CFR 200.318(e)",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.318"
+  },
+  {
+   "layer": "Federal",
+   "covers": "When it applies",
+   "rule": "Only when the purchase uses federal grant money, including money passed through a state. The agency follows its own written rules and the federal ones, so the stricter line decides.",
+   "citation": "2 CFR 200.318(a)",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.318"
+  },
+  {
+   "layer": "California",
+   "covers": "Cities",
+   "rule": "No state dollar limit for goods and services. Local policy decides.",
+   "citation": "Rules page, researched November 13, 2026",
+   "link": "https://agora.ethoslabs.us/rules/ca"
+  },
+  {
+   "layer": "California",
+   "covers": "Counties",
+   "rule": "No state dollar limit for supplies. The county ordinance governs. A purchasing agent may contract for services up to $200,000 a year per contractor in counties of 200,000 people or more.",
+   "citation": "Gov. Code 25502, 25502.5, 54202; read December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/ca"
+  },
+  {
+   "layer": "California",
+   "covers": "School districts",
+   "rule": "Bids are required above $119,100 for goods, repairs and non-construction services through December 31, 2026. The limit rises to $123,500 on January 1, 2027.",
+   "citation": "Pub. Contract Code 20111(a); state letter of December 3, 2026",
+   "link": "https://www.cde.ca.gov/fg/ac/co/bidthreshold2026.asp"
+  },
+  {
+   "layer": "California",
+   "covers": "School districts",
+   "rule": "Bids are required above $15,000 for building work. This limit is not adjusted.",
+   "citation": "Pub. Contract Code 20111(b); state letter of December 3, 2026",
+   "link": "https://www.cde.ca.gov/fg/ac/co/bidthreshold2026.asp"
+  },
+  {
+   "layer": "California",
+   "covers": "Cities, counties and schools",
+   "rule": "State contracts may be used without another bid.",
+   "citation": "Pub. Contract Code 10298, 10299; read December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/ca"
+  },
+  {
+   "layer": "California",
+   "covers": "School districts",
+   "rule": "A board may buy goods from another public agency's contract on the same terms if it finds that is in the district's best interest. Services and construction are not covered.",
+   "citation": "Pub. Contract Code 20118; read December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/ca"
+  },
+  {
+   "layer": "California",
+   "covers": "County hospitals",
+   "rule": "A county purchasing agent may buy medical supplies, equipment and professional services for a county hospital without bids if the budget includes the money.",
+   "citation": "Pub. Contract Code 20131(c); read December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/ca"
+  },
+  {
+   "layer": "California",
+   "covers": "Community college districts",
+   "rule": "A separate section sets a bid limit that is adjusted each year. The 2027 figure was not yet announced on December 11, 2026.",
+   "citation": "Pub. Contract Code 20651(a); Lozano Smith notice, December 11, 2026",
+   "link": "https://www.lozanosmith.com/news-clientnewsbriefdetail.php?news_id=3531"
+  },
+  {
+   "layer": "California",
+   "covers": "To check in the state record",
+   "rule": "The rules page shows only the 2026 school limit of $119,100 and says the 2027 figure was not read. The state education department's letter of December 3, 2026 sets $123,500 from January 1, 2027.",
+   "citation": "Read December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/ca"
+  },
+  {
+   "layer": "California",
+   "covers": "To check in the state record",
+   "rule": "The current inflation-adjusted figure for service contracts in counties under 200,000 people was not found.",
+   "citation": "Read December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/ca"
+  },
+  {
+   "layer": "California",
+   "covers": "To check in the state record",
+   "rule": "No state law that lets cities or counties use another government's contract was found on the rules page. Their authority rests on local ordinance.",
+   "citation": "Read December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/ca"
+  }
+ ],
+ "agencies": [
+  {
+   "metro": "Sacramento",
+   "agency": "City of Sacramento",
+   "type": "city",
+   "county": "Sacramento County",
+   "completeness": "Complete",
+   "contracts_it_can_use": "Allowed without a separate city bid if the cooperative agreement was competitively bid. The Procurement Manager must review cooperative agreements for contracts under $250,000.",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": 15000,
+   "no_quote_rule": "Up to $15,000, no minimum number of quotes is needed.",
+   "quote_rule": "$15,001 to $100,000: ask at least three contractors, unless the buyer documents that the goods are not reasonably available from that many.",
+   "formal_bid_starts_at": 100000,
+   "formal_rule": "Goods over $100,000 need an invitation for bids or request for bids, advertised on the city's bid portal.",
+   "elected_or_board_approval_above": 250000,
+   "who_approves": "The City Manager or designee signs contracts under $250,000. The City Council awards contracts of $250,000 or more.",
+   "exceptions": "Not found",
+   "local_preference": "A 5% local business preference applies, and at least one bid must be sought from a local business unless none is reasonably available.",
+   "local_document_on_federal_money": "No separate federal limit. Purchases with outside funds must follow the funder's rules.",
+   "state_rule": "California sets no dollar limit for city goods and services. The city's own purchasing code decides quotes and bids. Cities, counties and schools may buy from state contracts without its own bid (Public Contract Code 10298 and 10299).",
+   "which_rule_decides_local_money": "Local rule: formal at about $100,000. California sets no dollar limit for city goods and services. The city's own code decides.",
+   "with_federal_grant_money": "Quotes above $15,000: the local rule is the same as the federal $15,000. Formal at about $100,000: stricter than the federal $350,000.",
+   "document_title": "Procurement of Goods Policy",
+   "document_number": "",
+   "effective_or_revision_date": "2026-09-01",
+   "source_link": "https://www.cityofsacramento.gov/content/dam/portal/city-government/policies-procedures/ProcurementOfGoodsPolicy.pdf",
+   "read_date": "2026-12-26",
+   "pages_cited": "7, 16, 9, 12",
+   "not_confirmed": [],
+   "notes": "This policy covers goods. Non-professional services, professional services and public projects each have their own policy, not opened.",
+   "document_has_personal_details": false,
+   "exact_quotes": [
+    {
+     "topic": "No-quote limit",
+     "section": "2.1A",
+     "page": "7",
+     "text": "No minimum number of price quotations is required.",
+     "link": "https://www.cityofsacramento.gov/content/dam/portal/city-government/policies-procedures/ProcurementOfGoodsPolicy.pdf"
+    },
+    {
+     "topic": "Formal bid",
+     "section": "5.1A",
+     "page": "16",
+     "text": "IFBs or RFBs are required for the procurement of goods costing more than $100,000.",
+     "link": "https://www.cityofsacramento.gov/content/dam/portal/city-government/policies-procedures/ProcurementOfGoodsPolicy.pdf"
+    },
+    {
+     "topic": "Who approves",
+     "section": "2.4E",
+     "page": "9",
+     "text": "Contracts of $250,000 or more must be awarded by the City Council.",
+     "link": "https://www.cityofsacramento.gov/content/dam/portal/city-government/policies-procedures/ProcurementOfGoodsPolicy.pdf"
+    },
+    {
+     "topic": "Co-ops and other governments' contracts",
+     "section": "3.1B.5",
+     "page": "12",
+     "text": "may obtain goods through competitively procured cooperative purchasing agreements.",
+     "link": "https://www.cityofsacramento.gov/content/dam/portal/city-government/policies-procedures/ProcurementOfGoodsPolicy.pdf"
+    }
+   ],
+   "save_by_hand": []
+  },
+  {
+   "metro": "Sacramento",
+   "agency": "Sacramento County",
+   "type": "county",
+   "county": "Sacramento County",
+   "completeness": "Partial",
+   "contracts_it_can_use": "Not found",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": null,
+   "no_quote_rule": "Not found",
+   "quote_rule": "Not found",
+   "formal_bid_starts_at": 100000,
+   "formal_rule": "Purchases or yearly contracts for goods or services over $100,000 need a formal competitive solicitation, such as bids, proposals or reverse auctions.",
+   "elected_or_board_approval_above": null,
+   "who_approves": "The Purchasing Agent makes purchases under authority delegated by the Board in writing. Some contracts need a four-fifths Board vote. No Board dollar line is given.",
+   "exceptions": "Bid exceptions are allowed under County Code 2.56.250, with department head review and approval by the Purchasing Agent or designee.",
+   "local_preference": "Not found",
+   "local_document_on_federal_money": "Not found",
+   "state_rule": "California sets no dollar limit for county supplies. The county ordinance decides. Large counties may let the purchasing agent sign service contracts up to $200,000 a year per contractor. Cities, counties and schools may buy from state contracts without its own bid (Public Contract Code 10298 and 10299).",
+   "which_rule_decides_local_money": "Local rule: formal at about $100,000. California sets no dollar limit for county supplies. The county ordinance decides. The local document is old, so confirm it.",
+   "with_federal_grant_money": "Quotes: local start not found; needed above $15,000 at the latest. Formal at about $100,000: stricter than the federal $350,000.",
+   "document_title": "County Purchasing, Administrative Policy Manual 8-2101",
+   "document_number": "8-2101",
+   "effective_or_revision_date": "2022-03",
+   "source_link": "https://oce.saccounty.gov/us/en/policies/general-services/county-purchasing.html",
+   "read_date": "2026-12-26",
+   "pages_cited": "",
+   "not_confirmed": [
+    "no-quote limit",
+    "quote rules",
+    "co-op rules",
+    "County Code chapter 2.56 text"
+   ],
+   "notes": "The procedures and guidelines attachment, which likely holds the quote tiers, is open only to county staff.",
+   "document_has_personal_details": false,
+   "exact_quotes": [
+    {
+     "topic": "Formal bid",
+     "section": "Policy",
+     "page": "",
+     "text": "shall be made pursuant to formal competitive solicitation (bids, proposals, reverse auctions, etc.)",
+     "link": "https://oce.saccounty.gov/us/en/policies/general-services/county-purchasing.html"
+    },
+    {
+     "topic": "Who approves",
+     "section": "Policy",
+     "page": "",
+     "text": "Some contracts require Board approval by a four-fifths vote.",
+     "link": "https://oce.saccounty.gov/us/en/policies/general-services/county-purchasing.html"
+    }
+   ],
+   "save_by_hand": [
+    {
+     "link": "https://adminmanual.saccounty.gov/Policies1/2101_CountyPurchasingPolicy.pdf",
+     "reason": "old link; now sends readers to the policy list, and the county says attachments need its VPN"
+    },
+    {
+     "link": "https://adminmanual.saccounty.gov/Policies1/2101_Att-2-ContractsManual.pdf",
+     "reason": "old link; now sends readers to the policy list, and the county says attachments need its VPN"
+    },
+    {
+     "link": "https://adminmanual.saccounty.gov/Policies1/2101_Att-3-IntroductiontoContractandPurchasingServicesDivision.pdf",
+     "reason": "old link; now sends readers to the policy list, and the county says attachments need its VPN"
+    },
+    {
+     "link": "https://adminmanual.saccounty.gov/Policies1/2101_Att-4-CountyPurchasingProceduresandGuidelines.pdf",
+     "reason": "old link; now sends readers to the policy list, and the county says attachments need its VPN"
+    }
+   ]
+  },
+  {
+   "metro": "Sacramento",
+   "agency": "Placer County",
+   "type": "county",
+   "county": "Placer County",
+   "completeness": "Complete",
+   "contracts_it_can_use": "Cooperative purchasing programs and pooling agreements are an exception to bidding. The Purchasing Agent or designee must approve each request.",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": 9500,
+   "no_quote_rule": "Department heads may make small purchases of $9,500 or less. No quote rule is stated at this level.",
+   "quote_rule": "$9,500.01 to $50,000: at least three quotes must be sought and evaluated.",
+   "formal_bid_starts_at": 50000,
+   "formal_rule": "Formal solicitation when the estimated total cost is more than $50,000.",
+   "elected_or_board_approval_above": 200000,
+   "who_approves": "Department heads up to $9,500. The Purchasing Agent or designee up to $200,000. The Board of Supervisors over $200,000.",
+   "exceptions": "Not found",
+   "local_preference": "Certified Placer County businesses may get a 5% credit, up to $5,000, outside public projects.",
+   "local_document_on_federal_money": "No federal limit is stated. Departments must note any special conditions a grant requires.",
+   "state_rule": "California sets no dollar limit for county supplies. The county ordinance decides. Large counties may let the purchasing agent sign service contracts up to $200,000 a year per contractor. Cities, counties and schools may buy from state contracts without its own bid (Public Contract Code 10298 and 10299).",
+   "which_rule_decides_local_money": "Local rule: formal at about $50,000. California sets no dollar limit for county supplies. The county ordinance decides.",
+   "with_federal_grant_money": "Quotes above $9,500: the local rule is stricter than the federal $15,000. Formal at about $50,000: stricter than the federal $350,000.",
+   "document_title": "Procurement Policy, Version 1.5",
+   "document_number": "",
+   "effective_or_revision_date": "2026-08-11",
+   "source_link": "https://www.placer.ca.gov/DocumentCenter/View/115800/Placer-County-Procurement-Policy-8-11-2026",
+   "read_date": "2026-12-26",
+   "pages_cited": "3, 4, 11, 6, 9",
+   "not_confirmed": [],
+   "notes": "",
+   "document_has_personal_details": false,
+   "exact_quotes": [
+    {
+     "topic": "No-quote limit",
+     "section": "3.2",
+     "page": "3",
+     "text": "$9,500 or less",
+     "link": "https://www.placer.ca.gov/DocumentCenter/View/115800/Placer-County-Procurement-Policy-8-11-2026"
+    },
+    {
+     "topic": "Quotes",
+     "section": "3.3",
+     "page": "4",
+     "text": "A minimum of three quotes for the goods or services must be sought and evaluated",
+     "link": "https://www.placer.ca.gov/DocumentCenter/View/115800/Placer-County-Procurement-Policy-8-11-2026"
+    },
+    {
+     "topic": "Formal bid",
+     "section": "3.4",
+     "page": "4",
+     "text": "with an estimated total cost of more than $50,000.",
+     "link": "https://www.placer.ca.gov/DocumentCenter/View/115800/Placer-County-Procurement-Policy-8-11-2026"
+    },
+    {
+     "topic": "Who approves",
+     "section": "7.1.B",
+     "page": "11",
+     "text": "All contracts with a total cost of more than $200,000",
+     "link": "https://www.placer.ca.gov/DocumentCenter/View/115800/Placer-County-Procurement-Policy-8-11-2026"
+    },
+    {
+     "topic": "Co-ops and other governments' contracts",
+     "section": "3.5",
+     "page": "6",
+     "text": "must be approved by the Purchasing Agent or designee",
+     "link": "https://www.placer.ca.gov/DocumentCenter/View/115800/Placer-County-Procurement-Policy-8-11-2026"
+    },
+    {
+     "topic": "Local preference",
+     "section": "4.1",
+     "page": "9",
+     "text": "a local preference credit of 5%, but not cumulatively greater than five thousand dollars ($5,000)",
+     "link": "https://www.placer.ca.gov/DocumentCenter/View/115800/Placer-County-Procurement-Policy-8-11-2026"
+    }
+   ],
+   "save_by_hand": []
+  },
+  {
+   "metro": "Sacramento",
+   "agency": "Sacramento City Unified School District",
+   "type": "school district",
+   "county": "Sacramento County",
+   "completeness": "Complete",
+   "contracts_it_can_use": "CMAS, joint powers and piggyback contracts are allowed at any amount. Piggyback use needs a Board resolution that it is in the district's best interest. Federally funded purchases may still need a bid.",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": 7499,
+   "no_quote_rule": "Up to $7,499 needs only a price source, such as a phone or email price.",
+   "quote_rule": "$7,500 to $19,999: two quotes. $20,000 to $114,800: three written quotes.",
+   "formal_bid_starts_at": 114800,
+   "formal_rule": "Formal bids for goods, equipment and non-construction services over $114,800, the 2025 state bid limit under Public Contract Code 20111(a).",
+   "elected_or_board_approval_above": 114800,
+   "who_approves": "The Board of Education approves all purchases over $114,800.",
+   "exceptions": "Not found",
+   "local_preference": "Not found",
+   "local_document_on_federal_money": "Federal micro-purchases up to $10,000 need no quotes. $10,001 to $250,000 needs price quotes from an adequate number of sources. Over $250,000 needs a formal sealed bid or RFP.",
+   "state_rule": "Bids are required above $119,100 for goods and non-construction services in 2026, and above $123,500 from January 1, 2027. State law sets no quote tier. A board may use another public agency's contract for goods (Public Contract Code 20118), and may use state contracts.",
+   "which_rule_decides_local_money": "Local rule: its $114,800 formal limit is stricter than the state's $119,100.",
+   "with_federal_grant_money": "Quotes above $7,499: the local rule is stricter than the federal $15,000. Formal at about $114,800: stricter than the federal $350,000.",
+   "document_title": "Procurement Threshold Limits / Procedures",
+   "document_number": "",
+   "effective_or_revision_date": "2025-01 (from file name)",
+   "source_link": "https://scusd.edu/sites/main/files/file-attachments/scusd_procurement_procedure_requirements_jan._2025.pdf",
+   "read_date": "2026-12-26",
+   "pages_cited": "",
+   "not_confirmed": [],
+   "notes": "The state bid limit changes each January, so the $114,800 figure is for 2025. The state lists a 2026 limit on a page that was not opened. Public works have separate limits.",
+   "document_has_personal_details": false,
+   "exact_quotes": [
+    {
+     "topic": "Quotes",
+     "section": "Goods, Equipment and Non-Construction Services table",
+     "page": "",
+     "text": "Provide three (3) written quotes,",
+     "link": "https://scusd.edu/sites/main/files/file-attachments/scusd_procurement_procedure_requirements_jan._2025.pdf"
+    },
+    {
+     "topic": "Formal bid",
+     "section": "Goods, Equipment and Non-Construction Services table",
+     "page": "",
+     "text": "> $114,800",
+     "link": "https://scusd.edu/sites/main/files/file-attachments/scusd_procurement_procedure_requirements_jan._2025.pdf"
+    },
+    {
+     "topic": "Who approves",
+     "section": "Goods, Equipment and Non-Construction Services table",
+     "page": "",
+     "text": "Board of Education approves all purchases that exceed the bid threshold of $114,800",
+     "link": "https://scusd.edu/sites/main/files/file-attachments/scusd_procurement_procedure_requirements_jan._2025.pdf"
+    },
+    {
+     "topic": "Federal money",
+     "section": "Federal table",
+     "page": "",
+     "text": "Federal Micro Purchase Threshold (no competitive quotes required-consider reasonable price).",
+     "link": "https://scusd.edu/sites/main/files/file-attachments/scusd_procurement_procedure_requirements_jan._2025.pdf"
+    }
+   ],
+   "save_by_hand": []
+  },
+  {
+   "metro": "Sacramento",
+   "agency": "Sacramento Regional Transit District",
+   "type": "transit",
+   "county": "Sacramento County",
+   "completeness": "Complete, older document",
+   "contracts_it_can_use": "May use other public entities' contracts if their bidding met this ordinance. For purchases without federal money, cooperatives such as Sourcewell may be considered (1.407).",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": 3000,
+   "no_quote_rule": "The three-quote rule for supplies starts above $3,000. Purchases up to $200 need no contract.",
+   "quote_rule": "Supplies over $3,000 up to $125,000: at least three written or oral quotes where practicable.",
+   "formal_bid_starts_at": 125000,
+   "formal_rule": "Bids and proposals must be publicly advertised over $125,000 for supplies and over $150,000 for nonprofessional services. Public works start at $5,000.",
+   "elected_or_board_approval_above": 150000,
+   "who_approves": "The Board approves contracts over $150,000. The General Manager may award purchases of $150,000 or less.",
+   "exceptions": "Not found",
+   "local_preference": "No local price preference is set.",
+   "local_document_on_federal_money": "Federal micro-purchase limit is mentioned with no amount. For federally funded public works over $5,000 or supplies over $125,000, skipping competition needs a finding that competition would be futile.",
+   "state_rule": "The California rules page does not cover this kind of agency, so its state bid limit was not checked.",
+   "which_rule_decides_local_money": "Local rule: formal at about $125,000. The California limit for this kind of agency was not checked. The local document is old, so confirm it.",
+   "with_federal_grant_money": "Quotes above $3,000: the local rule is stricter than the federal $15,000. Formal at about $125,000: stricter than the federal $350,000.",
+   "document_title": "Procurement Ordinance, Title I, as amended and restated",
+   "document_number": "Ordinance 2022-12-001",
+   "effective_or_revision_date": "2022-12-12",
+   "source_link": "https://www.sacrt.com/wp-content/uploads/ORD_2022-12-001.pdf",
+   "read_date": "2026-12-26",
+   "pages_cited": "12, 22, 25, 24",
+   "not_confirmed": [],
+   "notes": "Adopted in December 2022. Newer amendments were not checked. The formal limit shown is for supplies.",
+   "document_has_personal_details": false,
+   "exact_quotes": [
+    {
+     "topic": "No-quote limit",
+     "section": "1.103(10)",
+     "page": "12",
+     "text": "SERVICES and SUPPLIES costing, in the aggregate, for a single purchase, up to and including $200.",
+     "link": "https://www.sacrt.com/wp-content/uploads/ORD_2022-12-001.pdf"
+    },
+    {
+     "topic": "Quotes",
+     "section": "1.104",
+     "page": "12",
+     "text": "a minimum of three quotations shall be obtained, either written or oral, which permit prices and other terms to be compared.",
+     "link": "https://www.sacrt.com/wp-content/uploads/ORD_2022-12-001.pdf"
+    },
+    {
+     "topic": "Formal bid",
+     "section": "1.405(A)",
+     "page": "22",
+     "text": "federally-funded PUBLIC WORKS CONTRACTS over $5,000 or SUPPLY CONTRACTS over $125,000,",
+     "link": "https://www.sacrt.com/wp-content/uploads/ORD_2022-12-001.pdf"
+    },
+    {
+     "topic": "Who approves",
+     "section": "1.503",
+     "page": "25",
+     "text": "all CONTRACTs involving an expenditure exceeding $150,000 must be awarded and/or approved by the BOARD.",
+     "link": "https://www.sacrt.com/wp-content/uploads/ORD_2022-12-001.pdf"
+    },
+    {
+     "topic": "Co-ops and other governments' contracts",
+     "section": "1.407(A)",
+     "page": "24",
+     "text": "enter into cooperative purchasing agreements for SUPPLIES or SERVICES through contracts of other public entities",
+     "link": "https://www.sacrt.com/wp-content/uploads/ORD_2022-12-001.pdf"
+    }
+   ],
+   "save_by_hand": []
+  }
+ ],
+ "coop_memberships": [],
+ "documents": [
+  {
+   "agency": "City of Sacramento",
+   "document": "Procurement of Goods Policy",
+   "date": "2026-09-01",
+   "link": "https://www.cityofsacramento.gov/content/dam/portal/city-government/policies-procedures/ProcurementOfGoodsPolicy.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Sacramento",
+   "document": "Procurement of Supplies",
+   "date": "",
+   "link": "https://www.cityofsacramento.gov/content/dam/portal/city-government/policies-procedures/ProcurementOfSupplies.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Sacramento",
+   "document": "Non-Professional Services",
+   "date": "",
+   "link": "https://www.cityofsacramento.gov/content/dam/portal/city-government/policies-procedures/NonProfessionalServices.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Sacramento",
+   "document": "Professional Services Policy",
+   "date": "",
+   "link": "https://www.cityofsacramento.gov/content/dam/portal/city-government/policies-procedures/ProfessionalServicesPolicy.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Sacramento",
+   "document": "Public Projects Policy",
+   "date": "",
+   "link": "https://www.cityofsacramento.gov/content/dam/portal/city-government/policies-procedures/PublicProjectsPolicy.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Sacramento",
+   "document": "Purchase Card Program",
+   "date": "",
+   "link": "https://www.cityofsacramento.gov/content/dam/portal/city-government/policies-procedures/PurchaseCardProgram.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Sacramento",
+   "document": "Bid Protest Procedure",
+   "date": "",
+   "link": "https://www.cityofsacramento.gov/content/dam/portal/finance/Procurement/bidding-information/Bid-Protest-Procedure-for-Supplies-or-NonProfessional-Services.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Sacramento",
+   "document": "Local Ordinances and Bid Preference Requirements Table",
+   "date": "",
+   "link": "https://www.cityofsacramento.gov/content/dam/portal/finance/Procurement/contract-ordinances/Local-Ordinances-and-Bid-Preference-Requirements-Table.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Sacramento",
+   "document": "Bid Opportunities",
+   "date": "",
+   "link": "https://www.cityofsacramento.gov/finance/procurement/bid-opportunities",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Sacramento County",
+   "document": "County Purchasing, Administrative Policy Manual 8-2101",
+   "date": "2022-03",
+   "link": "https://oce.saccounty.gov/us/en/policies/general-services/county-purchasing.html",
+   "kind": "Web page",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Sacramento County",
+   "document": "Protest Procedures for Goods and Services",
+   "date": "",
+   "link": "https://dgs.saccounty.gov/content/dgs/us/en/contract-purchasing-services/goods-and-services-protest-procedures.html",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Found by search, not read. The site's reader rules were not checked",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Sacramento County",
+   "document": "County Purchasing Policy 2101 (older copy)",
+   "date": "",
+   "link": "https://adminmanual.saccounty.gov/Policies1/2101_CountyPurchasingPolicy.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Save by hand. Old link; now sends readers to the policy list, and the county says attachments need its VPN",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Sacramento County",
+   "document": "Attachment 2, Contracts Manual",
+   "date": "",
+   "link": "https://adminmanual.saccounty.gov/Policies1/2101_Att-2-ContractsManual.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Save by hand. Old link; now sends readers to the policy list, and the county says attachments need its VPN",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Sacramento County",
+   "document": "Attachment 3, Introduction to Contract and Purchasing Services Division",
+   "date": "",
+   "link": "https://adminmanual.saccounty.gov/Policies1/2101_Att-3-IntroductiontoContractandPurchasingServicesDivision.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Save by hand. Old link; now sends readers to the policy list, and the county says attachments need its VPN",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Sacramento County",
+   "document": "Attachment 4, County Purchasing Procedures and Guidelines",
+   "date": "",
+   "link": "https://adminmanual.saccounty.gov/Policies1/2101_Att-4-CountyPurchasingProceduresandGuidelines.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Save by hand. Old link; now sends readers to the policy list, and the county says attachments need its VPN",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Placer County",
+   "document": "Procurement Policy, Version 1.5",
+   "date": "2026-08-11",
+   "link": "https://www.placer.ca.gov/DocumentCenter/View/115800/Placer-County-Procurement-Policy-8-11-2026",
+   "kind": "PDF",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Placer County",
+   "document": "Procurement Policy page",
+   "date": "",
+   "link": "https://www.placer.ca.gov/11180/Procurement-Policy",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Placer County",
+   "document": "Local Vendor Preference",
+   "date": "",
+   "link": "https://www.placer.ca.gov/11176/Local-Vendor-Preference",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Placer County",
+   "document": "On File Item 23B, Procurement",
+   "date": "",
+   "link": "https://www.placer.ca.gov/DocumentCenter/View/85009/On-File-Item-23B-Procurement",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Sacramento City Unified School District",
+   "document": "Procurement Threshold Limits / Procedures",
+   "date": "2025-01 (from file name)",
+   "link": "https://scusd.edu/sites/main/files/file-attachments/scusd_procurement_procedure_requirements_jan._2025.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Sacramento City Unified School District",
+   "document": "Procurement procedure requirements, January 2024",
+   "date": "2024-01",
+   "link": "https://WWW.SCUSD.EDU/sites/main/files/file-attachments/scusd_procurement_procedure_requirements_jan._2024.pdf?1706638711",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Sacramento City Unified School District",
+   "document": "PUR-P001 Purchase Order Process",
+   "date": "",
+   "link": "https://www.scusd.edu/sites/main/files/file-attachments/pur-p001_purchase_order_process_1.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Sacramento City Unified School District",
+   "document": "PUR-P008 Formal Bid Process",
+   "date": "",
+   "link": "https://www.scusd.edu/sites/main/files/file-attachments/pur-p008_formal_bid_process_1.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Sacramento City Unified School District",
+   "document": "Annual adjustment to bid threshold",
+   "date": "",
+   "link": "https://www.scusd.edu/sites/main/files/file-attachments/13.1h_annual_adjustment_to_bid_threshold_per_public_contract_code_20111.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Sacramento City Unified School District",
+   "document": "State bid threshold for 2026",
+   "date": "2026",
+   "link": "https://www.cde.ca.gov/Fg/ac/co/bidthreshold2026.asp",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Sacramento Regional Transit District",
+   "document": "Procurement Ordinance, Title I, as amended and restated",
+   "date": "2022-12-12",
+   "link": "https://www.sacrt.com/wp-content/uploads/ORD_2022-12-001.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Sacramento Regional Transit District",
+   "document": "FTA Terms, Goods",
+   "date": "",
+   "link": "https://www.sacrt.com/wp-content/uploads/FTA_Terms_Goods.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Sacramento Regional Transit District",
+   "document": "DBE Program Plan",
+   "date": "2021-02-05",
+   "link": "https://www.sacrt.com/wp-content/uploads/SacRT-DBE-Program-Plan_Rev-2021-02-05.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Sacramento Regional Transit District",
+   "document": "Procurement page",
+   "date": "",
+   "link": "https://www.sacrt.com/?p=318",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Sacramento Regional Transit District",
+   "document": "Procurement Portal",
+   "date": "",
+   "link": "https://www.sacrt.com/?p=9724",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  }
+ ]
+}

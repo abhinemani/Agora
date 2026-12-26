@@ -1,0 +1,646 @@
+{
+ "metro": "Baltimore",
+ "read_date": "2026-12-26",
+ "federal_and_state": [
+  {
+   "layer": "Federal",
+   "covers": "No quotes needed",
+   "rule": "$15,000 or less. An agency may certify its own limit up to $50,000 each year, in writing, if it meets the rule's conditions and state or local law allows it.",
+   "citation": "2 CFR 200.320(a)(1); amount from FAR 2.101, effective October 1, 2025",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.320"
+  },
+  {
+   "layer": "Federal",
+   "covers": "Quotes",
+   "rule": "Above $15,000 to $350,000: price or rate quotes from an adequate number of qualified sources",
+   "citation": "2 CFR 200.320(a)(2); amount from FAR 2.101",
+   "link": "https://www.federalregister.gov/documents/2025/08/27/2025-16412/"
+  },
+  {
+   "layer": "Federal",
+   "covers": "Formal",
+   "rule": "Above $350,000: public notice and formal competition",
+   "citation": "2 CFR 200.320(b)",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.320"
+  },
+  {
+   "layer": "Federal",
+   "covers": "Contracts already in place",
+   "rule": "Agencies are encouraged to use intergovernmental and inter-entity agreements, and documented use of them meets the federal competition rules",
+   "citation": "2 CFR 200.318(e)",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.318"
+  },
+  {
+   "layer": "Federal",
+   "covers": "When it applies",
+   "rule": "Only when the purchase uses federal grant money, including money passed through a state. The agency follows its own written rules and the federal ones, so the stricter line decides.",
+   "citation": "2 CFR 200.318(a)",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.318"
+  },
+  {
+   "layer": "Maryland",
+   "covers": "Commission counties",
+   "rule": "Bids are required above $15,000 for services and supplies. St. Mary's County has a $50,000 limit.",
+   "citation": "Local Gov't 12-301(c) and (e); 2025 chapter 781, in force October 1, 2025",
+   "link": "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=glg&section=12-301"
+  },
+  {
+   "layer": "Maryland",
+   "covers": "Charter and code counties",
+   "rule": "The county sets its own limit. Seventeen counties are in this group, including Montgomery and Baltimore County.",
+   "citation": "Rules page, researched November 13, 2026",
+   "link": "https://agora.ethoslabs.us/rules/md"
+  },
+  {
+   "layer": "Maryland",
+   "covers": "Cities and towns",
+   "rule": "No statewide limit was found. Local rules decide.",
+   "citation": "Rules page, researched November 13, 2026",
+   "link": "https://agora.ethoslabs.us/rules/md"
+  },
+  {
+   "layer": "Maryland",
+   "covers": "School districts",
+   "rule": "Bids are required above $100,000 for supplies, equipment and building work, advertised at least two weeks ahead.",
+   "citation": "Educ. 5-112(b); read December 26, 2026",
+   "link": "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=ged&section=5-112"
+  },
+  {
+   "layer": "Maryland",
+   "covers": "Cities and counties",
+   "rule": "May join an existing state or local contract if they find it saves cost or work.",
+   "citation": "State Fin. and Proc. 13-110(e); read December 25, 2026",
+   "link": "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gsf&section=13-110"
+  },
+  {
+   "layer": "Maryland",
+   "covers": "School districts",
+   "rule": "May join another agency's contract for goods only, if it was publicly bid.",
+   "citation": "Educ. 5-112(a)(3); read December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/md"
+  },
+  {
+   "layer": "Maryland",
+   "covers": "To check in the state record",
+   "rule": "The rules page took the $15,000 commission county figure from an unofficial mirror dated January 1, 2025.",
+   "citation": "Read December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/md"
+  },
+  {
+   "layer": "Maryland",
+   "covers": "To check in the state record",
+   "rule": "The date the school limit rose from $25,000 to $100,000 is not confirmed.",
+   "citation": "Read December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/md"
+  },
+  {
+   "layer": "Maryland",
+   "covers": "To check in the state record",
+   "rule": "Baltimore City's rules were not read.",
+   "citation": "Read December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/md"
+  }
+ ],
+ "agencies": [
+  {
+   "metro": "Baltimore",
+   "agency": "City of Baltimore",
+   "type": "city",
+   "county": "",
+   "completeness": "Partial",
+   "contracts_it_can_use": "Not found",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": null,
+   "no_quote_rule": "Not found",
+   "quote_rule": "Not found",
+   "formal_bid_starts_at": null,
+   "formal_rule": "Not found",
+   "elected_or_board_approval_above": null,
+   "who_approves": "Formal bids are opened by the Board of Estimates. The buying agency then sends its recommended award to the Board. The page gives no dollar line.",
+   "exceptions": "Not found",
+   "local_preference": "Not found",
+   "local_document_on_federal_money": "Not found",
+   "state_rule": "No statewide limit for city goods and services was found. The local charter and code decide, and Baltimore City has its own rules. A city may join an existing state or local contract if it finds that saves cost or work (State Finance and Procurement 13-110).",
+   "which_rule_decides_local_money": "Not settled: the local formal limit was not found, and it is the rule that decides.",
+   "with_federal_grant_money": "Can't be worked out until the local limits are found. Federal lines: quotes above $15,000, formal above $350,000.",
+   "document_title": "Bid Process and Latest Results (Board of Estimates page)",
+   "document_number": "",
+   "effective_or_revision_date": "",
+   "source_link": "https://www.baltimorecity.gov/comptroller/our-work/board-of-estimates/bids",
+   "read_date": "2026-12-26",
+   "pages_cited": "web page",
+   "not_confirmed": [
+    "no-quote limit",
+    "quote rules",
+    "formal bid limit",
+    "co-op rules",
+    "federal money",
+    "local preference"
+   ],
+   "notes": "The page read has no dollar limits. The limits should be in the City Charter, Article VI, section 11, and in the City's procurement regulations. The charter site bars ClaudeBot, so that link must be opened by hand.",
+   "document_has_personal_details": false,
+   "exact_quotes": [
+    {
+     "topic": "Who approves",
+     "section": "Board role",
+     "page": "web page",
+     "text": "opened by the Board of Estimates",
+     "link": "https://www.baltimorecity.gov/comptroller/our-work/board-of-estimates/bids"
+    },
+    {
+     "topic": "Who approves",
+     "section": "Awarding",
+     "page": "web page",
+     "text": "The agency submits the recommended award to the Board of Estimates for consideration.",
+     "link": "https://www.baltimorecity.gov/comptroller/our-work/board-of-estimates/bids"
+    }
+   ],
+   "save_by_hand": [
+    {
+     "link": "https://codes.baltimorecity.gov/us/md/cities/baltimore/charter/VI/11",
+     "reason": "robots.txt bars ClaudeBot by name"
+    },
+    {
+     "link": "https://codes.baltimorecity.gov/us/md/cities/baltimore/code/5/32-2",
+     "reason": "robots.txt bars ClaudeBot by name"
+    },
+    {
+     "link": "https://codes.baltimorecity.gov/us/md/cities/baltimore/code/5/28-46",
+     "reason": "robots.txt bars ClaudeBot by name"
+    }
+   ]
+  },
+  {
+   "metro": "Baltimore",
+   "agency": "Baltimore County",
+   "type": "county",
+   "county": "Baltimore County",
+   "completeness": "Partial",
+   "contracts_it_can_use": "The county sits on the Baltimore Regional Cooperative Purchasing Committee, which pools buying of like goods and services. The page also describes the Mid-Atlantic Purchasing Team. It does not state a rule for using another government's contract.",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": null,
+   "no_quote_rule": "Not found",
+   "quote_rule": "Not found",
+   "formal_bid_starts_at": null,
+   "formal_rule": "Not found",
+   "elected_or_board_approval_above": 25000,
+   "who_approves": "County Council approval is needed before signing a service contract that runs more than two years or is worth more than $25,000 in any single year.",
+   "exceptions": "Not found",
+   "local_preference": "Not found",
+   "local_document_on_federal_money": "Not found",
+   "state_rule": "Charter and code counties set their own limits. Commission counties must bid above $15,000, or $50,000 in St. Mary's County. A county may join an existing state or local contract if it finds that saves cost or work (State Finance and Procurement 13-110).",
+   "which_rule_decides_local_money": "Not settled: the local formal limit was not found, and it is the rule that decides.",
+   "with_federal_grant_money": "Can't be worked out until the local limits are found. Federal lines: quotes above $15,000, formal above $350,000.",
+   "document_title": "Vendor Resources (Division of Purchasing)",
+   "document_number": "",
+   "effective_or_revision_date": "",
+   "source_link": "https://www.baltimorecountymd.gov/departments/budfin/purchasing/vendor-resources",
+   "read_date": "2026-12-26",
+   "pages_cited": "web page",
+   "not_confirmed": [
+    "no-quote limit",
+    "quote rules",
+    "formal bid limit",
+    "federal money",
+    "local preference"
+   ],
+   "notes": "The Council line covers service contracts only. The page names the Division's policies and procedures but links to none of them. The site's robots.txt returned an error; the page itself opened.",
+   "document_has_personal_details": false,
+   "exact_quotes": [
+    {
+     "topic": "Who approves",
+     "section": "Council approval",
+     "page": "web page",
+     "text": "County Council approval is required prior to executing contracts for services:",
+     "link": "https://www.baltimorecountymd.gov/departments/budfin/purchasing/vendor-resources"
+    },
+    {
+     "topic": "Who approves",
+     "section": "Council approval",
+     "page": "web page",
+     "text": "For contracts exceeding $25,000 in value for any single year",
+     "link": "https://www.baltimorecountymd.gov/departments/budfin/purchasing/vendor-resources"
+    }
+   ],
+   "save_by_hand": []
+  },
+  {
+   "metro": "Baltimore",
+   "agency": "Anne Arundel County",
+   "type": "county",
+   "county": "Anne Arundel County",
+   "completeness": "Complete",
+   "contracts_it_can_use": "The Purchasing Agent may join cooperative procurements (II.E) and may use piggyback contracts set up by other public jurisdictions (II.F).",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": 10000,
+   "no_quote_rule": "Purchases of $10,000 or less can be made at the point of sale by the department or by Purchasing.",
+   "quote_rule": "Over $10,000 and up to $100,000: try to get three written quotes. Purchasing must approve.",
+   "formal_bid_starts_at": 100000,
+   "formal_rule": "Over $100,000: competitive sealed bidding is the preferred formal method.",
+   "elected_or_board_approval_above": null,
+   "who_approves": "Purchasing approves small procurements over $10,000. The Controller certifies funds first. The County Executive signs contracts unless a designation or county law says otherwise. No Council dollar line was seen.",
+   "exceptions": "Not found",
+   "local_preference": "Not found",
+   "local_document_on_federal_money": "Contracts using federal or state grant money must include the terms the grant requires. No federal dollar limits were seen.",
+   "state_rule": "Charter and code counties set their own limits. Commission counties must bid above $15,000, or $50,000 in St. Mary's County. A county may join an existing state or local contract if it finds that saves cost or work (State Finance and Procurement 13-110).",
+   "which_rule_decides_local_money": "Local rule: formal at about $100,000. Charter and code counties set their own limits. Commission counties must bid above $15,000.",
+   "with_federal_grant_money": "Quotes above $10,000: the local rule is stricter than the federal $15,000. Formal at about $100,000: stricter than the federal $350,000.",
+   "document_title": "Purchasing Regulations",
+   "document_number": "",
+   "effective_or_revision_date": "Revised 2026-08-13",
+   "source_link": "https://www.aacounty.org/sites/default/files/2023-03/purchasing-regulations.pdf",
+   "read_date": "2026-12-26",
+   "pages_cited": "17, 28, 10",
+   "not_confirmed": [
+    "local preference (none seen in the part read)"
+   ],
+   "notes": "The last part of the document, about one sixth, was not read. The county code and recent purchasing bills may add rules.",
+   "document_has_personal_details": false,
+   "exact_quotes": [
+    {
+     "topic": "Quotes",
+     "section": "III.D",
+     "page": "17",
+     "text": "Either the Using Agency or Purchasing shall attempt to obtain three (3) written quotes",
+     "link": "https://www.aacounty.org/sites/default/files/2023-03/purchasing-regulations.pdf"
+    },
+    {
+     "topic": "Formal bid",
+     "section": "VIII.B",
+     "page": "28",
+     "text": "preferred formal Procurement method for procurements over $100,000",
+     "link": "https://www.aacounty.org/sites/default/files/2023-03/purchasing-regulations.pdf"
+    },
+    {
+     "topic": "Co-ops and other governments' contracts",
+     "section": "II.F",
+     "page": "10",
+     "text": "the Purchasing Agent may use Piggyback contracts established by other public jurisdictions",
+     "link": "https://www.aacounty.org/sites/default/files/2023-03/purchasing-regulations.pdf"
+    }
+   ],
+   "save_by_hand": [
+    {
+     "link": "https://codelibrary.amlegal.com/codes/annearundel/latest/annearundelco_md/0-0-0-106933",
+     "reason": "code host that is not opened by machine"
+    }
+   ]
+  },
+  {
+   "metro": "Baltimore",
+   "agency": "Howard County",
+   "type": "county",
+   "county": "Howard County",
+   "completeness": "Partial",
+   "contracts_it_can_use": "Not found",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": 9999,
+   "no_quote_rule": "$9,999 or less: departments buy directly with a procurement card.",
+   "quote_rule": "$10,000 to $29,999: the procurement office gets written quotes from at least three bidders.",
+   "formal_bid_starts_at": 30000,
+   "formal_rule": "$30,000 and over: formal bids, by Invitation for Bid or Request for Proposals.",
+   "elected_or_board_approval_above": null,
+   "who_approves": "Not found",
+   "exceptions": "Not found",
+   "local_preference": "Not found",
+   "local_document_on_federal_money": "Not found",
+   "state_rule": "Charter and code counties set their own limits. Commission counties must bid above $15,000, or $50,000 in St. Mary's County. A county may join an existing state or local contract if it finds that saves cost or work (State Finance and Procurement 13-110).",
+   "which_rule_decides_local_money": "Local rule: formal at about $30,000. Charter and code counties set their own limits. Commission counties must bid above $15,000.",
+   "with_federal_grant_money": "Quotes above $9,999: the local rule is stricter than the federal $15,000. Formal at about $30,000: stricter than the federal $350,000.",
+   "document_title": "Vendor Guide",
+   "document_number": "",
+   "effective_or_revision_date": "",
+   "source_link": "https://www.howardcountymd.gov/procurement-contract-administration/resource/vendor-guide",
+   "read_date": "2026-12-26",
+   "pages_cited": "web page",
+   "not_confirmed": [
+    "who approves",
+    "co-op rules",
+    "federal money",
+    "local preference details"
+   ],
+   "notes": "This is a guide for vendors, not the county code or a purchasing manual. It has no issue date; the page is marked 2026. It has headings for a Local Business Initiative and a Socioeconomic Policy, but their text did not load.",
+   "document_has_personal_details": false,
+   "exact_quotes": [
+    {
+     "topic": "No-quote limit",
+     "section": "Procurement Procedures",
+     "page": "web page",
+     "text": "Procurement Card ($9,999 or less)",
+     "link": "https://www.howardcountymd.gov/procurement-contract-administration/resource/vendor-guide"
+    },
+    {
+     "topic": "Quotes",
+     "section": "Procurement Procedures",
+     "page": "web page",
+     "text": "Informal Quotes ($10,000 - $29,999)",
+     "link": "https://www.howardcountymd.gov/procurement-contract-administration/resource/vendor-guide"
+    },
+    {
+     "topic": "Formal bid",
+     "section": "Procurement Procedures",
+     "page": "web page",
+     "text": "Formal Bids ($30,000 and over)",
+     "link": "https://www.howardcountymd.gov/procurement-contract-administration/resource/vendor-guide"
+    }
+   ],
+   "save_by_hand": []
+  },
+  {
+   "metro": "Baltimore",
+   "agency": "Baltimore City Public Schools",
+   "type": "school district",
+   "county": "",
+   "completeness": "Rules not found",
+   "contracts_it_can_use": "Not found",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": null,
+   "no_quote_rule": "Not found",
+   "quote_rule": "Not found",
+   "formal_bid_starts_at": null,
+   "formal_rule": "Not found",
+   "elected_or_board_approval_above": null,
+   "who_approves": "Not found",
+   "exceptions": "Not found",
+   "local_preference": "Not found",
+   "local_document_on_federal_money": "Not found",
+   "state_rule": "Bids are required above $100,000 for supplies, equipment and building work. State law sets no quote tier. A district may join another agency's publicly bid contract for goods only (Education 5-112).",
+   "which_rule_decides_local_money": "Not settled: the local formal limit was not found. State law sets the line at $100,000, and the agency may be stricter.",
+   "with_federal_grant_money": "Can't be worked out until the local limits are found. Federal lines: quotes above $15,000, formal above $350,000.",
+   "document_title": "Procurement (department page)",
+   "document_number": "",
+   "effective_or_revision_date": "",
+   "source_link": "https://www.baltimorecityschools.org/page/procurement",
+   "read_date": "2026-12-26",
+   "pages_cited": "",
+   "not_confirmed": [
+    "no-quote limit",
+    "quote rules",
+    "formal bid limit",
+    "who approves",
+    "co-op rules",
+    "federal money",
+    "local preference"
+   ],
+   "notes": "Two procurement pages opened, but the text that loads holds only menus. The policies did not show. Baltimore County Public Schools was not read either: the search showed no policy page for it.",
+   "document_has_personal_details": false,
+   "exact_quotes": [],
+   "save_by_hand": []
+  }
+ ],
+ "coop_memberships": [],
+ "documents": [
+  {
+   "agency": "City of Baltimore",
+   "document": "Bid Process and Latest Results (Board of Estimates page)",
+   "date": "",
+   "link": "https://www.baltimorecity.gov/comptroller/our-work/board-of-estimates/bids",
+   "kind": "Web page",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Baltimore",
+   "document": "City Charter, Article VI, section 11",
+   "date": "",
+   "link": "https://codes.baltimorecity.gov/us/md/cities/baltimore/charter/VI/11",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Robots.txt bars ClaudeBot by name",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Baltimore",
+   "document": "City Code, Article 5, section 32-2",
+   "date": "",
+   "link": "https://codes.baltimorecity.gov/us/md/cities/baltimore/code/5/32-2",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Robots.txt bars ClaudeBot by name",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Baltimore",
+   "document": "City Code, Article 5, section 28-46",
+   "date": "",
+   "link": "https://codes.baltimorecity.gov/us/md/cities/baltimore/code/5/28-46",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Robots.txt bars ClaudeBot by name",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Baltimore",
+   "document": "Board of Estimates Rules and Regulations",
+   "date": "",
+   "link": "https://www.baltimorecity.gov/comptroller/about/board-of-estimates/rules-regulations",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Baltimore",
+   "document": "Bureau of Procurement",
+   "date": "",
+   "link": "https://www.baltimorecity.gov/procurement",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Baltimore",
+   "document": "Proposed procurement regulations",
+   "date": "2018-12-04",
+   "link": "https://mayor.baltimorecity.gov/files/proposedprocurement-regulations12042018pdf",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Found by search, not read. The site's reader rules were not checked",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Baltimore",
+   "document": "Proposed resolution on non-competitive procurements",
+   "date": "",
+   "link": "https://mayor.baltimorecity.gov/files/proposed-resolution-relating-non-competitive-procurementspdf",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Found by search, not read. The site's reader rules were not checked",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Baltimore",
+   "document": "Title 27, Board of Estimates",
+   "date": "",
+   "link": "https://legislativereference.baltimorecity.gov/sites/default/files/TITLE 27 - BOARD OF ESTIMATES Hanna Naugle.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Save by hand. Found by search, not read. The site's reader rules were not checked",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Baltimore",
+   "document": "APA version of Procurement",
+   "date": "",
+   "link": "https://legislativereference.baltimorecity.gov/sites/default/files/APA version of Procurement_dlr.editorsnote.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Save by hand. Found by search, not read. The site's reader rules were not checked",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Baltimore",
+   "document": "Article 5 (Legislative Reference)",
+   "date": "",
+   "link": "https://legislativereference.baltimorecity.gov/art5",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Found by search, not read. The site's reader rules were not checked",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Baltimore",
+   "document": "Contracting with the City",
+   "date": "",
+   "link": "https://www.baltimorecity.gov/mayor/contracting-with-the-city",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Baltimore",
+   "document": "Formal bid general terms and conditions",
+   "date": "",
+   "link": "https://procurement.baltimorecity.gov/files/baltimorecityformalgentermsconditionspdf",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Found by search, not read. The site's reader rules were not checked",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Baltimore County",
+   "document": "Vendor Resources (Division of Purchasing)",
+   "date": "",
+   "link": "https://www.baltimorecountymd.gov/departments/budfin/purchasing/vendor-resources",
+   "kind": "Web page",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Baltimore County",
+   "document": "Division of Purchasing",
+   "date": "",
+   "link": "https://www.baltimorecountymd.gov/departments/budfin/purchasing",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Baltimore County",
+   "document": "Current solicitations",
+   "date": "",
+   "link": "https://baltimorecountymd.gov/Agencies/budfin/purchasing/currentsolicitations.html",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Anne Arundel County",
+   "document": "Purchasing Regulations",
+   "date": "Revised 2026-08-13",
+   "link": "https://www.aacounty.org/sites/default/files/2023-03/purchasing-regulations.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Anne Arundel County",
+   "document": "Purchasing small procurement thresholds",
+   "date": "",
+   "link": "https://aacounty.org/node/6815",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Anne Arundel County",
+   "document": "County Bill 98-24 (as filed with the state)",
+   "date": "2025",
+   "link": "https://mgaleg.maryland.gov/pubs/LegisLegal/County-Legislation/2025-Anne-Arundel-County-98-24.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Save by hand. Found by search, not read. Site rules could not be read or bar it (unread)",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Anne Arundel County",
+   "document": "Bill 98-24, proposed",
+   "date": "2024-12",
+   "link": "https://aacounty.org/sites/default/files/2024-12/bill-98-24-proposed.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Anne Arundel County",
+   "document": "County Bill 19-19",
+   "date": "2021",
+   "link": "https://mgaleg.maryland.gov/pubs/LegisLegal/County-Legislation/2021-Anne-Arundel-County-19-19.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Save by hand. Found by search, not read. Site rules could not be read or bar it (unread)",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Anne Arundel County",
+   "document": "1-21 final",
+   "date": "",
+   "link": "https://aacounty.org/sites/default/files/2023-04/1-21-final.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Anne Arundel County",
+   "document": "County code (American Legal)",
+   "date": "",
+   "link": "https://codelibrary.amlegal.com/codes/annearundel/latest/annearundelco_md/0-0-0-106933",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Code host that is not opened by machine",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Howard County",
+   "document": "Vendor Guide",
+   "date": "",
+   "link": "https://www.howardcountymd.gov/procurement-contract-administration/resource/vendor-guide",
+   "kind": "Web page",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Howard County",
+   "document": "Procurement and Contract Administration",
+   "date": "",
+   "link": "https://www.howardcountymd.gov/procurement-contract-administration",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Howard County",
+   "document": "PlanetBids presentation",
+   "date": "2020-10",
+   "link": "https://howardcountymd.gov/procurement-contract-administration/resource/planet-bids-ppt-102020",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Baltimore City Public Schools",
+   "document": "Procurement (department page)",
+   "date": "",
+   "link": "https://www.baltimorecityschools.org/page/procurement",
+   "kind": "Web page",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Baltimore City Public Schools",
+   "document": "Procurement (short link)",
+   "date": "",
+   "link": "https://www.baltimorecityschools.org/procurement",
+   "kind": "Web page",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  }
+ ]
+}

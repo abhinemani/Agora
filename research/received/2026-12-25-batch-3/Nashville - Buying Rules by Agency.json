@@ -1,0 +1,543 @@
+{
+ "metro": "Nashville",
+ "read_date": "2026-12-26",
+ "federal_and_state": [
+  {
+   "layer": "Federal",
+   "covers": "No quotes needed",
+   "rule": "$15,000 or less. An agency may certify its own limit up to $50,000 each year, in writing, if it meets the rule's conditions and state or local law allows it.",
+   "citation": "2 CFR 200.320(a)(1); amount from FAR 2.101, effective October 1, 2025",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.320"
+  },
+  {
+   "layer": "Federal",
+   "covers": "Quotes",
+   "rule": "Above $15,000 to $350,000: price or rate quotes from an adequate number of qualified sources",
+   "citation": "2 CFR 200.320(a)(2); amount from FAR 2.101",
+   "link": "https://www.federalregister.gov/documents/2025/08/27/2025-16412/"
+  },
+  {
+   "layer": "Federal",
+   "covers": "Formal",
+   "rule": "Above $350,000: public notice and formal competition",
+   "citation": "2 CFR 200.320(b)",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.320"
+  },
+  {
+   "layer": "Federal",
+   "covers": "Contracts already in place",
+   "rule": "Agencies are encouraged to use intergovernmental and inter-entity agreements, and documented use of them meets the federal competition rules",
+   "citation": "2 CFR 200.318(e)",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.318"
+  },
+  {
+   "layer": "Federal",
+   "covers": "When it applies",
+   "rule": "Only when the purchase uses federal grant money, including money passed through a state. The agency follows its own written rules and the federal ones, so the stricter line decides.",
+   "citation": "2 CFR 200.318(a)",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.318"
+  },
+  {
+   "layer": "Tennessee",
+   "covers": "Cities, counties, school districts, utility districts and other local governments with central purchasing and a full-time purchasing agent",
+   "rule": "The governing body may set the bid limit as high as $50,000. Three written quotes, when possible, above 40% of the limit ($20,000 at the top figure).",
+   "citation": "T.C.A. 12-3-1212, as amended by Pub. Ch. 513 (2024)",
+   "link": "https://ctas.tennessee.edu/eli/sealed-competitive-bids-and-public-advertising-threshold"
+  },
+  {
+   "layer": "Tennessee",
+   "covers": "The same buyers without a full-time purchasing agent",
+   "rule": "The bid limit can be no higher than $25,000. Three written quotes above 40% of the limit ($10,000 at the top figure).",
+   "citation": "T.C.A. 12-3-1212, as amended by Pub. Ch. 513 (2024)",
+   "link": "https://ctas.tennessee.edu/eli/sealed-competitive-bids-and-public-advertising-threshold"
+  },
+  {
+   "layer": "Tennessee",
+   "covers": "Cities and counties with charters or private acts",
+   "rule": "Some follow their own rules, including Nashville and Davidson County and Knox County. Their figures are not on the page.",
+   "citation": "Page reading, December 2026",
+   "link": "https://agora.ethoslabs.us/rules/tn"
+  },
+  {
+   "layer": "Tennessee",
+   "covers": "Cities and counties: co-ops",
+   "rule": "State contracts, federal contracts and other Tennessee governments' contracts may be used. National co-op master agreements need a resolution. Most new vehicles, fuel and construction are excluded.",
+   "citation": "T.C.A. 12-3-1201 to 12-3-1205",
+   "link": "https://agora.ethoslabs.us/rules/tn"
+  },
+  {
+   "layer": "To check in the state record",
+   "covers": "Tennessee",
+   "rule": "The page treats the school limit as a building rule only. The state university's county guide lists school districts and utility districts under the same $25,000 and $50,000 caps for all purchases.",
+   "citation": "Checked December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/tn"
+  },
+  {
+   "layer": "To check in the state record",
+   "covers": "Tennessee",
+   "rule": "The page read much of the Tennessee code from old or second-hand copies.",
+   "citation": "Checked December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/tn"
+  }
+ ],
+ "agencies": [
+  {
+   "metro": "Nashville",
+   "agency": "City of Murfreesboro",
+   "type": "city",
+   "county": "Rutherford",
+   "completeness": "Rules not found",
+   "contracts_it_can_use": "Not found",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": null,
+   "no_quote_rule": "Not found",
+   "quote_rule": "Not found",
+   "formal_bid_starts_at": null,
+   "formal_rule": "Not found",
+   "elected_or_board_approval_above": null,
+   "who_approves": "Not found",
+   "exceptions": "Not found",
+   "local_preference": "Not found",
+   "local_document_on_federal_money": "Not found",
+   "state_rule": "Tennessee cities need formal bids above $50,000 with central purchasing and a full-time purchasing agent, or $25,000 without. Three written quotes are needed above 40% of the limit, which is $20,000 or $10,000. State contracts, other Tennessee governments' contracts, and co-op master agreements are allowed, with limits on vehicles, fuel and construction (T.C.A. 12-3-1201 to 12-3-1205).",
+   "which_rule_decides_local_money": "Not settled: the local formal limit was not found, and it is the rule that decides.",
+   "with_federal_grant_money": "Can't be worked out until the local limits are found. Federal lines: quotes above $15,000, formal above $350,000.",
+   "document_title": "",
+   "document_number": "",
+   "effective_or_revision_date": "",
+   "source_link": "",
+   "read_date": "2026-12-26",
+   "pages_cited": "",
+   "not_confirmed": [
+    "no-quote limit",
+    "quote rules",
+    "formal bid limit",
+    "who approves",
+    "co-op rules"
+   ],
+   "notes": "No purchasing policy found. Two searches, one limited to the city and Rutherford County sites, showed only bid notices and council papers. Nothing was opened.",
+   "document_has_personal_details": false,
+   "exact_quotes": [],
+   "save_by_hand": []
+  },
+  {
+   "metro": "Nashville",
+   "agency": "Metropolitan Government of Nashville and Davidson County",
+   "type": "city and county",
+   "county": "Davidson",
+   "completeness": "Complete, older document",
+   "contracts_it_can_use": "The Purchasing Agent may buy from State contracts without bidding, and may buy for or from other local governments. The regulations limit intergovernmental cooperative purchasing to supplies and products.",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": 1000,
+   "no_quote_rule": "The regulations ask for no more than one quote on small purchases under $1,000. The city's March 2020 FEMA checklist instead says no quotes up to $2,499.99.",
+   "quote_rule": "The March 2020 FEMA checklist asks for three written quotes from $2,500 to $25,000. The part of the regulations read here gives no full quote tiers.",
+   "formal_bid_starts_at": 25000,
+   "formal_rule": "Formal buying starts above $25,000, as shown in the city's March 2020 FEMA checklist. The regulations point to Code section 4.12.010 for the amount and bar splitting purchases to stay under $25,000. Check the current code before relying on this.",
+   "elected_or_board_approval_above": null,
+   "who_approves": "The Purchasing Agent, who may delegate. Metro Council must approve installment-type purchases with total annual payments above $1,500. No general council dollar line was seen.",
+   "exceptions": "Emergency buys need at least two, preferably three, phone quotes and approval by the Purchasing Agent or a designee.",
+   "local_preference": "Only as a way to break tied bids: supplies produced or made in Davidson County.",
+   "local_document_on_federal_money": "The FEMA checklist cites a $250,000 federal simplified acquisition threshold and says FEMA will closely review cooperative purchases.",
+   "state_rule": "Metro governments, such as Nashville and Davidson County, follow their own charter. Their figures are not on the page. The general Tennessee caps are $50,000 with a full-time purchasing agent and $25,000 without.",
+   "which_rule_decides_local_money": "Local rule: formal at about $25,000. Metro governments follow their own charter. The local document is old, so confirm it.",
+   "with_federal_grant_money": "Quotes above $1,000: the local rule is stricter than the federal $15,000. Formal at about $25,000: stricter than the federal $350,000.",
+   "document_title": "Regulations to the Procurement Code",
+   "document_number": "",
+   "effective_or_revision_date": "November 2020 (revised)",
+   "source_link": "https://filetransfer.nashville.gov/portals/0/sitecontent/Finance/Purchasing/Procurement%20Standard/Procurement-Regulations.pdf",
+   "read_date": "2026-12-26",
+   "pages_cited": "31, 1, 16, 35",
+   "not_confirmed": [
+    "current formal limit in the code itself",
+    "general council approval amount"
+   ],
+   "notes": "The $25,000 figure comes from a 2020 checklist for FEMA-funded purchases, not from the code itself. The regulations and the checklist differ on the smallest purchases. The last sixth of the regulations was not read.",
+   "document_has_personal_details": false,
+   "exact_quotes": [
+    {
+     "topic": "No-quote limit",
+     "section": "R4.12.050.03.1",
+     "page": "31",
+     "text": "No more than one quote is required on small purchases of less than $1,000 in value.",
+     "link": "https://filetransfer.nashville.gov/portals/0/sitecontent/Finance/Purchasing/Procurement%20Standard/Procurement-Regulations.pdf"
+    },
+    {
+     "topic": "Formal bid",
+     "section": "Checklist",
+     "page": "1",
+     "text": "Large Purchases Above $25,000",
+     "link": "https://filetransfer.nashville.gov/portals/0/sitecontent/Finance/Purchasing/news/FEMAPurchasingChecklist.pdf"
+    },
+    {
+     "topic": "Quotes",
+     "section": "Checklist",
+     "page": "1",
+     "text": "Obtain three written quotes.",
+     "link": "https://filetransfer.nashville.gov/portals/0/sitecontent/Finance/Purchasing/news/FEMAPurchasingChecklist.pdf"
+    },
+    {
+     "topic": "Who approves",
+     "section": "R4.12.014.01",
+     "page": "16",
+     "text": "The Metro Council must approve any such transaction in which the total annual payments exceed $1,500.",
+     "link": "https://filetransfer.nashville.gov/portals/0/sitecontent/Finance/Purchasing/Procurement%20Standard/Procurement-Regulations.pdf"
+    },
+    {
+     "topic": "Co-ops and other governments' contracts",
+     "section": "R4.12.090.05",
+     "page": "35",
+     "text": "limits the participation in intergovernmental cooperative purchasing agreements to that of supplies and products",
+     "link": "https://filetransfer.nashville.gov/portals/0/sitecontent/Finance/Purchasing/Procurement%20Standard/Procurement-Regulations.pdf"
+    }
+   ],
+   "save_by_hand": []
+  },
+  {
+   "metro": "Nashville",
+   "agency": "Williamson County",
+   "type": "county",
+   "county": "Williamson",
+   "completeness": "Rules not found",
+   "contracts_it_can_use": "Not found",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": null,
+   "no_quote_rule": "Not found",
+   "quote_rule": "Not found",
+   "formal_bid_starts_at": null,
+   "formal_rule": "Not found",
+   "elected_or_board_approval_above": null,
+   "who_approves": "Not found",
+   "exceptions": "Not found",
+   "local_preference": "Not found",
+   "local_document_on_federal_money": "Not found",
+   "state_rule": "Tennessee counties need formal bids above $50,000 with central purchasing and a full-time purchasing agent, or $25,000 without. Three written quotes are needed above 40% of the limit, which is $20,000 or $10,000. Some counties follow their own charter or private act. State contracts, other Tennessee governments' contracts, and co-op master agreements are allowed, with limits on vehicles, fuel and construction (T.C.A. 12-3-1201 to 12-3-1205).",
+   "which_rule_decides_local_money": "Not settled: the local formal limit was not found, and it is the rule that decides.",
+   "with_federal_grant_money": "Can't be worked out until the local limits are found. Federal lines: quotes above $15,000, formal above $350,000.",
+   "document_title": "Williamson County Purchasing Policy 2026 (clean copy)",
+   "document_number": "",
+   "effective_or_revision_date": "2026",
+   "source_link": "https://public.destinyhosted.com/wilcodocs/2026/COM/20260421_1971/39533_Williamson_County_Purchasing_Policy_2026_CLEAN.pdf",
+   "read_date": "2026-12-26",
+   "pages_cited": "",
+   "not_confirmed": [
+    "no-quote limit",
+    "quote rules",
+    "formal bid limit",
+    "who approves",
+    "co-op rules"
+   ],
+   "notes": "Not read. The only policy links found sit on a site that disallows automated reading. Open and save by hand.",
+   "document_has_personal_details": false,
+   "exact_quotes": [],
+   "save_by_hand": [
+    {
+     "link": "https://public.destinyhosted.com/wilcodocs/2026/COM/20260421_1971/39533_Williamson_County_Purchasing_Policy_2026_CLEAN.pdf",
+     "reason": "site's robots file disallows automated reading"
+    },
+    {
+     "link": "https://public.destinyhosted.com/wilcodocs/2018/COM/20180508_1386/19618_Purchasing%20Manual%202018.pdf",
+     "reason": "site's robots file disallows automated reading"
+    },
+    {
+     "link": "https://public.destinyhosted.com/wilcodocs/2017/COM/20170711_1324/17566%5FSection%205%2Epdf",
+     "reason": "site's robots file disallows automated reading"
+    },
+    {
+     "link": "https://public.destinyhosted.com/wilcodocs/2026/COM/20260728_1987/40206%5FP%2DCard%5FManual%5FRevision%5F7%2D6%2D26%5FFINAL%2Epdf",
+     "reason": "site's robots file disallows automated reading"
+    }
+   ]
+  },
+  {
+   "metro": "Nashville",
+   "agency": "Metro Nashville Public Schools",
+   "type": "school district",
+   "county": "Davidson",
+   "completeness": "Partial",
+   "contracts_it_can_use": "The page says the Sourcing and Contracts team identifies cooperative purchasing agreements and interlocal agreements with other districts and governments. It gives no conditions.",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": null,
+   "no_quote_rule": "Not found",
+   "quote_rule": "Not found",
+   "formal_bid_starts_at": null,
+   "formal_rule": "Not found",
+   "elected_or_board_approval_above": null,
+   "who_approves": "Not found",
+   "exceptions": "Not found",
+   "local_preference": "Not found",
+   "local_document_on_federal_money": "Not found",
+   "state_rule": "Tennessee school districts need formal bids above $50,000 with central purchasing and a full-time purchasing agent, or $25,000 without. Three written quotes are needed above 40% of the limit, which is $20,000 or $10,000. The page found no source that confirms schools may use national co-op agreements.",
+   "which_rule_decides_local_money": "Not settled: the local formal limit was not found, and it is the rule that decides.",
+   "with_federal_grant_money": "Can't be worked out until the local limits are found. Federal lines: quotes above $15,000, formal above $350,000.",
+   "document_title": "Procurement department page",
+   "document_number": "",
+   "effective_or_revision_date": "published 2026-07-10",
+   "source_link": "https://www.mnps.org/about/departments/doing-business-with-mnps/procurement",
+   "read_date": "2026-12-26",
+   "pages_cited": "web page",
+   "not_confirmed": [
+    "no-quote limit",
+    "quote rules",
+    "formal bid limit",
+    "who approves"
+   ],
+   "notes": "The page gives no dollar limits. It points to a Policies and Procedures page (Fiscal Management section), which was not opened.",
+   "document_has_personal_details": false,
+   "exact_quotes": [
+    {
+     "topic": "Co-ops and other governments' contracts",
+     "section": "Sourcing and Contracts",
+     "page": "web page",
+     "text": "Cooperative Purchasing Agreements and Inter-local Agreements",
+     "link": "https://www.mnps.org/about/departments/doing-business-with-mnps/procurement"
+    }
+   ],
+   "save_by_hand": []
+  },
+  {
+   "metro": "Nashville",
+   "agency": "Metropolitan Nashville Airport Authority",
+   "type": "airport",
+   "county": "Davidson",
+   "completeness": "Complete",
+   "contracts_it_can_use": "Cooperative contracts are allowed if they were awarded through an open and competitive process. An executed cooperative agreement approved by the Director of Procurement is needed.",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": 15000,
+   "no_quote_rule": "Up to $15,000 no competition is required, but the choice must be justifiable.",
+   "quote_rule": "From $15,000 to $100,000 the Department of Procurement must ask at least three businesses.",
+   "formal_bid_starts_at": 100000,
+   "formal_rule": "Competitive selection by sealed bid or RFP is required at $100,000 or more.",
+   "elected_or_board_approval_above": null,
+   "who_approves": "The President approves from $100,000 up to a limit set in the Bylaws. Above that the Board approves. The policy does not print the Bylaws amount.",
+   "exceptions": "Not found",
+   "local_preference": "Not found",
+   "local_document_on_federal_money": "Small purchase limit for federal funds is $250,000. Federally funded buys above $15,000, or $2,000 for construction under Davis-Bacon, need competition.",
+   "state_rule": "Tennessee state law for this kind of agency was not checked. The page covers cities, counties and school districts. The county guide says the $25,000 and $50,000 caps also reach other local governments.",
+   "which_rule_decides_local_money": "Local rule: formal at about $100,000. No Tennessee state dollar limit for this kind of agency was checked.",
+   "with_federal_grant_money": "Quotes above $15,000: the local rule is the same as the federal $15,000. Formal at about $100,000: stricter than the federal $350,000.",
+   "document_title": "Procurement Policy, Policy #35-001",
+   "document_number": "35-001",
+   "effective_or_revision_date": "December 8, 2025",
+   "source_link": "https://flynashville.com/wp-content/uploads/2020/02/MNAA-Procurement-Policy-2025-12-08.docx.pdf",
+   "read_date": "2026-12-26",
+   "pages_cited": "16, 15, 14, 30",
+   "not_confirmed": [
+    "Board approval amount (set in the Bylaws)"
+   ],
+   "notes": "The last sixth of the document was not read. WeGo Public Transit was not used because no readable policy showed in the search.",
+   "document_has_personal_details": false,
+   "exact_quotes": [
+    {
+     "topic": "No-quote limit",
+     "section": "3.1.2",
+     "page": "16",
+     "text": "Competition is not required, but the selection should be justifiable as the best overall solution.",
+     "link": "https://flynashville.com/wp-content/uploads/2020/02/MNAA-Procurement-Policy-2025-12-08.docx.pdf"
+    },
+    {
+     "topic": "Quotes",
+     "section": "3.1.3",
+     "page": "16",
+     "text": "be solicited solely by the Department of Procurement from no less than three (3) businesses.",
+     "link": "https://flynashville.com/wp-content/uploads/2020/02/MNAA-Procurement-Policy-2025-12-08.docx.pdf"
+    },
+    {
+     "topic": "Formal bid",
+     "section": "3.0",
+     "page": "15",
+     "text": "competitive selection is required for the procurement of all Goods or Services that are $100,000.00 or more.",
+     "link": "https://flynashville.com/wp-content/uploads/2020/02/MNAA-Procurement-Policy-2025-12-08.docx.pdf"
+    },
+    {
+     "topic": "Who approves",
+     "section": "2.2",
+     "page": "14",
+     "text": "The President shall approve or deny procurements between $100,000 and the threshold established in the Bylaws.",
+     "link": "https://flynashville.com/wp-content/uploads/2020/02/MNAA-Procurement-Policy-2025-12-08.docx.pdf"
+    },
+    {
+     "topic": "Co-ops and other governments' contracts",
+     "section": "8.0.4",
+     "page": "30",
+     "text": "must have been solicited and awarded through an open and competitive sourcing process.",
+     "link": "https://flynashville.com/wp-content/uploads/2020/02/MNAA-Procurement-Policy-2025-12-08.docx.pdf"
+    }
+   ],
+   "save_by_hand": []
+  }
+ ],
+ "coop_memberships": [],
+ "documents": [
+  {
+   "agency": "Metropolitan Government of Nashville and Davidson County",
+   "document": "Regulations to the Procurement Code",
+   "date": "November 2020 (revised)",
+   "link": "https://filetransfer.nashville.gov/portals/0/sitecontent/Finance/Purchasing/Procurement%20Standard/Procurement-Regulations.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Metropolitan Government of Nashville and Davidson County",
+   "document": "Procurement Under the FEMA Public Assistance Grant Program (checklist)",
+   "date": "3/20/2020",
+   "link": "https://filetransfer.nashville.gov/portals/0/sitecontent/Finance/Purchasing/news/FEMAPurchasingChecklist.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Metropolitan Government of Nashville and Davidson County",
+   "document": "Substitute Ordinance BL2007-1552",
+   "date": "2007",
+   "link": "https://legisarchive.nashville.gov/mc/ordinances/term_2003_2007/bl2007_1552.html",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Found by search, not read. The site's reader rules were not checked",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Metropolitan Government of Nashville and Davidson County",
+   "document": "Ordinance BL2016-336",
+   "date": "2016",
+   "link": "https://legisarchive.nashville.gov/mc/ordinances/term_2015_2019/bl2016_336.htm",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Found by search, not read. The site's reader rules were not checked",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Metropolitan Government of Nashville and Davidson County",
+   "document": "Procurement division page",
+   "date": "",
+   "link": "https://www.nashville.gov/Finance/Procurement",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Found by search, not read. The site's reader rules were not checked",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Metropolitan Government of Nashville and Davidson County",
+   "document": "Small Business Reserve Guide",
+   "date": "",
+   "link": "https://filetransfer.nashville.gov/portals/0/sitecontent/Finance/docs/BAO/SmallBusinessReserveGuide.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Metropolitan Government of Nashville and Davidson County",
+   "document": "Small Business Standards",
+   "date": "",
+   "link": "https://filetransfer.nashville.gov/portals/0/sitecontent/Finance/docs/Small%20Business%20Standards%20rev%2008%2015.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Williamson County",
+   "document": "Williamson County Purchasing Policy 2026 (clean copy)",
+   "date": "2026",
+   "link": "https://public.destinyhosted.com/wilcodocs/2026/COM/20260421_1971/39533_Williamson_County_Purchasing_Policy_2026_CLEAN.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Save by hand. Site's robots file disallows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Williamson County",
+   "document": "Purchasing Manual 2018",
+   "date": "2018",
+   "link": "https://public.destinyhosted.com/wilcodocs/2018/COM/20180508_1386/19618_Purchasing%20Manual%202018.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Save by hand. Site's robots file disallows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Williamson County",
+   "document": "Purchasing section 5 (2017)",
+   "date": "2017",
+   "link": "https://public.destinyhosted.com/wilcodocs/2017/COM/20170711_1324/17566%5FSection%205%2Epdf",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Site's robots file disallows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Williamson County",
+   "document": "P-Card Manual revision",
+   "date": "July 2026",
+   "link": "https://public.destinyhosted.com/wilcodocs/2026/COM/20260728_1987/40206%5FP%2DCard%5FManual%5FRevision%5F7%2D6%2D26%5FFINAL%2Epdf",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Site's robots file disallows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Williamson County",
+   "document": "County bids page",
+   "date": "",
+   "link": "https://www.williamsoncounty-tn.gov/1583/Bids",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Found by search, not read. The site's reader rules were not checked",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Metro Nashville Public Schools",
+   "document": "Procurement department page",
+   "date": "published 2026-07-10",
+   "link": "https://www.mnps.org/about/departments/doing-business-with-mnps/procurement",
+   "kind": "Web page",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Metro Nashville Public Schools",
+   "document": "Policies and Procedures (Fiscal Management section)",
+   "date": "",
+   "link": "https://www.mnps.org/fs/pages/1012",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Metro Nashville Public Schools",
+   "document": "Become a Registered Vendor",
+   "date": "",
+   "link": "https://www.mnps.org/departments/procurement/become-a-registered-vendor",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Metro Nashville Public Schools",
+   "document": "Current Contracts",
+   "date": "",
+   "link": "https://www.mnps.org/departments/procurement/current-contracts",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Metro Nashville Public Schools",
+   "document": "Want to do Business with Metro Nashville Public Schools?",
+   "date": "",
+   "link": "https://facilities.mnps.org/business",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Found by search, not read. The site's reader rules were not checked",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Metropolitan Nashville Airport Authority",
+   "document": "Procurement Policy, Policy #35-001",
+   "date": "December 8, 2025",
+   "link": "https://flynashville.com/wp-content/uploads/2020/02/MNAA-Procurement-Policy-2025-12-08.docx.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Metropolitan Nashville Airport Authority",
+   "document": "Business Opportunities page",
+   "date": "",
+   "link": "https://flynashville.com/nashville-airport-authority/business-opportunities",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  }
+ ]
+}

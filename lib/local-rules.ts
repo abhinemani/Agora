@@ -14,6 +14,7 @@ import { METRO_GAPS, METRO_POLICIES } from "./local-rules-metros";
 import { METRO_MORE_GAPS, METRO_MORE_POLICIES } from "./local-rules-metros-more";
 import { METRO_FINAL_GAPS, METRO_FINAL_POLICIES } from "./local-rules-metros-final";
 import { TEXAS_GAPS, TEXAS_POLICIES } from "./local-rules-texas";
+import { FOUND_POLICIES } from "./local-rules-found";
 import { MORE_POLICIES } from "./local-rules-more";
 import { DENVER_POLICIES, PHOENIX_POLICIES, WEST_GAPS } from "./local-rules-west";
 import type { Buyer, EntityType, Policy, PolicyRule, RuleSource } from "./types";
@@ -69,6 +70,9 @@ export interface LocalPolicy extends Policy {
   aka?: string[];
   /** Null for one outside the metro areas. */
   metro: MetroName | null;
+  /** Set for a body several states made by compact, whose purchasing the compact itself covers: no one state's buying law is
+   * laid over its rules. Needs a source that says so. */
+  apart?: true;
   /** The document that carries most of it. */
   main: RuleSource;
 }
@@ -396,6 +400,7 @@ export const LOCAL_POLICIES: LocalPolicy[] = [
   ...METRO_FINAL_POLICIES,
   ...TEXAS_POLICIES,
   ...MORE_POLICIES,
+  ...FOUND_POLICIES,
   ...(accepted as unknown as LocalPolicy[]),
 ];
 
@@ -451,7 +456,8 @@ export function heldPolicy(b: Partial<Pick<Buyer, "name" | "state">> | null | un
 }
 
 /** What Agora tried for a government whose rules it hasn't read, or null where nobody has looked. */
-export const LOCAL_GAPS: LocalGap[] = [...DFW_GAPS, ...WEST_GAPS, ...METRO_GAPS, ...METRO_MORE_GAPS, ...METRO_FINAL_GAPS, ...TEXAS_GAPS, ...HANDOFF_GAPS];
+// One whose rules have been read since leaves the list by itself.
+export const LOCAL_GAPS: LocalGap[] = [...DFW_GAPS, ...WEST_GAPS, ...METRO_GAPS, ...METRO_MORE_GAPS, ...METRO_FINAL_GAPS, ...TEXAS_GAPS, ...HANDOFF_GAPS].filter((g) => !heldPolicy({ state: g.state, name: g.agency }));
 export const localGap = (state: string, name: string): LocalGap | null => LOCAL_GAPS.find((g) => g.state === state && plain(g.agency) === plain(name)) ?? null;
 
 /** One state's lines for one kind of government, as they stood on a day when one is given. */

@@ -181,18 +181,27 @@
     "people": 128023
    },
    "local": {
-    "status": "not_found",
-    "read_on": null,
-    "looked_on": "2026-12-26",
-    "found": "A document called Procurement Manual was found and not opened yet."
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
    },
    "limits": [
     {
-     "amount": "Up to $100,000",
+     "amount": "Up to $3,000",
      "from": 0,
-     "needs": "No state bid",
+     "needs": "No quotes needed",
      "set_by": [
-      "state"
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $3,000, up to $100,000",
+     "from": 3000,
+     "needs": "Three quotes",
+     "set_by": [
+      "local"
      ],
      "approver": null
     },
@@ -201,12 +210,92 @@
      "from": 100000,
      "needs": "A formal bid",
      "set_by": [
-      "state"
+      "state",
+      "local"
      ],
-     "approver": null
+     "approver": "City council"
     }
    ],
-   "local_rules": [],
+   "local_rules": [
+    {
+     "id": "policy:cst-small",
+     "topic": "amount",
+     "text": "Under $3,000, department directors or their staff buy without the purchasing division, usually on a city card.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Purchases under $3,000 should be made using a City-issued Procurement Card or Departmental Card",
+     "cite": null,
+     "url": "https://www.cstx.gov/media/g24eth3y/purchasing-manual.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:cst-coop",
+     "topic": "contract",
+     "text": "The city council approves the agreement that lets the city use a co-op's contracts.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "The City Council must approve the interlocal agreement authorizing the City’s use of these contracts",
+     "cite": null,
+     "url": "https://www.cstx.gov/media/g24eth3y/purchasing-manual.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:cst-three",
+     "topic": "amount",
+     "text": "From $3,000 to $100,000, the department and the purchasing division get three or more written quotes where they can.",
+     "from": 3000,
+     "above": true,
+     "quotes": 3,
+     "approver": null,
+     "quote": "shall coordinate to obtain three or more",
+     "cite": null,
+     "url": "https://www.cstx.gov/media/g24eth3y/purchasing-manual.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:cst-hub",
+     "topic": "paper",
+     "text": "Between $3,000 and $100,000, the city contacts at least two historically underutilized businesses in Brazos County, in rotation, if there are any.",
+     "from": 3000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "the City is required to contact at least two HUBs on a",
+     "cite": null,
+     "url": "https://www.cstx.gov/media/g24eth3y/purchasing-manual.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:cst-formal",
+     "topic": "amount",
+     "text": "Over $100,000, the city takes sealed bids or proposals, unless an exception applies.",
+     "from": 100000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "Generally, before a City may make a purchase of more than $100,000",
+     "cite": null,
+     "url": "https://www.cstx.gov/media/g24eth3y/purchasing-manual.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:cst-council",
+     "topic": "approve",
+     "text": "Bids, contracts and other spending over $100,000 go to the city council.",
+     "from": 100000,
+     "above": true,
+     "quotes": null,
+     "approver": "City council",
+     "quote": "generally all bids, contracts, and other expenditures greater than $100,000 for goods and general services must be presented to the City Council for approval",
+     "cite": null,
+     "url": "https://www.cstx.gov/media/g24eth3y/purchasing-manual.pdf",
+     "read": "checked"
+    }
+   ],
    "disagreements": [],
    "coops": [
     {
@@ -272,24 +361,18 @@
    },
    "documents": [
     {
-     "label": "Its purchasing page",
-     "url": "https://www.cstx.gov/media/fdoh1pzs/procurementmanual.pdf",
-     "dated": null,
-     "saved_as": "research/documents/college-station-bryan/city-of-college-station-procurement-manual.pdf",
-     "read": "not_opened"
+     "label": "City of College Station Purchasing Manual",
+     "url": "https://www.cstx.gov/media/g24eth3y/purchasing-manual.pdf",
+     "dated": "February 2, 2026",
+     "saved_as": "research/documents/college-station-bryan/city-of-college-station-purchasing-manual.pdf",
+     "read": "checked"
     }
    ],
    "waiting": null,
-   "notes": [],
-   "missing": [
-    "City of College Station's purchasing page. A document called Procurement Manual was found and not opened yet.",
-    "Purchasing policy or manual",
-    "City code and charter on purchasing",
-    "Who can sign and approve, by amount",
-    "The vote or agreement to use each co-op",
-    "Rules for spending federal grants",
-    "Purchasing card policy"
+   "notes": [
+    "The manual names OMNIA Partners, Texas SmartBuy, TXMAS, Texas DIR, BuyBoard, HGACBuy and Choice Partners among the city's co-op agreements."
    ],
+   "missing": [],
    "law": {
     "as": "TX municipality",
     "state": {

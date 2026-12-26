@@ -13001,18 +13001,36 @@
     "people": 135983
    },
    "local": {
-    "status": "not_found",
-    "read_on": null,
-    "looked_on": "2026-12-25",
-    "found": "The city's purchasing pages returned an error, and no posted policy was found."
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
    },
    "limits": [
     {
-     "amount": "Up to $100,000",
+     "amount": "Under $3,000",
      "from": 0,
-     "needs": "No state bid",
+     "needs": "Quotes",
      "set_by": [
-      "state"
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "From $3,000, under $50,000",
+     "from": 3000,
+     "needs": "Quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "From $50,000, up to $100,000",
+     "from": 50000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
      ],
      "approver": null
     },
@@ -13021,12 +13039,53 @@
      "from": 100000,
      "needs": "A formal bid",
      "set_by": [
-      "state"
+      "state",
+      "local"
      ],
      "approver": null
     }
    ],
-   "local_rules": [],
+   "local_rules": [
+    {
+     "id": "policy:lew-verbal",
+     "topic": "amount",
+     "text": "Up to $1,000, the city takes quotes by phone or in person.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Verbal quotations are taken for items valued up to $1,000.",
+     "cite": null,
+     "url": "https://www.cityoflewisville.com/city-hall/city-departments/purchasing/how-to-do-business",
+     "read": "checked"
+    },
+    {
+     "id": "policy:lew-written",
+     "topic": "amount",
+     "text": "From $3,000 to $50,000, written quotes are required. The page sets no number.",
+     "from": 3000,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Written quotations are required for items valued between $3,000 and $50,000.",
+     "cite": null,
+     "url": "https://www.cityoflewisville.com/city-hall/city-departments/purchasing/how-to-do-business",
+     "read": "checked"
+    },
+    {
+     "id": "policy:lew-formal",
+     "topic": "amount",
+     "text": "At $50,000 or more, the city takes formal sealed bids.",
+     "from": 50000,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Formal sealed bids are required for all goods and services costing $50,000 or more.",
+     "cite": null,
+     "url": "https://www.cityoflewisville.com/city-hall/city-departments/purchasing/how-to-do-business",
+     "read": "checked"
+    }
+   ],
    "disagreements": [],
    "coops": [
     {
@@ -13125,11 +13184,11 @@
    },
    "documents": [
     {
-     "label": "Its purchasing page",
+     "label": "City of Lewisville, How to do business",
      "url": "https://www.cityoflewisville.com/city-hall/city-departments/purchasing/how-to-do-business",
      "dated": null,
      "saved_as": "research/documents/dallas-fort-worth/city-of-lewisville-how-to-do-business-web-page-located-not-read.html",
-     "read": "not_opened"
+     "read": "checked"
     },
     {
      "label": "Another page to save by hand",
@@ -13147,14 +13206,14 @@
     }
    ],
    "waiting": null,
-   "notes": [],
+   "notes": [
+    "This is the city's web page. Its written policy wasn't found.",
+    "The state's own bidding line rose to $100,000 on September 1, 2025. Ask whether this one has."
+   ],
    "missing": [
-    "City of Lewisville's purchasing page. The city's purchasing pages returned an error, and no posted policy was found.",
-    "City code and charter on purchasing. Nothing turned up on the agency's own site or in its published code.",
-    "Who can sign and approve, by amount. Nothing turned up on the agency's own site or in its published code.",
-    "The vote or agreement to use each co-op. Nothing turned up on the agency's own site or in its published code.",
-    "Rules for spending federal grants. Nothing turned up on the agency's own site or in its published code.",
-    "Purchasing card policy. Nothing turned up on the agency's own site or in its published code.",
+    "What the city asks for between $1,000 and $3,000, and how many written quotes it wants.",
+    "Who approves at each amount, and the city's rule on co-ops.",
+    "Purchasing policy or manual. Site returned an error. Save the page; its title suggests it explains quotes and bids to sellers.",
     "Another page to save by hand. Site returned an error. Save the page and any policy it links to.",
     "Another page to save by hand. Agenda host returned an error. In a browser, search this calendar for \"purchasing policy\" from August 2025 on."
    ],
@@ -15104,32 +15163,143 @@
     "people": 56253
    },
    "local": {
-    "status": "not_found",
-    "read_on": null,
-    "looked_on": "2026-12-26",
-    "found": "The research read the city's October 2023 policy as asking for written proof, on a co-op purchase over $50,000, that the price is competitive (section 5.12(d)). Its words weren't copied, and the policy was changed in March 2025."
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
    },
    "limits": [
     {
-     "amount": "Up to $100,000",
+     "amount": "Under $10,000",
      "from": 0,
-     "needs": "No state bid",
+     "needs": "No quotes needed",
      "set_by": [
-      "state"
+      "local"
      ],
-     "approver": null
+     "approver": "City manager"
+    },
+    {
+     "amount": "From $10,000, up to $50,000",
+     "from": 10000,
+     "needs": "Three quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": "City manager"
+    },
+    {
+     "amount": "Over $50,000, up to $100,000",
+     "from": 50000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": "City council"
     },
     {
      "amount": "Over $100,000",
      "from": 100000,
      "needs": "A formal bid",
      "set_by": [
-      "state"
+      "state",
+      "local"
      ],
-     "approver": null
+     "approver": "City council"
     }
    ],
-   "local_rules": [],
+   "local_rules": [
+    {
+     "id": "policy:brl-small",
+     "topic": "amount",
+     "text": "Under $10,000, the department picks the vendor and enters a requisition. City cards are for purchases under $3,000.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "The ordering Division selects the vendor and enters a requisition in the automated procurement system.",
+     "cite": null,
+     "url": "https://burlesontx.com/DocumentCenter/View/35754/Policy-36---Purchasing-Policy-rev-10-16-2023",
+     "read": "checked"
+    },
+    {
+     "id": "policy:brl-manager",
+     "topic": "approve",
+     "text": "The city manager can approve purchases up to $50,000.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "City manager",
+     "quote": "Authority for purchasing goods and services is delegated to the City Manager provided the purchase does not exceed $50,000.",
+     "cite": null,
+     "url": "https://burlesontx.com/DocumentCenter/View/35754/Policy-36---Purchasing-Policy-rev-10-16-2023",
+     "read": "checked"
+    },
+    {
+     "id": "policy:brl-ila",
+     "topic": "contract",
+     "text": "Co-op contracts are used through an interlocal agreement, which the city manager can sign.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Cooperative, Joint, and Piggybacking contracts are available for use through signed interlocal agreements.",
+     "cite": null,
+     "url": "https://burlesontx.com/DocumentCenter/View/35754/Policy-36---Purchasing-Policy-rev-10-16-2023",
+     "read": "checked"
+    },
+    {
+     "id": "policy:brl-three",
+     "topic": "amount",
+     "text": "From $10,000 to $50,000, the city gets three or more quotes. Two replies of no quote count as one.",
+     "from": 10000,
+     "above": false,
+     "quotes": 3,
+     "approver": null,
+     "quote": "Purchases totaling $10,000 to $50,000 will require three or more quotes.",
+     "cite": null,
+     "url": "https://burlesontx.com/DocumentCenter/View/35754/Policy-36---Purchasing-Policy-rev-10-16-2023",
+     "read": "checked"
+    },
+    {
+     "id": "policy:brl-formal",
+     "topic": "amount",
+     "text": "Over $50,000, the city takes sealed bids, proposals or qualifications, unless state law exempts the purchase.",
+     "from": 50000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "requisitions for item(s) whose aggregate total cost is more than $50,000 must be processed as a competitive solicitations",
+     "cite": null,
+     "url": "https://burlesontx.com/DocumentCenter/View/35754/Policy-36---Purchasing-Policy-rev-10-16-2023",
+     "read": "checked"
+    },
+    {
+     "id": "policy:brl-council",
+     "topic": "approve",
+     "text": "The city council approves anything over $50,000 before a purchase order is issued.",
+     "from": 50000,
+     "above": true,
+     "quotes": null,
+     "approver": "City council",
+     "quote": "All requisitions over $50,000 will require approval by Council prior to purchase order being issued.",
+     "cite": null,
+     "url": "https://burlesontx.com/DocumentCenter/View/35754/Policy-36---Purchasing-Policy-rev-10-16-2023",
+     "read": "checked"
+    },
+    {
+     "id": "policy:brl-coop",
+     "topic": "contract",
+     "text": "A co-op quote over $50,000 needs written proof that the price is competitive with the market.",
+     "from": 50000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "Cooperative quotes that exceed $50,000 must also be accompanied by documentation of steps taken to provide assurance that the cooperative price is competitive with current market pricing.",
+     "cite": null,
+     "url": "https://burlesontx.com/DocumentCenter/View/35754/Policy-36---Purchasing-Policy-rev-10-16-2023",
+     "read": "checked"
+    }
+   ],
    "disagreements": [],
    "coops": [
     {
@@ -15260,24 +15430,19 @@
    },
    "documents": [
     {
-     "label": "Its purchasing page",
+     "label": "City of Burleson Council Policy 36, Purchasing Policy",
      "url": "https://burlesontx.com/DocumentCenter/View/35754/Policy-36---Purchasing-Policy-rev-10-16-2023",
-     "dated": null,
+     "dated": "October 16, 2023",
      "saved_as": "research/documents/dallas-fort-worth/city-of-burleson-council-policy-36-purchasing-policy-rev-10-16-2023.pdf",
-     "read": "not_opened"
+     "read": "checked"
     }
    ],
    "waiting": null,
-   "notes": [],
-   "missing": [
-    "City of Burleson's purchasing page. The research read the city's October 2023 policy as asking for written proof, on a co-op purchase over $50,000, that the price is competitive (section 5.12(d)). Its words weren't copied, and the policy was changed in March 2025.",
-    "Purchasing policy or manual",
-    "City code and charter on purchasing",
-    "Who can sign and approve, by amount",
-    "The vote or agreement to use each co-op",
-    "Rules for spending federal grants",
-    "Purchasing card policy"
+   "notes": [
+    "Purchases over $25,000 are reported to the city council each month.",
+    "The state's own bidding line rose to $100,000 on September 1, 2025. Ask whether this one has."
    ],
+   "missing": [],
    "law": {
     "as": "TX municipality",
     "state": {

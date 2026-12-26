@@ -15786,27 +15786,46 @@
     "people": 32837
    },
    "local": {
-    "status": "checking",
-    "read_on": null,
-    "looked_on": "2026-12-26",
-    "found": "The research read the district's March 2023 guideline as asking for three written quotes from $10,000 and sealed bids from $100,000. Its words weren't copied. The state's own start for three quotes rose to $15,000 on July 1, 2026, so ask which figure the district uses."
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
    },
    "limits": [
     {
-     "amount": "Under $15,000",
+     "amount": "Under $10,000",
      "from": 0,
-     "needs": "No state bid",
+     "needs": "No quotes needed",
      "set_by": [
-      "state"
+      "local"
      ],
      "approver": null
     },
     {
-     "amount": "From $15,000, up to $100,000",
-     "from": 15000,
-     "needs": "3 quotes",
+     "amount": "From $10,000, under $15,000",
+     "from": 10000,
+     "needs": "Three quotes",
      "set_by": [
-      "state"
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "From $15,000, under $100,000",
+     "from": 15000,
+     "needs": "Three quotes",
+     "set_by": [
+      "state",
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Exactly $100,000",
+     "from": 100000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
      ],
      "approver": null
     },
@@ -15815,12 +15834,40 @@
      "from": 100000,
      "needs": "A formal bid",
      "set_by": [
-      "state"
+      "state",
+      "local"
      ],
      "approver": null
     }
    ],
-   "local_rules": [],
+   "local_rules": [
+    {
+     "id": "policy:dv-three",
+     "topic": "amount",
+     "text": "From $10,000 and under $100,000, the district gets at least three written quotes.",
+     "from": 10000,
+     "above": false,
+     "quotes": 3,
+     "approver": null,
+     "quote": "Written price quotations will be requested from at least three vendors for expenditures of at least $10,000 but less than $100,000.",
+     "cite": null,
+     "url": "https://portal.dvusd.org/cms/browser/file/secure/45022",
+     "read": "checked"
+    },
+    {
+     "id": "policy:dv-formal",
+     "topic": "amount",
+     "text": "At $100,000 or more, the district takes sealed bids or proposals. Similar items bought across the district in a year count together.",
+     "from": 100000,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Sealed bids or proposals will be requested for expenditures of $100,000 or more.",
+     "cite": null,
+     "url": "https://portal.dvusd.org/cms/browser/file/secure/45022",
+     "read": "checked"
+    }
+   ],
    "disagreements": [],
    "coops": [
     {
@@ -15903,18 +15950,18 @@
    },
    "documents": [
     {
+     "label": "Deer Valley Unified School District guideline, Purchasing and Requisitions",
+     "url": "https://portal.dvusd.org/cms/browser/file/secure/45022",
+     "dated": "March 7, 2023",
+     "saved_as": "research/documents/phoenix/deer-valley-unified-school-district-administrative-guideline-purchasing-and-requisitions.pdf",
+     "read": "checked"
+    },
+    {
      "label": "USFR Compliance Questionnaire for fiscal year 2021 (auditor's checklist posted by the district)",
      "url": "https://resources.finalsite.net/images/v1733168455/dvusdorg/avleugo4syc3gz4ipwmg/DeerValleyUSDUSFRCQ211.pdf",
      "dated": "Fiscal year ended June 30, 2021",
      "saved_as": "seed/rules/source/az-deer-valley-usfr-questionnaire-2021.pdf",
      "read": "once"
-    },
-    {
-     "label": "Its purchasing page",
-     "url": "https://portal.dvusd.org/cms/browser/file/secure/45022",
-     "dated": null,
-     "saved_as": "research/documents/phoenix/deer-valley-unified-school-district-administrative-guideline-purchasing-and-requisitions.pdf",
-     "read": "not_opened"
     },
     {
      "label": "Another page to save by hand",
@@ -15935,15 +15982,13 @@
     "passages": 5,
     "file": "seed/rules/found/gov_az_deer-valley-usd-97.json"
    },
-   "notes": [],
+   "notes": [
+    "The guideline follows the state's school district procurement rules, and applies when neither the warehouse nor an approved contract has the item."
+   ],
    "missing": [
-    "Deer Valley Unified School District 97's purchasing page. The research read the district's March 2023 guideline as asking for three written quotes from $10,000 and sealed bids from $100,000. Its words weren't copied. The state's own start for three quotes rose to $15,000 on July 1, 2026, so ask which figure the district uses.",
-    "Board policy on purchasing. Nothing turned up on the agency's own site or in its published code.",
-    "Who can sign and approve, by amount. Nothing turned up on the agency's own site or in its published code.",
-    "The vote or agreement to use each co-op. Nothing turned up on the agency's own site or in its published code.",
-    "Rules for spending federal grants. Nothing turned up on the agency's own site or in its published code.",
-    "Purchasing card policy. Nothing turned up on the agency's own site or in its published code.",
+    "Who approves at each amount.",
     "Another page to save by hand. the district's policy manual shows only 'Loading' to the reader; a person can open section D (DJ, DJE, DJG)",
+    "Another page to save by hand. an administrative guideline; the site's robots file bars Claude, so it was skipped",
     "Another page to save by hand. Finance and Accounting Handbook; the site's robots file bars Claude, so it was skipped"
    ],
    "law": {

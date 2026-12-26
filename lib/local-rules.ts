@@ -7,6 +7,7 @@
 // A new government goes here only with its document read and quoted. Anyone else's rules are read on /rules
 // (lib/policy-read.ts) and kept with the agency's settings. Client-safe.
 
+import accepted from "@/seed/rules/accepted.json";
 import { DFW_GAPS, DFW_POLICIES } from "./local-rules-dfw";
 import { MORE_POLICIES } from "./local-rules-more";
 import { DENVER_POLICIES, PHOENIX_POLICIES, WEST_GAPS } from "./local-rules-west";
@@ -57,7 +58,7 @@ export interface LocalPolicy extends Policy {
   entity: EntityType;
   /** Other names the directory or a member list knows it by. */
   aka?: string[];
-  /** Its metro area, where Agora covers one. */
+  /** Null for one outside the three metro areas. */
   metro: "Dallas" | "Denver" | "Phoenix" | null;
   /** The document that carries most of it. */
   main: RuleSource;
@@ -72,7 +73,8 @@ export interface LocalGap {
   url: string;
 }
 
-/** All of them, in the order the page lists them. */
+/** The ones read by hand, in the order the page lists them, then any whose rules the reader found and a person accepted
+ * (scripts/review-rules.ts writes seed/rules/accepted.json). */
 export const LOCAL_POLICIES: LocalPolicy[] = [
   {
     agency: "City of Dallas", state: "TX", entity: "municipality", metro: "Dallas", read_on: READ_ON, main: DALLAS,
@@ -378,6 +380,7 @@ export const LOCAL_POLICIES: LocalPolicy[] = [
   },
   ...PHOENIX_POLICIES,
   ...MORE_POLICIES,
+  ...(accepted as unknown as LocalPolicy[]),
 ];
 
 /** A state rule, for the governments it covers. */

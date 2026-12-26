@@ -1,0 +1,167 @@
+{
+ "id": "gov_co_foothills-park-and-recreation-district",
+ "agency": "Foothills Park and Recreation District",
+ "state": "CO",
+ "entity": "special_district",
+ "read_on": "2026-12-25",
+ "docs": [
+  {
+   "id": "ec90c861",
+   "label": "Board of Directors minutes, April 28, 2026 (no purchasing policy published)",
+   "url": "https://www.ifoothills.org/april-28-2026-board-of-directors-meeting-minutes/",
+   "file": null,
+   "sha": "",
+   "chars": 0,
+   "dated": "April 28, 2026",
+   "read_on": "2026-12-25",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  }
+ ],
+ "rules": [
+  {
+   "id": "d50aa94455",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "staff have already entered into the contract.",
+   "lead": null,
+   "cite": "Decision Items, item 1, page web page",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "ec90c861",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "883d0cb154",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "direct the Executive Director to execute the contract documents.",
+   "lead": null,
+   "cite": "Decision Items, item 2, page web page",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "ec90c861",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "6fb21bbd0d",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "$994,400.00",
+   "lead": null,
+   "cite": "Decision Items, items 1 and 2 (amounts), page web page",
+   "amount": {
+    "from": 994400,
+    "above": false,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "ec90c861",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "e22007ed48",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "$220,241.98",
+   "lead": null,
+   "cite": "Decision Items, items 1 and 2 (amounts), page web page",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "ec90c861",
+   "review": null,
+   "seen_on": "2026-12-25"
+  }
+ ],
+ "wanted": [
+  {
+   "kind": "manual",
+   "name": "Purchasing policy or manual",
+   "status": "read",
+   "url": "https://www.ifoothills.org/april-28-2026-board-of-directors-meeting-minutes/",
+   "why": null
+  },
+  {
+   "kind": "code",
+   "name": "The law that set it up, and its board's rules",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "signers",
+   "name": "Who can sign and approve, by amount",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "coop",
+   "name": "The vote or agreement to use each co-op",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "grants",
+   "name": "Rules for spending federal grants",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "card",
+   "name": "Purchasing card policy",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  }
+ ]
+}

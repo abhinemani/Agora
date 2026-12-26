@@ -1,0 +1,92 @@
+{
+ "id": "gov_tx_mckinney",
+ "agency": "City of McKinney",
+ "state": "TX",
+ "entity": "municipality",
+ "read_on": "2026-12-25",
+ "docs": [
+  {
+   "id": "4f2a2565",
+   "label": "Procurement Policy and Procedures Manual",
+   "url": "https://www.mckinneytexas.org/DocumentCenter/View/10132/Procurement-Services-Policy",
+   "file": null,
+   "sha": "",
+   "chars": 0,
+   "dated": "Adopted October 6, 2020; amended September 2, 2025",
+   "read_on": "2026-12-25",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  }
+ ],
+ "rules": [
+  {
+   "id": "b00258f8fe",
+   "about": "amount",
+   "does": "exempts",
+   "name": "No quotes",
+   "says": null,
+   "quote": "fair and reasonable pricing",
+   "lead": null,
+   "cite": "Ch. 12, page 33",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "4f2a2565",
+   "review": null,
+   "seen_on": "2026-12-25"
+  }
+ ],
+ "wanted": [
+  {
+   "kind": "manual",
+   "name": "Purchasing policy or manual",
+   "status": "read",
+   "url": "https://www.mckinneytexas.org/DocumentCenter/View/10132/Procurement-Services-Policy",
+   "why": null
+  },
+  {
+   "kind": "code",
+   "name": "City code and charter on purchasing",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "signers",
+   "name": "Who can sign and approve, by amount",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "coop",
+   "name": "The vote or agreement to use each co-op",
+   "status": "found",
+   "url": "https://www.mckinneytexas.org/DocumentCenter/View/10132/Procurement-Services-Policy",
+   "why": "The site now shows a human check. Save the manual by hand, above all pages 52-54 (co-ops) and 71 (exemptions)."
+  },
+  {
+   "kind": "grants",
+   "name": "Rules for spending federal grants",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "card",
+   "name": "Purchasing card policy",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  }
+ ]
+}

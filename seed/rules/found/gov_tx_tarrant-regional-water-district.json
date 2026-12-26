@@ -1,0 +1,447 @@
+{
+ "id": "gov_tx_tarrant-regional-water-district",
+ "agency": "Tarrant Regional Water District",
+ "state": "TX",
+ "entity": "special_district",
+ "read_on": "2026-12-25",
+ "docs": [
+  {
+   "id": "187a7036",
+   "label": "Purchasing and Procurement Policy",
+   "url": "https://www.trwd.com/wp-content/uploads/2025/12/201-Board-Approved-Purchasing-Policy.pdf",
+   "file": null,
+   "sha": "",
+   "chars": 0,
+   "dated": "Adopted 12/16/2025; effective 1/01/2026",
+   "read_on": "2026-12-25",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  }
+ ],
+ "rules": [
+  {
+   "id": "bbadcf4bb3",
+   "about": "amount",
+   "does": "requires",
+   "name": "Quotes",
+   "says": null,
+   "quote": "For purchases over $25,000 but less than $150,000, TRWD shall solicit three formal bids on a uniform set of specifications as set forth in Texas Water Code § 49.273(e). Responses to the solicitation are not required to be sealed.",
+   "lead": null,
+   "cite": "201.9.1, page 5",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "187a7036",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "8884594c29",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "For purchases over $150,000, TRWD shall solicit three formal bids on a uniform set of specifications. Responses to this solicitation must be sealed. TRWD shall advertise the solicitation in a newspaper with general circulation in TRWD's geographical area once a week for two consecutive weeks before the bids are opened, and the first publication must be at least fourteen days prior to the date of the opening of the sealed bids as required by Texas Water Code § 49.273(d).",
+   "lead": null,
+   "cite": "201.9.1, page 5",
+   "amount": {
+    "from": 150000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "187a7036",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "fa42f195a6",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "TRWD shall procure equipment, goods, or services of a highly technical nature, as defined by Texas Local Government Code § 252.001(4), of more than $50,000 by using appropriate local government cooperative purchasing programs, a request for proposal, or competitive sealed bidding.",
+   "lead": null,
+   "cite": "201.9.3, page 6",
+   "amount": {
+    "from": 50000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "187a7036",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "e775c6f364",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "Unless contracting authority is otherwise delegated by the Board, all contracts that have a value of $150,000 or greater must be approved by the Board. Change orders to existing contracts that would increase or decrease the contract by more than $150,000 must be approved by the Board.",
+   "lead": null,
+   "cite": "201.5, page 2",
+   "amount": {
+    "from": 150000,
+    "above": false,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "187a7036",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "2f06b16291",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "Except for documents required by law to have the Board President's signature, the Board delegates to the General Manager signature authority for all TRWD contracts. The General Manager may establish designees to sign contracts at specific amounts in a written Delegation of Signature Authority memorandum that is presented to the Board.",
+   "lead": null,
+   "cite": "201.5, page 2",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "187a7036",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "aafae9a1a5",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "The Board delegates authority to the General Manager or designee to approve renewal of annual hardware/software maintenance and support agreements.",
+   "lead": null,
+   "cite": "201.5.1, page 2",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "187a7036",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "4b9957571f",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "The General Manager or designee shall notify the Administration and Policy Committee regarding approval of any agreement for renewal of hardware/software maintenance and support over $150,000.",
+   "lead": null,
+   "cite": "201.5.1, page 2",
+   "amount": {
+    "from": 150000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "187a7036",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "49d0f8a52d",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "The Board delegates authority to the General Manager or designee to approve contracts for pump station maintenance and large equipment repairs of $150,000 or more using original equipment manufacturers or their authorized dealers.",
+   "lead": null,
+   "cite": "201.5.2, page 2",
+   "amount": {
+    "from": 150000,
+    "above": false,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "187a7036",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "a3e50d709a",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "The Board delegates authority to the General Manager or designee to approve interlocal contracts of $25,000 or less. The General Manager or designee shall notify the Board in writing of any such contracts prior to execution. The Board also delegates authority to the General Manager or designee to approve renewals of or amendments to interlocal contracts of $150,000 or more.",
+   "lead": null,
+   "cite": "201.5.5, page 3",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "187a7036",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "e92e965224",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "TRWD may use local government cooperative purchasing programs created in accordance with state law to satisfy its competitive bidding requirements. All matters relating to or purchases made through a cooperative purchasing program should be handled by the Purchasing Department.",
+   "lead": null,
+   "cite": "201.12, page 7",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "187a7036",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "6418c180ae",
+   "about": "exempt",
+   "does": "exempts",
+   "name": "Exceptions",
+   "says": null,
+   "quote": "TRWD is not required to utilize competitive bidding in the following circumstances: TRWD may contract with any person to provide laboratory or environment services related to the environment, health, or drinking water testing.",
+   "lead": null,
+   "cite": "201.13, page 7",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "187a7036",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "2544f6d5c8",
+   "about": "exempt",
+   "does": "exempts",
+   "name": "Exceptions",
+   "says": null,
+   "quote": "TRWD is not required to advertise or seek competitive bids for repairs and maintenance if the scope or extent of the repair work cannot be readily ascertained or if the nature of the repair work does not readily lend itself to competitive bidding.",
+   "lead": null,
+   "cite": "201.13, page 7",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "187a7036",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "a4f0410ab0",
+   "about": "exempt",
+   "does": "exempts",
+   "name": "Exceptions",
+   "says": null,
+   "quote": "TRWD is not required to advertise or seek competitive bids for the purchase of electricity for use by the District.",
+   "lead": null,
+   "cite": "201.13, page 7",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "187a7036",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "68b71ddb38",
+   "about": "exempt",
+   "does": "exempts",
+   "name": "Exceptions",
+   "says": null,
+   "quote": "TRWD may purchase equipment, materials, or machinery at an auction that is open to the public. If TRWD experiences an emergency condition that may create a serious health hazard or unreasonable economic loss to TRWD that requires immediate corrective action, TRWD may negotiate limited duration contracts to make the necessary repairs.",
+   "lead": null,
+   "cite": "201.13, page 7-8",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "187a7036",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "8bf6750c12",
+   "about": "exempt",
+   "does": "exempts",
+   "name": "Exceptions",
+   "says": null,
+   "quote": "If goods or services are available from only one source and unique to one vendor, to the best of TRWD's belief based upon thorough research, TRWD may purchase such sole source goods or services without competitive bidding.",
+   "lead": null,
+   "cite": "201.13, page 8",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "187a7036",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "56b3a3cb65",
+   "about": "fit",
+   "does": "adds",
+   "name": "Federal money",
+   "says": null,
+   "quote": "TRWD shall comply fully with all state and federal purchasing laws, rules, and regulations.",
+   "lead": null,
+   "cite": "201.0 Development of Purchasing Procedures, page 3",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": true,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "187a7036",
+   "review": null,
+   "seen_on": "2026-12-25"
+  }
+ ],
+ "wanted": [
+  {
+   "kind": "manual",
+   "name": "Purchasing policy or manual",
+   "status": "read",
+   "url": "https://www.trwd.com/wp-content/uploads/2025/12/201-Board-Approved-Purchasing-Policy.pdf",
+   "why": null
+  },
+  {
+   "kind": "code",
+   "name": "The law that set it up, and its board's rules",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "signers",
+   "name": "Who can sign and approve, by amount",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "coop",
+   "name": "The vote or agreement to use each co-op",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "grants",
+   "name": "Rules for spending federal grants",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "card",
+   "name": "Purchasing card policy",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  }
+ ]
+}

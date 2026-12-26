@@ -1,0 +1,550 @@
+{
+ "id": "gov_tx_north-texas-tollway-auth",
+ "agency": "North Texas Tollway Authority",
+ "state": "TX",
+ "entity": "special_district",
+ "read_on": "2026-12-25",
+ "docs": [
+  {
+   "id": "dc40a59d",
+   "label": "Policy Regarding Procurement of Goods and Services and Disposition of Personal Property by the North Texas Tollway Authority",
+   "url": "https://www.ntta.org/sites/default/files/2022-10/Procurement%20Policy.pdf",
+   "file": null,
+   "sha": "",
+   "chars": 0,
+   "dated": "Revised 05/20/2020 (tiers confirmed in the November 2026 vendor guide)",
+   "read_on": "2026-12-25",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  }
+ ],
+ "rules": [
+  {
+   "id": "ab493b4ef4",
+   "about": "amount",
+   "does": "exempts",
+   "name": "No quotes",
+   "says": null,
+   "quote": "Procurements costing, or anticipated to cost less than ten thousand dollars ($10,000) do not require competitive quotes.",
+   "lead": null,
+   "cite": "4, page 9",
+   "amount": {
+    "from": 10000,
+    "above": false,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "dc40a59d",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "5a57c357bb",
+   "about": "amount",
+   "does": "exempts",
+   "name": "No quotes",
+   "says": null,
+   "quote": "$0–$9,999: Purchases may be made directly by NTTA Departments.",
+   "lead": null,
+   "cite": "Vendor guide, Nov 2026, page 2",
+   "amount": {
+    "from": 9999,
+    "above": false,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "dc40a59d",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "ebe1e5f1de",
+   "about": "amount",
+   "does": "requires",
+   "name": "Quotes",
+   "says": null,
+   "quote": "Procurements costing, or anticipated to cost ten thousand ($10,000) or more, but less than fifty thousand dollars ($50,000) are required to obtain at least three (3) competitive quotes, of which two (2) quotes are required to be from DBEs, MBE's or WBEs businesses.",
+   "lead": null,
+   "cite": "4, page 9",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "dc40a59d",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "85abe2fec7",
+   "about": "amount",
+   "does": "requires",
+   "name": "Quotes",
+   "says": null,
+   "quote": "$10,000–$49,999: Purchases require a minimum of three written quotations, obtained through the NTTA Procurement Department.",
+   "lead": null,
+   "cite": "Vendor guide, Nov 2026, page 2",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "dc40a59d",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "b4a2c9fd18",
+   "about": "amount",
+   "does": "requires",
+   "name": "Quotes",
+   "says": null,
+   "quote": "Effective immediately, the D/M/W/SBE Policy is discontinued and all requirements and references to D/M/W/SBE, including, but not limited to attainment goals in NTTA procurements and contracts, are of no force or effect.",
+   "lead": null,
+   "cite": "Notice to vendors, Nov 19, 2025, page 1",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "dc40a59d",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "a895f2d21a",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "Goods and services, professional services, consulting services, construction contracts, and maintenance contracts costing, or anticipated to cost, fifty thousand dollars ($50,000) or more, shall be procured utilizing the applicable formal procurement method as coordinated with and approved by Procurement Services.",
+   "lead": null,
+   "cite": "4, page 8",
+   "amount": {
+    "from": 50000,
+    "above": false,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "dc40a59d",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "96cf787e50",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "$50,000 and above: Purchases require formal procurement of goods and services through a competitive bidding process, [...] unless specifically exempted by State law. [...] This threshold includes professional services.",
+   "lead": null,
+   "cite": "Vendor guide, Nov 2026, page 2",
+   "amount": {
+    "from": 50000,
+    "above": false,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "dc40a59d",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "10a6f03bc9",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "Each procurement governed by this Policy that costs or is anticipated to cost $300,000 or more shall require Board approval (even if the original contract did not require Board approval).",
+   "lead": null,
+   "cite": "8, page 12",
+   "amount": {
+    "from": 300000,
+    "above": false,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "dc40a59d",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "266bf9ac1f",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "NTTA departmental directors and equivalent level staff may not enter into contracts or modify existing contracts where the contract value, in the aggregate, is above twenty five thousand dollars ($25,000).",
+   "lead": null,
+   "cite": "9, page 12",
+   "amount": {
+    "from": 25000,
+    "above": false,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "dc40a59d",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "f4e9ea3ab4",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "Assistant Executive Director level staff may not enter into contracts or modify existing contracts where the contract value, in the aggregate, is above one hundred thousand dollars ($100,000).",
+   "lead": null,
+   "cite": "9, page 12",
+   "amount": {
+    "from": 100000,
+    "above": false,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "dc40a59d",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "09e28b8c08",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "The Executive Director may not enter into contracts or modify existing contracts where the contract value, in the aggregate, is three hundred thousand dollars ($300,000) or more, unless prior approval is given by the Board, in writing, authorizing the Executive Director to execute a specific contract in a greater amount.",
+   "lead": null,
+   "cite": "9, page 12",
+   "amount": {
+    "from": 300000,
+    "above": false,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "dc40a59d",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "7276f877fc",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "Purchases made through the following procurement methods shall be exempted from the procurement requirements contained within Section 5 of this Policy.",
+   "lead": null,
+   "cite": "6, page 10",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "dc40a59d",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "ee62e0a0e1",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "Cooperative purchasing can occur through inter-local agreements, state contracts, cooperative purchasing programs, and purchases made under a program that by statute meets all state procurement requirements. The NTTA will undertake cooperative purchasing when it is in the NTTA's best interest and to the extent allowed by law.",
+   "lead": null,
+   "cite": "6.3, page 11",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "dc40a59d",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "65c74db2f9",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "Allows organizations to order goods under established contracts without additional formal bidding. As a political subdivision of the State of Texas, NTTA is eligible to participate in many cooperative purchasing programs, including those listed below. Provided the contracts were competitively advertised and awarded, no additional justification or bidding is required.",
+   "lead": null,
+   "cite": "Procurement web page, Cooperative Purchasing, page web page",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "dc40a59d",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "05f3390231",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "BuyBoard [...] Omnia [...] TXMAS [...] DIR [...] Sourcewell [...] TxSmartBuy [...] GSA [...] State of Texas [...] TIPS",
+   "lead": null,
+   "cite": "Procurement web page, list, page web page",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "dc40a59d",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "eaa2059141",
+   "about": "exempt",
+   "does": "exempts",
+   "name": "Exceptions",
+   "says": null,
+   "quote": "The Executive Director may determine that a single-source can be utilized for the purchase of goods or services entered into after soliciting and negotiating only with one source, usually because of the technology required or uniqueness of the service provided.",
+   "lead": null,
+   "cite": "6.2, page 11",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "dc40a59d",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "bcafea6321",
+   "about": "exempt",
+   "does": "exempts",
+   "name": "Exceptions",
+   "says": null,
+   "quote": "Sole-source purchases are items that are available from only one source because of patents, copyrights, secret processes, or natural monopolies.",
+   "lead": null,
+   "cite": "6.1, page 10",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "dc40a59d",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "09df1d8a1e",
+   "about": "exempt",
+   "does": "exempts",
+   "name": "Exceptions",
+   "says": null,
+   "quote": "Contracts for the purchase of the following items are exempt from the formal procurement processes of Section 5 upon a determination by the Executive Director that the purchase falls within one of the following: [...] Personal or professional services, excluding professional services covered by the PSPA. [...] Electric power, gas, water, and other utility services. [...] Captive replacement parts or components for equipment. [...] Other services such as travel, entertainment, postage, dues, memberships and subscriptions, advertising and media-related buys.",
+   "lead": null,
+   "cite": "6.5, page 11-12",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "dc40a59d",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "2b4cb3c099",
+   "about": "exempt",
+   "does": "exempts",
+   "name": "Exceptions",
+   "says": null,
+   "quote": "Emergency procurements that would otherwise require Board approval under Section 8 must be approved by the Executive Director in writing, and Board ratification shall be sought at the next regularly scheduled Board meeting.",
+   "lead": null,
+   "cite": "10, page 13",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "dc40a59d",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "ffd567058a",
+   "about": "special",
+   "does": "adds",
+   "name": "Local preference",
+   "says": null,
+   "quote": "The NTTA will respond in kind to preferences made by other states.",
+   "lead": null,
+   "cite": "16.1, page 14",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "dc40a59d",
+   "review": null,
+   "seen_on": "2026-12-25"
+  }
+ ],
+ "wanted": [
+  {
+   "kind": "manual",
+   "name": "Purchasing policy or manual",
+   "status": "read",
+   "url": "https://www.ntta.org/sites/default/files/2022-10/Procurement%20Policy.pdf",
+   "why": null
+  },
+  {
+   "kind": "code",
+   "name": "The law that set it up, and its board's rules",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "signers",
+   "name": "Who can sign and approve, by amount",
+   "status": "read",
+   "url": "https://www.ntta.org/sites/default/files/2022-10/Procurement%20Policy.pdf",
+   "why": null
+  },
+  {
+   "kind": "coop",
+   "name": "The vote or agreement to use each co-op",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "grants",
+   "name": "Rules for spending federal grants",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "card",
+   "name": "Purchasing card policy",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  }
+ ]
+}

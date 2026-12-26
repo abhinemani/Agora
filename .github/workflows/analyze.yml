@@ -1,0 +1,80 @@
+name: analyze an agency
+
+# Finds and reads one agency's buying rules (npm run analyze -- --find), starting
+# from what is still missing for it. Started by hand, because each run is billed
+# to the key, and it stops at the limit given. It needs a repository secret named
+# ANTHROPIC_API_KEY. It changes nothing: it keeps the rules file and the documents
+# it opened as a download, for a person to check before anything is committed.
+#
+# The repository is public, so a run's log and files are too. Only documents an
+# agency publishes itself are opened.
+
+on:
+  workflow_dispatch:
+    inputs:
+      agency:
+        description: The agency's directory id, such as gov_tx_irving
+        type: string
+        required: true
+      max:
+        description: Most to spend, in dollars
+        type: choice
+        options: ["1", "2", "3", "5"]
+        default: "2"
+
+concurrency:
+  group: analyze-${{ inputs.agency }}
+
+permissions:
+  contents: read
+
+jobs:
+  analyze:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - run: npm ci
+
+      - run: sudo apt-get update && sudo apt-get install -y poppler-utils
+
+      - name: Find and read
+        # Named so a failed run isn't hidden by the pipe to tee (this sets pipefail).
+        shell: bash
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          AGENCY: ${{ inputs.agency }}
+          MAX: ${{ inputs.max }}
+        run: |
+          if [ -z "$ANTHROPIC_API_KEY" ]; then
+            echo "::error::Add a repository secret named ANTHROPIC_API_KEY (Settings, Secrets and variables, Actions)."
+            exit 1
+          fi
+          npm run analyze -- --agency "$AGENCY" --find --max "$MAX" 2>&1 | tee analyze.log
+
+      - name: Put the result on the run's page
+        if: always() && hashFiles('analyze.log') != ''
+        run: |
+          {
+            echo '```'
+            cat analyze.log
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Keep the rules and the documents
+        if: always() && hashFiles('analyze.log') != ''
+        uses: actions/upload-artifact@v4
+        with:
+          name: rules-${{ inputs.agency }}
+          path: |
+            analyze.log
+            seed/rules/found/${{ inputs.agency }}.json
+            seed/rules/found/pages/

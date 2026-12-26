@@ -1,0 +1,266 @@
+{
+ "id": "gov_tx_trinity-metro",
+ "agency": "Trinity Metro",
+ "state": "TX",
+ "entity": "special_district",
+ "read_on": "2026-12-25",
+ "docs": [
+  {
+   "id": "78b6c128",
+   "label": "Committee item POM2022-13, Proposed Changes to the Trinity Metro Procurement Policy (February 14, 2022 packet), with later board packets",
+   "url": "https://ridetrinitymetro.org/wp-content/uploads/2022/02/Planning-Ops-Marketing-Packet-Feb-14-2022.pdf",
+   "file": null,
+   "sha": "",
+   "chars": 0,
+   "dated": "February 14, 2022",
+   "read_on": "2026-12-25",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  }
+ ],
+ "rules": [
+  {
+   "id": "dda8844e07",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "However, due to restrictions under state law, contracts and purchase orders involving expenditures of $50,000 or more will continue to follow the formal open competitive procurement requirements under Chapter 452 of the Texas Transportation Code.",
+   "lead": null,
+   "cite": "POM2022-13, page 49 of packet",
+   "amount": {
+    "from": 50000,
+    "above": false,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "78b6c128",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "cb88b43d68",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "The current Trinity Metro Procurement Policy requires Board approval to award contracts where the aggregate amount of the contract and or purchase order is $50,000 or greater.",
+   "lead": null,
+   "cite": "POM2022-13, page 49 of packet",
+   "amount": {
+    "from": 50000,
+    "above": false,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "78b6c128",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "ec35c92988",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "Contracts and purchase orders less than $50,000 may be awarded by the President/CEO as long as they are within operating or capital budgeted amounts approved by the Board.",
+   "lead": null,
+   "cite": "POM2022-13, page 49 of packet",
+   "amount": {
+    "from": null,
+    "above": false,
+    "to": 50000,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "78b6c128",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "0fa110d1b9",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "To align Trinity Metro's procurement and contracting practices with those of other federal-funded transit agencies, the Procurement Department recommends amending the Procurement Policy to increase the threshold amount for Board approval from $50,000 to $250,000, and that the President and Chief Executive Officer threshold amount for the execution of contracts, purchase orders, change orders and related documents be increased from $50,000 to $250,000.",
+   "lead": null,
+   "cite": "POM2022-13, page 49 of packet",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "78b6c128",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "53e62cd4ec",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "The Board will approve all project or capital expenditures before the amounts are committed [...] if the total for the project or expenditure exceeds $250,000",
+   "lead": null,
+   "cite": "Board packet, Sept 26, 2022, BA2022-52, item 9, page 24 of packet",
+   "amount": {
+    "from": 250000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "78b6c128",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "6ed8a07a71",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "In accordance with Trinity Metro's Procurement Policy, the quotation for Microsoft Office 365 was obtained using The lnterlocal Purchasing System (TIPS), a governmental cooperative purchasing program. The solicitation for TIPS Contract Number 210101 complies with the purchasing requirements of open and fair competition.",
+   "lead": null,
+   "cite": "Board packet, Oct 20, 2025, BA2026-1, page 43 of packet",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "78b6c128",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "d4511f1ad2",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "In accordance with Trinity Metro's Procurement Policy, the quotation for server replacement was obtained using a Texas Department of Information Resources Cooperative Contract. The solicitation for DIR-CPO-5371 complies with the purchasing requirements of open and fair competition.",
+   "lead": null,
+   "cite": "Board packet, Oct 20, 2025, BA2026-2, page 44 of packet",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "78b6c128",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "f452c9b6e6",
+   "about": "fit",
+   "does": "adds",
+   "name": "Federal money",
+   "says": null,
+   "quote": "Revisions included but were not limited to raising the federal simplified acquisition threshold [...] from $150,000 to $250,000.",
+   "lead": null,
+   "cite": "POM2022-13, page 49 of packet",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": true,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "78b6c128",
+   "review": null,
+   "seen_on": "2026-12-25"
+  }
+ ],
+ "wanted": [
+  {
+   "kind": "manual",
+   "name": "Purchasing policy or manual",
+   "status": "read",
+   "url": "https://ridetrinitymetro.org/wp-content/uploads/2022/02/Planning-Ops-Marketing-Packet-Feb-14-2022.pdf",
+   "why": null
+  },
+  {
+   "kind": "code",
+   "name": "The law that set it up, and its board's rules",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "signers",
+   "name": "Who can sign and approve, by amount",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "coop",
+   "name": "The vote or agreement to use each co-op",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "grants",
+   "name": "Rules for spending federal grants",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "card",
+   "name": "Purchasing card policy",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  }
+ ]
+}

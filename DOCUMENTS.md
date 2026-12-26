@@ -101,6 +101,7 @@ What each file is, who made it and how far to trust it: [research/README.md](res
 - [metros-2026-12-25/dallas-fort-worth.json](research/metros-2026-12-25/dallas-fort-worth.json)
 - [metros-2026-12-25/denver.xlsx](research/metros-2026-12-25/denver.xlsx)
 - [metros-2026-12-25/phoenix.xlsx](research/metros-2026-12-25/phoenix.xlsx)
+- [What each agency's documents were found to say](seed/rules/found/): 127 agencies, waiting for a person to check
 - [The 50-state cooperative purchasing research](seed/states/source/)
 - [The co-op directory's sources and member lists](seed/coops/source/)
 - [The contract catalog's sources](seed/catalog/source/README.md)

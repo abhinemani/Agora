@@ -1,0 +1,156 @@
+{
+ "id": "gov_co_denver-water",
+ "agency": "Denver Water",
+ "state": "CO",
+ "entity": "special_district",
+ "read_on": "2026-12-25",
+ "docs": [
+  {
+   "id": "5ceec122",
+   "label": "Bid & Contract Opportunities page",
+   "url": "https://www.denverwater.org/contractors/bid-and-contract-opportunities",
+   "file": null,
+   "sha": "",
+   "chars": 0,
+   "dated": "No date shown; page copy from December 23, 2026",
+   "read_on": "2026-12-25",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  }
+ ],
+ "rules": [
+  {
+   "id": "9580d9dc20",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "Purchases valued at $250,000 or greater undergo a formal competitive process.",
+   "lead": null,
+   "cite": "Purchasing, page web page",
+   "amount": {
+    "from": 250000,
+    "above": false,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "5ceec122",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "1ca7559d00",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "All contracts and amendments will be presented to the Board for approval per signing authority requirements.",
+   "lead": null,
+   "cite": "Board agenda December 4, 2024, item II-A-6, page 1 of item",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "5ceec122",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "34fb2408f3",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "for a total contract amount not to exceed $126,000.",
+   "lead": null,
+   "cite": "Board minutes January 22, 2025, page 4",
+   "amount": {
+    "from": null,
+    "above": false,
+    "to": 126000,
+    "through": true
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "5ceec122",
+   "review": null,
+   "seen_on": "2026-12-25"
+  }
+ ],
+ "wanted": [
+  {
+   "kind": "manual",
+   "name": "Purchasing policy or manual",
+   "status": "read",
+   "url": "https://www.denverwater.org/contractors/bid-and-contract-opportunities",
+   "why": null
+  },
+  {
+   "kind": "code",
+   "name": "The law that set it up, and its board's rules",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "signers",
+   "name": "Who can sign and approve, by amount",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "coop",
+   "name": "The vote or agreement to use each co-op",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "grants",
+   "name": "Rules for spending federal grants",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "card",
+   "name": "Purchasing card policy",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "page:21c8594f",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://www.denverwater.org/sites/default/files/operating-rules-revisions-clean.pdf",
+   "why": "Save by hand. File returned an error"
+  }
+ ]
+}

@@ -1,0 +1,43 @@
+name: watch the rules
+
+# Opens every document the local rules rest on, once a week, and lists the ones
+# whose quoted words are gone, for a person to read again. No model, no key and no
+# cost. It keeps to each site's robots.txt and changes nothing.
+
+on:
+  schedule:
+    - cron: "0 13 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - run: npm ci
+
+      - id: watch
+        run: npm run watch:rules -- --out watch.md
+
+      - run: cat watch.md >> "$GITHUB_STEP_SUMMARY"
+
+      # A failed run is what GitHub emails the owner about.
+      - name: Say so when a document changed
+        if: steps.watch.outputs.changed != '0'
+        env:
+          CHANGED: ${{ steps.watch.outputs.changed }}
+        run: |
+          echo "::error::$CHANGED documents changed. The list is on this run's page."
+          exit 1

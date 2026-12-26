@@ -1,0 +1,162 @@
+{
+ "id": "gov_co_arvada",
+ "agency": "City of Arvada",
+ "state": "CO",
+ "entity": "municipality",
+ "read_on": "2026-12-25",
+ "docs": [
+  {
+   "id": "b7903ed4",
+   "label": "Working with the City: Information for Vendors",
+   "url": "https://www.arvadaco.gov/937/Working-with-the-City---Information-for-",
+   "file": null,
+   "sha": "",
+   "chars": 0,
+   "dated": "not shown",
+   "read_on": "2026-12-25",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  }
+ ],
+ "rules": [
+  {
+   "id": "413a48a8a6",
+   "about": "amount",
+   "does": "requires",
+   "name": "Quotes",
+   "says": null,
+   "quote": "Quick Quotes – For commodities or services that are standard with little variation in deliverables",
+   "lead": null,
+   "cite": "Solicitation types, page web page",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "b7903ed4",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "debc3dc93c",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "In addition to its own procurement processes, the City can also utilize cooperative agreements.",
+   "lead": null,
+   "cite": "Cooperative (COOP) Agreements, page web page",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "b7903ed4",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "d2ef7869a4",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "Cooperative procurement efforts may result in contracts that other entities may “piggyback.” The City allows the use of COOPs that are competitively bid.",
+   "lead": null,
+   "cite": "Cooperative (COOP) Agreements, page web page",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "b7903ed4",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "d11b3877cf",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "MAPO (Multiple Assembly of Procurement Officials) [...] State Price Agreements [...] CDOT [...] NASPO [...] Sourcewell [...] OMNIA [...] This is not an all-inclusive list.",
+   "lead": null,
+   "cite": "The City of Arvada participates in these Cooperative Purchasing Agreements, page web page",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "b7903ed4",
+   "review": null,
+   "seen_on": "2026-12-25"
+  }
+ ],
+ "wanted": [
+  {
+   "kind": "manual",
+   "name": "Purchasing policy or manual",
+   "status": "read",
+   "url": "https://www.arvadaco.gov/937/Working-with-the-City---Information-for-",
+   "why": null
+  },
+  {
+   "kind": "code",
+   "name": "City code and charter on purchasing",
+   "status": "found",
+   "url": "https://www.arvadaco.gov/191/Purchasing",
+   "why": "Save by hand. Page opens, but the 'City of Arvada Purchasing Ordinance' PDF linked on it has no address in the readable text; a person needs to click it"
+  },
+  {
+   "kind": "signers",
+   "name": "Who can sign and approve, by amount",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "coop",
+   "name": "The vote or agreement to use each co-op",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "grants",
+   "name": "Rules for spending federal grants",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "card",
+   "name": "Purchasing card policy",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  }
+ ]
+}

@@ -1,0 +1,412 @@
+{
+ "id": "gov_co_douglas-county",
+ "agency": "Douglas County",
+ "state": "CO",
+ "entity": "county",
+ "read_on": "2026-12-25",
+ "docs": [
+  {
+   "id": "7d60135d",
+   "label": "Douglas County Administrative Policies and Procedures, Finance: Purchasing of Goods and Services",
+   "url": "https://www.douglasco.gov/documents/2025-purchasing-policy.pdf/",
+   "file": null,
+   "sha": "",
+   "chars": 0,
+   "dated": "approved 5/18/04; revised 01/01/25",
+   "read_on": "2026-12-25",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  }
+ ],
+ "rules": [
+  {
+   "id": "af90baa536",
+   "about": "amount",
+   "does": "exempts",
+   "name": "No quotes",
+   "says": null,
+   "quote": "A small dollar purchase may be made for supplies, equipment, materials, or services in the amount of less than $10,000 without the need of obtaining more than one quote/bid.",
+   "lead": null,
+   "cite": "Section 26(a)(i), page 8-9",
+   "amount": {
+    "from": null,
+    "above": false,
+    "to": 10000,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "7d60135d",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "9c2d31ebd4",
+   "about": "amount",
+   "does": "exempts",
+   "name": "No quotes",
+   "says": null,
+   "quote": "in the amount of less than $5,000 without the need of obtaining more than one quote/bid.",
+   "lead": null,
+   "cite": "Section 26(a)(i) of the older policy revised 10/22/20, page 9",
+   "amount": {
+    "from": null,
+    "above": false,
+    "to": 5000,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "7d60135d",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "66a8df8387",
+   "about": "amount",
+   "does": "requires",
+   "name": "Quotes",
+   "says": null,
+   "quote": "A Request for Quote (RFQ) should be used to purchase supplies, equipment, materials, or services of $10,000 to and including $24,999. [...] A minimum of three (3) price quotes should be received;",
+   "lead": null,
+   "cite": "Section 26(a)(ii), page 9",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "7d60135d",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "f7ef713d71",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "The procurement of goods or services exceeding, or equal to, an amount of $25,000 must be competitively solicited.",
+   "lead": null,
+   "cite": "Section 27, page 9",
+   "amount": {
+    "from": 25000,
+    "above": false,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "7d60135d",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "012a7b45fb",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "Purchases totaling $25,000 or more require formal competitive bids/proposals",
+   "lead": null,
+   "cite": "Section 6, page 4",
+   "amount": {
+    "from": 25000,
+    "above": false,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "7d60135d",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "9c31c23788",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "Purchases of less than $25,000 are delegated to Elected Officials, Department Directors, and/or their Division Managers with the approval of the County Manager. Purchases of less than $100,000 may be approved by the County Manager. Purchases of $100,000 or more require the approval of the County Manager and the Board of County Commissioners.",
+   "lead": null,
+   "cite": "Section 5, page 4",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "7d60135d",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "132141b7e2",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "The Purchasing Division uses many sources for goods and services, including the State of Colorado Price Agreements, General Services Administration (GSA) contracts, various purchasing cooperatives, and bids/proposals from other governmental entities.",
+   "lead": null,
+   "cite": "Section 2, page 2-3",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "7d60135d",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "177ff5ae84",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "The County may purchase from state and local governmental entity contracts that have been awarded for goods and/or services required, when the award specifically states that this is permissible.",
+   "lead": null,
+   "cite": "Section 22, page 8",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "7d60135d",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "f67262b3fa",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "These contracts are already in place and is a timesavings and normally cost-savings measure as they eliminate the requirement for a formal solicitation.",
+   "lead": null,
+   "cite": "Section 22, page 8",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "7d60135d",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "13f37c10c7",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "Cooperative Purchasing/Price Agreements [...] Piggybacking on bids/proposals/contracts from other government entities",
+   "lead": null,
+   "cite": "Section 7 (exempt from competitive source selection), page 4-5",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "7d60135d",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "feff511612",
+   "about": "exempt",
+   "does": "exempts",
+   "name": "Exceptions",
+   "says": null,
+   "quote": "all single/sole source purchases must be approved by the County Manager.",
+   "lead": null,
+   "cite": "Section 20, page 7",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "7d60135d",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "2785a08724",
+   "about": "exempt",
+   "does": "exempts",
+   "name": "Exceptions",
+   "says": null,
+   "quote": "Determination by the County Manager that a negotiated contract with a single vendor is in the best interest of the County",
+   "lead": null,
+   "cite": "Section 7, page 4-5",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "7d60135d",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "e7710e334e",
+   "about": "special",
+   "does": "adds",
+   "name": "Local preference",
+   "says": null,
+   "quote": "We believe that preferences diminish competition. Douglas County does not exercise any “preferences”.",
+   "lead": null,
+   "cite": "Section 16, page 6-7",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "7d60135d",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "eb14592baf",
+   "about": "special",
+   "does": "adds",
+   "name": "Local preference",
+   "says": null,
+   "quote": "As a general rule, if two or more bids are received for the same total price and one of the bidders has their place of business within Douglas County, the local vendor will be considered the low bidder if the quality and service of the tie bids are equal.",
+   "lead": null,
+   "cite": "Section 27(g), page 11",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "7d60135d",
+   "review": null,
+   "seen_on": "2026-12-25"
+  }
+ ],
+ "wanted": [
+  {
+   "kind": "manual",
+   "name": "Purchasing policy or manual",
+   "status": "read",
+   "url": "https://www.douglasco.gov/documents/2025-purchasing-policy.pdf/",
+   "why": null
+  },
+  {
+   "kind": "code",
+   "name": "Court or board orders on purchasing",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "signers",
+   "name": "Who can sign and approve, by amount",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "coop",
+   "name": "The vote or agreement to use each co-op",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "grants",
+   "name": "Rules for spending federal grants",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "card",
+   "name": "Purchasing card policy",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  }
+ ]
+}

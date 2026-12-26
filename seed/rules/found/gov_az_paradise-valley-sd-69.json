@@ -1,0 +1,205 @@
+{
+ "id": "gov_az_paradise-valley-sd-69",
+ "agency": "Paradise Valley Unified School District",
+ "state": "AZ",
+ "entity": "school_district",
+ "read_on": "2026-12-25",
+ "docs": [
+  {
+   "id": "201c182b",
+   "label": "PVUSD Terms, Conditions and Instructions (purchase order terms)",
+   "url": "https://www.pvschools.net/fs/resource-manager/view/3073020b-322d-44a2-8a26-5ded1caec7e3",
+   "file": null,
+   "sha": "",
+   "chars": 0,
+   "dated": "Revised August 2022",
+   "read_on": "2026-12-25",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  }
+ ],
+ "rules": [
+  {
+   "id": "6e6b1e095a",
+   "about": "fit",
+   "does": "adds",
+   "name": "Federal money",
+   "says": null,
+   "quote": "Applies to ALL Purchases Below $100,000",
+   "lead": null,
+   "cite": "Federal section heading, page not shown",
+   "amount": {
+    "from": null,
+    "above": false,
+    "to": 100000,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": true,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "201c182b",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "ed7f7b34d6",
+   "about": "fit",
+   "does": "adds",
+   "name": "Federal money",
+   "says": null,
+   "quote": "Termination Clause or Convenience (Contracts over $10,000)",
+   "lead": null,
+   "cite": "Federal section, item 2, page not shown",
+   "amount": {
+    "from": 10000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": true,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "201c182b",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "07dd250af0",
+   "about": "fit",
+   "does": "adds",
+   "name": "Federal money",
+   "says": null,
+   "quote": "Debarment and Suspension (Expenditures over $25,000}",
+   "lead": null,
+   "cite": "Federal section, item 6, page not shown",
+   "amount": {
+    "from": 25000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": true,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "201c182b",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "7b57436f04",
+   "about": "fit",
+   "does": "adds",
+   "name": "Federal money",
+   "says": null,
+   "quote": "for all prime construction contracts in excessof $2,000",
+   "lead": null,
+   "cite": "Federal section, item 4, page not shown",
+   "amount": {
+    "from": 2000,
+    "above": false,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": true,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "201c182b",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "4eb2695dfb",
+   "about": "special",
+   "does": "adds",
+   "name": "Local preference",
+   "says": null,
+   "quote": "It is critical to indicate that the business is located in Maricopa County",
+   "lead": null,
+   "cite": "Purchasing page, registration, page web page",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "201c182b",
+   "review": null,
+   "seen_on": "2026-12-25"
+  }
+ ],
+ "wanted": [
+  {
+   "kind": "code",
+   "name": "Board policy on purchasing",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "manual",
+   "name": "Purchasing policy or manual",
+   "status": "read",
+   "url": "https://www.pvschools.net/fs/resource-manager/view/3073020b-322d-44a2-8a26-5ded1caec7e3",
+   "why": null
+  },
+  {
+   "kind": "signers",
+   "name": "Who can sign and approve, by amount",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "coop",
+   "name": "The vote or agreement to use each co-op",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "grants",
+   "name": "Rules for spending federal grants",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "card",
+   "name": "Purchasing card policy",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  }
+ ]
+}

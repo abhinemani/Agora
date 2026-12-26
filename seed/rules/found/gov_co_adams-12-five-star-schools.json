@@ -1,0 +1,430 @@
+{
+ "id": "gov_co_adams-12-five-star-schools",
+ "agency": "Adams 12 Five Star Schools",
+ "state": "CO",
+ "entity": "school_district",
+ "read_on": "2026-12-25",
+ "docs": [
+  {
+   "id": "423c72be",
+   "label": "District Policy 3320: Procurement Competition Requirements (read with Policy 3300: Procurement Policies)",
+   "url": "https://www.adams12.org/our-district/search-policies/policies/~board/3000-business/post/3320-procurement-competition-requirements",
+   "file": null,
+   "sha": "",
+   "chars": 0,
+   "dated": "Most recent adoption March 13, 2026; effective July 1, 2026",
+   "read_on": "2026-12-25",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  }
+ ],
+ "rules": [
+  {
+   "id": "93cb590aae",
+   "about": "amount",
+   "does": "exempts",
+   "name": "No quotes",
+   "says": null,
+   "quote": "Procurement of goods and services with a total amount of $15,000 or less is at the discretion of the purchaser to determine the best and appropriate method for purchase, unless a District contract has been established for the good or service.",
+   "lead": null,
+   "cite": "1.1, page web page",
+   "amount": {
+    "from": null,
+    "above": false,
+    "to": 15000,
+    "through": true
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "423c72be",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "d6150318b8",
+   "about": "amount",
+   "does": "requires",
+   "name": "Quotes",
+   "says": null,
+   "quote": "For amounts exceeding $15,000 up to $350,000, an informal bid procedure may be followed and proposals may be received via email or other written means provided that at least two (2) proposals are obtained.",
+   "lead": null,
+   "cite": "1.2, page web page",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "423c72be",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "606806620b",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "Procurement of goods or services with a total amount greater than $350,000 requires:",
+   "lead": null,
+   "cite": "1.3, page web page",
+   "amount": {
+    "from": 350000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "423c72be",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "be3be3f0b7",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "A minimum of three (3) written or electronically submitted proposals that may be solicited by formal bids, multi-step formal bids, life-cycle cost bids, requests for proposal and competitive negotiations; and",
+   "lead": null,
+   "cite": "1.3.1, page web page",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "423c72be",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "616819ca57",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "Formal solicitation processes shall be conducted by Purchasing staff in cooperation with the requesting school or department(s).",
+   "lead": null,
+   "cite": "1.7, page web page",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "423c72be",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "6217c384d7",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "Development or approval of the request for proposals by an Assistant Buyer, Buyer(s), Senior Buyer(s), Bond Contract Administrator or Director of Supply Chain Management prior to submission of the request to the vendors.",
+   "lead": null,
+   "cite": "1.3.2, page web page",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "423c72be",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "1c26b79345",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "If the total value of the transaction exceeds $350,000, the CFO shall notify the Superintendent as to the circumstances of the policy waiver as soon as reasonably possible.",
+   "lead": null,
+   "cite": "4.0, page web page",
+   "amount": {
+    "from": 350000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "423c72be",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "64d3cac812",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "Exemptions. The following items are exempted from the District’s competitive bidding requirements (these exemptions do not apply if using grant funds):",
+   "lead": null,
+   "cite": "3.0, page web page",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "423c72be",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "08f91f8996",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "Purchases made cooperatively with other units of government, including the State of Colorado and local governments, and National Cooperatives.",
+   "lead": null,
+   "cite": "3.1, page web page",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "423c72be",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "af0a91ca7b",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "Purchases and/or sales between the District and federal, state or other governmental agencies.",
+   "lead": null,
+   "cite": "3.2, page web page",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "423c72be",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "c556053484",
+   "about": "exempt",
+   "does": "exempts",
+   "name": "Exceptions",
+   "says": null,
+   "quote": "Supplies, equipment or services which are necessary for District operations and which the CFO reasonably determines may be timely obtained only from a single source.",
+   "lead": null,
+   "cite": "3.3, page web page",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "423c72be",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "a63040da0a",
+   "about": "exempt",
+   "does": "exempts",
+   "name": "Exceptions",
+   "says": null,
+   "quote": "Professional services per Colorado revised statute 22-32-109(1)(b).",
+   "lead": null,
+   "cite": "3.8, page web page",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "423c72be",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "a8e57423c7",
+   "about": "exempt",
+   "does": "exempts",
+   "name": "Exceptions",
+   "says": null,
+   "quote": "Emergency Waiver. In the event of emergency, or to protect assets of the District, the CFO or Director of Supply Chain Management may waive the requirements of this policy.",
+   "lead": null,
+   "cite": "4.0, page web page",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "423c72be",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "baba8eade4",
+   "about": "exempt",
+   "does": "exempts",
+   "name": "Exceptions",
+   "says": null,
+   "quote": "General Waiver. Subject to prior approval by the Superintendent, these bidding procedures may be waived for any reason which the Superintendent deems to be in the best interests of the District and consistent with law.",
+   "lead": null,
+   "cite": "5.0, page web page",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "423c72be",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "01b7889bdd",
+   "about": "fit",
+   "does": "adds",
+   "name": "Federal money",
+   "says": null,
+   "quote": "(these exemptions do not apply if using grant funds)",
+   "lead": null,
+   "cite": "3.0, page web page",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": true,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "423c72be",
+   "review": null,
+   "seen_on": "2026-12-25"
+  }
+ ],
+ "wanted": [
+  {
+   "kind": "code",
+   "name": "Board policy on purchasing",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "manual",
+   "name": "Purchasing policy or manual",
+   "status": "read",
+   "url": "https://www.adams12.org/our-district/search-policies/policies/~board/3000-business/post/3320-procurement-competition-requirements",
+   "why": null
+  },
+  {
+   "kind": "signers",
+   "name": "Who can sign and approve, by amount",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "coop",
+   "name": "The vote or agreement to use each co-op",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "grants",
+   "name": "Rules for spending federal grants",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "card",
+   "name": "Purchasing card policy",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  }
+ ]
+}

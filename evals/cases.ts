@@ -79,6 +79,7 @@ import { ASK_CASES } from "./ask";
 import { COMBINE_CASES } from "./combine";
 import { MEMBERSHIP_CASES } from "./memberships";
 import { RULE_LIMIT_CASES } from "./rule-limits";
+import { RULE_READER_CASES } from "./rule-reader";
 
 // ------------------------------------------------------------------ fixtures
 
@@ -491,6 +492,7 @@ export const CASES: Case[] = [
   ...ANSWER_CASES,
   ...RULE_LIMIT_CASES,
   ...COMBINE_CASES,
+  ...RULE_READER_CASES,
   ...ASK_CASES,
   ...MEMBERSHIP_CASES,
   // ---- Reading a request

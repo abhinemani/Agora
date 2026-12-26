@@ -1,0 +1,325 @@
+{
+ "id": "gov_co_denver-regional-council-of-governments",
+ "agency": "Denver Regional Council of Governments",
+ "state": "CO",
+ "entity": "special_district",
+ "read_on": "2026-12-25",
+ "docs": [
+  {
+   "id": "a3be4384",
+   "label": "DRCOG Fiscal Policy: Purchasing Policy and Bid Processes",
+   "url": "https://cognizance.drcog.org/sites/default/files/resources/AAF-POLICY-FISCAL-23-02-27-V1.pdf",
+   "file": null,
+   "sha": "",
+   "chars": 0,
+   "dated": "October 2022 (file dated February 27, 2023); limits confirmed by a January 15, 2025 procurement presentation to the board's finance committee",
+   "read_on": "2026-12-25",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  }
+ ],
+ "rules": [
+  {
+   "id": "a85a5266e7",
+   "about": "amount",
+   "does": "requires",
+   "name": "Quotes",
+   "says": null,
+   "quote": "Purchases $5,000 to $49,999 must be accompanied by a minimum of three informal bids (e.g., price comparisons).",
+   "lead": null,
+   "cite": "Section I, page 7",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "a3be4384",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "3560774738",
+   "about": "amount",
+   "does": "exempts",
+   "name": "No quotes",
+   "says": null,
+   "quote": "Up to $4,999",
+   "lead": null,
+   "cite": "Table of DRCOG Purchasing Guidelines, page 4",
+   "amount": {
+    "from": null,
+    "above": false,
+    "to": 4999,
+    "through": true
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "a3be4384",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "ac5171f8e0",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "Typically, all purchases of $50,000 and more must be open for competitive bidding and posted on www.bidnetdirect.com.",
+   "lead": null,
+   "cite": "Section I, page 12",
+   "amount": {
+    "from": 50000,
+    "above": false,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "a3be4384",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "7de6f68e1f",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "All purchases over $ 5,000 require the approval of the ED even if they are in the approved budget.",
+   "lead": null,
+   "cite": "Section I, page 7",
+   "amount": {
+    "from": 5000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "a3be4384",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "adab4ef6cd",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "If a purchase is over $75,000, Finance and Budget Committee authorization is required.",
+   "lead": null,
+   "cite": "Section II, page 16",
+   "amount": {
+    "from": 75000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "a3be4384",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "cf695dc023",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "Purchases over $75,000 Finance & Budget Approval",
+   "lead": null,
+   "cite": "Procurement presentation, January 15, 2025 (drcog.org), Thresholds, page not numbered",
+   "amount": {
+    "from": 75000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "a3be4384",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "8469d150e8",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "Vendors on the State of Colorado's approved vendor list may be utilized in lieu of bidding, since the State has already performed the bidding process",
+   "lead": null,
+   "cite": "Section I, page 13",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "a3be4384",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "f582b0bf25",
+   "about": "exempt",
+   "does": "exempts",
+   "name": "Exceptions",
+   "says": null,
+   "quote": "Sole source procurements are allowed when only one vendor can provide a good/service which meets the needs of DRCOG.",
+   "lead": null,
+   "cite": "Section I, page 13",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "a3be4384",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "8f5af39c5a",
+   "about": "exempt",
+   "does": "exempts",
+   "name": "Exceptions",
+   "says": null,
+   "quote": "The DDAF and ED must approve any sole source purchasing request.",
+   "lead": null,
+   "cite": "Section I, page 13",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "a3be4384",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "88e7f9fa1c",
+   "about": "fit",
+   "does": "adds",
+   "name": "Federal money",
+   "says": null,
+   "quote": "Each grant may stipulate other State or local regulations.",
+   "lead": null,
+   "cite": "Section II, page 14",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": true,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "a3be4384",
+   "review": null,
+   "seen_on": "2026-12-25"
+  }
+ ],
+ "wanted": [
+  {
+   "kind": "manual",
+   "name": "Purchasing policy or manual",
+   "status": "read",
+   "url": "https://cognizance.drcog.org/sites/default/files/resources/AAF-POLICY-FISCAL-23-02-27-V1.pdf",
+   "why": null
+  },
+  {
+   "kind": "code",
+   "name": "The law that set it up, and its board's rules",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "signers",
+   "name": "Who can sign and approve, by amount",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "coop",
+   "name": "The vote or agreement to use each co-op",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "grants",
+   "name": "Rules for spending federal grants",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "card",
+   "name": "Purchasing card policy",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  }
+ ]
+}

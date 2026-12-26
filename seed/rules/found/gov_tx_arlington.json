@@ -1,0 +1,364 @@
+{
+ "id": "gov_tx_arlington",
+ "agency": "City of Arlington",
+ "state": "TX",
+ "entity": "municipality",
+ "read_on": "2026-12-25",
+ "docs": [
+  {
+   "id": "01117b7d",
+   "label": "Procurement Policy",
+   "url": "https://www.arlingtontx.gov/files/assets/city/v/3/finance/documents/financial-transparency/contracts-and-procurement/procurement-policy.pdf",
+   "file": null,
+   "sha": "",
+   "chars": 0,
+   "dated": "Revised September 16, 2025",
+   "read_on": "2026-12-25",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  }
+ ],
+ "rules": [
+  {
+   "id": "ff88a4e32b",
+   "about": "amount",
+   "does": "exempts",
+   "name": "No quotes",
+   "says": null,
+   "quote": "For purchases of goods or services totaling $3,000 or less, the End User shall find a vendor that provides fair and reasonable pricing, that's in the best interest of the City. To protect the integrity of the process, all solicitations of quotes shall comply with the following: All quotes must be obtained in writing, when possible; [...] When possible utilize local vendors; Have required department approvals in place before authorizing work; Utilize procurement card if possible",
+   "lead": null,
+   "cite": "5.1 Purchases Under $3,000, page 4",
+   "amount": {
+    "from": null,
+    "above": false,
+    "to": 3000,
+    "through": true
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "01117b7d",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "f9934af57e",
+   "about": "amount",
+   "does": "requires",
+   "name": "Quotes",
+   "says": null,
+   "quote": "For purchases of non-contract goods or services totaling between $3,000 and $50,000, the End User Department will obtain quotations from a minimum of three vendors, on a rotating basis with preference being provided to Arlington vendors, to the extent reasonably practical.",
+   "lead": null,
+   "cite": "5.2 Informal Quotes Between $3,000 and $50,000, page 4",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "01117b7d",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "151feb268c",
+   "about": "amount",
+   "does": "requires",
+   "name": "Quotes",
+   "says": null,
+   "quote": "For purchases of non-contract goods or services totaling between $50,000 and $100,000, the O.P. will solicit quotations from vendors via the Electronic Procurement Platform.",
+   "lead": null,
+   "cite": "5.3 Informal Quotes Between $50,000 and $100,000, page 5",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "01117b7d",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "6bb73e8244",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "Texas Local government Code Chapter 252 sets the requirements for formal solicitations. By law, purchases that require an expenditure of more than $100K require that a competitive sealed bid or a competitive sealed proposal process be utilized, unless an exemption applies. These requirements include, at a minimum: Public notice; Public bid opening; Award made by City Council",
+   "lead": null,
+   "cite": "5.4 Competitive Procurements Over $100K, page 5",
+   "amount": {
+    "from": 100,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "01117b7d",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "6c91d58e89",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "Under no circumstances shall multiple requisitions of $100,000 or less be used in combination to avoid otherwise applicable bidding requirements or City Council approval, which is required for all purchases greater than $100,000.",
+   "lead": null,
+   "cite": "5.4, page 5",
+   "amount": {
+    "from": 100000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "01117b7d",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "439bf2b78e",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "In accordance with Resolution No. 23-266, approved by City Council on September 26, 2023, the City Manager or his designee has the authority to approve a Request for Proposal (hereinafter \"RFP\") process for estimated expenditures less than a $1,000,000 for the length of the contract term. Any RFP in an amount anticipated to be in excess of $1,000,000 requires separate City Council approval before issuing.",
+   "lead": null,
+   "cite": "5.4, page 5-6",
+   "amount": {
+    "from": 1000000,
+    "above": false,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "01117b7d",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "6ea640859d",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "In accordance with state statutes, under no circumstances is the End User Department allowed to authorize work without the prior approval from the O.P. and/or an approved purchase order.",
+   "lead": null,
+   "cite": "5.3, page 5",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "01117b7d",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "41f5e6cbcc",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "Chapter 271 of the Texas Local Government Code gives local governments the ability to participate in cooperative purchasing programs with another participating local government or cooperative organization. [...] Chapter 791 of Texas Government Code authorizes local governments to contract directly with other governments to increase efficiency and effectiveness through interlocal agreements. The City participates in the purchasing programs of various local, state and national cooperatives. Before entering into any new agreement, the O.P. researches and recommends cooperatives to City Council for approval. For purchases exceeding $100,000 and needing City Council approval, the O.P., in coordination with the End User Department, will compare prices and services among other cooperatives in an attempt to obtain the overall best value for the City. Where necessary, the O.P. may require multiple quotes from vendors before recommending award to City Council.",
+   "lead": null,
+   "cite": "5.10 Cooperative Purchases and Interlocal Agreements, page 8",
+   "amount": {
+    "from": 100000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "01117b7d",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "35bf699579",
+   "about": "exempt",
+   "does": "exempts",
+   "name": "Exceptions",
+   "says": null,
+   "quote": "Section 252.022 of the Texas Local Government Code lists the available exemptions from the requirements of competitive bidding. Approved emergency procurements are those that occur as a result of: A procurement made because of a public calamity that requires the immediate appropriation of money to relieve the necessity of the City's residents or to preserve the property of the City; A procurement necessary to preserve or protect the public health or safety of the City's residents; A procurement necessary because of unforeseen damage to public machinery, equipment or other property. Exemptions from the competitive procurement process must be approved and processed through the O.P. in accordance with the Procurement Manual procedures.",
+   "lead": null,
+   "cite": "5.11 Emergency Purchases, page 8",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "01117b7d",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "0b1f8e4e73",
+   "about": "exempt",
+   "does": "exempts",
+   "name": "Exceptions",
+   "says": null,
+   "quote": "In order for a department to proceed with a purchase utilizing the Texas Local Government Code Section 252.022(A)(7) sole source exemption, it must submit the following in advance to O.P. for review and approval: detailed written justification; supporting documentation; and sole source letter from the vendor in advance for review",
+   "lead": null,
+   "cite": "5.12 Sole Source Purchases, page 9",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "01117b7d",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "5edb7e1531",
+   "about": "exempt",
+   "does": "exempts",
+   "name": "Exceptions",
+   "says": null,
+   "quote": "To ensure professional firms a fair and equal opportunity to do business with the City, and to ensure that the services of the most qualified professionals are obtained, professional services governed by the Professional Services Procurement Act that are expected to exceed $100,000, and all services for architecture, engineering, and land surveying, regardless of amount, shall be procured using the Request for Qualifications (RFQ) process and posted on the electronic procurement portal, through the O.P.",
+   "lead": null,
+   "cite": "5.8 Professional Services, page 7",
+   "amount": {
+    "from": 100000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "01117b7d",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "db4347c7cb",
+   "about": "special",
+   "does": "adds",
+   "name": "Local preference",
+   "says": null,
+   "quote": "[...] on a rotating basis with preference being provided to Arlington vendors, to the extent reasonably practical.",
+   "lead": null,
+   "cite": "5.2, page 4",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "01117b7d",
+   "review": null,
+   "seen_on": "2026-12-25"
+  }
+ ],
+ "wanted": [
+  {
+   "kind": "manual",
+   "name": "Purchasing policy or manual",
+   "status": "read",
+   "url": "https://www.arlingtontx.gov/files/assets/city/v/3/finance/documents/financial-transparency/contracts-and-procurement/procurement-policy.pdf",
+   "why": null
+  },
+  {
+   "kind": "code",
+   "name": "City code and charter on purchasing",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "signers",
+   "name": "Who can sign and approve, by amount",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "coop",
+   "name": "The vote or agreement to use each co-op",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "grants",
+   "name": "Rules for spending federal grants",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "card",
+   "name": "Purchasing card policy",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  }
+ ]
+}

@@ -55,6 +55,7 @@ None of this is legal advice, and nothing on the site reads these files. A findi
 
 ## Research kept elsewhere
 
+- What the metro research and Agora's reader found in each agency's documents, one file per agency: `seed/rules/found/`. Nothing in it is used until a person accepts it. The regional bodies and local shared-buying groups are in `seed/rules/regions.json`
 - The 50-state cooperative purchasing research of November 13, 2026: `seed/states/source/`
 - The co-op directory's sources and member lists: `seed/coops/source/` and `seed/coops/member-lists.json`
 - The contract catalog's sources, with how each was collected: `seed/catalog/source/README.md`

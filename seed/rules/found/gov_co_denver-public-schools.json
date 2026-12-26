@@ -1,0 +1,197 @@
+{
+ "id": "gov_co_denver-public-schools",
+ "agency": "Denver Public Schools",
+ "state": "CO",
+ "entity": "school_district",
+ "read_on": "2026-12-25",
+ "docs": [
+  {
+   "id": "b75eccda",
+   "label": "Strategic Sourcing page (summarizes Board Policy DJ)",
+   "url": "https://financialservices.dpsk12.org/strategic-sourcing/",
+   "file": null,
+   "sha": "",
+   "chars": 0,
+   "dated": "No date shown; stored copy, date unknown",
+   "read_on": "2026-12-25",
+   "kind": "code",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  }
+ ],
+ "rules": [
+  {
+   "id": "b054dcd77d",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "In accordance with Board of Education policy, solicitations are issued by the Strategic Sourcing team for the purchase of items costing $250,000 or more.",
+   "lead": null,
+   "cite": "Solicitations, page web page",
+   "amount": {
+    "from": 250000,
+    "above": false,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "b75eccda",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "4218b78ce1",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "In an effort to allow maximum access to users, formal bids will be posted a minimum of 10 days on the supplier portal.",
+   "lead": null,
+   "cite": "Solicitations, page web page",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "b75eccda",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "20aab59412",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "No merchandise may be shipped or any services performed without a district purchase order or contract signed by the Director of Strategic Sourcing or appropriate district designee.",
+   "lead": null,
+   "cite": "Contracts, page web page",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "b75eccda",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "34c1e51142",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "We are also members of the Cooperative Educational Purchasing Council (CEPC), which is made up of 25 school districts along the Front Range.",
+   "lead": null,
+   "cite": "Memberships, page web page",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "b75eccda",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "4b8511bd54",
+   "about": "fit",
+   "does": "adds",
+   "name": "Federal money",
+   "says": null,
+   "quote": "Any purchases conducted on a federally funded contract or grant shall be checked against a federal debarment list.",
+   "lead": null,
+   "cite": "Vendors, page web page",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": true,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "b75eccda",
+   "review": null,
+   "seen_on": "2026-12-25"
+  }
+ ],
+ "wanted": [
+  {
+   "kind": "code",
+   "name": "Board policy on purchasing",
+   "status": "read",
+   "url": "https://financialservices.dpsk12.org/strategic-sourcing/",
+   "why": null
+  },
+  {
+   "kind": "manual",
+   "name": "Purchasing policy or manual",
+   "status": "found",
+   "url": "https://go.boarddocs.com/co/dpsk12/Board.nsf/Public",
+   "why": "Save by hand. Board site refused the request; a person can open Policies, section D"
+  },
+  {
+   "kind": "signers",
+   "name": "Who can sign and approve, by amount",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "coop",
+   "name": "The vote or agreement to use each co-op",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "grants",
+   "name": "Rules for spending federal grants",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "card",
+   "name": "Purchasing card policy",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "page:8a38faf4",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://www.dpsk12.org/page/policies",
+   "why": "Save by hand. Page loads without its policy list"
+  }
+ ]
+}

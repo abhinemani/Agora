@@ -1,0 +1,230 @@
+{
+ "id": "gov_co_wheat-ridge",
+ "agency": "City of Wheat Ridge",
+ "state": "CO",
+ "entity": "municipality",
+ "read_on": "2026-12-25",
+ "docs": [
+  {
+   "id": "d006dc55",
+   "label": "Procurement & Contracting (city web page); General Terms and Conditions",
+   "url": "https://www.ci.wheatridge.co.us/149/Purchasing-Contracting",
+   "file": null,
+   "sha": "",
+   "chars": 0,
+   "dated": "not shown",
+   "read_on": "2026-12-25",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  }
+ ],
+ "rules": [
+  {
+   "id": "39a5854a10",
+   "about": "amount",
+   "does": "exempts",
+   "name": "No quotes",
+   "says": null,
+   "quote": "Discretionary purchases up to $10,000 are acquired by the various departments using a city purchasing (VISA) card.",
+   "lead": null,
+   "cite": "Procurement & Contracting, page web page",
+   "amount": {
+    "from": null,
+    "above": false,
+    "to": 10000,
+    "through": true
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "d006dc55",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "d3b399e1fb",
+   "about": "amount",
+   "does": "requires",
+   "name": "Quotes",
+   "says": null,
+   "quote": "Departments may seek documented quotes for goods and services between $10,000-$75,000.",
+   "lead": null,
+   "cite": "Procurement & Contracting, page web page",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "d006dc55",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "daff951c8b",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "The Purchasing Division is required to formally bid for anything over $75,000.",
+   "lead": null,
+   "cite": "Procurement & Contracting, page web page",
+   "amount": {
+    "from": 75000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "d006dc55",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "f0319deb5d",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "City Council approves all purchases over $250,000.",
+   "lead": null,
+   "cite": "Procurement & Contracting, page web page",
+   "amount": {
+    "from": 250000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "d006dc55",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "49f80aff16",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "The City of What Ridge encourages and participates in cooperative procurement endeavors undertaken by or on behalf of other governmental agencies including the Multiple Assembly of Procurement Officials (MAPO) and the Cooperative Educational Purchasing Council (CPEC).",
+   "lead": null,
+   "cite": "General Terms and Conditions, Section 37 (https://www.ci.wheatridge.co.us/2052/General-Terms-and-Conditions), page web page",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "d006dc55",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "cde7eb0806",
+   "about": "fit",
+   "does": "adds",
+   "name": "Federal money",
+   "says": null,
+   "quote": "For all federally funded projects, Contractor cannot be banned or debarred, per current sam.gov information at www.sam.gov.",
+   "lead": null,
+   "cite": "General Terms and Conditions, Section 11, page web page",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": true,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "d006dc55",
+   "review": null,
+   "seen_on": "2026-12-25"
+  }
+ ],
+ "wanted": [
+  {
+   "kind": "manual",
+   "name": "Purchasing policy or manual",
+   "status": "read",
+   "url": "https://www.ci.wheatridge.co.us/149/Purchasing-Contracting",
+   "why": null
+  },
+  {
+   "kind": "code",
+   "name": "City code and charter on purchasing",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "signers",
+   "name": "Who can sign and approve, by amount",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "coop",
+   "name": "The vote or agreement to use each co-op",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "grants",
+   "name": "Rules for spending federal grants",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "card",
+   "name": "Purchasing card policy",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "page:a42243a8",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://weblink.ci.wheatridge.co.us/WebLink/DocView.aspx?id=289129&dbid=0&repo=COWR",
+   "why": "Save by hand. Document library shows only a 'cookies required' error; came up in searches on purchasing rules, contents not seen"
+  }
+ ]
+}

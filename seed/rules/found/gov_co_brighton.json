@@ -1,0 +1,302 @@
+{
+ "id": "gov_co_brighton",
+ "agency": "City of Brighton",
+ "state": "CO",
+ "entity": "municipality",
+ "read_on": "2026-12-25",
+ "docs": [
+  {
+   "id": "b8f64a0b",
+   "label": "Procurement & Contracts (city web page); Brighton Municipal Code Article 3-8, Contracts and Purchases (posted PDF, older text)",
+   "url": "https://www.brightonco.gov/246/Procurement-Contracts",
+   "file": null,
+   "sha": "",
+   "chars": 0,
+   "dated": "web page undated; posted code PDF carries ordinances only through Ord. 1885 (2006)",
+   "read_on": "2026-12-25",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  }
+ ],
+ "rules": [
+  {
+   "id": "de7e863b31",
+   "about": "amount",
+   "does": "exempts",
+   "name": "No quotes",
+   "says": null,
+   "quote": "Generally, the various City departments complete purchases up to $15,000 using a purchasing card (P-card).",
+   "lead": null,
+   "cite": "Procedures, page web page",
+   "amount": {
+    "from": null,
+    "above": false,
+    "to": 15000,
+    "through": true
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "b8f64a0b",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "3ac6892dd5",
+   "about": "amount",
+   "does": "requires",
+   "name": "Quotes",
+   "says": null,
+   "quote": "Purchases in excess of $15,000 up to $50,000 require a minimum of three documented quotes and formal solicitation is required for any purchase of more than $50,000.",
+   "lead": null,
+   "cite": "Procedures, page web page",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "b8f64a0b",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "8c2bcc0209",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "Under Municipal Code, purchases over $50,000 must be formally solicited through an approved platform available to the public.",
+   "lead": null,
+   "cite": "Bids and Proposals, page web page",
+   "amount": {
+    "from": 50000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "b8f64a0b",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "1c5dd4c4b4",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "estimated cost not exceeding twenty-five thousand dollars ($25,000.00)",
+   "lead": null,
+   "cite": "Code 3-8-230 (older posted text), page 3-22",
+   "amount": {
+    "from": 25000,
+    "above": false,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "b8f64a0b",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "b8f79eee4d",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "Awards to the lowest most responsive and responsible bidders shall be approved as follows: (1) For contracts which do not exceed fifty thousand dollars ($50,000.00), by the City Manager; and (2) For contracts greater than fifty thousand dollars ($50,000.00), by the City Council.",
+   "lead": null,
+   "cite": "Code 3-8-190 (older posted text), page 3-21",
+   "amount": {
+    "from": 50000,
+    "above": false,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "b8f64a0b",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "6079bd5030",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "Cooperative purchasing shall be implemented when feasible and in the best interest of the City and shall be accepted in lieu of City-generated formal bids.",
+   "lead": null,
+   "cite": "Code 3-8-40(f) (older posted text), page 3-17",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "b8f64a0b",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "27f8fd4934",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "Cooperative groups include but are not limited to: Multiple Assembly of Procurement Officials (MAPO), Cooperative Educational Purchasing Council (CEPC), National Association of Counties (NACO) and the State of Colorado.",
+   "lead": null,
+   "cite": "Code 3-8-10 (older posted text), page 3-14 to 3-16",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "b8f64a0b",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "4eda3d43b5",
+   "about": "exempt",
+   "does": "exempts",
+   "name": "Exceptions",
+   "says": null,
+   "quote": "In circumstances necessitating sole-source procurement or procurement under emergency conditions, or when only one (1) vendor or contractor is available in the area, procurement and contracts shall be effected with maximum economy to the City, without the necessity of requiring bids thereon; however, a full and complete justification therefor shall be prepared by the requesting department and filed with the procurement documents relating to the transaction.",
+   "lead": null,
+   "cite": "Code 3-8-20 (older posted text), page 3-16 to 3-17",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "b8f64a0b",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "90e1566aab",
+   "about": "special",
+   "does": "adds",
+   "name": "Local preference",
+   "says": null,
+   "quote": "In those circumstances where a bid from a business located within the corporate limits of the City is as acceptable to the City as a bid of other vendors, special consideration may be given to awarding the contract to the Brighton business; the consideration shall be in the form of a five-percent reduction in the total bid amount when compared with other bids submitted, or a maximum of five thousand dollars ($5,000.00) per total bid, whichever is less.",
+   "lead": null,
+   "cite": "Code 3-8-180 (older posted text), page 3-20",
+   "amount": {
+    "from": 5000,
+    "above": false,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "b8f64a0b",
+   "review": null,
+   "seen_on": "2026-12-25"
+  }
+ ],
+ "wanted": [
+  {
+   "kind": "manual",
+   "name": "Purchasing policy or manual",
+   "status": "read",
+   "url": "https://www.brightonco.gov/246/Procurement-Contracts",
+   "why": null
+  },
+  {
+   "kind": "code",
+   "name": "City code and charter on purchasing",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "signers",
+   "name": "Who can sign and approve, by amount",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "coop",
+   "name": "The vote or agreement to use each co-op",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "grants",
+   "name": "Rules for spending federal grants",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "card",
+   "name": "Purchasing card policy",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  }
+ ]
+}

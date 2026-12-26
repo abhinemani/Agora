@@ -1,0 +1,288 @@
+{
+ "id": "gov_tx_denton",
+ "agency": "City of Denton",
+ "state": "TX",
+ "entity": "municipality",
+ "read_on": "2026-12-25",
+ "docs": [
+  {
+   "id": "538484a0",
+   "label": "Denton Procurement Manual",
+   "url": "https://www.cityofdenton.com/DocumentCenter/View/14535/Procurement-Manual-2026",
+   "file": null,
+   "sha": "",
+   "chars": 0,
+   "dated": "June 2026 (v4.0)",
+   "read_on": "2026-12-25",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  }
+ ],
+ "rules": [
+  {
+   "id": "b675af1106",
+   "about": "amount",
+   "does": "exempts",
+   "name": "No quotes",
+   "says": null,
+   "quote": "A Micro Purchase is a purchase of goods and services up to $3,000. [...] A minimum of one Request for Quotation is required to process a purchase order.",
+   "lead": null,
+   "cite": "3.1, page 19",
+   "amount": {
+    "from": null,
+    "above": false,
+    "to": 3000,
+    "through": true
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "538484a0",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "2a65c5c80f",
+   "about": "amount",
+   "does": "requires",
+   "name": "Quotes",
+   "says": null,
+   "quote": "A Small Purchase is a purchase for goods and services between $3,000 and $100,000. [...] Unlike Micro Purchases, Small Purchases require three quotes whenever practicable.",
+   "lead": null,
+   "cite": "3.2, page 19",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "538484a0",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "300857a0cc",
+   "about": "amount",
+   "does": "requires",
+   "name": "Quotes",
+   "says": null,
+   "quote": "Opportunity to quote should be extended to at least two HUBs registered in Denton County.",
+   "lead": null,
+   "cite": "3.2(a), page 19",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "538484a0",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "a04924e38c",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "The purchase of goods and services over $100,000 shall be made through one of the following sourcing methods: (a) competitive sealed bidding (Invitation for Bid- IFB; Invitation for Bid, Best Value - IFB-BV) (b) competitive sealed proposals (Request for Proposal - RFP) (c) sole source procurement (d) emergency purchase (e) competitive reverse auction",
+   "lead": null,
+   "cite": "3.4, page 20",
+   "amount": {
+    "from": 100000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "538484a0",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "520dde5339",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "The Procurement Agent must approve Micro and Small Purchases and will be responsible for issuing a purchase order for the good or service, unless otherwise authorized in this Manual or unless authorization to purchase with a P-Card has been provided by Procurement through issuance of a P-Card.",
+   "lead": null,
+   "cite": "3.3, page 20",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "538484a0",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "fa686652ce",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "Over $100,000 | IFB, RFP | City Council* [...] *Purchases for Utilities or using Utilities funds may also require approval by the Public Utilities Board",
+   "lead": null,
+   "cite": "3.4, table, page 20",
+   "amount": {
+    "from": 100000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "538484a0",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "8452b016c3",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "The City is not authorized to participate in cooperative buying agreement unless a cooperative agreement described in GC 791 or LGC 271 is executed between the parties or the parties are members of a cooperative purchasing group or authority that permits cooperative use amongst its membership. All cooperative agreements entered into pursuant to this Manual shall be approved by the City Council.",
+   "lead": null,
+   "cite": "13.0, page 61",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "538484a0",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "c7321fdc89",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "If the purchase is $100,000 or less, Procurement may approve the expenditure. Purchases in excess of $100,000 will require Council approval, possibly with a prior recommendation through a board, committee or commission as appropriate and applicable. The City must have an interlocal agreement in place with the cooperative agency before a purchase can be made. Additional documentation may be required to ensure that the cooperative contract provides the best value to the City.",
+   "lead": null,
+   "cite": "13.0, page 61",
+   "amount": {
+    "from": 100000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "538484a0",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "48c6bfc9f0",
+   "about": "special",
+   "does": "adds",
+   "name": "Local preference",
+   "says": null,
+   "quote": "A five percent (5%) price differential will apply to construction bids less than $100,000 and all other bids, including services, less than $500,000. This excludes telecommunication and information services. A three percent (3%) price differential will apply to bids, excluding construction and services, greater than $500,000.",
+   "lead": null,
+   "cite": "16.3, page 63",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "538484a0",
+   "review": null,
+   "seen_on": "2026-12-25"
+  }
+ ],
+ "wanted": [
+  {
+   "kind": "manual",
+   "name": "Purchasing policy or manual",
+   "status": "read",
+   "url": "https://www.cityofdenton.com/DocumentCenter/View/14535/Procurement-Manual-2026",
+   "why": null
+  },
+  {
+   "kind": "code",
+   "name": "City code and charter on purchasing",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "signers",
+   "name": "Who can sign and approve, by amount",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "coop",
+   "name": "The vote or agreement to use each co-op",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "grants",
+   "name": "Rules for spending federal grants",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "card",
+   "name": "Purchasing card policy",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  }
+ ]
+}

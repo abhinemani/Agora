@@ -1,0 +1,130 @@
+{
+ "id": "gov_az_mesa-public-schools",
+ "agency": "Mesa Public Schools",
+ "state": "AZ",
+ "entity": "school_district",
+ "read_on": "2026-12-25",
+ "docs": [
+  {
+   "id": "51fd5aab",
+   "label": "Purchasing page",
+   "url": "https://departments.mpsaz.org/o/departments/page/purchasing/",
+   "file": null,
+   "sha": "",
+   "chars": 0,
+   "dated": "No date shown",
+   "read_on": "2026-12-25",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  }
+ ],
+ "rules": [
+  {
+   "id": "1b443e5fb1",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "Conducting all procurement in accordance with Arizona State Law, rules, regulations",
+   "lead": null,
+   "cite": "Guiding principles, page web page",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "51fd5aab",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "07b16b04aa",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "transitioned to an electronic bidding system.",
+   "lead": null,
+   "cite": "Electronic bidding, page web page",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document.",
+    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+   ],
+   "doc": "51fd5aab",
+   "review": null,
+   "seen_on": "2026-12-25"
+  }
+ ],
+ "wanted": [
+  {
+   "kind": "code",
+   "name": "Board policy on purchasing",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "manual",
+   "name": "Purchasing policy or manual",
+   "status": "read",
+   "url": "https://departments.mpsaz.org/o/departments/page/purchasing/",
+   "why": null
+  },
+  {
+   "kind": "signers",
+   "name": "Who can sign and approve, by amount",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "coop",
+   "name": "The vote or agreement to use each co-op",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "grants",
+   "name": "Rules for spending federal grants",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "card",
+   "name": "Purchasing card policy",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "page:4473f4c7",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://departments.mpsaz.org/o/departments/page/doing-business/",
+   "why": "Save by hand. Page opens without its text; a person can open and save it"
+  },
+  {
+   "kind": "page:eb12a702",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://departments.mpsaz.org/o/departments/page/buyer-resources",
+   "why": "Save by hand. Page opens without its text; a person can open and save it"
+  }
+ ]
+}

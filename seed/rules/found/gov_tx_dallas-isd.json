@@ -1,0 +1,591 @@
+{
+ "id": "gov_tx_dallas-isd",
+ "agency": "Dallas Independent School District",
+ "state": "TX",
+ "entity": "school_district",
+ "read_on": "2026-12-25",
+ "docs": [
+  {
+   "id": "a52258f8",
+   "label": "Dallas ISD Purchasing Manual",
+   "url": "https://resources.finalsite.net/images/v1790783638/dallasisdorg/pk0zcl7h9sa8pprgwghp/PurchasingManual_September2026_2.pdf",
+   "file": null,
+   "sha": "",
+   "chars": 0,
+   "dated": "September 2026",
+   "read_on": "2026-12-25",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  }
+ ],
+ "rules": [
+  {
+   "id": "7e1d6292ba",
+   "about": "amount",
+   "does": "exempts",
+   "name": "No quotes",
+   "says": null,
+   "quote": "Procurement Services ensures quotes are received for all purchases.",
+   "lead": null,
+   "cite": "Purchasing Manual, Section 7, item 1(a)(4), page 30",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "a52258f8",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "7e53d07bea",
+   "about": "amount",
+   "does": "requires",
+   "name": "Quotes",
+   "says": null,
+   "quote": "Buyer will only approve a requisition once the Buyer reviews and confirms that there is a valid quote attached",
+   "lead": null,
+   "cite": "Purchasing Manual, Section 9, item 2(d), page 39",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "a52258f8",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "c63ebce592",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "A formal procurement is initiated through the Procurement Services Department for purchases that will total $100,000 or more in the aggregate during a 12-month period.",
+   "lead": null,
+   "cite": "Purchasing Manual, Section 6, page 16",
+   "amount": {
+    "from": 100000,
+    "above": false,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "a52258f8",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "e09efdfa19",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "Formal procurements are generally solicited either through a request for proposal (RFP), a competitive sealed bid (CSB), or a competitive sealed proposal (CSP).",
+   "lead": null,
+   "cite": "Purchasing Manual, Section 6, page 16",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "a52258f8",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "2aea92c6d3",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "Unless made via an approved cooperative vendor, all purchasing transactions, agreements, and/or contracts that have a value of $150,000 or greater, singularly or in the aggregate per fiscal year, must be approved by the board.",
+   "lead": null,
+   "cite": "Purchasing Manual, Section 3(c), page 8",
+   "amount": {
+    "from": 150000,
+    "above": false,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "a52258f8",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "a22c23709d",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "All purchasing transactions, agreements, and/or contracts with an approved cooperative vendor that have a value of $250,000 or greater, singularly or in the aggregate per fiscal year, must be approved by the board.",
+   "lead": null,
+   "cite": "Purchasing Manual, Section 3(c), page 8",
+   "amount": {
+    "from": 250000,
+    "above": false,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "a52258f8",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "105f1d4d2f",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "For any single purchase through a cooperative of $250,000 or greater, the District will solicit multiple proposals from at least three cooperatives, per CH (LOCAL).",
+   "lead": null,
+   "cite": "Purchasing Manual, Section 3(c), page 8",
+   "amount": {
+    "from": 250000,
+    "above": false,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "a52258f8",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "c3e3f47dde",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "All interlocal agreements require board approval and must be approved by the Dallas ISD Board of Trustees, per CH (LOCAL).",
+   "lead": null,
+   "cite": "Purchasing Manual, Section 3(b), page 8",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "a52258f8",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "75b29e16e9",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "If a purchase is made through a purchasing cooperative or another governmental entity, the 'competitive' portion of the procurement process has been met.",
+   "lead": null,
+   "cite": "Purchasing Manual, Section 6, page 16",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "a52258f8",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "d80286e5b7",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "It is imperative that the vendor be an awarded provider of the specific goods or services being purchased from the cooperative.",
+   "lead": null,
+   "cite": "Purchasing Manual, Section 6(5)(d), page 19",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "a52258f8",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "b0edfd48b1",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "End users are required to seek quotes from the cooperative vendors prior to submitting requisitions for the purchase.",
+   "lead": null,
+   "cite": "Purchasing Manual, Section 6(5)(e), page 19",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "a52258f8",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "b45d5a5592",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "Note: The above list is not all-inclusive and may change; therefore, consult with Procurement Services before attempting to use any cooperative.",
+   "lead": null,
+   "cite": "Purchasing Manual, Section 6(5)(f), page 20",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "a52258f8",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "1d33bdf7d1",
+   "about": "exempt",
+   "does": "exempts",
+   "name": "Exceptions",
+   "says": null,
+   "quote": "For professional services, the competitive bid process will not be used. Instead, these services will be solicited by a request for qualifications (RFQ).",
+   "lead": null,
+   "cite": "Purchasing Manual, Section 6(7)(a)(2), page 20-21",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "a52258f8",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "922c706c39",
+   "about": "exempt",
+   "does": "exempts",
+   "name": "Exceptions",
+   "says": null,
+   "quote": "Sole source purchases require approval from Legal Services before making the purchase. Additionally, sole source purchases that exceed $150,000 require board approval prior to the transaction taking place.",
+   "lead": null,
+   "cite": "Purchasing Manual, Section 6(7)(b)(4), page 21",
+   "amount": {
+    "from": 150000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "a52258f8",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "8864f59f39",
+   "about": "exempt",
+   "does": "exempts",
+   "name": "Exceptions",
+   "says": null,
+   "quote": "The board shall approve an emergency and conditions of purchases in such approval.",
+   "lead": null,
+   "cite": "Purchasing Manual, Section 6(7)(d)(1), page 22",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "a52258f8",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "cb572afe70",
+   "about": "special",
+   "does": "adds",
+   "name": "Local preference",
+   "says": null,
+   "quote": "If only one of the bidding vendors submitting identical bids is a resident of the District, that vendor shall be selected.",
+   "lead": null,
+   "cite": "Purchasing Manual, Section 6(1)(g)(2), page 17",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "a52258f8",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "a35177a946",
+   "about": "special",
+   "does": "adds",
+   "name": "Local preference",
+   "says": null,
+   "quote": "The board shall not award a contract for general construction, improvements, services, or public works projects or for the purchase of supplies, materials, or equipment to a bidding vendor whose principal place of business is not in Texas unless the nonresident underbids the lowest bid submitted by a responsible resident bidding vendor by an amount that is not less than the amount by which a resident bidding vendor would be required to underbid a nonresident bidding vendor to obtain a comparable contract in the state in which the nonresident's principal place of business is located.",
+   "lead": null,
+   "cite": "Purchasing Manual, Section 6(11)(a), page 24",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "a52258f8",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "9bc1fd9bc8",
+   "about": "special",
+   "does": "adds",
+   "name": "Local preference",
+   "says": null,
+   "quote": "This requirement shall not apply to a contract involving federal funds.",
+   "lead": null,
+   "cite": "Purchasing Manual, Section 6(11)(b), page 24",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "a52258f8",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "3a4a84ea3b",
+   "about": "special",
+   "does": "adds",
+   "name": "Local preference",
+   "says": null,
+   "quote": "Vendors who fail to return the SBO Compliance Guidelines and Forms by the procurement deadline will be awarded 0 numerical SBO points.",
+   "lead": null,
+   "cite": "Purchasing Manual, Section 6(8)(c), page 22",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "a52258f8",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "bb870fcb22",
+   "about": "fit",
+   "does": "adds",
+   "name": "Federal money",
+   "says": null,
+   "quote": "All purchases with federal grant funds (2xx Fund Code) MUST have an EDGAR compliant contract on file.",
+   "lead": null,
+   "cite": "Purchasing Manual, Section 6(4)(a)(1), page 18",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": true,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "a52258f8",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "384d30ebd3",
+   "about": "fit",
+   "does": "adds",
+   "name": "Federal money",
+   "says": null,
+   "quote": "Federal funds may not be used for sole source without written approval from the Texas Education Agency (TEA).",
+   "lead": null,
+   "cite": "Purchasing Manual, Section 6(4)(a)(1), page 18",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": true,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "a52258f8",
+   "review": null,
+   "seen_on": "2026-12-25"
+  },
+  {
+   "id": "fd5f91b3f5",
+   "about": "fit",
+   "does": "adds",
+   "name": "Federal money",
+   "says": null,
+   "quote": "For competitive procurements equal to or exceeding $250,000 using federal funds, EDGAR compliance requires either a cost analysis or price analysis.",
+   "lead": null,
+   "cite": "Purchasing Manual, Section 6(4)(a)(1), page 18",
+   "amount": {
+    "from": 250000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": true,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "a52258f8",
+   "review": null,
+   "seen_on": "2026-12-25"
+  }
+ ],
+ "wanted": [
+  {
+   "kind": "code",
+   "name": "Board policy on purchasing",
+   "status": "found",
+   "url": "https://pol.tasb.org/Policy/Download/361?filename=CH%28LOCAL%29.html&title=PURCHASING+AND+ACQUISITION",
+   "why": "The policy host pol.tasb.org refused the page. A person can open and save it."
+  },
+  {
+   "kind": "manual",
+   "name": "Purchasing policy or manual",
+   "status": "read",
+   "url": "https://resources.finalsite.net/images/v1790783638/dallasisdorg/pk0zcl7h9sa8pprgwghp/PurchasingManual_September2026_2.pdf",
+   "why": null
+  },
+  {
+   "kind": "signers",
+   "name": "Who can sign and approve, by amount",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "coop",
+   "name": "The vote or agreement to use each co-op",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "grants",
+   "name": "Rules for spending federal grants",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "card",
+   "name": "Purchasing card policy",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "page:d2781b0e",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://www.dallasisd.org/departments/procurement/contracts-forms-ead-login/procurement-faq",
+   "why": "Staff log-in required."
+  }
+ ]
+}

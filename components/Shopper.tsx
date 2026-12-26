@@ -9,6 +9,7 @@ import { buildPlan, clearMatch, defaultSelection, purchaseFileText, shopperAddOn
 import type { ShopperText } from "@/lib/shopper-ai";
 import { ContractCheck, FeeLine } from "./ContractCheck";
 import { Feedback } from "./Feedback";
+import { amountOfRequest } from "@/lib/stated-amount";
 import { resultsVerdict } from "@/lib/verdict";
 import { PAPERWORK_LABEL, paperworkKinds, type Paperwork, type PaperworkKind } from "@/lib/paperwork";
 import { Annotation, BestFit, Mark, RefTag, TickFrame } from "./blueprint";
@@ -134,9 +135,12 @@ export function Shopper({ results, requestId, onChanged, options, confirming = f
       setEditing(true);
     });
 
-  const pct = plan.total === null ? 0 : Math.min(100, (plan.total / (plan.limit * 3)) * 100);
-  const under = plan.total !== null && plan.total < plan.limit;
-  const meterNote = plan.total === null ? "Total unknown until quoted" : plan.payment === "coop_site" ? "Ordered on the co-op's site" : under ? "Within the P-card limit" : plan.payment === "three_quotes" ? "Off contract: requires quotes" : plan.payment === "needs_contract" ? "Over the limit: requires a contract" : "Over the limit: requires a purchase order";
+  // Until a price is quoted, the request's own figure says which side of the limit this falls on.
+  const own = plan.total === null ? (amountOfRequest(request)?.total ?? null) : null;
+  const judged = plan.total ?? own;
+  const pct = judged === null ? 0 : Math.min(100, (judged / (plan.limit * 3)) * 100);
+  const under = judged !== null && judged < plan.limit;
+  const meterNote = own !== null ? `About ${usd(own)}, from the request` : plan.total === null ? "Total unknown until quoted" : plan.payment === "coop_site" ? "Ordered on the co-op's site" : under ? "Within the P-card limit" : plan.payment === "three_quotes" ? "Off contract: requires quotes" : plan.payment === "needs_contract" ? "Over the limit: requires a contract" : "Over the limit: requires a purchase order";
 
   // The route's four facts, and a cheaper option when one exists (single-item orders only: add-ons aren't comparable).
   const priced = plan.routes.find((r) => r.kind === "priced");
@@ -310,7 +314,7 @@ export function Shopper({ results, requestId, onChanged, options, confirming = f
                     </div>
                   </div>
                   <div>
-                    <div className="relative h-3 border border-base-light bg-white" role="img" aria-label={`${plan.total === null ? "No total yet" : usd(plan.total)} against a ${usd(plan.limit)} quick-buy limit`}>
+                    <div className="relative h-3 border border-base-light bg-white" role="img" aria-label={`${judged === null ? "No total yet" : usd(judged)} against a ${usd(plan.limit)} quick-buy limit`}>
                       <div className={`h-full ${under ? "bg-primary-light" : "bg-primary-darker"}`} style={{ width: `${pct}%` }} />
                       <span aria-hidden className="absolute -bottom-1 -top-1 left-1/3 border-l-2 border-primary-darker" />
                     </div>

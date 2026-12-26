@@ -107,8 +107,9 @@ const BASIS: Record<RuleSet["basis"], string> = {
 
 export function decide(f: VerdictFacts): Verdict {
   // The requester's figure stands in wherever there is no price the agency would pay, and where they gave it for the whole
-  // purchase ("$45,000 of office furniture"), since one piece's price says nothing about that.
-  const said = f.stated && !f.quotes?.chosen && (f.total === null || f.cover === "join" || f.cover === "none" || f.stated.whole) ? f.stated : null;
+  // purchase ("$45,000 of office furniture"), since one piece's price says nothing about that. A price on file under half of
+  // what they said is for a piece of it, or for something else: "office furniture, about $45,000" isn't one $300 chair.
+  const said = f.stated && !f.quotes?.chosen && (f.total === null || f.cover === "join" || f.cover === "none" || f.stated.whole || (!f.stated.ceiling && f.total < f.stated.total / 2)) ? f.stated : null;
   const total = said ? said.total : f.total;
   const rules = rulesAt(f.rules, total);
   const who = f.buyer?.name ?? "the agency";
@@ -198,7 +199,7 @@ export function decide(f: VerdictFacts): Verdict {
   } else if (band.band === "quote_first" || (onContract && unpriced)) {
     kind = "quotes";
     reason = onContract ? `${cap(f.contract ?? "A contract")} covers this with no price on file, so the price comes by quote under that contract.${said ? ` ${Cost} is within what staff can order on one.` : ""}` : `Nothing here has a price on file, so quotes set one.`;
-    next.push(onContract ? `Send the quote request to ${f.supplier ?? "the supplier"}. It is drafted in the packet.` : "Send the drafted quote request to suppliers that sell it.", `With the price in hand: a P-card under ${usd(rules.quick_buy_limit)}, a purchase order above.`);
+    next.push(onContract ? `Send the quote request to ${f.supplier ?? "the supplier"}. It is drafted in the packet.` : "Send the drafted quote request to suppliers that sell it.", said && !said.ceiling && said.total >= rules.quick_buy_limit ? "With the price in hand, it goes on a purchase order." : `With the price in hand: a P-card under ${usd(rules.quick_buy_limit)}, a purchase order above.`);
   } else if (band.band === "quotes") {
     kind = "quotes";
     reason = `No contract covers this, and ${cost} is in the range that needs ${nQuotes}.${uncounted ? ` Agora hasn't read how many, so plan on ${countWord(rules.quotes_required)}, a typical number.` : ""}`;

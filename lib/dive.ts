@@ -397,7 +397,7 @@ export function diveSearch(db: Db, query: string, filters: DiveFilter[], opts: D
 /** The shortlist reordered by the model's fit verdicts, then cut to the 12 the page shows. What the buyer can use still
  * comes first (and, with no agency set, what any buyer can use); within that, products judged to fit come before
  * those that partly fit or weren't judged. Otherwise the rules' order stands. Products judged not to fit are set aside,
- * listed apart with their reasons, unless nothing else is left. */
+ * listed apart with their reasons, and never offered: when none fits, the shortlist is empty and has no price of its own. */
 export function applyFit(state: DiveState, fits: Map<string, { fit: FitVerdict; reason: string }>, anyone: boolean, show = 12): DiveState {
   const rank = (i: DiveItem) => (i.fit_verdict === "fits" ? 2 : i.fit_verdict === "no" ? 0 : 1);
   const items = state.items.map((i) => {
@@ -409,7 +409,7 @@ export function applyFit(state: DiveState, fits: Map<string, { fit: FitVerdict; 
     (a, b) => Number(b.usable) - Number(a.usable) || (anyone ? Number(a.state) - Number(b.state) : 0) || rank(b) - rank(a) || order.get(a.id)! - order.get(b.id)!,
   );
   const fitting = items.filter((i) => i.fit_verdict !== "no");
-  if (!fitting.length) return { ...state, items: items.slice(0, show), set_aside: [] };
+  if (!fitting.length && items.length) return { ...state, matched: 0, items: [], questions: [], price_range: null, pay_range: null, by_quote: [], set_aside: items };
   return { ...state, items: fitting.slice(0, show), set_aside: items.filter((i) => i.fit_verdict === "no") };
 }
 

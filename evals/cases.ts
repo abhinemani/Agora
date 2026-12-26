@@ -56,7 +56,7 @@ import type { Buyer, Policy, QuoteAnswer } from "../lib/types";
 import { notAPrice, offColumn } from "../lib/price-check";
 import { fitKey } from "../lib/dive-memo";
 import { gunzipSync } from "node:zlib";
-import { EXAMPLES, foldVariants, requestKind, sizeOf } from "../lib/front-door";
+import { EXAMPLES, foldVariants, offRamp, requestKind, sizeOf } from "../lib/front-door";
 import type { ContractAnswer, ContractBrief } from "../lib/docs";
 import type { Paperwork } from "../lib/paperwork";
 import { questionFor, words, type Brief, type Said } from "../lib/brief";
@@ -1072,6 +1072,18 @@ export const CASES: Case[] = [
         (v) => v.aside.some((h) => h.product_id === v.first) && !v.hits.some((h) => h.product_id === v.first) && v.hits.length > 0 && v.hits.every((h) => h.fit_verdict === "fits"),
       ),
     ],
+  },
+  {
+    id: "results-fit.guard.none-fit",
+    task: "dive_fit",
+    title: "When no product is what was asked for, neither page offers one or puts its price on the purchase",
+    canned: cannedFits(() => ({ fit: "no", reason: "Not what was asked" })),
+    run: () => inNewJersey(async () => {
+      const { state } = await A.dive({ need: "a police SUV, about $400,000" });
+      const { request } = await A.createRequest("a police SUV, about $400,000");
+      return { items: state.items.length, aside: state.set_aside?.length ?? 0, ramp: offRamp(state, 1, rulesFor(getDb(), getDb().session.buyer), 400_000), page: (await A.judgeResultProducts({ requestId: request.id })).catalog_products };
+    }),
+    expect: [is<{ items: number; aside: number; ramp: { total: { min: number } | null; recommended: string }; page: unknown }>("nothing offered, each one set aside, and the way out goes by $400,000", (v) => v.items === 0 && v.aside > 0 && v.ramp.total?.min === 400_000 && v.ramp.recommended === "solicitation" && v.page === null)],
   },
   {
     id: "results-fit.live.police-suv",

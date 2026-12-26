@@ -155,7 +155,7 @@ const CITY: EntityType[] = ["municipality"], COUNTY: EntityType[] = ["county"], 
 
 function researched(): Rule[] {
   return allStateRules().flatMap((s) => {
-    const base = { ...NOTHING, layer: "state" as const, how: "research" as const, status: "lead" as const, quote: null, source: { label: `${plainFlags(s.threshold_source)}, from Agora's 50-state research`, url: "/data", dated: STATE_RULES_RESEARCHED } };
+    const base = { ...NOTHING, layer: "state" as const, how: "research" as const, status: "lead" as const, quote: null, source: { label: `${plainFlags(s.threshold_source)}, from Agora's 50-state research`, url: "/data/coops#states", dated: STATE_RULES_RESEARCHED } };
     const at = (entity: EntityType[] | null) => ({ state: s.code, gov: null, entity, only: null });
     const one = (id: string, topic: Topic, name: string, text: string, entity: EntityType[] | null, fit: Fit): Rule => ({ ...base, id: `${s.code}-${id}`, key: `research:${s.code}-${id}`, reach: at(entity), topic, name, text: plainFlags(text), fit });
     return [

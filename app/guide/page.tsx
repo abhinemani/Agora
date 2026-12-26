@@ -376,7 +376,7 @@ export default function GuidePage() {
           <>
             <p>
               Everything real in Agora was published by a government or a co-op, and was collected between {date(insights.retrieved)} and {date(ci.oregon.retrieved)}. There are four bodies
-              of it: state contracts, co-op contracts, co-op member lists, and state law. The <Link href="/data" className={link}>co-op data page</Link> gives the full account of each, with
+              of it: state contracts, co-op contracts, co-op member lists, and state law. The <Link href="/data/coops" className={link}>co-op data page</Link> gives the full account of each, with
               its gaps.
             </p>
           </>
@@ -455,7 +455,7 @@ export default function GuidePage() {
         <h3 className="mt-8 text-ui-md font-bold text-ink">What state law allows</h3>
         <p className="mt-1 max-w-[72ex] text-ui-xs text-base-darker">
           A reading of all {rules.length} states&apos; cooperative purchasing statutes and bid thresholds, researched {date(STATE_RULES_RESEARCHED)}. These are research findings with their
-          source flags left on, not legal advice. The <Link href="/data#states" className={link}>full table</Link> is on the co-op data page.
+          source flags left on, not legal advice. The <Link href="/data/coops#states" className={link}>full table</Link> is on the co-op data page.
         </p>
 
         <h3 className="mt-8 text-ui-md font-bold text-ink">What is not real</h3>

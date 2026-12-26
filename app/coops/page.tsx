@@ -126,7 +126,7 @@ function CoopCard({ coop }: { coop: Coop }) {
           {coop.roster_count ? (
             <div className="mt-1 text-sm text-navy">
               {coop.roster_count.toLocaleString()} government{coop.roster_count === 1 ? "" : "s"} in the{" "}
-              <a href="/data" className="text-primary">
+              <a href="/data/coops" className="text-primary">
                 co-op directory
               </a>
               {coop.roster_retrieved ? `, retrieved ${new Date(`${coop.roster_retrieved}T12:00:00Z`).toLocaleDateString("en-US", { month: "long", day: "numeric", year: "numeric" })}` : ""}

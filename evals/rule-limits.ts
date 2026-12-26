@@ -497,7 +497,7 @@ export const RULE_LIMIT_CASES: Case[] = [
         (["municipality", "county", "school_district"] as const).flatMap((entity) => {
           const said = stateFigure(s.formal_bid, entity);
           const law = limitsFor({ state: s.code, name: `${s.state} government`, entity }, "");
-          if (said === null || !law?.steps.length || law.steps[0].url === "/data") return [];
+          if (said === null || !law?.steps.length || law.steps[0].url === "/data/coops#states") return [];
           const amounts = [...law.steps.flatMap((x) => [x.max, x.from ?? 0]), Number(/\$([\d,]+)/.exec(law.doubt ?? "")?.[1].replace(/,/g, "") ?? 0)];
           return amounts.some((n) => Math.abs(n - said) <= 1) ? [] : [`${s.code} ${entity}`];
         }),

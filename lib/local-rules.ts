@@ -409,7 +409,7 @@ export const STATE_LAW: Record<string, StateLaw[]> = {
   ],
 };
 
-const plain = (s: string) => s.toLowerCase().replace(/^(the )?(city and county|city|town|county) of /, "").replace(/[^a-z ]/g, "").replace(/\s+/g, " ").trim().replace(/^ft /, "fort ").replace(/ independent school district$/, " isd").replace(/ college district$/, " college");
+const plain = (s: string) => s.toLowerCase().replace(/ *\([^)]*\)/g, "").replace(/^(the )?(city and county|city|town|county) of /, "").replace(/[^a-z ]/g, "").replace(/\s+/g, " ").trim().replace(/^ft /, "fort ").replace(/ independent school district$/, " isd").replace(/ college district$/, " college");
 /** "Dallas County", and not "Denton County Transportation Authority". */
 const isCounty = (name: string) => /\bcounty\b/i.test(name) && !/^city and county/i.test(name) && !/\b(district|authority|college|hospital|library|department|office|isd|mud)\b/i.test(name);
 

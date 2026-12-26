@@ -165,18 +165,6 @@
   "ok-small-quotes": {
    "quotes": "some"
   },
-  "oks-fair": {
-   "quotes": 0
-  },
-  "oks-certified": {
-   "quotes": "some"
-  },
-  "ok-small-negotiated": {
-   "quotes": 0
-  },
-  "okk-small": {
-   "quotes": 0
-  },
   "wa-works-roster": {
    "quotes": "some",
    "later": [
@@ -759,6 +747,31 @@
    "counts": "Each contract",
    "moves": "2028-07-01"
   },
+  "txt-small": {
+   "quotes": 0,
+   "counts": "Everything in the contract"
+  },
+  "txt-county-small": {
+   "quotes": 0,
+   "counts": "Everything in the contract",
+   "before": {
+    "until": "2025-08-31",
+    "max": 49999.99,
+    "covers": "A county transit authority could negotiate a contract under $50,000 without sealed bids."
+   }
+  },
+  "oks-fair": {
+   "quotes": 0
+  },
+  "oks-certified": {
+   "quotes": "some"
+  },
+  "ok-small-negotiated": {
+   "quotes": 0
+  },
+  "okk-small": {
+   "quotes": 0
+  },
   "was-small": {
    "quotes": 0
   },
@@ -1262,6 +1275,18 @@
   "Only counties of 20,000 people or fewer with one public golf course": {
    "max": 20000,
    "purpose": true
+  },
+  "Only Dallas Area Rapid Transit and Trinity Metro, under chapter 452": {
+   "places": [
+    "Dallas Area Rapid Transit",
+    "Trinity Metro",
+    "Fort Worth Transportation Authority"
+   ]
+  },
+  "Only Denton County Transportation Authority, under chapter 460": {
+   "places": [
+    "Denton County Transportation Authority"
+   ]
   },
   "Only a one-time purchase finished within a year": {
    "purpose": true

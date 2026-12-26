@@ -3,7 +3,7 @@
 // Server only. Research, not legal advice.
 
 import data from "@/seed/rules/shared-routes.json";
-import { names } from "./buy-routes";
+import { lawRead, names } from "./buy-routes";
 import type { SharedFacts } from "./rule-map";
 import { kindOfThing } from "./things";
 import type { Who } from "./route-facts";
@@ -25,6 +25,8 @@ export interface LegalRoute {
   entities: EntityType[] | null;
   things: string[];
   status: "confirmed" | "lead";
+  /** The law's own words that bring special districts in. */
+  districts?: { quote: string; cite: string; file: string };
   /** What nobody has settled about it. */
   open: string | null;
 }
@@ -55,24 +57,27 @@ export const programOf = (state: string, key: string | null | undefined): Progra
 const COVERED = new Set<EntityType>(["municipality", "county", "school_district"]);
 
 /** Which of a state's legal routes are open to this government for this thing, for one program or for all. */
-export function lawsFor(who: Pick<Who, "state" | "entity">, item: string, program: Program | null = null): FittedLaw[] {
+export function lawsFor(who: Who, item: string, program: Program | null = null): FittedLaw[] {
   const kind = kindOfThing(item);
+  // A district is on firm ground once its own law is read and the sharing law names its kind.
+  const known = COVERED.has(who.entity) || lawRead(who);
   return legalRoutesOf(who.state)
-    .filter((r) => !program || program.routes.includes(r.id) || (r.id === "H" && !COVERED.has(who.entity)))
+    .filter((r) => !program || program.routes.includes(r.id) || (r.id === "H" && !known))
     .map((r) => {
       const put = (fit: FittedLaw["fit"], why: string) => ({ ...r, fit, why });
       if (r.entities && !r.entities.includes(who.entity)) return put("no", r.id === "C" ? "For cities only" : r.id === "G" ? "For school districts only" : "Not for this kind of agency");
+      if (r.id === "H" && known) return put("no", "Its own law has been read");
       if (r.status === "lead") return put("check", "Its own law hasn't been read");
-      if (!COVERED.has(who.entity)) return put("check", "Check it against the agency's own law");
+      if (!COVERED.has(who.entity) && !(known && who.entity === "special_district" && r.districts)) return put("check", "Check it against the agency's own law");
       if (r.buys === "goods" && item && kind !== "goods") return put("no", "Goods only");
-      if (r.things.length && item && !r.things.some((t) => names(t, item))) return put("no", "Technology only");
+      if (r.things.length && item && !r.things.some((t) => names(t, item))) return put("check", "The department's contracts are for technology, so ask whether this is on one");
       if (r.id === "D" && kind === "service") return put("check", "The law says “item”, so ask about a service");
       return program && !program.settled ? put("check", "Name the public agency that ran the bid") : put("yes", "Open to it");
     });
 }
 
 /** What ruleMap() needs to know about a shared contract: the legal routes still open, who ran the bid, and whether a fee is paid. */
-export function sharedFacts(who: Pick<Who, "state" | "entity">, item: string, programs: Program[], x: Partial<SharedFacts> = {}): SharedFacts {
+export function sharedFacts(who: Who, item: string, programs: Program[], x: Partial<SharedFacts> = {}): SharedFacts {
   const one = programs.length === 1 ? programs[0] : null;
   const open = [...new Set(programs.flatMap((p) => lawsFor(who, item, p).filter((l) => l.fit !== "no").map((l) => l.id)))];
   const all = <T,>(vs: T[]) => (vs.length && vs.every((v) => v === vs[0]) ? vs[0] : null);

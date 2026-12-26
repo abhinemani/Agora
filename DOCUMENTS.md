@@ -2,64 +2,64 @@
 
 The laws, codes, manuals, policies and contract papers Agora has collected, and the research done on them. Written by `npm run index:documents` from the README beside each set, so change those and run it again.
 
-**526 documents**, 331 of them read for a rule or a contract, and **35 research files**.
+**589 documents**, 438 of them read for a rule or a contract, and **35 research files**.
 
 What couldn't be stored, with its link and the reason, is under [Not kept here](seed/rules/source/README.md#not-kept-here).
 
 | Place | Documents | Used so far | Local governments |
 |---|---|---|---|
-| [Federal](#federal) | 15 | 8 | 0 |
-| [Alabama](#alabama) | 7 | 4 | 0 |
-| [Alaska](#alaska) | 10 | 3 | 0 |
-| [Arizona](#arizona) | 22 | 20 | 5 |
-| [Arkansas](#arkansas) | 19 | 15 | 1 |
-| [California](#california) | 5 | 1 | 2 |
-| [Colorado](#colorado) | 40 | 39 | 6 |
+| [Federal](#federal) | 17 | 14 | 0 |
+| [Alabama](#alabama) | 7 | 7 | 0 |
+| [Alaska](#alaska) | 10 | 4 | 0 |
+| [Arizona](#arizona) | 34 | 22 | 9 |
+| [Arkansas](#arkansas) | 19 | 18 | 1 |
+| [California](#california) | 5 | 3 | 2 |
+| [Colorado](#colorado) | 52 | 39 | 8 |
 | [Connecticut](#connecticut) | 6 | 3 | 0 |
-| [Delaware](#delaware) | 7 | 4 | 1 |
+| [Delaware](#delaware) | 7 | 5 | 1 |
 | [District of Columbia](#district-of-columbia) | 4 | 1 | 0 |
-| [Florida](#florida) | 4 | 1 | 0 |
-| [Georgia](#georgia) | 8 | 5 | 1 |
-| [Hawaii](#hawaii) | 8 | 1 | 0 |
-| [Idaho](#idaho) | 5 | 1 | 1 |
-| [Illinois](#illinois) | 9 | 5 | 0 |
-| [Indiana](#indiana) | 8 | 5 | 0 |
-| [Iowa](#iowa) | 19 | 17 | 1 |
-| [Kansas](#kansas) | 12 | 9 | 1 |
-| [Kentucky](#kentucky) | 7 | 5 | 0 |
-| [Louisiana](#louisiana) | 6 | 1 | 1 |
-| [Maine](#maine) | 3 | 0 | 0 |
-| [Maryland](#maryland) | 11 | 5 | 1 |
-| [Massachusetts](#massachusetts) | 4 | 0 | 0 |
-| [Michigan](#michigan) | 6 | 3 | 1 |
-| [Minnesota](#minnesota) | 7 | 1 | 0 |
-| [Mississippi](#mississippi) | 9 | 5 | 0 |
+| [Florida](#florida) | 4 | 3 | 0 |
+| [Georgia](#georgia) | 8 | 6 | 1 |
+| [Hawaii](#hawaii) | 8 | 5 | 0 |
+| [Idaho](#idaho) | 5 | 5 | 1 |
+| [Illinois](#illinois) | 9 | 7 | 0 |
+| [Indiana](#indiana) | 9 | 7 | 0 |
+| [Iowa](#iowa) | 19 | 19 | 1 |
+| [Kansas](#kansas) | 12 | 12 | 1 |
+| [Kentucky](#kentucky) | 7 | 6 | 0 |
+| [Louisiana](#louisiana) | 6 | 3 | 1 |
+| [Maine](#maine) | 3 | 3 | 0 |
+| [Maryland](#maryland) | 11 | 7 | 1 |
+| [Massachusetts](#massachusetts) | 4 | 1 | 0 |
+| [Michigan](#michigan) | 6 | 5 | 1 |
+| [Minnesota](#minnesota) | 7 | 4 | 0 |
+| [Mississippi](#mississippi) | 9 | 7 | 0 |
 | [Missouri](#missouri) | 1 | 0 | 0 |
-| [Montana](#montana) | 5 | 3 | 3 |
-| [Nebraska](#nebraska) | 3 | 1 | 0 |
+| [Montana](#montana) | 5 | 4 | 3 |
+| [Nebraska](#nebraska) | 3 | 3 | 0 |
 | [Nevada](#nevada) | 4 | 1 | 2 |
 | [New Hampshire](#new-hampshire) | 4 | 4 | 2 |
-| [New Jersey](#new-jersey) | 9 | 2 | 0 |
-| [New Mexico](#new-mexico) | 11 | 4 | 3 |
-| [New York](#new-york) | 6 | 1 | 0 |
-| [North Carolina](#north-carolina) | 3 | 0 | 0 |
-| [North Dakota](#north-dakota) | 18 | 16 | 0 |
-| [Ohio](#ohio) | 18 | 16 | 0 |
-| [Oklahoma](#oklahoma) | 16 | 12 | 2 |
-| [Oregon](#oregon) | 8 | 2 | 2 |
-| [Pennsylvania](#pennsylvania) | 13 | 7 | 1 |
+| [New Jersey](#new-jersey) | 9 | 3 | 0 |
+| [New Mexico](#new-mexico) | 11 | 5 | 3 |
+| [New York](#new-york) | 6 | 2 | 0 |
+| [North Carolina](#north-carolina) | 3 | 3 | 0 |
+| [North Dakota](#north-dakota) | 18 | 18 | 0 |
+| [Ohio](#ohio) | 18 | 18 | 0 |
+| [Oklahoma](#oklahoma) | 16 | 13 | 2 |
+| [Oregon](#oregon) | 8 | 5 | 2 |
+| [Pennsylvania](#pennsylvania) | 13 | 8 | 1 |
 | [Puerto Rico](#puerto-rico) | 4 | 3 | 0 |
-| [Rhode Island](#rhode-island) | 3 | 0 | 0 |
-| [South Carolina](#south-carolina) | 5 | 2 | 2 |
-| [South Dakota](#south-dakota) | 2 | 0 | 0 |
-| [Tennessee](#tennessee) | 9 | 7 | 1 |
-| [Texas](#texas) | 60 | 59 | 13 |
-| [Utah](#utah) | 9 | 4 | 1 |
+| [Rhode Island](#rhode-island) | 3 | 2 | 0 |
+| [South Carolina](#south-carolina) | 5 | 3 | 2 |
+| [South Dakota](#south-dakota) | 2 | 2 | 0 |
+| [Tennessee](#tennessee) | 9 | 9 | 1 |
+| [Texas](#texas) | 96 | 64 | 20 |
+| [Utah](#utah) | 9 | 7 | 1 |
 | [Vermont](#vermont) | 2 | 2 | 0 |
-| [Virginia](#virginia) | 5 | 1 | 1 |
-| [Washington](#washington) | 13 | 1 | 1 |
-| [West Virginia](#west-virginia) | 11 | 1 | 0 |
-| [Wisconsin](#wisconsin) | 12 | 10 | 0 |
+| [Virginia](#virginia) | 5 | 4 | 1 |
+| [Washington](#washington) | 13 | 8 | 1 |
+| [West Virginia](#west-virginia) | 11 | 10 | 0 |
+| [Wisconsin](#wisconsin) | 12 | 11 | 0 |
 | [Wyoming](#wyoming) | 11 | 10 | 1 |
 
 ## Research and analysis
@@ -113,24 +113,26 @@ What each file is, who made it and how far to trust it: [research/README.md](res
 - [Federal: 2 CFR 200, Procurement standards 200.317 to 200.327 (2026)](seed/rules/source/us-2-cfr-200-procurement-standards-200-317-to-200-327-2026.pdf) ([official source](https://www.govinfo.gov/content/pkg/CFR-2026-title2-vol01/pdf/CFR-2026-title2-vol01-part200-subpartD-subjectgroup-id370.pdf))
 - [Federal: 2 CFR 200, Uniform Guidance full Part 200 (2026)](seed/rules/source/us-2-cfr-200-uniform-guidance-full-part-200-2026.pdf) ([official source](https://www.govinfo.gov/content/pkg/CFR-2026-title2-vol01/pdf/CFR-2026-title2-vol01-part200.pdf))
 - [Federal: 23 CFR 172, Engineering and design services procurement (2025)](seed/rules/source/us-23-cfr-172-engineering-and-design-services-procurement-2025.pdf) ([official source](https://www.govinfo.gov/content/pkg/CFR-2025-title23-vol1/pdf/CFR-2025-title23-vol1-part172.pdf))
-- [Federal: 23 CFR 635 Subpart A, Highway construction contract procedures (2025)](seed/rules/source/us-23-cfr-635-subpart-highway-construction-contract-procedures-2025.pdf) ([official source](https://www.govinfo.gov/content/pkg/CFR-2025-title23-vol1/pdf/CFR-2025-title23-vol1-part635-subpartA.pdf)). Not yet used by a rule
+- [Federal: 23 CFR 635 Subpart A, Highway construction contract procedures (2025)](seed/rules/source/us-23-cfr-635-subpart-highway-construction-contract-procedures-2025.pdf) ([official source](https://www.govinfo.gov/content/pkg/CFR-2025-title23-vol1/pdf/CFR-2025-title23-vol1-part635-subpartA.pdf))
 - [Federal: FEMA, Contract Provisions Guide (2024)](seed/rules/source/us-fema-contract-provisions-guide-2024.pdf) ([official source](https://www.fema.gov/sites/default/files/documents/fema_gpd_contract-provisions-guide_fy24.pdf)). Not yet used by a rule
 - [Federal: FEMA, Information Bulletin 552 purchasing threshold increases (2025)](seed/rules/source/us-fema-information-bulletin-552-purchasing-threshold-increases-2025.pdf) ([official source](https://www.fema.gov/sites/default/files/documents/fema_gpd_ib_552_purchasing_threshold_increases.pdf)). Not yet used by a rule
-- [Federal: FEMA, PDAT Field Manual (2021)](seed/rules/source/us-fema-pdat-field-manual-2021.pdf) ([official source](https://www.fema.gov/sites/default/files/documents/fema_PDAT-field-manual_102021.pdf)). Not yet used by a rule
+- [Federal: FEMA, PDAT Field Manual (2021)](seed/rules/source/us-fema-pdat-field-manual-2021.pdf) ([official source](https://www.fema.gov/sites/default/files/documents/fema_PDAT-field-manual_102021.pdf))
 - [Federal: FEMA, Procurement Under Grants Policy Guide (2026)](seed/rules/source/us-fema-procurement-under-grants-policy-guide-2026.pdf) ([official source](https://www.fema.gov/sites/default/files/documents/fema_gpd_procurement-under-grants-policy-guide_fiscal-year-2026.pdf))
+- [Federal Transit Administration, Circular 4220.1G, Third Party Contracting Guidance (January 17, 2025). Saved by a person: the site turns automated readers away. Rests on it: US-FTA-01](seed/rules/source/us-fta-circular-4220-1g-2025.pdf) ([official source](https://www.transit.dot.gov/regulations-and-guidance/fta-circulars/third-party-contracting-guidance))
+- [Federal Transit Administration, notice moving the circular's start to March 20, 2025, 90 Fed. Reg. 9492 (February 12, 2025)](seed/rules/source/us-fta-circular-delay-2025.pdf) ([official source](https://www.govinfo.gov/content/pkg/FR-2025-02-12/pdf/2025-02519.pdf))
 - [Federal Transit Administration, notice on its procurement circular, 90 Fed. Reg. 4845 (January 16, 2025); that page only](seed/rules/source/us-fta-circulars-notice-2025.pdf) ([official source](https://www.govinfo.gov/content/pkg/FR-2025-01-16/pdf/2025-00992.pdf))
-- [Federal: HUD, Notice PIH 2026-08 procurement thresholds for tribal grantees (2026)](seed/rules/source/us-hud-notice-pih-2026-08-procurement-thresholds-for-tribal.pdf) ([official source](https://www.hud.gov/sites/default/files/hudclips/documents/PIH-2026-08.pdf)). Not yet used by a rule
+- [Federal: HUD, Notice PIH 2026-08 procurement thresholds for tribal grantees (2026)](seed/rules/source/us-hud-notice-pih-2026-08-procurement-thresholds-for-tribal.pdf) ([official source](https://www.hud.gov/sites/default/files/hudclips/documents/PIH-2026-08.pdf))
 - [Federal: HUD, Procurement Handbook for Public Housing Agencies 7460.8 Rev 3 (2026)](seed/rules/source/us-hud-procurement-handbook-for-public-housing-agencies-7460-8-2026.pdf) ([official source](https://www.hud.gov/sites/default/files/documents/PHA-Procurement-Handbook.pdf))
-- [Federal: Office of Management and Budget, 2024 Uniform Guidance revision Federal Register (2024)](seed/rules/source/us-management-budget-2024-uniform-guidance-revision-federal-register.pdf) ([official source](https://govinfo.gov/content/pkg/FR-2024-04-22/pdf/2024-07496.pdf)). Not yet used by a rule
+- [Federal: Office of Management and Budget, 2024 Uniform Guidance revision Federal Register (2024)](seed/rules/source/us-management-budget-2024-uniform-guidance-revision-federal-register.pdf) ([official source](https://govinfo.gov/content/pkg/FR-2024-04-22/pdf/2024-07496.pdf))
 - [Federal: Federal Register, Acquisition threshold inflation adjustment final rule August 27 2025 (2025)](seed/rules/source/us-register-acquisition-threshold-inflation-adjustment-final-rule-august-27-2025.pdf) ([official source](https://www.govinfo.gov/content/pkg/FR-2025-08-27/pdf/2025-16412.pdf)). Not yet used by a rule
 
 ## Alabama
 
 - [Code of Alabama, Title 39, Chapter 2 (39-2-1 to 39-2-14)](seed/rules/source/al-code-39-2.pdf) ([official source](https://alaleg.gov/code-of-alabama))
 - [Code of Alabama, Title 41, Chapter 16, Article 3 (41-16-50 to 41-16-63)](seed/rules/source/al-code-41-16-art-3.pdf) ([official source](https://alaleg.gov/code-of-alabama))
-- [Alabama: Alabama Department of Examiners of Public Accounts, Competitive bid and public works law manual for counties and local entities, includes joint purchasing (2025)](seed/rules/source/al-examiners-bid-law-manual-local-entities-2025.pdf) ([official source](https://alaleg.gov/files/pdf/eopa/publications/county-local-bid.pdf)). Not yet used by a rule
-- [Alabama: Alabama Department of Examiners of Public Accounts, Competitive bid and public works law manual for state entities (2025)](seed/rules/source/al-examiners-bid-law-manual-state-entities-2025.pdf) ([official source](https://alaleg.gov/files/pdf/eopa/publications/State-Competitive-Bid.pdf)). Not yet used by a rule
-- [Alabama: Alabama Department of Finance, State procurement rules chapter 355-4-3 methods of procurement (2026)](seed/rules/source/al-finance-state-procurement-rules-chapter-355-4-3-methods-2026.pdf) ([official source](https://admincode.alaleg.gov/api/chapter/355-4-3)). Not yet used by a rule
+- [Alabama: Alabama Department of Examiners of Public Accounts, Competitive bid and public works law manual for counties and local entities, includes joint purchasing (2025)](seed/rules/source/al-examiners-bid-law-manual-local-entities-2025.pdf) ([official source](https://alaleg.gov/files/pdf/eopa/publications/county-local-bid.pdf))
+- [Alabama: Alabama Department of Examiners of Public Accounts, Competitive bid and public works law manual for state entities (2025)](seed/rules/source/al-examiners-bid-law-manual-state-entities-2025.pdf) ([official source](https://alaleg.gov/files/pdf/eopa/publications/State-Competitive-Bid.pdf))
+- [Alabama: Alabama Department of Finance, State procurement rules chapter 355-4-3 methods of procurement (2026)](seed/rules/source/al-finance-state-procurement-rules-chapter-355-4-3-methods-2026.pdf) ([official source](https://admincode.alaleg.gov/api/chapter/355-4-3))
 - [Alabama Senate Bill 196 (2026), enrolled](seed/rules/source/al-sb-196-2026.pdf) ([official source](https://alison.legislature.state.al.us/files/pdf/SearchableInstruments/2026RS/SB196-enr.pdf))
 - [Alabama Senate Bill 75 (2026), a floor amendment](seed/rules/source/al-sb-75-2026-amendment.pdf) ([official source](https://alison.legislature.state.al.us/files/pdf/SearchableInstruments/2026RS/SL6QB75-1.pdf))
 
@@ -140,7 +142,7 @@ What each file is, who made it and how far to trust it: [research/README.md](res
 - [Alaska: Department of Administration, Formal Procurement Matrix (no date seen)](seed/rules/source/ak-administration-formal-procurement-matrix.pdf) ([official source](https://oppm.doa.alaska.gov/media/1448/formalmatrix.pdf)). Not yet used by a rule
 - [Alaska: Department of Administration, Procurement Information Messages, current (no date seen)](seed/rules/source/ak-administration-procurement-information-messages-current.pdf) ([official source](https://oppm.doa.alaska.gov/media/1751/current-pims.pdf)). Not yet used by a rule
 - [Alaska: Department of Administration, Public Procurement Manual Level 1 (2024)](seed/rules/source/ak-administration-public-procurement-manual-level-1-2024.pdf) ([official source](https://oppm.doa.alaska.gov/media/1531/alaska_public_procurement_manual_level_i.pdf)). Not yet used by a rule
-- [Alaska: Department of Administration, Public Procurement Manual Level 2 (2024)](seed/rules/source/ak-administration-public-procurement-manual-level-2-2024.pdf) ([official source](https://oppm.doa.alaska.gov/media/1529/alaska_public_procurement_manual_level_ii.pdf)). Not yet used by a rule
+- [Alaska: Department of Administration, Public Procurement Manual Level 2 (2024)](seed/rules/source/ak-administration-public-procurement-manual-level-2-2024.pdf) ([official source](https://oppm.doa.alaska.gov/media/1529/alaska_public_procurement_manual_level_ii.pdf))
 - [Alaska: Department of Administration, Public Procurement Manual Level 3 (2024)](seed/rules/source/ak-administration-public-procurement-manual-level-3-2024.pdf) ([official source](https://oppm.doa.alaska.gov/media/1530/alaska_public_procurement_manual_level_iii.pdf)). Not yet used by a rule
 - [Alaska: Department of Administration, Small Procurement Matrix of dollar limits (2024)](seed/rules/source/ak-administration-small-procurement-matrix-of-dollar-limits-2024.pdf) ([official source](https://oppm.doa.alaska.gov/media/1455/smallmatrix.pdf)). Not yet used by a rule
 - [**OLD: amendments through 2014, so check for a newer one.** Alaska: Department of Administration, State Procurement Regulations 2 AAC 12, agency copy with amendments through 2014 (2014)](seed/rules/source/ak-administration-state-procurement-regulations-2-aac-12-agency-copy-2014.pdf) ([official source](https://ssoa.doa.alaska.gov/media/1447/purchasing-regulations-2-aac-12.pdf)). Not yet used by a rule
@@ -150,6 +152,14 @@ What each file is, who made it and how far to trust it: [research/README.md](res
 ## Arizona
 
 - [Arizona: Arizona Auditor General, Uniform System of Financial Records for Arizona School Districts, includes purchasing rules (2026)](seed/rules/source/az-auditor-general-uniform-system-of-financial-records-for-arizona-school-2026.pdf) ([official source](https://www.azauditor.gov/sites/default/files/2026-06/USFR63025_0_0.pdf))
+- [Arizona, Phoenix: Housing Authority of Maricopa County, board minutes (2025)](seed/rules/source/az-maricopa-county-housing-authority-minutes-2025.pdf) ([official source](https://maricopahousing.org/wp-content/uploads/2025/12/2025-Archived-BOC-Minutes.pdf)). Not yet used by a rule
+- [Arizona: Auditor General, school districts' financial records compliance questionnaire (fiscal year 2025)](seed/rules/source/az-usfr-compliance-questionnaire-2025.pdf) ([official source](https://www.azauditor.gov/sites/default/files/2025-09/FY_2025_USFR_Compliance_Questionnaire.pdf)). Not yet used by a rule
+- [Arizona: Auditor General, Uniform System of Financial Records for school districts (June 30, 2026)](seed/rules/source/az-usfr-manual-2026.pdf) ([official source](https://www.azauditor.gov/sites/default/files/2026-10/USFR_Issued_63026_0.pdf)). Not yet used by a rule
+- [Arizona, Phoenix: Valleywise Health, Procurement Code (August 2026)](seed/rules/source/az-valleywise-procurement-code-2026.pdf) ([official source](https://valleywisehealth.org/wp-content/uploads/2026/08/Valleywise-Health-Procurement-Code.pdf)). Not yet used by a rule
+
+### City of Casa Grande
+
+- [Arizona, Phoenix: City of Casa Grande, invitation for bids 1054-26-CG](seed/rules/source/az-casa-grande-ifb-1054-26.pdf) ([official source](https://casagrandeaz.gov/DocumentCenter/View/5073/Firework-Display-IFB-1054-26-CG-Final?bidId=)). Not yet used by a rule
 
 ### City of Glendale
 
@@ -161,6 +171,9 @@ What each file is, who made it and how far to trust it: [research/README.md](res
 
 ### City of Phoenix
 
+- [Arizona, Phoenix: Phoenix-Mesa Gateway Airport Authority, Procurement Policy](seed/rules/source/az-mesa-gateway-airport-procurement-policy.pdf) ([official source](https://www.gatewayairport.com/wp-content/uploads/2026/07/procurement_policy.pdf)). Not yet used by a rule
+- [Arizona, Phoenix: City of Phoenix, council agenda (March 4, 2026)](seed/rules/source/az-phoenix-council-agenda-2026-03-04.pdf) ([official source](https://www.phoenix.gov/content/dam/phoenix/cityclerksite/city-council-meeting-files/2026/3-4-26%20Formal%20Agenda%20-FINAL.pdf)). Not yet used by a rule
+- [Arizona, Phoenix: City of Phoenix, annual financial report (fiscal year 2024)](seed/rules/source/az-phoenix-financial-report-2024.pdf) ([official source](https://www.phoenix.gov/content/dam/phoenix/financesite/documents/acfr/2024PHXACFRFinalOnlineRS.pdf)). Not yet used by a rule
 - [Phoenix City Charter, chapter IV, section 12](seed/rules/source/phoenix-charter-4-12.pdf) ([official source](https://phoenix.municipal.codes/Charter/IV_Sec12))
 - [Phoenix City Code, § 2-4](seed/rules/source/phoenix-city-code-2-4.pdf) ([official source](https://phoenix.municipal.codes/CC/2-4))
 - [Phoenix City Code, § 43-10](seed/rules/source/phoenix-city-code-43-10.pdf) ([official source](https://phoenix.municipal.codes/CC/43-10))
@@ -174,18 +187,31 @@ What each file is, who made it and how far to trust it: [research/README.md](res
 
 ### City of Scottsdale
 
+- [Arizona, Phoenix: City of Scottsdale, Procurement Code, rules and procedures](seed/rules/source/az-scottsdale-procurement-code-full.pdf) ([official source](https://www.scottsdaleaz.gov/docs/default-source/scottsdaleaz/purchasing/procurement-code.pdf?sfvrsn=15946287_2)). Not yet used by a rule
 - [Arizona, Phoenix: City of Scottsdale, Procurement Code (no date seen)](seed/rules/source/az-scottsdale-procurement-code.pdf) ([official source](https://ww2.scottsdaleaz.gov/Assets/ScottsdaleAZ/Purchasing/Procurement+Code.pdf))
+
+### Deer Valley Unified School District
+
+- [Arizona, Phoenix: Deer Valley Unified School District, financial records questionnaire (fiscal year 2021)](seed/rules/source/az-deer-valley-usfr-questionnaire-2021.pdf) ([official source](https://resources.finalsite.net/images/v1733168455/dvusdorg/avleugo4syc3gz4ipwmg/DeerValleyUSDUSFRCQ211.pdf)). Not yet used by a rule
+
+### Dysart Unified School District
+
+- [Arizona, Phoenix: Dysart Unified School District, How to Do Business (May 9, 2024)](seed/rules/source/az-dysart-how-to-do-business-2024.pdf) ([official source](https://dysart.org/cms/uploads/files/35/How%20to%20do%20Business%20with%20DUSD%205.9.24.pdf)). Not yet used by a rule
 
 ### Maricopa County
 
-- [Arizona, Phoenix: Maricopa County, Procurement Code Article 1 General Provisions (no date seen)](seed/rules/source/az-maricopa-county-procurement-code-article-1-general-provisions.pdf) ([official source](https://www.maricopa.gov/DocumentCenter/View/29805)). Not yet used by a rule
+- [Arizona, Phoenix: Maricopa County, Procurement Code Article 1 General Provisions (no date seen)](seed/rules/source/az-maricopa-county-procurement-code-article-1-general-provisions.pdf) ([official source](https://www.maricopa.gov/DocumentCenter/View/29805))
 - [Arizona, Phoenix: Maricopa County, Procurement Code Article 10 Intergovernmental Procurement (no date seen)](seed/rules/source/az-maricopa-county-procurement-code-article-10-intergovernmental-procurement.pdf) ([official source](https://www.maricopa.gov/DocumentCenter/View/6516))
 - [Arizona, Phoenix: Maricopa County, Procurement Code Article 2 Procurement Organization (no date seen)](seed/rules/source/az-maricopa-county-procurement-code-article-2-procurement-organization.pdf) ([official source](https://www.maricopa.gov/DocumentCenter/View/6508))
-- [Arizona, Phoenix: Maricopa County, Procurement Code Article 3 Operating Procedures (no date seen)](seed/rules/source/az-maricopa-county-procurement-code-article-3-operating-procedures.pdf) ([official source](https://www.maricopa.gov/DocumentCenter/View/41107)). Not yet used by a rule
+- [Arizona, Phoenix: Maricopa County, Procurement Code Article 3 Operating Procedures (no date seen)](seed/rules/source/az-maricopa-county-procurement-code-article-3-operating-procedures.pdf) ([official source](https://www.maricopa.gov/DocumentCenter/View/41107))
 - [Arizona, Phoenix: Maricopa County, Procurement Code Article 3 Source Selection and Contract Award (no date seen)](seed/rules/source/az-maricopa-county-procurement-code-article-3-source-selection-and-contract.pdf) ([official source](https://www.maricopa.gov/DocumentCenter/View/6509))
 - [Arizona, Phoenix: Maricopa County, Procurement Code Article 5 Construction (no date seen)](seed/rules/source/az-maricopa-county-procurement-code-article-5-construction.pdf) ([official source](https://www.maricopa.gov/DocumentCenter/View/6511))
 - [Maricopa County Procurement Code, Article 5 Procedures Manual, July 2024](seed/rules/source/maricopa-county-procedures-manual-2024.pdf) ([official source](https://www.maricopa.gov/DocumentCenter/View/41108/OPS-Article-5-Operating-Procedures-PDF?bidId=))
 - [Maricopa County Procurement Code, revised February 24, 2021](seed/rules/source/maricopa-county-procurement-code-2021.pdf) ([official source](https://www.maricopa.gov/DocumentCenter/View/8358/Maricopa-County-Procurement-Code-PDF))
+
+### Maricopa County Community College District
+
+- [Arizona, Phoenix: Maricopa County Community College District, Purchasing Procedures Manual (January 13, 2026)](seed/rules/source/az-maricopa-colleges-purchasing-procedures-2026.pdf) ([official source](https://procurement.maricopa.edu/sites/default/files/documents/pb-fft-file/purchasing-procedures-manual-1132026.pdf)). Not yet used by a rule
 
 ## Arkansas
 
@@ -204,9 +230,9 @@ What each file is, who made it and how far to trust it: [research/README.md](res
 - [Arkansas Office of State Procurement, procurement laws and rules, 2026](seed/rules/source/ar-osp.pdf) ([official source](https://sas.arkansas.gov/wp-content/uploads/Procurement-Laws-and-Rules-Compilation-2026v.pdf))
 - [Arkansas Legislative Audit, Preparing for a Legislative Audit, December 2025](seed/rules/source/ar-preparing-for-audit-2025.pdf) ([official source](https://arklegaudit.gov/docs/Prep_For_Audit.pdf))
 - [Arkansas Department of Education, Tier 1 school finance guide, 2026-2027](seed/rules/source/ar-school-finance-guide-2026-27.pdf) ([official source](https://dese.ade.arkansas.gov/Files/Tier_I_Resource_Guide_for_2026-2027_FAS.pdf))
-- [Arkansas: Arkansas Office of State Procurement, Cooperative procurement policy (2025)](seed/rules/source/ar-state-procurement-cooperative-procurement-policy-2025.pdf) ([official source](https://sas.arkansas.gov/wp-content/uploads/OSP-Policy-Cooperative-Procurements-081925.pdf)). Not yet used by a rule
-- [Arkansas: Arkansas Office of State Procurement, Office of State Procurement rules 19 CAR part 1 (2026)](seed/rules/source/ar-state-procurement-office-of-state-procurement-rules-19-car-part-2026.pdf) ([official source](https://sas.arkansas.gov/wp-content/uploads/FINAL.-Procurement-19CARpt.1-OSP.pdf)). Not yet used by a rule
-- [Arkansas: Arkansas Office of State Procurement, Procurement thresholds (2025)](seed/rules/source/ar-state-procurement-procurement-thresholds-2025.pdf) ([official source](https://sas.arkansas.gov/wp-content/uploads/Procurement-Thresholds-070725.pdf)). Not yet used by a rule
+- [Arkansas: Arkansas Office of State Procurement, Cooperative procurement policy (2025)](seed/rules/source/ar-state-procurement-cooperative-procurement-policy-2025.pdf) ([official source](https://sas.arkansas.gov/wp-content/uploads/OSP-Policy-Cooperative-Procurements-081925.pdf))
+- [Arkansas: Arkansas Office of State Procurement, Office of State Procurement rules 19 CAR part 1 (2026)](seed/rules/source/ar-state-procurement-office-of-state-procurement-rules-19-car-part-2026.pdf) ([official source](https://sas.arkansas.gov/wp-content/uploads/FINAL.-Procurement-19CARpt.1-OSP.pdf))
+- [Arkansas: Arkansas Office of State Procurement, Procurement thresholds (2025)](seed/rules/source/ar-state-procurement-procurement-thresholds-2025.pdf) ([official source](https://sas.arkansas.gov/wp-content/uploads/Procurement-Thresholds-070725.pdf))
 
 ### City of Little Rock
 
@@ -216,7 +242,7 @@ What each file is, who made it and how far to trust it: [research/README.md](res
 
 - [**OLD: dated 2016, so check for a newer one.** California, Los Angeles: County of Los Angeles, Purchasing Policy A-0300 Departmental Authority and dollar limits (2016)](seed/rules/source/ca-county-los-angeles-purchasing-policy-a-0300-departmental-authority-and-dollar-2016.pdf) ([official source](https://doingbusiness.lacounty.gov/wp-content/uploads/2018/01/A-0300.pdf)). Not yet used by a rule
 - [**OLD: dated 2004, so check for a newer one.** California, Los Angeles: County of Los Angeles, Purchasing Policy M-1100 Bid Protest (2004)](seed/rules/source/ca-county-los-angeles-purchasing-policy-m-1100-bid-protest-2004.pdf) ([official source](https://doingbusiness.lacounty.gov/wp-content/uploads/2018/01/M-1100.pdf)). Not yet used by a rule
-- [California: State Controller CUCCAC, Uniform Construction Cost Accounting Manual for local agencies, 2025 edition, copy on City of Ojai site (2025)](seed/rules/source/ca-state-controller-cuccac-uniform-construction-cost-accounting-manual-for-local-agencies-2025.pdf) ([official source](https://ojai.ca.gov/DocumentCenter/View/2715/cuccac-manual-2025-edition)). Not yet used by a rule
+- [California: State Controller CUCCAC, Uniform Construction Cost Accounting Manual for local agencies, 2025 edition, copy on City of Ojai site (2025)](seed/rules/source/ca-state-controller-cuccac-uniform-construction-cost-accounting-manual-for-local-agencies-2025.pdf) ([official source](https://ojai.ca.gov/DocumentCenter/View/2715/cuccac-manual-2025-edition))
 
 ### City of San Diego
 
@@ -224,7 +250,7 @@ What each file is, who made it and how far to trust it: [research/README.md](res
 
 ### Los Angeles County
 
-- [California: Los Angeles County Office of Education, School Bid Threshold Bulletin 7088 (no date seen)](seed/rules/source/ca-los-angeles-county-education-school-bid-threshold-bulletin-7088.pdf) ([official source](https://www.lacoe.edu/content/dam/lacoeedu/bulletin/7088.pdf)). Not yet used by a rule
+- [California: Los Angeles County Office of Education, School Bid Threshold Bulletin 7088 (no date seen)](seed/rules/source/ca-los-angeles-county-education-school-bid-threshold-bulletin-7088.pdf) ([official source](https://www.lacoe.edu/content/dam/lacoeedu/bulletin/7088.pdf))
 
 ## Colorado
 
@@ -245,7 +271,14 @@ What each file is, who made it and how far to trust it: [research/README.md](res
 - [Colorado Revised Statutes 2024, title 31 (Government, municipal)](seed/rules/source/co-crs-title-31-2024.pdf) ([official source](https://content.leg.colorado.gov/sites/default/files/images/olls/crs2024-title-31.pdf))
 - [Colorado Revised Statutes 2024, title 38 (Property)](seed/rules/source/co-crs-title-38-2024.pdf) ([official source](https://content.leg.colorado.gov/sites/default/files/images/olls/crs2024-title-38.pdf))
 - [Colorado Revised Statutes 2024, title 43 (Transportation)](seed/rules/source/co-crs-title-43-2024.pdf) ([official source](https://content.leg.colorado.gov/sites/default/files/images/olls/crs2024-title-43.pdf))
+- [Colorado, Denver: Highlands Ranch Water, 2025 adopted budget](seed/rules/source/co-highlands-ranch-water-budget-2025.pdf) ([official source](https://www.highlandsranchwater.org/files/28d394740/HRWSD+2025+ADOPTED+BUDGET.pdf)). Not yet used by a rule
+- [Colorado, Denver: Jeffco Public Schools, Doing Business with Jeffco Public Schools](seed/rules/source/co-jeffco-public-schools-doing-business.pdf) ([official source](https://resources.finalsite.net/images/v1703954868/jeffcopublicschoolsorg/wrogg2kfpvgkvidb6chv/doing-business-with-jeffco-public-schools.pdf)). Not yet used by a rule
 - [Colorado Legislative Council, Local Government Handbook, 2023](seed/rules/source/co-local-government-handbook-2023.pdf) ([official source](https://content.leg.colorado.gov/sites/default/files/local_gov_hb_web_0.pdf))
+- [Colorado, Denver: Metro Water Recovery, board minutes (November 18, 2025)](seed/rules/source/co-metro-water-recovery-minutes-2025-11-18.pdf) ([official source](https://www.metrowaterrecovery.com/wp-content/uploads/2025/12/November-18-2025.pdf)). Not yet used by a rule
+- [Colorado, Denver: Mile High Flood District, prequalified contractor information sheet](seed/rules/source/co-mile-high-flood-contractor-sheet.pdf) ([official source](https://www.mhfd.org/files/92bff9bfa/Prequalified+Contractor+Information+Sheet.pdf)). Not yet used by a rule
+- [Colorado, Denver: Regional Transportation District, Resolution 10 of 2022, who can approve purchases](seed/rules/source/co-rtd-resolution-10-2022.pdf) ([official source](https://cdn.rtd-denver.com/image/upload/v1727116932/2022-010_Amended_and_Restated_Delegation_of_Authority_and_Competative_Selection_kmwjh9.pdf)). Not yet used by a rule
+- [Colorado, Denver: South Metro Fire Rescue, special meeting packet with Resolution 2025-13 (November 17, 2025)](seed/rules/source/co-south-metro-fire-packet-2025-11-17.pdf) ([official source](https://www.southmetro.org/files/9c3fb7ea8/11:17:25+Special+Meeting+Packet.pdf)). Not yet used by a rule
+- [Colorado, Denver: West Metro Fire Protection District, 2027 proposed budget](seed/rules/source/co-west-metro-fire-proposed-budget-2027.pdf) ([official source](https://www.westmetrofire.org/files/22f573976/WMFR+2027+Proposed+Budget.pdf)). Not yet used by a rule
 - [The Word file from the code site that `denver-code-20-61-to-20-69.pdf` was made from](seed/rules/source/denver-code-20-61-to-20-69.docx) ([official source](https://library.municode.com/co/denver/codes/code_of_ordinances?nodeId=TITIIREMUCO_CH20FI_ARTIVCOPUCO_DIV2PU))
 
 ### Adams County
@@ -258,6 +291,8 @@ What each file is, who made it and how far to trust it: [research/README.md](res
 
 ### City and County of Denver
 
+- [Colorado, Denver: Denver Health and Hospital Authority, Methods of Purchasing](seed/rules/source/co-denver-health-methods-of-purchasing.pdf) ([official source](https://www.denverhealth.org/-/media/files/about/for-vendors/2023/methods-of-purchasing)). Not yet used by a rule
+- [Colorado, Denver: Denver Regional Council of Governments, fiscal policy](seed/rules/source/co-drcog-fiscal-policy.pdf) ([official source](https://cognizance.drcog.org/sites/default/files/resources/AAF-POLICY-FISCAL-23-02-27-V1.pdf)). Not yet used by a rule
 - [Denver Code of Ordinances, §§ 20-61 to 20-69. Converted from the Word file the code site offers](seed/rules/source/denver-code-20-61-to-20-69.pdf) ([official source](https://library.municode.com/co/denver/codes/code_of_ordinances?nodeId=TITIIREMUCO_CH20FI_ARTIVCOPUCO_DIV2PU))
 - [Denver Code of Ordinances, chapter 20 (from § 20-64.5)](seed/rules/source/denver-code-ch-20.pdf) ([official source](https://library.municode.com/co/denver/codes/code_of_ordinances))
 - [Denver Executive Order 8, November 18, 2025](seed/rules/source/denver-executive-order-8-2025.pdf) ([official source](https://www.denvergov.org/files/assets/public/v/1/executive-orders/documents/xo8_executed-11.18.2025.pdf))
@@ -278,14 +313,23 @@ What each file is, who made it and how far to trust it: [research/README.md](res
 - [City of Aurora, purchasing policy (BPM 2-08), January 31, 2024](seed/rules/source/aurora-purchasing-policy-2024.pdf) ([official source](https://cdnsm5-hosted.civiclive.com/UserFiles/Servers/Server_1881137/File/Business%20Services/Purchasing%20Services/WCAG_BPM%202-08%20Purchasing%20Policy%20Effective%2001%2031%202024.pdf))
 - [**REPLACED by the January 2024 edition, which the rules use.** Colorado, Denver: City of Aurora, Purchasing Policy BPM 2-08 (2022)](seed/rules/source/co-aurora-purchasing-policy-bpm-2-08-2022.pdf) ([official source](https://Auroragov.org/UserFiles/Servers/Server_1881137/Image/Departments/Internal%20Services%20and%20Human%20Resources/BPM%202-08%20Purchasing%20Policy%20Effective%2009%2030%202022.pdf)). Not yet used by a rule
 
+### City of Northglenn
+
+- [Colorado, Denver: City of Northglenn, Purchasing Policy, with Resolution CR-184](seed/rules/source/co-northglenn-purchasing-policy-cr-184.pdf) ([official source](https://webdocs.northglenn.org/file/94602/packet/Cr-184.pdf)). Not yet used by a rule
+
 ### Douglas County
 
 - [Colorado, Denver: Douglas County, Purchasing Policy (2025)](seed/rules/source/co-douglas-county-purchasing-policy-2025.pdf) ([official source](https://www.douglas.co.us/documents/2025-purchasing-policy.pdf))
 
 ### Jefferson County
 
+- [Colorado, Denver: Jefferson County Public Library, Procurement Manual (2025)](seed/rules/source/co-jefferson-county-library-procurement-manual-2025.pdf) ([official source](https://jeffcolibrary.org/wp-content/uploads/sites/46/2025/11/Procurement-Manual.pdf)). Not yet used by a rule
 - [Jefferson County, Colorado, Procurement Policy](seed/rules/source/jefferson-county-co-procurement-policy.pdf) ([official source](https://www.jeffco.us/DocumentCenter/View/302/Procurement-Policy-PDF))
 - [Jefferson County, Colorado, Procurement Procedures](seed/rules/source/jefferson-county-co-procurement-procedures.pdf) ([official source](https://www.jeffco.us/DocumentCenter/View/303/Purchasing-Procedure-PDF))
+
+### Town of Parker
+
+- [Colorado, Denver: Town of Parker, Purchasing and Financial Policies Manual](seed/rules/source/co-parker-purchasing-policies.pdf) ([official source](https://www.parkerco.gov/DocumentCenter/View/29743/Purchasing-and-Financial-Policies-Manual)). Not yet used by a rule
 
 ## Connecticut
 
@@ -303,7 +347,7 @@ What each file is, who made it and how far to trust it: [research/README.md](res
 - [Delaware: Government Support Services, Cooperative contract process (no date seen)](seed/rules/source/de-government-support-services-cooperative-contract-process.pdf) ([official source](https://mymarketplace.delaware.gov/documents/cooperative-contract-process.pdf)). Not yet used by a rule
 - [Delaware: Government Support Services, Professional services three quote guidelines (no date seen)](seed/rules/source/de-government-support-services-professional-services-three-quote-guidelines.pdf) ([official source](https://mymarketplace.delaware.gov/documents/pro-services-three-quote-guidance.pdf)). Not yet used by a rule
 - [Laws of Delaware, volume 84, chapter 105](seed/rules/source/de-laws-vol-84-ch-105.pdf) ([official source](https://legis.delaware.gov/SessionLaws/Chapter/GetPdfDocument?fileAttachmentId=628835))
-- [Delaware: Title 29 including Ch 69, State procurement code within full Title 29 (no date seen)](seed/rules/source/de-title-29-including-ch-state-procurement-code-within-full-title-29.pdf) ([official source](https://delcode.delaware.gov/title29/Title29.pdf)). Not yet used by a rule
+- [Delaware: Title 29 including Ch 69, State procurement code within full Title 29 (no date seen)](seed/rules/source/de-title-29-including-ch-state-procurement-code-within-full-title-29.pdf) ([official source](https://delcode.delaware.gov/title29/Title29.pdf))
 
 ### City of Newark
 
@@ -320,14 +364,14 @@ What each file is, who made it and how far to trust it: [research/README.md](res
 
 - [Florida: Florida Department of Financial Services, Reference guide for state expenditures (no date seen)](seed/rules/source/fl-financial-services-reference-guide-for-state-expenditures.pdf) ([official source](https://www.myfloridacfo.com/docs-sf/accounting-and-auditing-libraries/manuals/agencies/reference-guide-for-state-expenditures.pdf)). Not yet used by a rule
 - [Florida, Miami: Miami-Dade County, Implementing Order 3-38 procurement procedures (no date seen)](seed/rules/source/fl-miami-dade-county-implementing-order-3-38-procurement-procedures.pdf) ([official source](https://documents.miamidade.gov/ao-io/IO/IO-03-38.pdf))
-- [Florida, Miami: Miami-Dade County, Procurement Guidance and Best Practices Manual (no date seen)](seed/rules/source/fl-miami-dade-county-procurement-guidance-and-best-practices-manual.pdf) ([official source](https://www.miamidade.gov/resources/strategic-procurement/documents/procurement-guidance-and-best-practices-manual.pdf)). Not yet used by a rule
-- [Florida: Florida State Board of Education Rule 6A-1.012, School district purchasing rule including cooperative buying, St Johns County Schools copy (no date seen)](seed/rules/source/fl-state-board-education-rule-school-district-purchasing-rule-including-cooperative-buying-st.pdf) ([official source](https://www.stjohns.k12.fl.us/purchasing/wp-content/uploads/sites/30/2026/02/Florida-State-Board-of-Education-Rule-6A-1.012.pdf)). Not yet used by a rule
+- [Florida, Miami: Miami-Dade County, Procurement Guidance and Best Practices Manual (no date seen)](seed/rules/source/fl-miami-dade-county-procurement-guidance-and-best-practices-manual.pdf) ([official source](https://www.miamidade.gov/resources/strategic-procurement/documents/procurement-guidance-and-best-practices-manual.pdf))
+- [Florida: Florida State Board of Education Rule 6A-1.012, School district purchasing rule including cooperative buying, St Johns County Schools copy (no date seen)](seed/rules/source/fl-state-board-education-rule-school-district-purchasing-rule-including-cooperative-buying-st.pdf) ([official source](https://www.stjohns.k12.fl.us/purchasing/wp-content/uploads/sites/30/2026/02/Florida-State-Board-of-Education-Rule-6A-1.012.pdf))
 
 ## Georgia
 
 - [Georgia: Georgia Department of Administrative Services, Competitive bid threshold scenarios and guidance (2025)](seed/rules/source/ga-administrative-services-competitive-bid-threshold-scenarios-and-guidance-2025.pdf) ([official source](https://doas.ga.gov/sites/default/files/2025-12/Georgia%20Competitive%20Bid%20Threshold%20Sample%20Scenarios%20and%20Guidance%20121825b.pdf)). Not yet used by a rule
 - [Georgia: Georgia Department of Administrative Services, Georgia Procurement Manual June 2026 updates announcement (2026)](seed/rules/source/ga-administrative-services-georgia-procurement-manual-june-2026-updates-announcement.pdf) ([official source](https://doas.ga.gov/sites/default/files/2026-06/SPD%20Official%20Announcement%2026%2008%20GPM%20Updates%20for%20GA%20AT%20WORK%20Executed.pdf)). Not yet used by a rule
-- [Georgia: Georgia Department of Administrative Services, Georgia Procurement Manual version 12 (2026)](seed/rules/source/ga-administrative-services-georgia-procurement-manual-version-12-2026.pdf) ([official source](https://doas.ga.gov/sites/default/files/2026-02/Georgia%20Procurement%20Manual%20V12%20February%202026.pdf)). Not yet used by a rule
+- [Georgia: Georgia Department of Administrative Services, Georgia Procurement Manual version 12 (2026)](seed/rules/source/ga-administrative-services-georgia-procurement-manual-version-12-2026.pdf) ([official source](https://doas.ga.gov/sites/default/files/2026-02/Georgia%20Procurement%20Manual%20V12%20February%202026.pdf))
 - [Georgia House Bill 137 (2025), as passed: the current § 36-91-22(a) and (g)](seed/rules/source/ga-hb-137-2025.pdf) ([official source](https://www.legis.ga.gov/api/legislation/document/20252026/238483))
 - [Georgia House Bill 322 (2019), as passed: §§ 36-80-27 and 36-91-20(b)(1)](seed/rules/source/ga-hb-322-2019.pdf) ([official source](https://www.legis.ga.gov/legislation/54997))
 - [Georgia House Bill 489 (2018), as passed. HB 322 changed it a year later](seed/rules/source/ga-hb-489-2018.pdf) ([official source](https://legiscan.com/GA/text/HB489/2017))
@@ -339,21 +383,21 @@ What each file is, who made it and how far to trust it: [research/README.md](res
 
 ## Hawaii
 
-- [Hawaii: Office of Administrative Hearings, Hawaii Public Procurement Code Desk Reference, HRS 103D annotated (2025)](seed/rules/source/hi-administrative-hearings-hawaii-public-procurement-code-desk-reference-hrs-103d-2025.pdf) ([official source](https://cca.hawaii.gov/wp-content/uploads/2026/03/2025-Public-Procurement-Code-Desk-Reference.pdf)). Not yet used by a rule
+- [Hawaii: Office of Administrative Hearings, Hawaii Public Procurement Code Desk Reference, HRS 103D annotated (2025)](seed/rules/source/hi-administrative-hearings-hawaii-public-procurement-code-desk-reference-hrs-103d-2025.pdf) ([official source](https://cca.hawaii.gov/wp-content/uploads/2026/03/2025-Public-Procurement-Code-Desk-Reference.pdf))
 - [**OLD: dated 2017, so check for a newer one.** Hawaii: HRS Chapter 103D, Hawaii Public Procurement Code, 2017 chapter PDF (2017)](seed/rules/source/hi-hrs-chapter-103d-hawaii-public-procurement-code-2017-chapter-pdf.pdf) ([official source](https://data.capitol.hawaii.gov/sessions/session2017/HRS-Chapter-PDF's/HRS_0103D.pdf)). Not yet used by a rule
 - [Hawaii Procurement Circular 2026-02, on small purchases](seed/rules/source/hi-procurement-circular-2026-02.pdf) ([official source](https://spo.hawaii.gov/wp-content/uploads/2023/04/PC-2026-02_Act-262-SLH-2025-Relating-to-Small-Purchases_072125-signed-1.pdf))
 - [**OLD: dated 2018, so check for a newer one.** Hawaii: State Procurement Office, Cooperative Purchasing presentation (2018)](seed/rules/source/hi-state-procurement-office-cooperative-purchasing-presentation-2018.pdf) ([official source](https://spo.hawaii.gov/wp-content/uploads/2018/11/Cooperative-Purchasing-SPOCon-2018.pdf)). Not yet used by a rule
-- [Hawaii: State Procurement Office, HAR 3-122 amendments to subchapters 6 to 9 (2025)](seed/rules/source/hi-state-procurement-office-har-3-122-amendments-to-subchapters-6-to-2025.pdf) ([official source](https://spo.hawaii.gov/wp-content/uploads/2023/04/RAM-HAR-3-122-Subchapters-6-to-9_am_FINAL_100125-1.pdf)). Not yet used by a rule
-- [Hawaii: State Procurement Office, HAR 3-122 Source Selection and Contract Formation (no date seen)](seed/rules/source/hi-state-procurement-office-har-3-122-source-selection-and-contract-formation.pdf) ([official source](https://spo.hawaii.gov/wp-content/uploads/2013/11/3-122.pdf)). Not yet used by a rule
+- [Hawaii: State Procurement Office, HAR 3-122 amendments to subchapters 6 to 9 (2025)](seed/rules/source/hi-state-procurement-office-har-3-122-amendments-to-subchapters-6-to-2025.pdf) ([official source](https://spo.hawaii.gov/wp-content/uploads/2023/04/RAM-HAR-3-122-Subchapters-6-to-9_am_FINAL_100125-1.pdf))
+- [Hawaii: State Procurement Office, HAR 3-122 Source Selection and Contract Formation (no date seen)](seed/rules/source/hi-state-procurement-office-har-3-122-source-selection-and-contract-formation.pdf) ([official source](https://spo.hawaii.gov/wp-content/uploads/2013/11/3-122.pdf))
 - [Hawaii: State Procurement Office, HAR 3-128 Governmental Relations and Cooperative Purchasing (no date seen)](seed/rules/source/hi-state-procurement-office-har-3-128-governmental-relations-and-cooperative-purchasing.pdf) ([official source](https://spo.hawaii.gov/wp-content/uploads/2013/11/har3-128ram.pdf)). Not yet used by a rule
-- [Hawaii: State Procurement Office, Small Purchases Quick Reference Guide (2021)](seed/rules/source/hi-state-procurement-office-small-purchases-quick-reference-guide-2021.pdf) ([official source](https://spo.hawaii.gov/wp-content/uploads/2021/01/HI-SPO-120_QRG_Small_Purchases_Method_of_Procurement.pdf)). Not yet used by a rule
+- [Hawaii: State Procurement Office, Small Purchases Quick Reference Guide (2021)](seed/rules/source/hi-state-procurement-office-small-purchases-quick-reference-guide-2021.pdf) ([official source](https://spo.hawaii.gov/wp-content/uploads/2021/01/HI-SPO-120_QRG_Small_Purchases_Method_of_Procurement.pdf))
 
 ## Idaho
 
-- [Idaho: Idaho Code Title 67 Chapter 23, Miscellaneous Provisions, includes joint powers 67-2326 to 67-2333 (no date seen)](seed/rules/source/id-code-title-67-chapter-miscellaneous-provisions-includes-joint-powers-67-2326-to.pdf) ([official source](https://legislature.idaho.gov/wp-content/uploads/statutesrules/idstat/Title67/T67CH23.pdf)). Not yet used by a rule
-- [Idaho: Idaho Code Title 67 Chapter 28, Purchasing by Political Subdivisions (no date seen)](seed/rules/source/id-code-title-67-chapter-purchasing-by-political-subdivisions.pdf) ([official source](https://legislature.idaho.gov/wp-content/uploads/statutesrules/idstat/Title67/T67CH28.pdf)). Not yet used by a rule
-- [Idaho: Idaho Code Title 67 Chapter 92, State Procurement Act (no date seen)](seed/rules/source/id-code-title-67-chapter-state-procurement-act.pdf) ([official source](https://legislature.idaho.gov/wp-content/uploads/statutesrules/idstat/Title67/T67CH92.pdf)). Not yet used by a rule
-- [Idaho: Division of Purchasing, Rules of the Division of Purchasing IDAPA 38.05.01 (no date seen)](seed/rules/source/id-purchasing-rules-of-the-division-of-purchasing-idapa-38.pdf) ([official source](https://adminrules.idaho.gov/rules/current/38/380501.pdf)). Not yet used by a rule
+- [Idaho: Idaho Code Title 67 Chapter 23, Miscellaneous Provisions, includes joint powers 67-2326 to 67-2333 (no date seen)](seed/rules/source/id-code-title-67-chapter-miscellaneous-provisions-includes-joint-powers-67-2326-to.pdf) ([official source](https://legislature.idaho.gov/wp-content/uploads/statutesrules/idstat/Title67/T67CH23.pdf))
+- [Idaho: Idaho Code Title 67 Chapter 28, Purchasing by Political Subdivisions (no date seen)](seed/rules/source/id-code-title-67-chapter-purchasing-by-political-subdivisions.pdf) ([official source](https://legislature.idaho.gov/wp-content/uploads/statutesrules/idstat/Title67/T67CH28.pdf))
+- [Idaho: Idaho Code Title 67 Chapter 92, State Procurement Act (no date seen)](seed/rules/source/id-code-title-67-chapter-state-procurement-act.pdf) ([official source](https://legislature.idaho.gov/wp-content/uploads/statutesrules/idstat/Title67/T67CH92.pdf))
+- [Idaho: Division of Purchasing, Rules of the Division of Purchasing IDAPA 38.05.01 (no date seen)](seed/rules/source/id-purchasing-rules-of-the-division-of-purchasing-idapa-38.pdf) ([official source](https://adminrules.idaho.gov/rules/current/38/380501.pdf))
 
 ### Boise County
 
@@ -367,25 +411,26 @@ What each file is, who made it and how far to trust it: [research/README.md](res
 - [Illinois 65 ILCS 5/8-9-1](seed/rules/source/il-65-ilcs-5-8-9-1.pdf) ([official source](https://www.ilga.gov/Documents/legislation/ilcs/documents/006500050K8-9-1.htm))
 - [Illinois 65 ILCS 5/8-9-2](seed/rules/source/il-65-ilcs-5-8-9-2.pdf) ([official source](https://www.ilga.gov/Documents/legislation/ilcs/documents/006500050K8-9-2.htm))
 - [Illinois: Chief Procurement Office General Services, Joint purchasing guide for participant agencies on small purchases of 20000 dollars and above (2025)](seed/rules/source/il-chief-procurement-office-general-joint-purchasing-guide-for-participant-agencies-on-small-2025.pdf) ([official source](https://cpo-general.illinois.gov/content/dam/soi/en/web/cpo-general/general/upp-documents/participant-agency-jp-small-purchase-20000-and-above-v25-3-published-04-10-2025.pdf)). Not yet used by a rule
-- [Illinois: Chief Procurement Office General Services, Notice 2023.01 small purchase maximum (2022)](seed/rules/source/il-chief-procurement-office-general-notice-2023-01-small-purchase-maximum-2022.pdf) ([official source](https://cpo-general.illinois.gov/content/dam/soi/en/web/cpo-general/general/documents/cpo-notice-2023-01-small-purchase-maximum.pdf)). Not yet used by a rule
+- [Illinois: Chief Procurement Office General Services, Notice 2023.01 small purchase maximum (2022)](seed/rules/source/il-chief-procurement-office-general-notice-2023-01-small-purchase-maximum-2022.pdf) ([official source](https://cpo-general.illinois.gov/content/dam/soi/en/web/cpo-general/general/documents/cpo-notice-2023-01-small-purchase-maximum.pdf))
 - [Illinois: Chief Procurement Office General Services, Notice 2026.01 legislative updates to procurement law (2025)](seed/rules/source/il-chief-procurement-office-general-notice-2026-01-legislative-updates-to-procurement-law-2025.pdf) ([official source](https://cpo-general.illinois.gov/content/dam/soi/en/web/cpo-general/documents/cpo-notice-2026-01-2025-legislative-updates.pdf)). Not yet used by a rule
-- [Illinois: State Board of Education, School procurement guidance (2026)](seed/rules/source/il-state-board-education-school-procurement-guidance-2026.pdf) ([official source](https://www.isbe.net/Documents/N-Procurement.pdf)). Not yet used by a rule
+- [Illinois: State Board of Education, School procurement guidance (2026)](seed/rules/source/il-state-board-education-school-procurement-guidance-2026.pdf) ([official source](https://www.isbe.net/Documents/N-Procurement.pdf))
 
 ## Indiana
 
 - [Indiana Code 36-1-12 (Public Work Projects)](seed/rules/source/in-code-36-1-12.pdf) ([official source](https://iga.in.gov/ic/2026/Title_36.html))
 - [Indiana Code, Title 5, Article 22 (Public Purchasing)](seed/rules/source/in-code-5-22.pdf) ([official source](https://iga.in.gov/ic/2026/Title_5.html))
 - [Indiana: Indiana Code Title 5, State and local administration (2026). Article 22, on public purchasing, is also kept by itself as `in-code-5-22.pdf`](seed/rules/source/in-code-title-5-2026.pdf) ([official source](https://iga.in.gov/ic/2026/Title_5.pdf))
+- [Indiana: Indiana Code Title 5, State and local administration (2026). Article 22, on public purchasing, is also kept by itself as `in-code-5-22.pdf`](seed/rules/source/in-code-title-5-2026.pdf) ([official source](https://iga.in.gov/ic/2026/Title_5.pdf)). Not yet used by a rule
 - [Indiana State Board of Accounts, Cities and Towns Bulletin, September 2025](seed/rules/source/in-sboa-cities-towns-bulletin-2025-09.pdf) ([official source](https://www.in.gov/sboa/files/September-2025_Cities-and-Towns.pdf))
 - [Indiana State Board of Accounts, Special District Bulletin, June 2026](seed/rules/source/in-sboa-special-districts-bulletin-2026-06.pdf) ([official source](https://www.in.gov/sboa/files/Special%20Districts%20June%202026%20Bulletin_final.pdf))
 - [Indiana: State Board of Accounts, Purchasing rules presentation for local governments (2024)](seed/rules/source/in-state-board-accounts-purchasing-rules-presentation-for-local-governments-2024.pdf) ([official source](https://www.in.gov/dA/b6c44dac96/2024-IDOA-Procurement-Conference-SBOA-WEBSITE.pdf?language_id=1)). Not yet used by a rule
-- [Indiana: State Board of Accounts, School purchasing seminar with dollar limits (2025)](seed/rules/source/in-state-board-accounts-school-purchasing-seminar-with-dollar-limits-2025.pdf) ([official source](https://www.in.gov/sboa/files/IASBO-Purchasing-Seminar-4-10-25-1THJW.pdf)). Not yet used by a rule
-- [Indiana: State Board of Accounts, State agency procurement manual chapter 5 (2025)](seed/rules/source/in-state-board-accounts-state-agency-procurement-manual-chapter-5-2025.pdf) ([official source](https://www.in.gov/sboa/files/CH05-Procurement_9-25.pdf)). Not yet used by a rule
+- [Indiana: State Board of Accounts, School purchasing seminar with dollar limits (2025)](seed/rules/source/in-state-board-accounts-school-purchasing-seminar-with-dollar-limits-2025.pdf) ([official source](https://www.in.gov/sboa/files/IASBO-Purchasing-Seminar-4-10-25-1THJW.pdf))
+- [Indiana: State Board of Accounts, State agency procurement manual chapter 5 (2025)](seed/rules/source/in-state-board-accounts-state-agency-procurement-manual-chapter-5-2025.pdf) ([official source](https://www.in.gov/sboa/files/CH05-Procurement_9-25.pdf))
 
 ## Iowa
 
-- [Iowa: Administrative Code 11-117, Procurement of goods and services of general use rules (no date seen)](seed/rules/source/ia-administrative-code-11-117-procurement-of-goods-and-services-of-general-use.pdf) ([official source](https://www.legis.iowa.gov/docs/iac/chapter/11.117.pdf)). Not yet used by a rule
-- [Iowa: Chapter 8A, Department of Administrative Services statute including state purchasing (no date seen)](seed/rules/source/ia-chapter-8a-department-of-administrative-services-statute-including-state-purchasing.pdf) ([official source](https://www.legis.iowa.gov/docs/code/8A.pdf)). Not yet used by a rule
+- [Iowa: Administrative Code 11-117, Procurement of goods and services of general use rules (no date seen)](seed/rules/source/ia-administrative-code-11-117-procurement-of-goods-and-services-of-general-use.pdf) ([official source](https://www.legis.iowa.gov/docs/iac/chapter/11.117.pdf))
+- [Iowa: Chapter 8A, Department of Administrative Services statute including state purchasing (no date seen)](seed/rules/source/ia-chapter-8a-department-of-administrative-services-statute-including-state-purchasing.pdf) ([official source](https://www.legis.iowa.gov/docs/code/8A.pdf))
 - [Iowa Code § 11.6](seed/rules/source/ia-code-11-6.pdf) ([official source](https://www.legis.iowa.gov/docs/code/11.6.pdf))
 - [Iowa Code § 309.40](seed/rules/source/ia-code-309-40.pdf) ([official source](https://www.legis.iowa.gov/docs/code/309.40.pdf))
 - [Iowa Code § 309.40A](seed/rules/source/ia-code-309-40a.pdf) ([official source](https://www.legis.iowa.gov/docs/code/309.40A.pdf))
@@ -409,9 +454,9 @@ What each file is, who made it and how far to trust it: [research/README.md](res
 
 ## Kansas
 
-- [Kansas: Department of Administration, Prior authorization training manual for non-competitive procurements (no date seen)](seed/rules/source/ks-administration-prior-authorization-training-manual-for-non-competitive-procurements.pdf) ([official source](https://admin.ks.gov/media/cms/Prior_Authorizations_Training_Manual_817a22634944a.pdf)). Not yet used by a rule
-- [Kansas: Department of Administration, Understanding State of Kansas procurement processes (no date seen)](seed/rules/source/ks-administration-understanding-state-of-kansas-procurement-processes.pdf) ([official source](https://admin.ks.gov/media/cms/Understanding_State_of_Kansas_Procurement_Processes_352b3b744a24e.pdf)). Not yet used by a rule
-- [Kansas: Department of Education, School district competitive bidding guidelines (no date seen)](seed/rules/source/ks-education-school-district-competitive-bidding-guidelines.pdf) ([official source](https://www.ksde.gov/docs/default-source/sf/competv-bid-guide.pdf?sfvrsn=a4eaa3ad_5)). Not yet used by a rule
+- [Kansas: Department of Administration, Prior authorization training manual for non-competitive procurements (no date seen)](seed/rules/source/ks-administration-prior-authorization-training-manual-for-non-competitive-procurements.pdf) ([official source](https://admin.ks.gov/media/cms/Prior_Authorizations_Training_Manual_817a22634944a.pdf))
+- [Kansas: Department of Administration, Understanding State of Kansas procurement processes (no date seen)](seed/rules/source/ks-administration-understanding-state-of-kansas-procurement-processes.pdf) ([official source](https://admin.ks.gov/media/cms/Understanding_State_of_Kansas_Procurement_Processes_352b3b744a24e.pdf))
+- [Kansas: Department of Education, School district competitive bidding guidelines (no date seen)](seed/rules/source/ks-education-school-district-competitive-bidding-guidelines.pdf) ([official source](https://www.ksde.gov/docs/default-source/sf/competv-bid-guide.pdf?sfvrsn=a4eaa3ad_5))
 - [Kansas Statutes 12-2901. Made from the state's web text](seed/rules/source/ks-stat-12-2901.pdf) ([official source](https://ksrevisor.gov/statutes/chapters/ch12/012_029_0001.html))
 - [Kansas Statutes 13-1017. Made from the state's web text](seed/rules/source/ks-stat-13-1017.pdf) ([official source](https://ksrevisor.gov/statutes/chapters/ch13/013_010_0017.html))
 - [Kansas Statutes 19-214. Made from the state's web text](seed/rules/source/ks-stat-19-214.pdf) ([official source](https://ksrevisor.gov/statutes/chapters/ch19/019_002_0014.html))
@@ -429,7 +474,7 @@ What each file is, who made it and how far to trust it: [research/README.md](res
 
 - [Kentucky Acts of 2026, chapter 39 (House Bill 392)](seed/rules/source/ky-acts-2026-ch-39.pdf) ([official source](https://apps.legislature.ky.gov/law/acts/26RS/documents/0039.pdf))
 - [Kentucky: KRS 424.260, Local government bid advertising threshold law (2026)](seed/rules/source/ky-krs-424-260-local-government-bid-advertising-threshold-law-2026.pdf) ([official source](https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=57560))
-- [Kentucky: KRS 45A.100, Small purchases by state agencies (no date seen)](seed/rules/source/ky-krs-45a-100-small-purchases-by-state-agencies.pdf) ([official source](https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=54630)). Not yet used by a rule
+- [Kentucky: KRS 45A.100, Small purchases by state agencies (no date seen)](seed/rules/source/ky-krs-45a-100-small-purchases-by-state-agencies.pdf) ([official source](https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=54630))
 - [Kentucky: KRS 45A.300, Cooperative purchasing by state and local public bodies (no date seen)](seed/rules/source/ky-krs-45a-300-cooperative-purchasing-by-state-and-local-public-bodies.pdf) ([official source](https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=57792))
 - [Kentucky: KRS 45A.365, Competitive sealed bidding for local public agencies (no date seen)](seed/rules/source/ky-krs-45a-365-competitive-sealed-bidding-for-local-public-agencies.pdf) ([official source](https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=42084)). Not yet used by a rule
 - [Kentucky: KRS 45A.385, Small purchases by local public agencies (2026)](seed/rules/source/ky-krs-45a-385-small-purchases-by-local-public-agencies-2026.pdf) ([official source](https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=57307))
@@ -437,8 +482,8 @@ What each file is, who made it and how far to trust it: [research/README.md](res
 
 ## Louisiana
 
-- [Louisiana: Louisiana Legislative Auditor, Louisiana Procurement Code summary (no date seen)](seed/rules/source/la-legislative-auditor-louisiana-procurement-code-summary.pdf) ([official source](https://app.lla.la.gov/llala.nsf/27670DBD4E563BE986257AC2004F9253/$FILE/Louisiana%20Procurement%20Code.pdf)). Not yet used by a rule
-- [Louisiana: Louisiana Legislative Auditor, Procurement Code summary chart (no date seen)](seed/rules/source/la-legislative-auditor-procurement-code-summary-chart.pdf) ([official source](https://app.lla.la.gov/llala.nsf/33FA3CD101D59493862588AD0058C6A7/$FILE/Louisiana%20Procurement%20Code%20Summary%20Chart.pdf)). Not yet used by a rule
+- [Louisiana: Louisiana Legislative Auditor, Louisiana Procurement Code summary (no date seen)](seed/rules/source/la-legislative-auditor-louisiana-procurement-code-summary.pdf) ([official source](https://app.lla.la.gov/llala.nsf/27670DBD4E563BE986257AC2004F9253/$FILE/Louisiana%20Procurement%20Code.pdf))
+- [Louisiana: Louisiana Legislative Auditor, Procurement Code summary chart (no date seen)](seed/rules/source/la-legislative-auditor-procurement-code-summary-chart.pdf) ([official source](https://app.lla.la.gov/llala.nsf/33FA3CD101D59493862588AD0058C6A7/$FILE/Louisiana%20Procurement%20Code%20Summary%20Chart.pdf))
 - [Louisiana: Louisiana Legislative Auditor, Public bid flow charts (no date seen)](seed/rules/source/la-legislative-auditor-public-bid-flow-charts.pdf) ([official source](https://app.lla.la.gov/llala.nsf/124B7252A7BF539186258485004DF3F6/$FILE/Public%20Bid%20Flow%20Charts.pdf)). Not yet used by a rule
 - [Louisiana: Louisiana Legislature Act 665 of 2026, Local government group purchasing organization law (2026)](seed/rules/source/la-legislature-act-665-2026-local-government-group-purchasing-organization-law.pdf) ([official source](https://www.legis.la.gov/Legis/ViewDocument.aspx?d=1480598)). Not yet used by a rule
 - [Louisiana Legislative Auditor, Public Bid Law FAQ, revised August 2026](seed/rules/source/la-public-bid-law-faq-2026.pdf) ([official source](https://app.lla.state.la.us/llala.nsf/87BD5C74CB17E03686257AB8006F37DE/$FILE/Public%20Bid%20Law%20FAQ.pdf))
@@ -449,20 +494,20 @@ What each file is, who made it and how far to trust it: [research/README.md](res
 
 ## Maine
 
-- [Maine: Title 30-A Ch 115, Interlocal cooperation law (no date seen)](seed/rules/source/me-title-30-a-ch-interlocal-cooperation-law.pdf) ([official source](https://legislature.maine.gov/statutes/30-a/title30-Ach115.pdf)). Not yet used by a rule
-- [Maine: Title 30-A s 124, County competitive bidding law (no date seen)](seed/rules/source/me-title-30-a-s-county-competitive-bidding-law.pdf) ([official source](https://www.legislature.maine.gov/statutes/30-A/title30-Asec124.pdf)). Not yet used by a rule
-- [Maine: Title 5 Ch 155, State purchases law (no date seen)](seed/rules/source/me-title-5-ch-155-state-purchases-law.pdf) ([official source](https://www.legislature.maine.gov/statutes/5/title5ch155.pdf)). Not yet used by a rule
+- [Maine: Title 30-A Ch 115, Interlocal cooperation law (no date seen)](seed/rules/source/me-title-30-a-ch-interlocal-cooperation-law.pdf) ([official source](https://legislature.maine.gov/statutes/30-a/title30-Ach115.pdf))
+- [Maine: Title 30-A s 124, County competitive bidding law (no date seen)](seed/rules/source/me-title-30-a-s-county-competitive-bidding-law.pdf) ([official source](https://www.legislature.maine.gov/statutes/30-A/title30-Asec124.pdf))
+- [Maine: Title 5 Ch 155, State purchases law (no date seen)](seed/rules/source/me-title-5-ch-155-state-purchases-law.pdf) ([official source](https://www.legislature.maine.gov/statutes/5/title5ch155.pdf))
 
 ## Maryland
 
 - [**NOT IN FORCE: a rule proposed in 2026.** Maryland: Board of Public Works, Proposed changes to COMAR Title 21 notice 26-029-P (2026)](seed/rules/source/md-board-public-works-proposed-changes-to-comar-title-21-notice-26-2026.pdf) ([official source](https://bpw.maryland.gov/Documents/Procurement/Title%2021%20State%20Procurement%20Regulations.pdf)). Not yet used by a rule
 - [Laws of Maryland 2025, chapter 781 (House Bill 490)](seed/rules/source/md-ch-781-2025.pdf) ([official source](https://mgaleg.maryland.gov/2025RS/Chapters_noln/CH_781_hb0490t.pdf))
 - [Maryland Code, Education § 5-112](seed/rules/source/md-education-5-112.pdf) ([official source](https://mgaleg.maryland.gov/2026RS/Statute_Web/ged/5-112.pdf))
-- [Maryland: Education Article 5-112, School system bidding law (2024)](seed/rules/source/md-education-article-5-112-school-system-bidding-law-2024.pdf) ([official source](https://mgaleg.maryland.gov/2024RS/Statute_Web/ged/5-112.pdf)). Not yet used by a rule
+- [Maryland: Education Article 5-112, School system bidding law (2024)](seed/rules/source/md-education-article-5-112-school-system-bidding-law-2024.pdf) ([official source](https://mgaleg.maryland.gov/2024RS/Statute_Web/ged/5-112.pdf))
 - [Maryland House Bill 447 (2023), fiscal note](seed/rules/source/md-hb-447-2023-fiscal-note.pdf) ([official source](https://mgaleg.maryland.gov/2023RS/fnotes/bil_0007/hb0447.pdf))
 - [Maryland Code, State Finance and Procurement § 13-110](seed/rules/source/md-state-finance-13-110.pdf) ([official source](https://mgaleg.maryland.gov/2026RS/Statute_Web/gsf/13-110.pdf))
 - [Maryland: State Finance and Procurement 13-103, Competitive sealed bids law (2024)](seed/rules/source/md-state-finance-procurement-13-competitive-sealed-bids-law-2024.pdf) ([official source](https://mgaleg.maryland.gov/2024RS/Statute_Web/gsf/13-103.pdf)). Not yet used by a rule
-- [Maryland: State Finance and Procurement 13-109, Small procurements law (2026)](seed/rules/source/md-state-finance-procurement-13-small-procurements-law-2026.pdf) ([official source](https://mgaleg.maryland.gov/2026RS/Statute_Web/gsf/13-109.pdf)). Not yet used by a rule
+- [Maryland: State Finance and Procurement 13-109, Small procurements law (2026)](seed/rules/source/md-state-finance-procurement-13-small-procurements-law-2026.pdf) ([official source](https://mgaleg.maryland.gov/2026RS/Statute_Web/gsf/13-109.pdf))
 - [Maryland: Office of State Procurement, Agency requests for intergovernmental cooperative purchasing agreements (2023)](seed/rules/source/md-state-procurement-agency-requests-for-intergovernmental-cooperative-purchasing-agreements-2023.pdf) ([official source](https://procurement.maryland.gov/wp-content/uploads/sites/12/2023/05/PP-Individual-Agency-Requests-for-ICPAs.v2-08.04.2023.pdf)). Not yet used by a rule
 - [Maryland: Office of State Procurement, Maryland Procurement Manual version 3 (2022)](seed/rules/source/md-state-procurement-maryland-procurement-manual-version-3-2022.pdf) ([official source](https://procurement.maryland.gov/wp-content/uploads/sites/12/2022/12/Maryland-Procurement-Manual-v3-December-2022.pdf)). Not yet used by a rule
 
@@ -473,15 +518,15 @@ What each file is, who made it and how far to trust it: [research/README.md](res
 ## Massachusetts
 
 - [Massachusetts: 801 CMR 21.00, State procurement regulation for commodities and services (no date seen)](seed/rules/source/ma-801-cmr-21-00-state-procurement-regulation-for-commodities-and-services.pdf) ([official source](https://www.mass.gov/doc/801-cmr-21-procurement-of-commodities-or-services-including-human-and-social-services/download)). Not yet used by a rule
-- [Massachusetts: Office of the Inspector General, Chapter 30B Manual for local purchasing (2026)](seed/rules/source/ma-inspector-general-chapter-30b-manual-for-local-purchasing-2026.pdf) ([official source](https://maoig.gov/wp-content/uploads/Chapter-30B-Manual-2026.pdf)). Not yet used by a rule
+- [Massachusetts: Office of the Inspector General, Chapter 30B Manual for local purchasing (2026)](seed/rules/source/ma-inspector-general-chapter-30b-manual-for-local-purchasing-2026.pdf) ([official source](https://maoig.gov/wp-content/uploads/Chapter-30B-Manual-2026.pdf))
 - [Massachusetts: Office of the Inspector General, Procurement charts dollar thresholds (no date seen)](seed/rules/source/ma-inspector-general-procurement-charts-dollar-thresholds.pdf) ([official source](https://maoig.gov/wp-content/uploads/Procurement-Charts-1.pdf)). Not yet used by a rule
 - [Massachusetts: Department of Revenue Division of Local Services, Intermunicipal agreements guide (no date seen)](seed/rules/source/ma-revenue-local-services-intermunicipal-agreements-guide.pdf) ([official source](https://www.mass.gov/doc/intermunicipalagreementspdf/download)). Not yet used by a rule
 
 ## Michigan
 
 - [Michigan: Act 431 of 1984, Management and Budget Act including state purchasing (2026)](seed/rules/source/mi-act-431-1984-management-and-budget-act-including-state-purchasing-2026.pdf) ([official source](https://www.legislature.mi.gov/documents/mcl/archive/2026/June/mcl-Act-431-of-1984.pdf)). Not yet used by a rule
-- [Michigan: Act 7 of 1967, Urban Cooperation Act (no date seen)](seed/rules/source/mi-act-7-1967-urban-cooperation-act.pdf) ([official source](https://www.legislature.mi.gov/documents/mcl/pdf/mcl-act-7-of-1967-ex-sess-.pdf)). Not yet used by a rule
-- [Michigan: Chapter 124, Municipal law including intergovernmental contracts and cooperation (no date seen)](seed/rules/source/mi-chapter-124-municipal-law-including-intergovernmental-contracts-and-cooperation.pdf) ([official source](https://www.legislature.mi.gov/documents/mcl/pdf/mcl-chap124.pdf)). Not yet used by a rule
+- [Michigan: Act 7 of 1967, Urban Cooperation Act (no date seen)](seed/rules/source/mi-act-7-1967-urban-cooperation-act.pdf) ([official source](https://www.legislature.mi.gov/documents/mcl/pdf/mcl-act-7-of-1967-ex-sess-.pdf))
+- [Michigan: Chapter 124, Municipal law including intergovernmental contracts and cooperation (no date seen)](seed/rules/source/mi-chapter-124-municipal-law-including-intergovernmental-contracts-and-cooperation.pdf) ([official source](https://www.legislature.mi.gov/documents/mcl/pdf/mcl-chap124.pdf))
 - [Michigan Compiled Laws § 18.1263](seed/rules/source/mi-mcl-18-1263.pdf) ([official source](https://www.legislature.mi.gov/documents/mcl/pdf/mcl-18-1263.pdf))
 - [Michigan Compiled Laws § 380.1274](seed/rules/source/mi-mcl-380-1274.pdf) ([official source](https://www.legislature.mi.gov/documents/mcl/pdf/MCL-380-1274.pdf))
 
@@ -492,12 +537,12 @@ What each file is, who made it and how far to trust it: [research/README.md](res
 ## Minnesota
 
 - [Minnesota: Chapter 16C, State Procurement statute (no date seen)](seed/rules/source/mn-chapter-16c-state-procurement-statute.pdf) ([official source](https://www.revisor.mn.gov/statutes/cite/16C/pdf)). Not yet used by a rule
-- [Minnesota: Chapter 471, Municipal rights powers duties including municipal contracting law 471.345 (no date seen)](seed/rules/source/mn-chapter-471-municipal-rights-powers-duties-including-municipal-contracting-law.pdf) ([official source](https://www.revisor.mn.gov/statutes/cite/471/pdf)). Not yet used by a rule
-- [Minnesota: Section 471.59, Joint exercise of powers law (no date seen)](seed/rules/source/mn-section-471-59-joint-exercise-of-powers-law.pdf) ([official source](https://www.revisor.mn.gov/statutes/cite/471.59/pdf)). Not yet used by a rule
+- [Minnesota: Chapter 471, Municipal rights powers duties including municipal contracting law 471.345 (no date seen)](seed/rules/source/mn-chapter-471-municipal-rights-powers-duties-including-municipal-contracting-law.pdf) ([official source](https://www.revisor.mn.gov/statutes/cite/471/pdf))
+- [Minnesota: Section 471.59, Joint exercise of powers law (no date seen)](seed/rules/source/mn-section-471-59-joint-exercise-of-powers-law.pdf) ([official source](https://www.revisor.mn.gov/statutes/cite/471.59/pdf))
 - [Minnesota Statutes § 471.345 (Uniform Municipal Contracting Law), 2026](seed/rules/source/mn-stat-471-345.pdf) ([official source](https://www.revisor.mn.gov/statutes/cite/471.345/pdf))
 - [Minnesota: Office of the State Auditor, City bidding and contract requirements with dollar limits (2025)](seed/rules/source/mn-state-auditor-city-bidding-and-contract-requirements-with-dollar-limits-2025.pdf) ([official source](https://www.auditor.state.mn.us/media/jgpleuza/city-bidding-and-contract-requirements.pdf)). Not yet used by a rule
 - [Minnesota: Office of the State Auditor, Legal compliance audit guide for school districts including bid laws (2025)](seed/rules/source/mn-state-auditor-legal-compliance-audit-guide-for-school-districts-including-2025.pdf) ([official source](https://www.auditor.state.mn.us/media/ntaaebvs/2025guideschooldistricts.pdf)). Not yet used by a rule
-- [Minnesota: Office of State Procurement, Authority for Local Purchase manual (no date seen)](seed/rules/source/mn-state-procurement-authority-for-local-purchase-manual.pdf) ([official source](https://osp.admin.mn.gov/sites/osp/files/pdf/alpmanual.pdf)). Not yet used by a rule
+- [Minnesota: Office of State Procurement, Authority for Local Purchase manual (no date seen)](seed/rules/source/mn-state-procurement-authority-for-local-purchase-manual.pdf) ([official source](https://osp.admin.mn.gov/sites/osp/files/pdf/alpmanual.pdf))
 
 ## Mississippi
 
@@ -505,11 +550,11 @@ What each file is, who made it and how far to trust it: [research/README.md](res
 - [**OLD: in effect January 1, 2018; `ms-procurement-manual-2026.pdf` is the current manual.** Mississippi: Mississippi Department of Finance and Administration, Procurement Manual chapter 7 intergovernmental relations and cooperative purchasing (no date seen)](seed/rules/source/ms-finance-administration-procurement-manual-chapter-7-intergovernmental-relations-and-cooperative.pdf) ([official source](https://www.dfa.ms.gov/sites/default/files/Office%20of%20Purchasing%2C%20Travel%20and%20Fleet%20Home/Marketing%2C%20Travel%2C%20Card%20Program/Procurement%20Manual/chapter7.pdf)). Not yet used by a rule
 - [Mississippi Code, title 31, chapter 7, taken from House Bill 579 of 2026. The bill died; it reprinted the law as it stood in January 2026](seed/rules/source/ms-hb-579-2026-title-31-ch-7.pdf) ([official source](https://billstatus.ls.state.ms.us/documents/2026/pdf/HB/0500-0599/HB0579IN.pdf))
 - [Mississippi House Bill 579 of 2026, all 596 pages](seed/rules/source/ms-hb-579-2026.pdf) ([official source](https://billstatus.ls.state.ms.us/documents/2026/pdf/HB/0500-0599/HB0579IN.pdf))
-- [Mississippi: Mississippi Department of Information Technology Services, Technology Procurement Handbook (2026)](seed/rules/source/ms-information-technology-services-technology-procurement-handbook-2026.pdf) ([official source](https://www.its.ms.gov/sites/default/files/ProcurementPDFs/UPDATED%20PROCUREMENT%20HANDBOOK%208.14.26.pdf)). Not yet used by a rule
+- [Mississippi: Mississippi Department of Information Technology Services, Technology Procurement Handbook (2026)](seed/rules/source/ms-information-technology-services-technology-procurement-handbook-2026.pdf) ([official source](https://www.its.ms.gov/sites/default/files/ProcurementPDFs/UPDATED%20PROCUREMENT%20HANDBOOK%208.14.26.pdf))
 - [Mississippi Procurement Manual, effective September 8, 2026](seed/rules/source/ms-procurement-manual-2026.pdf) ([official source](https://www.dfa.ms.gov/sites/default/files/Office%20of%20Purchasing,%20Travel%20and%20Fleet%20Home/Resources%20Manuals%20Guidelines/Procurement%20Manual%20Effective%209.8.2026.pdf))
 - [Mississippi Purchasing Certification Program manual, revised September 2018. An older edition, so check a figure before relying on it](seed/rules/source/ms-purchasing-certification-manual-2018.pdf) ([official source](https://www.dfa.ms.gov/))
 - [Mississippi: Mississippi State Auditor, County purchase clerk training manual (2023)](seed/rules/source/ms-state-auditor-county-purchase-clerk-training-manual-2023.pdf) ([official source](https://www.osa.ms.gov/sites/default/files/Resources/Purchasing/purchase-manual.pdf)). Not yet used by a rule
-- [Mississippi: Mississippi State Auditor, Purchase law summary for state and local agencies (2026)](seed/rules/source/ms-state-auditor-purchase-law-summary-for-state-and-local-agencies-2026.pdf) ([official source](https://www.osa.ms.gov/sites/default/files/Resources/Purchasing/Purchase_Law_Update.pdf)). Not yet used by a rule
+- [Mississippi: Mississippi State Auditor, Purchase law summary for state and local agencies (2026)](seed/rules/source/ms-state-auditor-purchase-law-summary-for-state-and-local-agencies-2026.pdf) ([official source](https://www.osa.ms.gov/sites/default/files/Resources/Purchasing/Purchase_Law_Update.pdf))
 
 ## Missouri
 
@@ -518,7 +563,7 @@ What each file is, who made it and how far to trust it: [research/README.md](res
 ## Montana
 
 - [Montana: Department of Commerce, Procurement Presentation for local project grants (no date seen). A scan, with no text to search](seed/rules/source/mt-commerce-procurement-presentation-for-local-project-grants.pdf) ([official source](https://commerce.mt.gov/_shared/comdev/TSEP/docs/Project/ToolKits/Procurement-Presentation.pdf)). Not yet used by a rule
-- [Montana: Department of Natural Resources and Conservation, Purchasing and Procurement Guide for conservation districts (no date seen)](seed/rules/source/mt-natural-resources-conservation-purchasing-and-procurement-guide-for-conservation-districts.pdf) ([official source](https://dnrc.mt.gov/_docs/conservation/CDBureau/cd-resource-documents/02-Purchasing-Procurement-Guide.pdf)). Not yet used by a rule
+- [Montana: Department of Natural Resources and Conservation, Purchasing and Procurement Guide for conservation districts (no date seen)](seed/rules/source/mt-natural-resources-conservation-purchasing-and-procurement-guide-for-conservation-districts.pdf) ([official source](https://dnrc.mt.gov/_docs/conservation/CDBureau/cd-resource-documents/02-Purchasing-Procurement-Guide.pdf))
 
 ### City of Billings
 
@@ -534,8 +579,8 @@ What each file is, who made it and how far to trust it: [research/README.md](res
 
 ## Nebraska
 
-- [Nebraska: Department of Administrative Services, Exceptions to competitive bidding policy (no date seen)](seed/rules/source/ne-administrative-services-exceptions-to-competitive-bidding-policy.pdf) ([official source](https://das.nebraska.gov/materiel/docs/NE_DAS_Materiel_SPB_Policy-Exceptions_to_Competitive_Bidding.pdf)). Not yet used by a rule
-- [Nebraska: Department of Administrative Services, State procurement manual (2024)](seed/rules/source/ne-administrative-services-state-procurement-manual-2024.pdf) ([official source](https://das.nebraska.gov/materiel/docs/NE_DAS_Materiel_SPB_Procedure-Procurement_Manual.pdf)). Not yet used by a rule
+- [Nebraska: Department of Administrative Services, Exceptions to competitive bidding policy (no date seen)](seed/rules/source/ne-administrative-services-exceptions-to-competitive-bidding-policy.pdf) ([official source](https://das.nebraska.gov/materiel/docs/NE_DAS_Materiel_SPB_Policy-Exceptions_to_Competitive_Bidding.pdf))
+- [Nebraska: Department of Administrative Services, State procurement manual (2024)](seed/rules/source/ne-administrative-services-state-procurement-manual-2024.pdf) ([official source](https://das.nebraska.gov/materiel/docs/NE_DAS_Materiel_SPB_Procedure-Procurement_Manual.pdf))
 - [Nebraska Department of Education, school district bid requirements, September 25, 2025](seed/rules/source/ne-school-bid-requirements-2025.pdf) ([official source](https://www.education.ne.gov/wp-content/uploads/2025/09/SchDistBidReqDoc_9-25-2025.pdf))
 
 ## Nevada
@@ -570,7 +615,7 @@ What each file is, who made it and how far to trust it: [research/README.md](res
 - [New Jersey: Division of Local Government Services, Local and school cooperative purchasing programs description (no date seen)](seed/rules/source/nj-local-government-services-local-and-school-cooperative-purchasing-programs-description.pdf) ([official source](https://www.nj.gov/dca/dlgs/programs/lpcl_docs/Cooperative_Purchasing/purch_progs.pdf)). Not yet used by a rule
 - [**OLD: dated 2012, so check for a newer one.** New Jersey: Division of Local Government Services, Local Finance Notice 2012-10 national cooperative contracts (2012)](seed/rules/source/nj-local-government-services-local-finance-notice-2012-10-national-cooperative-contracts.pdf) ([official source](https://www.nj.gov/dca/dlgs/lfns/2012/2012-10.pdf)). Not yet used by a rule
 - [New Jersey: Division of Local Government Services, Rules on use of GSA federal supply schedules NJAC 5-34-4 (no date seen)](seed/rules/source/nj-local-government-services-rules-on-use-of-gsa-federal-supply-schedules.pdf) ([official source](https://www.nj.gov/dca/dlgs/programs/lpcl_docs/Model_Forms/njac%20534c%20%28update%29.pdf)). Not yet used by a rule
-- [New Jersey: Local Public Contracts Law 40A-11, Local Public Contracts Law and rules reference guide v2.1 (no date seen)](seed/rules/source/nj-local-public-contracts-law-local-public-contracts-law-and-rules-reference-guide.pdf) ([official source](https://www.nj.gov/labor/wageandhour/assets/PDFs/LPCL-NJAC%20Reference%20Guide%20V2.1.pdf)). Not yet used by a rule
+- [New Jersey: Local Public Contracts Law 40A-11, Local Public Contracts Law and rules reference guide v2.1 (no date seen)](seed/rules/source/nj-local-public-contracts-law-local-public-contracts-law-and-rules-reference-guide.pdf) ([official source](https://www.nj.gov/labor/wageandhour/assets/PDFs/LPCL-NJAC%20Reference%20Guide%20V2.1.pdf))
 - [New Jersey: NJAC 5-34-7, Cooperative purchasing systems rules (no date seen)](seed/rules/source/nj-njac-5-34-7-cooperative-purchasing-systems-rules.pdf) ([official source](https://www.nj.gov/dca/dlgs/resources/rules_docs/5_34/534_7.pdf)). Not yet used by a rule
 - [New Jersey: Division of Purchase and Property, Circular 26-09-DPP waivers of advertising (2026)](seed/rules/source/nj-purchase-property-circular-26-09-dpp-waivers-of-advertising-2026.pdf) ([official source](https://nj.gov/infobank/circular/cir26-09-DPP.pdf)). Not yet used by a rule
 - [New Jersey: Division of Purchase and Property, State purchasing rules NJAC 17-12 (no date seen)](seed/rules/source/nj-purchase-property-state-purchasing-rules-njac-17-12.pdf) ([official source](https://nj.gov/treasury/purchase/pdf/NJAC1712.pdf)). Not yet used by a rule
@@ -581,7 +626,7 @@ What each file is, who made it and how far to trust it: [research/README.md](res
 - [New Mexico: Department of Finance and Administration, Joint Powers Agreement Policy and Procedure (2026)](seed/rules/source/nm-finance-administration-joint-powers-agreement-policy-and-procedure-2026.pdf) ([official source](https://www.nmdfa.state.nm.us/wp-content/uploads/2026/07/Joint-Powers-Agreement-Policy-and-Procedure-Aug.-2026.pdf)). Not yet used by a rule
 - [**OLD: dated 2016, so check for a newer one.** New Mexico: General Services Department, Best Value Procurement Guide Part 1 (2016)](seed/rules/source/nm-general-services-department-best-value-procurement-guide-part-1-2016.pdf) ([official source](https://www.generalservices.state.nm.us/wp-content/uploads/2021/02/Best-Value-Procurement-Guide-Part-1-January-2016.pdf)). Not yet used by a rule
 - [**OLD: dated 2016, so check for a newer one.** New Mexico: General Services Department, Best Value Procurement Guide Part 2 (2016)](seed/rules/source/nm-general-services-department-best-value-procurement-guide-part-2-2016.pdf) ([official source](https://www.generalservices.state.nm.us/wp-content/uploads/2021/02/Best-Value-Procurement-Guide-Part-2-January-2016.pdf)). Not yet used by a rule
-- [New Mexico: General Services Department, Procurement Code Regulations 1.4.1 NMAC (no date seen)](seed/rules/source/nm-general-services-department-procurement-code-regulations-1-4-1-nmac.pdf) ([official source](https://www.generalservices.state.nm.us/wp-content/uploads/Procurement-Code-Regulations-Chapter-4-Part-1.pdf)). Not yet used by a rule
+- [New Mexico: General Services Department, Procurement Code Regulations 1.4.1 NMAC (no date seen)](seed/rules/source/nm-general-services-department-procurement-code-regulations-1-4-1-nmac.pdf) ([official source](https://www.generalservices.state.nm.us/wp-content/uploads/Procurement-Code-Regulations-Chapter-4-Part-1.pdf))
 - [New Mexico: General Services Department, Purchase of Professional Services Regulations 1.4.10 NMAC (no date seen)](seed/rules/source/nm-general-services-department-purchase-of-professional-services-regulations-1-4-10.pdf) ([official source](https://www.generalservices.state.nm.us/wp-content/uploads/Purchase-of-Professional-Services-Chapter-4-Part-10.pdf)). Not yet used by a rule
 - [New Mexico: General Services Department, Request for Proposals Procurement Guide (no date seen)](seed/rules/source/nm-general-services-department-request-for-proposals-procurement-guide.pdf) ([official source](https://www.generalservices.state.nm.us/wp-content/uploads/2021/02/rfpguide.pdf)). Not yet used by a rule
 - [New Mexico Legislature, list of home rule municipalities](seed/rules/source/nm-home-rule-municipalities.pdf) ([official source](https://www.nmlegis.gov/Publications/handbook/home_rule_municipalities_24.pdf))
@@ -606,17 +651,17 @@ What each file is, who made it and how far to trust it: [research/README.md](res
 - [New York: State Comptroller, Professional Service Procurement guide (no date seen)](seed/rules/source/ny-state-comptroller-professional-service-procurement-guide.pdf) ([official source](https://www.osc.ny.gov/files/local-government/publications/pdf/professional-service-procurement.pdf)). Not yet used by a rule
 - [New York: State Comptroller, Seeking Competition in Procurement local government guide (no date seen)](seed/rules/source/ny-state-comptroller-seeking-competition-in-procurement-local-government-guide.pdf) ([official source](https://www.osc.ny.gov/files/local-government/publications/pdf/seeking-competition-in-procurement.pdf)). Not yet used by a rule
 - [New York: State Comptroller, Shared Services in Local Government cooperation guide (no date seen)](seed/rules/source/ny-state-comptroller-shared-services-in-local-government-cooperation-guide.pdf) ([official source](https://www.osc.ny.gov/files/local-government/publications/pdf/shared-services-in-local-government.pdf)). Not yet used by a rule
-- [New York: State Education Department, Piggybacking memorandum for school districts July 2026 (2026)](seed/rules/source/ny-state-education-department-piggybacking-memorandum-for-school-districts-july-2026.pdf) ([official source](https://www.nysed.gov/sites/default/files/piggybacking-memorandum-7-17-2026.pdf)). Not yet used by a rule
+- [New York: State Education Department, Piggybacking memorandum for school districts July 2026 (2026)](seed/rules/source/ny-state-education-department-piggybacking-memorandum-for-school-districts-july-2026.pdf) ([official source](https://www.nysed.gov/sites/default/files/piggybacking-memorandum-7-17-2026.pdf))
 
 ## North Carolina
 
-- [North Carolina: NC General Statutes Chapter 160A Article 20, Interlocal cooperation law (no date seen)](seed/rules/source/nc-nc-general-statutes-chapter-interlocal-cooperation-law.pdf) ([official source](https://library.ncleg.gov/EnactedLegislation/Statutes/PDF/ByArticle/Chapter_160A/Article_20.pdf)). Not yet used by a rule
-- [North Carolina: NC General Statutes Chapter 143 Article 8, Public contracts law for state and local government (no date seen)](seed/rules/source/nc-nc-general-statutes-chapter-public-contracts-law-for-state-and-local-government.pdf) ([official source](https://library.ncleg.gov/EnactedLegislation/Statutes/PDF/ByArticle/Chapter_143/Article_8.pdf)). Not yet used by a rule
-- [North Carolina: NC Division of Purchase and Contract, North Carolina Procurement Manual (2022)](seed/rules/source/nc-nc-purchase-contract-north-carolina-procurement-manual-2022.pdf) ([official source](https://www.doa.nc.gov/pc-nc-procurement-manual-2022-pdf/open)). Not yet used by a rule
+- [North Carolina: NC General Statutes Chapter 160A Article 20, Interlocal cooperation law (no date seen)](seed/rules/source/nc-nc-general-statutes-chapter-interlocal-cooperation-law.pdf) ([official source](https://library.ncleg.gov/EnactedLegislation/Statutes/PDF/ByArticle/Chapter_160A/Article_20.pdf))
+- [North Carolina: NC General Statutes Chapter 143 Article 8, Public contracts law for state and local government (no date seen)](seed/rules/source/nc-nc-general-statutes-chapter-public-contracts-law-for-state-and-local-government.pdf) ([official source](https://library.ncleg.gov/EnactedLegislation/Statutes/PDF/ByArticle/Chapter_143/Article_8.pdf))
+- [North Carolina: NC Division of Purchase and Contract, North Carolina Procurement Manual (2022)](seed/rules/source/nc-nc-purchase-contract-north-carolina-procurement-manual-2022.pdf) ([official source](https://www.doa.nc.gov/pc-nc-procurement-manual-2022-pdf/open))
 
 ## North Dakota
 
-- [North Dakota: Chapter 54-40, Joint exercise of governmental powers (no date seen)](seed/rules/source/nd-chapter-54-40-joint-exercise-of-governmental-powers.pdf) ([official source](https://ndlegis.gov/cencode/t54c40.pdf)). Not yet used by a rule
+- [North Dakota: Chapter 54-40, Joint exercise of governmental powers (no date seen)](seed/rules/source/nd-chapter-54-40-joint-exercise-of-governmental-powers.pdf) ([official source](https://ndlegis.gov/cencode/t54c40.pdf))
 - [North Dakota Century Code, chapter 11-09.1 (Home rule counties)](seed/rules/source/nd-code-11-09-1.pdf) ([official source](https://ndlegis.gov/cencode/t11c09-1.pdf))
 - [North Dakota Century Code, chapter 11-11 (Board of county commissioners)](seed/rules/source/nd-code-11-11.pdf) ([official source](https://ndlegis.gov/cencode/t11c11.pdf))
 - [North Dakota Century Code, chapter 12-48 (Employment of inmates)](seed/rules/source/nd-code-12-48.pdf) ([official source](https://ndlegis.gov/cencode/t12c48.pdf))
@@ -633,7 +678,7 @@ What each file is, who made it and how far to trust it: [research/README.md](res
 - [North Dakota Century Code, chapter 48-05 (General regulations)](seed/rules/source/nd-code-48-05.pdf) ([official source](https://ndlegis.gov/cencode/t48c05.pdf))
 - [North Dakota Century Code, chapter 54-40.3 (Joint powers agreements)](seed/rules/source/nd-code-54-40-3.pdf) ([official source](https://ndlegis.gov/cencode/t54c40-3.pdf))
 - [North Dakota Century Code, chapter 54-44.4 (State purchasing practices)](seed/rules/source/nd-code-54-44-4.pdf) ([official source](https://ndlegis.gov/cencode/t54c44-4.pdf))
-- [North Dakota: Office of Management and Budget, State procurement manual (2026)](seed/rules/source/nd-management-budget-state-procurement-manual-2026.pdf) ([official source](https://www.omb.nd.gov/sites/www/files/documents/doing-business-with-the-state/procurement/omb-state-procurement-manual.pdf)). Not yet used by a rule
+- [North Dakota: Office of Management and Budget, State procurement manual (2026)](seed/rules/source/nd-management-budget-state-procurement-manual-2026.pdf) ([official source](https://www.omb.nd.gov/sites/www/files/documents/doing-business-with-the-state/procurement/omb-state-procurement-manual.pdf))
 
 ## Ohio
 
@@ -653,14 +698,14 @@ What each file is, who made it and how far to trust it: [research/README.md](res
 - [Ohio Revised Code § 735.05](seed/rules/source/oh-rc-735-05.pdf) ([official source](https://codes.ohio.gov/ohio-revised-code/section-735.05))
 - [Ohio Revised Code § 9.17](seed/rules/source/oh-rc-9-17.pdf) ([official source](https://codes.ohio.gov/ohio-revised-code/section-9.17))
 - [Ohio Revised Code § 9.48](seed/rules/source/oh-rc-9-48.pdf) ([official source](https://codes.ohio.gov/ohio-revised-code/section-9.48))
-- [Ohio: Section 125.05, State competitive selection law (2023)](seed/rules/source/oh-section-125-05-state-competitive-selection-law-2023.pdf) ([official source](https://codes.ohio.gov/assets/laws/revised-code/authenticated/1/125/125.05/10-3-2023/125.05-10-3-2023.pdf)). Not yet used by a rule
-- [Ohio: Section 3313.46, School district bidding law (2025)](seed/rules/source/oh-section-3313-46-school-district-bidding-law-2025.pdf) ([official source](https://codes.ohio.gov/assets/laws/revised-code/authenticated/33/3313/3313.46/9-30-2025/3313.46-9-30-2025.pdf)). Not yet used by a rule
+- [Ohio: Section 125.05, State competitive selection law (2023)](seed/rules/source/oh-section-125-05-state-competitive-selection-law-2023.pdf) ([official source](https://codes.ohio.gov/assets/laws/revised-code/authenticated/1/125/125.05/10-3-2023/125.05-10-3-2023.pdf))
+- [Ohio: Section 3313.46, School district bidding law (2025)](seed/rules/source/oh-section-3313-46-school-district-bidding-law-2025.pdf) ([official source](https://codes.ohio.gov/assets/laws/revised-code/authenticated/33/3313/3313.46/9-30-2025/3313.46-9-30-2025.pdf))
 
 ## Oklahoma
 
 - [Oklahoma: Office of Management and Enterprise Services, Central purchasing administrative rules (2024)](seed/rules/source/ok-management-enterprise-services-central-purchasing-administrative-rules-2024.pdf) ([official source](https://oklahoma.gov/content/dam/ok/en/omes/documents/CentralPurchasingAdminRules.pdf)). Not yet used by a rule
 - [Oklahoma: Office of Management and Enterprise Services, Oklahoma purchasing manual (no date seen)](seed/rules/source/ok-management-enterprise-services-oklahoma-purchasing-manual.pdf) ([official source](https://oklahoma.gov/content/dam/ok/en/omes/documents/oklahoma-purchasing-manual-UA.pdf)). Not yet used by a rule
-- [Oklahoma: Office of Management and Enterprise Services, Purchasing reference guide (no date seen)](seed/rules/source/ok-management-enterprise-services-purchasing-reference-guide.pdf) ([official source](https://oklahoma.gov/content/dam/ok/en/omes/documents/Purchasing-Reference-Guide-ditamap.pdf)). Not yet used by a rule
+- [Oklahoma: Office of Management and Enterprise Services, Purchasing reference guide (no date seen)](seed/rules/source/ok-management-enterprise-services-purchasing-reference-guide.pdf) ([official source](https://oklahoma.gov/content/dam/ok/en/omes/documents/Purchasing-Reference-Guide-ditamap.pdf))
 - [Oklahoma Senate, 2022 session highlights](seed/rules/source/ok-senate-session-highlights-2022.pdf) ([official source](https://www.oksenate.gov/sites/default/files/2023-11/2022%20Session%20Highlights_0.pdf))
 - [Oklahoma Senate, 2021 session overview](seed/rules/source/ok-senate-session-overview-2021.pdf) ([official source](https://www.oksenate.gov/sites/default/files/2022-08/2021%20Session%20Overview.pdf))
 - [Oklahoma Statutes, title 11 (Cities and towns), 2019 copy](seed/rules/source/ok-title-11-2019.pdf) ([official source](https://www.oksenate.gov/sites/default/files/2019-12/os11.pdf))
@@ -683,11 +728,11 @@ What each file is, who made it and how far to trust it: [research/README.md](res
 
 ## Oregon
 
-- [Oregon: Department of Administrative Services, Cooperative Purchasing presentation, Oregon Forward 2023 (2023)](seed/rules/source/or-administrative-services-cooperative-purchasing-presentation-oregon-forward-2023.pdf) ([official source](https://www.oregon.gov:443/das/Procurement/Documents/OrFwd_2023_CooperativePurchasing.pdf)). Not yet used by a rule
+- [Oregon: Department of Administrative Services, Cooperative Purchasing presentation, Oregon Forward 2023 (2023)](seed/rules/source/or-administrative-services-cooperative-purchasing-presentation-oregon-forward-2023.pdf) ([official source](https://www.oregon.gov:443/das/Procurement/Documents/OrFwd_2023_CooperativePurchasing.pdf))
 - [Oregon: Department of Administrative Services, Oregon Small Business Enterprise rule changes to OAR 125-246 and 125-247 (2026)](seed/rules/source/or-administrative-services-oregon-small-business-enterprise-rule-changes-to-oar-2026.pdf) ([official source](https://www.oregon.gov/das/Docs/125-246%20and%20247-Oregon%20Small%20Business%20Enterprise-Effec%20July%201%2c%202026.pdf)). Not yet used by a rule
 - [Oregon: Department of Administrative Services, Public Contracting Rules OAR 125-055 through 125-249 (2024)](seed/rules/source/or-administrative-services-public-contracting-rules-oar-125-055-through-125-2024.pdf) ([official source](https://www.oregon.gov/das/Financial/Documents/125-055_thru_249_Public-Contracting-Perm-Rules-Effect-010124.pdf)). Not yet used by a rule
-- [Oregon: ORS Chapter 190, Cooperation of Governmental Units, 2023 edition PDF (2023)](seed/rules/source/or-ors-chapter-190-cooperation-of-governmental-units-2023-edition-pdf.pdf) ([official source](https://www.oregonlegislature.gov/bills_laws/Archive/2023ors190.pdf)). Not yet used by a rule
-- [Oregon: ORS Chapter 279A, Public Contracting General Provisions, includes cooperative procurement, 2023 edition PDF (2023)](seed/rules/source/or-ors-chapter-279a-public-contracting-general-provisions-includes-cooperative-procurement-2023.pdf) ([official source](https://www.oregonlegislature.gov/bills_laws/Archive/2023ors279a.pdf)). Not yet used by a rule
+- [Oregon: ORS Chapter 190, Cooperation of Governmental Units, 2023 edition PDF (2023)](seed/rules/source/or-ors-chapter-190-cooperation-of-governmental-units-2023-edition-pdf.pdf) ([official source](https://www.oregonlegislature.gov/bills_laws/Archive/2023ors190.pdf))
+- [Oregon: ORS Chapter 279A, Public Contracting General Provisions, includes cooperative procurement, 2023 edition PDF (2023)](seed/rules/source/or-ors-chapter-279a-public-contracting-general-provisions-includes-cooperative-procurement-2023.pdf) ([official source](https://www.oregonlegislature.gov/bills_laws/Archive/2023ors279a.pdf))
 
 ### City of Portland
 
@@ -704,7 +749,7 @@ What each file is, who made it and how far to trust it: [research/README.md](res
 - [Pennsylvania: Department of Community and Economic Development, Purchasing Handbook for local governments (2019)](seed/rules/source/pa-community-economic-development-purchasing-handbook-for-local-governments-2019.pdf) ([official source](https://dced.pa.gov/download/purchasing-handbook/?ind=1673465395601&filename=1673465395wpdm_PurchasingHandbook_2019.pdf&wpdmdl=57762&refresh=6b1aa83c1e5241796909116)). Not yet used by a rule
 - [Pennsylvania: Department of General Services, Procurement Handbook Part I Ch 28 cooperative purchasing (no date seen)](seed/rules/source/pa-general-services-procurement-handbook-part-i-ch-28-cooperative-purchasing.pdf) ([official source](https://www.pa.gov/content/dam/copapwp-pagov/en/dgs/documents/documents/procurement-forms/handbook/pt1/pt%20i%20ch%2028%20cooperative%20purchasing%20including%20purchasing%20from%20gsa%20schedule%20contract.pdf)). Not yet used by a rule
 - [Pennsylvania: Department of General Services, Procurement Handbook Part I Ch 6 methods of awarding contracts (no date seen)](seed/rules/source/pa-general-services-procurement-handbook-part-i-ch-6-methods-of.pdf) ([official source](https://www.pa.gov/content/dam/copapwp-pagov/en/dgs/documents/documents/procurement-forms/handbook/pt1/part%20i%20ch%2006%20methods%20of%20awarding%20contracts.pdf)). Not yet used by a rule
-- [Pennsylvania: Department of General Services, Procurement Handbook Part I Ch 7 thresholds and delegations (no date seen)](seed/rules/source/pa-general-services-procurement-handbook-part-i-ch-7-thresholds-and.pdf) ([official source](https://www.pa.gov/content/dam/copapwp-pagov/en/dgs/documents/documents/procurement-forms/handbook/pt1/pt%20i%20ch%2007%20thresholds%20and%20delegations.pdf)). Not yet used by a rule
+- [Pennsylvania: Department of General Services, Procurement Handbook Part I Ch 7 thresholds and delegations (no date seen)](seed/rules/source/pa-general-services-procurement-handbook-part-i-ch-7-thresholds-and.pdf) ([official source](https://www.pa.gov/content/dam/copapwp-pagov/en/dgs/documents/documents/procurement-forms/handbook/pt1/pt%20i%20ch%2007%20thresholds%20and%20delegations.pdf))
 - [Pennsylvania: Department of General Services, Procurement Handbook updates Manual 215.2 amended (2025)](seed/rules/source/pa-general-services-procurement-handbook-updates-manual-215-2-amended-2025.pdf) ([official source](https://www.pa.gov/content/dam/copapwp-pagov/en/dgs/documents/documents/procurement-forms/handbook/manual%20215.2%20amended%20procurement%20handbook%20updates.pdf)). Not yet used by a rule
 - [Pennsylvania, Home Rule in Pennsylvania, twelfth edition](seed/rules/source/pa-home-rule-guide.pdf) ([official source](https://dced.pa.gov/download/home-rule-pa-pdf/?wpdmdl=57752))
 - [Pennsylvania Consolidated Statutes, title 11, chapter 119 (Third class cities: contracts)](seed/rules/source/pa-title-11-ch-119.pdf) ([official source](https://www.palegis.us/statutes/consolidated/view-statute?txtType=HTM&ttl=11&div=0&chpt=119))
@@ -727,13 +772,13 @@ What each file is, who made it and how far to trust it: [research/README.md](res
 ## Rhode Island
 
 - [Rhode Island: 220-RICR-30-00-1, State purchasing regulation part 1 general provisions (2022)](seed/rules/source/ri-220-ricr-30-00-state-purchasing-regulation-part-1-general-provisions-2022.pdf) ([official source](https://risos-apa-production-public.s3.amazonaws.com/DOA/REG_12320_20211220104148.pdf)). Not yet used by a rule
-- [Rhode Island: 220-RICR-30-00-5, State purchasing regulation part 5 competitive bid review and source selection (2024)](seed/rules/source/ri-220-ricr-30-00-state-purchasing-regulation-part-5-competitive-bid-review-2024.pdf) ([official source](https://risos-apa-production-public.s3.amazonaws.com/DOA/REG_13094_20240126162312205.pdf)). Not yet used by a rule
-- [Rhode Island: 220-RICR-30-00-9, State purchasing regulation part 9 exceptions to competitive bidding (2024)](seed/rules/source/ri-220-ricr-30-00-state-purchasing-regulation-part-9-exceptions-to-competitive-2024.pdf) ([official source](https://risos-apa-production-public.s3.amazonaws.com/DOA/REG_13095_20240126162203690.pdf)). Not yet used by a rule
+- [Rhode Island: 220-RICR-30-00-5, State purchasing regulation part 5 competitive bid review and source selection (2024)](seed/rules/source/ri-220-ricr-30-00-state-purchasing-regulation-part-5-competitive-bid-review-2024.pdf) ([official source](https://risos-apa-production-public.s3.amazonaws.com/DOA/REG_13094_20240126162312205.pdf))
+- [Rhode Island: 220-RICR-30-00-9, State purchasing regulation part 9 exceptions to competitive bidding (2024)](seed/rules/source/ri-220-ricr-30-00-state-purchasing-regulation-part-9-exceptions-to-competitive-2024.pdf) ([official source](https://risos-apa-production-public.s3.amazonaws.com/DOA/REG_13095_20240126162203690.pdf))
 
 ## South Carolina
 
 - [South Carolina: SC Code of Regulations Chapter 19, Procurement regulations 19-445 within Chapter 19 regulations (no date seen)](seed/rules/source/sc-sc-code-regulations-chapter-procurement-regulations-19-445-within-chapter-19-regulations.pdf) ([official source](http://www.scstatehouse.gov/coderegs/Chapter%2019.pdf)). Not yet used by a rule
-- [South Carolina: SC Division of Procurement Services, Model School District Procurement Code 2021 compared to state code and regulations (2021)](seed/rules/source/sc-sc-procurement-services-model-school-district-procurement-code-2021-compared-to.pdf) ([official source](https://www.procurement.sc.gov/files/Redline%202021%20MSDC%20compared%20to%20Procurement%20Code%20and%20Regs.pdf)). Not yet used by a rule
+- [South Carolina: SC Division of Procurement Services, Model School District Procurement Code 2021 compared to state code and regulations (2021)](seed/rules/source/sc-sc-procurement-services-model-school-district-procurement-code-2021-compared-to.pdf) ([official source](https://www.procurement.sc.gov/files/Redline%202021%20MSDC%20compared%20to%20Procurement%20Code%20and%20Regs.pdf))
 - [South Carolina: SC Division of Procurement Services, Table of legal exemptions from the procurement code (2025)](seed/rules/source/sc-sc-procurement-services-table-of-legal-exemptions-from-the-procurement-code-2025.pdf) ([official source](https://procurement.sc.gov/files/20250912_Legal_Exemption_Table_FINAL_.pdf)). Not yet used by a rule
 
 ### Charleston County
@@ -746,8 +791,8 @@ What each file is, who made it and how far to trust it: [research/README.md](res
 
 ## South Dakota
 
-- [South Dakota: Department of Legislative Audit, Local government guide for acquisitions disposals and exchanges (2024)](seed/rules/source/sd-legislative-audit-local-government-guide-for-acquisitions-disposals-and-exchanges-2024.pdf) ([official source](https://legislativeaudit.sd.gov/resources/Bid%20Booklet%202024.pdf)). Not yet used by a rule
-- [South Dakota: Office of Procurement Management, Vendor manual for doing business with the state (no date seen)](seed/rules/source/sd-procurement-management-vendor-manual-for-doing-business-with-the-state.pdf) ([official source](https://www.sd.gov/sys_attachment.do?sys_id=e0445b091bd1f210df4edb1de54bcb47&sysparm_viewer_table=kb_knowledge&sysparm_viewer_id=484497091bd1f210df4edb1de54bcbb7)). Not yet used by a rule
+- [South Dakota: Department of Legislative Audit, Local government guide for acquisitions disposals and exchanges (2024)](seed/rules/source/sd-legislative-audit-local-government-guide-for-acquisitions-disposals-and-exchanges-2024.pdf) ([official source](https://legislativeaudit.sd.gov/resources/Bid%20Booklet%202024.pdf))
+- [South Dakota: Office of Procurement Management, Vendor manual for doing business with the state (no date seen)](seed/rules/source/sd-procurement-management-vendor-manual-for-doing-business-with-the-state.pdf) ([official source](https://www.sd.gov/sys_attachment.do?sys_id=e0445b091bd1f210df4edb1de54bcb47&sysparm_viewer_table=kb_knowledge&sysparm_viewer_id=484497091bd1f210df4edb1de54bcbb7))
 
 ## Tennessee
 
@@ -757,8 +802,8 @@ What each file is, who made it and how far to trust it: [research/README.md](res
 - [Purchasing guide for Tennessee cities, University of Tennessee, December 2026](seed/rules/source/tn-mtas-purchasing-guide-2026.pdf) ([official source](https://www.mtas.tennessee.edu/reference/purchasing))
 - [Tennessee Public Chapter 403 of 2013 (a scan, read against its page images)](seed/rules/source/tn-public-chapter-403-2013.pdf) ([official source](https://publications.tnsosfiles.com/acts/108/pub/pc0403.pdf))
 - [Tennessee Public Chapter 513 of 2024 (a scan)](seed/rules/source/tn-public-chapter-513-2024.pdf) ([official source](https://legiscan.com/TN/text/HB0284/id/2961191/Tennessee-2023-HB0284-Chaptered.pdf))
-- [Tennessee: University of Tennessee County Technical Assistance Service, Legal authority for cooperative purchasing (no date seen)](seed/rules/source/tn-university-county-technical-assistance-legal-authority-for-cooperative-purchasing.pdf) ([official source](https://ctas.tennessee.edu/node/936/printable/pdf)). Not yet used by a rule
-- [Tennessee: University of Tennessee County Technical Assistance Service, Legal framework for county purchasing (no date seen)](seed/rules/source/tn-university-county-technical-assistance-legal-framework-for-county-purchasing.pdf) ([official source](https://ctas.tennessee.edu/node/189/printable/pdf)). Not yet used by a rule
+- [Tennessee: University of Tennessee County Technical Assistance Service, Legal authority for cooperative purchasing (no date seen)](seed/rules/source/tn-university-county-technical-assistance-legal-authority-for-cooperative-purchasing.pdf) ([official source](https://ctas.tennessee.edu/node/936/printable/pdf))
+- [Tennessee: University of Tennessee County Technical Assistance Service, Legal framework for county purchasing (no date seen)](seed/rules/source/tn-university-county-technical-assistance-legal-framework-for-county-purchasing.pdf) ([official source](https://ctas.tennessee.edu/node/189/printable/pdf))
 
 ### City of Memphis
 
@@ -784,7 +829,10 @@ What each file is, who made it and how far to trust it: [research/README.md](res
 - [Dallas County Commissioners Court Order 2026-1013: Vehicle body damage and collision repair](seed/agencies/source/dallas-county-court-order-2026-1013.pdf) ([official source](https://www.dallascounty.org/Assets/uploads/docs/purchasing/bidtabs/2026/2026-037-7122%20Court%20Order%202026-1013.pdf))
 - [Dallas County Commissioners Court Order 2026-1022: Guardianship programs for the probate courts](seed/agencies/source/dallas-county-court-order-2026-1022.pdf) ([official source](https://www.dallascounty.org/Assets/uploads/docs/purchasing/bidtabs/2026/2026-022-7107%20Court%20Order%202026-1022.pdf))
 - [Dallas County Commissioners Court Order 2026-1190: E-Rate internet and network equipment](seed/agencies/source/dallas-county-court-order-2026-1190.pdf) ([official source](https://www.dallascounty.org/Assets/uploads/docs/purchasing/bidtabs/2026/2026-002-7087%20Court%20Order%202026-1190.pdf))
+- [Texas, Dallas-Fort Worth: Collin College, board policy CF (LOCAL) (September 23, 2025)](seed/rules/source/tx-collin-college-policy-cf-local-2025.pdf) ([official source](https://www.collin.edu/hr/boardpolicies/september-2025/cflocal-approved-9-23-25.pdf)). Not yet used by a rule
 - [Texas Education Code, chapter 44 (School district purchasing). Rests on it: TX-SCHOOL-01 to 05](seed/rules/source/tx-ed-code-44.pdf) ([official source](https://statutes.capitol.texas.gov/Docs/ED/htm/ED.44.htm))
+- [Texas, Dallas-Fort Worth: Fort Worth ISD, procurement training for administrators (September 2026)](seed/rules/source/tx-fort-worth-isd-procurement-training-2026.pdf) ([official source](https://resources.finalsite.net/images/v1789579029/fwisdorg/mu8er0fss5csgexc89qx/POFirst_AdministratorTraining_9-14-2026_1.pdf)). Not yet used by a rule
+- [Texas Government Code, chapter 2054 (Information resources). Rests on it: route F, the state's technology contracts, by section 2054.0565](seed/rules/source/tx-gov-code-2054.pdf) ([official source](https://tcss.legis.texas.gov/resources/GV/pdf/GV.2054.pdf))
 - [Texas Government Code, chapter 2155 (State purchasing: general rules)](seed/rules/source/tx-gov-code-2155.pdf) ([official source](https://statutes.capitol.texas.gov/Docs/GV/htm/GV.2155.htm))
 - [Texas Government Code, chapter 2156 (State purchasing methods)](seed/rules/source/tx-gov-code-2156.pdf) ([official source](https://statutes.capitol.texas.gov/Docs/GV/htm/GV.2156.htm))
 - [Texas Government Code, chapter 2157 (Automated information systems and DIR contracts). Rests on it: TX-COOP-05](seed/rules/source/tx-gov-code-2157.pdf) ([official source](https://statutes.capitol.texas.gov/Docs/GV/htm/GV.2157.htm))
@@ -794,11 +842,25 @@ What each file is, who made it and how far to trust it: [research/README.md](res
 - [Texas Government Code, chapter 2262 (Statewide contract management)](seed/rules/source/tx-gov-code-2262.pdf) ([official source](https://statutes.capitol.texas.gov/Docs/GV/htm/GV.2262.htm))
 - [Texas Government Code, chapter 2269. Rests on it: TX-WORKS-01](seed/rules/source/tx-gov-code-2269.pdf) ([official source](https://tcss.legis.texas.gov/resources/GV/htm/GV.2269.htm))
 - [Texas Government Code, chapter 791. Rests on it: TX-INTER-01 to 04](seed/rules/source/tx-gov-code-791.pdf) ([official source](https://tcss.legis.texas.gov/resources/GV/htm/GV.791.htm))
+- [Texas Senate Research Center, analysis of H.B. 2223 (2011). It names Dallas Area Rapid Transit and the Fort Worth Transportation Authority as buying under chapter 452](seed/rules/source/tx-hb-2223-analysis-2011.pdf) ([official source](https://capitol.texas.gov/tlodocs/82R/analysis/pdf/HB02223E.pdf))
+- [Texas, Dallas-Fort Worth: JPS Health Network, board agenda (May 8, 2025)](seed/rules/source/tx-jps-health-board-agenda-2025-05-08.pdf) ([official source](https://www.jpshealthnet.org/sites/default/files/2025-05/Board-of-Managers-meeting-agenda-May-8-2025.pdf)). Not yet used by a rule
+- [Texas, Dallas-Fort Worth: JPS Health Network, board minutes (April 10, 2025)](seed/rules/source/tx-jps-health-board-minutes-2025-04-10.pdf) ([official source](https://www.jpshealthnet.org/sites/default/files/2026-01/Board-of-Managers-meeting-minutes-April-10-2025.pdf)). Not yet used by a rule
 - [Texas: Legislature, Water Code Ch 49 - Water Districts General Law (no date seen)](seed/rules/source/tx-legislature-water-code-ch-49-water-districts-general-law.pdf) ([official source](https://tcss.legis.texas.gov/resources/WA/pdf/WA.49.pdf))
 - [Texas Local Government Code, chapter 252. Rests on it: TX-CITY-01 to 07](seed/rules/source/tx-local-gov-code-252.pdf) ([official source](https://tcss.legis.texas.gov/resources/LG/htm/LG.252.htm))
 - [Texas Local Government Code, chapter 262. Rests on it: TX-COUNTY-01 to 03](seed/rules/source/tx-local-gov-code-262.pdf) ([official source](https://tcss.legis.texas.gov/resources/LG/htm/LG.262.htm))
 - [Texas Local Government Code, chapter 271. Rests on it: TX-COOP-01 to 04](seed/rules/source/tx-local-gov-code-271.pdf) ([official source](https://tcss.legis.texas.gov/resources/LG/htm/LG.271.htm))
+- [Texas, Dallas-Fort Worth: North Texas Tollway Authority, How to Do Business (November 10, 2026)](seed/rules/source/tx-ntta-how-to-do-business-2026.pdf) ([official source](https://www.ntta.org/sites/default/files/2026-12/How%20to%20Do%20Business%20with%20NTTA%2011.10.26.pdf)). Not yet used by a rule
+- [Texas, Dallas-Fort Worth: North Texas Tollway Authority, procurement policy](seed/rules/source/tx-ntta-procurement-policy.pdf) ([official source](https://www.ntta.org/sites/default/files/2022-10/Procurement%20Policy.pdf)). Not yet used by a rule
+- [Texas, Dallas-Fort Worth: North Texas Tollway Authority, notice to vendors (November 19, 2025)](seed/rules/source/tx-ntta-vendor-notice-2025.pdf) ([official source](https://www.ntta.org/sites/default/files/2025-11/Notice%20to%20Vendors%20re%20DMWSBE%20and%20SB%20Program_11.19.25.pdf)). Not yet used by a rule
+- [Texas, Dallas-Fort Worth: Parkland Health, budget packet (November 17, 2026)](seed/rules/source/tx-parkland-budget-packet-2026-11-17.pdf) ([official source](https://www.parklandhealth.org/Uploads/Public/Documents/PDFs/BOM/2026/2026-11-17%20Budget%20Packet.pdf)). Not yet used by a rule
+- [Texas, Dallas-Fort Worth: Parkland Health, Purchasing Practices and Procedures Manual, revision 2 (2023)](seed/rules/source/tx-parkland-purchasing-manual-2023.pdf) ([official source](https://www.parklandhealth.org/Uploads/public/documents/PDFs/Dallas%20County%20Hospital%20District%20Purchasing%20Practices%20Manual%20V2%202023.pdf)). Not yet used by a rule
 - [Texas Comptroller, Procurement and Contract Management Guide, version 4.0, for state agencies. A text copy of the official PDF, not the PDF itself. Rests on it: TX-STATE-01 and 02](seed/rules/source/tx-procurement-contract-guide-v4.txt) ([official source](https://comptroller.texas.gov/purchasing/publications/procurement-contract.php))
+- [Texas Senate Research Center, analysis of S.B. 948 (2013). It names the Denton County Transportation Authority as working under chapter 460](seed/rules/source/tx-sb-948-analysis-2013.pdf) ([official source](https://capitol.texas.gov/tlodocs/83R/analysis/pdf/SB00948I.pdf))
+- [Texas Transportation Code, chapter 452 (Regional transportation authorities)](seed/rules/source/tx-transportation-code-452.pdf) ([official source](https://tcss.legis.texas.gov/resources/TN/pdf/TN.452.pdf))
+- [Texas Transportation Code, chapter 460 (Coordinated county transportation authorities)](seed/rules/source/tx-transportation-code-460.pdf) ([official source](https://tcss.legis.texas.gov/resources/TN/pdf/TN.460.pdf))
+- [Texas, Dallas-Fort Worth: Trinity Metro, board packet (September 26, 2022)](seed/rules/source/tx-trinity-metro-board-packet-2022-09-26.pdf) ([official source](https://ridetrinitymetro.org/wp-content/uploads/2022/09/Board-Packet-September-26-2022.pdf)). Not yet used by a rule
+- [Texas, Dallas-Fort Worth: Trinity Metro, board packet (October 20, 2025)](seed/rules/source/tx-trinity-metro-board-packet-2025-10-20.pdf) ([official source](https://ridetrinitymetro.org/wp-content/uploads/2025/10/Board-Packet-October-20-2025_FINAL.pdf)). Not yet used by a rule
+- [Texas, Dallas-Fort Worth: Trinity Metro, committee packet with proposed procurement policy changes (February 14, 2022)](seed/rules/source/tx-trinity-metro-procurement-policy-changes-2022.pdf) ([official source](https://ridetrinitymetro.org/wp-content/uploads/2022/02/Planning-Ops-Marketing-Packet-Feb-14-2022.pdf)). Not yet used by a rule
 - [Texas Water Code, chapter 49 (Water districts). A text copy of the official PDF, not the PDF itself. Rests on it: TX-WATER-01 to 03](seed/rules/source/tx-water-code-49.txt) ([official source](https://statutes.capitol.texas.gov/Docs/WA/htm/WA.49.htm))
 
 ### City of Anna
@@ -818,6 +880,9 @@ What each file is, who made it and how far to trust it: [research/README.md](res
 - [Dallas Ordinance 33255, amending chapter 2 (a scan)](seed/rules/source/dallas-ordinance-33255.pdf) ([official source](https://files.amlegal.com/pdffiles/Dallas/33255.pdf))
 - [Dallas Park and Recreation Board, briefing on contracts and amendments, February 18, 2016](seed/rules/source/dallas-park-board-contracting-briefing-2016.pdf) ([official source](https://dallascityhall.com/government/meetings/DCH%20Documents/park-board/Briefing_021816%20Consultant%20and%20Contractor%20Procurement%20and%20Contract%20Amendments.pdf))
 - [City of Dallas, monthly procurement accountability report, October 2026](seed/rules/source/dallas-procurement-accountability-report-2026-10.pdf) ([official source](https://dallascityhall.com/government/citymanager/Documents/Council%20Materials/Monthly%20Procurement%20Accountability%20Report%20-%20Information%20as%20of%20October%2031,%202026.pdf))
+- [Texas, Dallas-Fort Worth: City of Dallas, administrative actions, contracts staff approved (October 2026)](seed/rules/source/tx-dallas-administrative-actions-2026-10.pdf) ([official source](https://dallascityhall.com/departments/procurement/DCH%20Documents/Oct2026_admin-actions.pdf)). Not yet used by a rule
+- [Texas, Dallas-Fort Worth: City of Dallas, council briefing on raising the bid limit](seed/rules/source/tx-dallas-bid-threshold-increase.pdf) ([official source](https://dallascityhall.com/government/citymanager/Documents/Council%20Materials/Competitive-Bid-Threshold-Increase-&-Code-Alignment.pdf)). Not yet used by a rule
+- [Texas, Dallas-Fort Worth: Dallas College, approved budget book (fiscal year 2026)](seed/rules/source/tx-dallas-college-budget-2026.pdf) ([official source](https://www.dallascollege.edu/media/dallas-college/content-assets/documents/about-dallas-college/financial/reports/approved-budget/Budget-Book-FY2026_Approved_8.12.2025-Revised_2.5.2026.pdf)). Not yet used by a rule
 - [Texas, Dallas-Fort Worth: City of Dallas, DRIVE vendor policy (March 1, 2026)](seed/rules/source/tx-dallas-drive-vendor-policy.pdf) ([official source](https://dallascityhall.com/departments/procurement/Documents/DRIVE%20Policy.pdf))
 
 ### City of Fort Worth Administrative Regulation
@@ -833,6 +898,14 @@ What each file is, who made it and how far to trust it: [research/README.md](res
 ### City of Garland
 
 - [City of Garland, 2026 City Council rules of order and policies](seed/rules/source/garland-council-policies-2026.pdf) ([official source](https://www.garlandtx.gov/DocumentCenter/View/23163/2026-Council-rules-of-order-and-policies-FINAL-APPROVED))
+- [Texas, Dallas-Fort Worth: City of Garland, auditor's report on contract procurement (April 2023)](seed/rules/source/tx-garland-procurement-audit-2023.pdf) ([official source](https://www.garlandtx.gov/DocumentCenter/View/14084/Contract-Procurement-Audit-PDF)). Not yet used by a rule
+
+### City of Mesquite
+
+- [Texas, Dallas-Fort Worth: City of Mesquite, Procurement Procedures (a second copy on the city's site)](seed/rules/source/tx-mesquite-procurement-procedures-3230.pdf) ([official source](https://intranet.cityofmesquite.com/DocumentCenter/View/3230/Procurement-Procedures)). Not yet used by a rule
+- [Texas, Dallas-Fort Worth: City of Mesquite, Procurement Procedures](seed/rules/source/tx-mesquite-procurement-procedures.pdf) ([official source](https://intranet.cityofmesquite.com/DocumentCenter/View/3652/Procurement-Procedures)). Not yet used by a rule
+- [Texas, Dallas-Fort Worth: City of Mesquite, Purchasing Manual, a scan (March 20, 2017)](seed/rules/source/tx-mesquite-purchasing-manual-2017.pdf) ([official source](https://www.cityofmesquite.com/DocumentCenter/View/9783)). Not yet used by a rule
+- [Texas, Dallas-Fort Worth: City of Mesquite, vendor guide](seed/rules/source/tx-mesquite-vendor-guide.pdf) ([official source](https://www.cityofmesquite.com/DocumentCenter/View/29149/Vendor-Guide)). Not yet used by a rule
 
 ### City of Plano Suppliers' Guide
 
@@ -846,14 +919,39 @@ What each file is, who made it and how far to trust it: [research/README.md](res
 
 - [Dallas County Purchasing Manual, as revised in 2022](seed/rules/source/dallas-county-purchasing-manual-2022.pdf) ([official source](https://www.dallascounty.org/Assets/uploads/docs/purchasing/Purchasing-Manual-Revised-2022.pdf))
 
+### Dallas ISD
+
+- [Texas, Dallas-Fort Worth: Dallas ISD, Purchasing Manual (September 2026)](seed/rules/source/tx-dallas-isd-purchasing-manual-2026.pdf) ([official source](https://resources.finalsite.net/images/v1790783638/dallasisdorg/pk0zcl7h9sa8pprgwghp/PurchasingManual_September2026_2.pdf)). Not yet used by a rule
+
 ### Denton County
 
 - [Denton County Purchasing Policies and Procedures, approved September 16, 2025](seed/rules/source/denton-county-purchasing-manual-2025.pdf) ([official source](https://www.dentoncounty.gov/DocumentCenter/View/11425/Purchasing-Policy-and-Procedure-Manual-PDF))
+- [Texas, Dallas-Fort Worth: Denton County Transportation Authority, board packet (October 23, 2025)](seed/rules/source/tx-dcta-board-packet-2025-10-23.pdf) ([official source](https://dcta.net/wp-content/uploads/2026/09/2025-10-23-DCTA-FINAL-Agenda-Packet-309pm.pdf)). Not yet used by a rule
+
+### Denton ISD
+
+- [Texas, Dallas-Fort Worth: Denton ISD, Purchasing Manual (2022-2023)](seed/rules/source/tx-denton-isd-purchasing-manual-2022.pdf) ([official source](https://resources.finalsite.net/images/v1753909914/dentonisdorg/owa65zvd6kmmsxnkdvkg/102822PurchasingManual2022-2023.pdf)). Not yet used by a rule
+
+### Ellis County
+
+- [**REPLACED by the September 2025 edition above.** Texas, Dallas-Fort Worth: Ellis County, Purchasing Policies and Procedures Manual (2013)](seed/rules/source/tx-ellis-county-purchasing-manual-2013.pdf) ([official source](https://www.elliscountytx.gov/DocumentCenter/View/13816/Ellis-County-Purchasing-Manual)). Not yet used by a rule
+- [Texas, Dallas-Fort Worth: Ellis County, Purchasing Policies and Procedures Manual, a scan (September 16, 2025)](seed/rules/source/tx-ellis-county-purchasing-manual-2025.pdf) ([official source](https://www.elliscountytx.gov/DocumentCenter/View/4203)). Not yet used by a rule
+
+### Garland ISD
+
+- [Texas, Dallas-Fort Worth: Garland ISD, campus and department accounting procedures, purchasing sections (July 2023)](seed/rules/source/tx-garland-isd-accounting-procedures-2023.pdf) ([official source](https://garlandisd.net/media/17868/download)). Not yet used by a rule
+- [Texas, Dallas-Fort Worth: Garland ISD, bid documents (March 2026)](seed/rules/source/tx-garland-isd-bid-documents-2026.pdf) ([official source](https://garlandisd.net/sites/default/files/2026-03/hardcopy_for_distribution.pdf)). Not yet used by a rule
+- [Texas, Dallas-Fort Worth: Garland ISD, regulation CH, Purchasing and Acquisition, a scan (October 2020)](seed/rules/source/tx-garland-isd-ch-regulation-2020.pdf) ([official source](https://www.garlandisd.net/media/10851/download?inline)). Not yet used by a rule
 
 ### North Texas Municipal Water District
 
 - [North Texas Municipal Water District, its contracts that other agencies may use. Loaded](seed/agencies/source/north-texas-municipal-water-district-cooperative-contracts-2026-03-18.pdf) ([official source](https://www.ntmwd.com/DocumentCenter/View/1189/Contracts-Available-for-Cooperative-Purchase-PDF))
 - [North Texas Municipal Water District Finance Policies Manual, amended September 2026](seed/rules/source/north-texas-municipal-water-district-finance-policies-2026.pdf) ([official source](https://www.ntmwd.com/DocumentCenter/View/1844/Finance-Policies-Manual-PDF))
+- [Texas, Dallas-Fort Worth: North Texas Municipal Water District, Board Policies Manual](seed/rules/source/tx-ntmwd-board-policies.pdf) ([official source](https://ntmwd.com/DocumentCenter/View/221/Board-Policies-Manual-PDF)). Not yet used by a rule
+
+### Plano ISD
+
+- [Texas, Dallas-Fort Worth: Plano ISD, Purchasing Manual](seed/rules/source/tx-plano-isd-purchasing-manual.pdf) ([official source](https://resources.finalsite.net/images/v1748037525/pisdedu/pehfra6obhbtdxv5tdky/planoisdpurchasingmanual.pdf)). Not yet used by a rule
 
 ### Tarrant County
 
@@ -862,6 +960,10 @@ What each file is, who made it and how far to trust it: [research/README.md](res
 - [**REPLACED by the August 2026 edition below.** Texas, Dallas-Fort Worth: Tarrant County, Policies and Procedures Manual (2024)](seed/rules/source/tx-tarrant-county-policies-and-procedures-manual-2024.pdf) ([official source](https://www.tarrantcountytx.gov/content/dam/main/purchasing/Policies%20and%20Procedures%20Manual/PoliciesProceduresManual03052024.pdf)). Not yet used by a rule
 - [Texas, Dallas-Fort Worth: Tarrant County, Purchasing Policies and Procedures Manual (August 4, 2026)](seed/rules/source/tx-tarrant-county-purchasing-manual-2026.pdf) ([official source](https://www.tarrantcountytx.gov/content/dam/main/purchasing/Policies%20and%20Procedures%20Manual/PoliciesProceduresManual.pdf))
 
+### Tarrant Regional Water District
+
+- [Texas, Dallas-Fort Worth: Tarrant Regional Water District, board-approved purchasing policy](seed/rules/source/tx-trwd-purchasing-policy.pdf) ([official source](https://www.trwd.com/wp-content/uploads/2025/12/201-Board-Approved-Purchasing-Policy.pdf)). Not yet used by a rule
+
 ### Town of Addison
 
 - [Texas, Dallas-Fort Worth: Town of Addison, Purchasing Manual (2023)](seed/rules/source/tx-addison-purchasing-manual-2023.pdf) ([official source](https://addisontx.gov/files/sharedassets/main/v/1/finance/documents/purchasing_manual_2023.pdf))
@@ -869,10 +971,10 @@ What each file is, who made it and how far to trust it: [research/README.md](res
 ## Utah
 
 - [Utah Code § 63G-6a-103, the version replaced on October 14, 2025](seed/rules/source/ut-code-63g-6a-103.pdf) ([official source](https://le.utah.gov/xcode/Title63g/Chapter6a/C63G-6a-S103_2025050720250507.pdf))
-- [Utah: Utah Code Title 11 Chapter 13, Interlocal Cooperation Act (no date seen)](seed/rules/source/ut-code-title-11-chapter-interlocal-cooperation-act.pdf) ([official source](https://le.utah.gov/xcode/Title11/Chapter13/C11-13_1800010118000101.pdf)). Not yet used by a rule
-- [Utah: Utah Code Title 63G Chapter 6a, Utah Procurement Code, covers state and local government (no date seen)](seed/rules/source/ut-code-title-63g-chapter-utah-procurement-code-covers-state-and-local-government.pdf) ([official source](https://le.utah.gov/xcode/Title63g/Chapter6a/C63G-6a_1800010118000101.pdf)). Not yet used by a rule
+- [Utah: Utah Code Title 11 Chapter 13, Interlocal Cooperation Act (no date seen)](seed/rules/source/ut-code-title-11-chapter-interlocal-cooperation-act.pdf) ([official source](https://le.utah.gov/xcode/Title11/Chapter13/C11-13_1800010118000101.pdf))
+- [Utah: Utah Code Title 63G Chapter 6a, Utah Procurement Code, covers state and local government (no date seen)](seed/rules/source/ut-code-title-63g-chapter-utah-procurement-code-covers-state-and-local-government.pdf) ([official source](https://le.utah.gov/xcode/Title63g/Chapter6a/C63G-6a_1800010118000101.pdf))
 - [Utah Senate Bill 164 (2026), enrolled](seed/rules/source/ut-sb-164-2026.pdf) ([official source](https://le.utah.gov/Session/2026/bills/enrolled/SB0164.pdf))
-- [Utah: Utah State Board of Education, Rule R277-122 Purchasing, incorporated document (no date seen)](seed/rules/source/ut-state-board-education-rule-r277-122-purchasing-incorporated-document.pdf) ([official source](https://www.schools.utah.gov/adminrules/administrativerules/_administrative_rules_/_documents_incorporated/R277122Purchasing.pdf)). Not yet used by a rule
+- [Utah: Utah State Board of Education, Rule R277-122 Purchasing, incorporated document (no date seen)](seed/rules/source/ut-state-board-education-rule-r277-122-purchasing-incorporated-document.pdf) ([official source](https://www.schools.utah.gov/adminrules/administrativerules/_administrative_rules_/_documents_incorporated/R277122Purchasing.pdf))
 
 ### Salt Lake County
 
@@ -888,10 +990,10 @@ What each file is, who made it and how far to trust it: [research/README.md](res
 
 ## Virginia
 
-- [Virginia: Virginia Department of General Services, Agency Procurement and Surplus Property Manual (2026)](seed/rules/source/va-general-services-agency-procurement-and-surplus-property-manual-2026.pdf) ([official source](https://dgs.virginia.gov/globalassets/business-units/dps/documents/apspm/APSPM_2026_PIM46_Final_9.24.26.pdf)). Not yet used by a rule
+- [Virginia: Virginia Department of General Services, Agency Procurement and Surplus Property Manual (2026)](seed/rules/source/va-general-services-agency-procurement-and-surplus-property-manual-2026.pdf) ([official source](https://dgs.virginia.gov/globalassets/business-units/dps/documents/apspm/APSPM_2026_PIM46_Final_9.24.26.pdf))
 - [Virginia: Virginia Department of General Services, Memo on changes to the Public Procurement Act July 1 2026 (2026)](seed/rules/source/va-general-services-memo-on-changes-to-the-public-procurement-act-2026.pdf) ([official source](https://dgs.virginia.gov/globalassets/business-units/dps/documents/vppa/VPPA%20Memo_2026_FINAL_signed_10.30.26.pdf)). Not yet used by a rule
-- [Virginia: Virginia Department of General Services, Vendors Manual (2026)](seed/rules/source/va-general-services-vendors-manual-2026.pdf) ([official source](https://dgs.virginia.gov/globalassets/business-units/dps/documents/vppa/VM_2026_Final.pdf)). Not yet used by a rule
-- [Virginia: Virginia Department of General Services, Virginia Public Procurement Act July 1 2026 (2026)](seed/rules/source/va-general-services-virginia-public-procurement-act-july-1-2026.pdf) ([official source](https://dgs.virginia.gov/globalassets/business-units/dps/documents/vppa/VPPA_2026_unofficial_FINAL.pdf)). Not yet used by a rule
+- [Virginia: Virginia Department of General Services, Vendors Manual (2026)](seed/rules/source/va-general-services-vendors-manual-2026.pdf) ([official source](https://dgs.virginia.gov/globalassets/business-units/dps/documents/vppa/VM_2026_Final.pdf))
+- [Virginia: Virginia Department of General Services, Virginia Public Procurement Act July 1 2026 (2026)](seed/rules/source/va-general-services-virginia-public-procurement-act-july-1-2026.pdf) ([official source](https://dgs.virginia.gov/globalassets/business-units/dps/documents/vppa/VPPA_2026_unofficial_FINAL.pdf))
 
 ### Fairfax County
 
@@ -899,15 +1001,15 @@ What each file is, who made it and how far to trust it: [research/README.md](res
 
 ## Washington
 
-- [Washington: Department of Enterprise Services, Direct Buy Policy DES-125-03 (2025)](seed/rules/source/wa-enterprise-services-direct-buy-policy-des-125-03-2025.pdf) ([official source](https://des.wa.gov/sites/default/files/policy-documents/POL-DES-125-03DirectBuy_0.pdf)). Not yet used by a rule
+- [Washington: Department of Enterprise Services, Direct Buy Policy DES-125-03 (2025)](seed/rules/source/wa-enterprise-services-direct-buy-policy-des-125-03-2025.pdf) ([official source](https://des.wa.gov/sites/default/files/policy-documents/POL-DES-125-03DirectBuy_0.pdf))
 - [Washington: Department of Enterprise Services, Direct Buy Procedure DES-125-03 (2025)](seed/rules/source/wa-enterprise-services-direct-buy-procedure-des-125-03-2025.pdf) ([official source](https://des.wa.gov/sites/default/files/policy-documents/PRO-DES-125-03DirectBuy.pdf)). Not yet used by a rule
-- [Washington: Department of Enterprise Services, Purchasing Methods Decision Tree (2026)](seed/rules/source/wa-enterprise-services-purchasing-methods-decision-tree-2026.pdf) ([official source](https://des.wa.gov/sites/default/files/2026-06/purchasing-methods-decision-tree.pdf)). Not yet used by a rule
-- [Washington: RCW Chapter 39.04, Public Works bidding, cities counties and districts (no date seen)](seed/rules/source/wa-rcw-chapter-39-04-public-works-bidding-cities-counties-and-districts.pdf) ([official source](https://app.leg.wa.gov/rcw/default.aspx?cite=39.04&full=true&pdf=true)). Not yet used by a rule
-- [Washington: RCW Chapter 39.26, Procurement of Goods and Services, state agencies (no date seen)](seed/rules/source/wa-rcw-chapter-39-26-procurement-of-goods-and-services-state-agencies.pdf) ([official source](https://lawfilesext.leg.wa.gov/Law/RCWPDF/RCW%20%2039%20%20TITLE/RCW%20%2039%20.%2026%20%20CHAPTER/RCW%20%2039%20.%2026%20%20COMBINEDCHAPTER.pdf)). Not yet used by a rule
-- [Washington: RCW Chapter 39.34, Interlocal Cooperation Act (no date seen)](seed/rules/source/wa-rcw-chapter-39-34-interlocal-cooperation-act.pdf) ([official source](https://app.leg.wa.gov/RCW/default.aspx?cite=39.34&full=true&pdf=true)). Not yet used by a rule
-- [Washington: RCW Title 39, Public Contracts and Indebtedness, full title (no date seen)](seed/rules/source/wa-rcw-title-39-public-contracts-and-indebtedness-full-title.pdf) ([official source](https://lawfilesext.leg.wa.gov/Law/RCWPDF/RCW%20%2039%20%20TITLE/RCW%20%2039%20%20%20TITLE/RCW%20%2039%20%20%20COMBINEDTITLE.pdf)). Not yet used by a rule
+- [Washington: Department of Enterprise Services, Purchasing Methods Decision Tree (2026)](seed/rules/source/wa-enterprise-services-purchasing-methods-decision-tree-2026.pdf) ([official source](https://des.wa.gov/sites/default/files/2026-06/purchasing-methods-decision-tree.pdf))
+- [Washington: RCW Chapter 39.04, Public Works bidding, cities counties and districts (no date seen)](seed/rules/source/wa-rcw-chapter-39-04-public-works-bidding-cities-counties-and-districts.pdf) ([official source](https://app.leg.wa.gov/rcw/default.aspx?cite=39.04&full=true&pdf=true))
+- [Washington: RCW Chapter 39.26, Procurement of Goods and Services, state agencies (no date seen)](seed/rules/source/wa-rcw-chapter-39-26-procurement-of-goods-and-services-state-agencies.pdf) ([official source](https://lawfilesext.leg.wa.gov/Law/RCWPDF/RCW%20%2039%20%20TITLE/RCW%20%2039%20.%2026%20%20CHAPTER/RCW%20%2039%20.%2026%20%20COMBINEDCHAPTER.pdf))
+- [Washington: RCW Chapter 39.34, Interlocal Cooperation Act (no date seen)](seed/rules/source/wa-rcw-chapter-39-34-interlocal-cooperation-act.pdf) ([official source](https://app.leg.wa.gov/RCW/default.aspx?cite=39.34&full=true&pdf=true))
+- [Washington: RCW Title 39, Public Contracts and Indebtedness, full title (no date seen)](seed/rules/source/wa-rcw-title-39-public-contracts-and-indebtedness-full-title.pdf) ([official source](https://lawfilesext.leg.wa.gov/Law/RCWPDF/RCW%20%2039%20%20TITLE/RCW%20%2039%20%20%20TITLE/RCW%20%2039%20%20%20COMBINEDTITLE.pdf))
 - [Washington: State Auditor, Bid Law Guide for local governments (2023)](seed/rules/source/wa-state-auditor-bid-law-guide-for-local-governments-2023.pdf) ([official source](https://sao.wa.gov/sites/default/files/2023-05/Bid_Law_Guide.pdf)). Not yet used by a rule
-- [Washington: State Auditor, Buying and Bidding guide for local governments (2026)](seed/rules/source/wa-state-auditor-buying-and-bidding-guide-for-local-governments-2026.pdf) ([official source](https://sao.wa.gov/sites/default/files/2026-03/FINAL_Buying%20and%20Bidding-2024_1.13.pdf)). Not yet used by a rule
+- [Washington: State Auditor, Buying and Bidding guide for local governments (2026)](seed/rules/source/wa-state-auditor-buying-and-bidding-guide-for-local-governments-2026.pdf) ([official source](https://sao.wa.gov/sites/default/files/2026-03/FINAL_Buying%20and%20Bidding-2024_1.13.pdf))
 - [Washington: Superintendent of Public Instruction, School Procurement Reference Sheet with thresholds (2026)](seed/rules/source/wa-superintendent-public-instruction-school-procurement-reference-sheet-with-thresholds-2026.pdf) ([official source](https://ospi.k12.wa.us/sites/default/files/2026-01/procurementreferencesheet_2026.pdf)). Not yet used by a rule
 
 ### City of Seattle
@@ -918,22 +1020,22 @@ What each file is, who made it and how far to trust it: [research/README.md](res
 
 ## West Virginia
 
-- [West Virginia: West Virginia Code 5A-3, Purchasing Division state purchasing law (no date seen)](seed/rules/source/wv-code-5a-3-purchasing-division-state-purchasing-law-2.pdf) ([official source](https://code.wvlegislature.gov/pdf/5A-3/)). Not yet used by a rule
-- [West Virginia: West Virginia Code 5A-3, Purchasing Division state purchasing law (no date seen)](seed/rules/source/wv-code-5a-3-purchasing-division-state-purchasing-law.pdf) ([official source](https://code.wvlegislature.gov/pdf/5A-3/)). Not yet used by a rule
-- [West Virginia: West Virginia Code 7-1-11, County commission competitive bidding law (no date seen)](seed/rules/source/wv-code-7-1-11-county-commission-competitive-bidding-law-2.pdf) ([official source](https://code.wvlegislature.gov/pdf/7-1-11/)). Not yet used by a rule
-- [West Virginia: West Virginia Code 7-1-11, County commission competitive bidding law (no date seen)](seed/rules/source/wv-code-7-1-11-county-commission-competitive-bidding-law.pdf) ([official source](https://code.wvlegislature.gov/pdf/7-1-11/)). Not yet used by a rule
-- [West Virginia: West Virginia Code 8-12-10, Municipal purchasing and contracts law (no date seen)](seed/rules/source/wv-code-8-12-10-municipal-purchasing-and-contracts-law-2.pdf) ([official source](https://code.wvlegislature.gov/pdf/8-12-10/)). Not yet used by a rule
-- [West Virginia: West Virginia Code 8-12-10, Municipal purchasing and contracts law (no date seen)](seed/rules/source/wv-code-8-12-10-municipal-purchasing-and-contracts-law.pdf) ([official source](https://code.wvlegislature.gov/pdf/8-12-10/)). Not yet used by a rule
-- [West Virginia: West Virginia Code 8-23, Intergovernmental agreements and contracts law (no date seen)](seed/rules/source/wv-code-8-23-intergovernmental-agreements-and-contracts-law-2.pdf) ([official source](https://code.wvlegislature.gov/pdf/8-23/)). Not yet used by a rule
-- [West Virginia: West Virginia Code 8-23, Intergovernmental agreements and contracts law (no date seen)](seed/rules/source/wv-code-8-23-intergovernmental-agreements-and-contracts-law.pdf) ([official source](https://code.wvlegislature.gov/pdf/8-23/)). Not yet used by a rule
+- [West Virginia: West Virginia Code 5A-3, Purchasing Division state purchasing law (no date seen)](seed/rules/source/wv-code-5a-3-purchasing-division-state-purchasing-law-2.pdf) ([official source](https://code.wvlegislature.gov/pdf/5A-3/))
+- [West Virginia: West Virginia Code 5A-3, Purchasing Division state purchasing law (no date seen)](seed/rules/source/wv-code-5a-3-purchasing-division-state-purchasing-law.pdf) ([official source](https://code.wvlegislature.gov/pdf/5A-3/))
+- [West Virginia: West Virginia Code 7-1-11, County commission competitive bidding law (no date seen)](seed/rules/source/wv-code-7-1-11-county-commission-competitive-bidding-law-2.pdf) ([official source](https://code.wvlegislature.gov/pdf/7-1-11/))
+- [West Virginia: West Virginia Code 7-1-11, County commission competitive bidding law (no date seen)](seed/rules/source/wv-code-7-1-11-county-commission-competitive-bidding-law.pdf) ([official source](https://code.wvlegislature.gov/pdf/7-1-11/))
+- [West Virginia: West Virginia Code 8-12-10, Municipal purchasing and contracts law (no date seen)](seed/rules/source/wv-code-8-12-10-municipal-purchasing-and-contracts-law-2.pdf) ([official source](https://code.wvlegislature.gov/pdf/8-12-10/))
+- [West Virginia: West Virginia Code 8-12-10, Municipal purchasing and contracts law (no date seen)](seed/rules/source/wv-code-8-12-10-municipal-purchasing-and-contracts-law.pdf) ([official source](https://code.wvlegislature.gov/pdf/8-12-10/))
+- [West Virginia: West Virginia Code 8-23, Intergovernmental agreements and contracts law (no date seen)](seed/rules/source/wv-code-8-23-intergovernmental-agreements-and-contracts-law-2.pdf) ([official source](https://code.wvlegislature.gov/pdf/8-23/))
+- [West Virginia: West Virginia Code 8-23, Intergovernmental agreements and contracts law (no date seen)](seed/rules/source/wv-code-8-23-intergovernmental-agreements-and-contracts-law.pdf) ([official source](https://code.wvlegislature.gov/pdf/8-23/))
 - [**OLD: dated 2012, so check for a newer one.** West Virginia: West Virginia Department of Education, Policy 8200 school purchasing manual (2012)](seed/rules/source/wv-education-policy-8200-school-purchasing-manual-2012.pdf) ([official source](https://wvde.us/media/5689/policy8200withcover-accpdf)). Not yet used by a rule
 - [West Virginia Board of Education Policy 8200, purchasing manual for local education agencies](seed/rules/source/wv-policy-8200-2017.pdf) ([official source](https://wvde.us/sites/default/files/2017/10/Policy8200_with_Cover.pdf))
-- [West Virginia: West Virginia Purchasing Division, State Agency Procedures Handbook (2026)](seed/rules/source/wv-purchasing-division-state-agency-procedures-handbook-2026.pdf) ([official source](http://www.state.wv.us/admin/purchase/Handbook/2026/handbook.pdf)). Not yet used by a rule
+- [West Virginia: West Virginia Purchasing Division, State Agency Procedures Handbook (2026)](seed/rules/source/wv-purchasing-division-state-agency-procedures-handbook-2026.pdf) ([official source](http://www.state.wv.us/admin/purchase/Handbook/2026/handbook.pdf))
 
 ## Wisconsin
 
 - [Wisconsin: Department of Administration, State procurement desk guide (no date seen)](seed/rules/source/wi-administration-state-procurement-desk-guide.pdf) ([official source](https://doa.wi.gov/Documents/DEO/ProcurementDeskGuide.pdf))
-- [Wisconsin: Administrative Code Adm 10, Contractual services procurement rules (no date seen)](seed/rules/source/wi-administrative-code-adm-10-contractual-services-procurement-rules.pdf) ([official source](https://docs.legis.wisconsin.gov/code/admin_code/adm/10.pdf)). Not yet used by a rule
+- [Wisconsin: Administrative Code Adm 10, Contractual services procurement rules (no date seen)](seed/rules/source/wi-administrative-code-adm-10-contractual-services-procurement-rules.pdf) ([official source](https://docs.legis.wisconsin.gov/code/admin_code/adm/10.pdf))
 - [Wisconsin: Administrative Code Adm 5, Procurement authority and delegation rules (no date seen)](seed/rules/source/wi-administrative-code-adm-5-procurement-authority-and-delegation-rules.pdf) ([official source](https://docs.legis.wisconsin.gov/code/admin_code/adm/5.pdf)). Not yet used by a rule
 - [Wisconsin: Chapter 16, Department of Administration statute including state purchasing (no date seen)](seed/rules/source/wi-chapter-16-department-of-administration-statute-including-state-purchasing.pdf) ([official source](https://docs.legis.wisconsin.gov/statutes/statutes/16.pdf))
 - [Wisconsin: Chapter 62, Cities law including public works bidding 62.15 (no date seen)](seed/rules/source/wi-chapter-62-cities-law-including-public-works-bidding-62-15.pdf) ([official source](https://docs.legis.wisconsin.gov/statutes/statutes/62.pdf))

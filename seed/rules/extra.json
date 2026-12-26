@@ -1,5 +1,5 @@
 {
- "about": "Rules that are not a way to buy, but change what a purchase needs: a step to add, a route that is barred, a rule about which law wins, or how to count the amount. `does` says which. `route`, `legal`, `kind`, `things`, `money` and `amount` say what sets a rule off, and a null narrows nothing. `fee` marks one written for a program that is paid a fee. `legal` holds the legal routes in shared-routes.json. `since` is the day it took effect, where the law gives one. A `lead` is something nobody has read, and is shown as one. scripts/import-routes.ts checks every quote against its file. Read by lib/extra-rules.ts.",
+ "about": "Rules that are not a way to buy, but change what a purchase needs: a step to add, a route that is barred, a rule about which law wins, or how to count the amount. `does` says which. `route`, `legal`, `kind`, `things`, `money` and `amount` say what sets a rule off, and a null narrows nothing. `fee` marks one written for a program that is paid a fee. `legal` holds the legal routes in shared-routes.json. `since` is the day it took effect, where the law gives one. `only` narrows a rule to some governments of its kind, in the words facts.json explains. `vehicles` marks one about transit vehicles and what runs them, and `assigned` one about taking over another agency's contract. A `lead` is something nobody has read, and is shown as one. scripts/import-routes.ts checks every quote against its file. Read by lib/extra-rules.ts.",
  "read_on": "2026-12-26",
  "rules": [
   {
@@ -435,8 +435,538 @@
    "state": null,
    "entity": null,
    "does": "forbids",
-   "name": "Federal transit money and other states' contracts",
-   "text": "Federal transit money generally can't be spent through another state's purchasing schedule or co-op contract. Vehicles and the equipment that goes with them are the exception.",
+   "name": "Transit grants and other states' contracts",
+   "text": "Federal transit money can buy across state lines from a co-op contract only for transit vehicles and the equipment that runs them. For anything else, a contract led in another state is closed, and so is a schedule that several states set up together.",
+   "quote": "The FAST Act authorizes interstate ordering from cooperative procurements only for rolling stock and related equipment.",
+   "cite": "FTA C 4220.1G, page V-30, section 3.d",
+   "source": {
+    "label": "Federal Transit Administration, Circular 4220.1G",
+    "url": "https://www.transit.dot.gov/regulations-and-guidance/fta-circulars/third-party-contracting-guidance",
+    "dated": "January 17, 2025",
+    "file": "us-fta-circular-4220-1g-2025.pdf"
+   },
+   "status": "confirmed",
+   "amount": null,
+   "counts": null,
+   "things": [],
+   "kind": null,
+   "route": [
+    "coop"
+   ],
+   "legal": null,
+   "money": "transit",
+   "proof": null,
+   "since": "2025-03-20",
+   "check": null,
+   "fee": false,
+   "shown": true
+  },
+  {
+   "id": "fedx-transit-terms",
+   "state": null,
+   "entity": null,
+   "does": "adds",
+   "name": "Federal terms on a transit order",
+   "text": "The contract or the order must carry the federal clauses and certifications. If the contract leaves them out, all parties can agree to add them to the order.",
+   "quote": "the recipient must ensure all Federal requirements, required clauses, and certifications (including Buy America) are properly followed and included, whether in the master contract or in the recipient’s purchase document",
+   "cite": "FTA C 4220.1G, page V-30, section 3.c",
+   "source": {
+    "label": "Federal Transit Administration, Circular 4220.1G",
+    "url": "https://www.transit.dot.gov/regulations-and-guidance/fta-circulars/third-party-contracting-guidance",
+    "dated": "January 17, 2025",
+    "file": "us-fta-circular-4220-1g-2025.pdf"
+   },
+   "status": "confirmed",
+   "amount": null,
+   "counts": null,
+   "things": [],
+   "kind": null,
+   "route": [
+    "coop"
+   ],
+   "legal": null,
+   "money": "transit",
+   "proof": "The federal clauses in the contract or on the order, and the Buy America certification before the order",
+   "since": "2025-03-20",
+   "check": null,
+   "fee": false,
+   "shown": true
+  },
+  {
+   "id": "ftax-rolling",
+   "state": null,
+   "entity": null,
+   "does": "exempts",
+   "name": "Buses and other transit vehicles, from any state's contract",
+   "text": "A transit grant can buy vehicles, and the equipment needed to run them, from any state's co-op or schedule contract. Accessories such as fareboxes don't count.",
+   "quote": "a recipient is permitted to purchase rolling stock and related equipment from any state’s cooperative or schedule contract, without regard to whether the grantee is located in the same state",
+   "cite": "FTA C 4220.1G, page V-30, section 3.b",
+   "source": {
+    "label": "Federal Transit Administration, Circular 4220.1G",
+    "url": "https://www.transit.dot.gov/regulations-and-guidance/fta-circulars/third-party-contracting-guidance",
+    "dated": "January 17, 2025",
+    "file": "us-fta-circular-4220-1g-2025.pdf"
+   },
+   "status": "confirmed",
+   "amount": null,
+   "counts": null,
+   "things": [],
+   "kind": null,
+   "route": [
+    "coop"
+   ],
+   "legal": null,
+   "money": "transit",
+   "proof": null,
+   "since": "2025-03-20",
+   "check": null,
+   "fee": false,
+   "shown": true,
+   "vehicles": true
+  },
+  {
+   "id": "ftax-related",
+   "state": null,
+   "entity": null,
+   "does": "requires",
+   "name": "Equipment that counts as part of a vehicle",
+   "text": "Related equipment is what the vehicle needs to run, such as power sources or charging equipment. Fareboxes and other accessories are not.",
+   "quote": "equipment that is necessary for the operation of the vehicle (e.g., power sources, or external charging equipment) and not accessories like fareboxes",
+   "cite": "FTA C 4220.1G, page V-31, section 5",
+   "source": {
+    "label": "Federal Transit Administration, Circular 4220.1G",
+    "url": "https://www.transit.dot.gov/regulations-and-guidance/fta-circulars/third-party-contracting-guidance",
+    "dated": "January 17, 2025",
+    "file": "us-fta-circular-4220-1g-2025.pdf"
+   },
+   "status": "confirmed",
+   "amount": null,
+   "counts": null,
+   "things": [],
+   "kind": null,
+   "route": [
+    "coop"
+   ],
+   "legal": null,
+   "money": "transit",
+   "proof": null,
+   "since": "2025-03-20",
+   "check": null,
+   "fee": false,
+   "shown": false
+  },
+  {
+   "id": "ftax-permitted",
+   "state": null,
+   "entity": null,
+   "does": "requires",
+   "name": "Both sides' rules on another state's contract",
+   "text": "The agency's own rules and the state holding the contract must both allow the purchase.",
+   "quote": "The purchase must otherwise be permitted by the recipient’s local rules and the state holding the contract.",
+   "cite": "FTA C 4220.1G, page V-30, section 3.b",
+   "source": {
+    "label": "Federal Transit Administration, Circular 4220.1G",
+    "url": "https://www.transit.dot.gov/regulations-and-guidance/fta-circulars/third-party-contracting-guidance",
+    "dated": "January 17, 2025",
+    "file": "us-fta-circular-4220-1g-2025.pdf"
+   },
+   "status": "confirmed",
+   "amount": null,
+   "counts": null,
+   "things": [],
+   "kind": null,
+   "route": [
+    "coop"
+   ],
+   "legal": null,
+   "money": "transit",
+   "proof": "The holding state's permission for others to order",
+   "since": "2025-03-20",
+   "check": null,
+   "fee": false,
+   "shown": true,
+   "vehicles": true
+  },
+  {
+   "id": "ftax-multistate",
+   "state": null,
+   "entity": null,
+   "does": "forbids",
+   "name": "Schedules several states set up together",
+   "text": "A schedule that multiple states create together can't be used. One state's or one local government's own schedule is treated separately, even when others may order from it.",
+   "quote": "FTA does not authorize recipients to use interstate purchasing schedules (where multiple States together create a schedule of contracts for ordering), because this practice curtails opportunities for competitive procurements",
+   "cite": "FTA C 4220.1G, page V-30, section 3.d",
+   "source": {
+    "label": "Federal Transit Administration, Circular 4220.1G",
+    "url": "https://www.transit.dot.gov/regulations-and-guidance/fta-circulars/third-party-contracting-guidance",
+    "dated": "January 17, 2025",
+    "file": "us-fta-circular-4220-1g-2025.pdf"
+   },
+   "status": "confirmed",
+   "amount": null,
+   "counts": null,
+   "things": [],
+   "kind": null,
+   "route": [
+    "coop"
+   ],
+   "legal": null,
+   "money": "transit",
+   "proof": null,
+   "since": "2025-03-20",
+   "check": null,
+   "fee": false,
+   "shown": false
+  },
+  {
+   "id": "ftax-joint",
+   "state": null,
+   "entity": null,
+   "does": "requires",
+   "name": "Buying jointly with a transit grant",
+   "text": "Agencies that agree from the outset to run one bid may share the contract. It has fixed quantities, or a total minimum and maximum, and its papers carry every federal clause.",
+   "quote": "two or more purchasers agree from the outset to use a single solicitation document and enter into a single contract with a vendor for delivery of property or services in a fixed quantity, even if expressed as a total minimum and total maximum",
+   "cite": "FTA C 4220.1G, page V-29, section 2",
+   "source": {
+    "label": "Federal Transit Administration, Circular 4220.1G",
+    "url": "https://www.transit.dot.gov/regulations-and-guidance/fta-circulars/third-party-contracting-guidance",
+    "dated": "January 17, 2025",
+    "file": "us-fta-circular-4220-1g-2025.pdf"
+   },
+   "status": "confirmed",
+   "amount": null,
+   "counts": null,
+   "things": [],
+   "kind": null,
+   "route": [
+    "coop"
+   ],
+   "legal": null,
+   "money": "transit",
+   "proof": null,
+   "since": "2025-03-20",
+   "check": null,
+   "fee": false,
+   "shown": false
+  },
+  {
+   "id": "ftax-agreement",
+   "state": null,
+   "entity": null,
+   "does": "replaces",
+   "name": "Agreements between governments, with a transit grant",
+   "text": "Agreements where several governments buy under one contract are encouraged, if they follow the transit agency's rules and ensure competition.",
+   "quote": "These agreements must follow FTA’s procurement standards and ensure competition and compliance with applicable regulations.",
+   "cite": "FTA C 4220.1G, page V-31, section 4.a",
+   "source": {
+    "label": "Federal Transit Administration, Circular 4220.1G",
+    "url": "https://www.transit.dot.gov/regulations-and-guidance/fta-circulars/third-party-contracting-guidance",
+    "dated": "January 17, 2025",
+    "file": "us-fta-circular-4220-1g-2025.pdf"
+   },
+   "status": "confirmed",
+   "amount": null,
+   "counts": null,
+   "things": [],
+   "kind": null,
+   "route": [
+    "coop"
+   ],
+   "legal": null,
+   "money": "transit",
+   "proof": null,
+   "since": "2025-03-20",
+   "check": null,
+   "fee": false,
+   "shown": false
+  },
+  {
+   "id": "ftax-piggyback",
+   "state": null,
+   "entity": null,
+   "does": "requires",
+   "name": "Taking over another agency's unused quantities",
+   "text": "This is allowed only where the other agency bought more than it needed by mistake. The contract must allow it, the prices must still be fair, and nothing may be added beyond the original quantities.",
+   "quote": "A recipient may receive an assignment of contract rights from another recipient if the assignor-recipient unintentionally acquired more than was needed for its own needs.",
+   "cite": "FTA C 4220.1G, pages V-34 to V-36, section 8",
+   "source": {
+    "label": "Federal Transit Administration, Circular 4220.1G",
+    "url": "https://www.transit.dot.gov/regulations-and-guidance/fta-circulars/third-party-contracting-guidance",
+    "dated": "January 17, 2025",
+    "file": "us-fta-circular-4220-1g-2025.pdf"
+   },
+   "status": "confirmed",
+   "amount": null,
+   "counts": null,
+   "things": [],
+   "kind": null,
+   "route": [
+    "coop"
+   ],
+   "legal": null,
+   "money": "transit",
+   "proof": "The contract's assignment terms, the quantities left and a check that the price is still fair",
+   "since": "2025-03-20",
+   "check": null,
+   "fee": false,
+   "shown": true,
+   "assigned": true
+  },
+  {
+   "id": "ftax-spare",
+   "state": null,
+   "entity": null,
+   "does": "forbids",
+   "name": "Extra quantities bought to share",
+   "text": "An agency can't add quantities or options only so that others can use them later.",
+   "quote": "The recipient may not add quantities or options to contracts solely to allow assignments at a later date.",
+   "cite": "FTA C 4220.1G, page VI-3, section 2.d",
+   "source": {
+    "label": "Federal Transit Administration, Circular 4220.1G",
+    "url": "https://www.transit.dot.gov/regulations-and-guidance/fta-circulars/third-party-contracting-guidance",
+    "dated": "January 17, 2025",
+    "file": "us-fta-circular-4220-1g-2025.pdf"
+   },
+   "status": "confirmed",
+   "amount": null,
+   "counts": null,
+   "things": [],
+   "kind": null,
+   "route": null,
+   "legal": null,
+   "money": "transit",
+   "proof": null,
+   "since": "2025-03-20",
+   "check": null,
+   "fee": false,
+   "shown": false
+  },
+  {
+   "id": "ftax-five",
+   "state": null,
+   "entity": null,
+   "does": "adds",
+   "name": "Fewer than five buses",
+   "text": "With money from the federal bus programs (49 U.S.C. 5339(a) or (b)), an agency that buys fewer than five buses on its own bid must explain to the Federal Transit Administration why it didn't use a shared contract.",
+   "quote": "purchases fewer than five buses through a standalone procurement, the recipient must provide FTA with an explanation regarding why it did not use a procurement tool authorized by section 3019 of the FAST Act",
+   "cite": "FTA C 4220.1G, page V-30, section 3.b",
+   "source": {
+    "label": "Federal Transit Administration, Circular 4220.1G",
+    "url": "https://www.transit.dot.gov/regulations-and-guidance/fta-circulars/third-party-contracting-guidance",
+    "dated": "January 17, 2025",
+    "file": "us-fta-circular-4220-1g-2025.pdf"
+   },
+   "status": "confirmed",
+   "amount": null,
+   "counts": null,
+   "things": [
+    "buses"
+   ],
+   "kind": null,
+   "route": [
+    "open_market"
+   ],
+   "legal": null,
+   "money": "transit",
+   "proof": "The explanation, if one of those programs pays for fewer than five buses",
+   "since": "2025-03-20",
+   "check": null,
+   "fee": false,
+   "shown": true
+  },
+  {
+   "id": "ftax-gsa",
+   "state": null,
+   "entity": null,
+   "does": "requires",
+   "name": "Federal schedules with a transit grant",
+   "text": "A federal schedule is open only where federal law allows it: for most local agencies, technology, security equipment and disaster recovery.",
+   "quote": "A recipient must be specifically authorized by Federal law before it may use a GSA Federal Supply Schedule.",
+   "cite": "FTA C 4220.1G, page V-32, section 7",
+   "source": {
+    "label": "Federal Transit Administration, Circular 4220.1G",
+    "url": "https://www.transit.dot.gov/regulations-and-guidance/fta-circulars/third-party-contracting-guidance",
+    "dated": "January 17, 2025",
+    "file": "us-fta-circular-4220-1g-2025.pdf"
+   },
+   "status": "confirmed",
+   "amount": null,
+   "counts": null,
+   "things": [],
+   "kind": null,
+   "route": [
+    "coop"
+   ],
+   "legal": null,
+   "money": "transit",
+   "proof": null,
+   "since": "2025-03-20",
+   "check": null,
+   "fee": false,
+   "shown": false
+  },
+  {
+   "id": "ftax-micro",
+   "state": null,
+   "entity": null,
+   "does": "requires",
+   "name": "A higher small-purchase limit, with a transit grant",
+   "text": "An agency can certify its own small-purchase limit up to $50,000 each year, with a written reason. Anything higher needs its federal agency's approval.",
+   "quote": "the recipient may self-certify a micro-purchase threshold up to $50,000",
+   "cite": "FTA C 4220.1G, page VI-7, section 3.a(2)",
+   "source": {
+    "label": "Federal Transit Administration, Circular 4220.1G",
+    "url": "https://www.transit.dot.gov/regulations-and-guidance/fta-circulars/third-party-contracting-guidance",
+    "dated": "January 17, 2025",
+    "file": "us-fta-circular-4220-1g-2025.pdf"
+   },
+   "status": "confirmed",
+   "amount": {
+    "from": null,
+    "above": false,
+    "to": 50000,
+    "through": true
+   },
+   "counts": null,
+   "things": [],
+   "kind": null,
+   "route": null,
+   "legal": null,
+   "money": "transit",
+   "proof": null,
+   "since": "2025-03-20",
+   "check": null,
+   "fee": false,
+   "shown": false
+  },
+  {
+   "id": "ftax-micro-over",
+   "state": null,
+   "entity": null,
+   "does": "requires",
+   "name": "A small-purchase limit over $50,000, with a transit grant",
+   "text": "The federal agency that approves the recipient's indirect costs must agree to it.",
+   "quote": "A micro-purchase threshold higher than $50,000 must be approved by the recipient’s cognizant agency for indirect costs.",
+   "cite": "FTA C 4220.1G, page VI-7, section 3.a(2)",
+   "source": {
+    "label": "Federal Transit Administration, Circular 4220.1G",
+    "url": "https://www.transit.dot.gov/regulations-and-guidance/fta-circulars/third-party-contracting-guidance",
+    "dated": "January 17, 2025",
+    "file": "us-fta-circular-4220-1g-2025.pdf"
+   },
+   "status": "confirmed",
+   "amount": null,
+   "counts": null,
+   "things": [],
+   "kind": null,
+   "route": null,
+   "legal": null,
+   "money": "transit",
+   "proof": null,
+   "since": "2025-03-20",
+   "check": null,
+   "fee": false,
+   "shown": false
+  },
+  {
+   "id": "ftax-split",
+   "state": null,
+   "entity": null,
+   "does": "forbids",
+   "name": "Splitting a small purchase, with a transit grant",
+   "text": "A purchase can't be divided to come within the small-purchase limit.",
+   "quote": "The recipient may not divide or reduce the size of its procurement merely to come within the micro-purchase limit.",
+   "cite": "FTA C 4220.1G, page VI-7, section 3.a(3)",
+   "source": {
+    "label": "Federal Transit Administration, Circular 4220.1G",
+    "url": "https://www.transit.dot.gov/regulations-and-guidance/fta-circulars/third-party-contracting-guidance",
+    "dated": "January 17, 2025",
+    "file": "us-fta-circular-4220-1g-2025.pdf"
+   },
+   "status": "confirmed",
+   "amount": null,
+   "counts": null,
+   "things": [],
+   "kind": null,
+   "route": null,
+   "legal": null,
+   "money": "transit",
+   "proof": null,
+   "since": "2025-03-20",
+   "check": null,
+   "fee": false,
+   "shown": false
+  },
+  {
+   "id": "ftax-quotes",
+   "state": null,
+   "entity": null,
+   "does": "requires",
+   "name": "Quotes in the middle range, with a transit grant",
+   "text": "Between the small-purchase limit and the federal bidding limit, the agency gets quotes from enough qualified suppliers. It decides how many is enough.",
+   "quote": "The recipient must obtain price or rate quotations from an adequate number of qualified sources.",
+   "cite": "FTA C 4220.1G, page VI-8, section 3.b(2)",
+   "source": {
+    "label": "Federal Transit Administration, Circular 4220.1G",
+    "url": "https://www.transit.dot.gov/regulations-and-guidance/fta-circulars/third-party-contracting-guidance",
+    "dated": "January 17, 2025",
+    "file": "us-fta-circular-4220-1g-2025.pdf"
+   },
+   "status": "confirmed",
+   "amount": {
+    "from": 15000,
+    "above": true,
+    "to": 350000,
+    "through": true
+   },
+   "counts": null,
+   "things": [],
+   "kind": null,
+   "route": null,
+   "legal": null,
+   "money": "transit",
+   "proof": null,
+   "since": "2025-03-20",
+   "check": null,
+   "fee": false,
+   "shown": false
+  },
+  {
+   "id": "ftax-ceiling",
+   "state": null,
+   "entity": null,
+   "does": "forbids",
+   "name": "Raising the federal bidding limit",
+   "text": "An agency can lower the limit where formal competition starts, but can't raise it.",
+   "quote": "2 CFR 200.320 does not permit a recipient to set a simplified acquisition threshold higher than the Federal threshold",
+   "cite": "FTA C 4220.1G, page VI-8, section 3.b(1)",
+   "source": {
+    "label": "Federal Transit Administration, Circular 4220.1G",
+    "url": "https://www.transit.dot.gov/regulations-and-guidance/fta-circulars/third-party-contracting-guidance",
+    "dated": "January 17, 2025",
+    "file": "us-fta-circular-4220-1g-2025.pdf"
+   },
+   "status": "confirmed",
+   "amount": null,
+   "counts": null,
+   "things": [],
+   "kind": null,
+   "route": null,
+   "legal": null,
+   "money": "transit",
+   "proof": null,
+   "since": "2025-03-20",
+   "check": null,
+   "fee": false,
+   "shown": false
+  },
+  {
+   "id": "ftax-notice",
+   "state": null,
+   "entity": null,
+   "does": "forbids",
+   "name": "Why other states' contracts are closed to transit grants",
+   "text": "When it published the circular, the agency gave its reason: schedules shared across states cut down competition, and the law makes an exception only for vehicles.",
    "quote": "Interstate purchasing schedules generally are ineligible for FTA funding because they curtail opportunities for competitive procurements. Section 3019(b) of the FAST Act makes an exception for interstate purchases of rolling stock and related equipment",
    "cite": "90 Fed. Reg. 4845, response on chapter V, section 4.d",
    "source": {
@@ -457,40 +987,38 @@
    "money": "transit",
    "proof": null,
    "since": "2025-01-16",
-   "check": "Agora hasn't read the circular itself (FTA C 4220.1G, pages V-29 to V-34). This is the agency's own summary of it.",
+   "check": null,
    "fee": false,
-   "shown": true
+   "shown": false
   },
   {
-   "id": "fedx-transit-terms",
+   "id": "ftax-start",
    "state": null,
    "entity": null,
-   "does": "adds",
-   "name": "Quantities and terms on a transit contract",
-   "text": "An undated Federal Transit Administration page says a grant can't use a co-op contract with no minimum and maximum quantities, or one without the federal clauses.",
-   "quote": null,
-   "cite": "FTA cooperative purchasing page",
+   "does": "conflict",
+   "name": "When the transit circular took effect",
+   "text": "The circular is dated January 17, 2025. A later notice moved the day it applies to March 20, 2025.",
+   "quote": "The applicability date of Circular 4220.1G published on January 16, 2025, is delayed from February 18, 2025, until March 20, 2025.",
+   "cite": "90 Fed. Reg. 9492",
    "source": {
-    "label": "Federal Transit Administration, cooperative purchasing page",
-    "url": "https://www.transit.dot.gov/procurement/third-party-procurement/cooperative-purchase",
-    "dated": "Undated",
-    "file": null
+    "label": "Federal Transit Administration, 90 Fed. Reg. 9492",
+    "url": "https://www.govinfo.gov/content/pkg/FR-2025-02-12/pdf/2025-02519.pdf",
+    "dated": "February 12, 2025",
+    "file": "us-fta-circular-delay-2025.pdf"
    },
-   "status": "lead",
+   "status": "confirmed",
    "amount": null,
    "counts": null,
    "things": [],
    "kind": null,
-   "route": [
-    "coop"
-   ],
+   "route": null,
    "legal": null,
    "money": "transit",
    "proof": null,
-   "since": null,
-   "check": "Agora hasn't read this page. It may be out of date, so check the current circular.",
+   "since": "2025-03-20",
+   "check": null,
    "fee": false,
-   "shown": true
+   "shown": false
   },
   {
    "id": "fedx-formal",
@@ -4238,7 +4766,8 @@
    "since": null,
    "check": null,
    "fee": false,
-   "shown": true
+   "shown": true,
+   "only": "Only water districts under Water Code chapter 49"
   },
   {
    "id": "txwx-split",
@@ -4269,7 +4798,8 @@
    "since": null,
    "check": null,
    "fee": false,
-   "shown": false
+   "shown": false,
+   "only": "Only water districts under Water Code chapter 49"
   },
   {
    "id": "txwx-notice",
@@ -4307,7 +4837,8 @@
    "since": null,
    "check": null,
    "fee": false,
-   "shown": true
+   "shown": true,
+   "only": "Only water districts under Water Code chapter 49"
   },
   {
    "id": "txwx-bonds",
@@ -4338,7 +4869,8 @@
    "since": null,
    "check": null,
    "fee": false,
-   "shown": false
+   "shown": false,
+   "only": "Only water districts under Water Code chapter 49"
   },
   {
    "id": "txwx-retain",
@@ -4369,7 +4901,8 @@
    "since": null,
    "check": null,
    "fee": false,
-   "shown": false
+   "shown": false,
+   "only": "Only water districts under Water Code chapter 49"
   },
   {
    "id": "okx-notice",

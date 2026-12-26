@@ -569,6 +569,24 @@
   },
   "az-sch-small": {
    "asks": "The Auditor General’s manual asks for three written quotes from $10,000. The State Board of Education’s own rules (A.A.C. R7-2-1002 and following) haven’t been read."
+  },
+  "txw-emergency": {
+   "only": "Only water districts under Water Code chapter 49"
+  },
+  "txw-auction": {
+   "only": "Only water districts under Water Code chapter 49"
+  },
+  "txw-services": {
+   "only": "Only water districts under Water Code chapter 49"
+  },
+  "txw-source": {
+   "only": "Only water districts under Water Code chapter 49"
+  },
+  "txw-power": {
+   "only": "Only water districts under Water Code chapter 49"
+  },
+  "txw-storm": {
+   "only": "Only water districts under Water Code chapter 49"
   }
  }
 }

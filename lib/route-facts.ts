@@ -91,7 +91,7 @@ export function kindOfGov(who: Who): string | null {
   const n = (who.name ?? "").toLowerCase();
   return KINDS.find((k) => n.startsWith(`${k} of `) || n.startsWith(`${k} and county of `) || n.endsWith(` ${k}`)) ?? null;
 }
-const plain = (s: string) => s.toLowerCase().replace(/^(city|town|village|borough|township) of /, "").replace(/[^a-z ]/g, "").trim();
+const plain = (s: string) => s.toLowerCase().replace(/ *\([^)]*\)/g, "").replace(/^(city|town|village|borough|township) of /, "").replace(/[^a-z ]/g, "").trim();
 const isPlace = (who: Who, place: string) => plain(who.name ?? "") === plain(place);
 
 /** Whether a rule reaches this government: "yes", "no", or "unknown" when it turns on something Agora can't see. */

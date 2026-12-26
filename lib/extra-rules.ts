@@ -5,7 +5,7 @@
 import data from "@/seed/rules/extra.json";
 import type { ExtraLine } from "./buying-rules";
 import { heldPolicy } from "./local-rules";
-import type { Who } from "./route-facts";
+import { reaches, type Who } from "./route-facts";
 import type { ThingKind } from "./things";
 import type { EntityType } from "./types";
 
@@ -16,6 +16,8 @@ export interface ExtraRule {
   entity: EntityType[] | null;
   /** The one government whose own rule it is. Left out for a law. */
   gov?: string;
+  /** Which governments of that kind, in words facts.json explains. Left out where it reaches them all. */
+  only?: string;
   does: ExtraLine["does"];
   name: string;
   text: string;
@@ -39,12 +41,16 @@ export interface ExtraRule {
   check: string | null;
   /** False for one that belongs in the list of rules but asks nothing of a purchase by itself. */
   shown: boolean;
+  /** About transit vehicles and what runs them (lib/rolling-stock.ts). */
+  vehicles?: boolean;
+  /** About taking over a contract another agency bid for itself. */
+  assigned?: boolean;
 }
 
 export const EXTRA_RULES = data.rules as unknown as ExtraRule[];
 
 /** The ones that can ask something of this government's purchases. */
-export const extraRules = (who: Pick<Who, "state" | "entity" | "name">, on: string): (ExtraLine & Pick<ExtraRule, "kind" | "things">)[] =>
-  EXTRA_RULES.filter((r) => r.shown && (!r.state || r.state === who.state) && (!r.gov || (who.name && r.gov === (heldPolicy({ name: who.name, state: who.state })?.agency ?? who.name))) && (!r.entity || r.entity.includes(who.entity)) && (!r.since || r.since <= on)).map((r) => ({
-    id: r.id, layer: r.gov ? "local" : r.state ? "state" : "federal", does: r.does, label: r.name, text: r.text, amount: r.amount, route: r.route, legal: r.legal, money: r.money, proof: r.proof, fee: r.fee, check: r.check, lead: r.status === "lead", cite: r.cite, quote: r.quote, source: r.source.dated ? `${r.source.label}, ${r.source.dated}` : r.source.label, url: r.source.url, kind: r.kind, things: r.things,
+export const extraRules = (who: Who, on: string): (ExtraLine & Pick<ExtraRule, "kind" | "things">)[] =>
+  EXTRA_RULES.filter((r) => r.shown && (!r.state || r.state === who.state) && (!r.gov || (who.name && r.gov === (heldPolicy({ name: who.name, state: who.state })?.agency ?? who.name))) && (!r.entity || r.entity.includes(who.entity)) && (!r.since || r.since <= on) && (!r.only || reaches({ only: r.only, gov: null, entity: who.entity }, who) !== "no")).map((r) => ({
+    id: r.id, layer: r.gov ? "local" : r.state ? "state" : "federal", does: r.does, label: r.name, text: r.text, amount: r.amount, route: r.route, legal: r.legal, money: r.money, proof: r.proof, fee: r.fee, check: r.check, lead: r.status === "lead", cite: r.cite, quote: r.quote, source: r.source.dated ? `${r.source.label}, ${r.source.dated}` : r.source.label, url: r.source.url, kind: r.kind, things: r.things, vehicles: r.vehicles, assigned: r.assigned,
   }));

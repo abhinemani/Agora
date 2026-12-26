@@ -3,15 +3,15 @@
 // and decide(), and this only lays their inputs side by side. Server only, for the state's limits. Not legal advice.
 
 import { agencyLawFor } from "./agency-reach";
-import { allRoutes, govSlug, limitsFor } from "./buy-routes";
+import { allRoutes, govSlug, lawRead, limitsFor } from "./buy-routes";
 import { bandFor, federalMicro, reaches, ruleAt, rulesAt, rulesFor, rulesOwner, stepAt, type ItemLimits, type RuleSet, ceilingOf, pastSmall } from "./buying-rules";
 import { answerOf, type Answer } from "./answers";
-import { lawRead } from "./can-buy";
 import { findGovernment, getGovernment, peopleIn } from "./directory";
 import { homeRuleIn, homeRuleOf } from "./home-rule";
 import { STATE_LAW, heldPolicy, LOCAL_POLICIES, localGap, stateLaw } from "./local-rules";
 import { AS, aGov, plainFlags, theGov, type AsKind } from "./route-words";
 import { READ_ONCE, ruleMap, ruleSteps, type RuleLine, type RuleMap } from "./rule-map";
+import { runsTransit } from "./rolling-stock";
 import { stateRule } from "./state-rules";
 import { lawsFor, programsOf, sharedFacts, type FittedLaw, type Program } from "./shared-routes";
 import type { Buyer, CheckSource, EntityType } from "./types";
@@ -95,7 +95,7 @@ export function askerOf(key: string): Asker | null {
   if (!g || !stateRule(g.state)) return null;
   const held = heldPolicy({ name: g.name, state: g.state });
   if (held) return askerOf(`${g.state.toLowerCase()}.${govSlug(held.agency)}`);
-  if (!BY_LAW.has(g.entity_type)) return null;
+  if (!BY_LAW.has(g.entity_type) && !lawRead({ state: g.state, name: g.name, entity: g.entity_type, population: null })) return null;
   return { key: g.id, state: g.state, name: g.name, said: theGov(g.name), entity: g.entity_type, read: false, named: true, population: g.entity_type === "school_district" ? null : (g.population ?? null) };
 }
 
@@ -163,7 +163,7 @@ export function stackOf(q: { asker: Asker; item: string; total: number; grant: b
   const buyer = { name: asker.name, state: asker.state, entity_type: asker.entity, population: who.population } as Buyer;
   const funding = grant ? ("yes" as const) : ("no" as const);
   const row = { state: st.state, authority: asker.entity === "school_district" ? st.schools : st.local, quotes: st.quotes, formal_bid: st.formal_bid, source: st.threshold_source };
-  const facts = { rules, state: asker.state, entity: asker.entity, row, total, item, route: coop ? ("coop" as const) : ("open_market" as const), funding, shared: program ? sharedFacts(who, item, [program]) : null };
+  const facts = { rules, state: asker.state, entity: asker.entity, row, total, item, route: coop ? ("coop" as const) : ("open_market" as const), funding, transit: grant && runsTransit(asker), shared: program ? sharedFacts(who, item, [program]) : null };
   const map = ruleMap(facts);
   const answer = answerOf(facts, map, { said: asker.said, law_unread: asker.named && !lawRead(who) });
   const verdict = decide({ rules, buyer, item, total, cover: coop ? "open" : "off_contract", contract: coop ? "a co-op contract" : null, supplier: null, coop: coop ? "a co-op" : null, funding, state: { state: st.state, quotes: st.quotes, formal_bid: st.formal_bid, source: st.threshold_source } });

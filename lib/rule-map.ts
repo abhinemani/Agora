@@ -4,6 +4,7 @@
 // Research, not legal advice. Client-safe: the state research arrives as `state`, never imported here.
 
 import { FEDERAL_NOTE, bandFor, countUnread, countWord, federalMicro, fromPhrase, reaches, ruleAt, rulesAt, rulesOwner, stepAt, type ExtraLine, type RuleSet } from "./buying-rules";
+import { rollingStock } from "./rolling-stock";
 import { plainFlags } from "./route-words";
 import { stateLaw } from "./local-rules";
 import type { CheckSource, ContractCheck, EntityType, FundingAnswer, PolicyRule, RuleSource } from "./types";
@@ -149,6 +150,12 @@ export function ruleMap(f: RuleFacts): RuleMap {
     const hit = reaches(total, stateFormal.from!, stateFormal.above);
     add("state", stateFormal.id, "Competitive bids", !hit ? "met" : onContract ? "info" : "needed", `${stateFormal.text}${hit ? "" : " This purchase is under it."}`, cite(stateFormal.source, stateFormal.quote));
   }
+  // A district's or an authority's own law, beside the rules it wrote itself.
+  if (rules.law && !stateFormal && total !== null) {
+    const top = rules.law.steps.reduce((a, b) => (b.max > a.max ? b : a));
+    const hit = total > top.max;
+    add("state", "state-limit", "Competitive bids", !hit ? "met" : onContract ? "info" : "needed", `${top.text} This purchase is ${hit ? "over that" : "under it"}.`, { label: `${top.label}, ${top.cite}`, url: top.url, quote: top.quote });
+  }
   if (f.route === "coop") for (const r of laws.filter((x) => x.route === "coop")) add("state", r.id, "Buying through a co-op", "met", r.text, cite(r.source, r.quote));
   const step = steps?.whose === "law" ? (stepAt(rules, total) ?? steps.steps.reduce((a, b) => (b.max > a.max ? b : a))) : null;
   if (step && !stateFormal) {
@@ -218,7 +225,6 @@ export function ruleMap(f: RuleFacts): RuleMap {
   return { method, why, approver, approver_known: total === null ? false : policy ? Boolean(top) : rules.basis !== "typical", vote, lines, overlaps, missing };
 }
 
-const VEHICLES = /\b(bus(es)?|trucks?|vans?|vehicles?|rail ?cars?|locomotives?|cars?|rolling stock)\b/i;
 /** Whether one of the extra rules is set off by this purchase, and how it stands. Null when it isn't. */
 function extraStatus(x: ExtraLine, f: RuleFacts, total: number | null): LineStatus | null {
   if (x.route && !x.route.includes(f.route)) return null;
@@ -230,10 +236,15 @@ function extraStatus(x: ExtraLine, f: RuleFacts, total: number | null): LineStat
   const other = Boolean(x.legal && under && !under.some((r) => x.legal!.includes(r)));
   if (other && x.does !== "forbids") return null;
   if (x.lead) return "confirm";
+  if (x.vehicles && rollingStock(f.item ?? "") !== "yes") return null;
+  // One agency's contract may be a schedule open to others or an order it no longer needs, and the papers say which.
+  if (x.assigned) return f.shared?.public_bid && rollingStock(f.item ?? "") !== "yes" ? "confirm" : null;
   if (x.does === "conflict" || x.does === "replaces" || x.does === "exempts") return "info";
   if (x.money === "transit" && x.does === "forbids") {
     if (f.shared?.lead && f.shared.lead === f.state) return "info";
-    return f.shared?.lead && !VEHICLES.test(f.item ?? "") ? "blocked" : "confirm";
+    const vehicle = rollingStock(f.item ?? "");
+    if (vehicle === "yes") return "info";
+    return f.shared?.lead && vehicle === "no" ? "blocked" : "confirm";
   }
   if (x.does === "forbids") return other || f.shared?.fee === false ? "confirm" : "blocked";
   return x.fee && f.shared?.fee === false ? "confirm" : "needed";

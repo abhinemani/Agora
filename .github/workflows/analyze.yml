@@ -3,8 +3,10 @@ name: analyze an agency
 # Finds and reads one agency's buying rules (npm run analyze -- --find), starting
 # from what is still missing for it. Started by hand, because each run is billed
 # to the key, and it stops at the limit given. It needs a repository secret named
-# ANTHROPIC_API_KEY. It changes nothing: it keeps the rules file and the documents
-# it opened as a download, for a person to check before anything is committed.
+# ANTHROPIC_API_KEY. The result goes on the branch the run was started from, or on
+# a branch of its own (found/<agency>) when that is main, so main never changes
+# until somebody merges it, and a rule counts only once a person accepts it. The
+# documents it opened are kept as a download.
 #
 # The repository is public, so a run's log and files are too. Only documents an
 # agency publishes itself are opened.
@@ -19,14 +21,14 @@ on:
       max:
         description: Most to spend, in dollars
         type: choice
-        options: ["1", "2", "3", "5"]
+        options: ["0.5", "1", "2", "3", "5"]
         default: "2"
 
 concurrency:
   group: analyze-${{ inputs.agency }}
 
 permissions:
-  contents: read
+  contents: write
 
 jobs:
   analyze:
@@ -78,3 +80,23 @@ jobs:
             analyze.log
             seed/rules/found/${{ inputs.agency }}.json
             seed/rules/found/pages/
+
+      - name: Save the result to a branch
+        if: hashFiles('analyze.log') != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+          AGENCY: ${{ inputs.agency }}
+        run: |
+          file="seed/rules/found/$AGENCY.json"
+          if git diff --quiet -- "$file" && git ls-files --error-unmatch "$file" >/dev/null 2>&1; then
+            echo "Nothing changed."
+            exit 0
+          fi
+          branch="$GITHUB_REF_NAME"
+          if [ "$branch" = main ]; then branch="found/$AGENCY"; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add "$file"
+          { echo "Rules found for $AGENCY, for a person to check"; echo; tail -n +4 analyze.log; } > message.txt
+          git commit -q -F message.txt --cleanup=verbatim
+          git push "https://x-access-token:$GH_TOKEN@github.com/$GITHUB_REPOSITORY" "HEAD:refs/heads/$branch"

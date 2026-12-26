@@ -32,7 +32,8 @@ export const MEMBERSHIP_CASES: Case[] = [
         const t = row(v.dallas, "coop_tips");
         return t?.bought.status === "yes" && t.listed.status === "not_checked" && !shownToBelong(t);
       }),
-      is<Rows>("Dallas's pending HGACBuy award to stay a lead", (v) => row(v.dallas, "coop_hgacbuy")?.bought.status === "lead"),
+      is<Rows>("Dallas's TXShare item, seen on an agenda only, to stay a lead", (v) => row(v.dallas, "coop_txshare")?.bought.status === "lead"),
+      is<Rows>("a council vote to count over a pending award", (v) => row(v.dallas, "coop_hgacbuy")?.bought.status === "yes"),
       is<Rows>("the OMNIA purchase to count, though the co-op has no open list", (v) => row(v.dallas, "coop_omnia")?.bought.status === "yes" && row(v.dallas, "coop_omnia")?.listed.status === "not_checked"),
       is<Rows>("Fort Worth to be on the 1GPA list, dated 2023", (v) => row(v.fw, "coop_1gpa")?.listed.as_of === "2023-08-28" && row(v.fw, "coop_1gpa")?.listed.status === "yes"),
       is<Rows>("Texas DIR to come with who reported the sales", (v) => /Suppliers reported/.test(row(v.fw, "route_dir")?.bought.proof ?? "")),

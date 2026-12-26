@@ -99,7 +99,7 @@ export function documentIndex() {
     "What each file is, who made it and how far to trust it: [research/README.md](research/README.md). Every document link the research names, and whether it is stored: [research/document-links.csv](research/document-links.csv).",
     "",
     ...research.map((f) => `- [${f}](${encodeURI(`${RESEARCH}/${f}`)})`),
-    `- [What each agency's documents were found to say](seed/rules/found/): ${filesIn("seed/rules/found").length} agencies, waiting for a person to check`,
+    `- [What each agency's documents were found to say](seed/rules/found/): ${filesIn("seed/rules/found").filter((f) => !f.includes("/")).length} agencies, waiting for a person to check`,
     "- [The 50-state cooperative purchasing research](seed/states/source/)",
     "- [The co-op directory's sources and member lists](seed/coops/source/)",
     "- [The contract catalog's sources](seed/catalog/source/README.md)",

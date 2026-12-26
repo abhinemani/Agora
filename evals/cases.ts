@@ -2696,7 +2696,7 @@ export const CASES: Case[] = [
     }),
     expect: [
       is<Record<string, ReturnType<typeof ruleMap>>>("the county's $50,000 governs over the state's $100,000", (v) => v.small.method === "A formal bid" && v.small.overlaps.some((o) => /\$50,000/.test(o) && /\$100,000/.test(o) && /stricter/.test(o))),
-      is<Record<string, ReturnType<typeof ruleMap>>>("the court still votes on a co-op purchase, and only there", (v) => v.county.vote && v.county.approver === "Commissioners Court" && v.county.overlaps.some((o) => /doesn't replace the vote/.test(o)) && !v.small.vote),
+      is<Record<string, ReturnType<typeof ruleMap>>>("the court votes on a co-op purchase over $50,000 and on a formal bid, each by its own rule", (v) => v.county.vote && v.county.approver === "Commissioners Court" && v.county.overlaps.some((o) => /doesn't replace the vote/.test(o)) && v.county.lines.some((l) => l.id === "dc-court") && v.small.vote && v.small.lines.some((l) => l.id === "dc-court-bids")),
       is<Record<string, ReturnType<typeof ruleMap>>>("what nobody has read or said is to check", (v) => v.phoenix.lines.filter((l) => ["approval-unread", "money-ask", "contract-ask"].includes(l.id)).every((l) => l.status === "confirm") && v.phoenix.missing.length > 0),
       is<Record<string, ReturnType<typeof ruleMap>>>("typical figures are never called met", (v) => v.typical.lines.filter((l) => l.layer === "agency" || l.layer === "state" || l.layer === "approval").every((l) => l.status === "confirm") && v.typical.lines.some((l) => /\(second-hand source\)/.test(l.text))),
     ],

@@ -13,7 +13,7 @@
     "quantity": 80,
     "needed_by": null,
     "department": "Justice of the Peace courts",
-    "made_at": "2026-12-26T01:53:30.912Z",
+    "made_at": "2026-12-26T02:14:40.803Z",
     "funding": "no",
     "details": {
      "from": "Example requester",
@@ -418,7 +418,7 @@
      "label": "Justification memo"
     }
    ],
-   "built_at": "2026-12-26T01:53:32.444Z"
+   "built_at": "2026-12-26T02:14:42.231Z"
   }
  },
  {
@@ -435,7 +435,7 @@
     "quantity": 60,
     "needed_by": null,
     "department": "Park and Recreation",
-    "made_at": "2026-12-26T01:53:32.453Z",
+    "made_at": "2026-12-26T02:14:42.238Z",
     "funding": "no",
     "details": {
      "from": "Example requester",
@@ -507,8 +507,8 @@
    "map": {
     "method": "Order from the contract",
     "why": "$42,408 on a contract already bid, so Dallas's own competition isn't repeated.",
-    "approver": "Purchasing",
-    "approver_known": false,
+    "approver": "City manager or a delegate",
+    "approver_known": true,
     "vote": false,
     "lines": [
      {
@@ -621,11 +621,15 @@
      },
      {
       "layer": "approval",
-      "id": "approval-unread",
-      "label": "Approval",
-      "status": "confirm",
-      "text": "Agora hasn't found who approves a $42,408 purchase at Dallas. Purchasing can say.",
-      "source": null
+      "id": "dallas-small",
+      "label": "City manager or a delegate",
+      "status": "needed",
+      "text": "The city manager can approve goods and services without the city council at this size, and can pass that on to staff. The purchasing director signs purchase orders for supplies and equipment.",
+      "source": {
+       "label": "Dallas City Code, chapter 2, article IV, read December 25, 2026",
+       "url": "https://codelibrary.amlegal.com/codes/dallas/latest/dallas_tx/0-0-0-134138",
+       "quote": "The city manager is authorized to approve the following by administrative action, without further city council action"
+      }
      }
     ],
     "overlaps": [],
@@ -786,7 +790,7 @@
      "label": "Justification memo"
     }
    ],
-   "built_at": "2026-12-26T01:53:32.498Z"
+   "built_at": "2026-12-26T02:14:42.273Z"
   }
  },
  {
@@ -803,7 +807,7 @@
     "quantity": 25,
     "needed_by": null,
     "department": "Public Health",
-    "made_at": "2026-12-26T01:53:32.505Z",
+    "made_at": "2026-12-26T02:14:42.279Z",
     "funding": "yes",
     "details": {
      "from": "Example requester",
@@ -1272,7 +1276,7 @@
      "label": "Justification memo"
     }
    ],
-   "built_at": "2026-12-26T01:53:32.564Z"
+   "built_at": "2026-12-26T02:14:42.327Z"
   }
  },
  {
@@ -1289,7 +1293,7 @@
     "quantity": 40,
     "needed_by": null,
     "department": "Police",
-    "made_at": "2026-12-26T01:53:32.571Z",
+    "made_at": "2026-12-26T02:14:42.333Z",
     "funding": "no",
     "details": {
      "from": "Example requester",
@@ -1465,9 +1469,7 @@
       "source": null
      }
     ],
-    "overlaps": [
-     "City Code § 2-672 gives awards under $50,000 to the purchasing manager or a designee. The purchasing policy passes one-time buys under $25,000 to the department."
-    ],
+    "overlaps": [],
     "missing": [
      "Aurora's own steps for using a co-op contract. The code allows it (§ 2-679) and the purchasing policy never mentions it."
     ]
@@ -1641,7 +1643,7 @@
      "label": "Justification memo"
     }
    ],
-   "built_at": "2026-12-26T01:53:32.603Z"
+   "built_at": "2026-12-26T02:14:42.357Z"
   }
  },
  {
@@ -1658,7 +1660,7 @@
     "quantity": 12,
     "needed_by": null,
     "department": "Parks and Recreation",
-    "made_at": "2026-12-26T01:53:32.609Z",
+    "made_at": "2026-12-26T02:14:42.361Z",
     "funding": "no",
     "details": {
      "from": "Example requester",
@@ -2004,7 +2006,7 @@
      "label": "Justification memo"
     }
    ],
-   "built_at": "2026-12-26T01:53:32.633Z"
+   "built_at": "2026-12-26T02:14:42.380Z"
   }
  },
  {
@@ -2021,7 +2023,7 @@
     "quantity": 1,
     "needed_by": null,
     "department": "Flood Control",
-    "made_at": "2026-12-26T01:53:32.639Z",
+    "made_at": "2026-12-26T02:14:42.384Z",
     "funding": "no",
     "details": {
      "from": "Example requester",
@@ -2214,7 +2216,7 @@
      "label": "Purchase record"
     }
    ],
-   "built_at": "2026-12-26T01:53:32.663Z"
+   "built_at": "2026-12-26T02:14:42.402Z"
   }
  }
 ]

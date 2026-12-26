@@ -2,15 +2,17 @@
 // figures that change on a date, which governments a rule reaches, and conditions still to be confirmed. The governments
 // are real and the purchases are made up.
 
-import { deepStates, fitRoutes, limitsFor, localGovs, missingFor, routesOf, waysFor } from "../lib/buy-routes";
-import { ceilingOf, rulesFor } from "../lib/buying-rules";
+import { allRoutes, deepStates, fitRoutes, limitsFor, localGovs, missingFor, routesOf, waysFor } from "../lib/buy-routes";
+import { ceilingOf, rulesFor, stateFigure } from "../lib/buying-rules";
 import { homeRuleDoubt, homeRuleIn, homeRuleOf, homeRuleStates } from "../lib/home-rule";
+import { LOCAL_POLICIES } from "../lib/local-rules";
 import { agenciesIn, METROS, readIn } from "../lib/metros";
 import { factIds } from "../lib/route-facts";
 import { askerFor, askerOf, askersIn, ladderOf, rungAmount, stackOf, type Ladder } from "../lib/rule-lanes";
 import { SCHOOL_LAWS, UNPROVEN } from "../lib/school-reach";
 import type { Who } from "../lib/route-facts";
 import { ruleMap } from "../lib/rule-map";
+import { DIFFERENCES, rulebook, rulesReaching, SAME } from "../lib/rulebook";
 import { allStateRules } from "../lib/state-rules";
 import type { Buyer, EntityType, FundingAnswer } from "../lib/types";
 import { decide, type VerdictFacts } from "../lib/verdict";
@@ -32,6 +34,7 @@ const AURORA = gov("City of Aurora", "CO");
 const TACOMA = gov("City of Tacoma", "WA");
 type V = Record<string, ReturnType<typeof decide>>;
 type S = Record<string, string | undefined>;
+type Book = { kept: number; keys: number; off: string[]; research: string; dangling: string[]; blank: string[]; dallas: string; once: string; worth: number; cityOnly: boolean; said: number };
 
 /** "What can I buy?" for one government, as lines: the amount, what it takes, whose rule, who approves. */
 const LOOK = { grant: false, coop: false };
@@ -63,6 +66,7 @@ export const RULE_LIMIT_CASES: Case[] = [
         cityName: named("City of Dallas", "TX")!.key,
         university: String(named("Rutgers University", "NJ", "higher_education")),
         typical: which(({ asker, l }) => !asker.read && l.rungs.some((r) => r.approver || (r.need !== null && !r.sources.length))),
+        unsigned: which(({ asker, l }) => asker.read && l.rungs.some((r) => !r.approver)),
         broken: which(({ l }) => /undefined|NaN|null law/.test(JSON.stringify(l.rungs) + l.head + l.note)),
         gaps: which(({ l }) => l.rungs[0].from !== 0 || l.rungs.at(-1)!.to !== null || l.rungs.some((r, i) => i > 0 && r.from !== l.rungs[i - 1].to)),
         metros: METROS.map((m) => `${m.name} ${readIn(m).length} ${agenciesIn(m).filter((g) => g.read).length} ${agenciesIn(m).length > 50}`).join("; "),
@@ -71,11 +75,13 @@ export const RULE_LIMIT_CASES: Case[] = [
       };
     },
     expect: [
-      is<S>("Dallas: $3,000, $100,000 and $300,000, with the approvers it has on file", (v) => v.dallas === "Up to $3,000: No quotes needed (local, approver not on file)\nOver $3,000, up to $100,000: Three quotes (local, approver not on file)\nOver $100,000, up to $300,000: A formal bid (state+local, City manager, by administrative action)\nOver $300,000: A formal bid (state+local, City council)"),
+      is<S>("Dallas: $3,000, $100,000 and $300,000, with the approvers it has on file", (v) => v.dallas === "Up to $3,000: No quotes needed (local, City manager or a delegate)\nOver $3,000, up to $100,000: Three quotes (local, City manager or a delegate)\nOver $100,000, up to $300,000: A formal bid (state+local, City manager, by administrative action)\nOver $300,000: A formal bid (state+local, City council)"),
       is<S>("a grant brings Jefferson County's $25,000 down to $15,000, by the federal rule", (v) => /^Up to \$25,000: No quotes needed \(local, Division director\)/.test(v.jefferson!) && /^Up to \$15,000: No quotes.*\nOver \$15,000, up to \$25,000: Quotes, or a bid \(federal/.test(v.jeffersonGrant!)),
       is<S>("Phoenix's unread quote line is said to be unread", (v) => /^Under \$32,000: Ask whether quotes are needed \(unread/.test(v.phoenix!)),
       is<S>("an unread city gets state law alone, never a typical figure", (v) => /^Texas law asks for no bid up to \$100,000\./.test(v.fortWorth!) && v.fortWorth!.split("\n").length === 3 && v.typical === ""),
-      is<S>("a vote written for co-op purchases shows only on one", (v) => !/Commissioners/.test(v.county!) && /Over \$50,000, up to \$100,000.*Commissioners Court/.test(v.countyCoop!)),
+      is<S>("Dallas County's purchasing agent signs a small buy, and the court votes on a formal one", (v) => /^Up to \$3,000: .*Purchasing agent\).*\nOver \$3,000, under \$50,000: .*Purchasing agent\)/.test(v.county!) && /A formal bid \(local, Commissioners Court\)/.test(v.county!)),
+      is<S>("a co-op purchase of exactly $50,000 needs no vote, and one above it does", (v) => /Exactly \$50,000.*Purchasing agent/.test(v.countyCoop!) && /Over \$50,000, up to \$100,000.*Commissioners Court/.test(v.countyCoop!)),
+      is<S>("no read government has an amount with nobody named to approve it", (v) => v.unsigned === ""),
       is<S>("a limit written for towns isn't given to a city", (v) => v.madison === "Agora can't say yet."),
       is<S>("New Jersey's higher limit is said to be a second one, and its own law asks for quotes before a grant does", (v) => /Above that, New Jersey law does/.test(v.jerseyCity!) && /higher limit too, \$53,000\. Only with a qualified/.test(v.jerseyCity!)),
       is<S>("a saved agency finds its own rules by name, and a university gets no answer", (v) => v.cityName === "tx.city-of-dallas" && v.university === "null"),
@@ -83,6 +89,61 @@ export const RULE_LIMIT_CASES: Case[] = [
       is<S>("each metro's read governments are found in its list", (v) => v.metros === "Dallas–Fort Worth 2 2 true; Denver 3 3 true; Phoenix 2 2 true"),
       is<S>("one purchase names the layer that decides", (v) => v.decides === "local, state+local, federal, state"),
       is<S>("an architect is chosen on qualifications, not sent to a bid", (v) => v.architect === "Not on price alone"),
+    ],
+  },
+  {
+    id: "rules.guard.book",
+    task: "rules_read",
+    title: "Every rule is held in one shape: none dropped, both copies of a rule agree or are listed, and the state research matches the laws read",
+    canned: {},
+    run: async () => {
+      const book = rulebook();
+      const at = new Map(book.map((r) => [r.key, r]));
+      const kept = allRoutes().filter((r) => at.get(`route:${r.id}`)?.quote !== r.quote).length + LOCAL_POLICIES.flatMap((p) => p.rules).filter((r) => at.get(`policy:${r.id}`)?.quote !== r.quote).length;
+      const listed = (...keys: string[]) => DIFFERENCES.some((d) => keys.every((k) => d.rules.includes(k)));
+      const off: string[] = [];
+      for (const [line, ids] of Object.entries(SAME)) {
+        const a = at.get(`policy:${line}`);
+        const twins = ids.map((id) => at.get(`route:${id}`));
+        if (!a || twins.some((t) => !t || t.reach.state !== a.reach.state || t.reach.gov !== a.reach.gov)) off.push(`${line} has no such record`);
+        else if (a.amount?.from && !twins.some((t) => t!.amount?.from === a.amount!.from || t!.amount?.to === a.amount!.from) && !ids.some((id) => listed(a.key, `route:${id}`))) off.push(`${line} and its record give different amounts`);
+        else if (!a.amount && a.asks?.need === "none") {
+          const next = Math.min(...book.filter((r) => r.reach.gov === a.reach.gov && r.reach.state === a.reach.state && r.key.startsWith("policy:") && r.asks?.need === "quotes" && !r.money).map((r) => r.amount!.from!));
+          if (twins.every((t) => t!.amount?.to !== next)) off.push(`${line} ends somewhere else on its record`);
+        }
+      }
+      const research = allStateRules().flatMap((s) =>
+        (["municipality", "county", "school_district"] as const).flatMap((entity) => {
+          const said = stateFigure(s.formal_bid, entity);
+          const law = limitsFor({ state: s.code, name: `${s.state} government`, entity }, "");
+          if (said === null || !law?.steps.length || law.steps[0].url === "/data") return [];
+          const amounts = [...law.steps.flatMap((x) => [x.max, x.from ?? 0]), Number(/\$([\d,]+)/.exec(law.doubt ?? "")?.[1].replace(/,/g, "") ?? 0)];
+          return amounts.some((n) => Math.abs(n - said) <= 1) ? [] : [`${s.code} ${entity}`];
+        }),
+      );
+      const dallas = rulesReaching({ state: "TX", name: "City of Dallas", entity: "municipality", population: null });
+      const worth = rulesReaching({ state: "TX", name: "City of Fort Worth", entity: "municipality", population: null });
+      const county = rulesReaching({ state: "TX", name: "Dallas County", entity: "county", population: null });
+      return {
+        kept,
+        keys: book.length - at.size,
+        off,
+        research: research.join(),
+        dangling: DIFFERENCES.flatMap((d) => d.rules).filter((k) => !at.has(k)),
+        blank: book.filter((r) => !r.text || !r.name || !r.source.label || (!r.quote && r.how === "official" && r.key !== "federal:fed-clauses")).map((r) => r.key),
+        dallas: ["federal", "state", "local"].map((l) => dallas.rules.some((r) => r.layer === l)).join(),
+        once: dallas.rules.filter((r) => /quotes$/.test(r.id) && r.layer === "local").map((r) => `${r.key}+${r.also.map((x) => x.key).join()}`).join(),
+        worth: worth.rules.filter((r) => r.layer === "local").length,
+        cityOnly: county.rules.some((r) => r.reach.entity && !r.reach.entity.includes("county")),
+        said: county.differences.length,
+      };
+    },
+    expect: [
+      is<Book>("no record or line is dropped, and every key is its own", (v) => v.kept === 0 && v.keys === 0 && !v.blank.length),
+      is<Book>("two copies of one rule give the same amounts", (v) => !v.off.length),
+      is<Book>("the research differs from the laws read only where it is listed", (v) => v.research === "AR school_district,MI school_district,NJ school_district" && !v.dangling.length),
+      is<Book>("Dallas gets all three layers, with a rule read twice shown once", (v) => v.dallas === "true,true,true" && v.once === "policy:dallas-quotes+route:da-quotes"),
+      is<Book>("an unread city gets no local rule, and a county none written for cities", (v) => v.worth === 0 && !v.cityOnly && v.said === 2),
     ],
   },
   {

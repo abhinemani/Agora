@@ -102,7 +102,7 @@ export default async function BuyPage({ searchParams }: { searchParams: Search }
         </>
       )}
       {asker && !one_purchase && (
-        <BuyLadder ladder={ladderOf({ asker, grant, coop })} grant={grant} coop={coop} {...swap} keep={!own && asker.named ? <KeepAgency buyer={{ name: asker.name, state: asker.state, entity_type: asker.entity, population: null, ...(asker.key.startsWith("gov_") ? { directory_id: asker.key } : {}) }} /> : undefined} />
+        <BuyLadder ladder={ladderOf({ asker, grant, coop })} grant={grant} coop={coop} {...swap} rulesHref={`${PATH}/rules${who ? `?who=${encodeURIComponent(who)}` : ""}`} keep={!own && asker.named ? <KeepAgency buyer={{ name: asker.name, state: asker.state, entity_type: asker.entity, population: null, ...(asker.key.startsWith("gov_") ? { directory_id: asker.key } : {}) }} /> : undefined} />
       )}
 
       {asker && (

@@ -1,0 +1,73 @@
+{
+ "about": "Where the same rule was read twice, once as a line in lib/local-rules.ts (policy) and once as a record in routes.json, and where two sources disagree. `same` maps a policy line to the records that say the same thing: nothing is dropped, the page shows the pair once. `differ` names a real disagreement, what each side says and which one Agora uses. Written by a person reading both. See lib/rulebook.ts.",
+ "same": {
+  "dallas-quotes": ["da-quotes"],
+  "dallas-coop": ["da-coop"],
+  "dc-simple": ["dc-quote1"],
+  "dc-quotes": ["dc-quotes"],
+  "dc-agent": ["dc-under50"],
+  "dc-coop": ["dc-coop"],
+  "den-open": ["den-code-small"],
+  "den-quotes": ["den-g-informal"],
+  "aur-dept": ["aur-small"],
+  "aur-quotes": ["aur-informal"],
+  "aur-coop": ["aur-coop"],
+  "jc-micro": ["jc-micro"],
+  "jc-quotes": ["jc-informal"],
+  "jc-federal": ["jc-micro-fed"],
+  "jc-coop": ["jc-coop"],
+  "phx-formal": ["phx-small"],
+  "mc-small": ["mc-small-1"],
+  "mc-three": ["mc-small-2", "mc-small-3"],
+  "mc-five": ["mc-small-4"],
+  "tx-formal-city": ["txc-small"],
+  "tx-formal-county": ["txk-small"],
+  "tx-coop": ["tx-coop"],
+  "co-coop": ["co-coop-local"],
+  "az-formal-county": ["azco-small"]
+ },
+ "differ": [
+  {
+   "state": "TX", "gov": "Dallas County", "entity": "county",
+   "rules": ["policy:dc-formal", "route:dc-under50"],
+   "says": "Dallas County's manual says two things about a purchase of exactly $50,000. One section asks for a formal bid at $50,000 and above, and another says $50,000 or less needs none.",
+   "uses": "Agora uses the stricter one, so exactly $50,000 takes a formal bid."
+  },
+  {
+   "state": "TX", "gov": "Dallas County", "entity": "county",
+   "rules": ["policy:dc-simple", "route:dc-quote1"],
+   "says": "For $3,000 or less, Dallas County's manual calls the purchase a simplified one and gives no number of quotes. Its web page asks for one firm price quote.",
+   "uses": "Get the one price in writing. The manual also wants written pricing on every requisition."
+  },
+  {
+   "state": "AZ", "gov": "Maricopa County", "entity": "county",
+   "rules": ["policy:mc-small", "route:mc-small-1", "policy:mc-three"],
+   "says": "At exactly $10,000, Maricopa County's web page says no competition is needed, and its code starts quotes there.",
+   "uses": "Agora uses the code, so exactly $10,000 takes three quotes."
+  },
+  {
+   "state": "CO", "gov": "City and County of Denver", "entity": "municipality",
+   "rules": ["policy:den-open", "policy:den-formal", "policy:den-signers"],
+   "says": "Denver's 2017 purchasing manual starts quotes at $10,000. The city code, changed on January 6, 2025, starts them above $25,000.",
+   "uses": "Agora uses the code. Who signs still comes from the 2017 manual, because nothing newer is on file."
+  },
+  {
+   "state": "AR", "gov": null, "entity": "school_district",
+   "rules": ["route:ar-sch-small", "research:AR-bids"],
+   "says": "Agora's 50-state research gives $26,500 for Arkansas schools, which was the 2025–26 figure. The Department of Education's May 2026 guide gives $27,300.",
+   "uses": "Agora uses the newer figure."
+  },
+  {
+   "state": "MI", "gov": null, "entity": "school_district",
+   "rules": ["route:mi-sch-small", "research:MI-bids"],
+   "says": "Michigan's school law prints $20,959 and raises it every year. Agora's 50-state research found $32,306 for 2026–27, from a second-hand source.",
+   "uses": "Agora uses the lower one and says to check the current figure."
+  },
+  {
+   "state": "NJ", "gov": null, "entity": "school_district",
+   "rules": ["route:nj-sch-small-2", "route:nj-sch-small-3", "research:NJ-bids"],
+   "says": "New Jersey's school law prints $17,500, or $25,000 with a qualified purchasing agent, and lets the Governor raise both. Agora's 50-state research found $39,000 and $53,000 since July 1, 2025, in a state notice.",
+   "uses": "Agora uses the lower ones and says to check the current figures."
+  }
+ ]
+}

@@ -65,7 +65,7 @@ export function offRamp(state: Pick<DiveState, "matched" | "pay_range" | "by_quo
     };
   const lowest = total && total.max > total.min ? "The lowest total" : "The total";
   const limit = offContractLimit(rules);
-  const who = rulesOwner(rules);
+  const who = rulesOwner(rules).replace(/^A typical/, "a typical");
   // The state's own bid limit stands in where the government's rules haven't been read (lib/buying-rules.ts).
   const law = rules.basis === "typical" && rules.limits?.steps.length ? rules.limits.name : null;
   if (!total || bandFor(total.min, rules, false).band !== "formal")

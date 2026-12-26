@@ -64279,6 +64279,213 @@
    "asks": null
   },
   {
+   "id": "txw-small",
+   "state": "TX",
+   "gov": null,
+   "entity": "special_district",
+   "use": "rule",
+   "path": "small",
+   "name": "No bids at $25,000 or less",
+   "covers": "A water district can buy equipment or materials, or have construction done, for $25,000 or less without bids.",
+   "things": [],
+   "min": null,
+   "max": 25000,
+   "only": "Only water districts under Water Code chapter 49",
+   "conditions": [],
+   "limits": [
+    {
+     "text": "The section names construction, repairs, equipment, materials and machinery. Contracts for services aren't in it.",
+     "quote": "board shall contract for construction and repair and renovation of district facilities and for the purchase of equipment, materials, machinery",
+     "cite": "49.273(a)"
+    },
+    {
+     "text": "Work can't be divided to stay under a limit.",
+     "quote": "The board may not subdivide work to avoid the advertising requirements specified in this section",
+     "cite": "49.273(g)"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "For contracts of not more than $25,000, the board is not required to advertise or seek competitive bids",
+   "cite": "Water Code 49.273(f)",
+   "source": {
+    "label": "Texas Water Code, chapter 49, as published by the state",
+    "url": "https://statutes.capitol.texas.gov/Docs/WA/htm/WA.49.htm",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "txw-three",
+   "state": "TX",
+   "gov": null,
+   "entity": "special_district",
+   "use": "rule",
+   "path": "small",
+   "name": "Three written bids",
+   "covers": "Over $25,000 and up to $150,000, a water district asks at least three bidders for written bids on the same specifications.",
+   "things": [],
+   "min": 25000.01,
+   "max": 150000,
+   "only": "Only water districts under Water Code chapter 49",
+   "conditions": [],
+   "limits": [
+    {
+     "text": "The section names construction, repairs, equipment, materials and machinery. Contracts for services aren't in it.",
+     "quote": "board shall contract for construction and repair and renovation of district facilities and for the purchase of equipment, materials, machinery",
+     "cite": "49.273(a)"
+    },
+    {
+     "text": "Work can't be divided to stay under a limit.",
+     "quote": "The board may not subdivide work to avoid the advertising requirements specified in this section",
+     "cite": "49.273(g)"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "the board shall solicit written competitive bids on uniform written specifications from at least three bidders",
+   "cite": "Water Code 49.273(e)",
+   "source": {
+    "label": "Texas Water Code, chapter 49, as published by the state",
+    "url": "https://statutes.capitol.texas.gov/Docs/WA/htm/WA.49.htm",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "txs-spot",
+   "state": "TX",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "small",
+   "name": "Spot purchase, $10,000 or less",
+   "covers": "A state agency can buy without competitive bids when the whole contract is worth $10,000 or less, counting every renewal.",
+   "things": [],
+   "min": null,
+   "max": 10000,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "Purchases can't be divided to avoid bidding.",
+     "quote": "Dividing purchases to avoid the competitive bidding requirement is explicitly prohibited",
+     "cite": "Guide, Purchases of $10,000 or less"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "competitive bidding is not required if the total value of the contract is $10,000 or less",
+   "cite": "Guide, Purchases of $10,000 or less",
+   "source": {
+    "label": "Texas Comptroller, Procurement and Contract Management Guide, version 4.0",
+    "url": "https://comptroller.texas.gov/purchasing/publications/procurement-contract.php",
+    "dated": "September 2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "txs-informal",
+   "state": "TX",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "small",
+   "name": "Informal bids from three vendors",
+   "covers": "Over $10,000 and up to $25,000, counting every renewal, a state agency asks at least three vendors on the state bidders list for bids. Two must be certified historically underutilized businesses.",
+   "things": [],
+   "min": 10000.01,
+   "max": 25000,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "must solicit bids from a minimum of three active vendors on the CMBL, two of which must be current Texas-certified HUBs",
+   "cite": "Guide, Informal Bidding, citing Government Code 2155.132(e)",
+   "source": {
+    "label": "Texas Comptroller, Procurement and Contract Management Guide, version 4.0",
+    "url": "https://comptroller.texas.gov/purchasing/publications/procurement-contract.php",
+    "dated": "September 2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "txc-change50",
+   "state": "TX",
+   "gov": null,
+   "entity": "municipality",
+   "use": "rule",
+   "path": "change",
+   "name": "Change orders of $50,000 or less",
+   "covers": "A council can let a city official approve a change to a contract of $50,000 or less, in any city.",
+   "things": [],
+   "min": null,
+   "max": 50000,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "Changes can't raise the original price by more than 25 percent.",
+     "quote": "The original contract price may not be increased under this section by more than 25 percent",
+     "cite": "252.048(d)"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "If a change order involves a decrease or an increase of $50,000 or less, the governing body may grant general authority to an administrative official of the municipality to approve the change orders",
+   "cite": "Local Government Code 252.048(c)",
+   "source": {
+    "label": "Texas Local Government Code, chapter 252, as published by the state",
+    "url": "https://tcss.legis.texas.gov/resources/LG/htm/LG.252.htm",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "tx-dir2",
+   "state": "TX",
+   "gov": null,
+   "entity": null,
+   "use": "rule",
+   "path": "state",
+   "name": "Technology, by the state's own methods",
+   "covers": "A local government can buy an information system the way the state buys one, which includes contracts of the Department of Information Resources (DIR).",
+   "things": [
+    "technology",
+    "software",
+    "computers",
+    "information systems"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Buying this way meets state bidding law.",
+     "quote": "satisfies any state law requiring the local government to seek competitive bids for the purchase of the item",
+     "cite": "2157.006(b)"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "A local government may purchase an automated information system using a method listed under Subsection (a)",
+   "cite": "Government Code 2157.006(b)",
+   "source": {
+    "label": "Texas Government Code, chapter 2157, as published by the state",
+    "url": "https://statutes.capitol.texas.gov/Docs/GV/htm/GV.2157.htm",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
    "id": "ut-building-small",
    "state": "UT",
    "gov": null,

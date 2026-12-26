@@ -1,5 +1,5 @@
 {
- "about": "What code needs to know about a record in routes.json beyond its text: how many quotes it takes, when its figure changes, and which governments it reaches. Keyed by record id (records) and by the words of `only` (only). Written by a person reading the record. A record with nothing here is read the cautious way: an `only` nobody has described is never called met. See lib/route-facts.ts. `purpose` marks words that narrow a rule to one use or one kind of utility, which says nothing about ordinary purchases. `head` is the headline answer when a contract is covered only if that condition holds, which Agora can't see.",
+ "about": "What code needs to know about a record in routes.json beyond its text: how many quotes it takes, when its figure changes, and which governments it reaches. Keyed by record id (records) and by the words of `only` (only). Written by a person reading the record. A record with nothing here is read the cautious way: an `only` nobody has described is never called met. See lib/route-facts.ts. `purpose` marks words that narrow a rule to one use or one kind of utility, which says nothing about ordinary purchases. `head` is the headline answer when a contract is covered only if that condition holds, which Agora can't see. `counts` says what the amount is a total of, and `before` the figure in force until a date. `binds` names kinds of agency the law itself lists, such as special districts in Local Government Code 271.101(2), Government Code 791.003(4) and 2254.002(1).",
  "records": {
   "nv-works-1": {
    "quotes": 1
@@ -597,6 +597,66 @@
   },
   "ut-coop-code": {
    "head": "Only if this government adopted Utah's procurement code"
+  },
+  "txw-small": {
+   "quotes": 0,
+   "buys": "works",
+   "counts": "Each contract"
+  },
+  "txw-three": {
+   "quotes": 3,
+   "buys": "works",
+   "counts": "Each contract"
+  },
+  "txs-spot": {
+   "quotes": 0,
+   "counts": "The whole contract, with every renewal"
+  },
+  "txs-informal": {
+   "quotes": 3,
+   "counts": "The whole contract, with every renewal"
+  },
+  "txc-small": {
+   "counts": "Each contract",
+   "before": {
+    "until": "2025-08-31",
+    "max": 50000,
+    "covers": "A city contract of $50,000 or less did not trigger the state bidding rule."
+   }
+  },
+  "txk-small": {
+   "counts": "Each contract, with split orders added together",
+   "before": {
+    "until": "2025-08-31",
+    "max": 50000,
+    "covers": "A county contract of $50,000 or less did not trigger the state bidding rule."
+   }
+  },
+  "tx-sch-small": {
+   "counts": "Everything of the kind bought in 12 months"
+  },
+  "tx-sch-bus": {
+   "counts": "Each contract"
+  },
+  "tx-coop": {
+   "binds": [
+    "special_district"
+   ]
+  },
+  "tx-coopstates": {
+   "binds": [
+    "special_district"
+   ]
+  },
+  "tx-interlocal": {
+   "binds": [
+    "special_district"
+   ]
+  },
+  "tx-prof": {
+   "binds": [
+    "special_district"
+   ]
   }
  },
  "only": {
@@ -877,6 +937,10 @@
   "Only roads damaged in a declared disaster": {
    "purpose": true,
    "more": true
+  },
+  "Only water districts under Water Code chapter 49": {
+   "says": "chapter 49",
+   "like": "water|utility|drainage|levee|flood"
   }
  }
 }

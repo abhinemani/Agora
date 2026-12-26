@@ -170,7 +170,7 @@ export function memoOf(p: Packet): Memo {
   };
 }
 
-export const STATUS_WORD: Record<RuleLine["status"], string> = { met: "Met", needed: "To do", confirm: "To check", info: "Note" };
+export const STATUS_WORD: Record<RuleLine["status"], string> = { met: "Met", needed: "To do", confirm: "To check", info: "Note", blocked: "Not allowed" };
 
 /** The record of a small purchase: what was bought and for how much, the rule that allows it, and what to keep with it. It
  * leaves out the proof purchasing would want, since nothing goes to purchasing. */

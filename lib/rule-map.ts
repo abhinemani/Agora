@@ -3,7 +3,7 @@
 // nobody has read yet. By rules only; the memo to purchasing (lib/packet.ts) and the rules page (/rules) both use it.
 // Research, not legal advice. Client-safe: the state research arrives as `state`, never imported here.
 
-import { FEDERAL_NOTE, bandFor, countUnread, countWord, federalMicro, fromPhrase, reaches, ruleAt, rulesAt, rulesOwner, stepAt, type RuleSet } from "./buying-rules";
+import { FEDERAL_NOTE, bandFor, countUnread, countWord, federalMicro, fromPhrase, reaches, ruleAt, rulesAt, rulesOwner, stepAt, type ExtraLine, type RuleSet } from "./buying-rules";
 import { plainFlags } from "./route-words";
 import { stateLaw } from "./local-rules";
 import type { CheckSource, ContractCheck, EntityType, FundingAnswer, PolicyRule, RuleSource } from "./types";
@@ -11,8 +11,8 @@ import type { CheckSource, ContractCheck, EntityType, FundingAnswer, PolicyRule,
 /** How a purchase is being made: with no contract, or on the agency's own, the state's or a co-op's. */
 export type RuleRoute = "open_market" | "own" | "state" | "coop";
 export type LayerId = "agency" | "state" | "contract" | "money" | "approval" | "paperwork";
-/** Met by the facts at hand, needed before ordering, still to be confirmed by a person, or only worth knowing. */
-export type LineStatus = "met" | "needed" | "confirm" | "info";
+/** Met by the facts at hand, needed before ordering, still to be confirmed by a person, only worth knowing, or a rule that bars this way of buying. */
+export type LineStatus = "met" | "needed" | "confirm" | "info" | "blocked";
 
 export interface RuleLine {
   id: string;
@@ -21,6 +21,23 @@ export interface RuleLine {
   status: LineStatus;
   text: string;
   source: CheckSource | null;
+  /** What goes in the file to show it was done. */
+  proof?: string | null;
+}
+
+/** What is known about a contract somebody else bid (lib/shared-routes.ts). */
+export interface SharedFacts {
+  programs: string[];
+  /** The legal routes it can rest on, by id. Empty when nobody has said which. */
+  legal: string[];
+  /** The state of the body that ran the bid, or null when that isn't known. */
+  lead: string | null;
+  /** Whether a member or a vendor pays the program a fee. */
+  fee: boolean | null;
+  /** False when nobody has said whose contract it is. */
+  named: boolean;
+  /** Another local government's own contract, not a program's. */
+  public_bid: boolean;
 }
 
 /** A state's row in the 50-state research, cut to what a line needs. */
@@ -46,6 +63,12 @@ export interface RuleFacts {
   funding: FundingAnswer | null;
   /** The contract check, when there is a contract to check. */
   check?: Pick<ContractCheck, "lines"> | null;
+  /** Who bid the contract and by what law it is shared, where that is known. */
+  shared?: SharedFacts | null;
+  /** The money is a federal transit grant, which has a rule of its own on shared contracts. */
+  transit?: boolean;
+  /** The day of the purchase, when it isn't today. */
+  on?: string;
 }
 
 export interface RuleMap {
@@ -83,7 +106,7 @@ export function ruleMap(f: RuleFacts): RuleMap {
   const band = bandFor(total, rules, onContract);
   const lines: RuleLine[] = [];
   const add = (layer: LayerId, id: string, label: string, status: LineStatus, text: string, source: CheckSource | null = null) => lines.push({ layer, id, label, status, text, source });
-  const laws = stateLaw(f.state, f.entity);
+  const laws = stateLaw(f.state, f.entity, f.on);
   const federal = f.funding === "yes";
 
   // 1. The agency's own threshold. Federal money can start quotes sooner.
@@ -136,6 +159,12 @@ export function ruleMap(f: RuleFacts): RuleMap {
     if (f.route === "coop" && !cond) add("state", "state-coop", "Buying through a co-op", "confirm", plainFlags(`${f.row.authority}.`), src);
   } else if (laws.length && !stateFormal) add("state", "state-local", "Competitive bids", "info", `Agora found no ${f.row?.state ?? "state"} bid figure for this kind of government, so its own rules set the amount.`);
 
+  // The rules that aren't an amount: a step, a ban, or how a grant's rules fit (seed/rules/extra.json).
+  for (const x of rules.also ?? []) {
+    const status = extraStatus(x, f, total);
+    if (status) lines.push({ layer: x.layer === "federal" ? "money" : "state", id: `also-${x.id}`, label: x.label, status, text: x.check && status !== "info" ? `${x.text} ${x.check}` : x.text, source: { label: `${x.source}, ${x.cite}`, url: x.url, quote: x.quote }, proof: x.proof });
+  }
+
   // 3. The contract's own answers, or what a person must check.
   if (f.check) for (const l of f.check.lines) add("contract", `check-${l.id}`, l.label, l.answer === "yes" ? "met" : l.answer === "no" ? "needed" : "confirm", l.text, l.source);
   else if (shared) add("contract", "contract-ask", "The contract itself", "confirm", "It has to be in force, competitively awarded, and open to this agency. Agora checks these on the request itself.");
@@ -180,10 +209,32 @@ export function ruleMap(f: RuleFacts): RuleMap {
   if (sooner) overlaps.push(`Without federal money this would need no quotes. The grant brings the figure down to ${usd(fed!.from!)}.`);
   overlaps.push(...(policy?.notes ?? []));
 
-  const method = closed && need !== "formal" ? "Purchasing decides" : total === null ? "It depends on the price" : freed && need !== "contract_po" ? "The contract covers the bidding" : freed ? "Order from the contract" : need === "formal" ? "A formal bid" : need === "quotes" ? quotes : "No quotes needed";
-  const why = closed && need !== "formal" ? closed.text : total === null ? band.text : freed ? `${usd(total)} on a contract already bid, so ${who}'s own competition isn't repeated.` : sooner ? fed!.text : (own?.text ?? band.text);
+  const barred = lines.find((l) => l.status === "blocked");
+  const method = barred ? (barred.layer === "money" ? "Not with this grant" : "Not through a co-op") : closed && need !== "formal" ? "Purchasing decides" : total === null ? "It depends on the price" : freed && need !== "contract_po" ? "The contract covers the bidding" : freed ? "Order from the contract" : need === "formal" ? "A formal bid" : need === "quotes" ? quotes : "No quotes needed";
+  const why = barred ? barred.text : closed && need !== "formal" ? closed.text : total === null ? band.text : freed ? `${usd(total)} on a contract already bid, so ${who}'s own competition isn't repeated.` : sooner ? fed!.text : (own?.text ?? band.text);
   const missing = [...(policy?.missing ?? []), ...(policy || rules.basis !== "typical" ? [] : [rules.limits?.steps.length ? `The agency's own purchasing policy. The amounts here are ${rules.limits.name}'s, with typical ones where it is silent.` : "The agency's own purchasing policy. The amounts here are typical ones."])];
   return { method, why, approver, approver_known: total === null ? false : policy ? Boolean(top) : rules.basis !== "typical", vote, lines, overlaps, missing };
+}
+
+const VEHICLES = /\b(bus(es)?|trucks?|vans?|vehicles?|rail ?cars?|locomotives?|cars?|rolling stock)\b/i;
+/** Whether one of the extra rules is set off by this purchase, and how it stands. Null when it isn't. */
+function extraStatus(x: ExtraLine, f: RuleFacts, total: number | null): LineStatus | null {
+  if (x.route && !x.route.includes(f.route)) return null;
+  if (x.money === "named" || (x.money && f.funding !== "yes") || (x.money === "transit" && !f.transit)) return null;
+  const a = x.amount;
+  if (a && (total === null || (a.from !== null && !reaches(total, a.from, a.above)) || (a.to !== null && (a.through ? total > a.to : total >= a.to)))) return null;
+  // Which law the contract is shared under is known, and this rule is written for another.
+  const under = f.shared?.legal.length ? f.shared.legal : null;
+  const other = Boolean(x.legal && under && !under.some((r) => x.legal!.includes(r)));
+  if (other && x.does !== "forbids") return null;
+  if (x.lead) return "confirm";
+  if (x.does === "conflict" || x.does === "replaces" || x.does === "exempts") return "info";
+  if (x.money === "transit" && x.does === "forbids") {
+    if (f.shared?.lead && f.shared.lead === f.state) return "info";
+    return f.shared?.lead && !VEHICLES.test(f.item ?? "") ? "blocked" : "confirm";
+  }
+  if (x.does === "forbids") return other || f.shared?.fee === false ? "confirm" : "blocked";
+  return x.fee && f.shared?.fee === false ? "confirm" : "needed";
 }
 
 /** "City council" as "the city council"; "Board of Supervisors" as "the Board of Supervisors". */

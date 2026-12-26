@@ -28,6 +28,8 @@ export interface RuleSet extends BuyingRules {
   assumed?: Threshold[];
   /** What the rules on file say about this very purchase (limitsFor in lib/buy-routes.ts), already worked into the figures. */
   limits?: ItemLimits;
+  /** Steps, bans and conditions that hold whoever's limits decide. */
+  also?: ExtraLine[];
 }
 
 /** One size of purchase, up to `max`, and how many quotes it takes: 0 for none, "some" where the rule gives no number. */
@@ -49,6 +51,31 @@ export interface LimitLine {
   label: string;
   url: string;
 }
+/** A rule that isn't a way to buy but changes what a purchase needs (seed/rules/extra.json): a step to add, a route it bars,
+ * or how it fits the others. The nulls narrow nothing. */
+export interface ExtraLine {
+  id: string;
+  layer: "federal" | "state";
+  does: "requires" | "adds" | "forbids" | "replaces" | "exempts" | "conflict";
+  label: string;
+  text: string;
+  amount: { from: number | null; above: boolean; to: number | null; through: boolean } | null;
+  /** The kind of route, and the legal routes (seed/rules/shared-routes.json), it goes with. */
+  route: string[] | null;
+  legal: string[] | null;
+  money: "federal" | "transit" | "named" | null;
+  /** What shows it was done. */
+  proof: string | null;
+  /** Written for a program that is paid a fee, so without one somebody checks whether it applies. */
+  fee: boolean;
+  check: string | null;
+  /** Nobody has read it, so it is only something to ask about. */
+  lead: boolean;
+  cite: string;
+  quote: string | null;
+  source: string;
+  url: string;
+}
 /** What the rules say about buying one thing, by its size: a government's own where they treat the thing apart, or its
  * state's where Agora hasn't read its own. Past the last step the law wants a formal bid. */
 export interface ItemLimits {
@@ -62,10 +89,12 @@ export interface ItemLimits {
   /** The rule that keeps this thing out of small purchases, at any price. */
   closed: LimitLine | null;
   /** The rule that lets this thing be bought without a bid, by name. */
-  exempt: LimitLine | null;
+  exempt: (LimitLine & { grant?: string | null }) | null;
   /** What has to be true before a co-op's contract can be used here, or null when nothing on file limits it. `head` is the
    * answer when the condition narrows which contracts count, and Agora can't see whether this one does. */
   coop?: (LimitLine & { head: string | null }) | null;
+  /** The other rules this thing can set off. */
+  also?: ExtraLine[];
 }
 
 /** The federal micro-purchase threshold Agora uses where an agency hasn't entered its own. Read at the source on December
@@ -137,7 +166,8 @@ export function ruleSetOf(policy: Policy, basis: RulesBasis): RuleSet {
 
 /** The agency's rules, and with `limits` what they or its state's law say about the thing being bought. */
 export function rulesFor(db: Pick<Db, "agency_settings">, buyer: (Pick<Buyer, "name"> & Partial<Pick<Buyer, "state">>) | null | undefined, limits?: ItemLimits | null): RuleSet {
-  return withLimits(baseRules(db, buyer), limits ?? null);
+  const rules = withLimits(baseRules(db, buyer), limits ?? null);
+  return limits?.also?.length && rules.basis !== "demo" ? { ...rules, also: limits.also } : rules;
 }
 
 /** Where a purchase stops being free of quotes, by the steps, and whether that figure itself is still free. */

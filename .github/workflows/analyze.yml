@@ -97,5 +97,6 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add "$file"
-          git commit -m "Rules found for $AGENCY, for a person to check"
+          { echo "Rules found for $AGENCY, for a person to check"; echo; tail -n +4 analyze.log; } > message.txt
+          git commit -q -F message.txt --cleanup=verbatim
           git push "https://x-access-token:$GH_TOKEN@github.com/$GITHUB_REPOSITORY" "HEAD:refs/heads/$branch"

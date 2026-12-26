@@ -8,6 +8,8 @@ export interface HeldContract {
   agency: string;
   supplier: string | null;
   covers: string;
+  /** The list names the supplier and not what the contract is for, so no request may be matched to it. */
+  covers_unknown?: boolean;
   number: string | null;
   start: string | null;
   end: string | null;
@@ -26,6 +28,8 @@ export interface HeldContract {
   check: string;
   /** What the list says about renewing it, in its own words. */
   renewals?: string | null;
+  /** The date of the list it was on: a year, a month or a day. */
+  listed_on?: string | null;
 }
 export interface ContractList {
   agency: string;
@@ -44,6 +48,11 @@ export const CONTRACT_LISTS = lists;
 
 /** Past the last date on file. It may have been renewed, so this is a reason to ask, not proof that it's over. */
 export const hasEnded = (c: HeldContract, today = new Date().toISOString().slice(0, 10)) => c.end !== null && c.end < today;
+
+/** Whether a contract may be offered as a way to buy: its last date hasn't passed, Agora knows what it is for, and where
+ * no last date is on file, the list that names it isn't years old. */
+export const canOffer = (c: HeldContract, today = new Date().toISOString().slice(0, 10)) =>
+  !c.covers_unknown && !hasEnded(c, today) && (c.end !== null || !c.listed_on || Number(today.slice(0, 4)) - Number(c.listed_on.slice(0, 4)) <= 2);
 
 /** What is on file for one agency, with a sentence on what is missing that belongs beside any list of its contracts. */
 export function contractsOf(who: Pick<Who, "name" | "state">, today = new Date().toISOString().slice(0, 10)): { contracts: HeldContract[]; lists: ContractList[]; caution: string } {

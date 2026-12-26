@@ -43,11 +43,17 @@ export interface ExtraRule {
   shown: boolean;
   /** About transit vehicles and what runs them (lib/rolling-stock.ts). */
   vehicles?: boolean;
+  /** The law sets no amount and leaves this agency to write its own buying rules. */
+  leaves?: boolean;
   /** About taking over a contract another agency bid for itself. */
   assigned?: boolean;
 }
 
 export const EXTRA_RULES = data.rules as unknown as ExtraRule[];
+
+/** Whether a law that has been read leaves this government to write its own buying rules, so there is no state amount to find. */
+export const leftToItself = (who: Who): boolean =>
+  EXTRA_RULES.some((r) => r.leaves && !r.kind && r.state === who.state && r.entity?.includes(who.entity) && reaches({ only: r.only ?? null, gov: null, entity: who.entity }, who) === "yes");
 
 /** The ones that can ask something of this government's purchases. */
 export const extraRules = (who: Who, on: string): (ExtraLine & Pick<ExtraRule, "kind" | "things">)[] =>

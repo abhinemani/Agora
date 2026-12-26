@@ -156,7 +156,7 @@ export function rulesFromPolicy(policy: Policy): { rules: BuyingRules; assumed: 
       bid_threshold: bid,
       above: { quotes: quotes?.above ?? false, bid: formal?.above ?? false },
       approvers: { quick_buy: NO_APPROVER, quotes: NO_APPROVER, formal: NO_APPROVER },
-      coop_signoff: policy.rules.some((r) => r.kind === "coop" && /\b(approv|authoriz|determination|show the prices)/i.test(r.text)),
+      coop_signoff: policy.rules.some((r) => r.kind === "coop" && /\b(approv|authoriz|determination|waiver|show the prices)/i.test(r.text)),
       federal_micro_purchase: federal?.from ?? null,
     },
     assumed,

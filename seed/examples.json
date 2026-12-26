@@ -13,7 +13,7 @@
     "quantity": 80,
     "needed_by": null,
     "department": "Justice of the Peace courts",
-    "made_at": "2026-12-26T05:52:06.981Z",
+    "made_at": "2026-12-26T06:00:32.186Z",
     "funding": "no",
     "details": {
      "from": "Example requester",
@@ -111,7 +111,8 @@
        "label": "Dallas County Purchasing Manual, September 7, 2022",
        "url": "https://www.dallascounty.org/Assets/uploads/docs/purchasing/Purchasing-Manual-Revised-2022.pdf",
        "quote": "may be procured through a Cooperative Purchasing Program (such as the TASB Buy Board) if the Commissioners Court has approved an Interlocal Contract with the Cooperative Purchasing Program"
-      }
+      },
+      "step": "Show the interlocal contract with this co-op that the Commissioners Court approved."
      },
      {
       "layer": "state",
@@ -431,7 +432,7 @@
      "label": "Justification memo"
     }
    ],
-   "built_at": "2026-12-26T05:52:08.172Z"
+   "built_at": "2026-12-26T06:00:33.881Z"
   }
  },
  {
@@ -448,7 +449,7 @@
     "quantity": 60,
     "needed_by": null,
     "department": "Park and Recreation",
-    "made_at": "2026-12-26T05:52:08.179Z",
+    "made_at": "2026-12-26T06:00:33.890Z",
     "funding": "no",
     "details": {
      "from": "Example requester",
@@ -546,7 +547,8 @@
        "label": "Dallas City Code, chapter 2, article IV, read December 25, 2026",
        "url": "https://codelibrary.amlegal.com/codes/dallas/latest/dallas_tx/0-0-0-134138",
        "quote": "The director may, with prior authorization by city council resolution, purchase goods, including high technology items, through a cooperative purchasing program"
-      }
+      },
+      "step": "Show the city council resolution that lets Dallas use this co-op."
      },
      {
       "layer": "state",
@@ -674,7 +676,7 @@
     "overlaps": [],
     "missing": [
      "Dallas's internal steps for purchases under $100,000 (Administrative Directive 4-05). They may add to the city code.",
-     "One council resolution on every co-op. The council votes on co-op purchases one at a time, or for one kind of thing: resolution 24-0845 covers vehicles and equipment through named co-ops for five years from June 12, 2024."
+     "The city council resolution that names the co-ops Dallas may use."
     ]
    },
    "relied": {
@@ -825,11 +827,11 @@
      "kind": "memo",
      "written_by": "template",
      "title": "Purchase justification memo",
-     "text": "MEMORANDUM\n\nTo: Purchasing, City of Dallas\nFrom: Example requester, Park and Recreation\nDate: December 26, 2026\nSubject: 60 picnic tables\n\n1. Decision needed\n  Approve 60 picnic tables from BCI Burke Company, LLC on OMNIA Partners R220201 for $42,408.\n  Yes, once purchasing agrees. BCI Burke Company, LLC's OMNIA Partners R220201 belongs to OMNIA Partners, a co-op.\n\n2. The purchase\n  What it's for: Replaces broken tables in neighborhood parks\n  Supplier: BCI Burke Company, LLC\n  Contract: OMNIA Partners R220201\n  Allowed by: Purchasing co-ops (City of Dallas, City Code 2-32(h))\n  Price basis: Contract net price\n  Needed by: April 15, 2027\n  Deliver to: [Deliver to]\n  Grant or federal money: No\n  Account code: [Account code]\n  Total: $42,408\n\n3. Before anything is ordered\n  - Using a co-op: The city may buy goods through a co-op once the council has authorized it by resolution. That meets the city's bidding rule.\n  - Contact two certified small businesses: Over $3,000 and under $100,000, a Texas city contacts at least two historically underutilized businesses, taking turns through the state's list. A city is exempt when that list names none in its county.\n  - The agreement behind the contract: Buying under an agreement with another government takes the approval of each side's governing body. The agreement says what each side does, and payment comes from current revenue. A city-owned electric utility can set its own steps for agreements up to $100,000.\n  - Competitively awarded: Listed as awarded by Region 4 Education Service Center. No document on file can be read for this.\n  - Cooperative or piggyback language: No document on file can be read for this.\n\nWhat lets it be bought this way\n  Purchasing co-ops, City of Dallas: Goods, including high technology items, can be bought through a co-op the council has authorized.\n  - The council must have authorized it by resolution first.\n  - Using the co-op meets the city's bidding rule.\n  - “purchase goods, including high technology items, through a cooperative purchasing program established pursuant to Chapter 271, Subchapter D, F, or G, Texas Local Government Code” City Code 2-32(h)\n\n4. Options considered\n  - Quotes from suppliers that sell it. Works only if the total stays under the formal-bid threshold.\n  - A new solicitation. The slowest route: for when nothing already in place fits.\n\n5. What is not known\n  - From the requester: deliver to, account code.\n  - Dallas's internal steps for purchases under $100,000 (Administrative Directive 4-05). They may add to the city code.\n  - One council resolution on every co-op. The council votes on co-op purchases one at a time, or for one kind of thing: resolution 24-0845 covers vehicles and equipment through named co-ops for five years from June 12, 2024.",
+     "text": "MEMORANDUM\n\nTo: Purchasing, City of Dallas\nFrom: Example requester, Park and Recreation\nDate: December 26, 2026\nSubject: 60 picnic tables\n\n1. Decision needed\n  Approve 60 picnic tables from BCI Burke Company, LLC on OMNIA Partners R220201 for $42,408.\n  Yes, once purchasing agrees. BCI Burke Company, LLC's OMNIA Partners R220201 belongs to OMNIA Partners, a co-op.\n\n2. The purchase\n  What it's for: Replaces broken tables in neighborhood parks\n  Supplier: BCI Burke Company, LLC\n  Contract: OMNIA Partners R220201\n  Allowed by: Purchasing co-ops (City of Dallas, City Code 2-32(h))\n  Price basis: Contract net price\n  Needed by: April 15, 2027\n  Deliver to: [Deliver to]\n  Grant or federal money: No\n  Account code: [Account code]\n  Total: $42,408\n\n3. Before anything is ordered\n  - Using a co-op: The city may buy goods through a co-op once the council has authorized it by resolution. That meets the city's bidding rule.\n  - Contact two certified small businesses: Over $3,000 and under $100,000, a Texas city contacts at least two historically underutilized businesses, taking turns through the state's list. A city is exempt when that list names none in its county.\n  - The agreement behind the contract: Buying under an agreement with another government takes the approval of each side's governing body. The agreement says what each side does, and payment comes from current revenue. A city-owned electric utility can set its own steps for agreements up to $100,000.\n  - Competitively awarded: Listed as awarded by Region 4 Education Service Center. No document on file can be read for this.\n  - Cooperative or piggyback language: No document on file can be read for this.\n\nWhat lets it be bought this way\n  Purchasing co-ops, City of Dallas: Goods, including high technology items, can be bought through a co-op the council has authorized.\n  - The council must have authorized it by resolution first.\n  - Using the co-op meets the city's bidding rule.\n  - “purchase goods, including high technology items, through a cooperative purchasing program established pursuant to Chapter 271, Subchapter D, F, or G, Texas Local Government Code” City Code 2-32(h)\n\n4. Options considered\n  - Quotes from suppliers that sell it. Works only if the total stays under the formal-bid threshold.\n  - A new solicitation. The slowest route: for when nothing already in place fits.\n\n5. What is not known\n  - From the requester: deliver to, account code.\n  - Dallas's internal steps for purchases under $100,000 (Administrative Directive 4-05). They may add to the city code.\n  - The city council resolution that names the co-ops Dallas may use.",
      "label": "Justification memo"
     }
    ],
-   "built_at": "2026-12-26T05:52:08.220Z"
+   "built_at": "2026-12-26T06:00:33.953Z"
   }
  },
  {
@@ -846,7 +848,7 @@
     "quantity": 25,
     "needed_by": null,
     "department": "Public Health",
-    "made_at": "2026-12-26T05:52:08.224Z",
+    "made_at": "2026-12-26T06:00:33.960Z",
     "funding": "yes",
     "details": {
      "from": "Example requester",
@@ -1367,7 +1369,7 @@
      "label": "Justification memo"
     }
    ],
-   "built_at": "2026-12-26T05:52:08.269Z"
+   "built_at": "2026-12-26T06:00:34.032Z"
   }
  },
  {
@@ -1384,7 +1386,7 @@
     "quantity": 40,
     "needed_by": null,
     "department": "Police",
-    "made_at": "2026-12-26T05:52:08.275Z",
+    "made_at": "2026-12-26T06:00:34.041Z",
     "funding": "no",
     "details": {
      "from": "Example requester",
@@ -1469,7 +1471,8 @@
        "label": "Aurora City Code § 2-679, current through October 26, 2026",
        "url": "https://aurora.municipal.codes/Code/2-679",
        "quote": "The purchasing manager shall have the authority to join with other units of government in cooperative purchasing and contracting plans when the best interests of the city would be served thereby."
-      }
+      },
+      "step": "Get the purchasing manager's authorization to use this co-op."
      },
      {
       "layer": "state",
@@ -1734,7 +1737,7 @@
      "label": "Justification memo"
     }
    ],
-   "built_at": "2026-12-26T05:52:08.298Z"
+   "built_at": "2026-12-26T06:00:34.072Z"
   }
  },
  {
@@ -1751,7 +1754,7 @@
     "quantity": 12,
     "needed_by": null,
     "department": "Parks and Recreation",
-    "made_at": "2026-12-26T05:52:08.303Z",
+    "made_at": "2026-12-26T06:00:34.077Z",
     "funding": "no",
     "details": {
      "from": "Example requester",
@@ -1836,7 +1839,8 @@
        "label": "Phoenix City Council formal agenda, item 76, June 3, 2026",
        "url": "https://www.phoenix.gov/content/dam/phoenix/cityclerksite/city-council-meeting-files/2026/6-3-2026%20Formal%20AGENDA%20-FINAL.pdf",
        "quote": "In accordance with Administrative Regulation 3.10, standard competition was waived as a result of an approved Determination Memo based on the following reason: Special Circumstances Alternative Competition."
-      }
+      },
+      "step": "Get the Determination Memo approved."
      },
      {
       "layer": "state",
@@ -1857,6 +1861,32 @@
       "status": "info",
       "text": "Agora found no Arizona bid figure for this kind of government, so its own rules set the amount.",
       "source": null
+     },
+     {
+      "layer": "state",
+      "id": "also-azx-coop-deemed",
+      "label": "A co-op bid run by the state code",
+      "status": "info",
+      "text": "If the body that ran the bid followed the state's buying code, everyone taking part is treated as having followed it. That speaks to the state code, not to a city's or county's own rules.",
+      "source": {
+       "label": "A.R.S. 41-02634, cooperative purchasing and compliance, Read December 26, 2026, A.R.S. 41-2634",
+       "url": "https://www.azleg.gov/ars/41/02634.htm",
+       "quote": "any public procurement unit participating in such a purchase is deemed to have complied with this chapter"
+      },
+      "proof": null
+     },
+     {
+      "layer": "state",
+      "id": "also-azx-labor",
+      "label": "A pledge against Uyghur forced labor",
+      "status": "needed",
+      "text": "The supplier certifies in writing that it doesn't use the forced labor of ethnic Uyghurs in China, or goods or services made with it. It covers companies with ten or more full-time employees.",
+      "source": {
+       "label": "A.R.S. 35-00394, contracts and forced labor, Read December 26, 2026, A.R.S. 35-394(A)",
+       "url": "https://www.azleg.gov/ars/35/00394.htm",
+       "quote": "unless the contract includes a written certification that the company does not currently, and agrees for the duration of the contract that it will not, use: 1. The forced labor of ethnic Uyghurs in the People's Republic of China."
+      },
+      "proof": "The supplier's written certification"
      },
      {
       "layer": "contract",
@@ -2093,11 +2123,11 @@
      "kind": "memo",
      "written_by": "template",
      "title": "Purchase justification memo",
-     "text": "MEMORANDUM\n\nTo: Purchasing, City of Phoenix\nFrom: Example requester, Parks and Recreation\nDate: December 26, 2026\nSubject: 12 AEDs\n\n1. Decision needed\n  Approve use of NASPO ValuePoint EV00000354 for 12 AEDs from Avive Solutions, Inc., at a price still to be quoted.\n  Yes, once purchasing agrees. Avive Solutions, Inc.'s NASPO ValuePoint EV00000354 belongs to NASPO ValuePoint, a co-op.\n\n2. The purchase\n  What it's for: One defibrillator for each center that has none\n  Supplier: Avive Solutions, Inc.\n  Contract: NASPO ValuePoint EV00000354\n  Allowed by: Cooperative purchasing, city code (City of Phoenix, Phoenix City Code 43-31)\n  Price basis: No price on file\n  Needed by: May 15, 2027\n  Deliver to: [Deliver to]\n  Grant or federal money: No\n  Account code: [Account code]\n  Total: to be set by quote\n\n3. Before anything is ordered\n  - Using a co-op: Using another government's contract takes an approved Determination Memo.\n  - The amount decides: The total decides which of Phoenix's limits applies, and Agora hasn't read all of them.\n  - Competitively awarded: Listed as awarded by Oklahoma. No document on file can be read for this.\n  - Cooperative or piggyback language: No document on file can be read for this.\n\nWhat lets it be bought this way\n  Cooperative purchasing, city code, City of Phoenix: The City Manager may join or run a cooperative purchase of any goods or services.\n  - State law and the rest of the chapter still apply.\n  - The City Manager has the authority.\n  - “the City Manager is authorized to participate in, sponsor, conduct or administer any cooperative purchasing agreement for the procurement of any goods or services with one or more public procurement units” Phoenix City Code 43-31\n\n4. Options considered\n  - Ask purchasing about NPPGov and BuyBoard (Texas). The agency isn't on that program yet.\n  - Quotes from suppliers that sell it. Works only if the total stays under the formal-bid threshold.\n\n5. What is not known\n  - From the requester: deliver to, account code.\n  - What this will cost. No price file is loaded for NASPO ValuePoint, NPPGov and BuyBoard (Texas).\n  - Whether NASPO ValuePoint EV00000354, NPPGov and BuyBoard (Texas) 798-26 are current. They are research leads: confirm the term with purchasing before ordering.\n  - The amount where Phoenix starts asking for quotes, and how many.",
+     "text": "MEMORANDUM\n\nTo: Purchasing, City of Phoenix\nFrom: Example requester, Parks and Recreation\nDate: December 26, 2026\nSubject: 12 AEDs\n\n1. Decision needed\n  Approve use of NASPO ValuePoint EV00000354 for 12 AEDs from Avive Solutions, Inc., at a price still to be quoted.\n  Yes, once purchasing agrees. Avive Solutions, Inc.'s NASPO ValuePoint EV00000354 belongs to NASPO ValuePoint, a co-op.\n\n2. The purchase\n  What it's for: One defibrillator for each center that has none\n  Supplier: Avive Solutions, Inc.\n  Contract: NASPO ValuePoint EV00000354\n  Allowed by: Cooperative purchasing, city code (City of Phoenix, Phoenix City Code 43-31)\n  Price basis: No price on file\n  Needed by: May 15, 2027\n  Deliver to: [Deliver to]\n  Grant or federal money: No\n  Account code: [Account code]\n  Total: to be set by quote\n\n3. Before anything is ordered\n  - Using a co-op: Using another government's contract takes an approved Determination Memo.\n  - A pledge against Uyghur forced labor: The supplier certifies in writing that it doesn't use the forced labor of ethnic Uyghurs in China, or goods or services made with it. It covers companies with ten or more full-time employees.\n  - The amount decides: The total decides which of Phoenix's limits applies, and Agora hasn't read all of them.\n  - Competitively awarded: Listed as awarded by Oklahoma. No document on file can be read for this.\n  - Cooperative or piggyback language: No document on file can be read for this.\n\nWhat lets it be bought this way\n  Cooperative purchasing, city code, City of Phoenix: The City Manager may join or run a cooperative purchase of any goods or services.\n  - State law and the rest of the chapter still apply.\n  - The City Manager has the authority.\n  - “the City Manager is authorized to participate in, sponsor, conduct or administer any cooperative purchasing agreement for the procurement of any goods or services with one or more public procurement units” Phoenix City Code 43-31\n\n4. Options considered\n  - Ask purchasing about NPPGov and BuyBoard (Texas). The agency isn't on that program yet.\n  - Quotes from suppliers that sell it. Works only if the total stays under the formal-bid threshold.\n\n5. What is not known\n  - From the requester: deliver to, account code.\n  - What this will cost. No price file is loaded for NASPO ValuePoint, NPPGov and BuyBoard (Texas).\n  - Whether NASPO ValuePoint EV00000354, NPPGov and BuyBoard (Texas) 798-26 are current. They are research leads: confirm the term with purchasing before ordering.\n  - The amount where Phoenix starts asking for quotes, and how many.",
      "label": "Justification memo"
     }
    ],
-   "built_at": "2026-12-26T05:52:08.321Z"
+   "built_at": "2026-12-26T06:00:34.100Z"
   }
  },
  {
@@ -2114,7 +2144,7 @@
     "quantity": 1,
     "needed_by": null,
     "department": "Flood Control",
-    "made_at": "2026-12-26T05:52:08.326Z",
+    "made_at": "2026-12-26T06:00:34.105Z",
     "funding": "no",
     "details": {
      "from": "Example requester",
@@ -2182,6 +2212,19 @@
       "status": "confirm",
       "text": "Maricopa County lets staff buy under $10,000 without quotes, asks for three quotes from $10,000, and takes formal bids from $100,000. The total decides which.",
       "source": null
+     },
+     {
+      "layer": "state",
+      "id": "also-azx-labor",
+      "label": "A pledge against Uyghur forced labor",
+      "status": "needed",
+      "text": "The supplier certifies in writing that it doesn't use the forced labor of ethnic Uyghurs in China, or goods or services made with it. It covers companies with ten or more full-time employees.",
+      "source": {
+       "label": "A.R.S. 35-00394, contracts and forced labor, Read December 26, 2026, A.R.S. 35-394(A)",
+       "url": "https://www.azleg.gov/ars/35/00394.htm",
+       "quote": "unless the contract includes a written certification that the company does not currently, and agrees for the duration of the contract that it will not, use: 1. The forced labor of ethnic Uyghurs in the People's Republic of China."
+      },
+      "proof": "The supplier's written certification"
      },
      {
       "layer": "contract",
@@ -2307,7 +2350,7 @@
      "label": "Purchase record"
     }
    ],
-   "built_at": "2026-12-26T05:52:08.345Z"
+   "built_at": "2026-12-26T06:00:34.129Z"
   }
  }
 ]

@@ -2,7 +2,7 @@
 
 The laws, codes, manuals, policies and contract papers Agora has collected, and the research done on them. Written by `npm run index:documents` from the README beside each set, so change those and run it again.
 
-**710 documents**, 619 of them read for a rule or a contract, and **221 research files**. **49 more** were saved from the research's links and [nobody has read them yet](#saved-and-not-read-yet).
+**713 documents**, 622 of them read for a rule or a contract, and **222 research files**. **49 more** were saved from the research's links and [nobody has read them yet](#saved-and-not-read-yet).
 
 What couldn't be stored, with its link and the reason, is under [Not kept here](seed/rules/source/README.md#not-kept-here).
 
@@ -11,7 +11,7 @@ What couldn't be stored, with its link and the reason, is under [Not kept here](
 | [Federal](#federal) | 17 | 14 | 0 |
 | [Alabama](#alabama) | 7 | 7 | 0 |
 | [Alaska](#alaska) | 10 | 4 | 0 |
-| [Arizona](#arizona) | 36 | 31 | 9 |
+| [Arizona](#arizona) | 51 | 46 | 9 |
 | [Arkansas](#arkansas) | 19 | 18 | 1 |
 | [California](#california) | 27 | 26 | 13 |
 | [Colorado](#colorado) | 53 | 50 | 8 |
@@ -53,7 +53,7 @@ What couldn't be stored, with its link and the reason, is under [Not kept here](
 | [South Carolina](#south-carolina) | 6 | 5 | 2 |
 | [South Dakota](#south-dakota) | 2 | 2 | 0 |
 | [Tennessee](#tennessee) | 9 | 9 | 1 |
-| [Texas](#texas) | 137 | 127 | 32 |
+| [Texas](#texas) | 125 | 115 | 32 |
 | [Utah](#utah) | 9 | 7 | 1 |
 | [Vermont](#vermont) | 2 | 2 | 0 |
 | [Virginia](#virginia) | 5 | 4 | 1 |
@@ -72,6 +72,7 @@ What each file is, who made it and how far to trust it: [research/README.md](res
 - [agora-notes/download-results-owner-folder.csv](research/agora-notes/download-results-owner-folder.csv)
 - [agora-notes/download-results.json](research/agora-notes/download-results.json)
 - [agora-notes/north-texas-findings.md](research/agora-notes/north-texas-findings.md)
+- [agora-notes/second-handoff-loaded.md](research/agora-notes/second-handoff-loaded.md)
 - [agora-notes/sites-to-allow.txt](research/agora-notes/sites-to-allow.txt)
 - [agora-notes/state-files-compared.md](research/agora-notes/state-files-compared.md)
 - [agora-notes/txshare-pages.md](research/agora-notes/txshare-pages.md)
@@ -337,7 +338,22 @@ What each file is, who made it and how far to trust it: [research/README.md](res
 
 ## Arizona
 
+- [Arizona Revised Statutes § 11-254.01, county purchasing](seed/rules/source/az-ars-11-00254-01.htm) ([official source](https://www.azleg.gov/ars/11/00254-01.htm))
+- [Arizona Revised Statutes § 11-951, what a public agency is](seed/rules/source/az-ars-11-00951.htm) ([official source](https://www.azleg.gov/ars/11/00951.htm))
+- [Arizona Revised Statutes § 11-952, agreements between public agencies](seed/rules/source/az-ars-11-00952.htm) ([official source](https://www.azleg.gov/ars/11/00952.htm))
+- [Arizona Revised Statutes § 34-201, bids for public works](seed/rules/source/az-ars-34-00201.htm) ([official source](https://www.azleg.gov/ars/34/00201.htm))
+- [Arizona Revised Statutes § 34-603, construction and design services](seed/rules/source/az-ars-34-00603.htm) ([official source](https://www.azleg.gov/ars/34/00603.htm))
+- [Arizona Revised Statutes § 34-604, several job-order contracts from one procurement](seed/rules/source/az-ars-34-00604.htm) ([official source](https://www.azleg.gov/ars/34/00604.htm))
+- [Arizona Revised Statutes § 34-605, job-order contracting](seed/rules/source/az-ars-34-00605.htm) ([official source](https://www.azleg.gov/ars/34/00605.htm))
+- [Arizona Revised Statutes § 35-394, contracts and forced labor of Uyghurs](seed/rules/source/az-ars-35-00394.htm) ([official source](https://www.azleg.gov/ars/35/00394.htm))
+- [Arizona Revised Statutes § 41-2535, small purchases (web page)](seed/rules/source/az-ars-41-02535.htm) ([official source](https://www.azleg.gov/ars/41/02535.htm))
+- [Arizona Revised Statutes § 41-2631, definitions for shared purchasing](seed/rules/source/az-ars-41-02631.htm) ([official source](https://www.azleg.gov/ars/41/02631.htm))
+- [Arizona Revised Statutes § 41-2632, cooperative purchasing](seed/rules/source/az-ars-41-02632.htm) ([official source](https://www.azleg.gov/ars/41/02632.htm))
+- [Arizona Revised Statutes § 41-2634, what a shared purchase satisfies](seed/rules/source/az-ars-41-02634.htm) ([official source](https://www.azleg.gov/ars/41/02634.htm))
+- [Arizona Revised Statutes § 41-2636, buying from nonprofits and correctional industries](seed/rules/source/az-ars-41-02636.htm) ([official source](https://www.azleg.gov/ars/41/02636.htm))
 - [Arizona Revised Statutes § 41-2535](seed/rules/source/az-ars-41-2535.pdf) ([official source](https://www.azleg.gov/ars/41/02535.htm))
+- [Arizona Revised Statutes § 48-4857, bids by one kind of special district](seed/rules/source/az-ars-48-04857.htm) ([official source](https://www.azleg.gov/ars/48/04857.htm))
+- [Arizona Revised Statutes § 48-5122, regional public transportation authorities](seed/rules/source/az-ars-48-05122.htm) ([official source](https://www.azleg.gov/ars/48/05122.htm))
 - [Arizona: Arizona Auditor General, Uniform System of Financial Records for Arizona School Districts, includes purchasing rules (2026)](seed/rules/source/az-auditor-general-uniform-system-of-financial-records-for-arizona-school-2026.pdf) ([official source](https://www.azauditor.gov/sites/default/files/2026-06/USFR63025_0_0.pdf))
 - [Arizona, Phoenix: Housing Authority of Maricopa County, board minutes (2025)](seed/rules/source/az-maricopa-county-housing-authority-minutes-2025.pdf) ([official source](https://maricopahousing.org/wp-content/uploads/2025/12/2025-Archived-BOC-Minutes.pdf)). Not yet used by a rule
 - [Arizona: Auditor General, school districts' financial records compliance questionnaire (fiscal year 2025)](seed/rules/source/az-usfr-compliance-questionnaire-2025.pdf) ([official source](https://www.azauditor.gov/sites/default/files/2025-09/FY_2025_USFR_Compliance_Questionnaire.pdf)). Not yet used by a rule
@@ -1199,6 +1215,7 @@ What each file is, who made it and how far to trust it: [research/README.md](res
 - [Texas Government Code, chapter 2269. Rests on it: TX-WORKS-01](seed/rules/source/tx-gov-code-2269.pdf) ([official source](https://tcss.legis.texas.gov/resources/GV/htm/GV.2269.htm))
 - [Texas Government Code, chapter 791. Rests on it: TX-INTER-01 to 04](seed/rules/source/tx-gov-code-791.pdf) ([official source](https://tcss.legis.texas.gov/resources/GV/htm/GV.791.htm))
 - [Texas Senate Research Center, analysis of H.B. 2223 (2011). It names Dallas Area Rapid Transit and the Fort Worth Transportation Authority as buying under chapter 452](seed/rules/source/tx-hb-2223-analysis-2011.pdf) ([official source](https://capitol.texas.gov/tlodocs/82R/analysis/pdf/HB02223E.pdf))
+- [Texas Health and Safety Code, chapter 281 (Hospital districts)](seed/rules/source/tx-health-code-281.pdf) ([official source](https://tcss.legis.texas.gov/resources/HS/pdf/HS.281.pdf))
 - [Texas, Dallas-Fort Worth: JPS Health Network, board agenda (May 8, 2025)](seed/rules/source/tx-jps-health-board-agenda-2025-05-08.pdf) ([official source](https://www.jpshealthnet.org/sites/default/files/2025-05/Board-of-Managers-meeting-agenda-May-8-2025.pdf)). Not yet used by a rule
 - [Texas, Dallas-Fort Worth: JPS Health Network, board minutes (April 10, 2025)](seed/rules/source/tx-jps-health-board-minutes-2025-04-10.pdf) ([official source](https://www.jpshealthnet.org/sites/default/files/2026-01/Board-of-Managers-meeting-minutes-April-10-2025.pdf)). Not yet used by a rule
 - [Texas, Houston: Lee College, Purchasing Thresholds and Required Actions, 2026. The web page, saved as a PDF](seed/rules/source/tx-lee-college-purchasing-thresholds-and-required-actions.pdf) ([official source](https://lee.edu/purchasing/po-thresholds))
@@ -1206,6 +1223,7 @@ What each file is, who made it and how far to trust it: [research/README.md](res
 - [Texas Local Government Code, chapter 252. Rests on it: TX-CITY-01 to 07](seed/rules/source/tx-local-gov-code-252.pdf) ([official source](https://tcss.legis.texas.gov/resources/LG/htm/LG.252.htm))
 - [Texas Local Government Code, chapter 262. Rests on it: TX-COUNTY-01 to 03](seed/rules/source/tx-local-gov-code-262.pdf) ([official source](https://tcss.legis.texas.gov/resources/LG/htm/LG.262.htm))
 - [Texas Local Government Code, chapter 271. Rests on it: TX-COOP-01 to 04](seed/rules/source/tx-local-gov-code-271.pdf) ([official source](https://tcss.legis.texas.gov/resources/LG/htm/LG.271.htm))
+- [Texas Local Government Code, chapter 391 (Councils of governments)](seed/rules/source/tx-local-gov-code-391.pdf) ([official source](https://tcss.legis.texas.gov/resources/LG/pdf/LG.391.pdf))
 - [Texas, Dallas-Fort Worth: North Texas Tollway Authority, How to Do Business (November 10, 2026)](seed/rules/source/tx-ntta-how-to-do-business-2026.pdf) ([official source](https://www.ntta.org/sites/default/files/2026-12/How%20to%20Do%20Business%20with%20NTTA%2011.10.26.pdf))
 - [Texas, Dallas-Fort Worth: North Texas Tollway Authority, procurement policy](seed/rules/source/tx-ntta-procurement-policy.pdf) ([official source](https://www.ntta.org/sites/default/files/2022-10/Procurement%20Policy.pdf))
 - [Texas, Dallas-Fort Worth: North Texas Tollway Authority, notice to vendors (November 19, 2025)](seed/rules/source/tx-ntta-vendor-notice-2025.pdf) ([official source](https://www.ntta.org/sites/default/files/2025-11/Notice%20to%20Vendors%20re%20DMWSBE%20and%20SB%20Program_11.19.25.pdf)). Not yet used by a rule
@@ -1219,6 +1237,8 @@ What each file is, who made it and how far to trust it: [research/README.md](res
 - [Texas, Houston: San Jacinto River Authority Procurement and Contract Policy and Procedure Manual, April 25, 2022.](seed/rules/source/tx-san-jacinto-river-authority-procurement-and-contract-policy-and-procedure-manual.pdf) ([official source](https://www.sjra.net/wp-content/uploads/2022/05/Procurement-and-Contract-Policy-and-Procedure-Manual.pdf))
 - [Texas, Houston: San Jacinto River Authority Procurement Policy, Resolution 2026-R-02, February 26, 2026.](seed/rules/source/tx-san-jacinto-river-authority-procurement-policy-resolution-2026-r-02.pdf) ([official source](https://www.sjra.net/wp-content/uploads/2026/06/Procurement-Policy-Resolution-2026-R-02.pdf))
 - [Texas Senate Research Center, analysis of S.B. 948 (2013). It names the Denton County Transportation Authority as working under chapter 460](seed/rules/source/tx-sb-948-analysis-2013.pdf) ([official source](https://capitol.texas.gov/tlodocs/83R/analysis/pdf/SB00948I.pdf))
+- [Texas Transportation Code, chapter 22 (County and municipal airports)](seed/rules/source/tx-transportation-code-22.pdf) ([official source](https://tcss.legis.texas.gov/resources/TN/pdf/TN.22.pdf))
+- [Texas Transportation Code, chapter 366 (Regional tollway authorities)](seed/rules/source/tx-transportation-code-366.pdf) ([official source](https://tcss.legis.texas.gov/resources/TN/pdf/TN.366.pdf))
 - [Texas Transportation Code, chapter 452 (Regional transportation authorities)](seed/rules/source/tx-transportation-code-452.pdf) ([official source](https://tcss.legis.texas.gov/resources/TN/pdf/TN.452.pdf))
 - [Texas Transportation Code, chapter 460 (Coordinated county transportation authorities)](seed/rules/source/tx-transportation-code-460.pdf) ([official source](https://tcss.legis.texas.gov/resources/TN/pdf/TN.460.pdf))
 - [Texas, Dallas-Fort Worth: Trinity Metro, board packet (September 26, 2022)](seed/rules/source/tx-trinity-metro-board-packet-2022-09-26.pdf) ([official source](https://ridetrinitymetro.org/wp-content/uploads/2022/09/Board-Packet-September-26-2022.pdf)). Not yet used by a rule
@@ -1251,26 +1271,10 @@ What each file is, who made it and how far to trust it: [research/README.md](res
 - [Dallas Ordinance 33255, amending chapter 2 (a scan)](seed/rules/source/dallas-ordinance-33255.pdf) ([official source](https://files.amlegal.com/pdffiles/Dallas/33255.pdf))
 - [Dallas Park and Recreation Board, briefing on contracts and amendments, February 18, 2016](seed/rules/source/dallas-park-board-contracting-briefing-2016.pdf) ([official source](https://dallascityhall.com/government/meetings/DCH%20Documents/park-board/Briefing_021816%20Consultant%20and%20Contractor%20Procurement%20and%20Contract%20Amendments.pdf))
 - [City of Dallas, monthly procurement accountability report, October 2026](seed/rules/source/dallas-procurement-accountability-report-2026-10.pdf) ([official source](https://dallascityhall.com/government/citymanager/Documents/Council%20Materials/Monthly%20Procurement%20Accountability%20Report%20-%20Information%20as%20of%20October%2031,%202026.pdf))
-- [Texas, Dallas-Fort Worth: City of Dallas, administrative actions, contracts staff approved (September 2026)](seed/rules/source/tx-dallas-administrative-actions-2026-09.pdf) ([official source](https://dallascityhall.com/departments/procurement/DCH%20Documents/Sep2026_admin-actions.pdf))
 - [Texas, Dallas-Fort Worth: City of Dallas, administrative actions, contracts staff approved (October 2026)](seed/rules/source/tx-dallas-administrative-actions-2026-10.pdf) ([official source](https://dallascityhall.com/departments/procurement/DCH%20Documents/Oct2026_admin-actions.pdf))
 - [Texas, Dallas-Fort Worth: City of Dallas, council briefing on raising the bid limit](seed/rules/source/tx-dallas-bid-threshold-increase.pdf) ([official source](https://dallascityhall.com/government/citymanager/Documents/Council%20Materials/Competitive-Bid-Threshold-Increase-&-Code-Alignment.pdf)). Not yet used by a rule
-- [Texas, Dallas-Fort Worth: City of Dallas, committee briefing on changes to City Code chapters 2 and 15B (March 2018)](seed/rules/source/tx-dallas-code-chapter-2-changes-briefing-2018.pdf) ([official source](https://dallascityhall.com/government/Council%20Meeting%20Documents/gpfm_4_procurement-recommended-changes-to-chapter-2-and-chapter-15b-of-dallas-city-code_combined_031918.pdf))
 - [Texas, Dallas-Fort Worth: Dallas College, approved budget book (fiscal year 2026)](seed/rules/source/tx-dallas-college-budget-2026.pdf) ([official source](https://www.dallascollege.edu/media/dallas-college/content-assets/documents/about-dallas-college/financial/reports/approved-budget/Budget-Book-FY2026_Approved_8.12.2025-Revised_2.5.2026.pdf))
-- [Texas, Dallas-Fort Worth: City of Dallas, memos to the council, with the revised draft Living Wage Policy (September 3, 2026)](seed/rules/source/tx-dallas-council-memos-2026-09.pdf) ([official source](https://dallascityhall.com/government/citymanager/Documents/FY25-26%20Memos/Combined%20Memos_09032026.pdf))
-- [Texas, Dallas-Fort Worth: City of Dallas, council minutes, the two items on buying: the Living Wage Policy and a co-op purchase (September 9, 2026). The speakers' names and home addresses are left out](seed/rules/source/tx-dallas-council-minutes-2026-09-09-items-read.txt) ([official source](https://citysecretary2.dallascityhall.com/pdf/CC2026/090926Min.pdf))
-- [Texas, Dallas-Fort Worth: City of Dallas, council briefing on the DRIVE vendor policy (December 3, 2025)](seed/rules/source/tx-dallas-drive-policy-briefing.pdf) ([official source](https://dallascityhall.com/government/citymanager/Documents/Council%20Materials/ii.%20DRIVE%20-%20Developing%20Regional%20&%20Inclusive%20Vendor%20Enterprises%20Policy.pdf))
 - [Texas, Dallas-Fort Worth: City of Dallas, DRIVE vendor policy (March 1, 2026)](seed/rules/source/tx-dallas-drive-vendor-policy.pdf) ([official source](https://dallascityhall.com/departments/procurement/Documents/DRIVE%20Policy.pdf))
-- [Texas, Dallas-Fort Worth: City of Dallas, council briefing on federal grant compliance (October 1, 2025)](seed/rules/source/tx-dallas-federal-compliance-briefing-2025-10.pdf) ([official source](https://dallascityhall.com/government/citymanager/Documents/Council%20Materials/Federal-Grant-Compliance-Task-Force-Briefing.pdf))
-- [Texas, Dallas-Fort Worth: City of Dallas, grant workshop on procurement procedures (May 10, 2018)](seed/rules/source/tx-dallas-grant-workshop-procurement-2018.pdf) ([official source](https://dallascityhall.com/departments/budget/communitydevelopment/DCH%20Documents/City%20of%20Dallas%20Grant%20Workshop%20-%20Procurement%20Procedures%205-10-18.pdf))
-- [Texas, Dallas-Fort Worth: City of Dallas, ordinance 28705, the 2012 bid and council limits, since replaced (June 27, 2012)](seed/rules/source/tx-dallas-ordinance-28705-2012.pdf) ([official source](https://citysecretary2.dallascityhall.com/resolutions/2012/06-27-12/12-1711.PDF))
-- [Texas, Dallas-Fort Worth: City of Dallas, park board briefing on the purchasing process, with the limits of the time (April 19, 2018)](seed/rules/source/tx-dallas-park-board-purchasing-overview-2018.pdf) ([official source](https://dallascityhall.com/government/meetings/DCH%20Documents/park-board/Purchasing%20Process%20Overview.pdf))
-- [Texas, Dallas-Fort Worth: City of Dallas, council briefing on the purchasing office (June 4, 2025)](seed/rules/source/tx-dallas-procurement-briefing-2025-06.pdf) ([official source](https://dallascityhall.com/government/citymanager/Documents/Council%20Materials/Item%20C.%20Reimagining%20Procurement%20Services.pdf))
-- [Texas, Dallas-Fort Worth: City of Dallas, memos to the council, with the state purchasing card agreement (October 31, 2025)](seed/rules/source/tx-dallas-purchasing-card-memo-2025-10.pdf) ([official source](https://dallascityhall.com/government/citymanager/Documents/FY25-26%20Memos/10.31.25%20Combined%20Memo%20Packet.pdf))
-- [Texas, Dallas-Fort Worth: City of Dallas, resolution 22-0872, vehicle parts through BuyBoard and Sourcewell (June 8, 2022)](seed/rules/source/tx-dallas-resolution-22-0872-vehicle-parts-coops-2022.pdf) ([official source](https://citysecretary2.dallascityhall.com/resolutions/2022/06-08-22/22-0872.pdf))
-- [Texas, Dallas-Fort Worth: City of Dallas, resolution 23-1411, police cameras through Sourcewell (October 11, 2023)](seed/rules/source/tx-dallas-resolution-23-1411-cameras-sourcewell-2023.pdf) ([official source](https://citysecretary2.dallascityhall.com/resolutions/2023/10-11-23/23-1411.pdf))
-- [Texas, Dallas-Fort Worth: City of Dallas, resolution 24-0845, vehicles and equipment through named co-ops for five years (June 12, 2024)](seed/rules/source/tx-dallas-resolution-24-0845-vehicles-coops-2024.pdf) ([official source](https://citysecretary2.dallascityhall.com/resolutions/2024/06-12-24/24-0845.pdf))
-- [Texas, Dallas-Fort Worth: City of Dallas, resolution 24-1674, agreements with grant subrecipients (November 13, 2024)](seed/rules/source/tx-dallas-resolution-24-1674-grant-subrecipients-2024.pdf) ([official source](https://citysecretary2.dallascityhall.com/resolutions/2024/11-13-24/24-1674.pdf))
-- [Texas, Dallas-Fort Worth: City of Dallas, resolution 25-1904, police cameras through Sourcewell, amended (December 10, 2025)](seed/rules/source/tx-dallas-resolution-25-1904-cameras-sourcewell-2025.pdf) ([official source](https://citysecretary2.dallascityhall.com/resolutions/2025/12-10-25/25-1904.pdf))
 
 ### City of Fort Worth Administrative Regulation
 

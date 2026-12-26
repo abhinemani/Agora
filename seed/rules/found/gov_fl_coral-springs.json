@@ -1,0 +1,178 @@
+{
+ "id": "gov_fl_coral-springs",
+ "agency": "City of Coral Springs",
+ "state": "FL",
+ "entity": "municipality",
+ "read_on": "2026-12-26",
+ "docs": [
+  {
+   "id": "63974f7e",
+   "label": "Vendor Handbook",
+   "url": "https://www.coralsprings.gov/Government/Departments/Purchasing/Vendor-Handbook",
+   "file": null,
+   "sha": "",
+   "chars": 0,
+   "dated": "no date shown",
+   "read_on": "2026-12-26",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  }
+ ],
+ "rules": [
+  {
+   "id": "2adb5e5165",
+   "about": "amount",
+   "does": "requires",
+   "name": "No-quote limit",
+   "says": null,
+   "quote": "Procurements of less than $1,000 are made through Visa Procurement Cards issued to individual City employees.",
+   "lead": null,
+   "cite": "Procurement Cards",
+   "amount": {
+    "from": null,
+    "above": false,
+    "to": 1000,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "63974f7e",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "0174670d35",
+   "about": "amount",
+   "does": "requires",
+   "name": "Quotes",
+   "says": null,
+   "quote": "In Informal Quotation situations, the Purchasing Division obtains quotes by email for small purchases below $5,000.",
+   "lead": null,
+   "cite": "Email Quotes",
+   "amount": {
+    "from": null,
+    "above": false,
+    "to": 5000,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "63974f7e",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "545c02469f",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "For purchases over $75,000, the competitive sealed bidding or competitive sealed proposals method is used.",
+   "lead": null,
+   "cite": "Purchases Over $75,000",
+   "amount": {
+    "from": 75000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "63974f7e",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "a8d17b33e1",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "Award of all bids or proposals over $75,000 must be approved by the City Commission.",
+   "lead": null,
+   "cite": "Purchases Over $75,000",
+   "amount": {
+    "from": 75000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "63974f7e",
+   "review": null,
+   "seen_on": "2026-12-26"
+  }
+ ],
+ "wanted": [
+  {
+   "kind": "manual",
+   "name": "Purchasing policy or manual",
+   "status": "read",
+   "url": "https://www.coralsprings.gov/Government/Departments/Purchasing/Vendor-Handbook",
+   "why": null
+  },
+  {
+   "kind": "code",
+   "name": "City code and charter on purchasing",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "signers",
+   "name": "Who can sign and approve, by amount",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "coop",
+   "name": "The vote or agreement to use each co-op",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "grants",
+   "name": "Rules for spending federal grants",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "card",
+   "name": "Purchasing card policy",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  }
+ ]
+}

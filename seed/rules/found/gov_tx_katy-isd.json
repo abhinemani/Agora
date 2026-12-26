@@ -1,0 +1,222 @@
+{
+ "id": "gov_tx_katy-isd",
+ "agency": "Katy Independent School District",
+ "state": "TX",
+ "entity": "school_district",
+ "read_on": "2026-12-26",
+ "docs": [
+  {
+   "id": "8b5f0a7c",
+   "label": "Purchasing Procedures Manual",
+   "url": "https://resources.finalsite.net/images/v1788120556/katyisdorg/zw29xrv9e7sl5p0m6izr/purchasing_procedures_manual.pdf",
+   "file": "tx-katy-isd-purchasing-procedures-manual.pdf",
+   "sha": "b09f4a2a159b3437",
+   "chars": 117112,
+   "dated": "Revised 08/30/2026",
+   "read_on": "2026-12-26",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  }
+ ],
+ "rules": [
+  {
+   "id": "e61143f0fa",
+   "about": "amount",
+   "does": "requires",
+   "name": "No-quote limit",
+   "says": null,
+   "quote": "may be awarded without soliciting competitive quotations if the District considers the price to be reasonable.",
+   "lead": null,
+   "cite": "Appendix A, Section I, page 26",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [],
+   "doc": "8b5f0a7c",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "70fda7e668",
+   "about": "amount",
+   "does": "requires",
+   "name": "Quotes",
+   "says": null,
+   "quote": "(3) Written Quotes.",
+   "lead": null,
+   "cite": "Appendix A, Section 7, page 29",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "These words aren't in the copy Agora keeps."
+   ],
+   "doc": "8b5f0a7c",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "56c7788e76",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "valued at $100,000 or more in the aggregate for a twelve-month period.",
+   "lead": null,
+   "cite": "6, page 7",
+   "amount": {
+    "from": 100000,
+    "above": false,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [],
+   "doc": "8b5f0a7c",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "4b05fb9e81",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "Any single purchase that costs $250,000 or more than the amount included in one of the approved budgets",
+   "lead": null,
+   "cite": "5, page 7",
+   "amount": {
+    "from": 250000,
+    "above": false,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [],
+   "doc": "8b5f0a7c",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "329ae95538",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "Katy ISD awarded vendors take precedence over vendors on a contract",
+   "lead": null,
+   "cite": "11, page 10",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [],
+   "doc": "8b5f0a7c",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "eeca04defd",
+   "about": "special",
+   "does": "adds",
+   "name": "Local preference",
+   "says": null,
+   "quote": "all schools and departments are encouraged to purchase items or services locally whenever possible.",
+   "lead": null,
+   "cite": "27(E), page 20",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [],
+   "doc": "8b5f0a7c",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "448e8a5f00",
+   "about": "fit",
+   "does": "adds",
+   "name": "Federal money",
+   "says": null,
+   "quote": "the more restrictive method or requirement must be used in each case.",
+   "lead": null,
+   "cite": "Appendix A, page 23",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": true,
+   "things": [],
+   "doubts": [],
+   "doc": "8b5f0a7c",
+   "review": null,
+   "seen_on": "2026-12-26"
+  }
+ ],
+ "wanted": [
+  {
+   "kind": "code",
+   "name": "Board policy on purchasing",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "manual",
+   "name": "Purchasing policy or manual",
+   "status": "read",
+   "url": "https://resources.finalsite.net/images/v1788120556/katyisdorg/zw29xrv9e7sl5p0m6izr/purchasing_procedures_manual.pdf",
+   "why": null
+  },
+  {
+   "kind": "signers",
+   "name": "Who can sign and approve, by amount",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "coop",
+   "name": "The vote or agreement to use each co-op",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "grants",
+   "name": "Rules for spending federal grants",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "card",
+   "name": "Purchasing card policy",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  }
+ ]
+}

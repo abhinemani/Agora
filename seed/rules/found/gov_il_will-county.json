@@ -1,0 +1,174 @@
+{
+ "id": "gov_il_will-county",
+ "agency": "Will County",
+ "state": "IL",
+ "entity": "county",
+ "read_on": "2026-12-26",
+ "docs": [
+  {
+   "id": "625f0196",
+   "label": "Purchasing Process (web copy of the purchasing ordinance)",
+   "url": "https://willcounty.gov/County-Offices/Administration/Purchasing/Purchasing-Process",
+   "file": "il-will-county-purchasing-process-page.pdf",
+   "sha": "0927987948db849b",
+   "chars": 46329,
+   "dated": "web page, no date",
+   "read_on": "2026-12-26",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  }
+ ],
+ "rules": [
+  {
+   "id": "8cf41b5710",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "for amounts in excess of $10,000.",
+   "lead": null,
+   "cite": "Bidding, page web page",
+   "amount": {
+    "from": 10000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [],
+   "doc": "625f0196",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "a203838cd3",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "All contracts of the County shall be awarded by competitively sealed bidding.",
+   "lead": null,
+   "cite": "Contract awards, page web page",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "These words aren't in the copy Agora keeps."
+   ],
+   "doc": "625f0196",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "97f9bb4750",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "lowest responsible bidder, unless otherwise directed by County Board.",
+   "lead": null,
+   "cite": "Award, page web page",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "These words aren't in the copy Agora keeps."
+   ],
+   "doc": "625f0196",
+   "review": null,
+   "seen_on": "2026-12-26"
+  }
+ ],
+ "wanted": [
+  {
+   "kind": "manual",
+   "name": "Purchasing policy or manual",
+   "status": "read",
+   "url": "https://willcounty.gov/County-Offices/Administration/Purchasing/Purchasing-Process",
+   "why": null
+  },
+  {
+   "kind": "code",
+   "name": "Court or board orders on purchasing",
+   "status": "found",
+   "url": "https://willcounty.gov/County-Offices/Administration/Purchasing/Purchasing-Ordinances-Items",
+   "why": "Save by hand. Found by search, not read. The site limits automated reading in places"
+  },
+  {
+   "kind": "signers",
+   "name": "Who can sign and approve, by amount",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "coop",
+   "name": "The vote or agreement to use each co-op",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "grants",
+   "name": "Rules for spending federal grants",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "card",
+   "name": "Purchasing card policy",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "page:69997a2d",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://codelibrary.amlegal.com/codes/willcounty/latest/willcounty_il/0-0-0-52464",
+   "why": "county code chapter 41, Purchasing Code; the code host bars AI readers"
+  },
+  {
+   "kind": "page:39a43a46",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://codelibrary.amlegal.com/codes/willcounty/latest/willcounty_il/0-0-0-52558",
+   "why": "county code chapter 41, Purchasing Code; the code host bars AI readers"
+  },
+  {
+   "kind": "page:03be777c",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://codelibrary.amlegal.com/codes/willcounty/latest/willcounty_il/0-0-0-52595",
+   "why": "county code chapter 41, Purchasing Code; the code host bars AI readers"
+  },
+  {
+   "kind": "page:6be0a77b",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://codelibrary.amlegal.com/codes/willcounty/latest/willcounty_il/0-0-0-52653",
+   "why": "county code chapter 41, Purchasing Code; the code host bars AI readers"
+  },
+  {
+   "kind": "page:4ef78c98",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://willcounty.gov/County-Offices/Administration/Purchasing",
+   "why": "Save by hand. Found by search, not read. The site limits automated reading in places"
+  }
+ ]
+}

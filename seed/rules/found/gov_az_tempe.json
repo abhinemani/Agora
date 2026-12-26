@@ -43,8 +43,7 @@
    "federal": false,
    "things": [],
    "doubts": [
-    "Quoted by the research, and not yet compared with the document.",
-    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+    "Quoted by the research, and not yet compared with the document."
    ],
    "doc": "1b6ad5cc",
    "review": null,
@@ -71,8 +70,7 @@
    "federal": false,
    "things": [],
    "doubts": [
-    "Quoted by the research, and not yet compared with the document.",
-    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+    "Quoted by the research, and not yet compared with the document."
    ],
    "doc": "1b6ad5cc",
    "review": null,
@@ -94,8 +92,7 @@
    "federal": false,
    "things": [],
    "doubts": [
-    "Quoted by the research, and not yet compared with the document.",
-    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+    "Quoted by the research, and not yet compared with the document."
    ],
    "doc": "1b6ad5cc",
    "review": null,
@@ -117,8 +114,7 @@
    "federal": false,
    "things": [],
    "doubts": [
-    "Quoted by the research, and not yet compared with the document.",
-    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+    "Quoted by the research, and not yet compared with the document."
    ],
    "doc": "1b6ad5cc",
    "review": null,
@@ -140,8 +136,7 @@
    "federal": false,
    "things": [],
    "doubts": [
-    "Quoted by the research, and not yet compared with the document.",
-    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+    "Quoted by the research, and not yet compared with the document."
    ],
    "doc": "1b6ad5cc",
    "review": null,
@@ -175,7 +170,7 @@
    "name": "The vote or agreement to use each co-op",
    "status": "found",
    "url": "https://www.tempe.gov/government/financial-services/procurement/supplier-outreach",
-   "why": "Save by hand. Site's robots file could not be fetched, so not opened; 'Supplier Outreach & Cooperative Procurement', likely holds the co-op rules"
+   "why": "site's robots file could not be fetched, so not opened; 'Supplier Outreach & Cooperative Procurement', likely holds the co-op rules"
   },
   {
    "kind": "grants",
@@ -196,7 +191,7 @@
    "name": "Another page to save by hand",
    "status": "found",
    "url": "https://www.tempe.gov/government/financial-services/procurement",
-   "why": "Save by hand. Site's robots file could not be fetched, so not opened; the city's main procurement page"
+   "why": "site's robots file could not be fetched, so not opened; the city's main procurement page"
   }
  ]
 }

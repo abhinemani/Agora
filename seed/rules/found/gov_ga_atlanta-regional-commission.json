@@ -1,0 +1,205 @@
+{
+ "id": "gov_ga_atlanta-regional-commission",
+ "agency": "Atlanta Regional Commission",
+ "state": "GA",
+ "entity": "special_district",
+ "read_on": "2026-12-26",
+ "docs": [
+  {
+   "id": "e0429aff",
+   "label": "Purchasing and Procurement Policy",
+   "url": "https://procurement.atlantaregional.org/wp-content/uploads/2026/01/Purchasing-Procurement-Policy.pdf",
+   "file": "ga-atlanta-regional-commission-purchasing-and-procurement-policy.pdf",
+   "sha": "4d0eb669b36676f3",
+   "chars": 33435,
+   "dated": "Effective May 1, 2018; revised July 1, 2021",
+   "read_on": "2026-12-26",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  }
+ ],
+ "rules": [
+  {
+   "id": "c5a81e3709",
+   "about": "amount",
+   "does": "requires",
+   "name": "No-quote limit",
+   "says": null,
+   "quote": "$ 5,000.00 or below in value shall comply with the Accounts Payable procedures.",
+   "lead": null,
+   "cite": "Part I, page 4",
+   "amount": {
+    "from": null,
+    "above": false,
+    "to": 5000,
+    "through": true
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [],
+   "doc": "e0429aff",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "edc159f1a5",
+   "about": "amount",
+   "does": "requires",
+   "name": "Quotes",
+   "says": null,
+   "quote": "The purchase of ordinary goods between $ 5,000.01 and $ 25,000.00.",
+   "lead": null,
+   "cite": "Part I, page 4",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "These words aren't in the copy Agora keeps."
+   ],
+   "doc": "e0429aff",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "8e4c34aeab",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "from a State Contract",
+   "lead": null,
+   "cite": "Chapter II, Part II, item 4, page 11",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [],
+   "doc": "e0429aff",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "bb06b5dc5f",
+   "about": "special",
+   "does": "adds",
+   "name": "Local preference",
+   "says": null,
+   "quote": "state or local geographic preferences in evaluating bids",
+   "lead": null,
+   "cite": "Part VI, Section Two, page 8",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [],
+   "doc": "e0429aff",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "be1c96c191",
+   "about": "fit",
+   "does": "adds",
+   "name": "Federal money",
+   "says": null,
+   "quote": "shall be superseded by any grantor requirements.",
+   "lead": null,
+   "cite": "Part I, page 4",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": true,
+   "things": [],
+   "doubts": [],
+   "doc": "e0429aff",
+   "review": null,
+   "seen_on": "2026-12-26"
+  }
+ ],
+ "wanted": [
+  {
+   "kind": "manual",
+   "name": "Purchasing policy or manual",
+   "status": "read",
+   "url": "https://procurement.atlantaregional.org/wp-content/uploads/2026/01/Purchasing-Procurement-Policy.pdf",
+   "why": null
+  },
+  {
+   "kind": "code",
+   "name": "The law that set it up, and its board's rules",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "signers",
+   "name": "Who can sign and approve, by amount",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "coop",
+   "name": "The vote or agreement to use each co-op",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "grants",
+   "name": "Rules for spending federal grants",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "card",
+   "name": "Purchasing card policy",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "page:8e5a553f",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://atlantaregional.org/about-arc/procurement-department/",
+   "why": "Save by hand. Found by search, not read. The site's reader rules were not checked"
+  },
+  {
+   "kind": "page:c710b82b",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://atlantaregional.org/wp-content/uploads/arc-contract-requirements.pdf",
+   "why": "Save by hand. Found by search, not read. The site's reader rules were not checked"
+  },
+  {
+   "kind": "page:5068cfb8",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://cdn.atlantaregional.org/wp-content/uploads/arc-dbe-program-plan-2025-draft2.pdf",
+   "why": "Save by hand. Found by search, not read. The site's reader rules were not checked"
+  },
+  {
+   "kind": "page:86036814",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://cdn.atlantaregional.org/wp-content/uploads/standards-of-ethical-conduct-draft-1.pdf",
+   "why": "Save by hand. Found by search, not read. The site's reader rules were not checked"
+  }
+ ]
+}

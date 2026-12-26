@@ -1,0 +1,67 @@
+{
+ "id": "gov_fl_miami-gardens",
+ "agency": "City of Miami Gardens",
+ "state": "FL",
+ "entity": "municipality",
+ "read_on": "2026-12-26",
+ "docs": [],
+ "rules": [],
+ "wanted": [
+  {
+   "kind": "manual",
+   "name": "Purchasing policy or manual",
+   "status": "found",
+   "url": "https://edocs.miamigardens-fl.gov/WebLink/ElectronicFile.aspx?docid=189444&dbid=0&repo=Laserfiche",
+   "why": "Save by hand. Found by search, not read. The site's reader rules were not checked"
+  },
+  {
+   "kind": "code",
+   "name": "City code and charter on purchasing",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "signers",
+   "name": "Who can sign and approve, by amount",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "coop",
+   "name": "The vote or agreement to use each co-op",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "grants",
+   "name": "Rules for spending federal grants",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "card",
+   "name": "Purchasing card policy",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "page:571b7ec6",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://miamigardens-fl.gov/DocumentCenter/View/81/Business-Incentive-Program-Policies-PDF?bidId=",
+   "why": "Save by hand. Found by search, not read. The site's reader rules were not checked"
+  },
+  {
+   "kind": "page:56956ceb",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://miamigardens-fl.gov/DocumentCenter/View/85/Section-3-Plan-PDF?bidId=",
+   "why": "Save by hand. Found by search, not read. The site's reader rules were not checked"
+  }
+ ]
+}

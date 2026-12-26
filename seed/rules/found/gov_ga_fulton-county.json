@@ -1,0 +1,197 @@
+{
+ "id": "gov_ga_fulton-county",
+ "agency": "Fulton County",
+ "state": "GA",
+ "entity": "county",
+ "read_on": "2026-12-26",
+ "docs": [
+  {
+   "id": "bede2492",
+   "label": "Purchasing Standard Operating Procedures",
+   "url": "https://fultoncountyga.gov/-/media/Departments/Purchasing-and-Contract-Compliance/Purchasing-SOP-Standard-Operating-Procedures-5-14-24.pdf",
+   "file": "ga-fulton-county-purchasing-standard-operating-procedures-may-2024.pdf",
+   "sha": "24a1bb2d296abd37",
+   "chars": 296719,
+   "dated": "File dated May 14, 2024; cover says revised July 12, 2022",
+   "read_on": "2026-12-26",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  }
+ ],
+ "rules": [
+  {
+   "id": "c8baee4afb",
+   "about": "amount",
+   "does": "requires",
+   "name": "No-quote limit",
+   "says": null,
+   "quote": "No bids or quotes required; however, competition should be obtained whenever practical.",
+   "lead": null,
+   "cite": "2.3, page 13",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [],
+   "doc": "bede2492",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "3f7e9406e2",
+   "about": "amount",
+   "does": "requires",
+   "name": "Quotes",
+   "says": null,
+   "quote": "range between $5,000.00 up to $100,000.00.",
+   "lead": null,
+   "cite": "2.3.2, page 15",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "These words aren't in the copy Agora keeps."
+   ],
+   "doc": "bede2492",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "4553229bce",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "greater than $100,000 Formal sealed Invitation to Bid or Request for Proposal.",
+   "lead": null,
+   "cite": "2.3, page 13",
+   "amount": {
+    "from": 100000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [],
+   "doc": "bede2492",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "f76fdc0891",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "forwards a recommendation to the Board of Commissioners (BOC) for award of the subject contract",
+   "lead": null,
+   "cite": "4.4, page 38",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [],
+   "doc": "bede2492",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "1335a2c5f9",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "Purchasing may participate in, sponsor, conduct or administer a cooperative purchasing agreement",
+   "lead": null,
+   "cite": "1.2.3, page 7",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [],
+   "doc": "bede2492",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "3bf8eca48a",
+   "about": "exempt",
+   "does": "exempts",
+   "name": "Exceptions",
+   "says": null,
+   "quote": "All sole source procurements must be approved by the Board of Commissioners regardless of price.",
+   "lead": null,
+   "cite": "2.3.7, page 18-19",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [],
+   "doc": "bede2492",
+   "review": null,
+   "seen_on": "2026-12-26"
+  }
+ ],
+ "wanted": [
+  {
+   "kind": "manual",
+   "name": "Purchasing policy or manual",
+   "status": "read",
+   "url": "https://fultoncountyga.gov/-/media/Departments/Purchasing-and-Contract-Compliance/Purchasing-SOP-Standard-Operating-Procedures-5-14-24.pdf",
+   "why": null
+  },
+  {
+   "kind": "code",
+   "name": "Court or board orders on purchasing",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "signers",
+   "name": "Who can sign and approve, by amount",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "coop",
+   "name": "The vote or agreement to use each co-op",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "grants",
+   "name": "Rules for spending federal grants",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "card",
+   "name": "Purchasing card policy",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  }
+ ]
+}

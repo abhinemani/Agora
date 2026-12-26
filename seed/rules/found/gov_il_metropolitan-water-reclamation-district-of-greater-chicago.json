@@ -1,0 +1,175 @@
+{
+ "id": "gov_il_metropolitan-water-reclamation-district-of-greater-chicago",
+ "agency": "Metropolitan Water Reclamation District of Greater Chicago",
+ "state": "IL",
+ "entity": "special_district",
+ "read_on": "2026-12-26",
+ "docs": [
+  {
+   "id": "6a7d7097",
+   "label": "How the MWRD Procures Goods and Services",
+   "url": "https://mwrd.org/doing-business/procurement-and-materials-management/how-mwrd-procures-goods-and-services",
+   "file": "il-how-the-mwrd-procures-goods-and-services.pdf",
+   "sha": "0ed1311a8770c9a2",
+   "chars": 18493,
+   "dated": "web page, no date",
+   "read_on": "2026-12-26",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  },
+  {
+   "id": "0f09655f",
+   "label": "Procurement Quick Guide",
+   "url": "https://mwrd.org/sites/default/files/2025-02/Procurement_Quick_Guide_250220.pdf",
+   "file": "il-mwrd-procurement-quick-guide.pdf",
+   "sha": "13cfe4831b23e5d1",
+   "chars": 8590,
+   "dated": "February 2025",
+   "read_on": "2026-12-26",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  }
+ ],
+ "rules": [
+  {
+   "id": "f19883e619",
+   "about": "amount",
+   "does": "requires",
+   "name": "Quotes",
+   "says": null,
+   "quote": "all purchases of $60,000 or less for commodities and services, may be bid in the open competitive market",
+   "lead": null,
+   "cite": "Informal purchases, page web page",
+   "amount": {
+    "from": null,
+    "above": false,
+    "to": 60000,
+    "through": true
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [],
+   "doc": "6a7d7097",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "b2ce61c04a",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "all purchases exceeding $60,000 for commodities and services are bid by free and open competitive bidding",
+   "lead": null,
+   "cite": "Formal contracts, page web page",
+   "amount": {
+    "from": 60000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [],
+   "doc": "6a7d7097",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "6fb47f6652",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "The MWRD's Board of Commissioners must approve formal contracts and purchase orders before they are awarded.",
+   "lead": null,
+   "cite": "Step 5, page not numbered",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [],
+   "doc": "0f09655f",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "3f22cd7ca9",
+   "about": "exempt",
+   "does": "exempts",
+   "name": "Exceptions",
+   "says": null,
+   "quote": "contracts may be awarded, without formal advertisement, pending approval by the Board of Commissioners.",
+   "lead": null,
+   "cite": "Emergency, page web page",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [],
+   "doc": "6a7d7097",
+   "review": null,
+   "seen_on": "2026-12-26"
+  }
+ ],
+ "wanted": [
+  {
+   "kind": "manual",
+   "name": "Purchasing policy or manual",
+   "status": "read",
+   "url": "https://mwrd.org/doing-business/procurement-and-materials-management/how-mwrd-procures-goods-and-services",
+   "why": null
+  },
+  {
+   "kind": "code",
+   "name": "The law that set it up, and its board's rules",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "signers",
+   "name": "Who can sign and approve, by amount",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "coop",
+   "name": "The vote or agreement to use each co-op",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "grants",
+   "name": "Rules for spending federal grants",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "card",
+   "name": "Purchasing card policy",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  }
+ ]
+}

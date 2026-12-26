@@ -12,14 +12,14 @@
    "name": "Purchasing policy or manual",
    "status": "found",
    "url": "https://www.cityofgolden.gov/",
-   "why": "Save by hand. Robots file redirects to a host that disallows automated reading"
+   "why": "robots file redirects to a host that disallows automated reading"
   },
   {
    "kind": "code",
    "name": "City code and charter on purchasing",
    "status": "found",
    "url": "http://ordinances.cityofgolden.net/",
-   "why": "Save by hand. Robots file could not be reached, so the site was not opened; ordinance archive"
+   "why": "robots file could not be reached, so the site was not opened; ordinance archive"
   },
   {
    "kind": "signers",

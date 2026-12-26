@@ -9,9 +9,9 @@
    "id": "b0f99125",
    "label": "Doing Business with Jeffco Public Schools (vendor guide; Purchasing Procedures table)",
    "url": "https://resources.finalsite.net/images/v1703954868/jeffcopublicschoolsorg/wrogg2kfpvgkvidb6chv/doing-business-with-jeffco-public-schools.pdf",
-   "file": null,
-   "sha": "",
-   "chars": 0,
+   "file": "co-jeffco-public-schools-doing-business.pdf",
+   "sha": "5852f6ef74a6045b",
+   "chars": 4768,
    "dated": "No date shown; the file address suggests it was uploaded around the end of December 2023",
    "read_on": "2026-12-25",
    "kind": "manual",
@@ -38,8 +38,7 @@
    "federal": false,
    "things": [],
    "doubts": [
-    "Quoted by the research, and not yet compared with the document.",
-    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+    "These words aren't in the copy Agora keeps."
    ],
    "doc": "b0f99125",
    "review": null,
@@ -61,8 +60,7 @@
    "federal": false,
    "things": [],
    "doubts": [
-    "Quoted by the research, and not yet compared with the document.",
-    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+    "These words aren't in the copy Agora keeps."
    ],
    "doc": "b0f99125",
    "review": null,
@@ -88,10 +86,7 @@
    "way": "any",
    "federal": false,
    "things": [],
-   "doubts": [
-    "Quoted by the research, and not yet compared with the document.",
-    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
-   ],
+   "doubts": [],
    "doc": "b0f99125",
    "review": null,
    "seen_on": "2026-12-25"
@@ -112,8 +107,7 @@
    "federal": false,
    "things": [],
    "doubts": [
-    "Quoted by the research, and not yet compared with the document.",
-    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+    "These words aren't in the copy Agora keeps."
    ],
    "doc": "b0f99125",
    "review": null,
@@ -140,8 +134,7 @@
    "federal": false,
    "things": [],
    "doubts": [
-    "Quoted by the research, and not yet compared with the document.",
-    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+    "These words aren't in the copy Agora keeps."
    ],
    "doc": "b0f99125",
    "review": null,
@@ -163,8 +156,7 @@
    "federal": false,
    "things": [],
    "doubts": [
-    "Quoted by the research, and not yet compared with the document.",
-    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+    "These words aren't in the copy Agora keeps."
    ],
    "doc": "b0f99125",
    "review": null,
@@ -186,8 +178,7 @@
    "federal": false,
    "things": [],
    "doubts": [
-    "Quoted by the research, and not yet compared with the document.",
-    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+    "These words aren't in the copy Agora keeps."
    ],
    "doc": "b0f99125",
    "review": null,
@@ -208,10 +199,7 @@
    "way": "any",
    "federal": false,
    "things": [],
-   "doubts": [
-    "Quoted by the research, and not yet compared with the document.",
-    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
-   ],
+   "doubts": [],
    "doc": "b0f99125",
    "review": null,
    "seen_on": "2026-12-25"
@@ -237,8 +225,7 @@
    "federal": true,
    "things": [],
    "doubts": [
-    "Quoted by the research, and not yet compared with the document.",
-    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+    "These words aren't in the copy Agora keeps."
    ],
    "doc": "b0f99125",
    "review": null,
@@ -251,7 +238,7 @@
    "name": "Board policy on purchasing",
    "status": "found",
    "url": "https://jeffcopublicschools.community.diligentoneplatform.com/home/policies/policydoc/84883dcf-f641-468c-9ae6-50248c0992da",
-   "why": "Save by hand. Policy DJ Procurement Procedures: host's robots file could not be read (tried twice), so not opened"
+   "why": "Policy DJ Procurement Procedures: host's robots file could not be read (tried twice), so not opened"
   },
   {
    "kind": "manual",
@@ -279,7 +266,7 @@
    "name": "Rules for spending federal grants",
    "status": "found",
    "url": "https://go.boarddocs.com/co/jeffco/Board.nsf/goto?id=30F4B1268B2C960285257331005EF41A&open=",
-   "why": "Save by hand. Policy DJB Federal Procurement (older board site): request refused"
+   "why": "Policy DJB Federal Procurement (older board site): request refused"
   },
   {
    "kind": "card",
@@ -293,7 +280,7 @@
    "name": "Another page to save by hand",
    "status": "found",
    "url": "https://jeffcopublicschools.community.diligentoneplatform.com/home/policydoc/7b8a9367-1b3f-43a5-adce-d1176e9d275e",
-   "why": "Save by hand. Policy DJE Bidding Procedures: same reason"
+   "why": "Policy DJE Bidding Procedures: same reason"
   }
  ]
 }

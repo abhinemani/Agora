@@ -38,8 +38,7 @@
    "federal": false,
    "things": [],
    "doubts": [
-    "Quoted by the research, and not yet compared with the document.",
-    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+    "Quoted by the research, and not yet compared with the document."
    ],
    "doc": "bf97fc92",
    "review": null,
@@ -66,8 +65,7 @@
    "federal": true,
    "things": [],
    "doubts": [
-    "Quoted by the research, and not yet compared with the document.",
-    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+    "Quoted by the research, and not yet compared with the document."
    ],
    "doc": "bf97fc92",
    "review": null,
@@ -94,8 +92,7 @@
    "federal": true,
    "things": [],
    "doubts": [
-    "Quoted by the research, and not yet compared with the document.",
-    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+    "Quoted by the research, and not yet compared with the document."
    ],
    "doc": "bf97fc92",
    "review": null,
@@ -122,8 +119,7 @@
    "federal": true,
    "things": [],
    "doubts": [
-    "Quoted by the research, and not yet compared with the document.",
-    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+    "Quoted by the research, and not yet compared with the document."
    ],
    "doc": "bf97fc92",
    "review": null,
@@ -145,8 +141,7 @@
    "federal": true,
    "things": [],
    "doubts": [
-    "Quoted by the research, and not yet compared with the document.",
-    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+    "Quoted by the research, and not yet compared with the document."
    ],
    "doc": "bf97fc92",
    "review": null,
@@ -201,7 +196,7 @@
    "name": "Another page to save by hand",
    "status": "found",
    "url": "https://policies.sparqdata.com/asba/browse/scottsdale/scottsdale/DKA",
-   "why": "Save by hand. The district's online policy manual shows only 'Loading' to the reader; a person can open section D (DJ, DJE, DJG)"
+   "why": "the district's online policy manual shows only 'Loading' to the reader; a person can open section D (DJ, DJE, DJG)"
   }
  ]
 }

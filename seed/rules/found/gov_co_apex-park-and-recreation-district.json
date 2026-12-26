@@ -12,7 +12,7 @@
    "name": "Purchasing policy or manual",
    "status": "found",
    "url": "https://apexprd.org/",
-   "why": "Save by hand. Site's robots rules bar all PDF files"
+   "why": "site's robots rules bar all PDF files"
   },
   {
    "kind": "code",

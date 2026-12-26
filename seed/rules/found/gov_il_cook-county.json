@@ -1,0 +1,209 @@
+{
+ "id": "gov_il_cook-county",
+ "agency": "Cook County",
+ "state": "IL",
+ "entity": "county",
+ "read_on": "2026-12-26",
+ "docs": [
+  {
+   "id": "a23ccbc5",
+   "label": "The Procurement Process (Office of the Chief Procurement Officer)",
+   "url": "https://www.cookcountyil.gov/service/procurement-process",
+   "file": "il-cook-county-the-procurement-process.pdf",
+   "sha": "e736e72b60f49013",
+   "chars": 9793,
+   "dated": "web page, no date; limit effective April 15, 2025",
+   "read_on": "2026-12-26",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  },
+  {
+   "id": "d761a013",
+   "label": "Direct Pay Limit notice",
+   "url": "https://content.govdelivery.com/accounts/ILCOOK/bulletins/3db8dfd",
+   "file": null,
+   "sha": "",
+   "chars": 0,
+   "dated": "April 2025",
+   "read_on": "2026-12-26",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  },
+  {
+   "id": "21a43039",
+   "label": "Doing Business With Cook County",
+   "url": "https://www.cookcountyil.gov/sites/g/files/ywwepo161/files/documents/2024-05/Doing%20Business%20With%20Cook%20County%20-%20May%202024%20PDF_0.pdf",
+   "file": "il-cook-county-doing-business-with-cook-county.pdf",
+   "sha": "5217f27a1c91d866",
+   "chars": 9929,
+   "dated": "May 2024",
+   "read_on": "2026-12-26",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  }
+ ],
+ "rules": [
+  {
+   "id": "05ebc4857e",
+   "about": "amount",
+   "does": "requires",
+   "name": "No-quote limit",
+   "says": null,
+   "quote": "Procurements less than $25,000 do not require a competitive process.",
+   "lead": null,
+   "cite": "Small Purchase, page web page",
+   "amount": {
+    "from": null,
+    "above": false,
+    "to": 25000,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [],
+   "doc": "a23ccbc5",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "301255563b",
+   "about": "amount",
+   "does": "requires",
+   "name": "No-quote limit",
+   "says": null,
+   "quote": "contracts over $25,000 - up from $15,000",
+   "lead": null,
+   "cite": "Notice, page web page",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "d761a013",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "0e6b434dc0",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "the Board has approved the membership or participation",
+   "lead": null,
+   "cite": "Consortium/Group Procurement, page web page",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [],
+   "doc": "a23ccbc5",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "4a5f24936c",
+   "about": "exempt",
+   "does": "exempts",
+   "name": "Exceptions",
+   "says": null,
+   "quote": "in the reasonable opinion of the CPO, for the best interests of the County",
+   "lead": null,
+   "cite": "Emergency, page web page",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [],
+   "doc": "a23ccbc5",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "c97ddd2c90",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "The OCPO operates daily according to Chapter 34, Article IV of the Cook County Code of Ordinances.",
+   "lead": null,
+   "cite": "Governing rule, page web page",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "These words aren't in the copy Agora keeps."
+   ],
+   "doc": "21a43039",
+   "review": null,
+   "seen_on": "2026-12-26"
+  }
+ ],
+ "wanted": [
+  {
+   "kind": "manual",
+   "name": "Purchasing policy or manual",
+   "status": "read",
+   "url": "https://www.cookcountyil.gov/service/procurement-process",
+   "why": null
+  },
+  {
+   "kind": "code",
+   "name": "Court or board orders on purchasing",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "signers",
+   "name": "Who can sign and approve, by amount",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "coop",
+   "name": "The vote or agreement to use each co-op",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "grants",
+   "name": "Rules for spending federal grants",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "card",
+   "name": "Purchasing card policy",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  }
+ ]
+}

@@ -1,0 +1,202 @@
+{
+ "id": "gov_ca_los-angeles-county-sanitation-districts",
+ "agency": "Los Angeles County Sanitation Districts",
+ "state": "CA",
+ "entity": "special_district",
+ "read_on": "2026-12-26",
+ "docs": [
+  {
+   "id": "608b320e",
+   "label": "Purchasing Policy",
+   "url": "https://lacsd.org/home/showpublisheddocument/12916/638567209046500000",
+   "file": null,
+   "sha": "",
+   "chars": 0,
+   "dated": "2024-04",
+   "read_on": "2026-12-26",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  }
+ ],
+ "rules": [
+  {
+   "id": "72e5bdf25f",
+   "about": "amount",
+   "does": "requires",
+   "name": "No-quote limit",
+   "says": null,
+   "quote": "procedures that the Purchasing Agent deems appropriate",
+   "lead": null,
+   "cite": "2.3(a), page 2",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "608b320e",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "6bf1be7bfe",
+   "about": "amount",
+   "does": "requires",
+   "name": "Quotes",
+   "says": null,
+   "quote": "shall solicit bids or proposals from a minimum of three vendors, if available",
+   "lead": null,
+   "cite": "2.3(b), page 2",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "608b320e",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "3d109cf260",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "solicit bids or proposals by formal invitation",
+   "lead": null,
+   "cite": "2.3(c), page 2",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "608b320e",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "ba2072702d",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "Board approval shall be obtained before any purchase order is issued",
+   "lead": null,
+   "cite": "2.1, page 2",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "608b320e",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "4e6824ba71",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "available through an existing governmental purchasing cooperative",
+   "lead": null,
+   "cite": "2.5(g), page 3",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "608b320e",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "2da12e0d29",
+   "about": "fit",
+   "does": "adds",
+   "name": "Federal money",
+   "says": null,
+   "quote": "shall be administered according to requirements of the respective state and/or federal programs",
+   "lead": null,
+   "cite": "6.2(c), page 7",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": true,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "608b320e",
+   "review": null,
+   "seen_on": "2026-12-26"
+  }
+ ],
+ "wanted": [
+  {
+   "kind": "manual",
+   "name": "Purchasing policy or manual",
+   "status": "read",
+   "url": "https://lacsd.org/home/showpublisheddocument/12916/638567209046500000",
+   "why": null
+  },
+  {
+   "kind": "code",
+   "name": "The law that set it up, and its board's rules",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "signers",
+   "name": "Who can sign and approve, by amount",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "coop",
+   "name": "The vote or agreement to use each co-op",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "grants",
+   "name": "Rules for spending federal grants",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "card",
+   "name": "Purchasing card policy",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  }
+ ]
+}

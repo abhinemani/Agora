@@ -1,0 +1,256 @@
+{
+ "id": "gov_tx_pearland",
+ "agency": "City of Pearland",
+ "state": "TX",
+ "entity": "municipality",
+ "read_on": "2026-12-26",
+ "docs": [
+  {
+   "id": "554f033e",
+   "label": "City of Pearland Procurement Policy",
+   "url": "https://pearlandtx.gov/home/showpublisheddocument/33773/638251818501400000",
+   "file": null,
+   "sha": "",
+   "chars": 0,
+   "dated": "2023",
+   "read_on": "2026-12-26",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  }
+ ],
+ "rules": [
+  {
+   "id": "1563e27ad4",
+   "about": "amount",
+   "does": "requires",
+   "name": "No-quote limit",
+   "says": null,
+   "quote": "Compare pricing and quality to obtain the best value for the City",
+   "lead": null,
+   "cite": "4.04 and quick guide, page 14",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "554f033e",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "339bd5635d",
+   "about": "amount",
+   "does": "requires",
+   "name": "Quotes",
+   "says": null,
+   "quote": "At least (3) three written quotes for like items or services",
+   "lead": null,
+   "cite": "4.03, page 13",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "554f033e",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "88974fd950",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "Purchases and contracts estimated at or greater than $50,000 require advertising.",
+   "lead": null,
+   "cite": "6.01, page 17",
+   "amount": {
+    "from": 50000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "554f033e",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "425731c18a",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "Only City Council has the authority to award bids, proposals, and contracts that exceed $50,000",
+   "lead": null,
+   "cite": "6.01, page 17",
+   "amount": {
+    "from": 50000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "554f033e",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "8a721f6f80",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "A purchaser may use a vendor's co-op membership as purchasing compliance in lieu of obtaining quotes as long as:",
+   "lead": null,
+   "cite": "12.05, page 40",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "554f033e",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "160145103f",
+   "about": "exempt",
+   "does": "exempts",
+   "name": "Exceptions",
+   "says": null,
+   "quote": "A procurement necessary to preserve or protect the public health or safety of the City's residents.",
+   "lead": null,
+   "cite": "5.01, page 15",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "554f033e",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "1bc731adda",
+   "about": "special",
+   "does": "adds",
+   "name": "Local preference",
+   "says": null,
+   "quote": "City staff should apply the following preference to local bids (within City of Pearland)",
+   "lead": null,
+   "cite": "6.03, page 18",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "554f033e",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "8c2dcf2846",
+   "about": "fit",
+   "does": "adds",
+   "name": "Federal money",
+   "says": null,
+   "quote": "Uniform Administrative Requirements in 2 CFR 200.318 - 2 CFR 200.327 apply to all Federal grant purchases.",
+   "lead": null,
+   "cite": "3.07, page 11",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": true,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "554f033e",
+   "review": null,
+   "seen_on": "2026-12-26"
+  }
+ ],
+ "wanted": [
+  {
+   "kind": "manual",
+   "name": "Purchasing policy or manual",
+   "status": "read",
+   "url": "https://pearlandtx.gov/home/showpublisheddocument/33773/638251818501400000",
+   "why": null
+  },
+  {
+   "kind": "code",
+   "name": "City code and charter on purchasing",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "signers",
+   "name": "Who can sign and approve, by amount",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "coop",
+   "name": "The vote or agreement to use each co-op",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "grants",
+   "name": "Rules for spending federal grants",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "card",
+   "name": "Purchasing card policy",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  }
+ ]
+}

@@ -1,0 +1,212 @@
+{
+ "id": "gov_fl_broward-metropolitan-planning-organization",
+ "agency": "Broward Metropolitan Planning Organization",
+ "state": "FL",
+ "entity": "special_district",
+ "read_on": "2026-12-26",
+ "docs": [
+  {
+   "id": "253efb8f",
+   "label": "Procurement Rules",
+   "url": "https://www.browardmpo.org/images/WorkingWithMPO/BMPO_Board_Approved_Procurement_Rules_3.14.24.pdf",
+   "file": null,
+   "sha": "",
+   "chars": 0,
+   "dated": "2024-03-14",
+   "read_on": "2026-12-26",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  }
+ ],
+ "rules": [
+  {
+   "id": "94d5d8b90f",
+   "about": "amount",
+   "does": "requires",
+   "name": "No-quote limit",
+   "says": null,
+   "quote": "Micro Purchases may be authorized by the Executive Director for Supplies and Services",
+   "lead": null,
+   "cite": "Ch. 4, (4)(a), page 12",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "253efb8f",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "6fa0c019a9",
+   "about": "amount",
+   "does": "requires",
+   "name": "Quotes",
+   "says": null,
+   "quote": "Small Purchases shall require, at a minimum, two written quotations from prospective vendors.",
+   "lead": null,
+   "cite": "Ch. 4, (5)(b), page 13",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "253efb8f",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "eee58cce83",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "Formal competitive Procurement procedures are used for the Procurement of Supplies or Services",
+   "lead": null,
+   "cite": "Ch. 4, (6), page 13",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "253efb8f",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "fdbcdb572d",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "The MPO Board shall approve Contracts exceeding $250,000.",
+   "lead": null,
+   "cite": "Ch. 3, (1)(a), page 9",
+   "amount": {
+    "from": 250000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "253efb8f",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "7a637e8a5f",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "The MPO Executive Committee shall approve Contracts exceeding $35,000.",
+   "lead": null,
+   "cite": "Ch. 3, (1)(b), page 9",
+   "amount": {
+    "from": 35000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "253efb8f",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "fd7c9220ea",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "an open and free competitive Bid system",
+   "lead": null,
+   "cite": "Ch. 3, (3)(e), page 11",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "253efb8f",
+   "review": null,
+   "seen_on": "2026-12-26"
+  }
+ ],
+ "wanted": [
+  {
+   "kind": "manual",
+   "name": "Purchasing policy or manual",
+   "status": "read",
+   "url": "https://www.browardmpo.org/images/WorkingWithMPO/BMPO_Board_Approved_Procurement_Rules_3.14.24.pdf",
+   "why": null
+  },
+  {
+   "kind": "code",
+   "name": "The law that set it up, and its board's rules",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "signers",
+   "name": "Who can sign and approve, by amount",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "coop",
+   "name": "The vote or agreement to use each co-op",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "grants",
+   "name": "Rules for spending federal grants",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "card",
+   "name": "Purchasing card policy",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  }
+ ]
+}

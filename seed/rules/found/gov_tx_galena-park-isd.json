@@ -1,0 +1,74 @@
+{
+ "id": "gov_tx_galena-park-isd",
+ "agency": "Galena Park ISD",
+ "state": "TX",
+ "entity": "school_district",
+ "read_on": "2026-12-26",
+ "docs": [],
+ "rules": [],
+ "wanted": [
+  {
+   "kind": "code",
+   "name": "Board policy on purchasing",
+   "status": "found",
+   "url": "https://pol.tasb.org/PolicyOnline?key=590",
+   "why": "Save by hand. Found by search, not read. The site's reader rules were not checked"
+  },
+  {
+   "kind": "manual",
+   "name": "Purchasing policy or manual",
+   "status": "found",
+   "url": "https://www.galenaparkisd.com/fs/resource-manager/view/4733e5b6-be7a-4a73-82a3-ecd1d8d02ffc",
+   "why": "Save by hand. The site's rules bar automated reading of this folder"
+  },
+  {
+   "kind": "signers",
+   "name": "Who can sign and approve, by amount",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "coop",
+   "name": "The vote or agreement to use each co-op",
+   "status": "found",
+   "url": "https://www.galenaparkisd.com/fs/resource-manager/view/ddbc6e4a-d69a-4b0b-a293-5954a3490507",
+   "why": "Save by hand. The site's rules bar automated reading of this folder"
+  },
+  {
+   "kind": "grants",
+   "name": "Rules for spending federal grants",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "card",
+   "name": "Purchasing card policy",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "page:86c285d8",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://www.galenaparkisd.com/fs/pages/20403",
+   "why": "Save by hand. The site's rules bar automated reading of this folder"
+  },
+  {
+   "kind": "page:178ea9f3",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://www.galenaparkisd.com/fs/resource-manager/view/a13279a7-eaa0-48a5-b90c-9c4840d8dd78",
+   "why": "Save by hand. The site's rules bar automated reading of this folder"
+  },
+  {
+   "kind": "page:6bddcfd4",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://www.galenaparkisd.com/cms/lib/TX02217083/Centricity/Domain/119/04 Purchasing.pdf",
+   "why": "Save by hand. The site returned an error"
+  }
+ ]
+}

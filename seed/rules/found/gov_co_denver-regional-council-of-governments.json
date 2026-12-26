@@ -9,9 +9,9 @@
    "id": "a3be4384",
    "label": "DRCOG Fiscal Policy: Purchasing Policy and Bid Processes",
    "url": "https://cognizance.drcog.org/sites/default/files/resources/AAF-POLICY-FISCAL-23-02-27-V1.pdf",
-   "file": null,
-   "sha": "",
-   "chars": 0,
+   "file": "co-drcog-fiscal-policy.pdf",
+   "sha": "6c367f1f01cd960f",
+   "chars": 91968,
    "dated": "October 2022 (file dated February 27, 2023); limits confirmed by a January 15, 2025 procurement presentation to the board's finance committee",
    "read_on": "2026-12-25",
    "kind": "manual",
@@ -37,10 +37,7 @@
    "way": "any",
    "federal": false,
    "things": [],
-   "doubts": [
-    "Quoted by the research, and not yet compared with the document.",
-    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
-   ],
+   "doubts": [],
    "doc": "a3be4384",
    "review": null,
    "seen_on": "2026-12-25"
@@ -65,10 +62,7 @@
    "way": "any",
    "federal": false,
    "things": [],
-   "doubts": [
-    "Quoted by the research, and not yet compared with the document.",
-    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
-   ],
+   "doubts": [],
    "doc": "a3be4384",
    "review": null,
    "seen_on": "2026-12-25"
@@ -93,10 +87,7 @@
    "way": "any",
    "federal": false,
    "things": [],
-   "doubts": [
-    "Quoted by the research, and not yet compared with the document.",
-    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
-   ],
+   "doubts": [],
    "doc": "a3be4384",
    "review": null,
    "seen_on": "2026-12-25"
@@ -121,10 +112,7 @@
    "way": "any",
    "federal": false,
    "things": [],
-   "doubts": [
-    "Quoted by the research, and not yet compared with the document.",
-    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
-   ],
+   "doubts": [],
    "doc": "a3be4384",
    "review": null,
    "seen_on": "2026-12-25"
@@ -149,10 +137,7 @@
    "way": "any",
    "federal": false,
    "things": [],
-   "doubts": [
-    "Quoted by the research, and not yet compared with the document.",
-    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
-   ],
+   "doubts": [],
    "doc": "a3be4384",
    "review": null,
    "seen_on": "2026-12-25"
@@ -178,8 +163,7 @@
    "federal": false,
    "things": [],
    "doubts": [
-    "Quoted by the research, and not yet compared with the document.",
-    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+    "These words aren't in the copy Agora keeps."
    ],
    "doc": "a3be4384",
    "review": null,
@@ -200,10 +184,7 @@
    "way": "coop",
    "federal": false,
    "things": [],
-   "doubts": [
-    "Quoted by the research, and not yet compared with the document.",
-    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
-   ],
+   "doubts": [],
    "doc": "a3be4384",
    "review": null,
    "seen_on": "2026-12-25"
@@ -223,10 +204,7 @@
    "way": "any",
    "federal": false,
    "things": [],
-   "doubts": [
-    "Quoted by the research, and not yet compared with the document.",
-    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
-   ],
+   "doubts": [],
    "doc": "a3be4384",
    "review": null,
    "seen_on": "2026-12-25"
@@ -246,10 +224,7 @@
    "way": "any",
    "federal": false,
    "things": [],
-   "doubts": [
-    "Quoted by the research, and not yet compared with the document.",
-    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
-   ],
+   "doubts": [],
    "doc": "a3be4384",
    "review": null,
    "seen_on": "2026-12-25"
@@ -269,10 +244,7 @@
    "way": "any",
    "federal": true,
    "things": [],
-   "doubts": [
-    "Quoted by the research, and not yet compared with the document.",
-    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
-   ],
+   "doubts": [],
    "doc": "a3be4384",
    "review": null,
    "seen_on": "2026-12-25"

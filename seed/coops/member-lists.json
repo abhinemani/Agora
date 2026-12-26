@@ -4234,5 +4234,653 @@
     "id": null
    }
   ]
+ },
+ "coop_uap": {
+  "read": "2026-12-26",
+  "state": "FL",
+  "by_hand": {
+   "City of Lynnwood": "gov_wa_lynnwood",
+   "El Paso County": "gov_co_el-paso-county",
+   "City of Bartlett": "gov_tn_bartlett",
+   "City of Gainsville - Parks Recreation & Cultural Affairs": "gov_fl_gainesville",
+   "Sound Transit": "gov_wa_central-puget-sound-regional-transit-authority",
+   "City of Lincoln/Lancaster County Nebraska": "gov_ne_lincoln-lancaster-county",
+   "Central Florida Community College": "gov_fl_college-of-central-florida",
+   "State of Nevada": "gov_nv_state-of-nevada",
+   "Metropolitan Community College": "gov_mo_metropolitan-community-college",
+   "Washburn University": "gov_ks_washburn-university",
+   "Washoe County": "gov_nv_washoe-county",
+   "City of Fort Smith": "gov_ar_ft-smith",
+   "State of Mississippi": "gov_ms_state-of-mississippi",
+   "Putman County Board of Commissioners": "gov_fl_putnam-county",
+   "University of Nebraska Medical Center": "gov_ne_university-of-nebraska-medical-center",
+   "City of Pineville": "gov_la_pineville",
+   "Minnehaha County": "gov_sd_minnehaha-county",
+   "State of Iowa": "gov_ia_state-of-iowa",
+   "Broward County of BOCC": "gov_fl_broward-county",
+   "Broward County Sheriff's Office": "gov_fl_broward-sheriff-s-office",
+   "County of Santa Clara California": "gov_ca_santa-clara-county",
+   "Boulder City": "gov_nv_boulder-city",
+   "Broward County Schools": "gov_fl_broward-county-public-schools",
+   "City of Lake Worth": "gov_fl_lake-worth-beach",
+   "City of Peoria, Arizona": "gov_az_peoria",
+   "Florida Community College of Jacksonville": "gov_fl_florida-state-college-at-jacksonville",
+   "Miami-Dade Expressway Authority (MDX)": "gov_fl_greater-miami-expressway"
+  },
+  "shared_names": {},
+  "members": [
+   {
+    "name": "City of Tamarac",
+    "id": "gov_fl_tamarac"
+   },
+   {
+    "name": "City of Miami Gardens",
+    "id": "gov_fl_miami-gardens"
+   },
+   {
+    "name": "City of Miami",
+    "id": "gov_fl_miami"
+   },
+   {
+    "name": "City of North Miami",
+    "id": "gov_fl_north-miami"
+   },
+   {
+    "name": "Village of Pinecrest",
+    "id": "gov_fl_pinecrest"
+   },
+   {
+    "name": "PHT/JMH",
+    "id": null
+   },
+   {
+    "name": "City of Miami Springs",
+    "id": "gov_fl_miami-springs"
+   },
+   {
+    "name": "City of Fort Lauderdale",
+    "id": "gov_fl_ft-lauderdale"
+   },
+   {
+    "name": "Miami-Dade County Public Schools",
+    "id": "gov_fl_miami-dade-county-public-school-district"
+   },
+   {
+    "name": "Town of Golden Beach",
+    "id": "gov_fl_golden-beach"
+   },
+   {
+    "name": "Miami Shores Village",
+    "id": "gov_fl_miami-shores-village"
+   },
+   {
+    "name": "Miami Parking Authority",
+    "id": "gov_fl_miami-parking-authority"
+   },
+   {
+    "name": "City of Miami Beach",
+    "id": "gov_fl_miami-beach"
+   },
+   {
+    "name": "City of Boca Raton",
+    "id": "gov_fl_boca-raton"
+   },
+   {
+    "name": "North Miami Community Redev. Agency",
+    "id": null
+   },
+   {
+    "name": "Toho Water Authority",
+    "id": "gov_fl_toho-water-authority"
+   },
+   {
+    "name": "Florida International University",
+    "id": "gov_fl_florida-international-university"
+   },
+   {
+    "name": "City of Deerfield Beach",
+    "id": "gov_fl_deerfield-beach"
+   },
+   {
+    "name": "Miami-Dade Health Department",
+    "id": null
+   },
+   {
+    "name": "Miami-Dade Expressway Authority (MDX)",
+    "id": "gov_fl_greater-miami-expressway"
+   },
+   {
+    "name": "Charlotte County Board of Commissioners",
+    "id": "gov_fl_charlotte-county"
+   },
+   {
+    "name": "City of Aventura",
+    "id": "gov_fl_aventura"
+   },
+   {
+    "name": "City Of Sunny Isles Beach",
+    "id": "gov_fl_sunny-isles-beach"
+   },
+   {
+    "name": "Richmond Perrine Optimist Club",
+    "id": null
+   },
+   {
+    "name": "City of Punta Gorda",
+    "id": "gov_fl_punta-gorda"
+   },
+   {
+    "name": "Miami Jewish Home & Hospital for the Aged",
+    "id": null
+   },
+   {
+    "name": "City of Kissimmee",
+    "id": "gov_fl_kissimmee"
+   },
+   {
+    "name": "City of Coconut Creek",
+    "id": "gov_fl_coconut-creek"
+   },
+   {
+    "name": "Indian Creek Village",
+    "id": "gov_fl_indian-creek-village"
+   },
+   {
+    "name": "City of North Miami Beach",
+    "id": "gov_fl_north-miami-beach"
+   },
+   {
+    "name": "City of Homestead",
+    "id": "gov_fl_homestead"
+   },
+   {
+    "name": "Hillsborough County Aviation Authority",
+    "id": "gov_fl_hillsborough-county-aviation-authority"
+   },
+   {
+    "name": "Florida Community College of Jacksonville",
+    "id": "gov_fl_florida-state-college-at-jacksonville"
+   },
+   {
+    "name": "Switchboard of Miami",
+    "id": null
+   },
+   {
+    "name": "Seraphic Fire Inc",
+    "id": null
+   },
+   {
+    "name": "Bay County Transportation Planning Org",
+    "id": null
+   },
+   {
+    "name": "Empire Electric Maintenance & Services Inc",
+    "id": null
+   },
+   {
+    "name": "YWCA of Greater Miami-Dade Inc",
+    "id": null
+   },
+   {
+    "name": "Michael-Ann Russell Jewish Community Center",
+    "id": null
+   },
+   {
+    "name": "Dave & Mary Alper Jewish Community Center",
+    "id": null
+   },
+   {
+    "name": "Family Counseling Servicesof Greater Miami",
+    "id": null
+   },
+   {
+    "name": "Goodwill Industries South Florida",
+    "id": null
+   },
+   {
+    "name": "City of Deland",
+    "id": "gov_fl_deland"
+   },
+   {
+    "name": "South Florida Urban Ministries",
+    "id": null
+   },
+   {
+    "name": "Farm Share, Inc",
+    "id": null
+   },
+   {
+    "name": "Citizen Property Insurance Corp",
+    "id": null
+   },
+   {
+    "name": "City of Lynnwood",
+    "id": "gov_wa_lynnwood"
+   },
+   {
+    "name": "United Way of Miami-Dade",
+    "id": null
+   },
+   {
+    "name": "El Paso County",
+    "id": "gov_co_el-paso-county"
+   },
+   {
+    "name": "City of Bartlett",
+    "id": "gov_tn_bartlett"
+   },
+   {
+    "name": "City of Gainsville - Parks Recreation & Cultural Affairs",
+    "id": "gov_fl_gainesville"
+   },
+   {
+    "name": "City of Coral Gables",
+    "id": "gov_fl_coral-gables"
+   },
+   {
+    "name": "Voices for Children Foundation Inc",
+    "id": null
+   },
+   {
+    "name": "Sound Transit",
+    "id": "gov_wa_central-puget-sound-regional-transit-authority"
+   },
+   {
+    "name": "City of Palm Bay",
+    "id": "gov_fl_palm-bay"
+   },
+   {
+    "name": "City of Lincoln/Lancaster County Nebraska",
+    "id": "gov_ne_lincoln-lancaster-county"
+   },
+   {
+    "name": "Coral Springs Improvement District",
+    "id": "gov_fl_coral-springs-improvement-district"
+   },
+   {
+    "name": "The Children's Trust",
+    "id": null
+   },
+   {
+    "name": "Greater Miami Jewish Federation",
+    "id": null
+   },
+   {
+    "name": "Central Florida Community College",
+    "id": "gov_fl_college-of-central-florida"
+   },
+   {
+    "name": "State of Nevada",
+    "id": "gov_nv_state-of-nevada"
+   },
+   {
+    "name": "Greater Miami Chapter of NIGP Inc",
+    "id": null
+   },
+   {
+    "name": "Village of Biscayne",
+    "id": null
+   },
+   {
+    "name": "Shalom El Corporation",
+    "id": null
+   },
+   {
+    "name": "Metropolitan Community College",
+    "id": "gov_mo_metropolitan-community-college"
+   },
+   {
+    "name": "Pennington County Sheriff's Office",
+    "id": null
+   },
+   {
+    "name": "City of St Petersburg",
+    "id": "gov_fl_st-petersburg"
+   },
+   {
+    "name": "Washburn University",
+    "id": "gov_ks_washburn-university"
+   },
+   {
+    "name": "Coconut Grove Business Improvement District",
+    "id": null
+   },
+   {
+    "name": "Washoe County",
+    "id": "gov_nv_washoe-county"
+   },
+   {
+    "name": "Kristi House Inc",
+    "id": null
+   },
+   {
+    "name": "Council for Entrepreneurial Development",
+    "id": null
+   },
+   {
+    "name": "City of Fort Smith",
+    "id": "gov_ar_ft-smith"
+   },
+   {
+    "name": "Lincoln County Sheriff's Office",
+    "id": null
+   },
+   {
+    "name": "State of Mississippi",
+    "id": "gov_ms_state-of-mississippi"
+   },
+   {
+    "name": "Putman County Board of Commissioners",
+    "id": "gov_fl_putnam-county"
+   },
+   {
+    "name": "University of Nebraska Medical Center",
+    "id": "gov_ne_university-of-nebraska-medical-center"
+   },
+   {
+    "name": "Howard County, MD",
+    "id": "gov_md_howard-county"
+   },
+   {
+    "name": "Baltimore County, MD",
+    "id": "gov_md_baltimore-county"
+   },
+   {
+    "name": "City of South Miami",
+    "id": "gov_fl_south-miami"
+   },
+   {
+    "name": "City of Miramar",
+    "id": "gov_fl_miramar"
+   },
+   {
+    "name": "City of West Palm Beach",
+    "id": "gov_fl_west-palm-beach"
+   },
+   {
+    "name": "Claiborne Parish Sheriff's Office",
+    "id": null
+   },
+   {
+    "name": "STEPS in the Right Direction Inc",
+    "id": null
+   },
+   {
+    "name": "Optimist Club of Ives Estates",
+    "id": null
+   },
+   {
+    "name": "Regis House Inc",
+    "id": null
+   },
+   {
+    "name": "Dade County Bar Assoc - Legal Aid",
+    "id": null
+   },
+   {
+    "name": "Community AIDS Resource DBA Care Resources",
+    "id": null
+   },
+   {
+    "name": "Hispanic Coalition Corp",
+    "id": null
+   },
+   {
+    "name": "North Miami Foundation for Senior Citizens",
+    "id": null
+   },
+   {
+    "name": "South Florida Youth Symphony",
+    "id": null
+   },
+   {
+    "name": "City of Pineville",
+    "id": "gov_la_pineville"
+   },
+   {
+    "name": "Town of Orange Park",
+    "id": "gov_fl_orange-park"
+   },
+   {
+    "name": "Minnehaha County",
+    "id": "gov_sd_minnehaha-county"
+   },
+   {
+    "name": "State of Iowa",
+    "id": "gov_ia_state-of-iowa"
+   },
+   {
+    "name": "City of Palm Beach Gardens",
+    "id": "gov_fl_palm-beach-gardens"
+   },
+   {
+    "name": "East Coast Water Control District",
+    "id": null
+   },
+   {
+    "name": "Barry University",
+    "id": null
+   },
+   {
+    "name": "Town of Cutler Bay",
+    "id": "gov_fl_cutler-bay"
+   },
+   {
+    "name": "City of Doral",
+    "id": "gov_fl_doral"
+   },
+   {
+    "name": "FL Dept of Transportation",
+    "id": "gov_fl_fl-department-of-transportation"
+   },
+   {
+    "name": "City of Tarpon Springs",
+    "id": "gov_fl_tarpon-springs"
+   },
+   {
+    "name": "The Bricc Arts Project, Inc",
+    "id": null
+   },
+   {
+    "name": "Miami-Dade Sports Commission",
+    "id": null
+   },
+   {
+    "name": "Sarasota County",
+    "id": "gov_fl_sarasota-county"
+   },
+   {
+    "name": "Broward County of BOCC",
+    "id": "gov_fl_broward-county"
+   },
+   {
+    "name": "Village Center Community Development District",
+    "id": "gov_fl_village-center-community-development-district"
+   },
+   {
+    "name": "City of Stuart",
+    "id": "gov_fl_stuart"
+   },
+   {
+    "name": "Jacksonville Housing Authority",
+    "id": "gov_fl_jacksonville-housing-authority"
+   },
+   {
+    "name": "Broward County Sheriff's Office",
+    "id": "gov_fl_broward-sheriff-s-office"
+   },
+   {
+    "name": "Town of Miami Lakes",
+    "id": "gov_fl_miami-lakes"
+   },
+   {
+    "name": "Broward College",
+    "id": "gov_fl_broward-college"
+   },
+   {
+    "name": "Dept. of Health - Lee County Purchasing",
+    "id": null
+   },
+   {
+    "name": "City of Hialeah",
+    "id": "gov_fl_hialeah"
+   },
+   {
+    "name": "Collier County Board of County Commissioners",
+    "id": "gov_fl_collier-county-board-of-county-commissioners"
+   },
+   {
+    "name": "City of Zephyrhills",
+    "id": "gov_fl_zephyrhills"
+   },
+   {
+    "name": "University of West Florida",
+    "id": "gov_fl_university-of-west-florida"
+   },
+   {
+    "name": "Family Christian Association of America, Inc.",
+    "id": null
+   },
+   {
+    "name": "Foster Care Review, Inc.",
+    "id": null
+   },
+   {
+    "name": "City of Hollywood",
+    "id": "gov_fl_hollywood"
+   },
+   {
+    "name": "City of Jacksonville Beach",
+    "id": "gov_fl_jacksonville-beach"
+   },
+   {
+    "name": "Village of El Portal",
+    "id": "gov_fl_el-portal"
+   },
+   {
+    "name": "University of South Florida St. Petersburg",
+    "id": null
+   },
+   {
+    "name": "County of Volusia",
+    "id": "gov_fl_volusia-county"
+   },
+   {
+    "name": "Vizcaya Museum and Gardens Trust, Inc.",
+    "id": null
+   },
+   {
+    "name": "Greater Orlando Aviation Authority",
+    "id": "gov_fl_greater-orlando-aviation-authority"
+   },
+   {
+    "name": "County of Santa Clara California",
+    "id": "gov_ca_santa-clara-county"
+   },
+   {
+    "name": "Canaveral Port Authority",
+    "id": "gov_fl_canaveral-port-authority"
+   },
+   {
+    "name": "Seacoast Utility Authority",
+    "id": "gov_fl_seacoast-utility-authority"
+   },
+   {
+    "name": "City of Treasure Island",
+    "id": "gov_fl_treasure-island"
+   },
+   {
+    "name": "Sand Hills Volunteer Fire Department",
+    "id": null
+   },
+   {
+    "name": "City of Hallandale Beach",
+    "id": "gov_fl_hallandale-beach"
+   },
+   {
+    "name": "Town of Davie",
+    "id": "gov_fl_davie"
+   },
+   {
+    "name": "Fruits of Charity",
+    "id": null
+   },
+   {
+    "name": "City of Pompano Beach",
+    "id": "gov_fl_pompano-beach"
+   },
+   {
+    "name": "Miami Parking Authority",
+    "id": "gov_fl_miami-parking-authority"
+   },
+   {
+    "name": "North Bay Village",
+    "id": "gov_fl_north-bay-village"
+   },
+   {
+    "name": "Jewish Community Services of South Florida",
+    "id": null
+   },
+   {
+    "name": "Boulder City",
+    "id": "gov_nv_boulder-city"
+   },
+   {
+    "name": "Okeechobee County",
+    "id": "gov_fl_okeechobee-county"
+   },
+   {
+    "name": "Broward County Schools",
+    "id": "gov_fl_broward-county-public-schools"
+   },
+   {
+    "name": "City of Lake Worth",
+    "id": "gov_fl_lake-worth-beach"
+   },
+   {
+    "name": "City of Coral Springs",
+    "id": "gov_fl_coral-springs"
+   },
+   {
+    "name": "City of New Port Richey",
+    "id": "gov_fl_new-port-richey"
+   },
+   {
+    "name": "City of Florida City",
+    "id": "gov_fl_florida-city"
+   },
+   {
+    "name": "Village of Key Biscayne",
+    "id": "gov_fl_key-biscayne"
+   },
+   {
+    "name": "Town of Lantana",
+    "id": "gov_fl_lantana"
+   },
+   {
+    "name": "City of St. Augustine",
+    "id": "gov_fl_st-augustine"
+   },
+   {
+    "name": "Englewood Water District",
+    "id": "gov_fl_englewood-water-district"
+   },
+   {
+    "name": "Winter Park Housing Authority",
+    "id": "gov_fl_winter-park-housing-authority"
+   },
+   {
+    "name": "City of Oakland Park",
+    "id": "gov_fl_oakland-park"
+   },
+   {
+    "name": "South Florida Water Management District",
+    "id": "gov_fl_south-florida-water-management-district"
+   },
+   {
+    "name": "City of Peoria, Arizona",
+    "id": "gov_az_peoria"
+   }
+  ]
  }
 }

@@ -1,0 +1,202 @@
+{
+ "id": "gov_tx_galveston-county",
+ "agency": "Galveston County",
+ "state": "TX",
+ "entity": "county",
+ "read_on": "2026-12-26",
+ "docs": [
+  {
+   "id": "36fc6b5a",
+   "label": "Galveston County Purchasing Policy",
+   "url": "https://www.galvestoncountytx.gov/home/showpublisheddocument/28733/638925102302300000",
+   "file": null,
+   "sha": "",
+   "chars": 0,
+   "dated": "not found",
+   "read_on": "2026-12-26",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  }
+ ],
+ "rules": [
+  {
+   "id": "bc76583924",
+   "about": "amount",
+   "does": "requires",
+   "name": "No-quote limit",
+   "says": null,
+   "quote": "No formal quotations are required.",
+   "lead": null,
+   "cite": "6.6",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "36fc6b5a",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "2963eb4c78",
+   "about": "amount",
+   "does": "requires",
+   "name": "Quotes",
+   "says": null,
+   "quote": "A minimum of two written quotations must be obtained.",
+   "lead": null,
+   "cite": "6.6",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "36fc6b5a",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "4c26a37d3d",
+   "about": "amount",
+   "does": "requires",
+   "name": "Quotes",
+   "says": null,
+   "quote": "A minimum of three written quotations must be obtained.",
+   "lead": null,
+   "cite": "6.6",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "36fc6b5a",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "bf88394e2a",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "Formal sealed competitive procurement",
+   "lead": null,
+   "cite": "6.6",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "36fc6b5a",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "b58a514905",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "Final acceptance or rejection of the Purchasing Agent's recommendation rests solely with the Commissioners Court.",
+   "lead": null,
+   "cite": null,
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "36fc6b5a",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "018ad84a28",
+   "about": "exempt",
+   "does": "exempts",
+   "name": "Exceptions",
+   "says": null,
+   "quote": "Exceptions to competitive bidding may be granted only upon application by the Purchasing Agent.",
+   "lead": null,
+   "cite": null,
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "36fc6b5a",
+   "review": null,
+   "seen_on": "2026-12-26"
+  }
+ ],
+ "wanted": [
+  {
+   "kind": "manual",
+   "name": "Purchasing policy or manual",
+   "status": "read",
+   "url": "https://www.galvestoncountytx.gov/home/showpublisheddocument/28733/638925102302300000",
+   "why": null
+  },
+  {
+   "kind": "code",
+   "name": "Court or board orders on purchasing",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "signers",
+   "name": "Who can sign and approve, by amount",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "coop",
+   "name": "The vote or agreement to use each co-op",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "grants",
+   "name": "Rules for spending federal grants",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "card",
+   "name": "Purchasing card policy",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  }
+ ]
+}

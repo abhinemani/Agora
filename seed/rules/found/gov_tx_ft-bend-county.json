@@ -1,0 +1,175 @@
+{
+ "id": "gov_tx_ft-bend-county",
+ "agency": "Fort Bend County",
+ "state": "TX",
+ "entity": "county",
+ "read_on": "2026-12-26",
+ "docs": [
+  {
+   "id": "951a3a01",
+   "label": "Purchasing Manual (version sent to Commissioners Court July 6, 2021)",
+   "url": "https://agendalink.fortbendcountytx.gov/docs/2021/CCTR/20210706_3518/46148%5Fpurchasing%5Fmanual%2E7%2E6%2E21%2Epdf",
+   "file": "tx-fort-bend-county-purchasing-manual.pdf",
+   "sha": "d803300fb5176d08",
+   "chars": 119253,
+   "dated": "July 6, 2021 (marked pending court approval)",
+   "read_on": "2026-12-26",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  }
+ ],
+ "rules": [
+  {
+   "id": "483a2fa172",
+   "about": "amount",
+   "does": "requires",
+   "name": "No-quote limit",
+   "says": null,
+   "quote": "Micro-purchases may be awarded without soliciting competitive quotations",
+   "lead": null,
+   "cite": "9.4.3(a), page 13",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [],
+   "doc": "951a3a01",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "adf03c3164",
+   "about": "amount",
+   "does": "requires",
+   "name": "Quotes",
+   "says": null,
+   "quote": "price or rate quotations must be obtained from an adequate number of qualified sources",
+   "lead": null,
+   "cite": "9.4.3(b), page 13",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [],
+   "doc": "951a3a01",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "d1a7924894",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "Total must not exceed $50,000 (bid limit).",
+   "lead": null,
+   "cite": "5.2.2.3, page 6",
+   "amount": {
+    "from": null,
+    "above": false,
+    "to": 50000,
+    "through": true
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [],
+   "doc": "951a3a01",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "104c4bfbba",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "Seek Commissioners Court authorization to advertise for sealed competitive bids, requests for proposals",
+   "lead": null,
+   "cite": "9.2.1, page 9",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [],
+   "doc": "951a3a01",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "14a9786781",
+   "about": "fit",
+   "does": "adds",
+   "name": "Federal money",
+   "says": null,
+   "quote": "Any solicitations utilizing Federal funds other than FTA shall follow the process detailed in Section 9.2",
+   "lead": null,
+   "cite": "9.4, page 10",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": true,
+   "things": [],
+   "doubts": [],
+   "doc": "951a3a01",
+   "review": null,
+   "seen_on": "2026-12-26"
+  }
+ ],
+ "wanted": [
+  {
+   "kind": "manual",
+   "name": "Purchasing policy or manual",
+   "status": "read",
+   "url": "https://agendalink.fortbendcountytx.gov/docs/2021/CCTR/20210706_3518/46148%5Fpurchasing%5Fmanual%2E7%2E6%2E21%2Epdf",
+   "why": null
+  },
+  {
+   "kind": "code",
+   "name": "Court or board orders on purchasing",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "signers",
+   "name": "Who can sign and approve, by amount",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "coop",
+   "name": "The vote or agreement to use each co-op",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "grants",
+   "name": "Rules for spending federal grants",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "card",
+   "name": "Purchasing card policy",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  }
+ ]
+}

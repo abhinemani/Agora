@@ -48,7 +48,7 @@ export const RULE_LIMIT_CASES: Case[] = [
   {
     id: "limits.guard.elsewhere",
     task: "rules_read",
-    title: "Governments outside the three metros, and four states' own agencies, answer from what was read, and say what wasn't",
+    title: "Governments outside the first metros, and four states' own agencies, answer from what was read, and say what wasn't",
     canned: {},
     run: async () => {
       const head = (name: string, state: string, entity: EntityType = "municipality") => {
@@ -80,6 +80,39 @@ export const RULE_LIMIT_CASES: Case[] = [
       is<S>("no other state's government of the same name to borrow these rules", (v) => v.sameName === "unread,unread,unread"),
       is<S>("a limit for each state's own agencies", (v) => /no bid up to \$5,000/.test(v.wisconsin!) && [v.alaska, v.connecticut].every((x) => /Over \$100,000, it asks for a formal bid/.test(x!))),
       is<S>("a source and a quote behind every line", (v) => v.unsourced === "" && v.unlisted === ""),
+    ],
+  },
+  {
+    id: "limits.guard.new-metros",
+    task: "rules_read",
+    title: "Houston, Los Angeles, Chicago, Atlanta and Miami answer from their own governments' rules, and a namesake never borrows them",
+    canned: {},
+    run: async () => {
+      const at = (name: string, state: string, entity: EntityType = "municipality") => lines(ladderOf({ asker: named(name, state, entity)!, ...LOOK }));
+      return {
+        houston: at("City of Houston", "TX"),
+        angeles: at("City of Los Angeles", "CA"),
+        pasadena: at("City of Pasadena", "CA"),
+        namesake: at("City of Pasadena", "TX"),
+        chicago: at("City of Chicago", "IL"),
+        dekalb: at("DeKalb County", "GA", "county"),
+        illinois: String(heldPolicy({ name: "DeKalb County", state: "IL" })?.agency),
+        miami: at("City of Miami", "FL"),
+        frisco: at("Frisco Independent School District", "TX", "school_district"),
+        plural: heldPolicy({ name: "Los Angeles County Sanitation Districts", state: "CA" })?.entity ?? "unread",
+        ids: LOCAL_POLICIES.flatMap((p) => p.rules.map((r) => r.id)).filter((id, i, all) => all.indexOf(id) !== i).join(),
+        unsourced: LOCAL_POLICIES.filter((p) => p.metro && p.agency !== "City of McKinney").flatMap((p) => p.rules).filter((r) => !r.quote || !r.source.url?.startsWith("http")).map((r) => r.id).join(),
+      };
+    },
+    expect: [
+      is<S>("Houston: none to $3,000, three quotes to $100,000, then a bid, with the council from $50,000", (v) => /^Up to \$3,000: No quotes needed/.test(v.houston!) && /Over \$50,000, up to \$100,000: Three quotes \(local, City council\)/.test(v.houston!) && /Over \$100,000: A formal bid/.test(v.houston!)),
+      is<S>("no bid line claimed for the City of Los Angeles, whose code nobody has read", (v) => !/formal bid/.test(v.angeles!) && /unread/.test(v.angeles!)),
+      is<S>("Pasadena in California has its own figures, and Pasadena in Texas has only the state's", (v) => /From \$75,000, up to \$250,000: A formal bid/.test(v.pasadena!) && /\(state,/.test(v.namesake!) && !/local/.test(v.namesake!)),
+      is<S>("Chicago's bid line is $250,000, and Miami's is $25,000", (v) => /Over \$250,000: A formal bid \(local/.test(v.chicago!) && /Over \$25,000: A formal bid \(local/.test(v.miami!)),
+      is<S>("DeKalb County, Georgia: three quotes, then five, then a bid, and nothing lent to the one in Illinois", (v) => /under \$25,000: Three quotes/.test(v.dekalb!) && /up to \$50,000: Five quotes/.test(v.dekalb!) && v.illinois === "undefined"),
+      is<S>("Frisco ISD's handbook, with its board from $100,000", (v) => /\$100,000 or more: A formal bid \(state\+local, Board of trustees\)/.test(v.frisco!)),
+      is<S>("a group of districts isn't taken for a county", (v) => v.plural === "special_district"),
+      is<S>("one id for each rule, and a quote and a link behind it", (v) => v.ids === "" && v.unsourced === ""),
     ],
   },
   {
@@ -281,7 +314,7 @@ export const RULE_LIMIT_CASES: Case[] = [
       is<S>("New Jersey's higher limit is said to be a second one, and its own law asks for quotes before a grant does", (v) => /Above that, New Jersey law does/.test(v.jerseyCity!) && /higher limit too, \$53,000\. Only with a qualified/.test(v.jerseyCity!)),
       is<S>("a saved agency finds its own rules by name, and a university gets no answer", (v) => v.cityName === "tx.city-of-dallas" && v.university === "null"),
       is<S>("every state and kind has an unbroken list of amounts", (v) => v.broken === "" && v.gaps === ""),
-      is<S>("each metro's read governments are found in its list", (v) => v.metros === "Dallas–Fort Worth 35 35 true; Denver 36 36 true; Phoenix 19 19 true"),
+      is<S>("each metro's read governments are found in its list", (v) => v.metros === "Dallas–Fort Worth 37 37 true; Denver 37 37 true; Phoenix 21 21 true; Houston 30 30 true; Los Angeles 28 28 true; Chicago 21 21 true; Atlanta 20 20 true; Miami 23 23 true"),
       is<S>("one purchase names the layer that decides", (v) => v.decides === "local, state+local, federal, state"),
       is<S>("an architect is chosen on qualifications, not sent to a bid", (v) => v.architect === "Not on price alone"),
     ],
@@ -434,7 +467,7 @@ export const RULE_LIMIT_CASES: Case[] = [
     run: async () => {
       const roof = (total: number, on: string) => `${fitOf(TACOMA, "roof replacement", total, "wa-works-roster", on)?.fit}/${ask(TACOMA, "roof replacement", total, {}, on).kind}`;
       const buffalo = gov("City of Buffalo", "NY");
-      const miami = gov("City of Miami", "FL");
+      const orlando = gov("City of Orlando", "FL");
       return {
         before: roof(400_000, "2026-12-31"),
         after: roof(400_000, "2027-01-01"),
@@ -443,8 +476,8 @@ export const RULE_LIMIT_CASES: Case[] = [
         next: fitOf(TACOMA, "roof replacement", 100_000, "wa-works-roster")?.asks ?? "",
         nyNow: fitOf(buffalo, "office chairs", 5_000, "ny-piggyback", "2027-06-30")?.fit,
         nyLater: fitOf(buffalo, "office chairs", 5_000, "ny-piggyback", "2027-07-01")?.why,
-        indexed: `${fitOf(miami, "roof replacement", 400_000, "fl-small-works")?.fit}/${ask(miami, "roof replacement", 400_000).answer}`,
-        far: fitOf(miami, "roof replacement", 3_000_000, "fl-small-works")?.fit,
+        indexed: `${fitOf(orlando, "roof replacement", 400_000, "fl-small-works")?.fit}/${ask(orlando, "roof replacement", 400_000).answer}`,
+        far: fitOf(orlando, "roof replacement", 3_000_000, "fl-small-works")?.fit,
       };
     },
     expect: [

@@ -1,0 +1,231 @@
+{
+ "id": "gov_tx_galveston",
+ "agency": "City of Galveston",
+ "state": "TX",
+ "entity": "municipality",
+ "read_on": "2026-12-26",
+ "docs": [
+  {
+   "id": "030d2964",
+   "label": "City of Galveston Purchasing Policy",
+   "url": "https://galvestontx.gov/DocumentCenter/View/18367/Purchasing-Policy-Updated-for-2024",
+   "file": "tx-galveston-purchasing-policy.pdf",
+   "sha": "186b87c2c5fefb75",
+   "chars": 127912,
+   "dated": "Revised December 21, 2023",
+   "read_on": "2026-12-26",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  }
+ ],
+ "rules": [
+  {
+   "id": "6e28965652",
+   "about": "amount",
+   "does": "requires",
+   "name": "No-quote limit",
+   "says": null,
+   "quote": "Quotes are recommended, but not required for this threshold.",
+   "lead": null,
+   "cite": "page 20",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [],
+   "doc": "030d2964",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "dac0bbea85",
+   "about": "amount",
+   "does": "requires",
+   "name": "Quotes",
+   "says": null,
+   "quote": "Requires three quotes obtained by user department via email, telephone.",
+   "lead": null,
+   "cite": "page 20",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "These words aren't in the copy Agora keeps."
+   ],
+   "doc": "030d2964",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "cdbc8afcb4",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "Notice to bidders must be publicly advertised in the newspaper for two (2) consecutive weeks",
+   "lead": null,
+   "cite": "page 23",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [],
+   "doc": "030d2964",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "bc90ca2872",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "City Council must approve all purchases $15,001 and over, even if the purchase is exempt from sealed bids/proposals.",
+   "lead": null,
+   "cite": "page 21",
+   "amount": {
+    "from": 15001,
+    "above": false,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [],
+   "doc": "030d2964",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "139391d7d9",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "The City of Galveston belongs to several different Purchasing Cooperatives.",
+   "lead": null,
+   "cite": "page 24",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [],
+   "doc": "030d2964",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "3584634175",
+   "about": "exempt",
+   "does": "exempts",
+   "name": "Exceptions",
+   "says": null,
+   "quote": "Texas Local Government Code Section 252.022 exempts certain items from competitive bidding.",
+   "lead": null,
+   "cite": "page 12",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [],
+   "doc": "030d2964",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "9c1da6d7dd",
+   "about": "fit",
+   "does": "adds",
+   "name": "Federal money",
+   "says": null,
+   "quote": "Departments shall perform price/cost analysis on all federal funded sole source purchases prior to the purchase",
+   "lead": null,
+   "cite": "page 22",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": true,
+   "things": [],
+   "doubts": [],
+   "doc": "030d2964",
+   "review": null,
+   "seen_on": "2026-12-26"
+  }
+ ],
+ "wanted": [
+  {
+   "kind": "manual",
+   "name": "Purchasing policy or manual",
+   "status": "read",
+   "url": "https://galvestontx.gov/DocumentCenter/View/18367/Purchasing-Policy-Updated-for-2024",
+   "why": null
+  },
+  {
+   "kind": "code",
+   "name": "City code and charter on purchasing",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "signers",
+   "name": "Who can sign and approve, by amount",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "coop",
+   "name": "The vote or agreement to use each co-op",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "grants",
+   "name": "Rules for spending federal grants",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "card",
+   "name": "Purchasing card policy",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "page:399eee1d",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://www.galvestontx.gov/ArchiveCenter/ViewFile/Item/2381",
+   "why": "Save by hand. Found by search, not read. The site limits automated reading in places"
+  },
+  {
+   "kind": "page:8ec5db19",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://www.galvestontx.gov/ArchiveCenter/ViewFile/Item/2578",
+   "why": "Save by hand. Found by search, not read. The site limits automated reading in places"
+  }
+ ]
+}

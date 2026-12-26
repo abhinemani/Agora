@@ -13498,7 +13498,7 @@
    },
    "local": {
     "status": "read",
-    "read_on": "2026-12-25",
+    "read_on": "2026-12-26",
     "looked_on": null,
     "found": null
    },
@@ -13510,7 +13510,7 @@
      "set_by": [
       "local"
      ],
-     "approver": null
+     "approver": "Town manager or designee"
     },
     {
      "amount": "Over $10,000, up to $50,000",
@@ -13519,7 +13519,7 @@
      "set_by": [
       "local"
      ],
-     "approver": null
+     "approver": "Town manager or designee"
     },
     {
      "amount": "Over $50,000, up to $75,000",
@@ -13528,7 +13528,7 @@
      "set_by": [
       "local"
      ],
-     "approver": null
+     "approver": "Town manager or designee"
     },
     {
      "amount": "Over $75,000, up to $100,000",
@@ -13553,15 +13553,28 @@
     {
      "id": "policy:qck-small",
      "topic": "amount",
-     "text": "Up to $10,000, the town can pick a vendor directly.",
+     "text": "Up to $10,000 in a year, the town can buy directly from a vendor it judges the best value.",
      "from": null,
      "above": false,
      "quotes": null,
      "approver": null,
-     "quote": "Direct Select",
+     "quote": "Procurements of a single commodity or service valued at $10,000 or less are micro procurements and may be purchased directly based on best value",
      "cite": null,
-     "url": "https://www.queencreekaz.gov/government/finance/procurement/procurement-process",
-     "read": "once"
+     "url": "https://www.queencreekaz.gov/home/showpublisheddocument/40220/638833570838300000",
+     "read": "checked"
+    },
+    {
+     "id": "policy:qck-manager",
+     "topic": "approve",
+     "text": "The town manager or a designee signs contracts of $75,000 or less.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "Town manager or designee",
+     "quote": "All contracts and agreements $75,000 or less shall be signed by the Town Manager or designee.",
+     "cite": null,
+     "url": "https://www.queencreekaz.gov/home/showpublisheddocument/40220/638833570838300000",
+     "read": "checked"
     },
     {
      "id": "policy:qck-coop",
@@ -13571,49 +13584,49 @@
      "above": false,
      "quotes": null,
      "approver": null,
-     "quote": "must review and approve all Cooperative Purchasing arrangements before they are used",
+     "quote": "The Purchasing Agent and or designee must review and approve all Cooperative Purchasing arrangements before they are used.",
      "cite": null,
      "url": "https://www.queencreekaz.gov/home/showpublisheddocument/40220/638833570838300000",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:qck-quotes",
      "topic": "amount",
-     "text": "Over $10,000 and up to $50,000, the town gets at least three written quotes.",
+     "text": "Over $10,000 and up to $50,000, the town gets at least three written quotes. Emailed, catalog and online prices count.",
      "from": 10000,
      "above": true,
      "quotes": 3,
      "approver": null,
-     "quote": "Minimum Three Written Quotes",
+     "quote": "A minimum of three quotes must be obtained to satisfy this requirement.",
      "cite": null,
-     "url": "https://www.queencreekaz.gov/government/finance/procurement/procurement-process",
-     "read": "once"
+     "url": "https://www.queencreekaz.gov/home/showpublisheddocument/40220/638833570838300000",
+     "read": "checked"
     },
     {
      "id": "policy:qck-compete",
      "topic": "amount",
-     "text": "Over $50,000 and up to $100,000, the town uses what it calls a procurement competitive quote. The page doesn't say how many.",
+     "text": "Over $50,000 and up to $100,000, purchasing staff post a request for quotes or proposals on the town's bidding site. The policy doesn't say how many.",
      "from": 50000,
      "above": true,
      "quotes": null,
      "approver": null,
-     "quote": "Procurement Competitive Quote",
+     "quote": "Procurements valued between $50,001 - $100,000 may be made by Request for Quote or Request for Proposal in accordance with this section.",
      "cite": null,
-     "url": "https://www.queencreekaz.gov/government/finance/procurement/procurement-process",
-     "read": "once"
+     "url": "https://www.queencreekaz.gov/home/showpublisheddocument/40220/638833570838300000",
+     "read": "checked"
     },
     {
      "id": "policy:qck-council",
      "topic": "approve",
-     "text": "The town council approves over $75,000, and anything not in the budget. The town manager signs below that.",
+     "text": "The town council approves over $75,000, and anything not in the budget.",
      "from": 75000,
      "above": true,
      "quotes": null,
      "approver": "Town council",
-     "quote": "greater than $75,000",
+     "quote": "all contracts and agreements greater than $75,000 shall be approved by Town Council and signed by the Mayor or designee.",
      "cite": null,
      "url": "https://www.queencreekaz.gov/home/showpublisheddocument/40220/638833570838300000",
-     "read": "once"
+     "read": "checked"
     },
     {
      "id": "policy:qck-formal",
@@ -13623,10 +13636,10 @@
      "above": true,
      "quotes": null,
      "approver": null,
-     "quote": "Formal Solicitation",
+     "quote": "All Town Contracts greater than $100,001 shall be awarded by competitive sealed bidding except as noted in sections 1-103, 1-104, and 3-104.",
      "cite": null,
-     "url": "https://www.queencreekaz.gov/government/finance/procurement/procurement-process",
-     "read": "once"
+     "url": "https://www.queencreekaz.gov/home/showpublisheddocument/40220/638833570838300000",
+     "read": "checked"
     }
    ],
    "disagreements": [],
@@ -13739,17 +13752,17 @@
    },
    "documents": [
     {
-     "label": "Town of Queen Creek Procurement Process page",
-     "url": "https://www.queencreekaz.gov/government/finance/procurement/procurement-process",
-     "dated": null,
-     "saved_as": "research/documents/phoenix/town-of-queen-creek-procurement-process-town-web-page.html",
-     "read": "once"
-    },
-    {
      "label": "Town of Queen Creek Procurement Policy",
      "url": "https://www.queencreekaz.gov/home/showpublisheddocument/40220/638833570838300000",
      "dated": "June 1, 2024",
      "saved_as": "research/documents/phoenix/town-of-queen-creek-town-of-queen-creek-procurement-policy.pdf",
+     "read": "checked"
+    },
+    {
+     "label": "Procurement Process (town web page)",
+     "url": "https://www.queencreekaz.gov/government/finance/procurement/procurement-process",
+     "dated": "No date shown; stored copy, date unknown",
+     "saved_as": "research/documents/phoenix/town-of-queen-creek-procurement-process-town-web-page.html",
      "read": "once"
     },
     {
@@ -13766,7 +13779,6 @@
    },
    "notes": [],
    "missing": [
-    "Who signs at $75,000 or less. The research read the policy as leaving it to the town manager.",
     "Whether the council's vote over $75,000 also covers a co-op purchase. Agora reads the policy as saying it does.",
     "Another page to save by hand. site's robots file could not be fetched, so not opened; the town's main procurement page"
    ],
@@ -15777,7 +15789,10 @@
   {
    "id": "gov_az_deer-valley-usd-97",
    "name": "Deer Valley Unified School District 97",
-   "also_called": [],
+   "also_called": [
+    "Deer Valley Unified School District",
+    "Deer Valley USD 97"
+   ],
    "jurisdiction": {
     "state": "AZ",
     "kind": "school_district",
@@ -15786,27 +15801,46 @@
     "people": 32837
    },
    "local": {
-    "status": "checking",
-    "read_on": null,
-    "looked_on": "2026-12-26",
-    "found": "The research read the district's March 2023 guideline as asking for three written quotes from $10,000 and sealed bids from $100,000. Its words weren't copied. The state's own start for three quotes rose to $15,000 on July 1, 2026, so ask which figure the district uses."
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
    },
    "limits": [
     {
-     "amount": "Under $15,000",
+     "amount": "Under $10,000",
      "from": 0,
-     "needs": "No state bid",
+     "needs": "No quotes needed",
      "set_by": [
-      "state"
+      "local"
      ],
      "approver": null
     },
     {
-     "amount": "From $15,000, up to $100,000",
-     "from": 15000,
-     "needs": "3 quotes",
+     "amount": "From $10,000, under $15,000",
+     "from": 10000,
+     "needs": "Three quotes",
      "set_by": [
-      "state"
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "From $15,000, under $100,000",
+     "from": 15000,
+     "needs": "Three quotes",
+     "set_by": [
+      "state",
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Exactly $100,000",
+     "from": 100000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
      ],
      "approver": null
     },
@@ -15815,12 +15849,40 @@
      "from": 100000,
      "needs": "A formal bid",
      "set_by": [
-      "state"
+      "state",
+      "local"
      ],
      "approver": null
     }
    ],
-   "local_rules": [],
+   "local_rules": [
+    {
+     "id": "policy:dvs-quotes",
+     "topic": "amount",
+     "text": "From $10,000 and under $100,000, the district asks at least three vendors for written quotes. It counts what the whole district spends on similar items in a year.",
+     "from": 10000,
+     "above": false,
+     "quotes": 3,
+     "approver": null,
+     "quote": "Written price quotations will be requested from at least three vendors for expenditures of at least $10,000 but less than $100,000.",
+     "cite": null,
+     "url": "https://portal.dvusd.org/cms/browser/file/secure/45022",
+     "read": "checked"
+    },
+    {
+     "id": "policy:dvs-formal",
+     "topic": "amount",
+     "text": "At $100,000 or more, the district takes sealed bids or proposals. It counts what the whole district spends on similar items in a year.",
+     "from": 100000,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Sealed bids or proposals will be requested for expenditures of $100,000 or more. The above thresholds are based on the annual cumulative amount of similar items purchased by the entire district.",
+     "cite": null,
+     "url": "https://portal.dvusd.org/cms/browser/file/secure/45022",
+     "read": "checked"
+    }
+   ],
    "disagreements": [],
    "coops": [
     {
@@ -15903,18 +15965,18 @@
    },
    "documents": [
     {
+     "label": "Deer Valley Unified School District, purchasing guideline",
+     "url": "https://portal.dvusd.org/cms/browser/file/secure/45022",
+     "dated": "March 7, 2023",
+     "saved_as": "research/documents/phoenix/deer-valley-unified-school-district-administrative-guideline-purchasing-and-requisitions.pdf",
+     "read": "checked"
+    },
+    {
      "label": "USFR Compliance Questionnaire for fiscal year 2021 (auditor's checklist posted by the district)",
      "url": "https://resources.finalsite.net/images/v1733168455/dvusdorg/avleugo4syc3gz4ipwmg/DeerValleyUSDUSFRCQ211.pdf",
      "dated": "Fiscal year ended June 30, 2021",
      "saved_as": "seed/rules/source/az-deer-valley-usfr-questionnaire-2021.pdf",
      "read": "once"
-    },
-    {
-     "label": "Its purchasing page",
-     "url": "https://portal.dvusd.org/cms/browser/file/secure/45022",
-     "dated": null,
-     "saved_as": "research/documents/phoenix/deer-valley-unified-school-district-administrative-guideline-purchasing-and-requisitions.pdf",
-     "read": "not_opened"
     },
     {
      "label": "Another page to save by hand",
@@ -15935,15 +15997,15 @@
     "passages": 5,
     "file": "seed/rules/found/gov_az_deer-valley-usd-97.json"
    },
-   "notes": [],
+   "notes": [
+    "The guideline is from March 2023. The state's own start for three quotes rose from $10,000 to $15,000 on July 1, 2026. The district's lower figure decides until it changes it."
+   ],
    "missing": [
-    "Deer Valley Unified School District 97's purchasing page. The research read the district's March 2023 guideline as asking for three written quotes from $10,000 and sealed bids from $100,000. Its words weren't copied. The state's own start for three quotes rose to $15,000 on July 1, 2026, so ask which figure the district uses.",
-    "Board policy on purchasing. Nothing turned up on the agency's own site or in its published code.",
-    "Who can sign and approve, by amount. Nothing turned up on the agency's own site or in its published code.",
-    "The vote or agreement to use each co-op. Nothing turned up on the agency's own site or in its published code.",
-    "Rules for spending federal grants. Nothing turned up on the agency's own site or in its published code.",
-    "Purchasing card policy. Nothing turned up on the agency's own site or in its published code.",
+    "What a purchase under $10,000 needs.",
+    "Who approves.",
+    "The district's rule on co-ops.",
     "Another page to save by hand. the district's policy manual shows only 'Loading' to the reader; a person can open section D (DJ, DJE, DJG)",
+    "Another page to save by hand. an administrative guideline; the site's robots file bars Claude, so it was skipped",
     "Another page to save by hand. Finance and Accounting Handbook; the site's robots file bars Claude, so it was skipped"
    ],
    "law": {

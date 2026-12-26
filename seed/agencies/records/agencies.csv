@@ -3008,7 +3008,7 @@ Dallas–Fort Worth,TX,City of Blue Ridge,municipality,1248,not_looked,0,TX muni
 Dallas–Fort Worth,TX,City of Boyd,municipality,2202,not_looked,0,TX municipality,Sourcewell; BuyBoard; HGACBuy; Tarrant County Cooperative Purchasing Program,gov_tx_boyd
 Dallas–Fort Worth,TX,City of Briaroaks,municipality,516,not_looked,0,TX municipality,Sourcewell,gov_tx_briaroaks
 Dallas–Fort Worth,TX,City of Bridgeport,municipality,6763,not_looked,0,TX municipality,Sourcewell; BuyBoard; HGACBuy; TXShare; Tarrant County Cooperative Purchasing Program,gov_tx_bridgeport
-Dallas–Fort Worth,TX,City of Burleson,municipality,56253,not_found,0,TX municipality,BuyBoard; HGACBuy; Tarrant County Cooperative Purchasing Program; Sourcewell; TXShare,gov_tx_burleson
+Dallas–Fort Worth,TX,City of Burleson,municipality,56253,read,7,TX municipality,BuyBoard; HGACBuy; Tarrant County Cooperative Purchasing Program; Sourcewell; TXShare,gov_tx_burleson
 Dallas–Fort Worth,TX,City of Caddo Mills,municipality,5257,not_looked,0,TX municipality,Sourcewell; BuyBoard; HGACBuy; Tarrant County Cooperative Purchasing Program,gov_tx_caddo-mills
 Dallas–Fort Worth,TX,City of Campbell,municipality,612,not_looked,0,TX municipality,Sourcewell,gov_tx_campbell
 Dallas–Fort Worth,TX,City of Carrollton,municipality,135456,read,7,TX municipality,Sourcewell; BuyBoard; HGACBuy; Choice Partners; TXShare; Tarrant County Cooperative Purchasing Program; Collin County Governmental Purchasers Forum,gov_tx_carrollton
@@ -3219,7 +3219,7 @@ Dallas–Fort Worth,TX,Midlothian ISD,school_district,11103,not_looked,0,TX scho
 Dallas–Fort Worth,TX,Milford Independent School District,school_district,261,not_looked,0,TX school_district,Sourcewell; BuyBoard,gov_tx_milford-isd
 Dallas–Fort Worth,TX,Millsap Independent School District,school_district,1100,not_looked,0,TX school_district,Sourcewell; BuyBoard,gov_tx_millsap-isd
 Dallas–Fort Worth,TX,Mineral Wells Independent School District,school_district,3321,not_looked,0,TX school_district,Sourcewell; BuyBoard; HGACBuy,gov_tx_mineral-wells-isd
-Dallas–Fort Worth,TX,North Central Texas Council of Governments,special_district,,read,1,TX special_district,Sourcewell; HGACBuy; Choice Partners; Tarrant County Cooperative Purchasing Program,gov_tx_north-central-texas-council-of-governments
+Dallas–Fort Worth,TX,North Central Texas Council of Governments,special_district,,read,5,TX special_district,Sourcewell; HGACBuy; Choice Partners; Tarrant County Cooperative Purchasing Program,gov_tx_north-central-texas-council-of-governments
 Dallas–Fort Worth,TX,North Texas Municipal Water District,special_district,,read,7,TX special_district,Sourcewell; BuyBoard; HGACBuy; Choice Partners; 1GPA; TXShare; Tarrant County Cooperative Purchasing Program; Collin County Governmental Purchasers Forum,gov_tx_north-texas-municipal-water-district
 Dallas–Fort Worth,TX,North Texas Tollway Authority,special_district,,read,8,TX special_district,Sourcewell; BuyBoard; HGACBuy; Tarrant County Cooperative Purchasing Program; Collin County Governmental Purchasers Forum,gov_tx_north-texas-tollway-auth
 Dallas–Fort Worth,TX,Northwest ISD,school_district,30736,not_looked,0,TX school_district,Sourcewell; BuyBoard; HGACBuy; Choice Partners; 1GPA; Tarrant County Cooperative Purchasing Program; Educational Purchasing Cooperative of North Texas,gov_tx_northwest-isd
@@ -8627,7 +8627,7 @@ Phoenix,AZ,City of Tempe,municipality,190114,read,5,AZ municipality,1GPA; SAVE (
 Phoenix,AZ,City of Tolleson,municipality,9353,not_looked,0,AZ municipality,Sourcewell; BuyBoard National; HGACBuy; 1GPA,gov_az_tolleson
 Phoenix,AZ,Coolidge Unified School District 21,school_district,2778,not_looked,0,AZ school_district,Sourcewell; 1GPA,gov_az_coolidge-usd-21
 Phoenix,AZ,Creighton School District 14,school_district,4900,not_looked,0,AZ school_district,Sourcewell; Choice Partners; 1GPA,gov_az_creighton-school-district-14
-Phoenix,AZ,Deer Valley Unified School District 97,school_district,32837,checking,0,AZ school_district,1GPA; Sourcewell; Choice Partners; Mohave Educational Services Cooperative; SAVE (Strategic Alliance for Volume Expenditures),gov_az_deer-valley-usd-97
+Phoenix,AZ,Deer Valley Unified School District 97,school_district,32837,read,2,AZ school_district,1GPA; Sourcewell; Choice Partners; Mohave Educational Services Cooperative; SAVE (Strategic Alliance for Volume Expenditures),gov_az_deer-valley-usd-97
 Phoenix,AZ,Dysart Unified School District,school_district,23118,read,4,AZ school_district,Sourcewell; 1GPA,gov_az_dysart-usd
 Phoenix,AZ,East Valley Institute of Technology (4516),school_district,306,not_looked,0,AZ school_district,Sourcewell,gov_az_east-valley-institute-of-technology-nces-0409731
 Phoenix,AZ,Eloy Elementary School District,school_district,728,not_looked,0,AZ school_district,Sourcewell; Choice Partners; 1GPA,gov_az_eloy-elem-sd-11
@@ -8703,7 +8703,7 @@ Phoenix,AZ,Town of Guadalupe,municipality,5197,not_looked,0,AZ municipality,Sour
 Phoenix,AZ,Town of Kearny,municipality,1898,not_looked,0,AZ municipality,Sourcewell,gov_az_kearny
 Phoenix,AZ,Town of Mammoth,municipality,1181,not_looked,0,AZ municipality,,gov_az_mammoth
 Phoenix,AZ,Town of Paradise Valley,municipality,12523,not_looked,0,AZ municipality,Sourcewell; BuyBoard National; HGACBuy; 1GPA,gov_az_paradise-valley
-Phoenix,AZ,Town of Queen Creek,municipality,83781,read,6,AZ municipality,Sourcewell; BuyBoard National; HGACBuy; 1GPA; E&I Cooperative Services; Mohave Educational Services Cooperative; SAVE (Strategic Alliance for Volume Expenditures),gov_az_queen-creek
+Phoenix,AZ,Town of Queen Creek,municipality,83781,read,7,AZ municipality,Sourcewell; BuyBoard National; HGACBuy; 1GPA; E&I Cooperative Services; Mohave Educational Services Cooperative; SAVE (Strategic Alliance for Volume Expenditures),gov_az_queen-creek
 Phoenix,AZ,Town of San Tan Valley,municipality,99894,not_looked,0,AZ municipality,Sourcewell,gov_az_san-tan-valley
 Phoenix,AZ,Town of Superior,municipality,2682,not_looked,0,AZ municipality,Sourcewell; 1GPA,gov_az_superior
 Phoenix,AZ,Town of Wickenburg,municipality,8301,not_looked,0,AZ municipality,Sourcewell; HGACBuy; 1GPA,gov_az_wickenburg

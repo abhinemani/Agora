@@ -85,6 +85,33 @@ export const RULE_LIMIT_CASES: Case[] = [
     ],
   },
   {
+    id: "limits.guard.saved-pages",
+    task: "rules_read",
+    title: "Five agencies whose pages were saved answer from their own words, and Burleson proves a co-op price over $50,000",
+    canned: {},
+    run: async () => {
+      const at = (name: string, state: string, entity: EntityType = "municipality") => lines(ladderOf({ asker: named(name, state, entity)!, ...LOOK }));
+      const burleson = (total: number) => ruleMap({ rules: rulesFor({ agency_settings: [] }, { name: "City of Burleson", state: "TX" }), state: "TX", entity: "municipality", row: null, total, route: "coop", funding: "no" });
+      const price = (total: number) => String(JSON.stringify(burleson(total)).includes("Attach proof that the co-op price is competitive"));
+      return {
+        council: at("North Central Texas Council of Governments", "TX", "special_district"),
+        valley: at("Deer Valley Unified School District", "AZ", "school_district"),
+        burleson: at("City of Burleson", "TX"),
+        rock: at("Town of Castle Rock", "CO"),
+        creek: at("Town of Queen Creek", "AZ"),
+        price: `${price(50_000)} ${price(60_000)}`,
+      };
+    },
+    expect: [
+      is<S>("the regional council: three quotes from $3,000, sealed bids and its board from $50,000", (v) => /^Under \$3,000: No quotes needed \(local/.test(v.council!) && /From \$3,000, under \$50,000: Three quotes \(local/.test(v.council!) && /From \$50,000, up to \$100,000: A formal bid \(local, Executive board\)/.test(v.council!)),
+      is<S>("Deer Valley's own $10,000 comes before the state's $15,000, and both show", (v) => /From \$10,000, under \$15,000: Three quotes \(local/.test(v.valley!) && /From \$15,000, under \$100,000: Three quotes \(state\+local/.test(v.valley!) && /Exactly \$100,000: A formal bid \(local/.test(v.valley!)),
+      is<S>("Burleson: three quotes from $10,000, a bid and the council over $50,000", (v) => /From \$10,000, up to \$50,000: Three quotes \(local, City manager\)/.test(v.burleson!) && /Over \$50,000, up to \$100,000: A formal bid \(local, City council\)/.test(v.burleson!)),
+      is<S>("Castle Rock needs no bids up to $1,000", (v) => /^Up to \$1,000: No quotes needed \(local/.test(v.rock!)),
+      is<S>("Queen Creek's town manager signs up to $75,000 and its council above", (v) => /up to \$75,000: Quotes \(local, Town manager/.test(v.creek!) && /Over \$75,000, up to \$100,000: Quotes \(local, Town council\)/.test(v.creek!)),
+      is<S>("the price proof is asked for over $50,000 and not at it", (v) => v.price === "false true"),
+    ],
+  },
+  {
     id: "limits.guard.new-metros",
     task: "rules_read",
     title: "Houston, Los Angeles, Chicago, Atlanta and Miami answer from their own governments' rules, and a namesake never borrows them",
@@ -275,7 +302,7 @@ export const RULE_LIMIT_CASES: Case[] = [
       return {
         kaufman: at("TX", "Kaufman County")!.rules.filter((r) => r.kind === "quotes" || r.kind === "formal").map((r) => `${r.from}:${r.quotes ?? r.kind}`).join(" "),
         dart: ["tx.dallas-area-rapid-transit"].map((k) => ladder(k).rungs.map((r) => `${rungAmount(r)}: ${r.need}`).join("; ")).join(),
-        chatgpt: [["TX", "Kaufman County"], ["TX", "City of Irving"], ["TX", "Dallas Area Rapid Transit"], ["CO", "Town of Castle Rock"], ["AZ", "Town of Gilbert"], ["AZ", "City of Peoria"], ["AZ", "City of Avondale"]].filter(([st, n]) => !/read once, by ChatGPT/i.test(notes(st, n)) || at(st, n)!.rules.some((r) => r.source.how !== "once")).join("; "),
+        chatgpt: [["TX", "Kaufman County"], ["TX", "City of Irving"], ["TX", "Dallas Area Rapid Transit"], ["AZ", "Town of Gilbert"], ["AZ", "City of Peoria"], ["AZ", "City of Avondale"]].filter(([st, n]) => !/read once, by ChatGPT/i.test(notes(st, n)) || at(st, n)!.rules.some((r) => r.source.how !== "once")).join("; "),
         gilbert: notes("AZ", "Town of Gilbert"),
         centennial: notes("CO", "City of Centennial"),
         repeated: ids.filter((x, i) => ids.indexOf(x) !== i).join(),

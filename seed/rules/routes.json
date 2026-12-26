@@ -3930,6 +3930,86 @@
    "asks": null
   },
   {
+   "id": "ars-sole",
+   "state": "AR",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "sole_source",
+   "name": "Only one supplier, state agencies",
+   "covers": "An Arkansas state agency can skip bids when only one source can supply what it needs.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Ask in writing, and say how you know no one else can do it.",
+     "quote": "The methods used to determine that a lack of responsible/responsive competition exists for the service;",
+     "cite": "19 CAR § 1-508(b)(3)"
+    }
+   ],
+   "limits": [
+    {
+     "text": "Liking a brand isn’t a reason.",
+     "quote": "Brand name preferences or merely aesthetic design specifications are not sufficient justification for sole source awards.",
+     "cite": "19 CAR § 1-508(a)(2)"
+    }
+   ],
+   "approver": {
+    "text": "The agency head, or the State Procurement Director, approves first.",
+    "quote": "must be approved in advance by the head of a state agency having an agency procurement official or the State Procurement Director for all other state agencies",
+    "cite": "19 CAR § 1-508(c)"
+   },
+   "papers": [],
+   "quote": "Sole source procurements of commodities and services are those procurements which, by virtue of the performance specification, are available from a single source.",
+   "cite": "19 CAR § 1-508(a)(1)",
+   "source": {
+    "label": "Arkansas Office of State Procurement rules, 19 CAR part 1",
+    "url": "https://sas.arkansas.gov/wp-content/uploads/FINAL.-Procurement-19CARpt.1-OSP.pdf",
+    "dated": "2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "ars-emergency",
+   "state": "AR",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "emergency",
+   "name": "Emergencies, state agencies",
+   "covers": "An Arkansas state agency can buy without the usual bids in an emergency.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Explain the emergency in writing.",
+     "quote": "Written explanation of the emergency.",
+     "cite": "19 CAR § 1-537(a)(3)(C)"
+    }
+   ],
+   "limits": [],
+   "approver": {
+    "text": "If there is no time to ask first, get approval as soon as possible.",
+    "quote": "Where time or circumstance does not permit prior approval, approval must be obtained at the earliest practical date.",
+    "cite": "19 CAR § 1-537(a)(2)"
+   },
+   "papers": [],
+   "quote": "All noncritical emergency procurements must be approved in advance by the State Procurement Director, the head of a procurement agency, or a designee of either officer.",
+   "cite": "19 CAR § 1-537(a)(1)",
+   "source": {
+    "label": "Arkansas Office of State Procurement rules, 19 CAR part 1",
+    "url": "https://sas.arkansas.gov/wp-content/uploads/FINAL.-Procurement-19CARpt.1-OSP.pdf",
+    "dated": "2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
    "id": "mc-small-1",
    "state": "AZ",
    "gov": "Maricopa County",
@@ -26385,6 +26465,70 @@
    "asks": null
   },
   {
+   "id": "des-coop",
+   "state": "DE",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "coop",
+   "name": "Co-op and other governments’ contracts, state agencies",
+   "covers": "The state of Delaware can join a co-op contract with other governments for goods and most services.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "Not for professional services.",
+     "quote": "for the procurement of materiel or nonprofessional services",
+     "cite": "29 Del. C. § 6933(a)"
+    }
+   ],
+   "approver": {
+    "text": "The Government Support Services Section needs its director’s written approval.",
+    "quote": "with written approval of the Section director or the Section director’s designee",
+    "cite": "29 Del. C. § 6933(a)"
+   },
+   "papers": [],
+   "quote": "participate in, sponsor, conduct or administer a cooperative or joint purchasing agreement for the procurement of materiel or nonprofessional services with 1 or more public procurement units",
+   "cite": "29 Del. C. § 6933(a)",
+   "source": {
+    "label": "Delaware Code, Title 29, chapter 69",
+    "url": "https://delcode.delaware.gov/title29/Title29.pdf",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": "Has the state’s Section director approved this contract in writing?"
+  },
+  {
+   "id": "des-other",
+   "state": "DE",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "piggyback",
+   "name": "Another agency’s contract, Delaware state agencies",
+   "covers": "A Delaware state agency can use another agency’s contract when the state has no contract for the item.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "If no state contract exists for a certain good or service, covered agencies may procure that certain good or service under another agency’s contract so long as the arrangement is agreeable to all parties.",
+   "cite": "29 Del. C. § 6904(e)",
+   "source": {
+    "label": "Delaware Code, Title 29, chapter 69",
+    "url": "https://delcode.delaware.gov/title29/Title29.pdf",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
    "id": "fl-small-works",
    "state": "FL",
    "gov": null,
@@ -33208,6 +33352,91 @@
    "asks": null
   },
   {
+   "id": "ias-sole",
+   "state": "IA",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "sole_source",
+   "name": "Only one supplier, state agencies",
+   "covers": "An Iowa state agency can skip bids when only one source can supply what it needs.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Send the state the reasons.",
+     "quote": "the requesting agency shall submit to the director justification that the procurement meets the definition of sole source procurement.",
+     "cite": "11 IAC 117.5"
+    },
+    {
+     "text": "Negotiate a fair price and check the vendor.",
+     "quote": "negotiating a fair and reasonable price",
+     "cite": "11 IAC 117.5"
+    }
+   ],
+   "limits": [
+    {
+     "text": "Avoid it unless it is clearly needed.",
+     "quote": "A sole source procurement shall be avoided unless clearly necessary and justifiable.",
+     "cite": "11 IAC 117.5"
+    }
+   ],
+   "approver": {
+    "text": "The director of administrative services or a designee may exempt the purchase.",
+    "quote": "The director or designee may exempt the purchase of a good or service of general use from competitive selection processes",
+    "cite": "11 IAC 117.5"
+   },
+   "papers": [],
+   "quote": "One vendor is the only one qualified or eligible or is quite obviously the most qualified or eligible to provide the good or service;",
+   "cite": "11 IAC 117.5",
+   "source": {
+    "label": "Iowa Administrative Code 11, chapter 117",
+    "url": "https://www.legis.iowa.gov/docs/iac/chapter/11.117.pdf",
+    "dated": "July 8, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "ias-emergency",
+   "state": "IA",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "emergency",
+   "name": "Emergencies, state agencies",
+   "covers": "An Iowa state agency can buy without the usual bids in an emergency.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Get as much competition as is practical.",
+     "quote": "with as much competition as practicable under the circumstances.",
+     "cite": "11 IAC 117.5"
+    }
+   ],
+   "limits": [],
+   "approver": {
+    "text": "The director of administrative services or a designee approves the reasons.",
+    "quote": "Justification for the emergency purchase shall be documented and submitted to the director or designee for approval.",
+    "cite": "11 IAC 117.5"
+   },
+   "papers": [],
+   "quote": "An emergency procurement shall be limited in scope and duration to meet the emergency.",
+   "cite": "11 IAC 117.5",
+   "source": {
+    "label": "Iowa Administrative Code 11, chapter 117",
+    "url": "https://www.legis.iowa.gov/docs/iac/chapter/11.117.pdf",
+    "dated": "July 8, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
    "id": "id-small",
    "state": "ID",
    "gov": null,
@@ -34591,6 +34820,142 @@
     "url": "https://adminrules.idaho.gov/rules/current/38/380501.pdf",
     "dated": "Rules in force, sections dated to July 1, 2025"
    },
+   "asks": null
+  },
+  {
+   "id": "ids-sole",
+   "state": "ID",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "sole_source",
+   "name": "Only one supplier, state agencies",
+   "covers": "An Idaho state agency can skip bids when only one source can supply what it needs.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The state posts a notice before the purchase.",
+     "quote": "Prior to procuring property from a sole source, the administrator shall post notice of a sole source procurement",
+     "cite": "Idaho Code 67-9221(2)"
+    }
+   ],
+   "limits": [],
+   "approver": {
+    "text": "The administrator of the Division of Purchasing allows it.",
+    "quote": "The administrator may allow noncompetitive procurements when:",
+    "cite": "Idaho Code 67-9221(1)"
+   },
+   "papers": [],
+   "quote": "The property is available only from a sole source;",
+   "cite": "Idaho Code 67-9221(1)(b)",
+   "source": {
+    "label": "Idaho Code Title 67, chapter 92, State Procurement Act",
+    "url": "https://legislature.idaho.gov/wp-content/uploads/statutesrules/idstat/Title67/T67CH92.pdf",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "ids-emergency",
+   "state": "ID",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "emergency",
+   "name": "Emergencies, state agencies",
+   "covers": "An Idaho state agency can buy without the usual bids in an emergency.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "The administrator of the Division of Purchasing allows it.",
+    "quote": "The administrator may allow noncompetitive procurements when:",
+    "cite": "Idaho Code 67-9221(1)"
+   },
+   "papers": [],
+   "quote": "Immediate delivery of the property is required by public exigencies and the administrator has declared that an emergency exists",
+   "cite": "Idaho Code 67-9221(1)(c)",
+   "source": {
+    "label": "Idaho Code Title 67, chapter 92, State Procurement Act",
+    "url": "https://legislature.idaho.gov/wp-content/uploads/statutesrules/idstat/Title67/T67CH92.pdf",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "ids-coop",
+   "state": "ID",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "coop",
+   "name": "Co-op and other governments’ contracts, state agencies",
+   "covers": "An Idaho state agency can buy through a cooperative purchasing agreement when the state authorizes it.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The state signs a written agreement to take part.",
+     "quote": "participation in a cooperative purchase or group discount purchasing organization must be formalized by a written agreement.",
+     "cite": "Idaho Code 67-9224(2)"
+    }
+   ],
+   "limits": [],
+   "approver": {
+    "text": "The administrator authorizes the agency.",
+    "quote": "The administrator may authorize an agency to:",
+    "cite": "Idaho Code 67-9224(1)"
+   },
+   "papers": [],
+   "quote": "Participate in, sponsor, conduct or administer a cooperative purchasing agreement for property with one (1) or more public agencies",
+   "cite": "Idaho Code 67-9224(1)(b)",
+   "source": {
+    "label": "Idaho Code Title 67, chapter 92, State Procurement Act",
+    "url": "https://legislature.idaho.gov/wp-content/uploads/statutesrules/idstat/Title67/T67CH92.pdf",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": "Has the Division of Purchasing authorized the agency to use this contract?"
+  },
+  {
+   "id": "ids-piggyback",
+   "state": "ID",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "piggyback",
+   "name": "Other Idaho agencies’ contracts, state agencies",
+   "covers": "An Idaho state agency can use another Idaho public agency’s contract that was competitively bid.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "The administrator authorizes the agency.",
+    "quote": "The administrator may authorize an agency to:",
+    "cite": "Idaho Code 67-9224(1)"
+   },
+   "papers": [],
+   "quote": "Utilize contracts of other public agencies within this state upon determining that the contract was let in a manner that constitutes competitive bidding consistent with the requirements of this chapter and is otherwise in the best interest of the state.",
+   "cite": "Idaho Code 67-9224(1)(c)",
+   "source": {
+    "label": "Idaho Code Title 67, chapter 92, State Procurement Act",
+    "url": "https://legislature.idaho.gov/wp-content/uploads/statutesrules/idstat/Title67/T67CH92.pdf",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
    "asks": null
   },
   {
@@ -37427,6 +37792,165 @@
     "dated": "September 2025"
    },
    "asks": null
+  },
+  {
+   "id": "ins-sole",
+   "state": "IN",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "sole_source",
+   "name": "Only one supplier, state agencies",
+   "covers": "An Indiana state agency can skip bids when only one source can supply what it needs.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Keep the reasons for the purchase and the choice of contractor in the file.",
+     "quote": "A purchasing agent shall include in the contract file a written determination of the basis for:",
+     "cite": "IC 5-22-10-3(b)"
+    },
+    {
+     "text": "Get as much competition as is practical.",
+     "quote": "A special purchase must be made with competition as is practicable under the circumstances.",
+     "cite": "IC 5-22-10-2"
+    }
+   ],
+   "limits": [],
+   "approver": {
+    "text": "The purchasing agent decides, in writing.",
+    "quote": "the purchasing agent determines in writing that there is only one (1) source for the supply.",
+    "cite": "IC 5-22-10-13"
+   },
+   "papers": [],
+   "quote": "a purchasing agent may award a contract for a supply when there is only one (1) source for the supply and the purchasing agent determines in writing that there is only one (1) source for the supply.",
+   "cite": "IC 5-22-10-13",
+   "source": {
+    "label": "Indiana Code, Title 5, Article 22",
+    "url": "https://iga.in.gov/ic/2026/Title_5.html",
+    "dated": "2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "ins-emergency",
+   "state": "IN",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "emergency",
+   "name": "Emergencies, state agencies",
+   "covers": "An Indiana state agency can buy without the usual bids in an emergency.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Keep the reasons for the purchase and the choice of contractor in the file.",
+     "quote": "A purchasing agent shall include in the contract file a written determination of the basis for:",
+     "cite": "IC 5-22-10-3(b)"
+    },
+    {
+     "text": "Get as much competition as is practical.",
+     "quote": "A special purchase must be made with competition as is practicable under the circumstances.",
+     "cite": "IC 5-22-10-2"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "A purchasing agent may make a special purchase when there exists, under emergency conditions, a threat to public health, welfare, or safety.",
+   "cite": "IC 5-22-10-4(a)",
+   "source": {
+    "label": "Indiana Code, Title 5, Article 22",
+    "url": "https://iga.in.gov/ic/2026/Title_5.html",
+    "dated": "2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "ins-parts",
+   "state": "IN",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "exempt",
+   "name": "Parts and accessories that must match, state agencies",
+   "covers": "An Indiana state agency can skip bids for parts or accessories that must match what it has, when one source can supply them.",
+   "things": [
+    "replacement parts",
+    "equipment accessories"
+   ],
+   "min": null,
+   "max": null,
+   "only": "Only parts or accessories that must match equipment the agency has",
+   "conditions": [
+    {
+     "text": "Only one source meets the need.",
+     "quote": "only one (1) source meets the using agency's reasonable requirements.",
+     "cite": "IC 5-22-10-8(2)"
+    },
+    {
+     "text": "Keep the reasons for the purchase and the choice of contractor in the file.",
+     "quote": "A purchasing agent shall include in the contract file a written determination of the basis for:",
+     "cite": "IC 5-22-10-3(b)"
+    },
+    {
+     "text": "Get as much competition as is practical.",
+     "quote": "A special purchase must be made with competition as is practicable under the circumstances.",
+     "cite": "IC 5-22-10-2"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "the compatibility of equipment, accessories, or replacement parts is a substantial consideration in the purchase;",
+   "cite": "IC 5-22-10-8(1)",
+   "source": {
+    "label": "Indiana Code, Title 5, Article 22",
+    "url": "https://iga.in.gov/ic/2026/Title_5.html",
+    "dated": "2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "ins-federal",
+   "state": "IN",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "federal",
+   "name": "Suppliers with federal contracts, state agencies",
+   "covers": "An Indiana state agency can buy supplies from a company whose federal contract opens its prices to the state.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Keep the reasons for the purchase and the choice of contractor in the file.",
+     "quote": "A purchasing agent shall include in the contract file a written determination of the basis for:",
+     "cite": "IC 5-22-10-3(b)"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "the person's contract with the federal agency requires the person to make the supplies available to the state or political subdivisions.",
+   "cite": "IC 5-22-10-15(a)",
+   "source": {
+    "label": "Indiana Code, Title 5, Article 22",
+    "url": "https://iga.in.gov/ic/2026/Title_5.html",
+    "dated": "2026"
+   },
+   "how": "official",
+   "asks": "Does the supplier’s federal contract require it to offer these supplies to the state?"
   },
   {
    "id": "ks-county-works",
@@ -45159,6 +45683,103 @@
    "asks": null
   },
   {
+   "id": "mes-sole",
+   "state": "ME",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "sole_source",
+   "name": "Only one supplier, state agencies",
+   "covers": "A Maine state agency can skip bids when only one source can supply what it needs.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "The Director of the Bureau of General Services waives the bids.",
+    "quote": "The requirement of competitive bidding may be waived by the Director of the Bureau of General Services when:",
+    "cite": "5 M.R.S. § 1825-B(2)"
+   },
+   "papers": [],
+   "quote": "After reasonable investigation by the Director of the Bureau of General Services, it appears that any required unit or item of supply, or brand of that unit or item, is procurable by the State from only one source;",
+   "cite": "5 M.R.S. § 1825-B(2)(C)",
+   "source": {
+    "label": "Maine Revised Statutes, Title 5, chapter 155",
+    "url": "https://www.legislature.maine.gov/statutes/5/title5ch155.pdf",
+    "dated": "October 5, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "mes-emergency",
+   "state": "ME",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "emergency",
+   "name": "Emergencies, state agencies",
+   "covers": "A Maine state agency can buy without the usual bids in an emergency.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "The Governor or the Governor’s designee authorizes it.",
+    "quote": "The Director of the Bureau of General Services is authorized by the Governor or the Governor's designee to make purchases without competitive bidding",
+    "cite": "5 M.R.S. § 1825-B(2)(B)"
+   },
+   "papers": [],
+   "quote": "in the opinion of the Governor or the Governor's designee an emergency exists that requires the immediate procurement of goods or services;",
+   "cite": "5 M.R.S. § 1825-B(2)(B)",
+   "source": {
+    "label": "Maine Revised Statutes, Title 5, chapter 155",
+    "url": "https://www.legislature.maine.gov/statutes/5/title5ch155.pdf",
+    "dated": "October 5, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "mes-gsa",
+   "state": "ME",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "federal",
+   "name": "Federal schedule contracts for technology, Maine agencies",
+   "covers": "The state of Maine can buy information technology from federal schedule contracts without its own bids.",
+   "things": [
+    "information technology",
+    "software",
+    "computers"
+   ],
+   "min": null,
+   "max": null,
+   "only": "Only information technology",
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "The Chief Information Officer decides after looking into it.",
+    "quote": "The Chief Information Officer, after reasonable investigation, has determined",
+    "cite": "5 M.R.S. § 1825-B(2)(H)"
+   },
+   "papers": [],
+   "quote": "the procurement of information technology products or services through the procurement offerings to state and local governments from the United States General Services Administration is in the best interest of the State;",
+   "cite": "5 M.R.S. § 1825-B(2)(H)",
+   "source": {
+    "label": "Maine Revised Statutes, Title 5, chapter 155",
+    "url": "https://www.legislature.maine.gov/statutes/5/title5ch155.pdf",
+    "dated": "October 5, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
    "id": "mic-road-small",
    "state": "MI",
    "gov": null,
@@ -47306,6 +47927,136 @@
     "url": "https://osp.admin.mn.gov/sites/osp/files/pdf/alpmanual.pdf",
     "dated": "No date on it"
    },
+   "asks": null
+  },
+  {
+   "id": "mns-sole",
+   "state": "MN",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "sole_source",
+   "name": "Only one supplier, state agencies",
+   "covers": "A Minnesota state agency can skip bids when only one source can supply what it needs.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "The commissioner of administration finds the price fair.",
+    "quote": "the commissioner determines that the price has been fairly and reasonably established.",
+    "cite": "Minn. Stat. § 16C.10, subd. 1"
+   },
+   "papers": [],
+   "quote": "The solicitation process described in this chapter is not required when there is clearly and legitimately only a single source for the goods and services and the commissioner determines that the price has been fairly and reasonably established.",
+   "cite": "Minn. Stat. § 16C.10, subd. 1",
+   "source": {
+    "label": "Minnesota Statutes, chapter 16C",
+    "url": "https://www.revisor.mn.gov/statutes/cite/16C/pdf",
+    "dated": "2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "mns-emergency",
+   "state": "MN",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "emergency",
+   "name": "Emergencies, state agencies",
+   "covers": "A Minnesota state agency can buy without the usual bids in an emergency.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "The commissioner of administration authorizes the agency.",
+    "quote": "may authorize an agency to purchase, any goods, services, or utility services directly for immediate use.",
+    "cite": "Minn. Stat. § 16C.10, subd. 2"
+   },
+   "papers": [],
+   "quote": "The solicitation process described in this chapter and chapter 16B is not required in emergencies.",
+   "cite": "Minn. Stat. § 16C.10, subd. 2",
+   "source": {
+    "label": "Minnesota Statutes, chapter 16C",
+    "url": "https://www.revisor.mn.gov/statutes/cite/16C/pdf",
+    "dated": "2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "mns-coop",
+   "state": "MN",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "coop",
+   "name": "Co-op and other governments’ contracts, state agencies",
+   "covers": "The state of Minnesota can buy through a cooperative agreement without its own bids.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "The commissioner of administration enters the contract.",
+    "quote": "The commissioner may enter into contracts or accept prices effective for sales to any governmental unit",
+    "cite": "Minn. Stat. § 16C.10, subd. 4"
+   },
+   "papers": [],
+   "quote": "The solicitation process described in this chapter is not required for cooperative agreements.",
+   "cite": "Minn. Stat. § 16C.10, subd. 4",
+   "source": {
+    "label": "Minnesota Statutes, chapter 16C",
+    "url": "https://www.revisor.mn.gov/statutes/cite/16C/pdf",
+    "dated": "2026"
+   },
+   "how": "official",
+   "asks": "Has the commissioner of administration agreed to the use of this contract?"
+  },
+  {
+   "id": "mns-federal",
+   "state": "MN",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "federal",
+   "name": "Federal schedule prices, state agencies",
+   "covers": "The state of Minnesota can buy from a supplier at its published federal prices instead of taking bids.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The price is no higher than the federal schedule.",
+     "quote": "if the purchase price of all the commodities purchased under the contract do not exceed the price specified by the schedule.",
+     "cite": "Minn. Stat. § 16C.10, subd. 3"
+    }
+   ],
+   "limits": [],
+   "approver": {
+    "text": "The commissioner of administration finds it an advantage.",
+    "quote": "if the commissioner considers them advantageous",
+    "cite": "Minn. Stat. § 16C.10, subd. 3"
+   },
+   "papers": [],
+   "quote": "contract for purchases with suppliers who have published schedules of prices effective for sales to any federal agency of the United States.",
+   "cite": "Minn. Stat. § 16C.10, subd. 3",
+   "source": {
+    "label": "Minnesota Statutes, chapter 16C",
+    "url": "https://www.revisor.mn.gov/statutes/cite/16C/pdf",
+    "dated": "2026"
+   },
+   "how": "official",
    "asks": null
   },
   {
@@ -53465,6 +54216,108 @@
     "url": "https://ndlegis.gov/cencode/t54c40.pdf",
     "dated": "Read December 26, 2026"
    },
+   "asks": null
+  },
+  {
+   "id": "nds-emergency",
+   "state": "ND",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "emergency",
+   "name": "Emergencies, state agencies",
+   "covers": "A North Dakota state agency can buy without the usual bids in an emergency.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Keep competition fair, as far as is practical.",
+     "quote": "must treat all bidders fairly and promote competition as is practicable under the circumstances.",
+     "cite": "N.D.C.C. § 54-44.4-02"
+    },
+    {
+     "text": "Write down the emergency and why this contractor.",
+     "quote": "The basis for the selection of the particular contractor.",
+     "cite": "N.D.C.C. § 54-44.4-02"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Emergency purchases the office of management and budget or a purchasing agency cannot make within the required time and which involve public health or public safety",
+   "cite": "N.D.C.C. § 54-44.4-02",
+   "source": {
+    "label": "North Dakota Century Code, chapter 54-44.4",
+    "url": "https://ndlegis.gov/cencode/t54c44-4.pdf",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "nds-coop",
+   "state": "ND",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "coop",
+   "name": "Co-op and other governments’ contracts, state agencies",
+   "covers": "North Dakota can buy under federal schedule contracts and other governments’ contracts.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "The director of the Office of Management and Budget or a designee agrees.",
+    "quote": "The director of the office of management and budget or the director's designee may agree to purchase",
+    "cite": "N.D.C.C. § 54-44.4-13(4)"
+   },
+   "papers": [],
+   "quote": "may agree to purchase commodities or services under contracts entered into by the United States general services administration or contracts of other government entities if it is determined to be in the best interest of the state after consideration of price, contractual terms and conditions, and the availability of competition.",
+   "cite": "N.D.C.C. § 54-44.4-13(4)",
+   "source": {
+    "label": "North Dakota Century Code, chapter 54-44.4",
+    "url": "https://ndlegis.gov/cencode/t54c44-4.pdf",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": "Has the Office of Management and Budget agreed to the use of this contract?"
+  },
+  {
+   "id": "nds-sole",
+   "state": "ND",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "sole_source",
+   "name": "Only one supplier, state agencies",
+   "covers": "A North Dakota state agency may be allowed to buy without bids when only one source has what it needs.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Follow the state’s rules on notice and written reasons.",
+     "quote": "shall adopt rules specifying the circumstances under which competition may be waived or limited, when negotiation may be used, and specifying the required justifications and procedures",
+     "cite": "N.D.C.C. § 54-44.4-05(4)"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "The commodity or service is available from only one source.",
+   "cite": "N.D.C.C. § 54-44.4-05(4)(a)",
+   "source": {
+    "label": "North Dakota Century Code, chapter 54-44.4",
+    "url": "https://ndlegis.gov/cencode/t54c44-4.pdf",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
    "asks": null
   },
   {
@@ -61302,6 +62155,80 @@
     "dated": "No date on it"
    },
    "asks": "The chart has no date. Confirm its amounts with the state’s Purchasing Division."
+  },
+  {
+   "id": "nvs-join",
+   "state": "NV",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "piggyback",
+   "name": "Co-op and other governments’ contracts, state agencies",
+   "covers": "The state of Nevada can join a contract another government bid, in or out of Nevada.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The other government’s bid can be open or already finished.",
+     "quote": "apply regardless of whether the solicitation the Administrator seeks to join is open or completed.",
+     "cite": "NRS 333.475(2)"
+    }
+   ],
+   "limits": [],
+   "approver": {
+    "text": "The Purchasing Division’s Administrator enters the contract.",
+    "quote": "The Administrator may enter into a contract pursuant to a solicitation for a bid or proposal by:",
+    "cite": "NRS 333.475(1)"
+   },
+   "papers": [],
+   "quote": "A governmental entity located outside of this State if the entity uses an open and competitive method of awarding the contract that is substantially similar to the method prescribed by state law.",
+   "cite": "NRS 333.475(1)(b)",
+   "source": {
+    "label": "Nevada Revised Statutes, chapter 333",
+    "url": "https://www.leg.state.nv.us/nrs/NRS-333.html",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "nvs-emergency",
+   "state": "NV",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "emergency",
+   "name": "Emergencies, state agencies",
+   "covers": "A Nevada state agency can buy without the usual bids in an emergency.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Get the authorization in writing, with the reason.",
+     "quote": "he or she will provide the using agency with written authorization for the emergency purchase",
+     "cite": "NAC 333.114(3)"
+    }
+   ],
+   "limits": [],
+   "approver": {
+    "text": "The Purchasing Division’s Administrator decides it is in the state’s interest.",
+    "quote": "he or she determines that the emergency purchase is in the best interests of the State.",
+    "cite": "NAC 333.114(1)"
+   },
+   "papers": [],
+   "quote": "The Administrator may authorize an emergency purchase for any amount.",
+   "cite": "NAC 333.114(2)",
+   "source": {
+    "label": "Nevada Administrative Code, chapter 333",
+    "url": "https://www.leg.state.nv.us/nac/NAC-333.html",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
   },
   {
    "id": "ny-small-goods",
@@ -83990,6 +84917,75 @@
    "asks": "Does your agency have its own purchasing authority? The text is from the bulletin that printed the rule before it took effect."
   },
   {
+   "id": "uts-sole",
+   "state": "UT",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "sole_source",
+   "name": "Only one supplier, state agencies",
+   "covers": "A Utah state agency can skip bids when only one source can supply what it needs.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Post a notice when it costs more than $50,000.",
+     "quote": "if the cost of the procurement exceeds $50,000.",
+     "cite": "Utah Code § 63G-6a-802(3)(a)"
+    },
+    {
+     "text": "Negotiate the price and terms.",
+     "quote": "shall negotiate with the contractor to ensure that the terms of the contract, including price and delivery, are in the best interest of the procurement unit.",
+     "cite": "Utah Code § 63G-6a-802(4)"
+    }
+   ],
+   "limits": [],
+   "approver": {
+    "text": "The procurement official decides, in writing.",
+    "quote": "if the procurement official determines in writing that:",
+    "cite": "Utah Code § 63G-6a-802(1)"
+   },
+   "papers": [],
+   "quote": "there is only one source for the procurement item;",
+   "cite": "Utah Code § 63G-6a-802(1)(a)",
+   "source": {
+    "label": "Utah Code Title 63G, chapter 6a",
+    "url": "https://le.utah.gov/xcode/Title63g/Chapter6a/C63G-6a_1800010118000101.pdf",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "uts-coop",
+   "state": "UT",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "state",
+   "name": "State cooperative contracts, Utah agencies",
+   "covers": "A Utah executive agency buys from the state’s cooperative contracts when they carry the item.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "an executive branch procurement unit may not obtain a procurement item from a source other than a state cooperative contract or a contract awarded by the chief procurement officer under Subsection (1), if the procurement item is available under a state cooperative contract",
+   "cite": "Utah Code § 63G-6a-2105(3)",
+   "source": {
+    "label": "Utah Code Title 63G, chapter 6a",
+    "url": "https://le.utah.gov/xcode/Title63g/Chapter6a/C63G-6a_1800010118000101.pdf",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
    "id": "va-small-1",
    "state": "VA",
    "gov": null,
@@ -85172,6 +86168,121 @@
     "url": "https://dgs.virginia.gov/globalassets/business-units/dps/documents/apspm/APSPM_2026_PIM46_Final_9.24.26.pdf",
     "dated": "2026"
    },
+   "asks": null
+  },
+  {
+   "id": "vas-sole",
+   "state": "VA",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "sole_source",
+   "name": "Only one supplier, state agencies",
+   "covers": "A Virginia state agency can skip bids when only one source can supply what it needs.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Post a public notice on the state’s procurement site.",
+     "quote": "shall be required of any state public body.",
+     "cite": "Va. Code § 2.2-4303(E)"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Upon a determination in writing that there is only one source practicably available for that which is to be procured, a contract may be negotiated and awarded to that source without competitive sealed bidding or competitive negotiation.",
+   "cite": "Va. Code § 2.2-4303(E)",
+   "source": {
+    "label": "Virginia Public Procurement Act",
+    "url": "https://dgs.virginia.gov/globalassets/business-units/dps/documents/vppa/VPPA_2026_unofficial_FINAL.pdf",
+    "dated": "July 1, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "vas-emergency",
+   "state": "VA",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "emergency",
+   "name": "Emergencies, state agencies",
+   "covers": "A Virginia state agency can buy without the usual bids in an emergency.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Write down the emergency and why this contractor.",
+     "quote": "A written determination of the basis for the emergency and for the selection of the particular contractor shall be included in the contract file.",
+     "cite": "Va. Code § 2.2-4303(F)"
+    },
+    {
+     "text": "Post a public notice.",
+     "quote": "public body shall issue a written notice stating that the contract is being awarded on an emergency basis",
+     "cite": "Va. Code § 2.2-4303(F)"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "In case of emergency, a contract may be awarded without competitive sealed bidding or competitive negotiation; however, such procurement shall be made with such competition as is practicable under the circumstances.",
+   "cite": "Va. Code § 2.2-4303(F)",
+   "source": {
+    "label": "Virginia Public Procurement Act",
+    "url": "https://dgs.virginia.gov/globalassets/business-units/dps/documents/vppa/VPPA_2026_unofficial_FINAL.pdf",
+    "dated": "July 1, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "vas-coop",
+   "state": "VA",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "piggyback",
+   "name": "Co-op and other governments’ contracts, state agencies",
+   "covers": "A Virginia state agency can buy from another public body’s contract that was bid for others to use.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The bid said it was for other public bodies too.",
+     "quote": "specified that the procurement was a cooperative procurement being conducted on behalf of other public bodies",
+     "cite": "Va. Code § 2.2-4304(B)(1)"
+    }
+   ],
+   "limits": [
+    {
+     "text": "Not for architects or engineers.",
+     "quote": "Contracts for architectural or engineering services;",
+     "cite": "Va. Code § 2.2-4304(B)(1)(a)"
+    },
+    {
+     "text": "Not for construction, apart from a short list such as turf, playgrounds and roof repairs.",
+     "quote": "This subdivision shall not be construed to prohibit sole source or emergency procurements",
+     "cite": "Va. Code § 2.2-4304(B)(1)(b)"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "a public body may purchase from another public body’s contract",
+   "cite": "Va. Code § 2.2-4304(B)(1)",
+   "source": {
+    "label": "Virginia Public Procurement Act",
+    "url": "https://dgs.virginia.gov/globalassets/business-units/dps/documents/vppa/VPPA_2026_unofficial_FINAL.pdf",
+    "dated": "July 1, 2026"
+   },
+   "how": "official",
    "asks": null
   },
   {
@@ -87670,6 +88781,144 @@
    "asks": null
   },
   {
+   "id": "wax-sole",
+   "state": "WA",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "sole_source",
+   "name": "Only one supplier, state agencies",
+   "covers": "A Washington state agency can skip bids when only one source can supply what it needs.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Send the contract in and let the public see it 15 working days before it starts.",
+     "quote": "not fewer than 15 working days before the proposed starting date of the contract.",
+     "cite": "RCW 39.26.140(1)"
+    },
+    {
+     "text": "Show that the opportunity was posted.",
+     "quote": "agency posted the contract opportunity at a minimum on the state's enterprise vendor registration and bid notification system.",
+     "cite": "RCW 39.26.140(1)"
+    }
+   ],
+   "limits": [],
+   "approver": {
+    "text": "The Department of Enterprise Services approves before the contract binds.",
+    "quote": "The department must approve sole source contracts before any such contract becomes binding",
+    "cite": "RCW 39.26.140(2)"
+   },
+   "papers": [],
+   "quote": "Sole source contracts that comply with the provisions of RCW 39.26.140;",
+   "cite": "RCW 39.26.125(2)",
+   "source": {
+    "label": "RCW chapter 39.26, Procurement of goods and services",
+    "url": "https://lawfilesext.leg.wa.gov/Law/RCWPDF/RCW%20%2039%20%20TITLE/RCW%20%2039%20.%2026%20%20CHAPTER/RCW%20%2039%20.%2026%20%20COMBINEDCHAPTER.pdf",
+    "dated": "July 15, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "wax-emergency",
+   "state": "WA",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "emergency",
+   "name": "Emergencies, state agencies",
+   "covers": "A Washington state agency can buy without the usual bids in an emergency.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "It threatens essential work, property or people.",
+     "quote": "Present a real, immediate, and extreme threat to the proper performance of essential functions;",
+     "cite": "RCW 39.26.130(4)(a)"
+    },
+    {
+     "text": "The agency head tells the state within 10 business days.",
+     "quote": "the agency head shall submit written notification of the purchase within 10 business days of the purchase to the director.",
+     "cite": "RCW 39.26.130(1)"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "An agency may make emergency purchases as defined in subsection (4) of this section.",
+   "cite": "RCW 39.26.130(1)",
+   "source": {
+    "label": "RCW chapter 39.26, Procurement of goods and services",
+    "url": "https://lawfilesext.leg.wa.gov/Law/RCWPDF/RCW%20%2039%20%20TITLE/RCW%20%2039%20.%2026%20%20CHAPTER/RCW%20%2039%20.%2026%20%20COMBINEDCHAPTER.pdf",
+    "dated": "July 15, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "wax-master",
+   "state": "WA",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "state",
+   "name": "State master contracts, Washington agencies",
+   "covers": "A Washington state agency can order from a state master contract without taking its own bids.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Purchases from master contracts established by the department or an agency authorized by the department;",
+   "cite": "RCW 39.26.125(5)",
+   "source": {
+    "label": "RCW chapter 39.26, Procurement of goods and services",
+    "url": "https://lawfilesext.leg.wa.gov/Law/RCWPDF/RCW%20%2039%20%20TITLE/RCW%20%2039%20.%2026%20%20CHAPTER/RCW%20%2039%20.%2026%20%20COMBINEDCHAPTER.pdf",
+    "dated": "July 15, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "wax-coop",
+   "state": "WA",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "coop",
+   "name": "Co-op and other governments’ contracts, state agencies",
+   "covers": "Washington can join a co-op contract that was awarded by competition.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "The Department of Enterprise Services takes part for the state.",
+    "quote": "On behalf of the state, the department may participate in, sponsor, conduct, or administer a cooperative purchasing agreement",
+    "cite": "RCW 39.26.060(1)"
+   },
+   "papers": [],
+   "quote": "All cooperative purchasing conducted under this chapter must be through contracts awarded through a competitive solicitation process.",
+   "cite": "RCW 39.26.060(2)",
+   "source": {
+    "label": "RCW chapter 39.26, Procurement of goods and services",
+    "url": "https://lawfilesext.leg.wa.gov/Law/RCWPDF/RCW%20%2039%20%20TITLE/RCW%20%2039%20.%2026%20%20CHAPTER/RCW%20%2039%20.%2026%20%20COMBINEDCHAPTER.pdf",
+    "dated": "July 15, 2026"
+   },
+   "how": "official",
+   "asks": "Has the Department of Enterprise Services joined this contract?"
+  },
+  {
    "id": "wic-works-1",
    "state": "WI",
    "gov": null,
@@ -89663,6 +90912,90 @@
     "dated": "2026"
    },
    "asks": "Some agencies have a higher limit, up to $100,000."
+  },
+  {
+   "id": "wvs-sole",
+   "state": "WV",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "sole_source",
+   "name": "Only one supplier, state agencies",
+   "covers": "A West Virginia state agency can skip bids when only one source can supply what it needs.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Ask in writing and show that no one else can do it.",
+     "quote": "The spending unit provides written confirmation that competition is not available because there is no other source for the commodity or service",
+     "cite": "W. Va. Code § 5A-3-10c(a)(3)"
+    },
+    {
+     "text": "The state advertises the plan for at least 10 business days.",
+     "quote": "for no less than 10 business days;",
+     "cite": "W. Va. Code § 5A-3-10c(a)(4)"
+    },
+    {
+     "text": "No other vendor comes forward.",
+     "quote": "No other vendor expresses an interest in providing the commodity or service in question.",
+     "cite": "W. Va. Code § 5A-3-10c(a)(5)"
+    }
+   ],
+   "limits": [],
+   "approver": {
+    "text": "The director of the Purchasing Division makes the award.",
+    "quote": "The director may make a direct award of a contract without competitive bidding if:",
+    "cite": "W. Va. Code § 5A-3-10c(a)"
+   },
+   "papers": [],
+   "quote": "The director may make a direct award of a contract without competitive bidding if:",
+   "cite": "W. Va. Code § 5A-3-10c(a)",
+   "source": {
+    "label": "West Virginia Code, chapter 5A, article 3",
+    "url": "https://code.wvlegislature.gov/pdf/5A-3/",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "wvs-emergency",
+   "state": "WV",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "emergency",
+   "name": "Emergencies, state agencies",
+   "covers": "A West Virginia state agency can buy without the usual bids in an emergency.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Report the purchase and the emergency to the director at once.",
+     "quote": "together with a full account of the circumstances of the emergency",
+     "cite": "W. Va. Code § 5A-3-15"
+    }
+   ],
+   "limits": [],
+   "approver": {
+    "text": "The director of the Purchasing Division authorizes it in writing.",
+    "quote": "The director may authorize, in writing, a state spending unit to purchase in the open market",
+    "cite": "W. Va. Code § 5A-3-15"
+   },
+   "papers": [],
+   "quote": "specific commodities for immediate delivery to meet bona fide emergencies arising from unforeseen causes",
+   "cite": "W. Va. Code § 5A-3-15",
+   "source": {
+    "label": "West Virginia Code, chapter 5A, article 3",
+    "url": "https://code.wvlegislature.gov/pdf/5A-3/",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
   },
   {
    "id": "wyc-small",

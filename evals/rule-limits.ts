@@ -1078,6 +1078,30 @@ export const RULE_LIMIT_CASES: Case[] = [
     ],
   },
   {
+    id: "limits.guard.state-agencies-more",
+    task: "rules_read",
+    title: "More states' agencies get their own exceptions, with the state's conditions, and their cities don't",
+    canned: {},
+    run: async () => {
+      const at = (st: string, item: string, total: number, id: string, entity: Who["entity"] = "state_agency") => fitOf(gov(`Example Agency of ${st}`, st, entity), item, total, id)?.fit ?? "none";
+      const sole = { ID: "ids", IN: "ins", ME: "mes", ND: "nds", MN: "mns", IA: "ias", AR: "ars", WA: "wax", UT: "uts", WV: "wvs", VA: "vas", LA: "las" };
+      return {
+        sole: Object.entries(sole).filter(([st, p]) => !/^(if|open)$/.test(at(st, "office chairs", 90_000, `${p}-sole`))).map(([st]) => st).join(),
+        cities: Object.entries(sole).filter(([st, p]) => at(st, "office chairs", 90_000, `${p}-sole`, "municipality") !== "none").map(([st]) => st).join(),
+        shared: [at("NV", "office chairs", 90_000, "nvs-join"), at("GA", "office chairs", 90_000, "gas-coop"), at("DE", "office chairs", 90_000, "des-coop"), at("CA", "office chairs", 90_000, "cas-coop")].join(),
+        california: [4_999, 5_000].map((n) => `${at("CA", "office chairs", n, "cas-cmas-small")}-${at("CA", "office chairs", n, "cas-cmas")}`).join(),
+        maine: [at("ME", "software", 90_000, "mes-gsa"), at("ME", "office chairs", 90_000, "mes-gsa")].join(),
+      };
+    },
+    expect: [
+      is<S>("a sole source rule in each state, never plainly closed", (v) => v.sole === ""),
+      is<S>("no state agency rule for a city", (v) => v.cities === ""),
+      is<S>("shared contracts turn on a condition or are open", (v) => /^((if|open),?){4}$/.test(v.shared!)),
+      is<S>("California's $5,000 line on schedule contracts", (v) => /^(if|open)-closed,closed-(if|open)$/.test(v.california!)),
+      is<S>("Maine's federal schedules for technology only", (v) => /^(if|open),none$/.test(v.maine!)),
+    ],
+  },
+  {
     id: "limits.guard.city-policies",
     task: "rules_read",
     title: "Sacramento's services and building work, Burleson's exceptions and Cincinnati's shared contracts answer as written",

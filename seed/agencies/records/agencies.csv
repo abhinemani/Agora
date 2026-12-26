@@ -2087,7 +2087,7 @@ Cincinnati,OH,Cincinnati Public Schools,school_district,34860,not_found,0,OH sch
 Cincinnati,OH,City of Blue Ash,municipality,13616,not_looked,0,OH municipality,Sourcewell; HGACBuy,gov_oh_blue-ash
 Cincinnati,OH,City of Carlisle,municipality,5855,not_looked,0,OH municipality,Sourcewell,gov_oh_carlisle
 Cincinnati,OH,City of Cheviot,municipality,8640,not_looked,0,OH municipality,Sourcewell,gov_oh_cheviot
-Cincinnati,OH,City of Cincinnati,municipality,314915,read,5,OH municipality,Sourcewell; HGACBuy,gov_oh_cincinnati
+Cincinnati,OH,City of Cincinnati,municipality,314915,read,8,OH municipality,Sourcewell; HGACBuy,gov_oh_cincinnati
 Cincinnati,OH,City of Deer Park,municipality,5437,not_looked,0,OH municipality,Sourcewell,gov_oh_deer-park
 Cincinnati,OH,City of Fairfield,municipality,45094,not_looked,0,OH municipality,Sourcewell; BuyBoard National,gov_oh_fairfield
 Cincinnati,OH,City of Forest Park,municipality,20033,not_looked,0,OH municipality,Sourcewell; HGACBuy,gov_oh_forest-park
@@ -3009,7 +3009,7 @@ Dallas–Fort Worth,TX,City of Blue Ridge,municipality,1248,not_looked,0,TX muni
 Dallas–Fort Worth,TX,City of Boyd,municipality,2202,not_looked,0,TX municipality,Sourcewell; BuyBoard; HGACBuy; Tarrant County Cooperative Purchasing Program,gov_tx_boyd
 Dallas–Fort Worth,TX,City of Briaroaks,municipality,516,not_looked,0,TX municipality,Sourcewell,gov_tx_briaroaks
 Dallas–Fort Worth,TX,City of Bridgeport,municipality,6763,not_looked,0,TX municipality,Sourcewell; BuyBoard; HGACBuy; TXShare; Tarrant County Cooperative Purchasing Program,gov_tx_bridgeport
-Dallas–Fort Worth,TX,City of Burleson,municipality,56253,read,7,TX municipality,BuyBoard; HGACBuy; Tarrant County Cooperative Purchasing Program; Sourcewell; TXShare,gov_tx_burleson
+Dallas–Fort Worth,TX,City of Burleson,municipality,56253,read,10,TX municipality,BuyBoard; HGACBuy; Tarrant County Cooperative Purchasing Program; Sourcewell; TXShare,gov_tx_burleson
 Dallas–Fort Worth,TX,City of Caddo Mills,municipality,5257,not_looked,0,TX municipality,Sourcewell; BuyBoard; HGACBuy; Tarrant County Cooperative Purchasing Program,gov_tx_caddo-mills
 Dallas–Fort Worth,TX,City of Campbell,municipality,612,not_looked,0,TX municipality,Sourcewell,gov_tx_campbell
 Dallas–Fort Worth,TX,City of Carrollton,municipality,135456,read,7,TX municipality,Sourcewell; BuyBoard; HGACBuy; Choice Partners; TXShare; Tarrant County Cooperative Purchasing Program; Collin County Governmental Purchasers Forum,gov_tx_carrollton
@@ -9945,7 +9945,7 @@ Sacramento,CA,City of Placerville,municipality,10695,not_looked,0,CA municipalit
 Sacramento,CA,City of Rancho Cordova,municipality,84113,not_looked,0,CA municipality,Sourcewell; HGACBuy,gov_ca_rancho-cordova
 Sacramento,CA,City of Rocklin,municipality,75129,not_looked,0,CA municipality,Sourcewell; BuyBoard National; HGACBuy,gov_ca_rocklin
 Sacramento,CA,City of Roseville,municipality,163304,not_looked,0,CA municipality,Sourcewell; HGACBuy,gov_ca_roseville
-Sacramento,CA,City of Sacramento,municipality,535798,read,5,CA municipality,Sourcewell; BuyBoard National; HGACBuy; Choice Partners; E&I Cooperative Services,gov_ca_sacramento
+Sacramento,CA,City of Sacramento,municipality,535798,read,14,CA municipality,Sourcewell; BuyBoard National; HGACBuy; Choice Partners; E&I Cooperative Services,gov_ca_sacramento
 Sacramento,CA,City of South Lake Tahoe,municipality,21225,not_looked,0,CA municipality,Sourcewell; HGACBuy,gov_ca_south-lake-tahoe
 Sacramento,CA,City of West Sacramento,municipality,55991,not_looked,0,CA municipality,Sourcewell; BuyBoard National; HGACBuy,gov_ca_west-sacramento
 Sacramento,CA,City of Winters,municipality,7825,not_looked,0,CA municipality,Sourcewell,gov_ca_winters

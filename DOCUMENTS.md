@@ -2,7 +2,7 @@
 
 The laws, codes, manuals, policies and contract papers Agora has collected, and the research done on them. Written by `npm run index:documents` from the README beside each set, so change those and run it again.
 
-**705 documents**, 614 of them read for a rule or a contract, and **273 research files**. **1506 more** were saved from the research's links and [nobody has read them yet](#saved-and-not-read-yet).
+**708 documents**, 617 of them read for a rule or a contract, and **298 research files**. **1504 more** were saved from the research's links and [nobody has read them yet](#saved-and-not-read-yet).
 
 What couldn't be stored, with its link and the reason, is under [Not kept here](seed/rules/source/README.md#not-kept-here).
 
@@ -35,7 +35,7 @@ What couldn't be stored, with its link and the reason, is under [Not kept here](
 | [Minnesota](#minnesota) | 7 | 4 | 0 |
 | [Mississippi](#mississippi) | 9 | 8 | 0 |
 | [Missouri](#missouri) | 5 | 5 | 0 |
-| [Montana](#montana) | 5 | 4 | 3 |
+| [Montana](#montana) | 7 | 6 | 3 |
 | [Nebraska](#nebraska) | 3 | 3 | 0 |
 | [Nevada](#nevada) | 4 | 2 | 2 |
 | [New Hampshire](#new-hampshire) | 6 | 6 | 2 |
@@ -54,7 +54,7 @@ What couldn't be stored, with its link and the reason, is under [Not kept here](
 | [South Dakota](#south-dakota) | 2 | 2 | 0 |
 | [Tennessee](#tennessee) | 10 | 10 | 1 |
 | [Texas](#texas) | 121 | 111 | 32 |
-| [Utah](#utah) | 9 | 7 | 1 |
+| [Utah](#utah) | 10 | 8 | 1 |
 | [Vermont](#vermont) | 2 | 2 | 0 |
 | [Virginia](#virginia) | 5 | 4 | 1 |
 | [Washington](#washington) | 13 | 10 | 1 |
@@ -305,6 +305,31 @@ What each file is, who made it and how far to trust it: [research/README.md](res
 - [received/2026-12-25-second-handoff/Read me first.md](research/received/2026-12-25-second-handoff/Read%20me%20first.md)
 - [received/2026-12-25-second-handoff/Source documents - all links.json](research/received/2026-12-25-second-handoff/Source%20documents%20-%20all%20links.json)
 - [received/2026-12-25-second-handoff/TXShare - Contracts.json](research/received/2026-12-25-second-handoff/TXShare%20-%20Contracts.json)
+- [received/2026-12-26-22-texas-metros/Abilene - Buying Rules by Agency.json](research/received/2026-12-26-22-texas-metros/Abilene%20-%20Buying%20Rules%20by%20Agency.json)
+- [received/2026-12-26-22-texas-metros/Amarillo - Buying Rules by Agency.json](research/received/2026-12-26-22-texas-metros/Amarillo%20-%20Buying%20Rules%20by%20Agency.json)
+- [received/2026-12-26-22-texas-metros/Beaumont-Port Arthur - Buying Rules by Agency.json](research/received/2026-12-26-22-texas-metros/Beaumont-Port%20Arthur%20-%20Buying%20Rules%20by%20Agency.json)
+- [received/2026-12-26-22-texas-metros/Brownsville-Harlingen - Buying Rules by Agency.json](research/received/2026-12-26-22-texas-metros/Brownsville-Harlingen%20-%20Buying%20Rules%20by%20Agency.json)
+- [received/2026-12-26-22-texas-metros/College Station-Bryan - Buying Rules by Agency.json](research/received/2026-12-26-22-texas-metros/College%20Station-Bryan%20-%20Buying%20Rules%20by%20Agency.json)
+- [received/2026-12-26-22-texas-metros/Corpus Christi - Buying Rules by Agency.json](research/received/2026-12-26-22-texas-metros/Corpus%20Christi%20-%20Buying%20Rules%20by%20Agency.json)
+- [received/2026-12-26-22-texas-metros/Eagle Pass - Buying Rules by Agency.json](research/received/2026-12-26-22-texas-metros/Eagle%20Pass%20-%20Buying%20Rules%20by%20Agency.json)
+- [received/2026-12-26-22-texas-metros/El Paso - Buying Rules by Agency.json](research/received/2026-12-26-22-texas-metros/El%20Paso%20-%20Buying%20Rules%20by%20Agency.json)
+- [received/2026-12-26-22-texas-metros/Killeen-Temple - Buying Rules by Agency.json](research/received/2026-12-26-22-texas-metros/Killeen-Temple%20-%20Buying%20Rules%20by%20Agency.json)
+- [received/2026-12-26-22-texas-metros/Laredo - Buying Rules by Agency.json](research/received/2026-12-26-22-texas-metros/Laredo%20-%20Buying%20Rules%20by%20Agency.json)
+- [received/2026-12-26-22-texas-metros/Longview - Buying Rules by Agency.json](research/received/2026-12-26-22-texas-metros/Longview%20-%20Buying%20Rules%20by%20Agency.json)
+- [received/2026-12-26-22-texas-metros/Looked for and not found.md](research/received/2026-12-26-22-texas-metros/Looked%20for%20and%20not%20found.md)
+- [received/2026-12-26-22-texas-metros/Lubbock - Buying Rules by Agency.json](research/received/2026-12-26-22-texas-metros/Lubbock%20-%20Buying%20Rules%20by%20Agency.json)
+- [received/2026-12-26-22-texas-metros/McAllen - Buying Rules by Agency.json](research/received/2026-12-26-22-texas-metros/McAllen%20-%20Buying%20Rules%20by%20Agency.json)
+- [received/2026-12-26-22-texas-metros/Midland - Buying Rules by Agency.json](research/received/2026-12-26-22-texas-metros/Midland%20-%20Buying%20Rules%20by%20Agency.json)
+- [received/2026-12-26-22-texas-metros/Odessa - Buying Rules by Agency.json](research/received/2026-12-26-22-texas-metros/Odessa%20-%20Buying%20Rules%20by%20Agency.json)
+- [received/2026-12-26-22-texas-metros/Read me first.md](research/received/2026-12-26-22-texas-metros/Read%20me%20first.md)
+- [received/2026-12-26-22-texas-metros/San Angelo - Buying Rules by Agency.json](research/received/2026-12-26-22-texas-metros/San%20Angelo%20-%20Buying%20Rules%20by%20Agency.json)
+- [received/2026-12-26-22-texas-metros/Sherman-Denison - Buying Rules by Agency.json](research/received/2026-12-26-22-texas-metros/Sherman-Denison%20-%20Buying%20Rules%20by%20Agency.json)
+- [received/2026-12-26-22-texas-metros/Source documents - all links.json](research/received/2026-12-26-22-texas-metros/Source%20documents%20-%20all%20links.json)
+- [received/2026-12-26-22-texas-metros/Texarkana - Buying Rules by Agency.json](research/received/2026-12-26-22-texas-metros/Texarkana%20-%20Buying%20Rules%20by%20Agency.json)
+- [received/2026-12-26-22-texas-metros/Tyler - Buying Rules by Agency.json](research/received/2026-12-26-22-texas-metros/Tyler%20-%20Buying%20Rules%20by%20Agency.json)
+- [received/2026-12-26-22-texas-metros/Victoria - Buying Rules by Agency.json](research/received/2026-12-26-22-texas-metros/Victoria%20-%20Buying%20Rules%20by%20Agency.json)
+- [received/2026-12-26-22-texas-metros/Waco - Buying Rules by Agency.json](research/received/2026-12-26-22-texas-metros/Waco%20-%20Buying%20Rules%20by%20Agency.json)
+- [received/2026-12-26-22-texas-metros/Wichita Falls - Buying Rules by Agency.json](research/received/2026-12-26-22-texas-metros/Wichita%20Falls%20-%20Buying%20Rules%20by%20Agency.json)
 - [received/2026-12-26-25-metros-final/Baltimore - Buying Rules by Agency.json](research/received/2026-12-26-25-metros-final/Baltimore%20-%20Buying%20Rules%20by%20Agency.json)
 - [received/2026-12-26-25-metros-final/Birmingham - Buying Rules by Agency.json](research/received/2026-12-26-25-metros-final/Birmingham%20-%20Buying%20Rules%20by%20Agency.json)
 - [received/2026-12-26-25-metros-final/Columbus - Buying Rules by Agency.json](research/received/2026-12-26-25-metros-final/Columbus%20-%20Buying%20Rules%20by%20Agency.json)
@@ -973,7 +998,9 @@ What each file is, who made it and how far to trust it: [research/README.md](res
 ## Montana
 
 - [Montana: Department of Commerce, Procurement Presentation for local project grants (no date seen). A scan, with no text to search](seed/rules/source/mt-commerce-procurement-presentation-for-local-project-grants.pdf) ([official source](https://commerce.mt.gov/_shared/comdev/TSEP/docs/Project/ToolKits/Procurement-Presentation.pdf)). Not yet used by a rule
+- [Montana Code Annotated 18-4-305 (2025 edition)](seed/rules/source/mt-mca-18-4-305-small-purchases.html) ([official source](https://mca.legmt.gov/bills/mca/title_0180/chapter_0040/part_0030/section_0050/0180-0040-0030-0050.html))
 - [Montana: Department of Natural Resources and Conservation, Purchasing and Procurement Guide for conservation districts (no date seen)](seed/rules/source/mt-natural-resources-conservation-purchasing-and-procurement-guide-for-conservation-districts.pdf) ([official source](https://dnrc.mt.gov/_docs/conservation/CDBureau/cd-resource-documents/02-Purchasing-Procurement-Guide.pdf))
+- [Montana Department of Administration, 2025 purchasing agreement with the Legislative Branch (In effect for 2025)](seed/rules/source/mt-state-purchasing-delegation-agreement-2025.pdf) ([official source](https://archive.legmt.gov/content/Committees/Interim/2025-2026/Legislative-Council/October_28-29_2025/1.3_2025_DOA_DELEGATIONAGR.pdf))
 
 ### City of Billings
 
@@ -1453,6 +1480,7 @@ What each file is, who made it and how far to trust it: [research/README.md](res
 - [Utah: Utah Code Title 63G Chapter 6a, Utah Procurement Code, covers state and local government (no date seen)](seed/rules/source/ut-code-title-63g-chapter-utah-procurement-code-covers-state-and-local-government.pdf) ([official source](https://le.utah.gov/xcode/Title63g/Chapter6a/C63G-6a_1800010118000101.pdf))
 - [Utah Senate Bill 164 (2026), enrolled](seed/rules/source/ut-sb-164-2026.pdf) ([official source](https://le.utah.gov/Session/2026/bills/enrolled/SB0164.pdf))
 - [Utah: Utah State Board of Education, Rule R277-122 Purchasing, incorporated document (no date seen)](seed/rules/source/ut-state-board-education-rule-r277-122-purchasing-incorporated-document.pdf) ([official source](https://www.schools.utah.gov/adminrules/administrativerules/_administrative_rules_/_documents_incorporated/R277122Purchasing.pdf))
+- [Utah Administrative Code R33, as printed in the Utah State Bulletin, September 15, 2024 (Printed September 15, 2024; in effect since October 22, 2024)](seed/rules/source/ut-state-bulletin-purchasing-rules-r33-2024.pdf) ([official source](https://rules.utah.gov/wp-content/uploads/b20240915.pdf))
 
 ### Salt Lake County
 
@@ -2689,7 +2717,6 @@ Documents and web pages the research links to, kept as they were on the day. No 
 
 ### Montana
 
-- [Department of Administration: 2025 purchasing delegation agreement, with the state's small purchase and limited solicitation amounts](research/documents/montana/department-of-administration-2025-purchasing-delegation-agreement-with-the-state-s-small-purchase-a.pdf) ([where it came from](https://archive.legmt.gov/content/Committees/Interim/2025-2026/Legislative-Council/October_28-29_2025/1.3_2025_DOA_DELEGATIONAGR.pdf))
 - [MCA 18-4 Part 3: Montana Procurement Act source selection](research/documents/montana/mca-18-4-part-3-montana-procurement-act-source-selection.html) ([where it came from](https://mca.legmt.gov/bills/mca/title_0180/chapter_0040/part_0030/sections_index.html))
 - [MCA 7-5-4302: City bidding law](research/documents/montana/mca-7-5-4302-city-bidding-law.html) ([where it came from](https://mca.legmt.gov/bills/mca/title_0070/chapter_0050/part_0430/section_0020/0070-0050-0430-0020.html))
 
@@ -3266,10 +3293,6 @@ Documents and web pages the research links to, kept as they were on the day. No 
 - [City of Tulsa: Surplus policies and procedures](research/documents/tulsa/city-of-tulsa-surplus-policies-and-procedures.pdf) ([where it came from](https://cityoftulsa.org/media/15440/surplus-policies-and-procedures.pdf))
 - [City of Tulsa: Vendor FAQs (City of Tulsa Finance, Selling to the City)](research/documents/tulsa/city-of-tulsa-vendor-faqs-city-of-tulsa-finance-selling-to-the-city.html) ([where it came from](https://cityoftulsa.org/government/departments/finance/selling-to-the-city/vendor-faqs/))
 - [MetroLink Tulsa (Metropolitan Tulsa Transit Authority): Procurement page](research/documents/tulsa/metrolink-tulsa-metropolitan-tulsa-transit-authori-procurement-page.html) ([where it came from](https://www.metrolinkok.org/rfps/))
-
-### Utah
-
-- [Office of Administrative Rules: Utah State Bulletin, September 15, 2024, with the new purchasing rules](research/documents/utah/office-of-administrative-rules-utah-state-bulletin-september-15-2024-with-the-new-purchasing-rules.pdf) ([where it came from](https://rules.utah.gov/wp-content/uploads/b20240915.pdf))
 
 ### Vermont
 

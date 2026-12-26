@@ -7,7 +7,7 @@
 
 import { createHash } from "node:crypto";
 import { execFileSync } from "node:child_process";
-import { existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from "node:fs";
+import { existsSync, mkdirSync, readdirSync, readFileSync, readdirSync, writeFileSync } from "node:fs";
 import { basename, dirname, join } from "node:path";
 import { isBarred } from "../lib/link-sort";
 import { allowedBy } from "../lib/rule-watch";
@@ -24,10 +24,12 @@ const AT_ONCE = 12;
 let room = Number(one("mb") || 1_500) * 1024 * 1024;
 
 const only = one("hosts") ? new Set(readFileSync(one("hosts"), "utf8").split("\n").map((h) => h.trim()).filter(Boolean)) : null;
+const RESULTS = "research/download-results";
+const tried = new Set(readdirSync(RESULTS).filter((f) => f.endsWith(".csv")).flatMap((f) => readTable(join(RESULTS, f))).filter((r) => !r.kept_at).map((r) => r.link));
 const wanted = readTable("research/document-links.csv")
   .filter((r) => r.saved === "no" && (r.sort === "file" || (args.includes("--pages") && r.sort === "page")))
   // A link that was tried and failed is left for a person to look up, unless a second try is asked for.
-  .filter((r) => args.includes("--again") || !r.reason.startsWith("Tried"))
+  .filter((r) => args.includes("--again") || !tried.has(r.link))
   .filter((r) => (args.includes("--no-metro") ? !r.metro : !one("metro") || r.metro === one("metro")))
   .filter((r) => !only || only.has(new URL(r.link).hostname))
   // What a rule in the app rests on comes first, then files before pages.

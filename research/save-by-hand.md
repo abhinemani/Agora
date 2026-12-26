@@ -113,7 +113,7 @@ These sites bar automated reading, ask for a sign-in or show a person check, so 
 - [ ] [Deer Valley Unified School District: portal.dvusd.org](https://portal.dvusd.org/cms/browser/file/secure/44279), Phoenix. Finance and Accounting Handbook; the site's robots file bars Claude, so it was skipped
 - [ ] [Town of Gilbert: gilbert.granicus.com](https://gilbert.granicus.com/GeneratedAgendaViewer.php?view_id=6&clip_id=559), Phoenix. The agenda host bars automated readers; on this host save the December 15, 2026 council item amending the purchasing code, with its ordinance and staff report
 
-## The other 579, most useful first
+## The other 582, most useful first
 
 - [ ] [City of Sandy Springs: Procurement portal](https://sandysprings.bonfirehub.com/portal), Atlanta. The site's robots.txt bars this page
 - [ ] [Cobb County: Procurement Services page](https://cobbcounty.org/procurement-services), Atlanta. County robots file names ClaudeBot, Claude-Web and anthropic-ai as barred
@@ -354,6 +354,9 @@ These sites bar automated reading, ask for a sign-in or show a person check, so 
 - [ ] [Johnson County, Kansas: Supplier Manual for Equipment, Supplies and Services](https://www.jocogov.org/sites/default/files/files/2021-11/Supplier-Manual-05-20-21.pdf), Kansas City. The site bars automated reading of this file
 - [ ] [City of Pasadena: Ordinance 7434](https://www.cityofpasadena.net/public-notices/wp-content/uploads/sites/16/2024-09-23-ORDINANCE-7434.pdf), Los Angeles. The site shows a person check
 - [ ] [Long Beach Unified School District: Manual, link on the district page](https://www.lbschools.net/fs/resource-manager/view/675281d6-1156-40d6-8805-ce523417e437), Los Angeles. The site refused (403)
+- [ ] [Hidalgo County: Purchasing Policies & Procedures](https://public.destinyhosted.com/hidaldocs/2014/CC/20140114_2292/42466_PURCHASING%20POLICIES%20%26%20PROCEDURES.pdf), McAllen. Robots.txt bars automated reading
+- [ ] [Hidalgo County: Purchasing Policies and Procedures, Ch. 7-9](https://public.destinyhosted.com/hidaldocs/2018/CC/20180918_3195/66649_PPP%20-%20Ch.%207-9.pdf), McAllen. Robots.txt bars automated reading
+- [ ] [Hidalgo County: Revised Purchasing Policy, Commissioners Court](https://public.destinyhosted.com/hidaldocs/2017/CC/20171219_3033/62953_Rev.%20Purchasing%20Policy%20CC%2012-19-17.pdf), McAllen. Robots.txt bars automated reading
 - [ ] [Broward County Public Schools: Policy 3810, P-Card Program](https://www.browardschools.com/cms/lib/FL01803656/Centricity/Domain/12708/POLICY%203810%20PCARD%20PROGRAM.pdf), Miami. The site refused (429)
 - [ ] [Miami-Dade County: Policy and Legislation page](https://www.miamidade.gov/global/business/procurement/procedures-legislation.page), Miami. The site refused (403)
 - [ ] [School District of Palm Beach County: Purchasing Manual page](https://www.palmbeachschools.org/doing-business-with-the-district/goods-and-services-vendorssuppliers/purchasing-manual), Miami. The site refused (403)

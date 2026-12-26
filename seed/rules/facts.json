@@ -1212,6 +1212,27 @@
   },
   "cas-small-business": {
    "quotes": 2
+  },
+  "uts-small-1": {
+   "quotes": 0
+  },
+  "uts-small-2": {
+   "quotes": 2
+  },
+  "uts-works-1": {
+   "quotes": 0
+  },
+  "uts-works-2": {
+   "quotes": 2
+  },
+  "uts-design": {
+   "quotes": 0
+  },
+  "mts-small-1": {
+   "quotes": 0
+  },
+  "mts-small-2": {
+   "quotes": 3
   }
  },
  "only": {

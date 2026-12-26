@@ -52,6 +52,7 @@ None of this is legal advice, and nothing on the site reads these files. A findi
 | `2026-12-25-chatgpt-texas-colorado-arizona` | Answers from another assistant on 24 local agencies: facts and documents. Leads until each quotation is found in its document |
 | `2026-12-25-batch-5-part-done` | 12 more metros, unfinished. All but Rochester are finished in `2026-12-26-25-metros-final`; this one is kept as it came |
 | `2026-12-26-25-metros-final` | Tucson, 11 of the 12 unfinished metros now finished, and newer versions of 13 metros sent before. Load these; the earlier versions are kept as they came. Rochester has not changed, so its file is in batch 5 |
+| `2026-12-26-22-texas-metros` | The main city and county of 22 smaller Texas metros: 44 agencies, 10 of them with a bid limit. For eleven of the metros it has links or names only, and nothing was read |
 | `2026-12-26-gemini-six-states` | Another assistant's answer on six states' own agencies, read from search results. Leads only: the rules Agora took came from the official sources |
 | `metro-research-loose-files` | The first three metros, as first sent, and a summary of six states' own agencies with no links, which is only leads |
 

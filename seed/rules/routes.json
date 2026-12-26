@@ -45379,6 +45379,113 @@
    "asks": null
   },
   {
+   "id": "mts-small-1",
+   "state": "MT",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "small",
+   "name": "State purchases under $10,000",
+   "covers": "A Montana state agency can buy in the way that best meets its needs.",
+   "things": [],
+   "min": null,
+   "max": 9999.99,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "Don’t split a purchase to fit.",
+     "quote": "Procurement requirements may not be artificially divided so as to constitute a small purchase or limited solicitation",
+     "cite": "MCA 18-4-305",
+     "url": "https://mca.legmt.gov/bills/mca/title_0180/chapter_0040/part_0030/section_0050/0180-0040-0030-0050.html"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "Agency may choose a purchasing technique that best meets its needs for all purchases with a total contract value of less than $10,000",
+   "cite": "Delegation agreement 5.1",
+   "source": {
+    "label": "Montana Department of Administration, 2025 purchasing agreement with the Legislative Branch",
+    "url": "https://archive.legmt.gov/content/Committees/Interim/2025-2026/Legislative-Council/October_28-29_2025/1.3_2025_DOA_DELEGATIONAGR.pdf",
+    "dated": "In effect for 2025"
+   },
+   "how": "official",
+   "asks": "These amounts come from the state’s 2025 agreement with one agency. Check your agency’s own agreement with the State Procurement Services Division."
+  },
+  {
+   "id": "mts-small-2",
+   "state": "MT",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "small",
+   "name": "State purchases from $10,000 to under $100,000",
+   "covers": "A Montana state agency asks at least three sources, by phone or in writing.",
+   "things": [],
+   "min": 10000,
+   "max": 99999.99,
+   "only": null,
+   "conditions": [
+    {
+     "text": "At $100,000 or more, the State Procurement Services Division runs the purchase.",
+     "quote": "for any services or supply purchase with a total contract value of $100,000 or more for processing by the Division",
+     "cite": "Delegation agreement 5.3"
+    }
+   ],
+   "limits": [
+    {
+     "text": "Don’t split a purchase to fit.",
+     "quote": "Procurement requirements may not be artificially divided so as to constitute a small purchase or limited solicitation",
+     "cite": "MCA 18-4-305",
+     "url": "https://mca.legmt.gov/bills/mca/title_0180/chapter_0040/part_0030/section_0050/0180-0040-0030-0050.html"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "A limited solicitation requires a solicitation from a minimum of three viable sources, if available, either orally or in writing",
+   "cite": "Delegation agreement 5.2",
+   "source": {
+    "label": "Montana Department of Administration, 2025 purchasing agreement with the Legislative Branch",
+    "url": "https://archive.legmt.gov/content/Committees/Interim/2025-2026/Legislative-Council/October_28-29_2025/1.3_2025_DOA_DELEGATIONAGR.pdf",
+    "dated": "In effect for 2025"
+   },
+   "how": "official",
+   "asks": "These amounts come from the state’s 2025 agreement with one agency. Check your agency’s own agreement with the State Procurement Services Division."
+  },
+  {
+   "id": "mts-sole",
+   "state": "MT",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "sole_source",
+   "name": "Only one supplier",
+   "covers": "A Montana state agency’s procurement officer can decide that only one source will do, within the amount the state has let the agency buy itself.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Over $100,000, a public notice goes up for ten business days first.",
+     "quote": "ten (10) business days to allow for public review and comment",
+     "cite": "Delegation agreement 5.4"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "An Agency APO may determine that a purchase is a sole source/sole brand for purchases with a total contract value within the Agency delegated procurement authority",
+   "cite": "Delegation agreement 5.4",
+   "source": {
+    "label": "Montana Department of Administration, 2025 purchasing agreement with the Legislative Branch",
+    "url": "https://archive.legmt.gov/content/Committees/Interim/2025-2026/Legislative-Council/October_28-29_2025/1.3_2025_DOA_DELEGATIONAGR.pdf",
+    "dated": "In effect for 2025"
+   },
+   "how": "official",
+   "asks": "These amounts come from the state’s 2025 agreement with one agency. Check your agency’s own agreement with the State Procurement Services Division."
+  },
+  {
    "id": "nc-small-1",
    "state": "NC",
    "gov": null,
@@ -76150,6 +76257,231 @@
    },
    "how": "official",
    "asks": "The state board’s rules set the figures, except where the district has its own that don’t conflict. Neither was read."
+  },
+  {
+   "id": "uts-small-1",
+   "state": "UT",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "small",
+   "name": "State purchases up to $5,000",
+   "covers": "A Utah state agency can buy an item directly, without quotes.",
+   "things": [],
+   "min": null,
+   "max": 5000,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Each item can cost up to $5,000.",
+     "quote": "The Individual Procurement Item threshold is $5,000 unless the procurement official determines a lower amount in writing",
+     "cite": "R33-105-102(3)"
+    },
+    {
+     "text": "Several items from one supplier at one time can total up to $10,000.",
+     "quote": "The Single Procurement Aggregate threshold is $10,000",
+     "cite": "R33-105-102(4)"
+    },
+    {
+     "text": "No more than $50,000 a year from the same supplier this way.",
+     "quote": "The Annual Cumulative threshold is $50,000 for small purchases made by direct award",
+     "cite": "R33-105-102(5)"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "a procurement unit may directly award to the best source without completing a solicitation process when",
+   "cite": "Utah Admin. Code R33-105-102(2)",
+   "source": {
+    "label": "Utah Administrative Code R33, as printed in the Utah State Bulletin, September 15, 2024",
+    "url": "https://rules.utah.gov/wp-content/uploads/b20240915.pdf",
+    "dated": "Printed September 15, 2024; in effect since October 22, 2024"
+   },
+   "how": "official",
+   "asks": "Does your agency have its own purchasing authority? The text is from the bulletin that printed the rule before it took effect."
+  },
+  {
+   "id": "uts-small-2",
+   "state": "UT",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "small",
+   "name": "State purchases over $5,000, up to $50,000",
+   "covers": "A Utah state agency needs at least two quotes and buys from the lowest one that meets the need.",
+   "things": [],
+   "min": 5000.01,
+   "max": 50000,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Over $10,000, an agency without its own purchasing authority sends the request to the state’s Division of Purchasing.",
+     "quote": "may not obtain quotes when aggregate of the procurement exceeds $10,000",
+     "cite": "R33-105-103(3)(a)"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "shall obtain a minimum of two competitive quotes which include minimum specifications",
+   "cite": "Utah Admin. Code R33-105-103(2)(c)",
+   "source": {
+    "label": "Utah Administrative Code R33, as printed in the Utah State Bulletin, September 15, 2024",
+    "url": "https://rules.utah.gov/wp-content/uploads/b20240915.pdf",
+    "dated": "Printed September 15, 2024; in effect since October 22, 2024"
+   },
+   "how": "official",
+   "asks": "Does your agency have its own purchasing authority? The text is from the bulletin that printed the rule before it took effect."
+  },
+  {
+   "id": "uts-works-1",
+   "state": "UT",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "small",
+   "name": "State building work up to $25,000",
+   "covers": "A Utah state agency’s procurement official can hire a contractor directly for a small project.",
+   "things": [
+    "construction",
+    "building repairs",
+    "renovation",
+    "remodeling",
+    "paving",
+    "roof replacement"
+   ],
+   "min": null,
+   "max": 25000,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Permits, licenses and code approvals have to be in place and on file.",
+     "quote": "after documenting that all building code approvals, licensing requirements, permitting and other construction related requirements are met",
+     "cite": "R33-105-106(4)"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "up to a maximum of $25,000 by direct award without seeking competitive bids or quotes",
+   "cite": "Utah Admin. Code R33-105-106(4)",
+   "source": {
+    "label": "Utah Administrative Code R33, as printed in the Utah State Bulletin, September 15, 2024",
+    "url": "https://rules.utah.gov/wp-content/uploads/b20240915.pdf",
+    "dated": "Printed September 15, 2024; in effect since October 22, 2024"
+   },
+   "how": "official",
+   "asks": "Does your agency have its own purchasing authority? The text is from the bulletin that printed the rule before it took effect."
+  },
+  {
+   "id": "uts-works-2",
+   "state": "UT",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "small",
+   "name": "State building work over $25,000, up to $100,000",
+   "covers": "A Utah state agency’s procurement official needs at least two quotes and hires the lowest that meets the specifications.",
+   "things": [
+    "construction",
+    "building repairs",
+    "renovation",
+    "remodeling",
+    "paving",
+    "roof replacement"
+   ],
+   "min": 25000.01,
+   "max": 100000,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "by obtaining a minimum of two competitive quotes that include minimum specifications",
+   "cite": "Utah Admin. Code R33-105-106(5)",
+   "source": {
+    "label": "Utah Administrative Code R33, as printed in the Utah State Bulletin, September 15, 2024",
+    "url": "https://rules.utah.gov/wp-content/uploads/b20240915.pdf",
+    "dated": "Printed September 15, 2024; in effect since October 22, 2024"
+   },
+   "how": "official",
+   "asks": "Does your agency have its own purchasing authority? The text is from the bulletin that printed the rule before it took effect."
+  },
+  {
+   "id": "uts-design",
+   "state": "UT",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "small",
+   "name": "Architects and engineers for state projects, up to $100,000",
+   "covers": "A Utah state agency can negotiate directly after looking at the qualifications of at least three firms.",
+   "things": [
+    "architects",
+    "engineers",
+    "design services"
+   ],
+   "min": null,
+   "max": 100000,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Design professional services of $100,000 or less may be procured by direct negotiation after reviewing the qualifications of a minimum of three design professional firms",
+   "cite": "Utah Admin. Code R33-105-105(2)",
+   "source": {
+    "label": "Utah Administrative Code R33, as printed in the Utah State Bulletin, September 15, 2024",
+    "url": "https://rules.utah.gov/wp-content/uploads/b20240915.pdf",
+    "dated": "Printed September 15, 2024; in effect since October 22, 2024"
+   },
+   "how": "official",
+   "asks": "Does your agency have its own purchasing authority? The text is from the bulletin that printed the rule before it took effect."
+  },
+  {
+   "id": "uts-emergency",
+   "state": "UT",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "emergency",
+   "name": "Emergency",
+   "covers": "A Utah state agency can buy without the usual competition to avoid harm to people, property or critical services.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Get as much competition as you can.",
+     "quote": "should seek to obtain as much competition as possible",
+     "cite": "R33-108-401(5)"
+    },
+    {
+     "text": "Put the reasons in the contract file. It can be done afterward.",
+     "quote": "shall make a written determination documenting the basis for the emergency",
+     "cite": "R33-108-401(6)"
+    }
+   ],
+   "limits": [
+    {
+     "text": "Buy only what the emergency needs.",
+     "quote": "Emergency procurements are limited to those procurement items necessary to mitigate the emergency",
+     "cite": "R33-108-401(4)"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "when circumstances create harm or risk of harm to public health, welfare, safety, or property",
+   "cite": "Utah Admin. Code R33-108-401(3)",
+   "source": {
+    "label": "Utah Administrative Code R33, as printed in the Utah State Bulletin, September 15, 2024",
+    "url": "https://rules.utah.gov/wp-content/uploads/b20240915.pdf",
+    "dated": "Printed September 15, 2024; in effect since October 22, 2024"
+   },
+   "how": "official",
+   "asks": "Does your agency have its own purchasing authority? The text is from the bulletin that printed the rule before it took effect."
   },
   {
    "id": "va-small-1",

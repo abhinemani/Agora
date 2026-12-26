@@ -131,7 +131,7 @@ export const RULE_LIMIT_CASES: Case[] = [
         illinois: head("IL"),
         ohio: head("OH"),
         dakota: head("ND"),
-        utah: String(askersIn("UT").some((a) => a.entity === "state_agency")),
+        vermont: String(askersIn("VT").some((a) => a.entity === "state_agency")),
         lent: agencies.flatMap((a) => routesOf(a.state, null, "state_agency").filter((r) => !r.entity && /\b(city|county|local government)\b/i.test(r.covers)).map((r) => r.id)).join(),
         virginia: routesOf("VA", null, "state_agency").filter((r) => r.path === "small").map((r) => r.id).join(),
         mexico: String(routesOf("NM", null, "state_agency").some((r) => r.id === "nm-small-direct")),
@@ -139,11 +139,11 @@ export const RULE_LIMIT_CASES: Case[] = [
       };
     },
     expect: [
-      is<S>("an answer for the agencies of 47 states and Puerto Rico", (v) => v.states === "48"),
+      is<S>("an answer for the agencies of 49 states and Puerto Rico", (v) => v.states === "50"),
       is<S>("each state's own line", (v) => /no bid up to \$100,000/.test(v.illinois!) && /\$50,000/.test(v.ohio!) && /\$100,000/.test(v.dakota!)),
       is<S>("no city or county rule lent to one, and none of its rules lent to a city", (v) => v.lent === "" && v.city === "" && v.virginia === "vas-small,vas-informal"),
       is<S>("a law that names state agencies to reach them", (v) => v.mexico === "true"),
-      is<S>("no answer where nothing on their limits has been read", (v) => v.utah === "false"),
+      is<S>("no answer where nothing on their limits has been read", (v) => v.vermont === "false"),
     ],
   },
   {
@@ -159,7 +159,7 @@ export const RULE_LIMIT_CASES: Case[] = [
       const fits = (who: Who, id: string) => String(routesOf(who.state, null, who.entity).some((r) => r.id === id));
       return {
         carolina: state("SC"), arizona: state("AZ"), florida: state("FL"), missouri: state("MO"), jersey: state("NJ"), colorado: state("CO"), york: state("NY"),
-        mass: state("MA"), michigan: state("MI"), hampshire: state("NH"), tennessee: state("TN"), california: state("CA"),
+        mass: state("MA"), michigan: state("MI"), hampshire: state("NH"), tennessee: state("TN"), california: state("CA"), utah: state("UT"), montana: state("MT"),
         thisYear: max("ca-sch-small", LAUSD, "2026-12-31"), nextYear: max("ca-sch-small", LAUSD, "2027-01-01"),
         newark: max("nj-sch-small-2", NEWARK, DAY),
         water: say("South Cheyenne Water and Sewer District", "WY", "special_district"),
@@ -173,6 +173,7 @@ export const RULE_LIMIT_CASES: Case[] = [
       is<S>("Colorado's $50,000 and $350,000, and New York's $150,000", (v) => /Up to \$50,000: No state bid/.test(v.colorado!) && /up to \$350,000: Quotes/i.test(v.colorado!) && /Over \$350,000: A formal bid/.test(v.colorado!) && /Over \$150,000: A formal bid/.test(v.york!)),
       is<S>("Massachusetts under $10,000, New Hampshire up to $10,000", (v) => /\$10,000 or more: A formal bid/.test(v.mass!) && /Up to \$10,000: No state bid/.test(v.hampshire!)),
       is<S>("Michigan's and Tennessee's three quotes in the middle", (v) => /up to \$50,000: 3 quotes/.test(v.michigan!) && /up to \$100,000: 3 quotes/.test(v.tennessee!)),
+      is<S>("Utah's two quotes to $50,000, and Montana's three to under $100,000", (v) => /up to \$50,000: 2 quotes/.test(v.utah!) && /3 quotes/.test(v.montana!) && /\$100,000 or more: A formal bid/.test(v.montana!)),
       is<S>("California's $20,000 and $100,000 for its own agencies, as its department's letter allows", (v) => /\$20,000/.test(v.california!) && /Over \$100,000: A formal bid/.test(v.california!)),
       is<S>("California's school limit to rise on January 1, 2027, and New Jersey's to be the current one", (v) => v.thisYear === "119100" && v.nextYear === "123500" && v.newark === "39000"),
       is<S>("a Wyoming water and sewer district's own $75,000", (v) => /\$75,000 or more: A formal bid/.test(v.water!)),

@@ -1,0 +1,60 @@
+{
+ "id": "gov_tx_harris-county-toll-road-authority",
+ "agency": "Harris County Toll Road Authority",
+ "state": "TX",
+ "entity": "special_district",
+ "read_on": "2026-12-26",
+ "docs": [],
+ "rules": [],
+ "wanted": [
+  {
+   "kind": "manual",
+   "name": "Purchasing policy or manual",
+   "status": "found",
+   "url": "https://auditor.harriscountytx.gov/portals/auditor/documents/AuditDocs/052325Audit Report - HCTRA Professional Services 05-19-2025.pdf",
+   "why": "Save by hand. The site's rules bar automated reading of its /Portals/ folder"
+  },
+  {
+   "kind": "code",
+   "name": "The law that set it up, and its board's rules",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "signers",
+   "name": "Who can sign and approve, by amount",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "coop",
+   "name": "The vote or agreement to use each co-op",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "grants",
+   "name": "Rules for spending federal grants",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "card",
+   "name": "Purchasing card policy",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "page:c6d8fa0a",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://auditor.harriscountytx.gov/portals/auditor/documents/AuditDocs/HCTRA Professional Services Exemption Audit Final Memorandum 7.18.2023 (2).pdf",
+   "why": "Save by hand. The site's rules bar automated reading of its /Portals/ folder"
+  }
+ ]
+}

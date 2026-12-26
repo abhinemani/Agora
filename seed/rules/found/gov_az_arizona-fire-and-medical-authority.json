@@ -12,7 +12,7 @@
    "name": "Purchasing policy or manual",
    "status": "found",
    "url": "https://www.afma.az.gov/",
-   "why": "Save by hand. the site's robots file bars Claude; a person can look for the procurement policy, for example in the August 10, 2023 Governance and Legislative Committee packet"
+   "why": "the site's robots file bars Claude; a person can look for the procurement policy, for example in the August 10, 2023 Governance and Legislative Committee packet"
   },
   {
    "kind": "code",

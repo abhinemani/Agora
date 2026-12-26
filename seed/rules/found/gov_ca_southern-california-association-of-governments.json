@@ -1,0 +1,229 @@
+{
+ "id": "gov_ca_southern-california-association-of-governments",
+ "agency": "Southern California Association of Governments (SCAG)",
+ "state": "CA",
+ "entity": "special_district",
+ "read_on": "2026-12-26",
+ "docs": [
+  {
+   "id": "8203d249",
+   "label": "Contracts Manual",
+   "url": "https://sp.scag.ca.gov/sites/default/files/2024-09/contracts_manual.pdf",
+   "file": "ca-scag-contracts-manual.pdf",
+   "sha": "c096db9f6502a928",
+   "chars": 264827,
+   "dated": "July 2021",
+   "read_on": "2026-12-26",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  }
+ ],
+ "rules": [
+  {
+   "id": "22f3f1cf87",
+   "about": "amount",
+   "does": "requires",
+   "name": "No-quote limit",
+   "says": null,
+   "quote": "Purchase under the Micro Purchase threshold may be made without obtaining competitive quotes",
+   "lead": null,
+   "cite": "7.2.1(A), page 31",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [],
+   "doc": "8203d249",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "37d5bf7027",
+   "about": "amount",
+   "does": "requires",
+   "name": "Quotes",
+   "says": null,
+   "quote": "Purchases greater than $10,000 but less than $50,000 require an Informal Solicitation",
+   "lead": null,
+   "cite": "3.3(F), page 14",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [],
+   "doc": "8203d249",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "7c50774004",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "is required for procurements $50,000 or greater",
+   "lead": null,
+   "cite": "3.3(G), page 14",
+   "amount": {
+    "from": 50000,
+    "above": false,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [],
+   "doc": "8203d249",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "4f08cef2e2",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "valued at or above $200,000 must be approved in advance",
+   "lead": null,
+   "cite": "3.1(A), page 11",
+   "amount": {
+    "from": 200000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [],
+   "doc": "8203d249",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "d9a9359148",
+   "about": "special",
+   "does": "adds",
+   "name": "Local preference",
+   "says": null,
+   "quote": "prohibits the use of statutorily or administratively imposed in-State or local geographical preferences",
+   "lead": null,
+   "cite": "2.3, page 10",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "These words aren't in the copy Agora keeps."
+   ],
+   "doc": "8203d249",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "d3abf1a51b",
+   "about": "exempt",
+   "does": "exempts",
+   "name": "Exceptions",
+   "says": null,
+   "quote": "Sole-Source requests shall be used only in very limited circumstances",
+   "lead": null,
+   "cite": "7.3(E), page 32",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [],
+   "doc": "8203d249",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "6b610dd472",
+   "about": "fit",
+   "does": "adds",
+   "name": "Federal money",
+   "says": null,
+   "quote": "Per 2 CFR 200.320, SCAG may conduct procurements by noncompetitive methods only when",
+   "lead": null,
+   "cite": "2.2, page 10",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": true,
+   "things": [],
+   "doubts": [],
+   "doc": "8203d249",
+   "review": null,
+   "seen_on": "2026-12-26"
+  }
+ ],
+ "wanted": [
+  {
+   "kind": "manual",
+   "name": "Purchasing policy or manual",
+   "status": "read",
+   "url": "https://sp.scag.ca.gov/sites/default/files/2024-09/contracts_manual.pdf",
+   "why": null
+  },
+  {
+   "kind": "code",
+   "name": "The law that set it up, and its board's rules",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "signers",
+   "name": "Who can sign and approve, by amount",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "coop",
+   "name": "The vote or agreement to use each co-op",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "grants",
+   "name": "Rules for spending federal grants",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "card",
+   "name": "Purchasing card policy",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "page:4cdba587",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://ftip.scag.ca.gov/sites/default/files/2024-09/contracts_manual.pdf",
+   "why": "Save by hand. Found by search, not read. The site's reader rules were not checked"
+  }
+ ]
+}

@@ -3,30 +3,165 @@
  "agency": "City of Allen",
  "state": "TX",
  "entity": "municipality",
- "read_on": "2026-12-25",
- "docs": [],
- "rules": [],
+ "read_on": "2026-12-26",
+ "docs": [
+  {
+   "id": "99e5d5a0",
+   "label": "City of Allen Solicitation #2022-5-86, Water Meters (a bid document, not the policy)",
+   "url": "https://imlive.s3.amazonaws.com/City%20of%20Allen/ID108306853128226499581551034252759686192/FINAL%20Solicitation%202022-10-5.pdf",
+   "file": null,
+   "sha": "",
+   "chars": 0,
+   "dated": "June 2022",
+   "read_on": "2026-12-26",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  },
+  {
+   "id": "6cd1be2f",
+   "label": "Second source: Council minutes in the October 22, 2024 packet",
+   "url": "https://d3n9y02raazwpg.cloudfront.net/cityofallen/78ae61c3-bc65-11ee-8fe8-0050569183fa-fb5124fc-752c-4ab2-82c2-b94dbf49ecf3-1729288516.pdf",
+   "file": null,
+   "sha": "",
+   "chars": 0,
+   "dated": "",
+   "read_on": "2026-12-26",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  }
+ ],
+ "rules": [
+  {
+   "id": "887c58f4da",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "This will apply to contracts that will require Council approval, in most situations will be $50,000 or greater.",
+   "lead": null,
+   "cite": "Section I, 1.7, page 4",
+   "amount": {
+    "from": 50000,
+    "above": false,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "99e5d5a0",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "6d06b22a90",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "As permitted under Interlocal Cooperation Act C Texas Government Code, Chapter 791, other governmental entities may wish to also participate under the same terms and conditions contained in this contract. If this bid is not specifically for the Collin County Governmental Purchaser’s Forum, each entity wishing to participate must have prior authorization from the City of Allen and the vendor.",
+   "lead": null,
+   "cite": "Section 2.58, page 13",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "99e5d5a0",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "06cb1a53f7",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "through the Houston-Galveston Area Council's (H-GAC) Cooperative Purchasing Program for $348,450.",
+   "lead": null,
+   "cite": "Council minutes in the October 22, 2024 packet, page 7",
+   "amount": {
+    "from": 348450,
+    "above": false,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "6cd1be2f",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "6c3b04bfc9",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "through the Texas Department of Information Resources for $469,232.",
+   "lead": null,
+   "cite": "Council minutes in the October 22, 2024 packet, page 7",
+   "amount": {
+    "from": 469232,
+    "above": false,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "6cd1be2f",
+   "review": null,
+   "seen_on": "2026-12-26"
+  }
+ ],
  "wanted": [
   {
    "kind": "manual",
    "name": "Purchasing policy or manual",
-   "status": "found",
-   "url": "https://www.cityofallen.org/departments/finance/purchasing/index.php",
-   "why": "Robots file could not be read; it redirects to a host that refuses automated readers"
+   "status": "read",
+   "url": "https://imlive.s3.amazonaws.com/City%20of%20Allen/ID108306853128226499581551034252759686192/FINAL%20Solicitation%202022-10-5.pdf",
+   "why": null
   },
   {
    "kind": "code",
    "name": "City code and charter on purchasing",
    "status": "found",
    "url": "https://publicrecords.cityofallen.org/WebLink/DocView.aspx?id=1100963&dbid=0&repo=Allen",
-   "why": "Records portal needs a browser with cookies; ordinance O-4195-12-25 (December 2025) came up in the purchasing search, subject not confirmed"
+   "why": "Ordinance O-4195-12-25 (December 2025). Came up in purchasing searches; subject not confirmed. Save it to see whether it changes the limits."
   },
   {
    "kind": "signers",
    "name": "Who can sign and approve, by amount",
-   "status": "missing",
-   "url": null,
-   "why": "Nothing turned up on the agency's own site or in its published code."
+   "status": "found",
+   "url": "https://cms3.revize.com/revize/allentx/Documents/Departments/Finance/Purchasing/Administrative%20Directive%20-%20Procurement%20Policy%202021.pdf",
+   "why": "The Procurement Policy itself (2021). The file host bars automated reading. Save the PDF; this is the main document."
   },
   {
    "kind": "coop",
@@ -48,6 +183,20 @@
    "status": "missing",
    "url": null,
    "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "page:80b9e432",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://cms3.revize.com/revize/allentx/Documents/Departments/Finance/Purchasing/A%20Guide%20for%20Vendors%20-%20Doing%20Business%20with%20City%20of%20Allen%20-%20September%202023_202309280915592002.pdf",
+   "why": "Vendor guide, September 27, 2023. Same host rule. Save the PDF."
+  },
+  {
+   "kind": "page:e2295433",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://www.cityofallen.org/departments/finance/purchasing/index.php",
+   "why": "Robots file could not be read; it redirects to a host that refuses automated readers"
   }
  ]
 }

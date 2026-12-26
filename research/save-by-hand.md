@@ -2,16 +2,81 @@
 
 These sites bar automated reading, ask for a sign-in or show a person check, so Agora never downloads them. Open each one, save the page or file, and attach it in the project. Written by `npm run index:links`.
 
-## Start here: 25 that a rule or an agency's page in Agora already names
+## Start here: 93 that a rule or an agency's page in Agora already names
 
+- [ ] [City of Johns Creek: City of Johns Creek Purchasing Policy](https://johnscreekga.gov/app/uploads/2024/03/purchasing-policy.pdf), Atlanta. Site robots file names ClaudeBot, Claude-Web and anthropic-ai as barred
+- [ ] [Cobb County: Chapter 2 code changes, public hearing 2 draft](https://s3.amazonaws.com/cobbcounty.org.if-us-east-1/s3fs-public/2025-11/2025%20Nov%20Chapter%202%20PH2%20Draft.pdf), Atlanta. County robots file names ClaudeBot, Claude-Web and anthropic-ai as barred
+- [ ] [Cobb County: Policy for Procurement of Professional Services](https://s3.amazonaws.com/cobbcounty.org.if-us-east-1/s3fs-public/2025-01/Policy_for_Procurement_of_Professional_Services_FINAL_111423.pdf), Atlanta. County robots file names ClaudeBot, Claude-Web and anthropic-ai as barred
+- [ ] [Cobb County: Purchasing Policy for Procurement of Professional Services (earlier)](https://s3.us-west-2.amazonaws.com/cobbcounty.org.if-us-west-2/prod/2021-03/Purchasing-Policy-for-Procurement-of-Professional-Services_0.pdf), Atlanta. County robots file names ClaudeBot, Claude-Web and anthropic-ai as barred
+- [ ] [Gwinnett County: Gwinnett County Business Opportunities Manual](https://www.gwinnettcounty.com/documents/d/gwinnett-county/gwinnett-county-business-opportunities-manual-pdf), Atlanta. Site robots file names ClaudeBot as barred
+- [ ] [Chicago Housing Authority: CHA Board Approved Procurement Policy](https://thecha.org/sites/default/files/2024-09/2022ProcurementPolicy_11.22_BoardApprovedPolicies.pdf), Chicago. The site bars AI readers
+- [ ] [City of Chicago: Linked document (not opened)](https://codelibrary.amlegal.com/codes/chicago/latest/chicago_il/0-0-0-2600902), Chicago. City code chapter 2-92; the code host bars AI readers
+- [ ] [City of Chicago: Linked document (not opened)](https://codelibrary.amlegal.com/codes/chicago/latest/chicago_il/0-0-0-2601954), Chicago. City code chapter 2-92; the code host bars AI readers
+- [ ] [City of Chicago: Reference Contract Policy](https://www.chicago.gov/content/dam/city/depts/dps/RulesRegulations/ReferenceContractPolicy.pdf), Chicago. The site refused
+- [ ] [City of Elgin: Municipal Code Title 5, procurement](https://library.municode.com/il/elgin/codes/code_of_ordinances?nodeId=MUCO_TIT5PR), Chicago. The code host bars AI readers
+- [ ] [City of Naperville: Procurement code and purchasing policies](https://library.municode.com/il/naperville/codes/code_of_ordinances?nodeId=TIT1AD_CH9MUFI_ARTBPUPOGU), Chicago. The code host bars AI readers
+- [ ] [McHenry County: Linked document (not opened)](https://codelibrary.amlegal.com/codes/mchenrycounty/latest/mchenrycounty_il/0-0-0-27401), Chicago. County code on purchasing; the code host bars AI readers
+- [ ] [McHenry County: Linked document (not opened)](https://codelibrary.amlegal.com/codes/mchenrycounty/latest/mchenrycounty_il/0-0-0-27497), Chicago. County code on purchasing; the code host bars AI readers
+- [ ] [McHenry County: Linked document (not opened)](https://codelibrary.amlegal.com/codes/mchenrycounty/latest/mchenrycounty_il/0-0-0-27723), Chicago. County code on purchasing; the code host bars AI readers
+- [ ] [McHenry County: Linked document (not opened)](https://codelibrary.amlegal.com/codes/mchenrycounty/latest/mchenrycounty_il/0-0-0-27735), Chicago. County code on purchasing; the code host bars AI readers
+- [ ] [Will County: Linked document (not opened)](https://codelibrary.amlegal.com/codes/willcounty/latest/willcounty_il/0-0-0-52464), Chicago. County code chapter 41, Purchasing Code; the code host bars AI readers
+- [ ] [Will County: Linked document (not opened)](https://codelibrary.amlegal.com/codes/willcounty/latest/willcounty_il/0-0-0-52558), Chicago. County code chapter 41, Purchasing Code; the code host bars AI readers
+- [ ] [Will County: Linked document (not opened)](https://codelibrary.amlegal.com/codes/willcounty/latest/willcounty_il/0-0-0-52595), Chicago. County code chapter 41, Purchasing Code; the code host bars AI readers
+- [ ] [Will County: Linked document (not opened)](https://codelibrary.amlegal.com/codes/willcounty/latest/willcounty_il/0-0-0-52653), Chicago. County code chapter 41, Purchasing Code; the code host bars AI readers
 - [ ] [Arlington ISD: Board of Trustees 2025-26 Handbook (consent agenda list), with the purchasing web page. No purchasing manual found.](https://www.aisd.net/wp-content/files/Arlington-ISD-Board-Trustees-Handbook-2025-26.pdf), Dallas-Fort Worth. The site refused (403)
+- [ ] [City of Allen: cms3.revize.com](https://cms3.revize.com/revize/allentx/Documents/Departments/Finance/Purchasing/Administrative%20Directive%20-%20Procurement%20Policy%202021.pdf), Dallas-Fort Worth. The Procurement Policy itself (2021). The file host bars automated reading. Save the PDF; this is the main document.
 - [ ] [Dallas College: pol.tasb.org](https://pol.tasb.org/Policy/Download/358?filename=CF%28LOCAL%29.html&title=PURCHASING+AND+ACQUISITION), Dallas-Fort Worth. The policy host pol.tasb.org refused the page. A person can open and save it.
 - [ ] [Dallas ISD: pol.tasb.org](https://pol.tasb.org/Policy/Download/361?filename=CH%28LOCAL%29.html&title=PURCHASING+AND+ACQUISITION), Dallas-Fort Worth. The policy host pol.tasb.org refused the page. A person can open and save it.
 - [ ] [DART (Dallas Area Rapid Transit): dart.org](https://www.dart.org/docs/default-source/procurement/dartprocurementregulations.pdf), Dallas-Fort Worth. The regulations. The site's robots file bars automated reading of this folder. Save the whole PDF and check that it includes the August 26, 2025 changes.
 - [ ] [Fort Worth ISD: pol.tasb.org](https://pol.tasb.org/PolicyOnline/PolicyDetails?key=1101&code=CH), Dallas-Fort Worth. The policy host pol.tasb.org refused the page. A person can open and save it.
+- [ ] [Kaufman County: kaufmancounty.net](https://kaufmancounty.net/DocumentCenter/View/9910/Kaufman-County-Purchasing-Policy---121625), Dallas-Fort Worth. The county's purchasing policy (file name dated December 16, 2025). The site shows a browser check. Save the whole PDF; this one file should fill the row.
+- [ ] [Parker County: parkercountytx.gov](https://www.parkercountytx.gov/133/Purchasing), Dallas-Fort Worth. Purchasing page; the site shows a browser check. Save it and any purchasing policy it links to, dated September 2025 or later.
 - [ ] [Tarrant County College District: pol.tasb.org](https://pol.tasb.org/Policy/Code/1097?filter=CF), Dallas-Fort Worth. Not attempted: the host pol.tasb.org refused every policy page tried for other districts in this list. A person can open and save it.
 - [ ] [Boulder: library.municode.com](https://library.municode.com/co/boulder/codes/municipal_code?nodeId=TIT2GOOR_CH8PUPR_2-8-1LEIN), Denver. Code site on the do-not-read list; holds the city's purchasing ordinance
+- [ ] [City of Houston: Hire Houston First ordinance, Chapter 15, Article XI](https://library.municode.com/tx/houston/codes/code_of_ordinances?nodeId=COOR_CH15CO_ARTXIHIHOFI), Houston. The code host bars automated reading
+- [ ] [Conroe Independent School District: Finance Manual](https://5il.co/34jme), Houston. Robots rules refuse automated reading
+- [ ] [Galena Park Independent School District: Board policy](https://pol.tasb.org/PolicyOnline?key=590), Houston. Found by search, not read. The site's reader rules were not checked
+- [ ] [Houston Independent School District: Policy BBFA (Local), Conflict of Interest](https://pol.tasb.org/PolicyOnline/PolicyDetails?key=592&code=BBFA#localTabContent), Houston. Found by search, not read. The site's reader rules were not checked
+- [ ] [Houston Independent School District: Policy CAA (Local), Code of Silence](https://pol.tasb.org/PolicyOnline/PolicyDetails?key=592&code=CAA#localTabContent), Houston. Found by search, not read. The site's reader rules were not checked
+- [ ] [Houston Independent School District: Policy CDC (Local), Ethical Standards](https://pol.tasb.org/PolicyOnline/PolicyDetails?key=592&code=CDC#localTabContent), Houston. Found by search, not read. The site's reader rules were not checked
+- [ ] [City of Anaheim: Municipal Code 1.04.260, Purchasing Agent powers](https://codelibrary.amlegal.com/codes/anaheim/latest/anaheim_ca/0-0-0-52685), Los Angeles. Names Claude as barred in robots.txt
+- [ ] [City of Garden Grove: Resolution 9646-20, Purchasing Policy](https://ggcity.org/records_request/requests/8243/correspondences/34567/download/Resolution_No._9646-20_-_Purchasing_Policy.pdf), Los Angeles. Robots.txt closes /records_request/ to everyone
+- [ ] [City of Los Angeles: Administrative Code, purchasing sections](https://codelibrary.amlegal.com/codes/los_angeles/latest/laac/0-0-0-38667), Los Angeles. Names Claude as barred in robots.txt
+- [ ] [City of Los Angeles: Administrative Code, purchasing sections (2)](https://codelibrary.amlegal.com/codes/los_angeles/latest/laac/0-0-0-37569), Los Angeles. Names Claude as barred in robots.txt
+- [ ] [City of Los Angeles: Administrative Code, purchasing sections (3)](https://codelibrary.amlegal.com/codes/los_angeles/latest/laac/0-0-0-38656), Los Angeles. Names Claude as barred in robots.txt
+- [ ] [City of Los Angeles: Administrative Code, purchasing sections (4)](https://codelibrary.amlegal.com/codes/los_angeles/latest/laac/0-0-0-37645), Los Angeles. Names Claude as barred in robots.txt
+- [ ] [Metropolitan Water District of Southern California: Administrative Code, November 20, 2024](https://www-admin.mwdh2o.com/media/tkgnqi2j/20241120-mwd-admin_code.pdf), Los Angeles. Fetch tool says robots.txt disallows the page
+- [ ] [Transportation Corridor Agencies (The Toll Roads): Contracts and Procurement Services Manual, February 11, 2021](https://thetollroads.com/media/3wolr4wx/caps_manual_02_11_21_final.pdf), Los Angeles. The site shows a bot check page
+- [ ] [Transportation Corridor Agencies (The Toll Roads): Foothill/Eastern agency Administrative Code](https://www.thetollroads.com/media/mgfggkoc/fetca-administrative-code.pdf), Los Angeles. The site shows a bot check page
+- [ ] [Broward County: Procurement Administrative Code Resolution, Exhibit 2](https://cragenda.broward.org/docs/2018/CCCM/20180605_565/27034%5FExhibit%202%20%2D%20Procurement%20Administrative%20Code%20Resolution%2Epdf), Miami. The site bars AI readers
+- [ ] [Broward County: Procurement code public hearing, additional material item 69](https://cragenda.broward.org/docs/2018/CCCM/20180612_566/27061%5FAdditional%20Material%20Item%20%2369%20061218%20Public%20Hearing%2Epdf), Miami. The site bars AI readers
+- [ ] [City of Hialeah: City Charter Sec. 1.04](https://library.municode.com/fl/hialeah/codes/code_of_ordinances?nodeId=PTICH_ARTICOEXFOGOBOPO_S1.04POCI), Miami. The code host bars AI readers
+- [ ] [City of Hialeah: City Code Sec. 2-812](https://library.municode.com/fl/hialeah/codes/code_of_ordinances?nodeId=PTIICOOR_CH2AD_ARTIVPUCOBI_DIV2COBIPR_S2-812COBIRE), Miami. Code host bars AI readers
+- [ ] [City of Hialeah: City Code Sec. 2-812.1 Small purchases](https://library.municode.com/fl/hialeah/codes/code_of_ordinances?nodeId=PTIICOOR_CH2AD_ARTIVPUCOBI_DIV2COBIPR_S2-812.1SMPU), Miami. The code host bars AI readers
+- [ ] [City of Hollywood: 2026 Procurement Manual](https://hollywoodfl.org/DocumentCenter/View/18539/2026-Procurement-Manual?bidId=), Miami. The site turned the reader away
+- [ ] [City of Hollywood: City Code, purchasing](https://codelibrary.amlegal.com/codes/hollywood/latest/hollywood_fl/0-0-0-48481), Miami. Code host bars AI readers
+- [ ] [City of Hollywood: Procurement Manual page](https://www.hollywoodfl.org/1306/Procurement-Manual), Miami. The site turned the reader away
+- [ ] [City of Miami: City Code Sec. 18-88 Small purchases](https://library.municode.com/fl/miami/codes/code_of_ordinances?nodeId=PTIITHCO_CH18FI_ARTIIICIMIPROR_S18-88SMPU), Miami. Code host bars AI readers
+- [ ] [City of Miramar: City Code Chapter 2, Article XII, Procurement](https://library.municode.com/fl/miramar/codes/code_of_ordinances?nodeId=SPAADRE_CH2AD_ARTXIIPR), Miami. Code host bars AI readers
+- [ ] [City of Pembroke Pines: City Code, procurement (0-0-0-64699)](https://codelibrary.amlegal.com/codes/pembrokepines/latest/pembrokepines_fl/0-0-0-64699), Miami. The code host bars AI readers
+- [ ] [City of Pembroke Pines: City Code, procurement (0-0-0-64724)](https://codelibrary.amlegal.com/codes/pembrokepines/latest/pembrokepines_fl/0-0-0-64724), Miami. The code host bars AI readers
+- [ ] [City of Pembroke Pines: City Code, procurement (0-0-0-64845)](https://codelibrary.amlegal.com/codes/pembrokepines/latest/pembrokepines_fl/0-0-0-64845), Miami. Code host bars AI readers
+- [ ] [City of Pembroke Pines: City Code, procurement (0-0-0-64866)](https://codelibrary.amlegal.com/codes/pembrokepines/latest/pembrokepines_fl/0-0-0-64866), Miami. The code host bars AI readers
+- [ ] [City of Pembroke Pines: City Code, procurement (0-0-0-64905)](https://codelibrary.amlegal.com/codes/pembrokepines/latest/pembrokepines_fl/0-0-0-64905), Miami. The code host bars AI readers
+- [ ] [City of West Palm Beach: City Code Article VII, Protests](https://library.municode.com/fl/west_palm_beach/codes/code_of_ordinances?nodeId=PTIICOOR_CH66PR_ARTVIIPRPR), Miami. The code host bars AI readers
+- [ ] [City of West Palm Beach: City Code Chapter 66, Procurement](https://library.municode.com/fl/west_palm_beach/codes/code_of_ordinances?nodeId=PTIICOOR_CH66PR), Miami. Code host bars AI readers
+- [ ] [City of West Palm Beach: City Code Sec. 66-71, best value](https://library.municode.com/fl/west_palm_beach/codes/code_of_ordinances?nodeId=PTIICOOR_CH66PR_ARTIVPRME_S66-71SEREBEVA), Miami. The code host bars AI readers
+- [ ] [Miami-Dade County: County Code Sec. 2-8.1 Contracts and purchases generally](https://www.municode.com/library/fl/miami_-_dade_county/codes/code_of_ordinances?nodeId=PTIIICOOR_CH2AD_ARTIINGE_S2-8.1COPUGE), Miami. The code host bars AI readers
+- [ ] [Miami-Dade County: County Code Sec. 2-8.1.6 Expedited Purchasing Program](https://www.municode.com/library/fl/miami_-_dade_county/codes/code_of_ordinances?nodeId=PTIIICOOR_CH2AD_ARTIINGE_S2-8.1.6PREXPU), Miami. The code host bars AI readers
+- [ ] [Miami-Dade County: County Code Sec. 2-8.10 User Access Program](https://library.municode.com/fl/miami_-_dade_county/codes/code_of_ordinances?nodeId=PTIIICOOR_CH2AD_ARTIINGE_S2-8.10USACPRCOPU), Miami. The code host bars AI readers
+- [ ] [Miami-Dade County: County Code Sec. 2-8.4 Bid protests](https://www.municode.com/library/fl/miami_-_dade_county/codes/code_of_ordinances?nodeId=PTIIICOOR_CH2AD_ARTIINGE_S2-8.4PRPR), Miami. The code host bars AI readers
+- [ ] [Miami-Dade County: County Code Sec. 2-8.5 Local preference](https://www.municode.com/library/fl/miami_-_dade_county/codes/code_of_ordinances?nodeId=PTIIICOOR_CH2AD_ARTIINGE_S2-8.5PRPRPRLOBUCOCO), Miami. The code host bars AI readers
+- [ ] [Miami-Dade County: library.municode.com](https://library.municode.com/fl/miami_-_dade_county/codes/code_of_ordinances), Miami. Code host bars AI readers
+- [ ] [Palm Beach State College: Board policy 6Hx-18-4.11](https://www.pbsc.edu/about/district-board-of-trustees/policies/section-4/4.11.php), Miami. The site refuses automated reading
+- [ ] [Palm Beach State College: Board policy 6Hx-18-4.75](https://www.pbsc.edu/about/district-board-of-trustees/policies/section-4/4.75.php), Miami. The site refuses automated reading
+- [ ] [Palm Beach State College: Corporate Card Manual, June 2026](https://www.palmbeachstate.edu/purchasing/documents/corporate-card-manual.pdf), Miami. The documents folder is barred to readers
 - [ ] [City of Avondale: Procurement Code (city web page), not read](https://www.avondaleaz.gov/government/departments/finance-budget/procurement/procurement-code), Phoenix. site's robots file bars Claude; the main page to save by hand
+- [ ] [City of Casa Grande: codelibrary.amlegal.com](https://codelibrary.amlegal.com/codes/casagrande/latest/casagrande_az/0-0-0-1120), Phoenix. Closed to automated readers; save City Code Chapter 3.04 (purchasing) by hand
 - [ ] [City of Chandler: library.municode.com](https://library.municode.com/az/chandler/codes/code_of_ordinances), Phoenix. Code host may not be read by automated tools; Chapter 3, sections 3-10 to 3-13, hold the full rules
 - [ ] [City of Mesa: library.municode.com](https://library.municode.com/az/mesa/codes/code_of_ordinances?nodeId=COOR_TIT1AD_CH21THPRMANOFCOSECAIM), Phoenix. Code host may not be read by automated tools; Mesa City Code Title 1, Chapter 21
 - [ ] [City of Mesa: library.municode.com](https://library.municode.com/az/mesa/codes/code_of_ordinances?nodeId=MECH_ARTVIFITA_S609PR), Phoenix. Code host may not be read by automated tools; Mesa City Charter section 609
@@ -22,16 +87,29 @@ These sites bar automated reading, ask for a sign-in or show a person check, so 
 - [ ] [City of Irving: Irving City Code, chapter 16](https://ecode360.com/45598597), Dallas-Fort Worth. A web page. Not saved yet
 - [ ] [City of McKinney: Procurement manual](https://www.mckinneytexas.org/DocumentCenter/View/10132/Procurement-Services-Policy), Dallas-Fort Worth. The site now shows a human check. Save the manual by hand, above all pages 52-54 (co-ops) and 71 (exemptions).
 - [ ] [Collin County Purchasing publishes the list; no governing do: Collin County Purchasing Manual](https://eagenda.collincountytx.gov/docs/2025/CC/20251006_3144/58891%5FCollin%20County%20Purchasing%20Manual%20%2D%20FINAL%209%2E19%2E25%2Epdf), Dallas-Fort Worth. A web page. Not saved yet
+- [ ] [Rockdale County: County policies page](https://rockdalecountyga.gov/county-policies), Atlanta. Site robots file names ClaudeBot, anthropic-ai and Claude-Web as barred
 - [ ] [Frisco ISD: Extra document](https://www.friscoisd.org/docs/default-source/grants-compliance/state-and-federal-grant-operating-guidelines.pdf?sfvrsn=458678d7_4), Dallas-Fort Worth. State and Federal Grants Manual, July 2025 (revision 2.2026): the site refused the file.
 - [ ] [Commerce City: commerce.legistar.com](https://commerce.legistar.com/View.ashx?GUID=D423799A-F89B-4807-9104-C5F28D749809&ID=8949168&M=F), Denver. Page refused (client error); Ordinance No. 2315, which came up in searches on purchasing, subject not confirmed
 - [ ] [Denver Public Schools: go.boarddocs.com](https://go.boarddocs.com/co/dpsk12/Board.nsf/Public), Denver. Board site refused the request; a person can open Policies, section D
 - [ ] [Englewood: Extra document](https://forms.englewoodco.gov/WebLink/DocView.aspx?id=600615&dbid=0&repo=Englewood), Denver. Host's robots file disallows ClaudeBot, anthropic-ai and Claude-Web; one of several council documents that came up in searches on purchasing policy, contents not seen
 - [ ] [Jeffco Public Schools: go.boarddocs.com](https://go.boarddocs.com/co/jeffco/Board.nsf/goto?id=30F4B1268B2C960285257331005EF41A&open=), Denver. Policy DJB Federal Procurement (older board site): request refused
+- [ ] [City of Hollywood: Vendor Handbook](https://www.hollywoodfl.org/231/Vendor-Handbook), Miami. The site turned the reader away
 - [ ] [Arizona Fire and Medical Authority: Not found](https://www.afma.az.gov/), Phoenix. the site's robots file bars Claude; a person can look for the procurement policy, for example in the August 10, 2023 Governance and Legislative Committee packet
 - [ ] [Deer Valley Unified School District: portal.dvusd.org](https://portal.dvusd.org/cms/browser/file/secure/44279), Phoenix. Finance and Accounting Handbook; the site's robots file bars Claude, so it was skipped
+- [ ] [Town of Gilbert: gilbert.granicus.com](https://gilbert.granicus.com/GeneratedAgendaViewer.php?view_id=6&clip_id=559), Phoenix. The agenda host bars automated readers; on this host save the December 15, 2026 council item amending the purchasing code, with its ordinance and staff report
 
-## The other 366, most useful first
+## The other 302, most useful first
 
+- [ ] [Cobb County: Procurement Services page](https://cobbcounty.org/procurement-services), Atlanta. County robots file names ClaudeBot, Claude-Web and anthropic-ai as barred
+- [ ] [Cobb County: Purchasing frequently asked questions](https://cobbcounty.org/node/339), Atlanta. County robots file names ClaudeBot, Claude-Web and anthropic-ai as barred
+- [ ] [Cobb County: Purchasing mission page](https://cobbcounty.org/node/340), Atlanta. County robots file names ClaudeBot, Claude-Web and anthropic-ai as barred
+- [ ] [Gwinnett County Public Schools: GCPS Purchasing Procedure](https://www.gcpsk12.org/about-us/divisions-and-teams/business-and-finance/bids-purchasing-opportunities/gcps-purchasing-policy-procedure/purchasing-procedure), Atlanta. The site refused
+- [ ] [Gwinnett County: Quote instructions page](https://www.gwinnettcounty.com/government/departments/financial-services/purchasing/documents-forms/general-bidding/instructions), Atlanta. Site robots file names ClaudeBot as barred
+- [ ] [Rockdale County: Procurement division bid opportunities](https://rockdalecountyga.gov/procurement-division-bid-opportunities), Atlanta. Its robots file bars Claude
+- [ ] [Chicago Housing Authority: Diversity and inclusion requirements](https://thecha.org/sites/default/files/2025-01/DiversityInclusionRequirements-1.23-Procurement.pdf), Chicago. The site bars AI readers
+- [ ] [City of Chicago: Procurement Fundamentals (workshop slides)](https://www.chicago.gov/content/dam/city/depts/dps/Workshops/PROCUREMENT%20FUNDAMENTALS_CourtneyDelGiudice_4112023.pdf), Chicago. The site refused
+- [ ] [City of Chicago: Procurement Fundamentals Resource Guide 2022](https://www.chicago.gov/content/dam/city/depts/dps/RulesRegulations/ResourceGuide_ProcurementFundamentals_FINAL_2022.pdf), Chicago. The site refused
+- [ ] [City of Allen: cms3.revize.com](https://cms3.revize.com/revize/allentx/Documents/Departments/Finance/Purchasing/A%20Guide%20for%20Vendors%20-%20Doing%20Business%20with%20City%20of%20Allen%20-%20September%202023_202309280915592002.pdf), Dallas-Fort Worth. Vendor guide, September 27, 2023. Same host rule. Save the PDF.
 - [ ] [City of Allen: cityofallen.org](https://www.cityofallen.org/departments/finance/purchasing/index.php), Dallas-Fort Worth. Robots file could not be read; it redirects to a host that refuses automated readers
 - [ ] [City of Irving: irvingtx.gov](https://irvingtx.gov/purchasing), Dallas-Fort Worth. City purchasing page. The site bars Claude's readers; save by hand.
 - [ ] [Dallas ISD: dallasisd.org](https://www.dallasisd.org/departments/procurement/contracts-forms-ead-login/procurement-faq), Dallas-Fort Worth. Staff log-in required.
@@ -43,8 +121,39 @@ These sites bar automated reading, ask for a sign-in or show a person check, so 
 - [ ] [Castle Rock: crgov.com](https://www.crgov.com/1675/Contract-with-the-Town), Denver. Page refused (client error); the town's page on contracting
 - [ ] [Lakewood: lakewood.municipal.codes](https://lakewood.municipal.codes/), Denver. Robots file disallows automated reading
 - [ ] [School District 27J: sd27j.org](https://www.sd27j.org/departments/finances/procurement/sole-source), Denver. Disallowed by the site's robots file
+- [ ] [City of Conroe: Bid opportunities](https://www.cityofconroe.org/services/purchasing/bid_opportunities.php), Houston. The site bars automated reading
+- [ ] [City of Conroe: Doing Business with the City of Conroe](https://www.cityofconroe.org/services/purchasing/doing_business_with_conroe.php), Houston. The site bars automated reading
+- [ ] [City of Conroe: Purchasing Department](https://www.cityofconroe.org/services/purchasing/index.php), Houston. Robots.txt redirects to a host that bars automated reading
+- [ ] [City of Conroe: Purchasing glossary of terms](https://cityofconroe.org/services/purchasing/purchasing_glossary_of_terms.php), Houston. The site bars automated reading
+- [ ] [Conroe Independent School District: Contracting dataset](https://5il.co/331gj), Houston. The file host bars automated reading
+- [ ] [Harris County: purchasing.harriscountytx.gov](https://purchasing.harriscountytx.gov/Portals/), Houston. Robots.txt bars /Portals/ for all automated readers
+- [ ] [Montgomery County: Bid and proposal opening dates](https://www.mctx.org/departments/departments_l_-_p/purchasing/bid_proposal_opening_date.php), Houston. The site refuses automated reading
+- [ ] [Montgomery County: Notice of awards](https://www.mctx.org/departments/departments_l_-_p/purchasing/notice_of_awards.php), Houston. The site refuses automated reading
+- [ ] [Montgomery County: Purchasing Department](https://www.mctx.org/departments/departments_l_-_p/purchasing/index.php), Houston. Robots.txt refused automated reading
+- [ ] [Montgomery County: Vendor list form](https://www.mctx.org/departments/departments_l_-_p/purchasing/vendor_list.php), Houston. The site refuses automated reading
+- [ ] [Los Angeles Unified School District: REF-102076.0 Comprehensive Guide to District Procurement](https://my.lausd.net/eLibraryPrivate/DocView.aspx?id=222003&dbid=0&repo=eLibrary&searchid=2d9e19a5-ae00-4ed6-b407-28e1a3be2ac8), Los Angeles. Staff library, may need a login
+- [ ] [Los Angeles World Airports (LAX, Van Nuys): LAWA Contracting Process](https://lawa.org/lawa-businesses/lawa-contracting-process), Los Angeles. Names ClaudeBot as barred in robots.txt
+- [ ] [Los Angeles World Airports (LAX, Van Nuys): LAWA purchasing file 11123](https://www.lawa.org/media/11123), Los Angeles. Names ClaudeBot as barred in robots.txt
+- [ ] [Los Angeles World Airports (LAX, Van Nuys): LAWA purchasing file 29864](https://www.lawa.org/media/29864), Los Angeles. Names ClaudeBot as barred in robots.txt
+- [ ] [Metropolitan Water District of Southern California: Purchasing report to the General Manager, June 2024](https://www-admin.mwdh2o.com/media/a1vjxdyf/06112024-gm-page-purchasing-report.pdf), Los Angeles. Fetch tool says robots.txt disallows the page
+- [ ] [Rancho Santiago Community College District: Dollar Amount Limitations for Procurement, January 5, 2026](https://rsccd.edu/employee/uploads/business-services/purchasing-services/documents/Dollar_Amount_Limitations_For_Procurement_1-05-2026.pdf), Los Angeles. Robots.txt could not be read, so the fetch tool refused
+- [ ] [Broward County: Broward County Purchasing Division](https://www.broward.org/Purchasing/Pages/default.aspx), Miami. The site bars AI readers
+- [ ] [Broward County: Cone of Silence](https://www.broward.org/PURCHASING/Documents/ConeOfSilence.pdf), Miami. The site bars AI readers
+- [ ] [Broward County: Procurement Process Improvement Options](https://www.broward.org/Budget/Archives/Documents/ProcurementProcessImprovementOptions.pdf), Miami. The site bars AI readers
+- [ ] [Broward County: Standard Terms](https://www.broward.org/purchasing/StandardTerms), Miami. The site bars AI readers
+- [ ] [Broward County: User Request Memorandum, Exhibit 3 (use of a cooperative contract)](https://cragenda.broward.org/docs/2019/CCCM/20190604_591/29017%5FExhibit%203%20%2D%20User%20Request%20Memorandum%20dated%20April%203%2C%202019%2Epdf), Miami. The site bars AI readers
+- [ ] [City of Boca Raton: Purchasing Division FAQs](https://myboca.us/faq.aspx?TID=19), Miami. The FAQ path is barred to AI readers
+- [ ] [City of Miami Beach: Audit of the Procurement Division](https://www.miamibeachfl.gov/wp-content/uploads/2017/08/Procurement-Division-Operational-12-20-12.pdf), Miami. PDFs on this site are barred to readers
+- [ ] [City of Miami Beach: Procurement (December 2024)](https://miamibeachfl.gov/wp-content/uploads/2024/12/Procurement.pdf), Miami. PDFs on this site are barred to readers
+- [ ] [City of Miami Beach: Procurement Department mission statement](https://www.miamibeachfl.gov/wp-content/uploads/2017/08/07-Procurement.pdf), Miami. PDFs on this site are barred to readers
+- [ ] [City of Pembroke Pines: Purchase Order General Terms and Conditions](https://www.ppines.com/DocumentCenter/View/10761/PO-General-Terms-and-Conditions-2024-12-10), Miami. The site turned the reader away
+- [ ] [City of Pembroke Pines: Purchasing document 342](https://ppines.com/DocumentCenter/View/342), Miami. The site turned the reader away
+- [ ] [City of Pembroke Pines: Purchasing page](https://www.ppines.com/index.aspx?nid=784), Miami. The site turned the reader away
+- [ ] [Palm Beach State College: Purchasing 101, requisition and buying guide](https://www.palmbeachstate.edu/purchasing/documents/purchasing-101-requisition-buying-guide.pdf), Miami. The documents folder is barred to readers
+- [ ] [Palm Beach State College: employees.pbsc.edu](https://employees.pbsc.edu/procurement/purchasing/index.php), Miami. Needs a college sign-in
 - [ ] [Chandler Unified School District: Vendor Guide for Understanding AZ Procurement Practices](https://www.cusd80.com/fs/resource-manager/view/dfde85c7-4467-4912-922b-6338d40ee4cc), Phoenix. The site refused (403)
 - [ ] [Paradise Valley Unified School District: PVUSD Terms, Conditions and Instructions (purchase order terms)](https://www.pvschools.net/fs/resource-manager/view/3073020b-322d-44a2-8a26-5ded1caec7e3), Phoenix. The site refused (403)
+- [ ] [City of Chicago: Procurement fundamentals resource guide](https://www.chicago.gov/content/dam/city/depts/dps/Outreach/Resource%20Guide_ProcurementFundamentals_Aug2023_FINAL.pdf), Chicago. The site refused the August 2023 guide to an AI reader
 - [ ] [OMNIA Partners, Public Sector: OMNIA and Region 4](https://www.omniapartners.com/resources/public-sector-resources/contracting-process/region-4), National. A web page. Not saved yet
 - [ ] [General Municipal Law 103: Local government competitive bidding law](https://nysenate.gov/legislation/laws/GMU/103), New York. A web page, with no file to download
 - [ ] [Pennsylvania Bulletin: Notice 26-1830 likely 2027 bid thresholds (unconfirmed, page not opened)](https://www.pacodeandbulletin.gov/secure/pabulletin/data/vol56/56-50/1830.html), Pennsylvania. A web page, with no file to download
@@ -59,6 +168,7 @@ These sites bar automated reading, ask for a sign-in or show a person check, so 
 - [ ] [Denton ISD: Board meeting purchase list, 9 June 2026 (BoardBook org 949)](https://meetings.boardbook.org/Documents/DownloadPDF/9f9b320c-9457-47e4-b636-b5a3ab83e747?org=949), Dallas-Fort Worth. Not downloaded yet
 - [ ] [None (pairs of cities): Richardson: Doing Business with the City](https://www.cor.net/departments/purchasing/doing-business-with-the-city), Dallas-Fort Worth. A web page. Not saved yet
 - [ ] [North Central Texas Council of Governments (NCTCOG): Purchase Request #2, purchasing cooperatives for FY2027 (district not named in text)](https://meetings.boardbook.org/Documents/DownloadPDF/14308407?org=1010), Dallas-Fort Worth. Not downloaded yet
+- [ ] [Rockdale County: Equal Business Opportunity presentation](https://rockdalecountyga.gov/wp-content/uploads/2024/07/EBO-Power-Point-Presentation.pdf), Atlanta. Its robots file bars Claude
 - [ ] [Collin County: eagenda.collincountytx.gov](https://eagenda.collincountytx.gov/), Dallas-Fort Worth. County agenda host. Its robots file bars all automated reading; look here by hand for court votes.
 - [ ] [Denton ISD: meetings.boardbook.org](https://meetings.boardbook.org/Public/Organization/949), Dallas-Fort Worth. Denton ISD board agendas. The site's robots file bars ClaudeBot from the whole site, so it was skipped. A person can look there for current CH (LOCAL) changes and the purchase list.
 - [ ] [Fort Worth ISD: docs.google.com](https://docs.google.com/spreadsheets/d/1YtbTEnGowrzquUeN5CGBvW9uUMfxppYj/edit?gid=1170203750#gid=1170203750), Dallas-Fort Worth. Not opened: co-op list that the district page places in a staff-only section.
@@ -70,6 +180,31 @@ These sites bar automated reading, ask for a sign-in or show a person check, so 
 - [ ] [Commerce City: commerce.legistar.com](https://commerce.legistar.com/View.ashx?GUID=57DC47B4-C825-4AB9-8C61-E951BAC7F1D5&ID=14929761&M=F), Denver. Page refused (client error); council document that came up in searches on purchasing, subject not confirmed
 - [ ] [Golden: cityofgolden.gov](https://www.cityofgolden.gov/), Denver. Robots file redirects to a host that disallows automated reading
 - [ ] [Lone Tree: cityoflonetree.com](https://cityoflonetree.com/public-works/rfps-and-bids/), Denver. Site's robots file says ai-input=no, so the page was not opened
+- [ ] [Conroe Independent School District: How to register in eBid](https://5il.co/313oh), Houston. The file host bars automated reading
+- [ ] [Los Angeles World Airports (LAX, Van Nuys): Local Business Preference](https://author.lawa.org/lawa-businesses/how-to-do-business-with-lawa/local-business-preference), Los Angeles. Names ClaudeBot as barred in robots.txt
+- [ ] [Metropolitan Water District of Southern California: Protest procedures](https://www.mwdh2o.com:443/media/11779/protestprocedures.pdf), Los Angeles. Fetch tool says robots.txt disallows the page
+- [ ] [Transportation Corridor Agencies (The Toll Roads): Doing Business with Us](https://thetollroads.com/about/about-tca/doing-business-with-us), Los Angeles. The site shows a bot check page
+- [ ] [Broward County: broward.org](https://www.broward.org), Miami. Robots.txt names ClaudeBot as barred
+- [ ] [Broward County: cragenda.broward.org](https://cragenda.broward.org), Miami. Robots.txt names ClaudeBot as barred
+- [ ] [City of Hollywood: Terms and Conditions](https://hollywoodfl.org/DocumentCenter/View/6612/Terms-and-Conditions?bidId=), Miami. The site turned the reader away
+- [ ] [City of Hollywood: hollywoodfl.org](https://hollywoodfl.org/), Miami. Access denied page
+- [ ] [City of Miami Beach: Formal Solicitations Terms and Conditions, Goods and Services](https://www.miamibeachfl.gov/wp-content/uploads/2022/07/Formal-Solicitations-Terms-Conditions-Goods-and-Services-General-7.7.2022.pdf), Miami. PDFs on this site are barred to readers
+- [ ] [City of Miami Beach: Resolution 2022-32047](https://www.miamibeachfl.gov/wp-content/uploads/2022/03/2022-32047-2.pdf), Miami. PDFs on this site are barred to readers
+- [ ] [City of Miami Beach: miamibeachfl.gov](https://www.miamibeachfl.gov), Miami. PDF files barred for everyone
+- [ ] [City of Pembroke Pines: ppines.com](https://www.ppines.com), Miami. Access denied page
+- [ ] [Fort Lauderdale-Hollywood International Airport (Broward County): Doing Business with FLL](https://www.broward.org/airport/Business/DoingBusinesswithFLL), Miami. The site bars AI readers
+- [ ] [Miami-Dade County Public Schools: Board agenda item G-1 (old revision), March 11, 2026](https://pdfs.dadeschools.net/Bdarch/2026/Bd031126/agenda/g1rev2-old.pdf), Miami. The site refuses automated reading
+- [ ] [Miami-Dade County Public Schools: Board agenda item G-1, March 15, 2023](https://pdfs.dadeschools.net/Bdarch/2023/Bd031523/agenda/g1.pdf), Miami. The site refuses automated reading
+- [ ] [Miami-Dade County Public Schools: Board agenda item G-3, April 19, 2023](https://pdfs.dadeschools.net/Bdarch/2023/Bd041923/agenda/g3.pdf), Miami. The site refuses automated reading
+- [ ] [Miami-Dade County Public Schools: Board agenda item G-5, September 9, 2026](https://pdfs.dadeschools.net/Bdarch/2026/Bd090926/agenda/g5.pdf), Miami. The site refuses automated reading
+- [ ] [Miami-Dade County Public Schools: Board agenda item G-6, October 11, 2023](https://pdfs.dadeschools.net/Bdarch/2023/Bd101123/agenda/g6.pdf), Miami. The site refuses automated reading
+- [ ] [Miami-Dade County Public Schools: pdfs.dadeschools.net](https://pdfs.dadeschools.net), Miami. Site rules refuse automated reading
+- [ ] [Palm Beach State College: pbsc.edu](https://www.pbsc.edu), Miami. Site rules refuse automated reading
+- [ ] [South Florida Regional Transportation Authority (Tri-Rail): By-Laws, amended December 13, 2024](https://media.tri-rail.com/connector?_t=1737043388&cmd=file&target=v1_XEhvbWUgUGFnZVxCeWxhd3MgQW1lbmRlZCAxMi0xMy0yMDI0X0ZJTkFMLnBkZg2), Miami. The site bars AI readers
+- [ ] [South Florida Regional Transportation Authority (Tri-Rail): Governing Board agenda summary, February 27, 2026](https://media.tri-rail.com/Files/About/SFRTA/Meetings/Board%20Meetings/2026/Agenda%20Summary%202.27.2026.pdf), Miami. The site bars AI readers
+- [ ] [South Florida Regional Transportation Authority (Tri-Rail): media.tri-rail.com](https://media.tri-rail.com), Miami. Robots.txt names ClaudeBot as barred
+- [ ] [Treasure Coast Regional Planning Council: files.tcrpc.org](https://files.tcrpc.org/), Miami. Site rules refuse automated reading
+- [ ] [City of Casa Grande: public.destinyhosted.com](https://public.destinyhosted.com/casagdocs/2025/CCREG/20250505_2606/AGENDApacket__05-05-25_0712_2604.pdf), Phoenix. The agenda host's robots file bars automated readers; council packets are kept there
 - [ ] [City of Peoria: peoriaaz.gov](https://www.peoriaaz.gov/business/bids-and-rfps), Phoenix. Page refused (client error)
 - [ ] [Maricopa Association of Governments: azmag.gov](https://azmag.gov/Portals/0/Documents/MagContent/MAG-SARP-2024.pdf), Phoenix. Single Audit Report 2024; folder closed to automated readers by the site's robots file; may describe procurement rules
 - [ ] [OMNIA Partners, Public Sector: OMNIA federal and grant funding page](https://www.omniapartners.com/resources/public-sector-resources/federal-grant-funding), National. A web page. Not saved yet
@@ -107,11 +242,6 @@ These sites bar automated reading, ask for a sign-in or show a person check, so 
 - [ ] [City of Peoria: Peoria Code of Ordinances, §26-118 — Cooperative purchasing](https://codelibrary.amlegal.com/codes/peoriaaz/latest/peoria_az/0-0-0-46694). Not downloaded yet
 - [ ] [City of Peoria: Peoria Code of Ordinances, Chapter 26 — Procurement Code](https://codelibrary.amlegal.com/codes/peoriaaz/latest/peoria_az/0-0-0-46467). Not downloaded yet
 - [ ] [City of Peoria: Peoria Code of Ordinances, Chapter 26, §26-114 — Small dollar purchase procedures](https://codelibrary.amlegal.com/codes/peoriaaz/latest/peoria_az/0-0-0-46675). Not downloaded yet
-- [ ] [City of Johns Creek: City of Johns Creek Purchasing Policy](https://johnscreekga.gov/app/uploads/2024/03/purchasing-policy.pdf), Atlanta. Site robots file names ClaudeBot, Claude-Web and anthropic-ai as barred
-- [ ] [Cobb County: Chapter 2 code changes, public hearing 2 draft](https://s3.amazonaws.com/cobbcounty.org.if-us-east-1/s3fs-public/2025-11/2025%20Nov%20Chapter%202%20PH2%20Draft.pdf), Atlanta. County robots file names ClaudeBot, Claude-Web and anthropic-ai as barred
-- [ ] [Cobb County: Policy for Procurement of Professional Services](https://s3.amazonaws.com/cobbcounty.org.if-us-east-1/s3fs-public/2025-01/Policy_for_Procurement_of_Professional_Services_FINAL_111423.pdf), Atlanta. County robots file names ClaudeBot, Claude-Web and anthropic-ai as barred
-- [ ] [Cobb County: Purchasing Policy for Procurement of Professional Services (earlier)](https://s3.us-west-2.amazonaws.com/cobbcounty.org.if-us-west-2/prod/2021-03/Purchasing-Policy-for-Procurement-of-Professional-Services_0.pdf), Atlanta. County robots file names ClaudeBot, Claude-Web and anthropic-ai as barred
-- [ ] [Gwinnett County: Gwinnett County Business Opportunities Manual](https://www.gwinnettcounty.com/documents/d/gwinnett-county/gwinnett-county-business-opportunities-manual-pdf), Atlanta. Site robots file names ClaudeBot as barred
 - [ ] [Williamson County: Co-op Purchasing Policy Modification 2022](https://public.destinyhosted.com/wilcodocs/2022/COM/20220628_1692/29462%5FCo%2Dop%5FPurchasing%5FPolicy%5FModification%5F2022%5Fv2%2Epdf), Austin. The site bars automated reading (robots rules)
 - [ ] [Williamson County: Co-op Purchasing Policy Modification, draft](https://public.destinyhosted.com/wilcodocs/2023/COM/20230613_1764/31841%5FCo%2Dop%5FPurchasing%5FPolicy%5FModification%5FDRAFT%5FGCO%5F052423%2Epdf), Austin. The site bars automated reading (robots rules)
 - [ ] [Williamson County: P-Card Manual revision](https://public.destinyhosted.com/wilcodocs/2026/COM/20260728_1987/40206%5FP%2DCard%5FManual%5FRevision%5F7%2D6%2D26%5FFINAL%2Epdf), Austin. The site bars automated reading (robots rules)
@@ -126,19 +256,6 @@ These sites bar automated reading, ask for a sign-in or show a person check, so 
 - [ ] [York County: York County Code, procurement (2)](https://codelibrary.amlegal.com/codes/yorkcounty/latest/yorkco_sc/0-0-0-29044), Charlotte. Code site does not allow automated reading
 - [ ] [York County: York County Code, procurement (3)](https://codelibrary.amlegal.com/codes/yorkcounty/latest/yorkco_sc/0-0-0-29195), Charlotte. Code site does not allow automated reading
 - [ ] [York County: York County Code, procurement sections (not read)](https://codelibrary.amlegal.com/codes/yorkcounty/latest/yorkco_sc/0-0-0-28824), Charlotte. Code site does not allow automated reading
-- [ ] [Chicago Housing Authority: CHA Board Approved Procurement Policy](https://thecha.org/sites/default/files/2024-09/2022ProcurementPolicy_11.22_BoardApprovedPolicies.pdf), Chicago. The site bars AI readers
-- [ ] [City of Chicago: Linked document (not opened)](https://codelibrary.amlegal.com/codes/chicago/latest/chicago_il/0-0-0-2600902), Chicago. City code chapter 2-92; the code host bars AI readers
-- [ ] [City of Chicago: Linked document (not opened)](https://codelibrary.amlegal.com/codes/chicago/latest/chicago_il/0-0-0-2601954), Chicago. City code chapter 2-92; the code host bars AI readers
-- [ ] [City of Elgin: Municipal Code Title 5, procurement](https://library.municode.com/il/elgin/codes/code_of_ordinances?nodeId=MUCO_TIT5PR), Chicago. The code host bars AI readers
-- [ ] [City of Naperville: Procurement code and purchasing policies](https://library.municode.com/il/naperville/codes/code_of_ordinances?nodeId=TIT1AD_CH9MUFI_ARTBPUPOGU), Chicago. The code host bars AI readers
-- [ ] [McHenry County: Linked document (not opened)](https://codelibrary.amlegal.com/codes/mchenrycounty/latest/mchenrycounty_il/0-0-0-27401), Chicago. County code on purchasing; the code host bars AI readers
-- [ ] [McHenry County: Linked document (not opened)](https://codelibrary.amlegal.com/codes/mchenrycounty/latest/mchenrycounty_il/0-0-0-27497), Chicago. County code on purchasing; the code host bars AI readers
-- [ ] [McHenry County: Linked document (not opened)](https://codelibrary.amlegal.com/codes/mchenrycounty/latest/mchenrycounty_il/0-0-0-27723), Chicago. County code on purchasing; the code host bars AI readers
-- [ ] [McHenry County: Linked document (not opened)](https://codelibrary.amlegal.com/codes/mchenrycounty/latest/mchenrycounty_il/0-0-0-27735), Chicago. County code on purchasing; the code host bars AI readers
-- [ ] [Will County: Linked document (not opened)](https://codelibrary.amlegal.com/codes/willcounty/latest/willcounty_il/0-0-0-52464), Chicago. County code chapter 41, Purchasing Code; the code host bars AI readers
-- [ ] [Will County: Linked document (not opened)](https://codelibrary.amlegal.com/codes/willcounty/latest/willcounty_il/0-0-0-52558), Chicago. County code chapter 41, Purchasing Code; the code host bars AI readers
-- [ ] [Will County: Linked document (not opened)](https://codelibrary.amlegal.com/codes/willcounty/latest/willcounty_il/0-0-0-52595), Chicago. County code chapter 41, Purchasing Code; the code host bars AI readers
-- [ ] [Will County: Linked document (not opened)](https://codelibrary.amlegal.com/codes/willcounty/latest/willcounty_il/0-0-0-52653), Chicago. County code chapter 41, Purchasing Code; the code host bars AI readers
 - [ ] [Kenton County, Kentucky: Kenton County Code of Ordinances (online)](https://codelibrary.amlegal.com/codes/kentoncounty/latest/kentonco_ky/0-0-0-8422), Cincinnati. Code site we do not read by machine
 - [ ] [Kenton County, Kentucky: Kenton County code page 0-0-0-8200](https://codelibrary.amlegal.com/codes/kentoncounty/latest/kentonco_ky/0-0-0-8200), Cincinnati. Code site we do not read by machine
 - [ ] [Kenton County, Kentucky: Kenton County code page 0-0-0-8209](https://codelibrary.amlegal.com/codes/kentoncounty/latest/kentonco_ky/0-0-0-8209), Cincinnati. Code site we do not read by machine
@@ -149,61 +266,15 @@ These sites bar automated reading, ask for a sign-in or show a person check, so 
 - [ ] [City of Cleveland: City code section](https://codelibrary.amlegal.com/codes/cleveland/latest/cleveland_oh/0-0-0-5813), Cleveland. Code host not read by automated tools
 - [ ] [Cuyahoga County: County Code Chapter 501: Contracts and Purchasing Procedures](https://cuyahogacounty.gov/code/titles/title-5-contracts-and-purchasing/chapter-501-contracts-and-purchasing-procedures), Cleveland. Site refused the automated request
 - [ ] [City of Columbus: Columbus City Code, Chapter 329 (procurement)](https://library.municode.com/oh/columbus/codes/code_of_ordinances), Columbus. Code site not opened here
-- [ ] [City of Allen: cms3.revize.com](https://cms3.revize.com/revize/allentx/Documents/Departments/Finance/Purchasing/Administrative%20Directive%20-%20Procurement%20Policy%202021.pdf), Dallas-Fort Worth. The Procurement Policy itself (2021). The file host bars automated reading. Save the PDF; this is the main document.
-- [ ] [Kaufman County: kaufmancounty.net](https://kaufmancounty.net/DocumentCenter/View/9910/Kaufman-County-Purchasing-Policy---121625), Dallas-Fort Worth. The county's purchasing policy (file name dated December 16, 2025). The site shows a browser check. Save the whole PDF; this one file should fill the row.
-- [ ] [Parker County: parkercountytx.gov](https://www.parkercountytx.gov/133/Purchasing), Dallas-Fort Worth. Purchasing page; the site shows a browser check. Save it and any purchasing policy it links to, dated September 2025 or later.
 - [ ] [Greenville County: Article VIII on the code site](https://codelibrary.amlegal.com/codes/greenvillecounty/latest/greenvilleco_sc/0-0-0-2734), Greenville. Code site, not opened by automated tools
-- [ ] [City of Houston: Hire Houston First ordinance, Chapter 15, Article XI](https://library.municode.com/tx/houston/codes/code_of_ordinances?nodeId=COOR_CH15CO_ARTXIHIHOFI), Houston. The code host bars automated reading
-- [ ] [Conroe Independent School District: Finance Manual](https://5il.co/34jme), Houston. Robots rules refuse automated reading
-- [ ] [Galena Park Independent School District: Board policy](https://pol.tasb.org/PolicyOnline?key=590), Houston. Found by search, not read. The site's reader rules were not checked
-- [ ] [Houston Independent School District: Policy BBFA (Local), Conflict of Interest](https://pol.tasb.org/PolicyOnline/PolicyDetails?key=592&code=BBFA#localTabContent), Houston. Found by search, not read. The site's reader rules were not checked
-- [ ] [Houston Independent School District: Policy CAA (Local), Code of Silence](https://pol.tasb.org/PolicyOnline/PolicyDetails?key=592&code=CAA#localTabContent), Houston. Found by search, not read. The site's reader rules were not checked
-- [ ] [Houston Independent School District: Policy CDC (Local), Ethical Standards](https://pol.tasb.org/PolicyOnline/PolicyDetails?key=592&code=CDC#localTabContent), Houston. Found by search, not read. The site's reader rules were not checked
 - [ ] [JEA: JEA Procurement Code 2025 with Resolution](https://www.jea.com/About/Procurement/Procurement_Code_2025_w_Resolution_5_27_25), Jacksonville. Site showed a human check
 - [ ] [JEA: JEA Procurement Code page](https://jea.com/JEA_Procurement_Code), Jacksonville. Site showed a human check
 - [ ] [Johnson County, Kansas: Supplier Manual for Equipment, Supplies and Services](https://www.jocogov.org/sites/default/files/files/2021-11/Supplier-Manual-05-20-21.pdf), Kansas City. The site bars automated reading of this file
-- [ ] [City of Anaheim: Municipal Code 1.04.260, Purchasing Agent powers](https://codelibrary.amlegal.com/codes/anaheim/latest/anaheim_ca/0-0-0-52685), Los Angeles. Names Claude as barred in robots.txt
-- [ ] [City of Garden Grove: Resolution 9646-20, Purchasing Policy](https://ggcity.org/records_request/requests/8243/correspondences/34567/download/Resolution_No._9646-20_-_Purchasing_Policy.pdf), Los Angeles. Robots.txt closes /records_request/ to everyone
-- [ ] [City of Los Angeles: Administrative Code, purchasing sections](https://codelibrary.amlegal.com/codes/los_angeles/latest/laac/0-0-0-38667), Los Angeles. Names Claude as barred in robots.txt
-- [ ] [City of Los Angeles: Administrative Code, purchasing sections (2)](https://codelibrary.amlegal.com/codes/los_angeles/latest/laac/0-0-0-37569), Los Angeles. Names Claude as barred in robots.txt
-- [ ] [City of Los Angeles: Administrative Code, purchasing sections (3)](https://codelibrary.amlegal.com/codes/los_angeles/latest/laac/0-0-0-38656), Los Angeles. Names Claude as barred in robots.txt
-- [ ] [City of Los Angeles: Administrative Code, purchasing sections (4)](https://codelibrary.amlegal.com/codes/los_angeles/latest/laac/0-0-0-37645), Los Angeles. Names Claude as barred in robots.txt
-- [ ] [Metropolitan Water District of Southern California: Administrative Code, November 20, 2024](https://www-admin.mwdh2o.com/media/tkgnqi2j/20241120-mwd-admin_code.pdf), Los Angeles. Fetch tool says robots.txt disallows the page
-- [ ] [Transportation Corridor Agencies (The Toll Roads): Contracts and Procurement Services Manual, February 11, 2021](https://thetollroads.com/media/3wolr4wx/caps_manual_02_11_21_final.pdf), Los Angeles. The site shows a bot check page
-- [ ] [Transportation Corridor Agencies (The Toll Roads): Foothill/Eastern agency Administrative Code](https://www.thetollroads.com/media/mgfggkoc/fetca-administrative-code.pdf), Los Angeles. The site shows a bot check page
-- [ ] [Broward County: Procurement Administrative Code Resolution, Exhibit 2](https://cragenda.broward.org/docs/2018/CCCM/20180605_565/27034%5FExhibit%202%20%2D%20Procurement%20Administrative%20Code%20Resolution%2Epdf), Miami. The site bars AI readers
-- [ ] [Broward County: Procurement code public hearing, additional material item 69](https://cragenda.broward.org/docs/2018/CCCM/20180612_566/27061%5FAdditional%20Material%20Item%20%2369%20061218%20Public%20Hearing%2Epdf), Miami. The site bars AI readers
-- [ ] [City of Hialeah: City Charter Sec. 1.04](https://library.municode.com/fl/hialeah/codes/code_of_ordinances?nodeId=PTICH_ARTICOEXFOGOBOPO_S1.04POCI), Miami. The code host bars AI readers
-- [ ] [City of Hialeah: City Code Sec. 2-812](https://library.municode.com/fl/hialeah/codes/code_of_ordinances?nodeId=PTIICOOR_CH2AD_ARTIVPUCOBI_DIV2COBIPR_S2-812COBIRE), Miami. Code host bars AI readers
-- [ ] [City of Hialeah: City Code Sec. 2-812.1 Small purchases](https://library.municode.com/fl/hialeah/codes/code_of_ordinances?nodeId=PTIICOOR_CH2AD_ARTIVPUCOBI_DIV2COBIPR_S2-812.1SMPU), Miami. The code host bars AI readers
-- [ ] [City of Hollywood: 2026 Procurement Manual](https://hollywoodfl.org/DocumentCenter/View/18539/2026-Procurement-Manual?bidId=), Miami. The site turned the reader away
-- [ ] [City of Hollywood: City Code, purchasing](https://codelibrary.amlegal.com/codes/hollywood/latest/hollywood_fl/0-0-0-48481), Miami. Code host bars AI readers
-- [ ] [City of Hollywood: Procurement Manual page](https://www.hollywoodfl.org/1306/Procurement-Manual), Miami. The site turned the reader away
-- [ ] [City of Miami: City Code Sec. 18-88 Small purchases](https://library.municode.com/fl/miami/codes/code_of_ordinances?nodeId=PTIITHCO_CH18FI_ARTIIICIMIPROR_S18-88SMPU), Miami. Code host bars AI readers
-- [ ] [City of Miramar: City Code Chapter 2, Article XII, Procurement](https://library.municode.com/fl/miramar/codes/code_of_ordinances?nodeId=SPAADRE_CH2AD_ARTXIIPR), Miami. Code host bars AI readers
-- [ ] [City of Pembroke Pines: City Code, procurement (0-0-0-64699)](https://codelibrary.amlegal.com/codes/pembrokepines/latest/pembrokepines_fl/0-0-0-64699), Miami. The code host bars AI readers
-- [ ] [City of Pembroke Pines: City Code, procurement (0-0-0-64724)](https://codelibrary.amlegal.com/codes/pembrokepines/latest/pembrokepines_fl/0-0-0-64724), Miami. The code host bars AI readers
-- [ ] [City of Pembroke Pines: City Code, procurement (0-0-0-64845)](https://codelibrary.amlegal.com/codes/pembrokepines/latest/pembrokepines_fl/0-0-0-64845), Miami. Code host bars AI readers
-- [ ] [City of Pembroke Pines: City Code, procurement (0-0-0-64866)](https://codelibrary.amlegal.com/codes/pembrokepines/latest/pembrokepines_fl/0-0-0-64866), Miami. The code host bars AI readers
-- [ ] [City of Pembroke Pines: City Code, procurement (0-0-0-64905)](https://codelibrary.amlegal.com/codes/pembrokepines/latest/pembrokepines_fl/0-0-0-64905), Miami. The code host bars AI readers
-- [ ] [City of West Palm Beach: City Code Article VII, Protests](https://library.municode.com/fl/west_palm_beach/codes/code_of_ordinances?nodeId=PTIICOOR_CH66PR_ARTVIIPRPR), Miami. The code host bars AI readers
-- [ ] [City of West Palm Beach: City Code Chapter 66, Procurement](https://library.municode.com/fl/west_palm_beach/codes/code_of_ordinances?nodeId=PTIICOOR_CH66PR), Miami. Code host bars AI readers
-- [ ] [City of West Palm Beach: City Code Sec. 66-71, best value](https://library.municode.com/fl/west_palm_beach/codes/code_of_ordinances?nodeId=PTIICOOR_CH66PR_ARTIVPRME_S66-71SEREBEVA), Miami. The code host bars AI readers
-- [ ] [Miami-Dade County: County Code Sec. 2-8.1 Contracts and purchases generally](https://www.municode.com/library/fl/miami_-_dade_county/codes/code_of_ordinances?nodeId=PTIIICOOR_CH2AD_ARTIINGE_S2-8.1COPUGE), Miami. The code host bars AI readers
-- [ ] [Miami-Dade County: County Code Sec. 2-8.1.6 Expedited Purchasing Program](https://www.municode.com/library/fl/miami_-_dade_county/codes/code_of_ordinances?nodeId=PTIIICOOR_CH2AD_ARTIINGE_S2-8.1.6PREXPU), Miami. The code host bars AI readers
-- [ ] [Miami-Dade County: County Code Sec. 2-8.10 User Access Program](https://library.municode.com/fl/miami_-_dade_county/codes/code_of_ordinances?nodeId=PTIIICOOR_CH2AD_ARTIINGE_S2-8.10USACPRCOPU), Miami. The code host bars AI readers
-- [ ] [Miami-Dade County: County Code Sec. 2-8.4 Bid protests](https://www.municode.com/library/fl/miami_-_dade_county/codes/code_of_ordinances?nodeId=PTIIICOOR_CH2AD_ARTIINGE_S2-8.4PRPR), Miami. The code host bars AI readers
-- [ ] [Miami-Dade County: County Code Sec. 2-8.5 Local preference](https://www.municode.com/library/fl/miami_-_dade_county/codes/code_of_ordinances?nodeId=PTIIICOOR_CH2AD_ARTIINGE_S2-8.5PRPRPRLOBUCOCO), Miami. The code host bars AI readers
-- [ ] [Miami-Dade County: library.municode.com](https://library.municode.com/fl/miami_-_dade_county/codes/code_of_ordinances), Miami. Code host bars AI readers
-- [ ] [Palm Beach State College: Board policy 6Hx-18-4.11](https://www.pbsc.edu/about/district-board-of-trustees/policies/section-4/4.11.php), Miami. The site refuses automated reading
-- [ ] [Palm Beach State College: Board policy 6Hx-18-4.75](https://www.pbsc.edu/about/district-board-of-trustees/policies/section-4/4.75.php), Miami. The site refuses automated reading
-- [ ] [Palm Beach State College: Corporate Card Manual, June 2026](https://www.palmbeachstate.edu/purchasing/documents/corporate-card-manual.pdf), Miami. The documents folder is barred to readers
 - [ ] [City of Saint Paul: City code 4.15.040](https://saintpaul.municipal.codes/CCO/4.15.040), Minneapolis-St. Paul. Code site does not allow automated reading
 - [ ] [City of New York: Rules in the online code](https://codelibrary.amlegal.com/codes/newyorkcity/latest/NYCrules/0-0-0-21971), New York. This code site is not read by our tools
 - [ ] [City of Philadelphia: Philadelphia Code or Charter section](https://codelibrary.amlegal.com/codes/philadelphia/latest/philadelphia_pa/0-0-0-265716), Philadelphia. Code site we do not open; save by hand
 - [ ] [City of Philadelphia: Philadelphia Code or Charter section](https://codelibrary.amlegal.com/codes/philadelphia/latest/philadelphia_pa/0-0-0-296268), Philadelphia. Code site we do not open; save by hand
 - [ ] [City of Philadelphia: Philadelphia Code or Charter section](https://codelibrary.amlegal.com/codes/philadelphia/latest/philadelphia_pa/0-0-0-295349), Philadelphia. Code site we do not open; save by hand
-- [ ] [City of Casa Grande: codelibrary.amlegal.com](https://codelibrary.amlegal.com/codes/casagrande/latest/casagrande_az/0-0-0-1120), Phoenix. Closed to automated readers; save City Code Chapter 3.04 (purchasing) by hand
 - [ ] [Allegheny County: eCode360 page the search showed for the county code (not checked)](https://ecode360.com/8717478), Pittsburgh. Code host that is not opened by machine
 - [ ] [Allegheny County: eCode360 page the search showed for the county code (not checked)](https://ecode360.com/8717505), Pittsburgh. Code host that is not opened by machine
 - [ ] [Allegheny County: eCode360 page the search showed for the county code (not checked)](https://ecode360.com/8717558), Pittsburgh. Code host that is not opened by machine
@@ -258,60 +329,20 @@ These sites bar automated reading, ask for a sign-in or show a person check, so 
 - [ ] [California Legislature: Public Contract Code table of contents, state and local bidding law](https://www.leginfo.legislature.ca.gov/faces/codesTOCSelected.xhtml?tocCode=PCC&tocTitle=+Public+Contract+Code+-+PCC), California. A web page, with no file to download
 - [ ] [City of Allen: City of Allen Policy Manual](https://cms3.revize.com/revize/allentx/Documents/Departments/Human%20Resources/COA%20Policy%20Manual%20-%20February%202024_202402201400214468.pdf), Dallas-Fort Worth. Not downloaded yet
 - [ ] [City of Fort Worth: City Code 2-9](https://codelibrary.amlegal.com/codes/ftworth/latest/ftworth_tx/0-0-0-1114), Dallas-Fort Worth. A web page. Not saved yet
-- [ ] [Rockdale County: County policies page](https://rockdalecountyga.gov/county-policies), Atlanta. Site robots file names ClaudeBot, anthropic-ai and Claude-Web as barred
-- [ ] [City of Hollywood: Vendor Handbook](https://www.hollywoodfl.org/231/Vendor-Handbook), Miami. The site turned the reader away
-- [ ] [Town of Gilbert: gilbert.granicus.com](https://gilbert.granicus.com/GeneratedAgendaViewer.php?view_id=6&clip_id=559), Phoenix. The agenda host bars automated readers; on this host save the December 15, 2026 council item amending the purchasing code, with its ordinance and staff report
 - [ ] [Montgomery County: Executive regulation 13-20](https://www.montgomerycountymd.gov/exec/Resources/Files/13-20%282%29.pdf), Washington DC. Site bars Claude's reader; save by hand
 - [ ] [Arlington ISD: 12.B.1 Approval of Purchases Greater Than $100,000 Memo 08.27.26](https://meetings.boardbook.org/Documents/WebViewer/2978?file=14299888). Not downloaded yet
-- [ ] [Cobb County: Procurement Services page](https://cobbcounty.org/procurement-services), Atlanta. County robots file names ClaudeBot, Claude-Web and anthropic-ai as barred
-- [ ] [Cobb County: Purchasing frequently asked questions](https://cobbcounty.org/node/339), Atlanta. County robots file names ClaudeBot, Claude-Web and anthropic-ai as barred
-- [ ] [Cobb County: Purchasing mission page](https://cobbcounty.org/node/340), Atlanta. County robots file names ClaudeBot, Claude-Web and anthropic-ai as barred
-- [ ] [Gwinnett County: Quote instructions page](https://www.gwinnettcounty.com/government/departments/financial-services/purchasing/documents-forms/general-bidding/instructions), Atlanta. Site robots file names ClaudeBot as barred
-- [ ] [Rockdale County: Procurement division bid opportunities](https://rockdalecountyga.gov/procurement-division-bid-opportunities), Atlanta. Its robots file bars Claude
 - [ ] [City of Baltimore: City Charter, Article VI, section 11](https://codes.baltimorecity.gov/us/md/cities/baltimore/charter/VI/11), Baltimore. Robots.txt bars ClaudeBot by name
 - [ ] [City of Birmingham: Bidding opportunities page, not read](https://www.birminghamal.gov/work/bidding-opportunities/), Birmingham. Site's robots.txt bars Claude; open it in your own browser
 - [ ] [Jefferson County AL: Purchasing Process Narrative FY25, not read](https://paca.jccal.org/Sites/PACA/Documents/Main/Purchasing%20Process%20Narrative%20FY25.pdf), Birmingham. Site's robots.txt bars Claude; open it in your own browser
 - [ ] [City of Boston: Procurement slides](https://docs.google.com/presentation/d/1L2cu3ngOwQMaYQexAB_zve2YsrD3Y-8wt9u1Xf3_7fI/htmlpresent), Boston. Found by search, not read. The site's reader rules were not checked
 - [ ] [Mecklenburg County: Mecklenburg County Procurement (not read)](https://fin.mecknc.gov/procurement), Charlotte. Site bars automated reading
-- [ ] [Chicago Housing Authority: Diversity and inclusion requirements](https://thecha.org/sites/default/files/2025-01/DiversityInclusionRequirements-1.23-Procurement.pdf), Chicago. The site bars AI readers
 - [ ] [Cuyahoga County: Chapter 503: Small Business Enterprise Program](https://cuyahogacounty.gov/code/titles/title-5-contracts-and-purchasing/chapter-503-small-business-enterprise-program-policies-and-procedures), Cleveland. Site refused the automated request
 - [ ] [Cuyahoga County: Chapter 507: Risk Management Procedures](https://www.cuyahogacounty.gov/code/titles/title-5-contracts-and-purchasing/chapter-507-risk-management-procedures), Cleveland. Site refused the automated request
 - [ ] [Cuyahoga County: Title 5: Contracts and Purchasing](https://it.cuyahogacounty.gov/code/titles/title-5-contracts-and-purchasing), Cleveland. Site refused the automated request
 - [ ] [Greater Cleveland Regional Transit Authority: Ohio R.C. 306.43](https://codes.ohio.gov/assets/laws/revised-code/authenticated/3/306/306.43/9-23-2026/306.43-9-23-2026.pdf), Cleveland. Found by search, not read. Site rules could not be read or bar it (barred)
 - [ ] [Northeast Ohio Regional Sewer District: Ohio R.C. 6119.10](https://codes.ohio.gov/ohio-revised-code/section-6119.10), Cleveland. Found by search, not read. Site rules could not be read or bar it (barred)
-- [ ] [City of Allen: cms3.revize.com](https://cms3.revize.com/revize/allentx/Documents/Departments/Finance/Purchasing/A%20Guide%20for%20Vendors%20-%20Doing%20Business%20with%20City%20of%20Allen%20-%20September%202023_202309280915592002.pdf), Dallas-Fort Worth. Vendor guide, September 27, 2023. Same host rule. Save the PDF.
-- [ ] [City of Conroe: Bid opportunities](https://www.cityofconroe.org/services/purchasing/bid_opportunities.php), Houston. The site bars automated reading
-- [ ] [City of Conroe: Doing Business with the City of Conroe](https://www.cityofconroe.org/services/purchasing/doing_business_with_conroe.php), Houston. The site bars automated reading
-- [ ] [City of Conroe: Purchasing Department](https://www.cityofconroe.org/services/purchasing/index.php), Houston. Robots.txt redirects to a host that bars automated reading
-- [ ] [City of Conroe: Purchasing glossary of terms](https://cityofconroe.org/services/purchasing/purchasing_glossary_of_terms.php), Houston. The site bars automated reading
-- [ ] [Conroe Independent School District: Contracting dataset](https://5il.co/331gj), Houston. The file host bars automated reading
-- [ ] [Harris County: purchasing.harriscountytx.gov](https://purchasing.harriscountytx.gov/Portals/), Houston. Robots.txt bars /Portals/ for all automated readers
-- [ ] [Montgomery County: Bid and proposal opening dates](https://www.mctx.org/departments/departments_l_-_p/purchasing/bid_proposal_opening_date.php), Houston. The site refuses automated reading
-- [ ] [Montgomery County: Notice of awards](https://www.mctx.org/departments/departments_l_-_p/purchasing/notice_of_awards.php), Houston. The site refuses automated reading
-- [ ] [Montgomery County: Purchasing Department](https://www.mctx.org/departments/departments_l_-_p/purchasing/index.php), Houston. Robots.txt refused automated reading
-- [ ] [Montgomery County: Vendor list form](https://www.mctx.org/departments/departments_l_-_p/purchasing/vendor_list.php), Houston. The site refuses automated reading
 - [ ] [JEA: 2026 Operational Procedures](https://www.jea.com/About/Procurement/2026_Operational_Procedures_1_9_26__v_1_Final), Jacksonville. Site showed a human check
 - [ ] [JEA: What is an Informal Bid?](https://www.jea.com/About/Procurement/Informal_Procurement_Opportunities/What_is_an_Informal_Bid_/), Jacksonville. Site showed a human check
-- [ ] [Los Angeles Unified School District: REF-102076.0 Comprehensive Guide to District Procurement](https://my.lausd.net/eLibraryPrivate/DocView.aspx?id=222003&dbid=0&repo=eLibrary&searchid=2d9e19a5-ae00-4ed6-b407-28e1a3be2ac8), Los Angeles. Staff library, may need a login
-- [ ] [Los Angeles World Airports (LAX, Van Nuys): LAWA Contracting Process](https://lawa.org/lawa-businesses/lawa-contracting-process), Los Angeles. Names ClaudeBot as barred in robots.txt
-- [ ] [Los Angeles World Airports (LAX, Van Nuys): LAWA purchasing file 11123](https://www.lawa.org/media/11123), Los Angeles. Names ClaudeBot as barred in robots.txt
-- [ ] [Los Angeles World Airports (LAX, Van Nuys): LAWA purchasing file 29864](https://www.lawa.org/media/29864), Los Angeles. Names ClaudeBot as barred in robots.txt
-- [ ] [Metropolitan Water District of Southern California: Purchasing report to the General Manager, June 2024](https://www-admin.mwdh2o.com/media/a1vjxdyf/06112024-gm-page-purchasing-report.pdf), Los Angeles. Fetch tool says robots.txt disallows the page
-- [ ] [Rancho Santiago Community College District: Dollar Amount Limitations for Procurement, January 5, 2026](https://rsccd.edu/employee/uploads/business-services/purchasing-services/documents/Dollar_Amount_Limitations_For_Procurement_1-05-2026.pdf), Los Angeles. Robots.txt could not be read, so the fetch tool refused
-- [ ] [Broward County: Broward County Purchasing Division](https://www.broward.org/Purchasing/Pages/default.aspx), Miami. The site bars AI readers
-- [ ] [Broward County: Cone of Silence](https://www.broward.org/PURCHASING/Documents/ConeOfSilence.pdf), Miami. The site bars AI readers
-- [ ] [Broward County: Procurement Process Improvement Options](https://www.broward.org/Budget/Archives/Documents/ProcurementProcessImprovementOptions.pdf), Miami. The site bars AI readers
-- [ ] [Broward County: Standard Terms](https://www.broward.org/purchasing/StandardTerms), Miami. The site bars AI readers
-- [ ] [Broward County: User Request Memorandum, Exhibit 3 (use of a cooperative contract)](https://cragenda.broward.org/docs/2019/CCCM/20190604_591/29017%5FExhibit%203%20%2D%20User%20Request%20Memorandum%20dated%20April%203%2C%202019%2Epdf), Miami. The site bars AI readers
-- [ ] [City of Boca Raton: Purchasing Division FAQs](https://myboca.us/faq.aspx?TID=19), Miami. The FAQ path is barred to AI readers
-- [ ] [City of Miami Beach: Audit of the Procurement Division](https://www.miamibeachfl.gov/wp-content/uploads/2017/08/Procurement-Division-Operational-12-20-12.pdf), Miami. PDFs on this site are barred to readers
-- [ ] [City of Miami Beach: Procurement (December 2024)](https://miamibeachfl.gov/wp-content/uploads/2024/12/Procurement.pdf), Miami. PDFs on this site are barred to readers
-- [ ] [City of Miami Beach: Procurement Department mission statement](https://www.miamibeachfl.gov/wp-content/uploads/2017/08/07-Procurement.pdf), Miami. PDFs on this site are barred to readers
-- [ ] [City of Pembroke Pines: Purchase Order General Terms and Conditions](https://www.ppines.com/DocumentCenter/View/10761/PO-General-Terms-and-Conditions-2024-12-10), Miami. The site turned the reader away
-- [ ] [City of Pembroke Pines: Purchasing document 342](https://ppines.com/DocumentCenter/View/342), Miami. The site turned the reader away
-- [ ] [City of Pembroke Pines: Purchasing page](https://www.ppines.com/index.aspx?nid=784), Miami. The site turned the reader away
-- [ ] [Palm Beach State College: Purchasing 101, requisition and buying guide](https://www.palmbeachstate.edu/purchasing/documents/purchasing-101-requisition-buying-guide.pdf), Miami. The documents folder is barred to readers
-- [ ] [Palm Beach State College: employees.pbsc.edu](https://employees.pbsc.edu/procurement/purchasing/index.php), Miami. Needs a college sign-in
 - [ ] [Williamson County: Purchasing section 5 (2017)](https://public.destinyhosted.com/wilcodocs/2017/COM/20170711_1324/17566%5FSection%205%2Epdf), Nashville. Site's robots file disallows automated reading
 - [ ] [Nassau County: Office of Purchasing](https://www.nassaucountyny.gov/744/Purchasing), New York. The site bars automated reading (robots rules)
 - [ ] [Nassau County: Procurement Compliance](https://www.nassaucountyny.gov/4276/Procurement-Compliance), New York. The site bars automated reading (robots rules)
@@ -337,7 +368,6 @@ These sites bar automated reading, ask for a sign-in or show a person check, so 
 - [ ] [Mesa Unified School District: Published contract list](https://docs.google.com/spreadsheets/d/10BFRvjzjNqkSmKk2fyHqpyttrnwkek7Bp0kZAO-Kg4c/edit#gid=656305595), Phoenix. A web page. Not saved yet
 - [ ] [Aurora Public Schools: Aurora Public Schools Purchasing Guidelines](https://docs.google.com/document/d/1I08ex4fE7ZiWKRUG7VisDLdQWjFqNiRo2YhxdnabPD4/preview), Denver. A web page. Not saved yet
 - [ ] [Colorado law: C.R.S. 24-30-1401, 24-30-1403](https://codes.findlaw.com/co/title-24-government-state/co-rev-st-sect-24-30-1403/), Denver. A web page. Not saved yet
-- [ ] [City of Chicago: Procurement fundamentals resource guide](https://www.chicago.gov/content/dam/city/depts/dps/Outreach/Resource%20Guide_ProcurementFundamentals_Aug2023_FINAL.pdf), Chicago. The site refused the August 2023 guide to an AI reader
 - [ ] [General Municipal Law Article 5-G: Municipal cooperation law](https://nysenate.gov/legislation/laws/GMU/A5-G), New York. A web page, with no file to download
 - [ ] [State Finance Law Article 11: State purchasing law section 163](https://www.nysenate.gov/legislation/laws/STF/163), New York. A web page, with no file to download
 - [ ] [Chapter 125: State purchasing law full chapter](https://codes.ohio.gov/ohio-revised-code/chapter-125), Ohio. A web page, with no file to download
@@ -352,42 +382,16 @@ These sites bar automated reading, ask for a sign-in or show a person check, so 
 - [ ] [City of Richardson: Texas DIR contracts evidence for City of Richardson](https://www.cor.net/home/showpublisheddocument/45861/639111761280530000), Dallas-Fort Worth. Not downloaded yet
 - [ ] [Denton ISD: Central Texas Purchasing Alliance (CTPA) evidence for Denton ISD](https://meetings.boardbook.org/Documents/DownloadPDF/9dbe1216-647d-49da-9a75-5bc6ea55777d?org=949), Dallas-Fort Worth. Not downloaded yet
 - [ ] [Denton ISD: Purchasing Cooperative of America evidence for Denton ISD](https://meetings.boardbook.org/Documents/DownloadPDF/5a61a4f7-963b-4d9b-8f4d-7b40e717aa4d?org=949), Dallas-Fort Worth. Not downloaded yet
-- [ ] [Rockdale County: Equal Business Opportunity presentation](https://rockdalecountyga.gov/wp-content/uploads/2024/07/EBO-Power-Point-Presentation.pdf), Atlanta. Its robots file bars Claude
 - [ ] [City of Birmingham: Vendor application](https://www.birminghamal.gov/wp-content/uploads/2014/08/Vendor-Application-in-Buyer-Folder-PDF.pdf), Birmingham. Site's robots.txt bars Claude; open it in your own browser
 - [ ] [City of Birmingham: Vendor registration forms](https://www.birminghamal.gov/wp-content/uploads/2014/08/Updated-Vendor-Registration-Forms-pdf.pdf), Birmingham. Site's robots.txt bars Claude; open it in your own browser
-- [ ] [Conroe Independent School District: How to register in eBid](https://5il.co/313oh), Houston. The file host bars automated reading
 - [ ] [JEA: JEA document 12884937171 (title not shown)](https://www.jea.com/Pdf/Download/12884937171), Jacksonville. Site showed a human check
 - [ ] [JEA: JEA document 12884937172 (title not shown)](https://www.jea.com/Pdf/Download/12884937172), Jacksonville. Site showed a human check
 - [ ] [JEA: JEA document 12884938508 (title not shown)](https://www.jea.com/Pdf/Download/12884938508), Jacksonville. Site showed a human check
 - [ ] [JEA: JEA document 12884938710 (title not shown)](https://www.jea.com/Pdf/Download/12884938710), Jacksonville. Site showed a human check
 - [ ] [JEA: JEA document 12884939272 (title not shown)](https://www.jea.com/Pdf/Download/12884939272), Jacksonville. Site showed a human check
 - [ ] [JEA: Operational Procedures (older)](https://www.jea.com/Pdf/Download/12884931957), Jacksonville. Site showed a human check
-- [ ] [Los Angeles World Airports (LAX, Van Nuys): Local Business Preference](https://author.lawa.org/lawa-businesses/how-to-do-business-with-lawa/local-business-preference), Los Angeles. Names ClaudeBot as barred in robots.txt
-- [ ] [Metropolitan Water District of Southern California: Protest procedures](https://www.mwdh2o.com:443/media/11779/protestprocedures.pdf), Los Angeles. Fetch tool says robots.txt disallows the page
-- [ ] [Transportation Corridor Agencies (The Toll Roads): Doing Business with Us](https://thetollroads.com/about/about-tca/doing-business-with-us), Los Angeles. The site shows a bot check page
-- [ ] [Broward County: broward.org](https://www.broward.org), Miami. Robots.txt names ClaudeBot as barred
-- [ ] [Broward County: cragenda.broward.org](https://cragenda.broward.org), Miami. Robots.txt names ClaudeBot as barred
-- [ ] [City of Hollywood: Terms and Conditions](https://hollywoodfl.org/DocumentCenter/View/6612/Terms-and-Conditions?bidId=), Miami. The site turned the reader away
-- [ ] [City of Hollywood: hollywoodfl.org](https://hollywoodfl.org/), Miami. Access denied page
-- [ ] [City of Miami Beach: Formal Solicitations Terms and Conditions, Goods and Services](https://www.miamibeachfl.gov/wp-content/uploads/2022/07/Formal-Solicitations-Terms-Conditions-Goods-and-Services-General-7.7.2022.pdf), Miami. PDFs on this site are barred to readers
-- [ ] [City of Miami Beach: Resolution 2022-32047](https://www.miamibeachfl.gov/wp-content/uploads/2022/03/2022-32047-2.pdf), Miami. PDFs on this site are barred to readers
-- [ ] [City of Miami Beach: miamibeachfl.gov](https://www.miamibeachfl.gov), Miami. PDF files barred for everyone
-- [ ] [City of Pembroke Pines: ppines.com](https://www.ppines.com), Miami. Access denied page
-- [ ] [Fort Lauderdale-Hollywood International Airport (Broward County): Doing Business with FLL](https://www.broward.org/airport/Business/DoingBusinesswithFLL), Miami. The site bars AI readers
-- [ ] [Miami-Dade County Public Schools: Board agenda item G-1 (old revision), March 11, 2026](https://pdfs.dadeschools.net/Bdarch/2026/Bd031126/agenda/g1rev2-old.pdf), Miami. The site refuses automated reading
-- [ ] [Miami-Dade County Public Schools: Board agenda item G-1, March 15, 2023](https://pdfs.dadeschools.net/Bdarch/2023/Bd031523/agenda/g1.pdf), Miami. The site refuses automated reading
-- [ ] [Miami-Dade County Public Schools: Board agenda item G-3, April 19, 2023](https://pdfs.dadeschools.net/Bdarch/2023/Bd041923/agenda/g3.pdf), Miami. The site refuses automated reading
-- [ ] [Miami-Dade County Public Schools: Board agenda item G-5, September 9, 2026](https://pdfs.dadeschools.net/Bdarch/2026/Bd090926/agenda/g5.pdf), Miami. The site refuses automated reading
-- [ ] [Miami-Dade County Public Schools: Board agenda item G-6, October 11, 2023](https://pdfs.dadeschools.net/Bdarch/2023/Bd101123/agenda/g6.pdf), Miami. The site refuses automated reading
-- [ ] [Miami-Dade County Public Schools: pdfs.dadeschools.net](https://pdfs.dadeschools.net), Miami. Site rules refuse automated reading
-- [ ] [Palm Beach State College: pbsc.edu](https://www.pbsc.edu), Miami. Site rules refuse automated reading
-- [ ] [South Florida Regional Transportation Authority (Tri-Rail): By-Laws, amended December 13, 2024](https://media.tri-rail.com/connector?_t=1737043388&cmd=file&target=v1_XEhvbWUgUGFnZVxCeWxhd3MgQW1lbmRlZCAxMi0xMy0yMDI0X0ZJTkFMLnBkZg2), Miami. The site bars AI readers
-- [ ] [South Florida Regional Transportation Authority (Tri-Rail): Governing Board agenda summary, February 27, 2026](https://media.tri-rail.com/Files/About/SFRTA/Meetings/Board%20Meetings/2026/Agenda%20Summary%202.27.2026.pdf), Miami. The site bars AI readers
-- [ ] [South Florida Regional Transportation Authority (Tri-Rail): media.tri-rail.com](https://media.tri-rail.com), Miami. Robots.txt names ClaudeBot as barred
 - [ ] [Treasure Coast Regional Planning Council: Orientation Materials 2024](https://files.tcrpc.org/council/2024%20COUNCIL%20MEETINGS/Orientation%20Materials%202024%20-%20Treasure%20Coast%20RPC.pdf?t=202411180951280), Miami. The site refuses automated reading
-- [ ] [Treasure Coast Regional Planning Council: files.tcrpc.org](https://files.tcrpc.org/), Miami. Site rules refuse automated reading
 - [ ] [Nassau County: County document 51212](https://www.nassaucountyny.gov/DocumentCenter/View/51212), New York. The site bars automated reading (robots rules)
-- [ ] [City of Casa Grande: public.destinyhosted.com](https://public.destinyhosted.com/casagdocs/2025/CCREG/20250505_2606/AGENDApacket__05-05-25_0712_2604.pdf), Phoenix. The agenda host's robots file bars automated readers; council packets are kept there
 - [ ] [Portland Public Schools: Solicitation Dollar Threshold Chart](https://www.pps.net/cms/lib/OR01913224/Centricity/Domain/73/Solicitation%20Dollar%20Threshold%20Chart%20020624.pdf), Portland. Site refused the automatic reader
 - [ ] [Wake County: How to do Business with Wake County](https://wake.gov/departments-government/finance/how-do-business-wake-county), Raleigh. Wake.gov blocks ClaudeBot in robots.txt
 - [ ] [St. Louis County: Open Bids](https://stlouiscountymo.gov/st-louis-county-departments/administration/open-bids/), St. Louis. Site refused the automatic reader

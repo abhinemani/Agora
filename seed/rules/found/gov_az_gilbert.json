@@ -3,7 +3,7 @@
  "agency": "Town of Gilbert",
  "state": "AZ",
  "entity": "municipality",
- "read_on": "2026-12-25",
+ "read_on": "2026-12-26",
  "docs": [
   {
    "id": "6599ec58",
@@ -19,9 +19,68 @@
    "dropped": 0,
    "unread_parts": 0,
    "by": "research"
+  },
+  {
+   "id": "2cac770c",
+   "label": "Gilbert raises thresholds for town purchasing approvals (Gilbert Independent, newspaper)",
+   "url": "https://www.yourvalley.net/gilbert-independent/stories/gilbert-raises-thresholds-for-town-purchasing-approvals,750202",
+   "file": null,
+   "sha": "",
+   "chars": 0,
+   "dated": "Reports a vote on December 15, 2026",
+   "read_on": "2026-12-26",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
   }
  ],
  "rules": [
+  {
+   "id": "ee1c3d5735",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "The council voted 7-0 Dec. 15 to amend its purchasing regulations, raising the threshold for contracts requiring council approval from $100,000 to $150,000",
+   "lead": null,
+   "cite": "Newspaper report of the December 15, 2026 council vote, page web page",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "2cac770c",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "5680353174",
+   "about": "amount",
+   "does": "requires",
+   "name": "Quotes",
+   "says": null,
+   "quote": "and increasing the dollar amount at which town staff must obtain competitive quotes.",
+   "lead": null,
+   "cite": "Newspaper report of the December 15, 2026 council vote, page web page",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "2cac770c",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
   {
    "id": "7e44fab918",
    "about": "amount",
@@ -97,29 +156,29 @@
    "kind": "manual",
    "name": "Purchasing policy or manual",
    "status": "read",
-   "url": "https://www.gilbertaz.gov/departments/finance-mgmt-services/purchasing-division/purchasing-faqs",
+   "url": "https://www.yourvalley.net/gilbert-independent/stories/gilbert-raises-thresholds-for-town-purchasing-approvals,750202",
    "why": null
   },
   {
    "kind": "code",
    "name": "City code and charter on purchasing",
-   "status": "missing",
-   "url": null,
-   "why": "Nothing turned up on the agency's own site or in its published code."
+   "status": "found",
+   "url": "https://gilbert.granicus.com/GeneratedAgendaViewer.php?view_id=6&clip_id=559",
+   "why": "the agenda host bars automated readers; on this host save the December 15, 2026 council item amending the purchasing code, with its ordinance and staff report"
   },
   {
    "kind": "signers",
    "name": "Who can sign and approve, by amount",
-   "status": "missing",
-   "url": null,
-   "why": "Nothing turned up on the agency's own site or in its published code."
+   "status": "found",
+   "url": "https://www.yourvalley.net/gilbert-independent/stories/gilbert-raises-thresholds-for-town-purchasing-approvals,750202",
+   "why": "the rest of the story needs a membership"
   },
   {
    "kind": "coop",
    "name": "The vote or agreement to use each co-op",
-   "status": "missing",
-   "url": null,
-   "why": "Nothing turned up on the agency's own site or in its published code."
+   "status": "found",
+   "url": "https://www.gilbertaz.gov/departments/finance-mgmt-services/purchasing-division/purchasing-faqs",
+   "why": "the site's robots file could not be read; open the page and save the answers on quotes, bids, co-ops and who signs"
   },
   {
    "kind": "grants",
@@ -140,7 +199,7 @@
    "name": "Another page to save by hand",
    "status": "found",
    "url": "https://www.gilbertaz.gov/business/purchasing-division",
-   "why": "Save by hand. Site's robots file could not be fetched, so not opened; the town's purchasing page"
+   "why": "site's robots file could not be fetched, so not opened; the town's purchasing page"
   }
  ]
 }

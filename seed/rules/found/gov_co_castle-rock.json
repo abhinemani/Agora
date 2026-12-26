@@ -12,7 +12,7 @@
    "name": "Purchasing policy or manual",
    "status": "found",
    "url": "https://www.crgov.com/1675/Contract-with-the-Town",
-   "why": "Save by hand. Page refused (client error); the town's page on contracting"
+   "why": "page refused (client error); the town's page on contracting"
   },
   {
    "kind": "code",
@@ -54,7 +54,7 @@
    "name": "Another page to save by hand",
    "status": "found",
    "url": "https://castlerock-co.legistar.com/LegislationDetail.aspx?GUID=17C74F75-D037-4B64-A60A-6936CFFAE86F&ID=4626114",
-   "why": "Save by hand. Page refused (client error); council item ORD 2020-012, which came up in searches on purchasing, subject not confirmed"
+   "why": "page refused (client error); council item ORD 2020-012, which came up in searches on purchasing, subject not confirmed"
   }
  ]
 }

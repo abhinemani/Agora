@@ -3,16 +3,55 @@
  "agency": "Kaufman County",
  "state": "TX",
  "entity": "county",
- "read_on": "2026-12-25",
- "docs": [],
- "rules": [],
+ "read_on": "2026-12-26",
+ "docs": [
+  {
+   "id": "9b6f3fe2",
+   "label": "Second source: Item 9",
+   "url": "https://swagit-attachments.granicus.com/uploads/video/agenda_file/296552/2-6_KaufmanCC_1_.pdf",
+   "file": null,
+   "sha": "",
+   "chars": 0,
+   "dated": "",
+   "read_on": "2026-12-26",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  }
+ ],
+ "rules": [
+  {
+   "id": "67c8a68eea",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "utilizing the Tarrant County Contract #2022-084.",
+   "lead": null,
+   "cite": "Item 9, page not numbered",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "9b6f3fe2",
+   "review": null,
+   "seen_on": "2026-12-26"
+  }
+ ],
  "wanted": [
   {
    "kind": "manual",
    "name": "Purchasing policy or manual",
-   "status": "found",
-   "url": "https://www.kaufmancounty.net/287/Purchasing",
-   "why": "Browser check, access denied; start here by hand"
+   "status": "read",
+   "url": "https://swagit-attachments.granicus.com/uploads/video/agenda_file/296552/2-6_KaufmanCC_1_.pdf",
+   "why": null
   },
   {
    "kind": "code",
@@ -55,6 +94,27 @@
    "status": "found",
    "url": "https://www.kaufmancounty.net/AgendaCenter/ViewFile/Minutes/_08192025-17",
    "why": "Browser check, access denied; August 19, 2025 court minutes that came up in the purchasing search"
+  },
+  {
+   "kind": "page:104a1e12",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://kaufmancounty.net/DocumentCenter/View/9910/Kaufman-County-Purchasing-Policy---121625",
+   "why": "The county's purchasing policy (file name dated December 16, 2025). The site shows a browser check. Save the whole PDF; this one file should fill the row."
+  },
+  {
+   "kind": "page:8e88c8e8",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://kaufmancounty.net/287/Purchasing",
+   "why": "Purchasing page, same check. Save it to confirm no newer policy is posted."
+  },
+  {
+   "kind": "page:61578462",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://www.kaufmancounty.net/287/Purchasing",
+   "why": "Browser check, access denied; start here by hand"
   }
  ]
 }

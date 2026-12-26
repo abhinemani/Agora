@@ -1,0 +1,164 @@
+{
+ "id": "gov_tx_lee-college-baytown",
+ "agency": "Lee College District",
+ "state": "TX",
+ "entity": "higher_education",
+ "read_on": "2026-12-26",
+ "docs": [
+  {
+   "id": "c22ff8f9",
+   "label": "Purchasing Thresholds and Required Actions",
+   "url": "https://lee.edu/purchasing/po-thresholds",
+   "file": "tx-lee-college-purchasing-thresholds-and-required-actions.pdf",
+   "sha": "b207d0e947b0fcea",
+   "chars": 8975,
+   "dated": "2026 (page copyright year)",
+   "read_on": "2026-12-26",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  }
+ ],
+ "rules": [
+  {
+   "id": "719ba79886",
+   "about": "amount",
+   "does": "requires",
+   "name": "Quotes",
+   "says": null,
+   "quote": "1 Quote or Cooperative District-Approved Co-op",
+   "lead": null,
+   "cite": "threshold table, page web page",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [],
+   "doc": "c22ff8f9",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "cac4911e5f",
+   "about": "amount",
+   "does": "requires",
+   "name": "Quotes",
+   "says": null,
+   "quote": "3 Quotes or Cooperative District-Approved Co-op",
+   "lead": null,
+   "cite": "threshold table, page web page",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [],
+   "doc": "c22ff8f9",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "56733d715f",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "Competitively Bid or Cooperative and President Approval",
+   "lead": null,
+   "cite": "threshold table, page web page",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [],
+   "doc": "c22ff8f9",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "b816bf2385",
+   "about": "exempt",
+   "does": "exempts",
+   "name": "Exceptions",
+   "says": null,
+   "quote": "1 Quote & TEA Approval",
+   "lead": null,
+   "cite": "threshold table, page web page",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [],
+   "doc": "c22ff8f9",
+   "review": null,
+   "seen_on": "2026-12-26"
+  }
+ ],
+ "wanted": [
+  {
+   "kind": "manual",
+   "name": "Purchasing policy or manual",
+   "status": "read",
+   "url": "https://lee.edu/purchasing/po-thresholds",
+   "why": null
+  },
+  {
+   "kind": "code",
+   "name": "The law that set it up, and its board's rules",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "signers",
+   "name": "Who can sign and approve, by amount",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "coop",
+   "name": "The vote or agreement to use each co-op",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "grants",
+   "name": "Rules for spending federal grants",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "card",
+   "name": "Purchasing card policy",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "page:381f26b9",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://lee.edu/purchasing/po-thresholds/index.pdf",
+   "why": "Save by hand. Found by search, not read. The site limits automated reading in places"
+  },
+  {
+   "kind": "page:2112011e",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://lee.edu/purchasing/files/new-supplier-packet.pdf",
+   "why": "Save by hand. Found by search, not read. The site limits automated reading in places"
+  }
+ ]
+}

@@ -9,9 +9,9 @@
    "id": "a70e648f",
    "label": "USFR Compliance Questionnaire for fiscal year 2021 (auditor's checklist posted by the district)",
    "url": "https://resources.finalsite.net/images/v1733168455/dvusdorg/avleugo4syc3gz4ipwmg/DeerValleyUSDUSFRCQ211.pdf",
-   "file": null,
-   "sha": "",
-   "chars": 0,
+   "file": "az-deer-valley-usfr-questionnaire-2021.pdf",
+   "sha": "9838bc44fde0a664",
+   "chars": 80368,
    "dated": "Fiscal year ended June 30, 2021",
    "read_on": "2026-12-25",
    "kind": "manual",
@@ -37,10 +37,7 @@
    "way": "any",
    "federal": false,
    "things": [],
-   "doubts": [
-    "Quoted by the research, and not yet compared with the document.",
-    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
-   ],
+   "doubts": [],
    "doc": "a70e648f",
    "review": null,
    "seen_on": "2026-12-25"
@@ -65,10 +62,7 @@
    "way": "any",
    "federal": false,
    "things": [],
-   "doubts": [
-    "Quoted by the research, and not yet compared with the document.",
-    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
-   ],
+   "doubts": [],
    "doc": "a70e648f",
    "review": null,
    "seen_on": "2026-12-25"
@@ -88,10 +82,7 @@
    "way": "coop",
    "federal": false,
    "things": [],
-   "doubts": [
-    "Quoted by the research, and not yet compared with the document.",
-    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
-   ],
+   "doubts": [],
    "doc": "a70e648f",
    "review": null,
    "seen_on": "2026-12-25"
@@ -111,10 +102,7 @@
    "way": "coop",
    "federal": false,
    "things": [],
-   "doubts": [
-    "Quoted by the research, and not yet compared with the document.",
-    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
-   ],
+   "doubts": [],
    "doc": "a70e648f",
    "review": null,
    "seen_on": "2026-12-25"
@@ -135,8 +123,7 @@
    "federal": false,
    "things": [],
    "doubts": [
-    "Quoted by the research, and not yet compared with the document.",
-    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+    "These words aren't in the copy Agora keeps."
    ],
    "doc": "a70e648f",
    "review": null,
@@ -191,21 +178,21 @@
    "name": "Another page to save by hand",
    "status": "found",
    "url": "https://policies.sparqdata.com/asba/browse/deervalley",
-   "why": "Save by hand. The district's policy manual shows only 'Loading' to the reader; a person can open section D (DJ, DJE, DJG)"
+   "why": "the district's policy manual shows only 'Loading' to the reader; a person can open section D (DJ, DJE, DJG)"
   },
   {
    "kind": "page:8c27f144",
    "name": "Another page to save by hand",
    "status": "found",
    "url": "https://portal.dvusd.org/cms/browser/file/secure/45022",
-   "why": "Save by hand. An administrative guideline; the site's robots file bars Claude, so it was skipped"
+   "why": "an administrative guideline; the site's robots file bars Claude, so it was skipped"
   },
   {
    "kind": "page:a058936d",
    "name": "Another page to save by hand",
    "status": "found",
    "url": "https://portal.dvusd.org/cms/browser/file/secure/44279",
-   "why": "Save by hand. Finance and Accounting Handbook; the site's robots file bars Claude, so it was skipped"
+   "why": "Finance and Accounting Handbook; the site's robots file bars Claude, so it was skipped"
   }
  ]
 }

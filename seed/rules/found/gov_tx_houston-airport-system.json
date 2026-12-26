@@ -1,0 +1,74 @@
+{
+ "id": "gov_tx_houston-airport-system",
+ "agency": "Houston Airport System",
+ "state": "TX",
+ "entity": "special_district",
+ "read_on": "2026-12-26",
+ "docs": [],
+ "rules": [],
+ "wanted": [
+  {
+   "kind": "manual",
+   "name": "Purchasing policy or manual",
+   "status": "found",
+   "url": "https://cdn.fly2houston.com/cdn/ff/KNc7MPwjlVpP7TJGuL-1Ze76sJ11mwpOAC1zdqUvbio/1698954362/public/2023-11/Doing-Business-with-HAS.pdf",
+   "why": "Save by hand. Found by search, not read. The site's reader rules were not checked"
+  },
+  {
+   "kind": "code",
+   "name": "The law that set it up, and its board's rules",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "signers",
+   "name": "Who can sign and approve, by amount",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "coop",
+   "name": "The vote or agreement to use each co-op",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "grants",
+   "name": "Rules for spending federal grants",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "card",
+   "name": "Purchasing card policy",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "page:4103dffe",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://www.fly2houston.com/airport-business/contracting/",
+   "why": "Save by hand. Found by search, not read. The site's reader rules were not checked"
+  },
+  {
+   "kind": "page:f1fc0932",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://cdn.fly2houston.com/cdn/ff/EzfadzC_oVPICCpAs8LfazXW8-d3DTvcbMNFcxPVwp8/1720025694/public/2024-07/Industry%20Day%20II%20FINAL%20Presentation%20PDF.pdf",
+   "why": "Save by hand. Found by search, not read. The site's reader rules were not checked"
+  },
+  {
+   "kind": "page:79495d80",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://www.fly2houston.com/airport-business/contracting/office-of-business-opportunity/",
+   "why": "Save by hand. Found by search, not read. The site's reader rules were not checked"
+  }
+ ]
+}

@@ -1,0 +1,238 @@
+{
+ "id": "gov_il_chicago-park-district",
+ "agency": "Chicago Park District",
+ "state": "IL",
+ "entity": "special_district",
+ "read_on": "2026-12-26",
+ "docs": [
+  {
+   "id": "7c8fc23d",
+   "label": "Chicago Park District Code, Chapter XI, Purchasing and Contracting",
+   "url": "https://www.chicagoparkdistrict.com/media/49521/download?inline",
+   "file": "il-chicago-park-district-code-chapter-11.pdf",
+   "sha": "0fb733b241dc48cc",
+   "chars": 157411,
+   "dated": "January 2023 revision marked up with September 2026 changes",
+   "read_on": "2026-12-26",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  }
+ ],
+ "rules": [
+  {
+   "id": "80a108a8af",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "will exceed $520,000.",
+   "lead": null,
+   "cite": "D.1.b(1), page 15",
+   "amount": {
+    "from": 520000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "These words aren't in the copy Agora keeps."
+   ],
+   "doc": "7c8fc23d",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "90579dddb9",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "where the contract value or change order does not exceed $200,000.",
+   "lead": null,
+   "cite": "C.2.a, page 11",
+   "amount": {
+    "from": null,
+    "above": false,
+    "to": 200000,
+    "through": true
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [],
+   "doc": "7c8fc23d",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "1fcf8c3c75",
+   "about": "amount",
+   "does": "requires",
+   "name": "Quotes",
+   "says": null,
+   "quote": "three competitive written quotations are obtained.",
+   "lead": null,
+   "cite": "D.1.a, page 15",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [],
+   "doc": "7c8fc23d",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "b98d2fd0a0",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "may use Cooperative Purchasing to join in another governmental entity's contract.",
+   "lead": null,
+   "cite": "D.7.a, page 35",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "These words aren't in the copy Agora keeps."
+   ],
+   "doc": "7c8fc23d",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "11107b6daa",
+   "about": "exempt",
+   "does": "exempts",
+   "name": "Exceptions",
+   "says": null,
+   "quote": "for goods or services procured from another government entity or agency.",
+   "lead": null,
+   "cite": "D.1.b(2), page 17",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [],
+   "doc": "7c8fc23d",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "762a806d20",
+   "about": "special",
+   "does": "adds",
+   "name": "Local preference",
+   "says": null,
+   "quote": "the City bidder shall be preferred over bidders with their place of business not in the City.",
+   "lead": null,
+   "cite": "D.1.b(12)(a), page 22",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [],
+   "doc": "7c8fc23d",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "6329614a53",
+   "about": "fit",
+   "does": "adds",
+   "name": "Federal money",
+   "says": null,
+   "quote": "When the procurement involves the expenditure of Federal or State assistance or contract funds",
+   "lead": null,
+   "cite": "A.1, page 2",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": true,
+   "things": [],
+   "doubts": [],
+   "doc": "7c8fc23d",
+   "review": null,
+   "seen_on": "2026-12-26"
+  }
+ ],
+ "wanted": [
+  {
+   "kind": "manual",
+   "name": "Purchasing policy or manual",
+   "status": "read",
+   "url": "https://www.chicagoparkdistrict.com/media/49521/download?inline",
+   "why": null
+  },
+  {
+   "kind": "code",
+   "name": "The law that set it up, and its board's rules",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "signers",
+   "name": "Who can sign and approve, by amount",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "coop",
+   "name": "The vote or agreement to use each co-op",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "grants",
+   "name": "Rules for spending federal grants",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "card",
+   "name": "Purchasing card policy",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "page:2d3c1963",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://stage20.chicagoparkdistrict.com/sites/default/files/images/page/PURCHASING_PROCESS_OVERVIEW1.pdf",
+   "why": "Save by hand. Found by search, not read. The site's reader rules were not checked"
+  },
+  {
+   "kind": "page:0e5aa510",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://stage20.chicagoparkdistrict.com/sites/default/files/images/page/GLOSSARY_OF_PURCHASING_TERMS1.pdf",
+   "why": "Save by hand. Found by search, not read. The site's reader rules were not checked"
+  }
+ ]
+}

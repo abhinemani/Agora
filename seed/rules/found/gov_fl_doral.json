@@ -1,0 +1,146 @@
+{
+ "id": "gov_fl_doral",
+ "agency": "City of Doral",
+ "state": "FL",
+ "entity": "municipality",
+ "read_on": "2026-12-26",
+ "docs": [
+  {
+   "id": "33b9d48b",
+   "label": "How to do Business with City of Doral",
+   "url": "https://www.cityofdoral.com/Departments/Procurement-and-Asset-Management-Department/How-to-do-Business-with-City-of-Doral",
+   "file": null,
+   "sha": "",
+   "chars": 0,
+   "dated": "no date shown",
+   "read_on": "2026-12-26",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  }
+ ],
+ "rules": [
+  {
+   "id": "451983042d",
+   "about": "amount",
+   "does": "requires",
+   "name": "Quotes",
+   "says": null,
+   "quote": "we will seek to obtain at least one quotation for goods or services up to $30,000.00.",
+   "lead": null,
+   "cite": "How to do Business",
+   "amount": {
+    "from": null,
+    "above": false,
+    "to": 30000,
+    "through": true
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "33b9d48b",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "e65b5a6433",
+   "about": "amount",
+   "does": "requires",
+   "name": "Quotes",
+   "says": null,
+   "quote": "we will obtain three written quotations for goods or services priced from $30,000.00-$50,000.00.",
+   "lead": null,
+   "cite": "How to do Business",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "33b9d48b",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "354ec96aef",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "Anything in excess of $50,000 must be through the sealed formal bid process.",
+   "lead": null,
+   "cite": "How to do Business",
+   "amount": {
+    "from": 50000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "33b9d48b",
+   "review": null,
+   "seen_on": "2026-12-26"
+  }
+ ],
+ "wanted": [
+  {
+   "kind": "manual",
+   "name": "Purchasing policy or manual",
+   "status": "read",
+   "url": "https://www.cityofdoral.com/Departments/Procurement-and-Asset-Management-Department/How-to-do-Business-with-City-of-Doral",
+   "why": null
+  },
+  {
+   "kind": "code",
+   "name": "City code and charter on purchasing",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "signers",
+   "name": "Who can sign and approve, by amount",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "coop",
+   "name": "The vote or agreement to use each co-op",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "grants",
+   "name": "Rules for spending federal grants",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "card",
+   "name": "Purchasing card policy",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  }
+ ]
+}

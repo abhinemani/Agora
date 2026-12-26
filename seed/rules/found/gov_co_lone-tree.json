@@ -12,7 +12,7 @@
    "name": "Purchasing policy or manual",
    "status": "found",
    "url": "https://cityoflonetree.com/public-works/rfps-and-bids/",
-   "why": "Save by hand. Site's robots file says ai-input=no, so the page was not opened"
+   "why": "site's robots file says ai-input=no, so the page was not opened"
   },
   {
    "kind": "code",

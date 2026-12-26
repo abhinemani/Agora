@@ -1,0 +1,195 @@
+{
+ "id": "gov_tx_san-jacinto-river-authority",
+ "agency": "San Jacinto River Authority",
+ "state": "TX",
+ "entity": "special_district",
+ "read_on": "2026-12-26",
+ "docs": [
+  {
+   "id": "cbbe678c",
+   "label": "Procurement Policy",
+   "url": "https://www.sjra.net/wp-content/uploads/2026/06/Procurement-Policy-Resolution-2026-R-02.pdf",
+   "file": "tx-san-jacinto-river-authority-procurement-policy-resolution-2026-r-02.pdf",
+   "sha": "2c5f28dcd335ad0e",
+   "chars": 12272,
+   "dated": "February 26, 2026",
+   "read_on": "2026-12-26",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  },
+  {
+   "id": "d0496d41",
+   "label": "Procurement and Contract Policy and Procedure Manual",
+   "url": "https://www.sjra.net/wp-content/uploads/2022/05/Procurement-and-Contract-Policy-and-Procedure-Manual.pdf",
+   "file": "tx-san-jacinto-river-authority-procurement-and-contract-policy-and-procedure-manual.pdf",
+   "sha": "d7e03cdd7e554c98",
+   "chars": 275782,
+   "dated": "04/29/2022",
+   "read_on": "2026-12-26",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  }
+ ],
+ "rules": [
+  {
+   "id": "90b9031eab",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "shall be conducted in accordance with Texas Water Code Chapter 49, Subsection I.",
+   "lead": null,
+   "cite": "2(a), page 1",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [],
+   "doc": "cbbe678c",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "b0972dff84",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "do not involve a financial expenditure by the Authority in excess of$150,000.",
+   "lead": null,
+   "cite": "2(h)(i), page 3",
+   "amount": {
+    "from": 150000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [],
+   "doc": "cbbe678c",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "c74797f2f6",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "shall be conducted in accordance with Texas Government Code Chapters 791 & 792",
+   "lead": null,
+   "cite": "2(f)(iii), page 2",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [],
+   "doc": "cbbe678c",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "ac03a57695",
+   "about": "amount",
+   "does": "requires",
+   "name": "Quotes",
+   "says": null,
+   "quote": "must be solicited from at least three Vendors",
+   "lead": null,
+   "cite": "Chapter 3, page 3-6",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [],
+   "doc": "d0496d41",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "99f4a10e0f",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "A formal solicitation must be used when the expenditure is expected to be more than $50,000.00.",
+   "lead": null,
+   "cite": "Chapter 4 (technology), page 4-6",
+   "amount": {
+    "from": 50000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [],
+   "doc": "d0496d41",
+   "review": null,
+   "seen_on": "2026-12-26"
+  }
+ ],
+ "wanted": [
+  {
+   "kind": "manual",
+   "name": "Purchasing policy or manual",
+   "status": "read",
+   "url": "https://www.sjra.net/wp-content/uploads/2026/06/Procurement-Policy-Resolution-2026-R-02.pdf",
+   "why": null
+  },
+  {
+   "kind": "code",
+   "name": "The law that set it up, and its board's rules",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "signers",
+   "name": "Who can sign and approve, by amount",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "coop",
+   "name": "The vote or agreement to use each co-op",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "grants",
+   "name": "Rules for spending federal grants",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "card",
+   "name": "Purchasing card policy",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  }
+ ]
+}

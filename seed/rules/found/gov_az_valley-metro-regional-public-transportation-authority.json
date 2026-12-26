@@ -3,7 +3,7 @@
  "agency": "Valley Metro Regional Public Transportation Authority",
  "state": "AZ",
  "entity": "special_district",
- "read_on": "2026-12-25",
+ "read_on": "2026-12-26",
  "docs": [
   {
    "id": "62eceb00",
@@ -19,9 +19,429 @@
    "dropped": 0,
    "unread_parts": 0,
    "by": "research"
+  },
+  {
+   "id": "4ccae23e",
+   "label": "Joint Boards of Directors packet, June 18, 2026 (holds the May 21, 2026 minutes with the vote), and the May 21, 2026 packet, item 6",
+   "url": "https://vulcan-production.nyc3.cdn.digitaloceanspaces.com/events/downloads/06-june-board-meeting-packet.pdf",
+   "file": null,
+   "sha": "",
+   "chars": 0,
+   "dated": "Vote May 21, 2026; new manual planned for July 1, 2026",
+   "read_on": "2026-12-26",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  },
+  {
+   "id": "4c39c2c6",
+   "label": "Second source: Item 6 slides, delegation of authority chart, new contract award",
+   "url": "https://vulcan-production.nyc3.cdn.digitaloceanspaces.com/events/downloads/05-may-board-meeting-packet.pdf",
+   "file": null,
+   "sha": "",
+   "chars": 0,
+   "dated": "",
+   "read_on": "2026-12-26",
+   "kind": "signers",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  },
+  {
+   "id": "b55b1034",
+   "label": "Second source: FY26 fourth-quarter report, streamline procurement practices",
+   "url": "https://vulcan-production.nyc3.cdn.digitaloceanspaces.com/pages/downloads/about/agency/quarterly-reports/2700728451-fy26-q4-quarterly-report_final_ada._sb.pdf",
+   "file": null,
+   "sha": "",
+   "chars": 0,
+   "dated": "",
+   "read_on": "2026-12-26",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  },
+  {
+   "id": "27c04bd9",
+   "label": "Second source: Internal Audit Report 25-03, credit card audit, January 3, 2025",
+   "url": "https://vulcan-production.nyc3.cdn.digitaloceanspaces.com/pages/downloads/about/boards-directors/internal-audit/reports/report-no.-25-03_credit-card-transactions-audit.pdf",
+   "file": null,
+   "sha": "",
+   "chars": 0,
+   "dated": "",
+   "read_on": "2026-12-26",
+   "kind": "card",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  },
+  {
+   "id": "43193937",
+   "label": "Second source: Internal Audit Memo 24-05, July 12, 2024, section III",
+   "url": "https://vulcan-production.nyc3.cdn.digitaloceanspaces.com/pages/downloads/about/boards-directors/internal-audit/reports/memo-no.-24-05-procurement-process-review.pdf",
+   "file": null,
+   "sha": "",
+   "chars": 0,
+   "dated": "",
+   "read_on": "2026-12-26",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
   }
  ],
  "rules": [
+  {
+   "id": "f5ca9f7213",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "2) ADOPT THE FEDERAL TRANSIT ADMINISTRATION MICRO-PURCHASE AND SIMPLIFIED ACQUISITION THRESHOLDS, AS AMENDED, UNIFIED ACROSS LEGAL ENTITIES",
+   "lead": null,
+   "cite": "Joint Boards minutes, May 21, 2026, item 6 (in the June 18, 2026 board packet), page 18",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "4ccae23e",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "7d4649837f",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "$350,000 or higher",
+   "lead": null,
+   "cite": "Item 6 slides, delegation of authority chart, new contract award, page slide 5",
+   "amount": {
+    "from": 350000,
+    "above": false,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "4c39c2c6",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "27012d935b",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "CEO executes contract",
+   "lead": null,
+   "cite": "Item 6 slides, delegation of authority chart, new contract award, page slide 5",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "4c39c2c6",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "5b245daf73",
+   "about": "amount",
+   "does": "requires",
+   "name": "Quotes",
+   "says": null,
+   "quote": "$15,000 to $350,000",
+   "lead": null,
+   "cite": "Item 6 slides, delegation of authority chart, simplified acquisition, page slide 5",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "4c39c2c6",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "5b2ea601d0",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "CEO executes, reports to Board",
+   "lead": null,
+   "cite": "Item 6 slides, delegation of authority chart, simplified acquisition, page slide 5",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "4c39c2c6",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "6e299b14fc",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "Any dollar value",
+   "lead": null,
+   "cite": "Item 6 slides, delegation of authority chart, intergovernmental agreements, page slide 5",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "4c39c2c6",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "d8ae62b2b6",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "4) ROUTE ON CALL, TASK ORDER, AND JOB ORDER CONTRACT AWARDS ABOVE THE SIMPLIFIED ACQUISITION THRESHOLD, TO THE RELEVANT BOARD'S CONSENT AGENDA.",
+   "lead": null,
+   "cite": "Joint Boards minutes, May 21, 2026, item 6 (in the June 18, 2026 board packet), page 18",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "4ccae23e",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "5879094664",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "at Valley Metro RPTA on a delegated authority works with a $50,000 limit",
+   "lead": null,
+   "cite": "Joint Boards minutes, May 21, 2026, item 6 (in the June 18, 2026 board packet), the old limits, page 14",
+   "amount": {
+    "from": 50000,
+    "above": false,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "4ccae23e",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "cd8dd42167",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "Valley Metro Rail works with a $150,000 limit and if it's a joint item, then it reverts back to the RPTA lower $50,000 limit,",
+   "lead": null,
+   "cite": "Joint Boards minutes, May 21, 2026, item 6 (in the June 18, 2026 board packet), the old limits, page 14-15",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "4ccae23e",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "71b9f7fed7",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "These changes will be incorporated into the new Joint Procurement Manual, effective approximately July 1, 2026.",
+   "lead": null,
+   "cite": "FY26 fourth-quarter report, streamline procurement practices, page 3",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "b55b1034",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "d3d61746c1",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "Staff is working with Legal and outside counsel to finalize the Joint Procurement Manual.",
+   "lead": null,
+   "cite": "FY26 fourth-quarter report, finance and procurement highlights, page 13",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "b55b1034",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "2f3572c4a9",
+   "about": "fit",
+   "does": "adds",
+   "name": "Federal money",
+   "says": null,
+   "quote": "Adopted the FTA micro-purchase and simplified acquisition limits, as amended.",
+   "lead": null,
+   "cite": "FY26 fourth-quarter report, streamline procurement practices, page 3",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": true,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "b55b1034",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "a3c2d9473b",
+   "about": "amount",
+   "does": "exempts",
+   "name": "No quotes",
+   "says": null,
+   "quote": "Any single purchase exceeding $5,000 (micro-purchase limit) without Division Head and Contracts and Procurement written",
+   "lead": null,
+   "cite": "Internal Audit Report 25-03, credit card audit, January 3, 2025, page 6",
+   "amount": {
+    "from": 5000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "27c04bd9",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "b7a17f5715",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "short contracts that coincide with cooperative agreements",
+   "lead": null,
+   "cite": "Internal Audit Memo 24-05, July 12, 2024, section III, page 4",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "43193937",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "a24530fb7e",
+   "about": "exempt",
+   "does": "exempts",
+   "name": "Exceptions",
+   "says": null,
+   "quote": "standard competition was waived as a result of an approved Determination Memo and processed as a cooperative contract.",
+   "lead": null,
+   "cite": "Joint Boards agenda, June 18, 2026, item 4D, page executive summary",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "4ccae23e",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
   {
    "id": "3da5780e64",
    "about": "approve",
@@ -97,7 +517,7 @@
    "kind": "manual",
    "name": "Purchasing policy or manual",
    "status": "read",
-   "url": "https://procurement.opengov.com/portal/valleymetro/projects/288760/document",
+   "url": "https://vulcan-production.nyc3.cdn.digitaloceanspaces.com/events/downloads/06-june-board-meeting-packet.pdf",
    "why": null
   },
   {
@@ -110,9 +530,9 @@
   {
    "kind": "signers",
    "name": "Who can sign and approve, by amount",
-   "status": "missing",
-   "url": null,
-   "why": "Nothing turned up on the agency's own site or in its published code."
+   "status": "read",
+   "url": "https://vulcan-production.nyc3.cdn.digitaloceanspaces.com/events/downloads/05-may-board-meeting-packet.pdf",
+   "why": null
   },
   {
    "kind": "coop",
@@ -131,16 +551,16 @@
   {
    "kind": "card",
    "name": "Purchasing card policy",
-   "status": "missing",
-   "url": null,
-   "why": "Nothing turned up on the agency's own site or in its published code."
+   "status": "read",
+   "url": "https://vulcan-production.nyc3.cdn.digitaloceanspaces.com/pages/downloads/about/boards-directors/internal-audit/reports/report-no.-25-03_credit-card-transactions-audit.pdf",
+   "why": null
   },
   {
    "kind": "page:4140425d",
    "name": "Another page to save by hand",
    "status": "found",
    "url": "https://www.valleymetro.org/about/working-valley-metro/contracts-and-procurement/contracts-and-procurement-faq",
-   "why": "Save by hand. Page opens without its text; a person can open and save it"
+   "why": "page opens without its text; save it by hand, and look there or ask Valley Metro for the new Joint Procurement Manual (July 2026)"
   }
  ]
 }

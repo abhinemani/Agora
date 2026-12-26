@@ -1,0 +1,169 @@
+{
+ "id": "gov_tx_metropolitan-transit-authority-of-harris-county",
+ "agency": "Metropolitan Transit Authority of Harris County",
+ "state": "TX",
+ "entity": "special_district",
+ "read_on": "2026-12-26",
+ "docs": [
+  {
+   "id": "2b8bda3b",
+   "label": "Second source: links",
+   "url": "https://ridemetro.org/MetroPDFs/Procurement/Procurement-Manual.pdf",
+   "file": null,
+   "sha": "",
+   "chars": 0,
+   "dated": "",
+   "read_on": "2026-12-26",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  },
+  {
+   "id": "1e52fba9",
+   "label": "Procurement Opportunities (web page)",
+   "url": "https://www.ridemetro.org/about/business-to-business/procurement-opportunities",
+   "file": null,
+   "sha": "",
+   "chars": 0,
+   "dated": "not dated",
+   "read_on": "2026-12-26",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  }
+ ],
+ "rules": [
+  {
+   "id": "677e334c34",
+   "about": "amount",
+   "does": "requires",
+   "name": "Quotes",
+   "says": null,
+   "quote": "RFQs under $100k",
+   "lead": null,
+   "cite": "links, page web page",
+   "amount": {
+    "from": null,
+    "above": false,
+    "to": 100,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "2b8bda3b",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "62ce22ec61",
+   "about": "amount",
+   "does": "requires",
+   "name": "Quotes",
+   "says": null,
+   "quote": "the system we use to place our small purchases",
+   "lead": null,
+   "cite": "page text, page web page",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "1e52fba9",
+   "review": null,
+   "seen_on": "2026-12-26"
+  }
+ ],
+ "wanted": [
+  {
+   "kind": "manual",
+   "name": "Purchasing policy or manual",
+   "status": "read",
+   "url": "https://ridemetro.org/MetroPDFs/Procurement/Procurement-Manual.pdf",
+   "why": null
+  },
+  {
+   "kind": "code",
+   "name": "The law that set it up, and its board's rules",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "signers",
+   "name": "Who can sign and approve, by amount",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "coop",
+   "name": "The vote or agreement to use each co-op",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "grants",
+   "name": "Rules for spending federal grants",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "card",
+   "name": "Purchasing card policy",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "page:6bc06a87",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://metro.resourcespace.com/",
+   "why": "site rules could not be read, so the tool would not open it"
+  },
+  {
+   "kind": "page:6e16c5c7",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://metro.resourcespace.com/pages/view.php?ref=6761&k=12f3ca02c2",
+   "why": "Save by hand. The asset library could not be reached here"
+  },
+  {
+   "kind": "page:556aaa86",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://metro.resourcespace.com/?r=6752",
+   "why": "Save by hand. The asset library could not be reached here"
+  },
+  {
+   "kind": "page:f8ea3a3b",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://metro.resourcespace.com/?r=7782",
+   "why": "Save by hand. The asset library could not be reached here"
+  },
+  {
+   "kind": "page:90863803",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://metro.resourcespace.com/?r=13903",
+   "why": "Save by hand. The asset library could not be reached here"
+  }
+ ]
+}

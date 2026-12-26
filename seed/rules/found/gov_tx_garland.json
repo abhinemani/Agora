@@ -24,9 +24,9 @@
    "id": "9d55e924",
    "label": "Second source: Audit report 202303",
    "url": "https://www.garlandtx.gov/DocumentCenter/View/14084/Contract-Procurement-Audit-PDF",
-   "file": null,
-   "sha": "",
-   "chars": 0,
+   "file": "tx-garland-procurement-audit-2023.pdf",
+   "sha": "3157deaa58ef7362",
+   "chars": 45933,
    "dated": "",
    "read_on": "2026-12-25",
    "kind": "manual",
@@ -83,7 +83,7 @@
    "federal": false,
    "things": [],
    "doubts": [
-    "Quoted by the research, and not yet compared with the document."
+    "These words aren't in the copy Agora keeps."
    ],
    "doc": "9d55e924",
    "review": null,
@@ -110,7 +110,7 @@
    "federal": false,
    "things": [],
    "doubts": [
-    "Quoted by the research, and not yet compared with the document."
+    "These words aren't in the copy Agora keeps."
    ],
    "doc": "9d55e924",
    "review": null,
@@ -137,7 +137,7 @@
    "federal": false,
    "things": [],
    "doubts": [
-    "Quoted by the research, and not yet compared with the document."
+    "These words aren't in the copy Agora keeps."
    ],
    "doc": "9d55e924",
    "review": null,
@@ -158,9 +158,7 @@
    "way": "coop",
    "federal": false,
    "things": [],
-   "doubts": [
-    "Quoted by the research, and not yet compared with the document."
-   ],
+   "doubts": [],
    "doc": "9d55e924",
    "review": null,
    "seen_on": "2026-12-25"

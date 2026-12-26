@@ -1,0 +1,128 @@
+{
+ "id": "gov_fl_west-palm-beach",
+ "agency": "City of West Palm Beach",
+ "state": "FL",
+ "entity": "municipality",
+ "read_on": "2026-12-26",
+ "docs": [
+  {
+   "id": "2654391f",
+   "label": "Procurement FAQs",
+   "url": "https://www.wpb.org/Departments/Procurement/Procurement-FAQs",
+   "file": null,
+   "sha": "",
+   "chars": 0,
+   "dated": "no date shown",
+   "read_on": "2026-12-26",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  }
+ ],
+ "rules": [
+  {
+   "id": "306efb299d",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "$50,000 for goods and services and $100,000 for construction.",
+   "lead": null,
+   "cite": "What is the threshold for needing multiple quotes vs. formal bids?",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "2654391f",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "ed2d766567",
+   "about": "special",
+   "does": "adds",
+   "name": "Local preference",
+   "says": null,
+   "quote": "Impact to the local economy in comparison to other respondents",
+   "lead": null,
+   "cite": "Sec. 66-71(b)(13), as cited on the FAQ page",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "2654391f",
+   "review": null,
+   "seen_on": "2026-12-26"
+  }
+ ],
+ "wanted": [
+  {
+   "kind": "manual",
+   "name": "Purchasing policy or manual",
+   "status": "read",
+   "url": "https://www.wpb.org/Departments/Procurement/Procurement-FAQs",
+   "why": null
+  },
+  {
+   "kind": "code",
+   "name": "City code and charter on purchasing",
+   "status": "found",
+   "url": "https://library.municode.com/fl/west_palm_beach/codes/code_of_ordinances?nodeId=PTIICOOR_CH66PR",
+   "why": "code host bars AI readers"
+  },
+  {
+   "kind": "signers",
+   "name": "Who can sign and approve, by amount",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "coop",
+   "name": "The vote or agreement to use each co-op",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "grants",
+   "name": "Rules for spending federal grants",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "card",
+   "name": "Purchasing card policy",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "page:4fafe878",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://library.municode.com/fl/west_palm_beach/codes/code_of_ordinances?nodeId=PTIICOOR_CH66PR_ARTIVPRME_S66-71SEREBEVA",
+   "why": "Save by hand. The code host bars AI readers"
+  },
+  {
+   "kind": "page:ebf7a15d",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://library.municode.com/fl/west_palm_beach/codes/code_of_ordinances?nodeId=PTIICOOR_CH66PR_ARTVIIPRPR",
+   "why": "Save by hand. The code host bars AI readers"
+  }
+ ]
+}

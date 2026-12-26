@@ -1,0 +1,232 @@
+{
+ "id": "gov_ga_atlanta",
+ "agency": "City of Atlanta",
+ "state": "GA",
+ "entity": "municipality",
+ "read_on": "2026-12-26",
+ "docs": [
+  {
+   "id": "fbe4bb88",
+   "label": "City code, Chapter 2, Article X, Division 12: Equal Business Opportunity Program",
+   "url": "https://atlantaga.gov/home/showpublisheddocument/53767/637774046506270000",
+   "file": null,
+   "sha": "",
+   "chars": 0,
+   "dated": "January 4, 2022 copy",
+   "read_on": "2026-12-26",
+   "kind": "code",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  },
+  {
+   "id": "0502c275",
+   "label": "Performance Audit: Annual Contract Administration (city auditor, restating the code)",
+   "url": "https://citycouncil.atlantaga.gov/home/showpublisheddocument/322/636274285223000000",
+   "file": null,
+   "sha": "",
+   "chars": 0,
+   "dated": "March 2017",
+   "read_on": "2026-12-26",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  }
+ ],
+ "rules": [
+  {
+   "id": "62575a4f84",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "small purchases not exceeding $100,000.00 under section 2-1190.",
+   "lead": null,
+   "cite": "Sec. 2-1467, definition of eligible project, page 26",
+   "amount": {
+    "from": null,
+    "above": false,
+    "to": 100000,
+    "through": true
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "fbe4bb88",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "82315e7666",
+   "about": "amount",
+   "does": "requires",
+   "name": "No-quote limit",
+   "says": null,
+   "quote": "total single orders costing less than or equal to $20,000",
+   "lead": null,
+   "cite": "Background, page 2",
+   "amount": {
+    "from": null,
+    "above": false,
+    "to": 20000,
+    "through": true
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "0502c275",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "c4ced75f80",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "must be legislatively approved by City Council before they can be awarded",
+   "lead": null,
+   "cite": "Background, page 1",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "0502c275",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "f4c0f2fa5c",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "City code allows the chief procurement officer to participate in a cooperative purchasing agreement",
+   "lead": null,
+   "cite": "Findings, page 13",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "0502c275",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "b3d1ce0fc8",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "amounts where the estimated value of a contract exceeds $20,000 must receive prior authorization from the City Council",
+   "lead": null,
+   "cite": "Findings, page 13",
+   "amount": {
+    "from": 20000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "0502c275",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "87ff60823f",
+   "about": "exempt",
+   "does": "exempts",
+   "name": "Exceptions",
+   "says": null,
+   "quote": "Sole source procurements can be awarded without competition when the chief procurement officer determines",
+   "lead": null,
+   "cite": "Background, page 2-3",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "0502c275",
+   "review": null,
+   "seen_on": "2026-12-26"
+  }
+ ],
+ "wanted": [
+  {
+   "kind": "manual",
+   "name": "Purchasing policy or manual",
+   "status": "read",
+   "url": "https://citycouncil.atlantaga.gov/home/showpublisheddocument/322/636274285223000000",
+   "why": null
+  },
+  {
+   "kind": "code",
+   "name": "City code and charter on purchasing",
+   "status": "read",
+   "url": "https://atlantaga.gov/home/showpublisheddocument/53767/637774046506270000",
+   "why": null
+  },
+  {
+   "kind": "signers",
+   "name": "Who can sign and approve, by amount",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "coop",
+   "name": "The vote or agreement to use each co-op",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "grants",
+   "name": "Rules for spending federal grants",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "card",
+   "name": "Purchasing card policy",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  }
+ ]
+}

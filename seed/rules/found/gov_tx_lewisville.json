@@ -3,7 +3,7 @@
  "agency": "City of Lewisville",
  "state": "TX",
  "entity": "municipality",
- "read_on": "2026-12-25",
+ "read_on": "2026-12-26",
  "docs": [],
  "rules": [],
  "wanted": [
@@ -12,7 +12,7 @@
    "name": "Purchasing policy or manual",
    "status": "found",
    "url": "https://www.cityoflewisville.com/city-hall/city-departments/purchasing/how-to-do-business",
-   "why": "Site returned an error"
+   "why": "Site returned an error. Save the page; its title suggests it explains quotes and bids to sellers."
   },
   {
    "kind": "code",
@@ -54,7 +54,14 @@
    "name": "Another page to save by hand",
    "status": "found",
    "url": "https://www.cityoflewisville.com/city-hall/city-departments/purchasing",
-   "why": "Site returned an error"
+   "why": "Site returned an error. Save the page and any policy it links to."
+  },
+  {
+   "kind": "page:897a05b0",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://cityoflewisville.legistar.com/View.ashx?GUID=48BB9508-50A9-4B59-823D-E5CAE7F0BE73&ID=1192832&M=A",
+   "why": "Agenda host returned an error. In a browser, search this calendar for \"purchasing policy\" from August 2025 on."
   }
  ]
 }

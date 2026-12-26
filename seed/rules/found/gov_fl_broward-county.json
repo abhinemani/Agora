@@ -1,0 +1,109 @@
+{
+ "id": "gov_fl_broward-county",
+ "agency": "Broward County",
+ "state": "FL",
+ "entity": "county",
+ "read_on": "2026-12-26",
+ "docs": [],
+ "rules": [],
+ "wanted": [
+  {
+   "kind": "manual",
+   "name": "Purchasing policy or manual",
+   "status": "found",
+   "url": "https://www.broward.org",
+   "why": "robots.txt names ClaudeBot as barred"
+  },
+  {
+   "kind": "code",
+   "name": "Court or board orders on purchasing",
+   "status": "found",
+   "url": "https://cragenda.broward.org/docs/2018/CCCM/20180605_565/27034%5FExhibit%202%20%2D%20Procurement%20Administrative%20Code%20Resolution%2Epdf",
+   "why": "Save by hand. The site bars AI readers"
+  },
+  {
+   "kind": "signers",
+   "name": "Who can sign and approve, by amount",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "coop",
+   "name": "The vote or agreement to use each co-op",
+   "status": "found",
+   "url": "https://cragenda.broward.org/docs/2019/CCCM/20190604_591/29017%5FExhibit%203%20%2D%20User%20Request%20Memorandum%20dated%20April%203%2C%202019%2Epdf",
+   "why": "Save by hand. The site bars AI readers"
+  },
+  {
+   "kind": "grants",
+   "name": "Rules for spending federal grants",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "card",
+   "name": "Purchasing card policy",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "page:a7b04f6e",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://cragenda.broward.org",
+   "why": "robots.txt names ClaudeBot as barred"
+  },
+  {
+   "kind": "page:7820e42e",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://www.broward.org/Purchasing/Pages/default.aspx",
+   "why": "Save by hand. The site bars AI readers"
+  },
+  {
+   "kind": "page:0f0168d9",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://cragenda.broward.org/docs/2018/CCCM/20180612_566/27061%5FAdditional%20Material%20Item%20%2369%20061218%20Public%20Hearing%2Epdf",
+   "why": "Save by hand. The site bars AI readers"
+  },
+  {
+   "kind": "page:735da5fe",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://www.broward.org/Budget/Archives/Documents/ProcurementProcessImprovementOptions.pdf",
+   "why": "Save by hand. The site bars AI readers"
+  },
+  {
+   "kind": "page:407f6ead",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://www.broward.org/PURCHASING/Documents/ConeOfSilence.pdf",
+   "why": "Save by hand. The site bars AI readers"
+  },
+  {
+   "kind": "page:fc62724e",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://www.broward.org/purchasing/StandardTerms",
+   "why": "Save by hand. The site bars AI readers"
+  },
+  {
+   "kind": "page:ae9c9479",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://www.broward.org/airport/Business/DoingBusinesswithFLL",
+   "why": "Save by hand. The site bars AI readers"
+  },
+  {
+   "kind": "page:aa3177e1",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://www.porteverglades.net/business/business-opportunties/",
+   "why": "Save by hand. Found by search, not read. The site's reader rules were not checked"
+  }
+ ]
+}

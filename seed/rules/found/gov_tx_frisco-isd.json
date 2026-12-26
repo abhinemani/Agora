@@ -3,7 +3,7 @@
  "agency": "Frisco Independent School District",
  "state": "TX",
  "entity": "school_district",
- "read_on": "2026-12-25",
+ "read_on": "2026-12-26",
  "docs": [
   {
    "id": "0dae69f7",
@@ -19,9 +19,438 @@
    "dropped": 0,
    "unread_parts": 0,
    "by": "research"
+  },
+  {
+   "id": "88a17d43",
+   "label": "Frisco ISD Purchasing Department Handbook (FY27)",
+   "url": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/5799/Fisd/c22ee1ff-4282-45d6-82a2-a36c063f6103/Purchasing-Department-Handbook-FY27-FINAL-09-15-2026.pdf?disposition=inline",
+   "file": null,
+   "sha": "",
+   "chars": 0,
+   "dated": "Revised September 15, 2026",
+   "read_on": "2026-12-26",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
   }
  ],
  "rules": [
+  {
+   "id": "a1c62f7945",
+   "about": "amount",
+   "does": "exempts",
+   "name": "No quotes",
+   "says": null,
+   "quote": "$0 to $4,999 | No quote | FISD policies & procedures",
+   "lead": null,
+   "cite": "Purchasing Department Handbook, Table 3: FISD Quote Requirements, page 6",
+   "amount": {
+    "from": 4999,
+    "above": false,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "88a17d43",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "6c81bba1fc",
+   "about": "amount",
+   "does": "requires",
+   "name": "Quotes",
+   "says": null,
+   "quote": "$5,000 to $49,999 | 1 quote | FISD policies & procedures",
+   "lead": null,
+   "cite": "Purchasing Department Handbook, Table 3: FISD Quote Requirements, page 6",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "88a17d43",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "d3701c8bb9",
+   "about": "amount",
+   "does": "requires",
+   "name": "Quotes",
+   "says": null,
+   "quote": "$50,000 or more | 2 quotes & Best Value Form | TEC §44.031",
+   "lead": null,
+   "cite": "Purchasing Department Handbook, Table 3: FISD Quote Requirements, page 6",
+   "amount": {
+    "from": 50000,
+    "above": false,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "88a17d43",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "846ea70e46",
+   "about": "amount",
+   "does": "requires",
+   "name": "Quotes",
+   "says": null,
+   "quote": "We must have at least two quotes or estimates for a purchase of $50,000 or more.",
+   "lead": null,
+   "cite": "Purchasing Department Handbook, Small Purchases, page 6",
+   "amount": {
+    "from": 50000,
+    "above": false,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "88a17d43",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "5dd0da7460",
+   "about": "amount",
+   "does": "requires",
+   "name": "Quotes",
+   "says": null,
+   "quote": "A purchase from a vendor on a competitive RFP satisfies quote requirements: no additional quote is needed.",
+   "lead": null,
+   "cite": "Purchasing Department Handbook, Quote Terminology, page 7",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "88a17d43",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "9271ecf45b",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "Except as provided by TEC 44, Subchapter B, all district purchases of goods and services, except for the purchase of produce or vehicle fuel, valued at $100,000 or more in the aggregate for each 12-month period, shall be made by a method stated in TEC 44.031.",
+   "lead": null,
+   "cite": "Purchasing Department Handbook, Large Purchases, page 6",
+   "amount": {
+    "from": 100000,
+    "above": false,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "88a17d43",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "37a8e72eb8",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "At $100,000 or more, the purchase must use a formal competitive method and be approved by the Board.",
+   "lead": null,
+   "cite": "Purchasing Department Handbook, End User Responsibilities, page 20",
+   "amount": {
+    "from": 100000,
+    "above": false,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "88a17d43",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "cac978d3b1",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "Contracts of $100,000 or more must be approved by the FISD Board of Trustees.",
+   "lead": null,
+   "cite": "Purchasing Department Handbook, Additional Considerations, page 7",
+   "amount": {
+    "from": 100000,
+    "above": false,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "88a17d43",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "d910f46138",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "This is in addition to the CH(LOCAL) requirement that contracts of $100,000 or more be approved by the Board.",
+   "lead": null,
+   "cite": "Purchasing Department Handbook, Board of Trustees Approval, page 22",
+   "amount": {
+    "from": 100000,
+    "above": false,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "88a17d43",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "dffbdfe4c5",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "Requisitions are routed to the principal or department head in eFin for review.",
+   "lead": null,
+   "cite": "Purchasing Department Handbook, Requisitions, page 23",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "88a17d43",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "a22fdd74ab",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "We execute interlocal agreements for the purchase of goods and services directly from government units,",
+   "lead": null,
+   "cite": "Purchasing Department Handbook, Interlocal Agreements, page 12",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "88a17d43",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "73119677d6",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "Purchases through an EDGAR-compliant cooperative generally meet competitive bidding laws.",
+   "lead": null,
+   "cite": "Purchasing Department Handbook, Competition in Cooperative Purchases, page 12",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "88a17d43",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "28a167dc7a",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "For a purchase from a vendor on an EDGAR-compliant purchasing cooperative, end users must still gather quotes to comply with Frisco ISD policies.",
+   "lead": null,
+   "cite": "Purchasing Department Handbook, Quotes, page 7",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "88a17d43",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "00ec1ffceb",
+   "about": "exempt",
+   "does": "exempts",
+   "name": "Exceptions",
+   "says": null,
+   "quote": "Sole source purchases are non-competitive procurements allowing a single supplier to provide products or services to FISD, exempt from competitive procurement requirements under TEC 44.031.",
+   "lead": null,
+   "cite": "Purchasing Department Handbook, Sole Source, page 9",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "88a17d43",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "18fd271c6a",
+   "about": "exempt",
+   "does": "exempts",
+   "name": "Exceptions",
+   "says": null,
+   "quote": "Generally, non-competitive purchases under FASRG 5.10 are limited to less than $100,000 in total over a 12-month period.",
+   "lead": null,
+   "cite": "Purchasing Department Handbook, Non-Competitive Purchases, page 7",
+   "amount": {
+    "from": null,
+    "above": false,
+    "to": 100000,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "88a17d43",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "0f38763391",
+   "about": "fit",
+   "does": "adds",
+   "name": "Federal money",
+   "says": null,
+   "quote": "Federal agencies, including the Department of ED, require districts receiving federal funds to have one set of purchasing policies, regardless of the funding source—federal, state, or local. All purchases must adhere to the same quote rules as those for federal funds.",
+   "lead": null,
+   "cite": "Purchasing Department Handbook, Quotes, page 7",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": true,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "88a17d43",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "9bca65441d",
+   "about": "fit",
+   "does": "adds",
+   "name": "Federal money",
+   "says": null,
+   "quote": "For federal funds, affidavits are not accepted.",
+   "lead": null,
+   "cite": "Purchasing Department Handbook, Sole Source Procedure, page 10",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": true,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "88a17d43",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
   {
    "id": "9a02bc402f",
    "about": "approve",
@@ -56,16 +485,16 @@
   {
    "kind": "manual",
    "name": "Purchasing policy or manual",
-   "status": "found",
-   "url": "https://www.friscoisd.org/docs/default-source/procurement/intent-to-award-document.pdf?sfvrsn=782c7cd7_4",
-   "why": "Procurement board item document: the site refused the file."
+   "status": "read",
+   "url": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/5799/Fisd/c22ee1ff-4282-45d6-82a2-a36c063f6103/Purchasing-Department-Handbook-FY27-FINAL-09-15-2026.pdf?disposition=inline",
+   "why": null
   },
   {
    "kind": "signers",
    "name": "Who can sign and approve, by amount",
-   "status": "missing",
-   "url": null,
-   "why": "Nothing turned up on the agency's own site or in its published code."
+   "status": "found",
+   "url": "https://pol.tasb.org (Frisco ISD, policy CH (LOCAL); exact link not confirmed)",
+   "why": "Host refuses automated reading. Optional: save it to confirm the $100,000 board approval."
   },
   {
    "kind": "coop",
@@ -100,14 +529,14 @@
    "name": "Another page to save by hand",
    "status": "found",
    "url": "https://www.friscoisd.org/page/rules-and-regulations",
-   "why": "Opens, but the body text does not reach the reading tool. A person should open it."
+   "why": "Save by hand. Opens, but the body text does not reach the reading tool. A person should open it."
   },
   {
    "kind": "page:82a497a0",
    "name": "Another page to save by hand",
    "status": "found",
    "url": "https://www.friscoisd.org/page/doing-business-with-fisd",
-   "why": "Opens, but the body text does not reach the reading tool. A person should open it."
+   "why": "Save by hand. Opens, but the body text does not reach the reading tool. A person should open it."
   },
   {
    "kind": "page:17cf3ae0",
@@ -115,6 +544,13 @@
    "status": "found",
    "url": "https://pol.tasb.org (Frisco ISD, policy CH (LOCAL); exact link not confirmed)",
    "why": "Not attempted: the host pol.tasb.org refused every policy page tried for other districts in this list. A person can open and save it."
+  },
+  {
+   "kind": "page:7096a9d1",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://www.friscoisd.org/docs/default-source/procurement/intent-to-award-document.pdf?sfvrsn=782c7cd7_4",
+   "why": "Save by hand. Procurement board item document: the site refused the file."
   }
  ]
 }

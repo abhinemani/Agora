@@ -38,8 +38,7 @@
    "federal": false,
    "things": [],
    "doubts": [
-    "Quoted by the research, and not yet compared with the document.",
-    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+    "Quoted by the research, and not yet compared with the document."
    ],
    "doc": "0178ae8f",
    "review": null,
@@ -61,8 +60,7 @@
    "federal": false,
    "things": [],
    "doubts": [
-    "Quoted by the research, and not yet compared with the document.",
-    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+    "Quoted by the research, and not yet compared with the document."
    ],
    "doc": "0178ae8f",
    "review": null,
@@ -84,8 +82,7 @@
    "federal": false,
    "things": [],
    "doubts": [
-    "Quoted by the research, and not yet compared with the document.",
-    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+    "Quoted by the research, and not yet compared with the document."
    ],
    "doc": "0178ae8f",
    "review": null,
@@ -107,8 +104,7 @@
    "federal": false,
    "things": [],
    "doubts": [
-    "Quoted by the research, and not yet compared with the document.",
-    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+    "Quoted by the research, and not yet compared with the document."
    ],
    "doc": "0178ae8f",
    "review": null,
@@ -163,7 +159,7 @@
    "name": "Another page to save by hand",
    "status": "found",
    "url": "https://policy.azsba.org/asba/diff/diffFullnepn1gilbert.html",
-   "why": "Save by hand. The policy host's robots file could not be read, so the site was skipped; it is the host for Arizona school board policies"
+   "why": "the policy host's robots file could not be read, so the site was skipped; it is the host for Arizona school board policies"
   }
  ]
 }

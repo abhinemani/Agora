@@ -3,23 +3,317 @@
  "agency": "City of Englewood",
  "state": "CO",
  "entity": "municipality",
- "read_on": "2026-12-25",
- "docs": [],
- "rules": [],
+ "read_on": "2026-12-26",
+ "docs": [
+  {
+   "id": "fdcd1db9",
+   "label": "Council Bill No. 12, Series of 2026 (ordinance amending the Englewood Municipal Code on emergency response), which prints code section 4-1-3-1, Contracts for Services, Materials, Equipment",
+   "url": "https://www.englewoodco.gov/home/showpublisheddocument/35312/639057185460570000",
+   "file": null,
+   "sha": "",
+   "chars": 0,
+   "dated": "2026-02-03 (notice of first-reading approval on 2026-02-02)",
+   "read_on": "2026-12-26",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  },
+  {
+   "id": "cb115f20",
+   "label": "Second source: Charter Section 113",
+   "url": "https://www.englewoodco.gov/home/showpublisheddocument/35174/639035687293470000",
+   "file": null,
+   "sha": "",
+   "chars": 0,
+   "dated": "",
+   "read_on": "2026-12-26",
+   "kind": "code",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  }
+ ],
+ "rules": [
+  {
+   "id": "642a3f202f",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "The City Manager is authorized to purchase, and execute contracts for, commodities, equipment, devices, machinery, materials and parts, supplies, and services, including capital purchases of equipment and services less than $125,000 without sealed, competitive bids.",
+   "lead": null,
+   "cite": "4-1-3-1(A), page 3",
+   "amount": {
+    "from": null,
+    "above": false,
+    "to": 125000,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "fdcd1db9",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "c2d6b00a00",
+   "about": "amount",
+   "does": "requires",
+   "name": "Quotes",
+   "says": null,
+   "quote": "In amounts over ten thousand dollars ($10,000.00), the City Manager shall obtain two written quotes, an optimal source justification, or, if the lowest and best bid available to the City in the City Manager's opinion,",
+   "lead": null,
+   "cite": "4-1-3-1(A)(1), page 3",
+   "amount": {
+    "from": 10000,
+    "above": false,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "fdcd1db9",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "01df7ccd70",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "A general bid or purchase contract of a governmental jurisdiction, or governmental/not-for-profit cooperative purchasing organization, at the prices, terms and conditions contained therein (hereafter \"Cooperative Purchase Agreement\").",
+   "lead": null,
+   "cite": "4-1-3-1(A)(2), page 3",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "fdcd1db9",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "93334b5afe",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "If the project and/or contract has been budgeted by City Council and the contract amount is equal to or less than the budgeted authority, the City Manager is authorized to purchase and execute such contracts over $125,000 but less than $250,000 with sealed competitive bids, an optimal source justification, or a Cooperative Purchase Agreement.",
+   "lead": null,
+   "cite": "4-1-3-1(B), page 3",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "fdcd1db9",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "9ad8bafe0a",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "City Council shall approve all such contracts over $125,000 if unbudgeted, or over $250,000 if budgeted, after a sealed, competitive bid, except City Council may:",
+   "lead": null,
+   "cite": "4-1-3-1(C), page 3",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "fdcd1db9",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "a5c45299fa",
+   "about": "exempt",
+   "does": "exempts",
+   "name": "Exceptions",
+   "says": null,
+   "quote": "Approve such contracts by motion without competitive bid for professional or technical services, a Cooperative Purchase Agreement, or services of/on behalf of the City's regulated public utilities if in the best interests of the City; and",
+   "lead": null,
+   "cite": "4-1-3-1(C)(1), page 3",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "fdcd1db9",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "266f62c05b",
+   "about": "exempt",
+   "does": "exempts",
+   "name": "Exceptions",
+   "says": null,
+   "quote": "By Resolution, approve such contracts with an optimal source, if the Resolution describes the specific benefits to the City for utilizing the optimal source.",
+   "lead": null,
+   "cite": "4-1-3-1(C)(2), page 3",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "fdcd1db9",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "a6b5ed7351",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "City Council shall approve all contract amendments increasing the total contract amount by twenty-five (25) percent, if the total amended amount exceeds the thresholds requiring City Council approval under (C) above.",
+   "lead": null,
+   "cite": "4-1-3-1(D)(2), page 3",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "fdcd1db9",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "18f458660b",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "Before the purchasing officer makes any purchase of supplies, materials or equipment, in excess of $25,000 or as prescribed by ordinance, the purchasing officer shall give ample opportunity for sealed competitive bidding, with such general exceptions as the Council may prescribe by ordinance.",
+   "lead": null,
+   "cite": "Charter Section 113, page 34",
+   "amount": {
+    "from": 25000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "cb115f20",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "ec0162c990",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "Bids in excess of $50,000.00 or as prescribed by ordinance except work performed directly by the City using City employees, shall be contracted for as follows:",
+   "lead": null,
+   "cite": "Charter Section 116, page 35",
+   "amount": {
+    "from": 50000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "cb115f20",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "d56d21206d",
+   "about": "special",
+   "does": "adds",
+   "name": "Local preference",
+   "says": null,
+   "quote": "Whenever a product not subject to competitive bidding is available by specification, quantity and quality within the City, and the price is comparable with outside suppliers, the purchase shall be made from local sources.",
+   "lead": null,
+   "cite": "Charter Section 114, page 35",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "cb115f20",
+   "review": null,
+   "seen_on": "2026-12-26"
+  }
+ ],
  "wanted": [
   {
    "kind": "manual",
    "name": "Purchasing policy or manual",
-   "status": "found",
-   "url": "https://forms.englewoodco.gov/WebLink/DocView.aspx?id=600615&dbid=0&repo=Englewood",
-   "why": "Save by hand. Host's robots file disallows ClaudeBot, anthropic-ai and Claude-Web; one of several council documents that came up in searches on purchasing policy, contents not seen"
+   "status": "read",
+   "url": "https://www.englewoodco.gov/home/showpublisheddocument/35312/639057185460570000",
+   "why": null
   },
   {
    "kind": "code",
    "name": "City code and charter on purchasing",
-   "status": "missing",
-   "url": null,
-   "why": "Nothing turned up on the agency's own site or in its published code."
+   "status": "read",
+   "url": "https://www.englewoodco.gov/home/showpublisheddocument/35174/639035687293470000",
+   "why": null
   },
   {
    "kind": "signers",
@@ -48,6 +342,13 @@
    "status": "missing",
    "url": null,
    "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "page:5788c277",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://forms.englewoodco.gov/WebLink/DocView.aspx?id=600615&dbid=0&repo=Englewood",
+   "why": "Save by hand. Host's robots file disallows ClaudeBot, anthropic-ai and Claude-Web; one of several council documents that came up in searches on purchasing policy, contents not seen"
   }
  ]
 }

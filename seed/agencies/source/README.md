@@ -4,6 +4,7 @@ The documents behind `seed/agencies/contracts.json`, kept as they were published
 
 | File | What it is | Where it was published |
 |---|---|---|
+| `arlington-goods-services-contracts-2026-07-10.pdf` | City of Arlington, its list of goods and services contracts. Loaded, without the city staff it names | https://www.arlingtontx.gov/files/assets/city/v/2/finance/documents/purchasing/goods-services-contracts.pdf |
 | `dallas-annual-procurement-forecast-fy2027.pdf` | City of Dallas, goods and services it plans to buy in fiscal 2027. Plans, not contracts, so none are loaded | https://dallascityhall.com/departments/procurement/Documents/FY2027_Annual_Procurement_Report.pdf |
 | `dallas-county-court-order-2026-0133.pdf` | Dallas County Commissioners Court Order 2026-0133: Demolition and construction of a new single-family home in Seagoville | https://www.dallascounty.org/Assets/uploads/docs/purchasing/Court-Orders/2026/Court%20Order%202026-0133%20Demo%20and%20Construction%20406%20Altom%20Ln.pdf |
 | `dallas-county-court-order-2026-0467.pdf` | Dallas County Commissioners Court Order 2026-0467: Chalk Hill Trail Phase 1 improvements | https://www.dallascounty.org/Assets/uploads/docs/purchasing/Court-Orders/2026/Court%20Order%202026-0467%20Chalk%20Hill%20Trail%20Phase%201.pdf |
@@ -23,3 +24,6 @@ The documents behind `seed/agencies/contracts.json`, kept as they were published
 | `dallas-county-court-order-2026-1013.pdf` | Dallas County Commissioners Court Order 2026-1013: Vehicle body damage and collision repair | https://www.dallascounty.org/Assets/uploads/docs/purchasing/bidtabs/2026/2026-037-7122%20Court%20Order%202026-1013.pdf |
 | `dallas-county-court-order-2026-1022.pdf` | Dallas County Commissioners Court Order 2026-1022: Guardianship programs for the probate courts | https://www.dallascounty.org/Assets/uploads/docs/purchasing/bidtabs/2026/2026-022-7107%20Court%20Order%202026-1022.pdf |
 | `dallas-county-court-order-2026-1190.pdf` | Dallas County Commissioners Court Order 2026-1190: E-Rate internet and network equipment | https://www.dallascounty.org/Assets/uploads/docs/purchasing/bidtabs/2026/2026-002-7087%20Court%20Order%202026-1190.pdf |
+| `north-texas-municipal-water-district-cooperative-contracts-2026-03-18.pdf` | North Texas Municipal Water District, its contracts that other agencies may use. Loaded | https://www.ntmwd.com/DocumentCenter/View/1189/Contracts-Available-for-Cooperative-Purchase-PDF |
+| `tarrant-county-cooperative-members-2026-11.pdf` | Tarrant County, the 593 participants in its cooperative purchasing program, November 2026. Loaded in `seed/coops/member-lists.json` | https://www.tarrantcountytx.gov/content/dam/main/purchasing/Cooperative_Purchasing/ParticipatingEntities.pdf |
+| `frisco-interlocal-agreements-2026.pdf` | City of Frisco, the governments and co-ops it has purchasing agreements with. Not loaded yet | https://www.friscotexas.gov/DocumentCenter/View/41328 |

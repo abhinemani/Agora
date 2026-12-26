@@ -6,6 +6,7 @@ import Link from "next/link";
 import { redirect } from "next/navigation";
 import { Words } from "@/components/RuleStack";
 import { askerFor, askerOf } from "@/lib/rule-lanes";
+import { READ_ONCE } from "@/lib/rule-map";
 import { amountText, rulesReaching, TOPICS, type Fit, type Layer, type StackedRule } from "@/lib/rulebook";
 import { peopleIn } from "@/lib/directory";
 import { savedAgency } from "@/lib/session";
@@ -169,6 +170,7 @@ function Row({ rule: r }: { rule: StackedRule }) {
         {r.since && <p>In effect since {day(r.since)}.</p>}
         {r.check && <p>{r.check}</p>}
         {r.how === "excerpt" && <p className="font-bold">{r.key.startsWith("extra:") ? "A lead: Agora couldn't open the document it comes from, so check it." : "Agora saw this only in a search result, so check it."}</p>}
+        {r.how === "once" && <p>{READ_ONCE}</p>}
         <Words source={{ label: [r.cite, r.source.label, r.source.dated].filter((x, i, all) => x && all.indexOf(x) === i).join(", "), url: r.source.url, quote: r.quote }} />
         {extra.map((x) => (
           <div key={x.key}>

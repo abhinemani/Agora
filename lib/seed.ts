@@ -13,11 +13,15 @@ import tylerNaspo from "../seed/catalogs/tyler-technologies-naspo-ar3764-2026-09
 import naspoCitizenEngagement from "../seed/catalogs/naspo-citizen-engagement-platforms.json";
 import naspoAccess from "../seed/catalogs/naspo-contract-access.json";
 import coopInsights from "../seed/coops/insights.json";
+import memberLists from "../seed/coops/member-lists.json";
 import catalogReconcile from "../seed/catalog/reconcile.json";
 
 /** Governments the co-op directory places on each co-op (lib/directory.ts), from seed/coops/insights.json. */
 function withRosterCount(c: Coop): Coop {
   const counts = (coopInsights.coop_counts as Record<string, Record<string, number>>)[c.id];
+  // A list read name by name since (seed/coops/member-lists.json) counts the governments it could be matched to.
+  const list = (memberLists as unknown as Record<string, { read: string; members: { id: string | null }[] }>)[c.id];
+  if (!counts && list) return { ...c, roster_count: new Set(list.members.flatMap((m) => m.id ?? [])).size, roster_retrieved: list.read };
   if (!counts) return { ...c };
   const total = Object.values(counts).reduce((s, n) => s + n, 0);
   return { ...c, members: c.members?.map((m) => ({ ...m })), roster_count: total, roster_retrieved: coopInsights.retrieved };

@@ -12,6 +12,7 @@ import { stateRuleFor } from "./state-rules";
 import { currentScope, getDb, nextId, resetDb } from "./db";
 import { isAdmin } from "./admin";
 import { actingProblem, readableBy } from "./membership";
+import { MEMBERSHIP_DATA, onMemberLists } from "./memberships";
 import { dedupe, extractFile, findSupplier, parseContract, type InputFile } from "./parser";
 import {
   onAppStarted,
@@ -194,6 +195,9 @@ export function setBuyer(buyer: Buyer) {
     if (!existing) db.memberships.push({ agency: set.name, coop_id: c.coop_id, source: "detected", evidence: c.evidence, member_id: c.member_id, source_url: c.source_url, confirmed: false });
     else if (existing.source === "detected" && rankEvidence(c.evidence) > rankEvidence(existing.evidence)) Object.assign(existing, { evidence: c.evidence, member_id: c.member_id ?? existing.member_id, source_url: c.source_url ?? existing.source_url });
   }
+  // Whole member lists read name by name (seed/coops/member-lists.json).
+  for (const id of gov ? onMemberLists(gov.id) : [])
+    if (db.coops.some((x) => x.id === id) && !isMember(db, set.name, id)) db.memberships.push({ agency: set.name, coop_id: id, source: "detected", evidence: "roster", source_url: MEMBERSHIP_DATA.programs.find((p) => p.id === id)?.list?.url, confirmed: false });
   // Member lists uploaded to Agora (and the demo lists), matched on website, then name and state.
   for (const coop of detectCoops(db, set))
     if (!isMember(db, set.name, coop.id)) db.memberships.push({ agency: set.name, coop_id: coop.id, source: "detected", evidence: "list", confirmed: false });

@@ -2414,5 +2414,1825 @@
     "id": null
    }
   ]
+ },
+ "coop_txshare": {
+  "read": "2026-12-26",
+  "by_hand": {
+   "Rosenburg": "gov_tx_rosenberg",
+   "Samson Park": "gov_tx_sansom-park",
+   "Sugarland": "gov_tx_sugar-land",
+   "The Woodlands": "gov_tx_woodlands-township",
+   "Whitesborro": "gov_tx_whitesboro",
+   "Gonzalez": "gov_tx_gonzales-county",
+   "Louden, VA": "gov_va_loudoun-county",
+   "Albernale, VA": "gov_va_albemarle-county",
+   "Denver, CO": "gov_co_denver",
+   "Montclair, NJ": "gov_nj_montclair-township",
+   "Kansas City, KS": "gov_ks_unified-government-of-wyandotte-county-and-kansas-city",
+   "Wyandotte, KS": "gov_ks_unified-government-of-wyandotte-county-and-kansas-city",
+   "Unified Government of Wyandotte Co./Kansas City, KS": "gov_ks_unified-government-of-wyandotte-county-and-kansas-city",
+   "Collin County Community College": "gov_tx_collin-college",
+   "Dallas/Fort Worth Airport": "gov_tx_dallas-ft-worth-international-airport-board",
+   "Aransas County Navigation District": "gov_tx_aransas-county-navigation-dist-1",
+   "Austin Transit Partnership LGC": "gov_tx_austin-transit-partnership",
+   "Harlingen Waterworks Systems": "gov_tx_harlingen-waterworks-system",
+   "Spindletop Center": "gov_tx_spindletop-mhmr-services",
+   "Permian Basin Community Centers for MHMR": "gov_tx_permian-basin-community-centers-for-mental-health-mental-ret",
+   "Association of Central Oklahoma Governments (ACOG)": "gov_ok_association-of-central-oklahoma-governments",
+   "Central Puget Sound Regional Transit Authority": "gov_wa_central-puget-sound-regional-transit-authority",
+   "Chicago Metropolitan Agency for Planning": "gov_il_chicago-metropolitan-agency-for-planning",
+   "Golden Gate Bridge and Highway Authority": "gov_ca_golden-gate-bridge-highway-and-transportation-district",
+   "Santa Clara Valley Water District": "gov_ca_santa-clara-valley-water-district",
+   "Salem Area Mass Transit District": "gov_or_salem-area-mass-transit-district",
+   "Southwest Ohio Regional Transit Authority": "gov_oh_southwest-ohio-regional-transit-authority",
+   "Suburban Mobility Authority for Regional Transportation": "gov_mi_suburban-mobility-authority-for-regional-transportation",
+   "Western Upper Peninsula Health Department": "gov_mi_western-upper-peninsula-health-department",
+   "Tampa Bay Water": "gov_fl_tampa-bay-water",
+   "Metropolitan Council of Minnesota": "gov_mn_metropolitan-council",
+   "Florida Department of Management Services": "gov_fl_florida-department-of-management-services",
+   "Florida Highway Safety and Motor Vehicles": "gov_fl_florida-department-of-highway-safety-and-motor-vehicles",
+   "Howard County Public School System": "gov_md_howard-county-public-school-system",
+   "Tulsa": "gov_ok_tulsa-county",
+   "Tarrant County 9-1-1 Emergency Assistance District": "gov_tx_tarrant-county-911-emergency-assistance-district",
+   "New Jersey Transit Corporation": "gov_nj_nj-transit-corp",
+   "Bay Area Air Quality Management District": "gov_ca_bay-area-air-quality-management-district",
+   "Delaware Valley Regional Planning Commission (DVRPC)": "gov_pa_delaware-valley-regional-planning-commission",
+   "District of Columbia Government": "gov_dc_government-of-district-of-columbia"
+  },
+  "shared_names": {
+   "Reno": [
+    "gov_tx_reno",
+    "gov_tx_reno-parker-county"
+   ]
+  },
+  "members": [
+   {
+    "name": "Addison",
+    "kind": "municipality",
+    "id": "gov_tx_addison"
+   },
+   {
+    "name": "Aledo",
+    "kind": "municipality",
+    "id": "gov_tx_aledo"
+   },
+   {
+    "name": "Allen",
+    "kind": "municipality",
+    "id": "gov_tx_allen"
+   },
+   {
+    "name": "Alpine",
+    "kind": "municipality",
+    "id": "gov_tx_alpine"
+   },
+   {
+    "name": "Anna",
+    "kind": "municipality",
+    "id": "gov_tx_anna"
+   },
+   {
+    "name": "Annetta",
+    "kind": "municipality",
+    "id": "gov_tx_annetta"
+   },
+   {
+    "name": "Argyle",
+    "kind": "municipality",
+    "id": "gov_tx_argyle"
+   },
+   {
+    "name": "Arlington",
+    "kind": "municipality",
+    "id": "gov_tx_arlington"
+   },
+   {
+    "name": "Athens",
+    "kind": "municipality",
+    "id": "gov_tx_athens"
+   },
+   {
+    "name": "Austin",
+    "kind": "municipality",
+    "id": "gov_tx_austin"
+   },
+   {
+    "name": "Alvarado",
+    "kind": "municipality",
+    "id": "gov_tx_alvarado"
+   },
+   {
+    "name": "Avondale, AZ",
+    "kind": "municipality",
+    "id": "gov_az_avondale"
+   },
+   {
+    "name": "Azle",
+    "kind": "municipality",
+    "id": "gov_tx_azle"
+   },
+   {
+    "name": "Baltimore, MD",
+    "kind": "municipality",
+    "id": "gov_md_baltimore"
+   },
+   {
+    "name": "Bartonville",
+    "kind": "municipality",
+    "id": "gov_tx_bartonville"
+   },
+   {
+    "name": "Bay City",
+    "kind": "municipality",
+    "id": "gov_tx_bay-city"
+   },
+   {
+    "name": "Baytown",
+    "kind": "municipality",
+    "id": "gov_tx_baytown"
+   },
+   {
+    "name": "Bedford",
+    "kind": "municipality",
+    "id": "gov_tx_bedford"
+   },
+   {
+    "name": "Bellaire",
+    "kind": "municipality",
+    "id": "gov_tx_bellaire"
+   },
+   {
+    "name": "Benbrook",
+    "kind": "municipality",
+    "id": "gov_tx_benbrook"
+   },
+   {
+    "name": "Big Spring",
+    "kind": "municipality",
+    "id": "gov_tx_big-spring"
+   },
+   {
+    "name": "Blue Mound",
+    "kind": "municipality",
+    "id": "gov_tx_blue-mound"
+   },
+   {
+    "name": "Boerne",
+    "kind": "municipality",
+    "id": "gov_tx_boerne"
+   },
+   {
+    "name": "Boise, ID",
+    "kind": "municipality",
+    "id": "gov_id_boise"
+   },
+   {
+    "name": "Bonham",
+    "kind": "municipality",
+    "id": "gov_tx_bonham"
+   },
+   {
+    "name": "Boynton Beach, FL",
+    "kind": "municipality",
+    "id": "gov_fl_boynton-beach"
+   },
+   {
+    "name": "Bowie",
+    "kind": "municipality",
+    "id": "gov_tx_bowie"
+   },
+   {
+    "name": "Bridgeport",
+    "kind": "municipality",
+    "id": "gov_tx_bridgeport"
+   },
+   {
+    "name": "Brownsville",
+    "kind": "municipality",
+    "id": "gov_tx_brownsville"
+   },
+   {
+    "name": "Brownwood",
+    "kind": "municipality",
+    "id": "gov_tx_brownwood"
+   },
+   {
+    "name": "Buda",
+    "kind": "municipality",
+    "id": "gov_tx_buda"
+   },
+   {
+    "name": "Bunker Hill Village",
+    "kind": "municipality",
+    "id": "gov_tx_bunker-hill-village"
+   },
+   {
+    "name": "Burleson",
+    "kind": "municipality",
+    "id": "gov_tx_burleson"
+   },
+   {
+    "name": "Burnet",
+    "kind": "municipality",
+    "id": "gov_tx_burnet"
+   },
+   {
+    "name": "Carrollton",
+    "kind": "municipality",
+    "id": "gov_tx_carrollton"
+   },
+   {
+    "name": "Cedar Hill",
+    "kind": "municipality",
+    "id": "gov_tx_cedar-hill"
+   },
+   {
+    "name": "Cedar Park",
+    "kind": "municipality",
+    "id": "gov_tx_cedar-park"
+   },
+   {
+    "name": "Celina",
+    "kind": "municipality",
+    "id": "gov_tx_celina"
+   },
+   {
+    "name": "Cleburne",
+    "kind": "municipality",
+    "id": "gov_tx_cleburne"
+   },
+   {
+    "name": "Clinton, MO",
+    "kind": "municipality",
+    "id": "gov_mo_clinton"
+   },
+   {
+    "name": "Clute",
+    "kind": "municipality",
+    "id": "gov_tx_clute"
+   },
+   {
+    "name": "Colleyville",
+    "kind": "municipality",
+    "id": "gov_tx_colleyville"
+   },
+   {
+    "name": "Commerce",
+    "kind": "municipality",
+    "id": "gov_tx_commerce"
+   },
+   {
+    "name": "Conroe",
+    "kind": "municipality",
+    "id": "gov_tx_conroe"
+   },
+   {
+    "name": "Converse",
+    "kind": "municipality",
+    "id": "gov_tx_converse"
+   },
+   {
+    "name": "Coppell",
+    "kind": "municipality",
+    "id": "gov_tx_coppell"
+   },
+   {
+    "name": "Copperas Cove",
+    "kind": "municipality",
+    "id": "gov_tx_copperas-cove"
+   },
+   {
+    "name": "Corinth",
+    "kind": "municipality",
+    "id": "gov_tx_corinth"
+   },
+   {
+    "name": "Corsicana",
+    "kind": "municipality",
+    "id": "gov_tx_corsicana"
+   },
+   {
+    "name": "Crowley",
+    "kind": "municipality",
+    "id": "gov_tx_crowley"
+   },
+   {
+    "name": "Dallas",
+    "kind": "municipality",
+    "id": "gov_tx_dallas"
+   },
+   {
+    "name": "Deer Park",
+    "kind": "municipality",
+    "id": "gov_tx_deer-park"
+   },
+   {
+    "name": "Deerfield Beach, FL",
+    "kind": "municipality",
+    "id": "gov_fl_deerfield-beach"
+   },
+   {
+    "name": "Del Rio",
+    "kind": "municipality",
+    "id": "gov_tx_del-rio"
+   },
+   {
+    "name": "Denison",
+    "kind": "municipality",
+    "id": "gov_tx_denison"
+   },
+   {
+    "name": "Denton",
+    "kind": "municipality",
+    "id": "gov_tx_denton"
+   },
+   {
+    "name": "Denver, CO",
+    "kind": "municipality",
+    "id": "gov_co_denver"
+   },
+   {
+    "name": "DeSoto",
+    "kind": "municipality",
+    "id": "gov_tx_desoto"
+   },
+   {
+    "name": "Donna",
+    "kind": "municipality",
+    "id": "gov_tx_donna"
+   },
+   {
+    "name": "Double Oak",
+    "kind": "municipality",
+    "id": "gov_tx_double-oak"
+   },
+   {
+    "name": "Duncanville",
+    "kind": "municipality",
+    "id": "gov_tx_duncanville"
+   },
+   {
+    "name": "Eagle Pass",
+    "kind": "municipality",
+    "id": "gov_tx_eagle-pass"
+   },
+   {
+    "name": "Ennis",
+    "kind": "municipality",
+    "id": "gov_tx_ennis"
+   },
+   {
+    "name": "Euless",
+    "kind": "municipality",
+    "id": "gov_tx_euless"
+   },
+   {
+    "name": "Evans, CO",
+    "kind": "municipality",
+    "id": "gov_co_evans"
+   },
+   {
+    "name": "Fairview",
+    "kind": "municipality",
+    "id": "gov_tx_fairview"
+   },
+   {
+    "name": "Farmers Branch",
+    "kind": "municipality",
+    "id": "gov_tx_farmers-branch"
+   },
+   {
+    "name": "Fate",
+    "kind": "municipality",
+    "id": "gov_tx_fate"
+   },
+   {
+    "name": "Fayetteville, AR",
+    "kind": "municipality",
+    "id": "gov_ar_fayetteville"
+   },
+   {
+    "name": "Ferris",
+    "kind": "municipality",
+    "id": "gov_tx_ferris"
+   },
+   {
+    "name": "Flower Mound",
+    "kind": "municipality",
+    "id": "gov_tx_flower-mound"
+   },
+   {
+    "name": "Forest Hill",
+    "kind": "municipality",
+    "id": "gov_tx_forest-hill"
+   },
+   {
+    "name": "Forney",
+    "kind": "municipality",
+    "id": "gov_tx_forney"
+   },
+   {
+    "name": "Fort Myers",
+    "kind": "municipality",
+    "id": null
+   },
+   {
+    "name": "Fort Stockton",
+    "kind": "municipality",
+    "id": "gov_tx_ft-stockton"
+   },
+   {
+    "name": "Fort Worth",
+    "kind": "municipality",
+    "id": "gov_tx_ft-worth"
+   },
+   {
+    "name": "Freeport",
+    "kind": "municipality",
+    "id": "gov_tx_freeport"
+   },
+   {
+    "name": "Friendswood",
+    "kind": "municipality",
+    "id": "gov_tx_friendswood"
+   },
+   {
+    "name": "Frisco",
+    "kind": "municipality",
+    "id": "gov_tx_frisco"
+   },
+   {
+    "name": "Gainesville",
+    "kind": "municipality",
+    "id": "gov_tx_gainesville"
+   },
+   {
+    "name": "Galveston",
+    "kind": "municipality",
+    "id": "gov_tx_galveston"
+   },
+   {
+    "name": "Garland",
+    "kind": "municipality",
+    "id": "gov_tx_garland"
+   },
+   {
+    "name": "Gatesville",
+    "kind": "municipality",
+    "id": "gov_tx_gatesville"
+   },
+   {
+    "name": "Georgetown",
+    "kind": "municipality",
+    "id": "gov_tx_georgetown"
+   },
+   {
+    "name": "Godley",
+    "kind": "municipality",
+    "id": "gov_tx_godley"
+   },
+   {
+    "name": "Granbury",
+    "kind": "municipality",
+    "id": "gov_tx_granbury"
+   },
+   {
+    "name": "Grand Prairie",
+    "kind": "municipality",
+    "id": "gov_tx_grand-prairie"
+   },
+   {
+    "name": "Grandview",
+    "kind": "municipality",
+    "id": "gov_tx_grandview"
+   },
+   {
+    "name": "Grapevine",
+    "kind": "municipality",
+    "id": "gov_tx_grapevine"
+   },
+   {
+    "name": "Greenville",
+    "kind": "municipality",
+    "id": "gov_tx_greenville"
+   },
+   {
+    "name": "Gun Barrel City",
+    "kind": "municipality",
+    "id": "gov_tx_gun-barrel-city"
+   },
+   {
+    "name": "Haltom City",
+    "kind": "municipality",
+    "id": "gov_tx_haltom-city"
+   },
+   {
+    "name": "Harker Heights",
+    "kind": "municipality",
+    "id": "gov_tx_harker-heights"
+   },
+   {
+    "name": "Harlingen",
+    "kind": "municipality",
+    "id": "gov_tx_harlingen"
+   },
+   {
+    "name": "Highland Park",
+    "kind": "municipality",
+    "id": "gov_tx_highland-park"
+   },
+   {
+    "name": "Horizon City",
+    "kind": "municipality",
+    "id": "gov_tx_horizon-city"
+   },
+   {
+    "name": "Houston",
+    "kind": "municipality",
+    "id": "gov_tx_houston"
+   },
+   {
+    "name": "Humble",
+    "kind": "municipality",
+    "id": "gov_tx_humble"
+   },
+   {
+    "name": "Huntsville",
+    "kind": "municipality",
+    "id": "gov_tx_huntsville"
+   },
+   {
+    "name": "Hurst",
+    "kind": "municipality",
+    "id": "gov_tx_hurst"
+   },
+   {
+    "name": "Hutto",
+    "kind": "municipality",
+    "id": "gov_tx_hutto"
+   },
+   {
+    "name": "Irving",
+    "kind": "municipality",
+    "id": "gov_tx_irving"
+   },
+   {
+    "name": "Jacksboro",
+    "kind": "municipality",
+    "id": "gov_tx_jacksboro"
+   },
+   {
+    "name": "Jacksonville",
+    "kind": "municipality",
+    "id": "gov_tx_jacksonville"
+   },
+   {
+    "name": "Jasper, GA",
+    "kind": "municipality",
+    "id": "gov_ga_jasper"
+   },
+   {
+    "name": "Joshua",
+    "kind": "municipality",
+    "id": "gov_tx_joshua"
+   },
+   {
+    "name": "Justin",
+    "kind": "municipality",
+    "id": "gov_tx_justin"
+   },
+   {
+    "name": "Kansas City, KS",
+    "kind": "municipality",
+    "id": "gov_ks_unified-government-of-wyandotte-county-and-kansas-city"
+   },
+   {
+    "name": "Keene",
+    "kind": "municipality",
+    "id": "gov_tx_keene"
+   },
+   {
+    "name": "Keller",
+    "kind": "municipality",
+    "id": "gov_tx_keller"
+   },
+   {
+    "name": "Kennedale",
+    "kind": "municipality",
+    "id": "gov_tx_kennedale"
+   },
+   {
+    "name": "Kilgore",
+    "kind": "municipality",
+    "id": "gov_tx_kilgore"
+   },
+   {
+    "name": "La Marque",
+    "kind": "municipality",
+    "id": "gov_tx_la-marque"
+   },
+   {
+    "name": "La Porte",
+    "kind": "municipality",
+    "id": "gov_tx_la-porte"
+   },
+   {
+    "name": "Lake Worth",
+    "kind": "municipality",
+    "id": "gov_tx_lake-worth"
+   },
+   {
+    "name": "Lampasas",
+    "kind": "municipality",
+    "id": "gov_tx_lampasas"
+   },
+   {
+    "name": "Lancaster",
+    "kind": "municipality",
+    "id": "gov_tx_lancaster"
+   },
+   {
+    "name": "Las Cruces, NM",
+    "kind": "municipality",
+    "id": "gov_nm_las-cruces"
+   },
+   {
+    "name": "Lawrence, KS",
+    "kind": "municipality",
+    "id": "gov_ks_lawrence"
+   },
+   {
+    "name": "League City",
+    "kind": "municipality",
+    "id": "gov_tx_league-city"
+   },
+   {
+    "name": "Lebanon, MO",
+    "kind": "municipality",
+    "id": "gov_mo_lebanon"
+   },
+   {
+    "name": "Lewisville",
+    "kind": "municipality",
+    "id": "gov_tx_lewisville"
+   },
+   {
+    "name": "Little Elm",
+    "kind": "municipality",
+    "id": "gov_tx_little-elm"
+   },
+   {
+    "name": "Longview",
+    "kind": "municipality",
+    "id": "gov_tx_longview"
+   },
+   {
+    "name": "Los Fresnos",
+    "kind": "municipality",
+    "id": "gov_tx_los-fresnos"
+   },
+   {
+    "name": "Los Lunas, NM",
+    "kind": "municipality",
+    "id": "gov_nm_los-lunas"
+   },
+   {
+    "name": "Louisville, KY",
+    "kind": "municipality",
+    "id": "gov_ky_louisville"
+   },
+   {
+    "name": "Lubbock",
+    "kind": "municipality",
+    "id": "gov_tx_lubbock"
+   },
+   {
+    "name": "Lucas",
+    "kind": "municipality",
+    "id": "gov_tx_lucas"
+   },
+   {
+    "name": "Magnolia",
+    "kind": "municipality",
+    "id": "gov_tx_magnolia"
+   },
+   {
+    "name": "Manchester",
+    "kind": "municipality",
+    "id": null
+   },
+   {
+    "name": "Mansfield",
+    "kind": "municipality",
+    "id": "gov_tx_mansfield"
+   },
+   {
+    "name": "Marble Falls",
+    "kind": "municipality",
+    "id": "gov_tx_marble-falls"
+   },
+   {
+    "name": "Marshall",
+    "kind": "municipality",
+    "id": "gov_tx_marshall"
+   },
+   {
+    "name": "McAllen",
+    "kind": "municipality",
+    "id": "gov_tx_mcallen"
+   },
+   {
+    "name": "McKinney",
+    "kind": "municipality",
+    "id": "gov_tx_mckinney"
+   },
+   {
+    "name": "Melissa",
+    "kind": "municipality",
+    "id": "gov_tx_melissa"
+   },
+   {
+    "name": "Mesquite",
+    "kind": "municipality",
+    "id": "gov_tx_mesquite"
+   },
+   {
+    "name": "Midlothian",
+    "kind": "municipality",
+    "id": "gov_tx_midlothian"
+   },
+   {
+    "name": "Mineral Wells",
+    "kind": "municipality",
+    "id": "gov_tx_mineral-wells"
+   },
+   {
+    "name": "Missouri City",
+    "kind": "municipality",
+    "id": "gov_tx_missouri-city"
+   },
+   {
+    "name": "Modesto, CA",
+    "kind": "municipality",
+    "id": "gov_ca_modesto"
+   },
+   {
+    "name": "Monahans",
+    "kind": "municipality",
+    "id": "gov_tx_monahans"
+   },
+   {
+    "name": "Montclair, NJ",
+    "kind": "municipality",
+    "id": "gov_nj_montclair-township"
+   },
+   {
+    "name": "Murphy",
+    "kind": "municipality",
+    "id": "gov_tx_murphy"
+   },
+   {
+    "name": "Nacogdoches",
+    "kind": "municipality",
+    "id": "gov_tx_nacogdoches"
+   },
+   {
+    "name": "Navarro",
+    "kind": "municipality",
+    "id": "gov_tx_navarro"
+   },
+   {
+    "name": "Nederland",
+    "kind": "municipality",
+    "id": "gov_tx_nederland"
+   },
+   {
+    "name": "New Braunfels",
+    "kind": "municipality",
+    "id": "gov_tx_new-braunfels"
+   },
+   {
+    "name": "New Fairview",
+    "kind": "municipality",
+    "id": "gov_tx_new-fairview"
+   },
+   {
+    "name": "Newport News, VA",
+    "kind": "municipality",
+    "id": "gov_va_newport-news"
+   },
+   {
+    "name": "North Richland Hills",
+    "kind": "municipality",
+    "id": "gov_tx_north-richland-hills"
+   },
+   {
+    "name": "Novi, MI",
+    "kind": "municipality",
+    "id": "gov_mi_novi"
+   },
+   {
+    "name": "Ovilla",
+    "kind": "municipality",
+    "id": "gov_tx_ovilla"
+   },
+   {
+    "name": "Palestine",
+    "kind": "municipality",
+    "id": "gov_tx_palestine"
+   },
+   {
+    "name": "Paris",
+    "kind": "municipality",
+    "id": "gov_tx_paris"
+   },
+   {
+    "name": "Parker",
+    "kind": "municipality",
+    "id": "gov_tx_parker"
+   },
+   {
+    "name": "Pasadena",
+    "kind": "municipality",
+    "id": "gov_tx_pasadena"
+   },
+   {
+    "name": "Pflugerville",
+    "kind": "municipality",
+    "id": "gov_tx_pflugerville"
+   },
+   {
+    "name": "Philadelphia, PA",
+    "kind": "municipality",
+    "id": "gov_pa_philadelphia"
+   },
+   {
+    "name": "Pilot Point",
+    "kind": "municipality",
+    "id": "gov_tx_pilot-point"
+   },
+   {
+    "name": "Piqua, OH",
+    "kind": "municipality",
+    "id": "gov_oh_piqua"
+   },
+   {
+    "name": "Plainview",
+    "kind": "municipality",
+    "id": "gov_tx_plainview"
+   },
+   {
+    "name": "Plano",
+    "kind": "municipality",
+    "id": "gov_tx_plano"
+   },
+   {
+    "name": "Port Arthur",
+    "kind": "municipality",
+    "id": "gov_tx_port-arthur"
+   },
+   {
+    "name": "Port Orange, FL",
+    "kind": "municipality",
+    "id": "gov_fl_port-orange"
+   },
+   {
+    "name": "Princeton",
+    "kind": "municipality",
+    "id": "gov_tx_princeton"
+   },
+   {
+    "name": "Prosper",
+    "kind": "municipality",
+    "id": "gov_tx_prosper"
+   },
+   {
+    "name": "Red Oak",
+    "kind": "municipality",
+    "id": "gov_tx_red-oak"
+   },
+   {
+    "name": "Reno",
+    "kind": "municipality",
+    "id": null
+   },
+   {
+    "name": "Richardson",
+    "kind": "municipality",
+    "id": "gov_tx_richardson"
+   },
+   {
+    "name": "Richland Hills",
+    "kind": "municipality",
+    "id": "gov_tx_richland-hills"
+   },
+   {
+    "name": "Richmond, VA",
+    "kind": "municipality",
+    "id": "gov_va_richmond"
+   },
+   {
+    "name": "Roanoke",
+    "kind": "municipality",
+    "id": "gov_tx_roanoke"
+   },
+   {
+    "name": "Rockport",
+    "kind": "municipality",
+    "id": "gov_tx_rockport"
+   },
+   {
+    "name": "Rockwall",
+    "kind": "municipality",
+    "id": "gov_tx_rockwall"
+   },
+   {
+    "name": "Rolla, MO",
+    "kind": "municipality",
+    "id": "gov_mo_rolla"
+   },
+   {
+    "name": "Rosenburg",
+    "kind": "municipality",
+    "id": "gov_tx_rosenberg"
+   },
+   {
+    "name": "Rowlett",
+    "kind": "municipality",
+    "id": "gov_tx_rowlett"
+   },
+   {
+    "name": "Royse City",
+    "kind": "municipality",
+    "id": "gov_tx_royse-city"
+   },
+   {
+    "name": "Sachse",
+    "kind": "municipality",
+    "id": "gov_tx_sachse"
+   },
+   {
+    "name": "Saginaw",
+    "kind": "municipality",
+    "id": "gov_tx_saginaw"
+   },
+   {
+    "name": "Salem, MA",
+    "kind": "municipality",
+    "id": "gov_ma_salem"
+   },
+   {
+    "name": "Salisbury, MD",
+    "kind": "municipality",
+    "id": "gov_md_salisbury"
+   },
+   {
+    "name": "Samson Park",
+    "kind": "municipality",
+    "id": "gov_tx_sansom-park"
+   },
+   {
+    "name": "San Benito",
+    "kind": "municipality",
+    "id": "gov_tx_san-benito"
+   },
+   {
+    "name": "Sanger",
+    "kind": "municipality",
+    "id": "gov_tx_sanger"
+   },
+   {
+    "name": "San Marcos",
+    "kind": "municipality",
+    "id": "gov_tx_san-marcos"
+   },
+   {
+    "name": "Sedona, AZ",
+    "kind": "municipality",
+    "id": "gov_az_sedona"
+   },
+   {
+    "name": "Seguin",
+    "kind": "municipality",
+    "id": "gov_tx_seguin"
+   },
+   {
+    "name": "Schertz",
+    "kind": "municipality",
+    "id": "gov_tx_schertz"
+   },
+   {
+    "name": "Scottsdale, AZ",
+    "kind": "municipality",
+    "id": "gov_az_scottsdale"
+   },
+   {
+    "name": "Seabrook",
+    "kind": "municipality",
+    "id": "gov_tx_seabrook"
+   },
+   {
+    "name": "Selma",
+    "kind": "municipality",
+    "id": "gov_tx_selma"
+   },
+   {
+    "name": "Sherman",
+    "kind": "municipality",
+    "id": "gov_tx_sherman"
+   },
+   {
+    "name": "Silsbee",
+    "kind": "municipality",
+    "id": "gov_tx_silsbee"
+   },
+   {
+    "name": "Smithfield, RI",
+    "kind": "municipality",
+    "id": "gov_ri_smithfield"
+   },
+   {
+    "name": "Southlake",
+    "kind": "municipality",
+    "id": "gov_tx_southlake"
+   },
+   {
+    "name": "Springfield, OR",
+    "kind": "municipality",
+    "id": "gov_or_springfield"
+   },
+   {
+    "name": "Stephenville",
+    "kind": "municipality",
+    "id": "gov_tx_stephenville"
+   },
+   {
+    "name": "Sugarland",
+    "kind": "municipality",
+    "id": "gov_tx_sugar-land"
+   },
+   {
+    "name": "Sulphur Springs",
+    "kind": "municipality",
+    "id": "gov_tx_sulphur-springs"
+   },
+   {
+    "name": "Sunnyvale",
+    "kind": "municipality",
+    "id": "gov_tx_sunnyvale"
+   },
+   {
+    "name": "Temple",
+    "kind": "municipality",
+    "id": "gov_tx_temple"
+   },
+   {
+    "name": "Texarkana",
+    "kind": "municipality",
+    "id": "gov_tx_texarkana"
+   },
+   {
+    "name": "The Colony",
+    "kind": "municipality",
+    "id": "gov_tx_colony"
+   },
+   {
+    "name": "The Woodlands",
+    "kind": "municipality",
+    "id": "gov_tx_woodlands-township"
+   },
+   {
+    "name": "Tomball",
+    "kind": "municipality",
+    "id": "gov_tx_tomball"
+   },
+   {
+    "name": "Trophy Club",
+    "kind": "municipality",
+    "id": "gov_tx_trophy-club"
+   },
+   {
+    "name": "Tyler",
+    "kind": "municipality",
+    "id": "gov_tx_tyler"
+   },
+   {
+    "name": "University Park",
+    "kind": "municipality",
+    "id": "gov_tx_university-park"
+   },
+   {
+    "name": "Venus",
+    "kind": "municipality",
+    "id": "gov_tx_venus"
+   },
+   {
+    "name": "Victoria",
+    "kind": "municipality",
+    "id": "gov_tx_victoria"
+   },
+   {
+    "name": "Waco",
+    "kind": "municipality",
+    "id": "gov_tx_waco"
+   },
+   {
+    "name": "Watauga",
+    "kind": "municipality",
+    "id": "gov_tx_watauga"
+   },
+   {
+    "name": "Waxahachie",
+    "kind": "municipality",
+    "id": "gov_tx_waxahachie"
+   },
+   {
+    "name": "Weatherford",
+    "kind": "municipality",
+    "id": "gov_tx_weatherford"
+   },
+   {
+    "name": "Webster",
+    "kind": "municipality",
+    "id": "gov_tx_webster"
+   },
+   {
+    "name": "Wentzville, MO",
+    "kind": "municipality",
+    "id": "gov_mo_wentzville"
+   },
+   {
+    "name": "Westlake",
+    "kind": "municipality",
+    "id": "gov_tx_westlake"
+   },
+   {
+    "name": "West University Place",
+    "kind": "municipality",
+    "id": "gov_tx_west-university-place"
+   },
+   {
+    "name": "Whitesborro",
+    "kind": "municipality",
+    "id": "gov_tx_whitesboro"
+   },
+   {
+    "name": "White Settlement",
+    "kind": "municipality",
+    "id": "gov_tx_white-settlement"
+   },
+   {
+    "name": "Wichita Falls",
+    "kind": "municipality",
+    "id": "gov_tx_wichita-falls"
+   },
+   {
+    "name": "Willow Park",
+    "kind": "municipality",
+    "id": "gov_tx_willow-park"
+   },
+   {
+    "name": "Winchester, CT",
+    "kind": "municipality",
+    "id": "gov_ct_winchester"
+   },
+   {
+    "name": "Wylie",
+    "kind": "municipality",
+    "id": "gov_tx_wylie"
+   },
+   {
+    "name": "Albernale, VA",
+    "kind": "county",
+    "id": "gov_va_albemarle-county"
+   },
+   {
+    "name": "Bastrop",
+    "kind": "county",
+    "id": "gov_tx_bastrop-county"
+   },
+   {
+    "name": "Brazoria",
+    "kind": "county",
+    "id": "gov_tx_brazoria-county"
+   },
+   {
+    "name": "Brazos",
+    "kind": "county",
+    "id": "gov_tx_brazos-county"
+   },
+   {
+    "name": "Burnet",
+    "kind": "county",
+    "id": "gov_tx_burnet-county"
+   },
+   {
+    "name": "Castro",
+    "kind": "county",
+    "id": "gov_tx_castro-county"
+   },
+   {
+    "name": "Cherokee",
+    "kind": "county",
+    "id": "gov_tx_cherokee-county"
+   },
+   {
+    "name": "Clayton, GA",
+    "kind": "county",
+    "id": "gov_ga_clayton-county"
+   },
+   {
+    "name": "Cochise, AZ",
+    "kind": "county",
+    "id": "gov_az_cochise-county"
+   },
+   {
+    "name": "Collin",
+    "kind": "county",
+    "id": "gov_tx_collin-county"
+   },
+   {
+    "name": "Comal",
+    "kind": "county",
+    "id": "gov_tx_comal-county"
+   },
+   {
+    "name": "Cooke",
+    "kind": "county",
+    "id": "gov_tx_cooke-county"
+   },
+   {
+    "name": "Denton",
+    "kind": "county",
+    "id": "gov_tx_denton-county"
+   },
+   {
+    "name": "Denver, CO",
+    "kind": "county",
+    "id": "gov_co_denver"
+   },
+   {
+    "name": "Dorchester",
+    "kind": "county",
+    "id": null
+   },
+   {
+    "name": "Ector",
+    "kind": "county",
+    "id": "gov_tx_ector-county"
+   },
+   {
+    "name": "Ellis",
+    "kind": "county",
+    "id": "gov_tx_ellis-county"
+   },
+   {
+    "name": "El Paso",
+    "kind": "county",
+    "id": "gov_tx_el-paso-county"
+   },
+   {
+    "name": "El Paso, CO",
+    "kind": "county",
+    "id": "gov_co_el-paso-county"
+   },
+   {
+    "name": "Erath",
+    "kind": "county",
+    "id": "gov_tx_erath-county"
+   },
+   {
+    "name": "Fannin",
+    "kind": "county",
+    "id": "gov_tx_fannin-county"
+   },
+   {
+    "name": "Galveston",
+    "kind": "county",
+    "id": "gov_tx_galveston-county"
+   },
+   {
+    "name": "Gonzalez",
+    "kind": "county",
+    "id": "gov_tx_gonzales-county"
+   },
+   {
+    "name": "Grayson",
+    "kind": "county",
+    "id": "gov_tx_grayson-county"
+   },
+   {
+    "name": "Guadalupe",
+    "kind": "county",
+    "id": "gov_tx_guadalupe-county"
+   },
+   {
+    "name": "Harrison",
+    "kind": "county",
+    "id": "gov_tx_harrison-county"
+   },
+   {
+    "name": "Harris",
+    "kind": "county",
+    "id": "gov_tx_harris-county"
+   },
+   {
+    "name": "Hays",
+    "kind": "county",
+    "id": "gov_tx_hays-county"
+   },
+   {
+    "name": "Henrico, VA",
+    "kind": "county",
+    "id": "gov_va_henrico-county"
+   },
+   {
+    "name": "Hood",
+    "kind": "county",
+    "id": "gov_tx_hood-county"
+   },
+   {
+    "name": "Horry, SC",
+    "kind": "county",
+    "id": "gov_sc_horry-county"
+   },
+   {
+    "name": "Hunt",
+    "kind": "county",
+    "id": "gov_tx_hunt-county"
+   },
+   {
+    "name": "Irion",
+    "kind": "county",
+    "id": "gov_tx_irion-county"
+   },
+   {
+    "name": "Jasper",
+    "kind": "county",
+    "id": "gov_tx_jasper-county"
+   },
+   {
+    "name": "Jefferson, KY",
+    "kind": "county",
+    "id": null
+   },
+   {
+    "name": "Johnson",
+    "kind": "county",
+    "id": "gov_tx_johnson-county"
+   },
+   {
+    "name": "Kaufman",
+    "kind": "county",
+    "id": "gov_tx_kaufman-county"
+   },
+   {
+    "name": "Kendall",
+    "kind": "county",
+    "id": "gov_tx_kendall-county"
+   },
+   {
+    "name": "Kerr",
+    "kind": "county",
+    "id": "gov_tx_kerr-county"
+   },
+   {
+    "name": "Lamar",
+    "kind": "county",
+    "id": "gov_tx_lamar-county"
+   },
+   {
+    "name": "Limestone",
+    "kind": "county",
+    "id": "gov_tx_limestone-county"
+   },
+   {
+    "name": "Louden, VA",
+    "kind": "county",
+    "id": "gov_va_loudoun-county"
+   },
+   {
+    "name": "Lubbock",
+    "kind": "county",
+    "id": "gov_tx_lubbock-county"
+   },
+   {
+    "name": "Maricopa, AZ",
+    "kind": "county",
+    "id": "gov_az_maricopa-county"
+   },
+   {
+    "name": "McLennan",
+    "kind": "county",
+    "id": "gov_tx_mclennan-county"
+   },
+   {
+    "name": "Navarro",
+    "kind": "county",
+    "id": "gov_tx_navarro-county"
+   },
+   {
+    "name": "Parker",
+    "kind": "county",
+    "id": "gov_tx_parker-county"
+   },
+   {
+    "name": "Pinal, AZ",
+    "kind": "county",
+    "id": "gov_az_pinal-county"
+   },
+   {
+    "name": "Polk",
+    "kind": "county",
+    "id": "gov_tx_polk-county"
+   },
+   {
+    "name": "Potter",
+    "kind": "county",
+    "id": "gov_tx_potter-county"
+   },
+   {
+    "name": "Randall",
+    "kind": "county",
+    "id": "gov_tx_randall-county"
+   },
+   {
+    "name": "Sarasota, FL",
+    "kind": "county",
+    "id": "gov_fl_sarasota-county"
+   },
+   {
+    "name": "Somervell",
+    "kind": "county",
+    "id": "gov_tx_somervell-county"
+   },
+   {
+    "name": "Tarrant",
+    "kind": "county",
+    "id": "gov_tx_tarrant-county"
+   },
+   {
+    "name": "Taylor",
+    "kind": "county",
+    "id": "gov_tx_taylor-county"
+   },
+   {
+    "name": "Tulsa",
+    "kind": "county",
+    "id": "gov_ok_tulsa-county"
+   },
+   {
+    "name": "Tyler",
+    "kind": "county",
+    "id": "gov_tx_tyler-county"
+   },
+   {
+    "name": "Victoria",
+    "kind": "county",
+    "id": "gov_tx_victoria-county"
+   },
+   {
+    "name": "Washington",
+    "kind": "county",
+    "id": "gov_tx_washington-county"
+   },
+   {
+    "name": "Wharton",
+    "kind": "county",
+    "id": "gov_tx_wharton-county"
+   },
+   {
+    "name": "Williamson",
+    "kind": "county",
+    "id": "gov_tx_williamson-county"
+   },
+   {
+    "name": "Wise",
+    "kind": "county",
+    "id": "gov_tx_wise-county"
+   },
+   {
+    "name": "Wyandotte, KS",
+    "kind": "county",
+    "id": "gov_ks_unified-government-of-wyandotte-county-and-kansas-city"
+   },
+   {
+    "name": "Yoakum",
+    "kind": "county",
+    "id": "gov_tx_yoakum-county"
+   },
+   {
+    "name": "Argyle ISD",
+    "id": "gov_tx_argyle-isd"
+   },
+   {
+    "name": "Amarillo Junior College",
+    "id": "gov_tx_amarillo-college"
+   },
+   {
+    "name": "Angelo State University",
+    "id": "gov_tx_angelo-state-university"
+   },
+   {
+    "name": "Aransas County Navigation District",
+    "id": "gov_tx_aransas-county-navigation-dist-1"
+   },
+   {
+    "name": "Association of Central Oklahoma Governments (ACOG)",
+    "id": "gov_ok_association-of-central-oklahoma-governments"
+   },
+   {
+    "name": "Austin Transit Partnership LGC",
+    "id": "gov_tx_austin-transit-partnership"
+   },
+   {
+    "name": "Azle ISD",
+    "id": "gov_tx_azle-isd"
+   },
+   {
+    "name": "Bay Area Air Quality Management District",
+    "id": "gov_ca_bay-area-air-quality-management-district"
+   },
+   {
+    "name": "Brazos County Council of Governments",
+    "id": null
+   },
+   {
+    "name": "Brazos River Authority",
+    "id": "gov_tx_brazos-river-authority"
+   },
+   {
+    "name": "Brownsville Public Utilities Board",
+    "id": "gov_tx_brownsville-public-utilities-board"
+   },
+   {
+    "name": "Cameron County Department of Transportation",
+    "id": null
+   },
+   {
+    "name": "Canadian River Municipal Water Authority",
+    "id": "gov_tx_canadian-river-municipal-water-authority"
+   },
+   {
+    "name": "Childcare Associates",
+    "id": null
+   },
+   {
+    "name": "Central Puget Sound Regional Transit Authority",
+    "id": "gov_wa_central-puget-sound-regional-transit-authority"
+   },
+   {
+    "name": "Chicago Metropolitan Agency for Planning",
+    "id": "gov_il_chicago-metropolitan-agency-for-planning"
+   },
+   {
+    "name": "Cisco College",
+    "id": "gov_tx_cisco-junior-college"
+   },
+   {
+    "name": "Collin County Community College",
+    "id": "gov_tx_collin-college"
+   },
+   {
+    "name": "Curantis Group, LLC",
+    "id": null
+   },
+   {
+    "name": "Dallas Area Rapid Transit (DART)",
+    "id": "gov_tx_dallas-area-rapid-transit"
+   },
+   {
+    "name": "Dallas County Utility and Reclamation District (DCURD)",
+    "id": "gov_tx_dallas-county-utility-and-reclamation-district"
+   },
+   {
+    "name": "Dallas/Fort Worth Airport",
+    "id": "gov_tx_dallas-ft-worth-international-airport-board"
+   },
+   {
+    "name": "Delaware Valley Regional Planning Commission (DVRPC)",
+    "id": "gov_pa_delaware-valley-regional-planning-commission"
+   },
+   {
+    "name": "Denton County Transportation Authority",
+    "id": "gov_tx_denton-county-transportation-authority"
+   },
+   {
+    "name": "District of Columbia Government",
+    "id": "gov_dc_government-of-district-of-columbia"
+   },
+   {
+    "name": "Dual Origin LLC",
+    "id": null
+   },
+   {
+    "name": "East Texas Council of Governments",
+    "id": "gov_tx_east-texas-council-of-governments"
+   },
+   {
+    "name": "El Paso Water Utilities Public Service Board",
+    "id": "gov_tx_el-paso-water-utilities-public-service-board"
+   },
+   {
+    "name": "Englewood Water District, FL",
+    "id": "gov_fl_englewood-water-district"
+   },
+   {
+    "name": "Florida Department of Management Services",
+    "id": "gov_fl_florida-department-of-management-services"
+   },
+   {
+    "name": "Florida Highway Safety and Motor Vehicles",
+    "id": "gov_fl_florida-department-of-highway-safety-and-motor-vehicles"
+   },
+   {
+    "name": "Garner ISD",
+    "id": "gov_tx_garner-isd"
+   },
+   {
+    "name": "Golden Gate Bridge and Highway Authority",
+    "id": "gov_ca_golden-gate-bridge-highway-and-transportation-district"
+   },
+   {
+    "name": "Gulf Coast Center",
+    "id": "gov_tx_gulf-coast-center"
+   },
+   {
+    "name": "Gun Barrel City Police Department",
+    "id": null
+   },
+   {
+    "name": "Harlingen Waterworks Systems",
+    "id": "gov_tx_harlingen-waterworks-system"
+   },
+   {
+    "name": "Harris County Hospital District",
+    "id": "gov_tx_harris-county-hospital-district"
+   },
+   {
+    "name": "Howard Community College, MD",
+    "id": "gov_md_howard-community-college"
+   },
+   {
+    "name": "Howard County Public School System",
+    "id": "gov_md_howard-county-public-school-system"
+   },
+   {
+    "name": "Jacksboro ISD",
+    "id": "gov_tx_jacksboro-isd"
+   },
+   {
+    "name": "Lake Cities Municipal Utility Authority",
+    "id": "gov_tx_lake-cities-municipal-utility-authority"
+   },
+   {
+    "name": "Lansing Community College, MI",
+    "id": "gov_mi_lansing-community-college"
+   },
+   {
+    "name": "Lubbock County Hospital District",
+    "id": "gov_tx_lubbock-county-hospital-district"
+   },
+   {
+    "name": "McAllen ISD",
+    "id": "gov_tx_mcallen-independent-school-district"
+   },
+   {
+    "name": "Metrocare Services",
+    "id": null
+   },
+   {
+    "name": "Metropolitan Council of Minnesota",
+    "id": "gov_mn_metropolitan-council"
+   },
+   {
+    "name": "Montgomery Central Appraisal District (MCAD)",
+    "id": "gov_tx_montgomery-central-appraisal-district"
+   },
+   {
+    "name": "Natalia ISD",
+    "id": "gov_tx_natalia-isd"
+   },
+   {
+    "name": "New Jersey Transit Corporation",
+    "id": "gov_nj_nj-transit-corp"
+   },
+   {
+    "name": "New York Office of General Services",
+    "id": null
+   },
+   {
+    "name": "North Central Texas Emergency Communications District",
+    "id": "gov_tx_north-central-texas-emergency-communications-district"
+   },
+   {
+    "name": "North Texas Municipal Water District",
+    "id": "gov_tx_north-texas-municipal-water-district"
+   },
+   {
+    "name": "Parker County Hospital District",
+    "id": "gov_tx_parker-county-hospital-district"
+   },
+   {
+    "name": "Permian Basin Community Centers for MHMR",
+    "id": "gov_tx_permian-basin-community-centers-for-mental-health-mental-ret"
+   },
+   {
+    "name": "Port of Beaumont",
+    "id": "gov_tx_port-of-beaumont-navigation-dist-of-jefferson-county"
+   },
+   {
+    "name": "Port of Harlingen Authority",
+    "id": "gov_tx_port-of-harlingen-authority"
+   },
+   {
+    "name": "Port of Portland, OR",
+    "id": "gov_or_port-of-portland"
+   },
+   {
+    "name": "Richardson ISD",
+    "id": "gov_tx_richardson-isd"
+   },
+   {
+    "name": "Sabine-Neches Navigation District",
+    "id": "gov_tx_sabine-neches-navigation-district"
+   },
+   {
+    "name": "Sabine River Authority of Texas",
+    "id": "gov_tx_sabine-river-authority-of-texas"
+   },
+   {
+    "name": "Santa Clara Valley Water District",
+    "id": "gov_ca_santa-clara-valley-water-district"
+   },
+   {
+    "name": "Salem Area Mass Transit District",
+    "id": "gov_or_salem-area-mass-transit-district"
+   },
+   {
+    "name": "Southwest Ohio Regional Transit Authority",
+    "id": "gov_oh_southwest-ohio-regional-transit-authority"
+   },
+   {
+    "name": "Spindletop Center",
+    "id": "gov_tx_spindletop-mhmr-services"
+   },
+   {
+    "name": "Suburban Mobility Authority for Regional Transportation",
+    "id": "gov_mi_suburban-mobility-authority-for-regional-transportation"
+   },
+   {
+    "name": "Tampa Bay Water",
+    "id": "gov_fl_tampa-bay-water"
+   },
+   {
+    "name": "Tarrant County 9-1-1 Emergency Assistance District",
+    "id": "gov_tx_tarrant-county-911-emergency-assistance-district"
+   },
+   {
+    "name": "Tarrant County College District",
+    "id": "gov_tx_tarrant-county-college"
+   },
+   {
+    "name": "Tarrant Regional Water District",
+    "id": "gov_tx_tarrant-regional-water-district"
+   },
+   {
+    "name": "Texas A&M University System",
+    "id": "gov_tx_texas-a-and-m-university-system"
+   },
+   {
+    "name": "Trinity River Authority of Texas",
+    "id": "gov_tx_trinity-river-authority-of-texas"
+   },
+   {
+    "name": "Unified Government of Wyandotte Co./Kansas City, KS",
+    "id": "gov_ks_unified-government-of-wyandotte-county-and-kansas-city"
+   },
+   {
+    "name": "University of North Texas",
+    "id": "gov_tx_university-of-north-texas"
+   },
+   {
+    "name": "Upper Guadalupe River Authority",
+    "id": "gov_tx_upper-guadalupe-river-authority"
+   },
+   {
+    "name": "Upper Trinity Regional Water District",
+    "id": "gov_tx_upper-trinity-regional-water-district"
+   },
+   {
+    "name": "Weatherford ISD",
+    "id": "gov_tx_weatherford-isd"
+   },
+   {
+    "name": "Western Upper Peninsula Health Department",
+    "id": "gov_mi_western-upper-peninsula-health-department"
+   },
+   {
+    "name": "West Kerr Chamber of Commerce",
+    "id": null
+   }
+  ]
  }
 }

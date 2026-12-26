@@ -73,9 +73,13 @@ export interface MemberList {
   by_hand: Record<string, string | null>;
   /** Names that more than one government goes by, with the record of each. The list doesn't say which it means. */
   shared_names: Record<string, string[]>;
-  members: { name: string; id: string | null }[];
+  /** `kind` is the section of the list a bare name stands under, where the list has them: "Denton" under counties. */
+  members: { name: string; kind?: "municipality" | "county"; id: string | null }[];
 }
 export const MEMBER_LISTS = memberLists as Record<string, MemberList>;
+
+/** The co-ops whose whole member lists name this directory record. */
+export const onMemberLists = (govId: string): string[] => Object.keys(MEMBER_LISTS).filter((coop) => MEMBER_LISTS[coop].members.some((m) => m.id === govId));
 
 interface Data {
   read: string;

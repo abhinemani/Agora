@@ -184,7 +184,7 @@ export function CatalogSupplierSearch() {
     <section>
       <h2 className="text-xl font-extrabold tracking-tight text-navy">Every supplier on a co-op contract</h2>
       <p className="mt-1 max-w-2xl text-sm text-slate">
-        22,000+ suppliers from 13 co-ops' public directories. Each has a storefront built from its contracts, ready for the company to claim.
+        22,000+ suppliers from 14 co-ops' public directories. Each has a storefront built from its contracts, ready for the company to claim.
       </p>
       <input value={q} onChange={(e) => setQ(e.target.value)} placeholder="Search suppliers, e.g. Grainger or Landscape Structures" className="mt-3 w-full max-w-xl" aria-label="Search suppliers" />
       {results.length > 0 && (

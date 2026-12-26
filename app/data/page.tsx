@@ -555,6 +555,14 @@ export default function CoopDataPage() {
           page, so Agora sends buyers there with the contract number to look up. Contracts without an end date can&apos;t be hidden when they expire, so their cards say the
           date isn&apos;t published.
         </p>
+        {catalogInsights.txshare && (
+          <p id="txshare" className="mt-2 max-w-[72ex] text-body-sm text-base-darker">
+            TXShare, the co-op of the North Central Texas Council of Governments, was added later, from its contract pages as they read on{" "}
+            {new Date(`${catalogInsights.txshare.retrieved}T12:00:00Z`).toLocaleDateString("en-US", { month: "long", day: "numeric", year: "numeric" })}:{" "}
+            {n(catalogInsights.txshare.contracts)} current contracts with {n(catalogInsights.txshare.suppliers)} suppliers, out of {n(catalogInsights.txshare.read)} read. Ended contracts
+            and pages with no clear date are left out. Agora shows no TXShare prices, because nobody has read its price sheets yet: each contract links to its own.
+          </p>
+        )}
 
         <h3 className="mt-8 text-ui-md font-bold text-ink">What the catalog corrected in Agora</h3>
         <p className="mt-1 max-w-[72ex] text-body-sm text-base-darker">

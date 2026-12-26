@@ -35,8 +35,9 @@ for (const [coop, list] of Object.entries(lists)) {
       continue;
     }
     const [, name, state] = /^(.*), ([A-Z]{2})$/.exec(m.name) ?? [null, m.name, "TX"];
-    const gov = findGovernment({ name, state });
-    const kinds = KINDS.find(([re]) => re.test(name))?.[1];
+    // A bare name under a heading is looked up as that kind: "Denton" under counties is Denton County.
+    const gov = findGovernment({ name: m.kind === "county" ? `${name} County` : m.kind === "municipality" ? `City of ${name}` : name!, state: state! });
+    const kinds = m.kind ? [m.kind] : KINDS.find(([re]) => re.test(name))?.[1];
     m.id = gov && (!kinds || kinds.includes(gov.entity_type)) ? gov.id : null;
     if (!m.id) missing.push(gov ? `${m.name} (found only ${gov.name}, ${gov.entity_type})` : m.name);
   }

@@ -15,11 +15,11 @@
   "gsa_sins": 0,
   "gsa_cooperative_sins": 0,
   "gsa_stashed": 12473,
-  "names_title_cased": 1522,
+  "names_title_cased": 1518,
   "merged_by_uei": 0,
   "parts_labelled": 4112,
   "suppliers_merged_by_review": 7,
-  "contracts_categorized": 21883,
+  "contracts_categorized": 22348,
   "products_renamed_by_review": 223,
   "products_coded_by_review": 17752,
   "products_with_specs": 5065,
@@ -51,17 +51,17 @@
   "doc_price_off_column_rows": 49
  },
  "suppliers": {
-  "records": 16016,
-  "companies": 13992,
-  "merged_by_name": 1943,
+  "records": 16334,
+  "companies": 14189,
+  "merged_by_name": 2064,
   "merged_by_website": 74,
   "merged_by_uei": 0,
   "with_website": 2661,
-  "on_two_or_more_coops": 1499,
+  "on_two_or_more_coops": 1554,
   "most_coops": [
    {
     "id": "cat_19ab651278e93c73f19b",
-    "name": "22nd Century Technologies Inc",
+    "name": "22nd Century Technologies, Inc.",
     "coops": [
      "Choice Partners",
      "E&I",
@@ -75,9 +75,30 @@
      "NYS OGS",
      "OMNIA Partners",
      "Sourcewell",
-     "TIPS"
+     "TIPS",
+     "TXShare"
     ],
-    "contracts": 28
+    "contracts": 38
+   },
+   {
+    "id": "cat_893418876ba75fddd993",
+    "name": "Infojini, Inc.",
+    "coops": [
+     "1GPA",
+     "Choice Partners",
+     "E&I",
+     "Equalis Group",
+     "HGACBuy",
+     "Hawaii SPO",
+     "NASPO ValuePoint",
+     "NJSTART",
+     "NYS OGS",
+     "OMNIA Partners",
+     "Sourcewell",
+     "TIPS",
+     "TXShare"
+    ],
+    "contracts": 29
    },
    {
     "id": "cat_506cc6b39ec0eb5c4cec",
@@ -100,25 +121,6 @@
     "contracts": 18
    },
    {
-    "id": "cat_893418876ba75fddd993",
-    "name": "Infojini Inc.",
-    "coops": [
-     "1GPA",
-     "Choice Partners",
-     "E&I",
-     "Equalis Group",
-     "HGACBuy",
-     "Hawaii SPO",
-     "NASPO ValuePoint",
-     "NJSTART",
-     "NYS OGS",
-     "OMNIA Partners",
-     "Sourcewell",
-     "TIPS"
-    ],
-    "contracts": 21
-   },
-   {
     "id": "cat_35bb5ed33c7b211b8558",
     "name": "Steelcase Inc.",
     "coops": [
@@ -135,6 +137,40 @@
      "Sourcewell"
     ],
     "contracts": 10
+   },
+   {
+    "id": "cat_38f685b654efb7facba2",
+    "name": "Carahsoft Technology Corporation",
+    "coops": [
+     "BuyBoard",
+     "E&I",
+     "GSA MAS",
+     "Hawaii SPO",
+     "NASPO ValuePoint",
+     "NJSTART",
+     "OregonBuys",
+     "PEPPM",
+     "TIPS",
+     "TXShare"
+    ],
+    "contracts": 44
+   },
+   {
+    "id": "cat_214328f043ee2ee86bb0",
+    "name": "Lakeshore Learning Materials LLC",
+    "coops": [
+     "1GPA",
+     "BuyBoard",
+     "Choice Partners",
+     "Equalis Group",
+     "GSA MAS",
+     "NJSTART",
+     "NPPGov",
+     "NYS OGS",
+     "TIPS",
+     "TXShare"
+    ],
+    "contracts": 22
    },
    {
     "id": "cat_af208adcb81b1a525476",
@@ -154,6 +190,23 @@
     "contracts": 20
    },
    {
+    "id": "cat_600cb69888925391fb41",
+    "name": "Guidehouse",
+    "coops": [
+     "Arkansas OSP",
+     "GSA MAS",
+     "Hawaii SPO",
+     "NASPO ValuePoint",
+     "NJSTART",
+     "NYS OGS",
+     "OMNIA Partners",
+     "OregonBuys",
+     "Sourcewell",
+     "TXShare"
+    ],
+    "contracts": 14
+   },
+   {
     "id": "cat_5f1d721967eb2067c67b",
     "name": "Quadient, Inc.",
     "coops": [
@@ -171,50 +224,34 @@
     "contracts": 8
    },
    {
-    "id": "cat_38f685b654efb7facba2",
-    "name": "Carahsoft Technology Corporation",
-    "coops": [
-     "BuyBoard",
-     "E&I",
-     "GSA MAS",
-     "Hawaii SPO",
-     "NASPO ValuePoint",
-     "NJSTART",
-     "OregonBuys",
-     "PEPPM",
-     "TIPS"
-    ],
-    "contracts": 43
-   },
-   {
-    "id": "cat_214328f043ee2ee86bb0",
-    "name": "Lakeshore Learning Materials LLC",
+    "id": "cat_21068fc08398de5bb567",
+    "name": "Public Consulting Group LLC",
     "coops": [
      "1GPA",
      "BuyBoard",
-     "Choice Partners",
-     "Equalis Group",
-     "GSA MAS",
-     "NJSTART",
-     "NPPGov",
-     "NYS OGS",
-     "TIPS"
-    ],
-    "contracts": 21
-   },
-   {
-    "id": "cat_600cb69888925391fb41",
-    "name": "Guidehouse",
-    "coops": [
-     "Arkansas OSP",
      "GSA MAS",
      "Hawaii SPO",
      "NASPO ValuePoint",
      "NJSTART",
      "NYS OGS",
-     "OMNIA Partners",
-     "OregonBuys",
-     "Sourcewell"
+     "Sourcewell",
+     "TXShare"
+    ],
+    "contracts": 14
+   },
+   {
+    "id": "cat_574060bfc9606be03437",
+    "name": "Tryfacta, Inc.",
+    "coops": [
+     "1GPA",
+     "Choice Partners",
+     "Equalis Group",
+     "HGACBuy",
+     "NPPGov",
+     "NYS OGS",
+     "Sourcewell",
+     "TIPS",
+     "TXShare"
     ],
     "contracts": 13
    },
@@ -233,47 +270,15 @@
      "Sourcewell"
     ],
     "contracts": 12
-   },
-   {
-    "id": "cat_35c5eed038a31882bac8",
-    "name": "Lawson Products, Inc.",
-    "coops": [
-     "1GPA",
-     "BuyBoard",
-     "Equalis Group",
-     "GSA MAS",
-     "Hawaii SPO",
-     "NASPO ValuePoint",
-     "OMNIA Partners",
-     "OregonBuys",
-     "TIPS"
-    ],
-    "contracts": 12
-   },
-   {
-    "id": "cat_b4c3da702cbc8ec9ab46",
-    "name": "Everon LLC",
-    "coops": [
-     "1GPA",
-     "Equalis Group",
-     "Hawaii SPO",
-     "NASPO ValuePoint",
-     "NYS OGS",
-     "OMNIA Partners",
-     "OregonBuys",
-     "Sourcewell",
-     "TIPS"
-    ],
-    "contracts": 11
    }
   ],
   "merge_examples": [
    {
-    "name": "22nd Century Technologies Inc",
+    "name": "22nd Century Technologies, Inc.",
     "aliases": [
      "22nd Century Technologies",
-     "22nd Century Technologies, Inc.",
-     "22ND CENTURY TECHNOLOGIES, INC."
+     "22ND CENTURY TECHNOLOGIES, INC.",
+     "22nd Century Technologies Inc"
     ]
    },
    {
@@ -550,34 +555,45 @@
    "expired": 0,
    "with_states": 651,
    "offerings": 496
+  },
+  {
+   "coop": "TXShare",
+   "coop_id": "coop_txshare",
+   "contracts": 486,
+   "suppliers": 305,
+   "with_link": 486,
+   "with_end": 485,
+   "expired": 0,
+   "with_states": 0,
+   "offerings": 0
   }
  ],
  "nigp": {
   "published": 2130,
-  "reviewed": 16034,
-  "none": 5508,
-  "contracts": 23672,
-  "coop_contracts_coded": 16034,
-  "coop_contracts": 19457,
+  "reviewed": 16497,
+  "none": 5531,
+  "contracts": 24158,
+  "coop_contracts_coded": 16497,
+  "coop_contracts": 19943,
   "state_uncoded": 2085,
   "classes_used": 180,
   "priced_offerings_coded": 1054,
   "top_classes": [
    [
     "920",
-    2604
+    2931
    ],
    [
     "909",
-    2528
+    2530
    ],
    [
     "204",
-    2238
+    2241
    ],
    [
     "208",
-    2067
+    2146
    ],
    [
     "785",
@@ -585,33 +601,51 @@
    ],
    [
     "918",
-    888
+    989
    ],
    [
     "340",
-    885
+    887
    ],
    [
     "680",
-    845
+    851
    ],
    [
     "910",
-    775
+    778
    ],
    [
     "420",
-    766
+    768
    ],
    [
     "425",
-    745
+    747
    ],
    [
     "805",
     713
    ]
   ]
+ },
+ "txshare": {
+  "source": "https://www.txshare.org/available-contracts",
+  "retrieved": "2026-12-26",
+  "read": 565,
+  "contracts": 486,
+  "awards": 64,
+  "suppliers": 305,
+  "documents": 2817,
+  "numbers_from_file_names": 182,
+  "left_out": {
+   "No end date shown": 1,
+   "Ended by its page's date": 61,
+   "Page missing": 4,
+   "Check end date": 3,
+   "Sourcewell contract, not TXShare's own": 10
+  },
+  "suppliers_shared_with_coops": 99
  },
  "oregon": {
   "source": "https://oregonbuys.gov/bso/view/search/external/advancedSearchContractBlanket.xhtml",
@@ -669,7 +703,7 @@
   },
   "members_retrieved": "2026-11-14",
   "note": "Line items are the summary page's; most agreements print $0 placeholders and keep prices in attached price sheets, which are linked, not read.",
-  "suppliers_shared_with_coops": 213
+  "suppliers_shared_with_coops": 215
  },
  "epc": {
   "source": "https://empireprocureconnect.info/empire-procure-connect-home",
@@ -735,7 +769,7 @@
   },
   "with_prices": 133,
   "products": 5376,
-  "suppliers_shared_with_coops": 446
+  "suppliers_shared_with_coops": 451
  },
  "arkansas": {
   "source": "https://sas.arkansas.gov/procurement/state-contracts/",
@@ -843,7 +877,7 @@
   "note": "Line items are the first summary page of each contract; contracts with more item pages are flagged line_items_paginated. Attachments are linked, not downloaded.",
   "nigp_codes": 520,
   "nigp_classes": 150,
-  "suppliers_shared_with_coops": 307,
+  "suppliers_shared_with_coops": 309,
   "offerings": 4819,
   "products_on_two_or_more_contracts": 62
  },
@@ -1290,12 +1324,12 @@
   "multi_route": 335
  },
  "documents": {
-  "total": 35321,
+  "total": 38138,
   "by_kind": {
-   "unknown": 28825,
-   "pdf": 5516,
-   "docx": 7,
-   "xlsx": 973
+   "unknown": 28828,
+   "pdf": 8120,
+   "docx": 200,
+   "xlsx": 990
   },
   "by_coop": {
    "HGACBuy": 709,
@@ -1306,7 +1340,8 @@
    "NYS OGS": 7036,
    "NY Preferred Source": 54,
    "Empire Procure Connect": 731,
-   "OregonBuys": 5861
+   "OregonBuys": 5861,
+   "TXShare": 2817
   }
  },
  "reconcile": {

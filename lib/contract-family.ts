@@ -29,7 +29,7 @@ export interface Award {
 }
 
 /** A solicitation that names an award, not an owner or another program ("County of Chemung", "Sourcewell 040924-URI"). */
-const COOP_REF = /^(sourcewell|omnia|naspo|e&i|tips|buyboard|hgac|equalis|1gpa|choice partners|peppm|nppgov|mmcap|gsa)\b/i;
+const COOP_REF = /^(sourcewell|omnia|naspo|e&i|tips|buyboard|hgac|equalis|1gpa|choice partners|peppm|nppgov|mmcap|txshare|gsa)\b/i;
 function solicitationOf(c: CatalogContract): string | null {
   const s = c.state_contract?.solicitation?.trim();
   if (!s || s === c.number) return null;
@@ -138,7 +138,7 @@ function build(): FamilyIndex {
     if (!c.state_contract) continue;
     let m: Master | null = null;
     const s = c.state_contract.solicitation ?? "";
-    const named = s.match(/^(Sourcewell|OMNIA Partners|NASPO ValuePoint|E&I|TIPS|BuyBoard|HGACBuy|Equalis Group|1GPA|Choice Partners|PEPPM|NPPGov|MMCAP)\s*#?\s*([A-Z0-9][A-Z0-9-]*)?/i);
+    const named = s.match(/^(Sourcewell|OMNIA Partners|NASPO ValuePoint|E&I|TIPS|BuyBoard|HGACBuy|Equalis Group|1GPA|Choice Partners|PEPPM|NPPGov|MMCAP|TXShare)\s*#?\s*([A-Z0-9][A-Z0-9-]*)?/i);
     if (named && c.coop !== named[1]) {
       const number = named[2] ?? null;
       const found = number ? (byNumber.get(norm(number)) ?? []).filter((x) => norm(x.coop) === norm(named[1])) : [];

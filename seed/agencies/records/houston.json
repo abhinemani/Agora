@@ -1150,6 +1150,45 @@
      "read": "checked"
     },
     {
+     "id": "route:brazc-emergency",
+     "topic": "special",
+     "text": "Brazoria County can buy to answer a public calamity, protect health or safety, or repair unforeseen damage.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "The item is necessary to preserve or protect the public health or safety of the residents of the County.",
+     "cite": "Purchasing Policy and Procedure Manual, Emergency Purchases",
+     "url": "https://www.bctra-tx.com/page/open/878/0/BCTRA%20Purchasing%20Policy%2011-13-2025",
+     "read": "checked"
+    },
+    {
+     "id": "route:brazc-sole",
+     "topic": "special",
+     "text": "Brazoria County can buy from the only practical source.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The purchasing director signs the justification.",
+     "quote": "that only one practical source of supply exists or state the reasons why only one source of supply exists",
+     "cite": "Purchasing Policy and Procedure Manual, Sole Source",
+     "url": "https://www.bctra-tx.com/page/open/878/0/BCTRA%20Purchasing%20Policy%2011-13-2025",
+     "read": "checked"
+    },
+    {
+     "id": "route:brazc-coop",
+     "topic": "contract",
+     "text": "Brazoria County belongs to several co-ops and can buy goods, services and job order construction through them.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "These may be used to purchase goods and services for the County, including construction utilizing Job Order Contracting",
+     "cite": "Purchasing Policy and Procedure Manual, XII, Cooperative Purchasing",
+     "url": "https://www.bctra-tx.com/page/open/878/0/BCTRA%20Purchasing%20Policy%2011-13-2025",
+     "read": "checked"
+    },
+    {
      "id": "policy:bzc-quotes",
      "topic": "amount",
      "text": "From $25,000 to $50,000, the county asks for at least three written quotes when practical.",
@@ -1443,7 +1482,7 @@
      "set_by": [
       "local"
      ],
-     "approver": null
+     "approver": "Office of Information Technology"
     },
     {
      "amount": "From $5,000, under $50,000",
@@ -1452,7 +1491,7 @@
      "set_by": [
       "local"
      ],
-     "approver": null
+     "approver": "Office of Information Technology"
     },
     {
      "amount": "From $50,000, up to $100,000",
@@ -1461,7 +1500,7 @@
      "set_by": [
       "local"
      ],
-     "approver": null
+     "approver": "Office of Information Technology"
     },
     {
      "amount": "Over $100,000",
@@ -1486,6 +1525,19 @@
      "quote": "No formal quotations are required.",
      "cite": null,
      "url": "https://www.galvestoncountytx.gov/home/showpublisheddocument/28733/638925102302300000",
+     "read": "checked"
+    },
+    {
+     "id": "policy:glv-tech",
+     "topic": "approve",
+     "text": "The county's Office of Information Technology approves every purchase of technology or technical services, grant money included.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "Office of Information Technology",
+     "quote": "Purchases of all technology and technical services for Galveston County, including grant-funded items, must be approved and coordinated through the Galveston County Office of Information Technology (OIT).",
+     "cite": null,
+     "url": "https://galvestoncountytx.gov/home/showpublisheddocument/16732/638155052789700000",
      "read": "checked"
     },
     {
@@ -1632,6 +1684,13 @@
      "url": "https://www.galvestoncountytx.gov/home/showpublisheddocument/28733/638925102302300000",
      "dated": null,
      "saved_as": "research/documents/houston/galveston-county-galveston-county-purchasing-policy.pdf",
+     "read": "checked"
+    },
+    {
+     "label": "Galveston County Technology Procurement Policy",
+     "url": "https://galvestoncountytx.gov/home/showpublisheddocument/16732/638155052789700000",
+     "dated": "March 24, 2023",
+     "saved_as": "research/documents/houston/galveston-county-county-purchasing-document-16732.pdf",
      "read": "checked"
     }
    ],
@@ -8179,6 +8238,71 @@
      "quote": "Cooperative Purchasing Program (Coop) is a method whereby Port Houston may make certain purchases",
      "cite": null,
      "url": "https://porthouston.com/business/strategic-sourcing/procedures/",
+     "read": "checked"
+    },
+    {
+     "id": "route:phou-sole",
+     "topic": "special",
+     "text": "Port Houston can buy an item that has no functional equivalent and comes from one source.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "there is no functionally equivalent item",
+     "cite": "Procurement Manual § 10.2.3",
+     "url": "https://porthouston.com/wp-content/uploads/2024/11/Procurement-Manual-11-6-24.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:phou-emergency",
+     "topic": "special",
+     "text": "Port Houston can buy over $100,000 without bids to protect health, safety or its property, or to answer a security directive or supply shortage.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The executive director, or an officer the port commission has authorized.",
+     "quote": "Texas law provides that these types of purchases, even if they are in excess of $100,000, are exempt from procurement law requirements.",
+     "cite": "Procurement Manual § 10.1",
+     "url": "https://porthouston.com/wp-content/uploads/2024/11/Procurement-Manual-11-6-24.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:phou-coop",
+     "topic": "contract",
+     "text": "Port Houston can buy through a co-op, and that meets the state’s bidding rule.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "The Port Authority is deemed to have satisfied state bid laws for the purchase of goods and services",
+     "cite": "Procurement Manual § 10.4",
+     "url": "https://porthouston.com/wp-content/uploads/2024/11/Procurement-Manual-11-6-24.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:phou-interlocal",
+     "topic": "contract",
+     "text": "Port Houston can buy under an agreement with another government.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Procurement Services may issue a purchase order if the goods or services to be purchased are up to $100,000.",
+     "cite": "Procurement Manual § 10.3.1",
+     "url": "https://porthouston.com/wp-content/uploads/2024/11/Procurement-Manual-11-6-24.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:phou-gsa",
+     "topic": "contract",
+     "text": "Port Houston can buy technology, security, fire, rescue and law enforcement items from GSA contracts.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Schedule 70 (for purchasing Information Technology supplies and services) and Schedule 84",
+     "cite": "Procurement Manual § 10.6",
+     "url": "https://porthouston.com/wp-content/uploads/2024/11/Procurement-Manual-11-6-24.pdf",
      "read": "checked"
     },
     {

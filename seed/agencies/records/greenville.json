@@ -106,6 +106,58 @@
      "read": "checked"
     },
     {
+     "id": "route:gvlc-sole",
+     "topic": "special",
+     "text": "Greenville County can award without competition when there is only one source.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The procurement manager decides in writing.",
+     "quote": "A contract may be awarded for a property, supply, service, or construction item without competition when the Procurement Manager or his designee determines in writing that there is only 1 source",
+     "cite": "Procurement Ordinance § 7-309",
+     "url": "https://greenvillecountysc.gov/Procurement/pdf/ProcurementOrdinance.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:gvlc-emergency",
+     "topic": "special",
+     "text": "Greenville County can buy in an emergency that threatens public health, welfare or safety.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The procurement director makes or authorizes it.",
+     "quote": "when there exists a threat to public health, welfare, or safety under emergency conditions",
+     "cite": "Procurement Ordinance § 7-310",
+     "url": "https://greenvillecountysc.gov/Procurement/pdf/ProcurementOrdinance.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:gvlc-professional",
+     "topic": "exempt",
+     "text": "A Greenville County department can hire accountants, lawyers, physicians and other professionals itself, by the ordinance’s own steps.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "any using department requiring such services may procure them on its own behalf, in accordance with the selection procedures specified in this Section",
+     "cite": "Procurement Ordinance § 7-311",
+     "url": "https://greenvillecountysc.gov/Procurement/pdf/ProcurementOrdinance.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:gvlc-coop",
+     "topic": "contract",
+     "text": "Greenville County can buy through co-op agreements, such as State of South Carolina and GSA contracts.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The procurement director can do it.",
+     "quote": "may either participate in, sponsor, conduct, or administer a cooperative purchasing agreement for the procurement of supplies, services, or construction services with 1 or more Public Procurement Units",
+     "cite": "Procurement Ordinance § 7-901",
+     "url": "https://greenvillecountysc.gov/Procurement/pdf/ProcurementOrdinance.pdf",
+     "read": "checked"
+    },
+    {
      "id": "policy:gvl-two",
      "topic": "amount",
      "text": "Over $2,000 and up to $7,500, it asks at least two suppliers.",

@@ -176,7 +176,7 @@ export function stackOf(q: { asker: Asker; item: string; total: number; grant: b
   // A lane that asks for more than the answer does is explained in map.overlaps. It didn't decide.
   const said = lanes.filter((l) => l.id !== "federal" && l.need !== null && l.need !== "none" && l.need === settled).map((l) => l.id);
   const fed = lanes[0].need === "quotes" && settled !== "formal";
-  const closed = rules.limits?.closed ? ((rules.limits.whose === "own" ? "local" : "state") as LaneId) : null;
+  const closed = rules.limits?.closed ? (((rules.limits.closed.by ?? rules.limits.whose) === "own" ? "local" : "state") as LaneId) : null;
   const decides: LaneId[] = closed ? [closed] : [...(fed ? (["federal"] as const) : []), ...said];
   const lines = { federal: map.lines.filter((l) => l.layer === "money"), state: map.lines.filter((l) => l.layer === "state" || isStatePaper(l, asker)), local: map.lines.filter((l) => l.layer === "agency" || l.layer === "approval" || (l.layer === "paperwork" && !isStatePaper(l, asker))), contract: coop ? map.lines.filter((l) => l.layer === "contract") : [] };
   const shared_closed = coop ? answer.word === "No" : map.method === "A formal bid" && stackOf({ ...q, coop: true, via: undefined }).answer.word === "No";
@@ -237,7 +237,7 @@ function localLane(asker: Asker, rules: RuleSet, total: number): Lane {
   if (!rules.policy) return { id: "local", name: asker.named ? `${cap(whose(asker.said))} own rules` : `The ${kind}'s own rules`, status: "unread", spans: [], need: null, asks: "Ask purchasing", why: `A ${kind} usually has limits of its own, which can be lower than the state's. Agora hasn't read them.`, doubt: null, source: null };
   const base = { id: "local" as const, name: rulesOwner(rules), status: "applies" as const };
   const own = rules.limits?.whose === "own" ? rules.limits : null;
-  if (own?.closed) return { ...base, spans: [], need: null, asks: own.closed.why, why: own.closed.text, doubt: null, source: { label: `${own.closed.label}, ${own.closed.cite}`, url: own.closed.url, quote: own.closed.quote } };
+  if (own?.closed && own.closed.by !== "law") return { ...base, spans: [], need: null, asks: own.closed.why, why: own.closed.text, doubt: null, source: { label: `${own.closed.label}, ${own.closed.cite}`, url: own.closed.url, quote: own.closed.quote } };
   const { steps } = ruleSteps(rules);
   // A small limit of its own for this thing adds to the general rule: the general one draws the row and speaks above it.
   const small = Boolean(own?.steps.length && ceilingOf(own).from < rules.bid_threshold);

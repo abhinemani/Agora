@@ -316,7 +316,7 @@ function coopLimit(fits: FittedRoute[]): ItemLimits["coop"] {
 const COVERED: EntityType[] = ["municipality", "county", "school_district"];
 
 /** Whether a law written for this kind of agency has been read. A city's or a county's is never lent to another kind. */
-export const lawRead = (who: Who): boolean => COVERED.includes(who.entity) || leftToItself(who) || Boolean(limitsFor(who, "")?.sure);
+export const lawRead = (who: Who): boolean => COVERED.includes(who.entity) || leftToItself(who) || [limitsFor(who, "")].some((l) => l?.sure || l?.law?.sure);
 
 /** Whether the state lets this government use a co-op only as far as its own rules allow. */
 export const ownRulesDecide = (who: Who): boolean =>
@@ -328,11 +328,20 @@ export const ownRulesDecide = (who: Who): boolean =>
 export function limitsFor(who: Who, item: string, on = today()): ItemLimits | null {
   if (!who.name || !isRealBuyer({ name: who.name })) return null;
   const own = ownRoutes(who);
+  const out = limitsBy(who, item, on, own.length > 0);
+  if (!own.length || own.some((r) => r.path === "small")) return out;
+  // Its own exceptions, such as a sole source rule, set no dollar limit, so they go beside the state's and never hide it.
+  const law = limitsBy(who, item, on, false);
+  return out && law && (law.steps.length || law.closed) ? { ...out, law } : (out ?? law);
+}
+
+/** One side of it: the government's own records, or its state's. */
+function limitsBy(who: Who, item: string, on: string, mine: boolean): ItemLimits | null {
+  const own = ownRoutes(who);
   const law = lawFor(who);
-  const mine = own.length > 0;
   const { fits } = fitRoutes(mine ? own : law, item, null, mine ? law : own, who, on);
   const rule = stateRule(who.state);
-  const name = mine ? who.name : `${rule?.state ?? who.state} law`;
+  const name = mine ? who.name! : `${rule?.state ?? who.state} law`;
   const kindOf = kindOfThing(item);
   // Steps, bans and conditions that aren't a way to buy, for this kind of government and this thing.
   const also = extraRules(who, on).filter((x) => (!x.kind || x.kind === kindOf) && (!x.things.length || (Boolean(item) && x.things.some((t) => names(t, item)))) && !(item && x.unless?.some((t) => new RegExp(`\\b${t}`, "i").test(item))));

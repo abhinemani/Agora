@@ -3579,6 +3579,58 @@
      "read": "checked"
     },
     {
+     "id": "route:collc-sole",
+     "topic": "special",
+     "text": "Collin County can buy a sole source item without bids, such as patented goods, utilities, captive parts or books.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The purchasing agent certifies it and commissioners court records a finding.",
+     "quote": "Such items may be purchased from a sole source supplier without Competitive Bidding only after the Purchasing Agent, in writing, certifies the existence of only one source to the Commissioners Court",
+     "cite": "Purchasing Manual, Sole-Source Purchases",
+     "url": "https://www.collincountytx.gov/docs/default-source/purchasing/documents/collin-county-purchasing-manual.pdf?sfvrsn=18b463e0_3",
+     "read": "checked"
+    },
+    {
+     "id": "route:collc-emergency",
+     "topic": "special",
+     "text": "Collin County can buy fast when waiting would stop its work or endanger residents.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "Over $100,000, commissioners court approves. After hours, the county judge authorizes it.",
+     "quote": "will result in immediate work stoppage or operational stoppage substantially detrimental to the required operation of county government or an issue detrimental to the public health and/or safety of the residents",
+     "cite": "Purchasing Manual, Emergency Purchases",
+     "url": "https://www.collincountytx.gov/docs/default-source/purchasing/documents/collin-county-purchasing-manual.pdf?sfvrsn=18b463e0_3",
+     "read": "checked"
+    },
+    {
+     "id": "route:collc-food",
+     "topic": "exempt",
+     "text": "Collin County doesn’t have to bid food once commissioners court grants the exemption.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "Commissioners court grants the exemption by order.",
+     "quote": "Any item of food.",
+     "cite": "Purchasing Manual, Items exempt from Competitive Bidding (h)",
+     "url": "https://www.collincountytx.gov/docs/default-source/purchasing/documents/collin-county-purchasing-manual.pdf?sfvrsn=18b463e0_3",
+     "read": "checked"
+    },
+    {
+     "id": "route:collc-professional",
+     "topic": "exempt",
+     "text": "Collin County doesn’t have to bid a personal or professional service once commissioners court grants the exemption.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "Commissioners court grants the exemption by order.",
+     "quote": "A personal or professional service.",
+     "cite": "Purchasing Manual, Items exempt from Competitive Bidding (d)",
+     "url": "https://www.collincountytx.gov/docs/default-source/purchasing/documents/collin-county-purchasing-manual.pdf?sfvrsn=18b463e0_3",
+     "read": "checked"
+    },
+    {
      "id": "policy:col-three",
      "topic": "amount",
      "text": "Over $5,000 and up to $50,000, purchasing usually gets at least three quotes, confirmed in writing.",
@@ -4003,6 +4055,45 @@
      "read": "checked"
     },
     {
+     "id": "route:dentc-sole",
+     "topic": "special",
+     "text": "Denton County can buy from the only source with the vendor’s statement that there is only one.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "Over the bid limit, commissioners court approves.",
+     "quote": "Sole source goods or services require a statement from the vendor as to the existence of only one (1) source",
+     "cite": "Purchasing Policies and Procedures, Sole Source",
+     "url": "https://www.dentoncounty.gov/DocumentCenter/View/11425/Purchasing-Policy-and-Procedure-Manual-PDF",
+     "read": "checked"
+    },
+    {
+     "id": "route:dentc-emergency",
+     "topic": "special",
+     "text": "Denton County can buy when an immediate response is needed to protect people or property.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "Over $100,000, commissioners court grants the exemption by court order.",
+     "quote": "circumstances where an immediate response is required to provide for the safety of persons or property",
+     "cite": "Purchasing Policies and Procedures, Emergency",
+     "url": "https://www.dentoncounty.gov/DocumentCenter/View/11425/Purchasing-Policy-and-Procedure-Manual-PDF",
+     "read": "checked"
+    },
+    {
+     "id": "route:dentc-coop",
+     "topic": "contract",
+     "text": "Denton County can buy through a co-op or another government, in Texas or another state.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The purchasing director under $100,000, and commissioners court above it, before the purchase.",
+     "quote": "may participate in a Cooperative Purchasing Program with another local government of this state or another state or with a local cooperative organization of this state or another state",
+     "cite": "Purchasing Policies and Procedures, Section 19",
+     "url": "https://www.dentoncounty.gov/DocumentCenter/View/11425/Purchasing-Policy-and-Procedure-Manual-PDF",
+     "read": "checked"
+    },
+    {
      "id": "policy:dnc-two",
      "topic": "amount",
      "text": "From $10,000 to $49,999, the department sends the request to Purchasing or gets two written quotes.",
@@ -4283,6 +4374,58 @@
      "approver": "Department head or a delegate",
      "quote": "designate staff to complete purchases under $3,000 where a signed agreement is not required",
      "cite": null,
+     "url": "https://www.fortworthtexas.gov/files/assets/public/v/2/finance/transparency-information/procurement-transparency/adobe-searchable-file.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:fwreg-coop",
+     "topic": "contract",
+     "text": "Fort Worth can buy through a co-op such as H-GAC or BuyBoard, once a waiver is granted.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "provides that a procurement made through a cooperative satisfies competitive procurement requirements",
+     "cite": "Administrative Regulation C-13, III.B(a)",
+     "url": "https://www.fortworthtexas.gov/files/assets/public/v/2/finance/transparency-information/procurement-transparency/adobe-searchable-file.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:fwreg-piggyback",
+     "topic": "contract",
+     "text": "Fort Worth can use a contract another Texas government bid, under an agreement between the two.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "provides that a procurement via such a piggyback satisfies competitive procurement requirements",
+     "cite": "Administrative Regulation C-13, III.B(b)",
+     "url": "https://www.fortworthtexas.gov/files/assets/public/v/2/finance/transparency-information/procurement-transparency/adobe-searchable-file.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:fwreg-emergency",
+     "topic": "special",
+     "text": "Fort Worth can buy without bids in an emergency once a signed memo is approved.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The department director, the city attorney’s office and the chief procurement officer. Over $100,000, the city manager’s office too.",
+     "quote": "Upon approval of the Emergency Purchase Memo, the Department can immediately work with the City Attorney's office to complete a contract",
+     "cite": "Administrative Regulation C-13, Emergency Purchases",
+     "url": "https://www.fortworthtexas.gov/files/assets/public/v/2/finance/transparency-information/procurement-transparency/adobe-searchable-file.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:fwreg-professional",
+     "topic": "exempt",
+     "text": "Fort Worth’s professional services aren’t under the city bidding law. Some follow the state’s professional services law instead.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Professional Services are not subject to the requirements of Chapter 252 of the Texas Local Government Code",
+     "cite": "Administrative Regulation C-13, definition 29",
      "url": "https://www.fortworthtexas.gov/files/assets/public/v/2/finance/transparency-information/procurement-transparency/adobe-searchable-file.pdf",
      "read": "checked"
     },
@@ -4642,6 +4785,45 @@
      "approver": null,
      "quote": "Before entering into any new agreement, the O.P. researches and recommends cooperatives to City Council for approval.",
      "cite": null,
+     "url": "https://www.arlingtontx.gov/files/assets/city/v/3/finance/documents/financial-transparency/contracts-and-procurement/procurement-policy.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:arlp-coop",
+     "topic": "contract",
+     "text": "Arlington can buy through a co-op the City Council has approved.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Before entering into any new agreement, the O.P. researches and recommends cooperatives to City Council for approval.",
+     "cite": "Procurement Policy § 5.10",
+     "url": "https://www.arlingtontx.gov/files/assets/city/v/3/finance/documents/financial-transparency/contracts-and-procurement/procurement-policy.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:arlp-emergency",
+     "topic": "special",
+     "text": "Arlington can skip bids after a public calamity, to protect health or safety, or after unforeseen damage.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The procurement office approves the exemption.",
+     "quote": "A procurement necessary to preserve or protect the public health or safety of the City’s residents",
+     "cite": "Procurement Policy § 5.11",
+     "url": "https://www.arlingtontx.gov/files/assets/city/v/3/finance/documents/financial-transparency/contracts-and-procurement/procurement-policy.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:arlp-sole",
+     "topic": "special",
+     "text": "Arlington can buy without bids where there is one source, such as patented items, utilities, captive parts or library books.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The procurement office approves.",
+     "quote": "items that are available from only one source because of patents, copyrights, secret processes, or natural monopolies",
+     "cite": "Procurement Policy § 5.12",
      "url": "https://www.arlingtontx.gov/files/assets/city/v/3/finance/documents/financial-transparency/contracts-and-procurement/procurement-policy.pdf",
      "read": "checked"
     },
@@ -12143,6 +12325,45 @@
      "read": "checked"
     },
     {
+     "id": "route:mesqp-coop",
+     "topic": "contract",
+     "text": "Mesquite can buy through a co-op or an agreement with another local government instead of formal bids.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "These cooperative purchasing programs can be used in lieu of formal bidding for goods and services.",
+     "cite": "Procurement Procedures, Interlocal cooperative purchasing",
+     "url": "https://intranet.cityofmesquite.com/DocumentCenter/View/3652/Procurement-Procedures",
+     "read": "checked"
+    },
+    {
+     "id": "route:mesqp-sole",
+     "topic": "special",
+     "text": "Mesquite doesn’t have to bid a sole source purchase.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Sole Source purchases are exempted from bidding requirements as stated in TLGC 252.022(a)(7)",
+     "cite": "Procurement Procedures, Sole Source",
+     "url": "https://intranet.cityofmesquite.com/DocumentCenter/View/3652/Procurement-Procedures",
+     "read": "checked"
+    },
+    {
+     "id": "route:mesqp-emergency",
+     "topic": "special",
+     "text": "Mesquite can skip bids after a public calamity, to protect health or safety, or after unforeseen damage.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "Over $10,000, the finance director and city manager. Over $100,000, the City Council.",
+     "quote": "public calamity; preservation or protection of the public health or safety; or unforeseen damage to public machinery, equipment, or other property",
+     "cite": "Procurement Procedures, Emergency purchases",
+     "url": "https://intranet.cityofmesquite.com/DocumentCenter/View/3652/Procurement-Procedures",
+     "read": "checked"
+    },
+    {
      "id": "policy:msq-quotes",
      "topic": "amount",
      "text": "Over $3,000 and up to $100,000, the department collects at least three bids on company letterhead.",
@@ -12386,6 +12607,58 @@
      "approver": null,
      "quote": "All interlocal agreements require board approval and must be approved by the Dallas ISD Board of Trustees, per CH (LOCAL).",
      "cite": null,
+     "url": "https://resources.finalsite.net/images/v1790783638/dallasisdorg/pk0zcl7h9sa8pprgwghp/PurchasingManual_September2026_2.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:disdm-sole",
+     "topic": "special",
+     "text": "Dallas ISD can buy an item only one source sells, such as a patented item, a book, a utility or a captive part.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The district’s lawyers approve first.",
+     "quote": "allows for the purchase of items that is available from only one source",
+     "cite": "Purchasing Manual, Sole Source Purchases",
+     "url": "https://resources.finalsite.net/images/v1790783638/dallasisdorg/pk0zcl7h9sa8pprgwghp/PurchasingManual_September2026_2.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:disdm-emergency",
+     "topic": "special",
+     "text": "Dallas ISD can make emergency purchases only after its board declares an emergency.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The board declares it and lets the superintendent buy for 90 business days.",
+     "quote": "No emergency purchases may be made until the board declares an emergency.",
+     "cite": "Purchasing Manual, Section 12",
+     "url": "https://resources.finalsite.net/images/v1790783638/dallasisdorg/pk0zcl7h9sa8pprgwghp/PurchasingManual_September2026_2.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:disdm-coop",
+     "topic": "contract",
+     "text": "Dallas ISD can buy through a co-op its board has joined, and that meets the state’s bidding rule.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "If the District participates in a cooperative purchasing program, it satisfies any law requiring it to seek competitive procurements.",
+     "cite": "Purchasing Manual, Interlocal Agreement for Cooperative Purchases",
+     "url": "https://resources.finalsite.net/images/v1790783638/dallasisdorg/pk0zcl7h9sa8pprgwghp/PurchasingManual_September2026_2.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:disdm-professional",
+     "topic": "exempt",
+     "text": "Dallas ISD picks accountants, architects, engineers and similar professionals on qualifications, not bids.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "For professional services, the competitive bid process will not be used. Instead, these services will be solicited by a request for qualifications (RFQ).",
+     "cite": "Purchasing Manual, Professional and Consulting Services",
      "url": "https://resources.finalsite.net/images/v1790783638/dallasisdorg/pk0zcl7h9sa8pprgwghp/PurchasingManual_September2026_2.pdf",
      "read": "checked"
     },
@@ -20247,20 +20520,10 @@
      "approver": "Director"
     },
     {
-     "amount": "From $3,000, up to $25,000",
+     "amount": "From $3,000, under $50,000",
      "from": 3000,
      "needs": "Three quotes",
      "set_by": [
-      "local"
-     ],
-     "approver": "Director"
-    },
-    {
-     "amount": "Over $25,000, under $50,000",
-     "from": 25000,
-     "needs": "Three quotes",
-     "set_by": [
-      "state",
       "local"
      ],
      "approver": "Director"
@@ -20270,26 +20533,15 @@
      "from": 50000,
      "needs": "Three quotes",
      "set_by": [
-      "state",
       "local"
      ],
      "approver": "Assistant general manager"
     },
     {
-     "amount": "From $100,000, up to $150,000",
+     "amount": "From $100,000, under $250,000",
      "from": 100000,
      "needs": "A formal bid",
      "set_by": [
-      "local"
-     ],
-     "approver": "Assistant general manager"
-    },
-    {
-     "amount": "Over $150,000, under $250,000",
-     "from": 150000,
-     "needs": "A formal bid",
-     "set_by": [
-      "state",
       "local"
      ],
      "approver": "Assistant general manager"
@@ -20299,7 +20551,6 @@
      "from": 250000,
      "needs": "A formal bid",
      "set_by": [
-      "state",
       "local"
      ],
      "approver": "General manager or a delegate"
@@ -20342,6 +20593,71 @@
      "approver": null,
      "quote": "Departments must garner competition within cooperatives to obtain the best value for NTMWD. c. Cooperative contracts are prohibited from being used for construction projects when sealed plans and specifications are needed.",
      "cite": null,
+     "url": "https://www.ntmwd.com/DocumentCenter/View/1844/Finance-Policies-Manual-PDF",
+     "read": "checked"
+    },
+    {
+     "id": "route:ntmw-coop",
+     "topic": "contract",
+     "text": "The district can buy through co-ops on its approved list.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "The Procurement Department will maintain a list of approved interlocal and cooperative purchasing programs",
+     "cite": "Finance Policies Manual § 6.8",
+     "url": "https://www.ntmwd.com/DocumentCenter/View/1844/Finance-Policies-Manual-PDF",
+     "read": "checked"
+    },
+    {
+     "id": "route:ntmw-emergency",
+     "topic": "special",
+     "text": "The district can suspend its purchasing steps when no contract covers an emergency need.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "The procurement process may be suspended if emergency needs are not covered under established active contracts.",
+     "cite": "Finance Policies Manual § 6.9(1)",
+     "url": "https://www.ntmwd.com/DocumentCenter/View/1844/Finance-Policies-Manual-PDF",
+     "read": "checked"
+    },
+    {
+     "id": "route:ntmw-professional",
+     "topic": "exempt",
+     "text": "The district’s purchasing policy doesn’t cover personal, professional or planning services.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "A purchase for personal, professional, or planning services",
+     "cite": "Finance Policies Manual § 6.9(2)",
+     "url": "https://www.ntmwd.com/DocumentCenter/View/1844/Finance-Policies-Manual-PDF",
+     "read": "checked"
+    },
+    {
+     "id": "route:ntmw-ads",
+     "topic": "exempt",
+     "text": "The district’s purchasing policy doesn’t cover advertising, other than legal notices.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Advertising, other than legal notices",
+     "cite": "Finance Policies Manual § 6.9(5)",
+     "url": "https://www.ntmwd.com/DocumentCenter/View/1844/Finance-Policies-Manual-PDF",
+     "read": "checked"
+    },
+    {
+     "id": "route:ntmw-sole",
+     "topic": "special",
+     "text": "The district’s purchasing policy doesn’t cover sole and single source purchases.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Sole and Single Source Purchases",
+     "cite": "Finance Policies Manual § 6.9(6)",
      "url": "https://www.ntmwd.com/DocumentCenter/View/1844/Finance-Policies-Manual-PDF",
      "read": "checked"
     },
@@ -21402,6 +21718,58 @@
      "read": "checked"
     },
     {
+     "id": "route:nttap-sole",
+     "topic": "special",
+     "text": "The authority can skip its formal methods for an item with one source because of a patent, copyright, secret process or natural monopoly.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Sole-source purchases are items that are available from only one source because of patents, copyrights, secret processes, or natural monopolies.",
+     "cite": "Procurement Policy § 6.1",
+     "url": "https://www.ntta.org/sites/default/files/2022-10/Procurement%20Policy.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:nttap-single",
+     "topic": "special",
+     "text": "The authority can negotiate with one source because of the technology or how unique the service is.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The executive director decides.",
+     "quote": "The Executive Director may determine that a single-source can be utilized for the purchase of goods or services entered into after soliciting and negotiating only with one source",
+     "cite": "Procurement Policy § 6.2",
+     "url": "https://www.ntta.org/sites/default/files/2022-10/Procurement%20Policy.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:nttap-coop",
+     "topic": "contract",
+     "text": "The authority can buy through agreements with other governments, state contracts and co-ops.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Cooperative purchasing can occur through inter-local agreements, state contracts, cooperative purchasing programs, and purchases made under a program that by statute meets all state procurement requirements.",
+     "cite": "Procurement Policy § 6.3",
+     "url": "https://www.ntta.org/sites/default/files/2022-10/Procurement%20Policy.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:nttap-emergency",
+     "topic": "special",
+     "text": "The authority can buy without competition when public health or safety, its property or critical services are at risk.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The executive director approves in writing.",
+     "quote": "The NTTA may make emergency purchases without using a competitive procurement process when there exists a threat to public health or public safety",
+     "cite": "Procurement Policy § 6.4",
+     "url": "https://www.ntta.org/sites/default/files/2022-10/Procurement%20Policy.pdf",
+     "read": "checked"
+    },
+    {
      "id": "policy:ntta-quotes",
      "topic": "amount",
      "text": "From $10,000 and under $50,000, it gets at least three written quotes.",
@@ -21946,26 +22314,15 @@
      "from": 25000,
      "needs": "Three quotes",
      "set_by": [
-      "state",
       "local"
      ],
      "approver": "General manager or a delegate"
     },
     {
-     "amount": "Exactly $150,000",
+     "amount": "$150,000 or more",
      "from": 150000,
      "needs": "A formal bid",
      "set_by": [
-      "local"
-     ],
-     "approver": "Board of directors"
-    },
-    {
-     "amount": "Over $150,000",
-     "from": 150000,
-     "needs": "A formal bid",
-     "set_by": [
-      "state",
       "local"
      ],
      "approver": "Board of directors"
@@ -21995,6 +22352,71 @@
      "approver": null,
      "quote": "TRWD may use local government cooperative purchasing programs created in accordance with state law to satisfy its competitive bidding requirements. All matters relating to or purchases made through a cooperative purchasing program should be handled by the Purchasing Department.",
      "cite": null,
+     "url": "https://www.trwd.com/wp-content/uploads/2025/12/201-Board-Approved-Purchasing-Policy.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:trwdp-lab",
+     "topic": "exempt",
+     "text": "The district can hire anyone for lab, environmental or drinking water testing without bids.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "TRWD may contract with any person to provide laboratory or environment services related to the environment, health, or drinking water testing.",
+     "cite": "Policy 201.13",
+     "url": "https://www.trwd.com/wp-content/uploads/2025/12/201-Board-Approved-Purchasing-Policy.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:trwdp-security",
+     "topic": "exempt",
+     "text": "The district doesn’t have to bid security or surveillance systems for its facilities.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "TRWD is not required to advertise or seek competitive bids for security or surveillance systems or components of or additions to TRWD facilities relating to security or surveillance",
+     "cite": "Policy 201.13",
+     "url": "https://www.trwd.com/wp-content/uploads/2025/12/201-Board-Approved-Purchasing-Policy.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:trwdp-repairs",
+     "topic": "exempt",
+     "text": "The district doesn’t have to bid repairs when the scope can’t be worked out ahead.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "TRWD is not required to advertise or seek competitive bids for repairs and maintenance if the scope or extent of the repair work cannot be readily ascertained",
+     "cite": "Policy 201.13",
+     "url": "https://www.trwd.com/wp-content/uploads/2025/12/201-Board-Approved-Purchasing-Policy.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:trwdp-sole",
+     "topic": "special",
+     "text": "The district can buy goods or services only one vendor offers without bids.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "TRWD may purchase such sole source goods or services without competitive bidding",
+     "cite": "Policy 201.13",
+     "url": "https://www.trwd.com/wp-content/uploads/2025/12/201-Board-Approved-Purchasing-Policy.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:trwdp-coop",
+     "topic": "contract",
+     "text": "The district can use a local government co-op to meet its bidding rule.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "TRWD may use local government cooperative purchasing programs created in accordance with state law to satisfy its competitive bidding requirements.",
+     "cite": "Policy 201.12",
      "url": "https://www.trwd.com/wp-content/uploads/2025/12/201-Board-Approved-Purchasing-Policy.pdf",
      "read": "checked"
     },

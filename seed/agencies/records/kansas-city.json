@@ -78,6 +78,58 @@
      "read": "checked"
     },
     {
+     "id": "route:jackc-sole",
+     "topic": "special",
+     "text": "Jackson County doesn’t have to bid something only one source sells.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Competitive bidding shall not be required when the items to be purchased can be obtained from only one source.",
+     "cite": "Jackson County Code § 1030.1",
+     "url": "https://jacksongov.org/files/sharedassets/public/v/1/our-county/county-code/10-purchasing-7-10-24.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:jackc-government",
+     "topic": "contract",
+     "text": "Jackson County doesn’t have to bid something another government sells for less than a private vendor quotes.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Competitive bidding shall not be required when the items to be purchased can be obtained from another government, at a price below that quoted by a private vendor.",
+     "cite": "Jackson County Code § 1030.2",
+     "url": "https://jacksongov.org/files/sharedassets/public/v/1/our-county/county-code/10-purchasing-7-10-24.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:jackc-emergency",
+     "topic": "special",
+     "text": "Jackson County doesn’t have to bid a purchase the county executive has declared an emergency.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The county executive declares it in writing.",
+     "quote": "Competitive bidding shall not be required when the County Executive has declared, in writing, the purchase to be an emergency.",
+     "cite": "Jackson County Code § 1030.3",
+     "url": "https://jacksongov.org/files/sharedassets/public/v/1/our-county/county-code/10-purchasing-7-10-24.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:jackc-piggyback",
+     "topic": "contract",
+     "text": "Jackson County can buy on a current federal, state or local contract with fixed prices.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "when the items purchased are the subject of existing and current federal, state, or local government fixed price contractual documents",
+     "cite": "Jackson County Code § 1030.4",
+     "url": "https://jacksongov.org/files/sharedassets/public/v/1/our-county/county-code/10-purchasing-7-10-24.pdf",
+     "read": "checked"
+    },
+    {
      "id": "policy:jcm-three",
      "topic": "amount",
      "text": "Over $5,000 and up to $25,000, the county gets at least three competitive bids.",

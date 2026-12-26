@@ -587,6 +587,45 @@
      "read": "checked"
     },
     {
+     "id": "route:unioc-sole",
+     "topic": "special",
+     "text": "Union County can skip competitive pricing for goods with one source, no price competition, or a need to match what it has.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The procurement director, then the county manager and the Board of County Commissioners as state law asks.",
+     "quote": "sole source purchasing applies to purchases of apparatus, supplies, materials, or equipment",
+     "cite": "Procurement Policy, Sole Source",
+     "url": "https://www.unioncountync.gov/home/showpublisheddocument/11606/639142734278070000",
+     "read": "checked"
+    },
+    {
+     "id": "route:unioc-emergency",
+     "topic": "special",
+     "text": "Union County can skip its rules in a special emergency about people’s health, safety or property.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The county manager approves.",
+     "quote": "in cases of special emergency involving the health and safety of the people or their property",
+     "cite": "Procurement Policy, Emergency Purchases",
+     "url": "https://www.unioncountync.gov/home/showpublisheddocument/11606/639142734278070000",
+     "read": "checked"
+    },
+    {
+     "id": "route:unioc-workcenters",
+     "topic": "exempt",
+     "text": "Union County can buy from nonprofit work centers for blind and severely disabled people without bids.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Purchase of goods and services from nonprofit work centers for the blind and severely disabled.",
+     "cite": "Procurement Policy, Purchase Contract Exceptions 10",
+     "url": "https://www.unioncountync.gov/home/showpublisheddocument/11606/639142734278070000",
+     "read": "checked"
+    },
+    {
      "id": "policy:unc-informal",
      "topic": "amount",
      "text": "Goods from $30,000 to $90,000 go through informal bids. Services from $50,000 to $150,000 need three written quotes or a request for proposals.",

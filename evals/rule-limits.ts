@@ -1148,4 +1148,27 @@ export const RULE_LIMIT_CASES: Case[] = [
       is<S>("a shared Cincinnati contract never shown as simply open", (v) => v.shared === "if"),
     ],
   },
+  {
+    id: "limits.guard.own-exceptions-a-to-m",
+    task: "rules_read",
+    title: "Agencies in metros A to M answer from the exceptions in their own policies, and never from another agency's",
+    canned: {},
+    run: async () => {
+      const at = (name: string, st: string, item: string, total: number, id: string, entity: Who["entity"] = "municipality") => fitOf(gov(name, st, entity), item, total, id)?.fit ?? "none";
+      return {
+        lawyers: [at("Charleston County", "SC", "attorney", 90_000, "chcsc-legal", "county"), at("Charleston County", "SC", "office chairs", 90_000, "chcsc-legal", "county")].join(),
+        coops: [at("City of Fort Worth", "TX", "office chairs", 120_000, "fwreg-coop"), at("Denton County", "TX", "office chairs", 120_000, "dentc-coop", "county"), at("Dallas Independent School District", "TX", "office chairs", 120_000, "disdm-coop", "school_district")].join(),
+        insurance: [at("Sedgwick County", "KS", "insurance", 90_000, "sedgk-insurance", "county"), at("Sedgwick County", "KS", "office chairs", 90_000, "sedgk-insurance", "county")].join(),
+        elsewhere: [at("City of Arlington", "VA", "office chairs", 120_000, "arlp-coop"), at("Jackson County", "MS", "office chairs", 90_000, "jackc-sole", "county"), at("El Paso County", "CO", "office chairs", 90_000, "epcm-coop", "county")].join(),
+        cityNotCounty: at("City of El Paso", "TX", "food", 90_000, "epcm-food"),
+      };
+    },
+    expect: [
+      is<S>("lawyers, and never chairs", (v) => /^(if|open),none$/.test(v.lawyers!)),
+      is<S>("a co-op waits for a waiver in Fort Worth and the board in Dallas ISD, and is open in Denton County", (v) => v.coops === "if,open,if"),
+      is<S>("insurance, and never chairs", (v) => /^(if|open),none$/.test(v.insurance!)),
+      is<S>("never a government of the same name in another state", (v) => v.elsewhere === "none,none,none"),
+      is<S>("the city never borrows the county's food rule", (v) => v.cityNotCounty === "none"),
+    ],
+  },
 ];

@@ -3348,7 +3348,7 @@ Denver,CO,Denver Regional Council of Governments,special_district,,read,6,CO spe
 Denver,CO,Denver Regional Transportation District,special_district,,read,4,CO special_district,Sourcewell; HGACBuy,gov_co_denver-regional-transportation-district
 Denver,CO,Denver Water,special_district,,read,1,CO special_district,Sourcewell,gov_co_denver-water
 Denver,CO,Douglas County,county,393995,read,22,CO county,Sourcewell; BuyBoard National; HGACBuy,gov_co_douglas-county
-Denver,CO,Douglas County School District,school_district,61409,read,7,CO school_district,Sourcewell; BuyBoard National; Choice Partners; 1GPA; E&I Cooperative Services,gov_co_douglas-county-school-district-re-1
+Denver,CO,Douglas County School District,school_district,61409,read,11,CO school_district,Sourcewell; BuyBoard National; Choice Partners; 1GPA; E&I Cooperative Services,gov_co_douglas-county-school-district-re-1
 Denver,CO,E-470 Public Highway Authority,special_district,,checking,0,CO special_district,Sourcewell,gov_co_e-470-public-highway-authority
 Denver,CO,Elbert County,county,29382,not_looked,0,CO county,Sourcewell,gov_co_elbert-county
 Denver,CO,Elbert School District 200,school_district,279,not_looked,0,CO school_district,Sourcewell,gov_co_elbert-school-district-200
@@ -11123,7 +11123,7 @@ Tampa Bay,FL,City of Zephyrhills,municipality,22304,not_looked,0,FL municipality
 Tampa Bay,FL,County of Pinellas Board of County Commissioners,special_district,,read,8,FL special_district,E&I Cooperative Services,gov_fl_pinellas-board-of-county-commissioners-county
 Tampa Bay,FL,Hernando County Board of County Commissioners,county,218150,not_looked,0,FL county,Sourcewell; HGACBuy; Choice Partners,gov_fl_hernando-county
 Tampa Bay,FL,Hernando County School District,school_district,24015,not_looked,0,FL school_district,Sourcewell; BuyBoard National; Choice Partners; E&I Cooperative Services,gov_fl_hernando-county-school-board
-Tampa Bay,FL,Hillsborough County Board of County Commissioners,county,1581426,read,3,FL county,Sourcewell; BuyBoard National; HGACBuy,gov_fl_hillsborough-county
+Tampa Bay,FL,Hillsborough County Board of County Commissioners,county,1581426,read,11,FL county,Sourcewell; BuyBoard National; HGACBuy,gov_fl_hillsborough-county
 Tampa Bay,FL,Hillsborough County Public Schools,school_district,224152,read,6,FL school_district,Sourcewell; BuyBoard National; HGACBuy; Choice Partners; 1GPA; E&I Cooperative Services,gov_fl_hillsborough-county-public-school-district
 Tampa Bay,FL,Pasco County,county,659114,not_looked,0,FL county,Sourcewell; BuyBoard National; HGACBuy; Choice Partners,gov_fl_pasco-county
 Tampa Bay,FL,Pasco County School District,school_district,85855,not_looked,0,FL school_district,Sourcewell; BuyBoard National,gov_fl_pasco-county-school-district
@@ -11649,6 +11649,7 @@ Wichita Falls,TX,Windthorst Independent School District,school_district,516,not_
 ,AR,City of Little Rock,municipality,204774,read,6,AR municipality,Sourcewell; BuyBoard National; HGACBuy; Choice Partners,gov_ar_little-rock
 ,IA,Polk County,county,516185,read,4,IA county,Sourcewell; BuyBoard National,gov_ia_polk-county
 ,ID,Boise County,county,8581,read,7,ID county,Sourcewell,gov_id_boise-county
+,ID,City of Meridian,municipality,139740,read,17,ID municipality,Sourcewell; HGACBuy,gov_id_meridian
 ,KS,Sedgwick County,county,536081,read,5,KS county,Sourcewell; BuyBoard National; HGACBuy; Choice Partners,gov_ks_sedgwick-county
 ,MT,City of Billings,municipality,121483,read,8,MT municipality,Sourcewell,gov_mt_billings
 ,MT,Missoula County,county,122546,read,5,MT county,Sourcewell,gov_mt_missoula-county

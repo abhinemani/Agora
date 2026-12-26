@@ -310,11 +310,12 @@ export const METRO_MORE_POLICIES: LocalPolicy[] = [
   {
     agency: "Hillsborough County", aka: ["Hillsborough County Board of County Commissioners"], state: "FL", entity: "county", metro: "Tampa", read_on: "2026-12-26", main: read("Hillsborough County Procurement Procedures, chapter 5", "https://hcfl.gov/businesses/doing-business-with-hillsborough/vendors/procurement-procedures/procurement-procedures-chapter-5-price-based-procurement", "October 14, 2026"),
     rules: [
+      { id: "hlb-small", kind: "discretion", from: 0, above: false, text: "Up to $10,000, no competition is needed, though staff compare prices where they can.", quote: "Small purchases of $10,000.00 or less shall not require competition", source: read("Hillsborough County Procurement Policy, chapter 3", "https://hcfl.gov/businesses/doing-business-with-hillsborough/vendors/procurement-policy/procurement-policy-chapter-3-source-selection-and-contract-formation/3-201-to-3-203", null) },
       { id: "hlb-quotes", kind: "quotes", from: 10_000, above: true, quotes: null, text: "Over $10,000 and up to $50,000, the county posts an invitation to quote.", quote: "Invitation to Quote (ITQ) (Informal/Small procurement greater than $10,000 and up to $50,000)", source: read("Hillsborough County Procurement Procedures, chapter 5", "https://hcfl.gov/businesses/doing-business-with-hillsborough/vendors/procurement-procedures/procurement-procedures-chapter-5-price-based-procurement", "October 14, 2026") },
       { id: "hlb-formal", kind: "formal", from: 50_000, above: true, text: "Over $50,000, the county takes sealed bids.", quote: "Invitation to Bid (ITB) - Bids over $50,000", source: read("Hillsborough County Procurement Procedures, chapter 5", "https://hcfl.gov/businesses/doing-business-with-hillsborough/vendors/procurement-procedures/procurement-procedures-chapter-5-price-based-procurement", "October 14, 2026") },
       { id: "hlb-board", kind: "approval", from: 250_000, above: true, who: "Board of County Commissioners", elected: true, text: "The Board of County Commissioners approves purchases over $250,000.", quote: "the Board of County Commissioners shall approve procurements that exceed $250,000.00", source: read("Hillsborough County Procurement Policy, chapter 13", "https://hcfl.gov/businesses/doing-business-with-hillsborough/vendors/procurement-policy/chapter-13-award-authority", "July 29, 2025") },
     ],
-    missing: ["What a purchase of $10,000 or less needs.", "The county's co-op rules, in chapter 10, and its federal money rules, in chapter 17."],
+    missing: ["The county's co-op rules, in chapter 10 of its procedures."],
     notes: [],
   },
   {

@@ -5148,6 +5148,31 @@
   "source": "Iowa Code 331.301(6)(a)",
   "dated": "2026-12-26"
  },
+ "home:ID-home-city": {
+  "id": "home:ID-home-city",
+  "topic": "fit",
+  "text": "Local rules cannot conflict with general law, and the purchasing law is written for political subdivisions.",
+  "from": null,
+  "above": false,
+  "quotes": null,
+  "approver": null,
+  "quote": "Any county or incorporated city or town may make and enforce, within its limits, all such local police, sanitary and other regulations as are not in conflict with its charter or with the general laws.",
+  "cite": "Idaho Const. art. XII, section 2",
+  "url": "https://legislature.idaho.gov/statutesrules/idconst/ArtXII/Sect2/",
+  "read": "checked",
+  "name": "Local rules against the state's",
+  "layer": "state",
+  "for": [
+   "municipality"
+  ],
+  "only": null,
+  "to": null,
+  "through": false,
+  "conditions": 0,
+  "check": "The law does not name home rule. That it binds every city and county is Agora's reading of the two texts together.",
+  "source": "Idaho Const. art. XII, section 2",
+  "dated": "2026-12-26"
+ },
  "home:ID-home-county": {
   "id": "home:ID-home-county",
   "topic": "fit",
@@ -36137,6 +36162,31 @@
   "conditions": 1,
   "check": "Splitting a project to stay under the limit is a violation of Idaho Code 59-1026. A local policy or another law made for one kind of government can be stricter.",
   "source": "Idaho Code, section 67-2803, as published by the Idaho Legislature",
+  "dated": "Read December 25, 2026"
+ },
+ "route:idc-waste": {
+  "id": "route:idc-waste",
+  "topic": "exempt",
+  "text": "A city may contract for solid waste collection without the state bidding steps once the mayor or manager makes a finding.",
+  "from": null,
+  "above": false,
+  "quotes": null,
+  "approver": "The mayor or city manager must make the finding.",
+  "quote": "Upon a finding by the mayor or city manager for public safety or necessary protection of public health and welfare and property, the provisions of chapter 28, title 67, Idaho Code, shall not apply to solid waste collection",
+  "cite": "Idaho Code 50-344(3)",
+  "url": "https://legislature.idaho.gov/statutesrules/idstat/title50/t50ch3/SECT50-344/",
+  "read": "checked",
+  "name": "City solid waste collection",
+  "layer": "state",
+  "for": [
+   "municipality"
+  ],
+  "only": "Only after the mayor or manager makes a finding",
+  "to": null,
+  "through": false,
+  "conditions": 0,
+  "check": null,
+  "source": "Idaho Code, section 50-344, as published by the Idaho Legislature",
   "dated": "Read December 25, 2026"
  },
  "route:idk-waste": {

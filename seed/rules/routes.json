@@ -24607,6 +24607,159 @@
    "asks": "Some state colleges and universities have chosen to follow their own rules."
   },
   {
+   "id": "dsd-sole",
+   "state": "CO",
+   "gov": "Douglas County School District",
+   "entity": null,
+   "use": "rule",
+   "path": "sole_source",
+   "name": "Only one supplier, Douglas County schools",
+   "covers": "The district can go to one supplier to keep things uniform or meet a technical need.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Keep papers that show the reason.",
+     "quote": "Appropriate substantiating documentation is required.",
+     "cite": "Policy DJ, Sole Source"
+    }
+   ],
+   "limits": [],
+   "approver": {
+    "text": "The director of strategic sourcing authorizes it.",
+    "quote": "Any deviation from competitive purchasing requirements must be authorized by the SSCM Director.",
+    "cite": "Policy DJ, Sole Source"
+   },
+   "papers": [],
+   "quote": "because of the need to maintain uniformity or to satisfy certain technical requirements, it may be appropriate to seek a product or service from a single source.",
+   "cite": "Policy DJ, Sole Source",
+   "source": {
+    "label": "Douglas County School District Policy DJ",
+    "url": "https://resources.finalsite.net/images/v1717077663/dcsdk12org/eawsogvicfd7lfn26ht3/DJDistrictPurchasing0124.pdf",
+    "dated": "January 24, 2023"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "dsd-professional",
+   "state": "CO",
+   "gov": "Douglas County School District",
+   "entity": null,
+   "use": "rule",
+   "path": "professional",
+   "name": "Professional services, Douglas County schools",
+   "covers": "The district can hire a skilled professional without a competition.",
+   "things": [
+    "architect",
+    "engineer",
+    "attorney",
+    "educational consultant"
+   ],
+   "min": null,
+   "max": null,
+   "only": "Only professional services that need a high degree of skill",
+   "conditions": [
+    {
+     "text": "Keep papers that show the reason.",
+     "quote": "Appropriate substantiating documentation is required.",
+     "cite": "Policy DJ, Sole Source"
+    }
+   ],
+   "limits": [],
+   "approver": {
+    "text": "The director of strategic sourcing authorizes it.",
+    "quote": "Any deviation from competitive purchasing requirements must be authorized by the SSCM Director.",
+    "cite": "Policy DJ, Sole Source"
+   },
+   "papers": [],
+   "quote": "If the service is a professional service that requires a high degree of professional skill such as engineering and architectural services, professional management or educational consulting, legal services, medical services, technology services",
+   "cite": "Policy DJ, Sole Source, item 2",
+   "source": {
+    "label": "Douglas County School District Policy DJ",
+    "url": "https://resources.finalsite.net/images/v1717077663/dcsdk12org/eawsogvicfd7lfn26ht3/DJDistrictPurchasing0124.pdf",
+    "dated": "January 24, 2023"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "dsd-parts",
+   "state": "CO",
+   "gov": "Douglas County School District",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Matching an existing system, Douglas County schools",
+   "covers": "The district can skip a competition for something that must work with a system it already has.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": "Only something that must match a system the district has",
+   "conditions": [
+    {
+     "text": "Keep papers that show the reason.",
+     "quote": "Appropriate substantiating documentation is required.",
+     "cite": "Policy DJ, Sole Source"
+    }
+   ],
+   "limits": [],
+   "approver": {
+    "text": "The director of strategic sourcing authorizes it.",
+    "quote": "Any deviation from competitive purchasing requirements must be authorized by the SSCM Director.",
+    "cite": "Policy DJ, Sole Source"
+   },
+   "papers": [],
+   "quote": "If a particular product or service is required to maintain interchangeability or compatibility as part of an existing system.",
+   "cite": "Policy DJ, Sole Source, item 4",
+   "source": {
+    "label": "Douglas County School District Policy DJ",
+    "url": "https://resources.finalsite.net/images/v1717077663/dcsdk12org/eawsogvicfd7lfn26ht3/DJDistrictPurchasing0124.pdf",
+    "dated": "January 24, 2023"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "dsd-emergency",
+   "state": "CO",
+   "gov": "Douglas County School District",
+   "entity": null,
+   "use": "rule",
+   "path": "emergency",
+   "name": "Emergencies, Douglas County schools",
+   "covers": "The district can buy at any amount in an emergency.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Tell the purchasing office about it.",
+     "quote": "shall advise the SSCM department of any such emergency purchase.",
+     "cite": "Policy DJ, Emergency purchases"
+    }
+   ],
+   "limits": [],
+   "approver": {
+    "text": "The employee managing the emergency authorizes it.",
+    "quote": "the employee managing the emergency shall have the authority to authorize the purchase",
+    "cite": "Policy DJ, Emergency purchases"
+   },
+   "papers": [],
+   "quote": "the employee managing the emergency shall have the authority to authorize the purchase of necessary goods or services in the open market regardless of the amount of the expenditure.",
+   "cite": "Policy DJ, Emergency purchases",
+   "source": {
+    "label": "Douglas County School District Policy DJ",
+    "url": "https://resources.finalsite.net/images/v1717077663/dcsdk12org/eawsogvicfd7lfn26ht3/DJDistrictPurchasing0124.pdf",
+    "dated": "January 24, 2023"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
    "id": "ct-small",
    "state": "CT",
    "gov": null,
@@ -29830,6 +29983,298 @@
    "asks": null
   },
   {
+   "id": "hlb-sole",
+   "state": "FL",
+   "gov": "Hillsborough County",
+   "entity": null,
+   "use": "rule",
+   "path": "sole_source",
+   "name": "Only one supplier, Hillsborough County",
+   "covers": "Hillsborough County can skip competition when only one source can reasonably supply the item.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Explain why no one else will do.",
+     "quote": "shall be accompanied by an explanation as to why no other bidder or offeror will be suitable or acceptable to meet the need.",
+     "cite": "Procurement Policy § 3-205(1)"
+    },
+    {
+     "text": "The county posts a public notice first.",
+     "quote": "A notice of intent to award a sole source procurement shall be publicly posted",
+     "cite": "Procurement Policy § 3-205"
+    }
+   ],
+   "limits": [
+    {
+     "text": "A brand name isn’t enough if more than one company sells it.",
+     "quote": "does not justify a sole source procurement if there is more than one potential bidder or offeror for that item.",
+     "cite": "Procurement Policy § 3-205(1)"
+    }
+   ],
+   "approver": {
+    "text": "The director of procurement decides.",
+    "quote": "shall be made by the Director of Procurement.",
+    "cite": "Procurement Policy § 3-205(1)"
+   },
+   "papers": [],
+   "quote": "a contract may be awarded for a supply, service, or construction item without competition when the Director of Procurement determines in writing that there is only one reasonable source",
+   "cite": "Procurement Policy § 3-205",
+   "source": {
+    "label": "Hillsborough County Procurement Policy, chapter 3",
+    "url": "https://hcfl.gov/businesses/doing-business-with-hillsborough/vendors/procurement-policy/procurement-policy-chapter-3-source-selection-and-contract-formation/3-201-to-3-203",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "hlb-emergency",
+   "state": "FL",
+   "gov": "Hillsborough County",
+   "entity": null,
+   "use": "rule",
+   "path": "emergency",
+   "name": "Emergencies, Hillsborough County",
+   "covers": "Hillsborough County can buy at any amount in an emergency.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Write down the emergency and why this contractor.",
+     "quote": "A written determination of the basis for the emergency and the selection of a particular contractor shall be included in the contract file.",
+     "cite": "Procurement Policy § 3-206(1)"
+    },
+    {
+     "text": "Over $250,000, the county board is told at its next meeting.",
+     "quote": "that exceed $250,000.00 shall be reported at the next regularly scheduled meeting of the Board of County Commissioners",
+     "cite": "Procurement Policy § 3-206(2)"
+    }
+   ],
+   "limits": [],
+   "approver": {
+    "text": "The county administrator or the director of procurement authorizes it.",
+    "quote": "the County Administrator and the Director of Procurement may make or authorize others to make emergency procurements",
+    "cite": "Procurement Policy § 3-206(1)"
+   },
+   "papers": [],
+   "quote": "emergency procurements in any amount when there exists an immediate or impending threat to public health, welfare, safety, or when the timely protection or preservation of public property would not be possible",
+   "cite": "Procurement Policy § 3-206(1)",
+   "source": {
+    "label": "Hillsborough County Procurement Policy, chapter 3",
+    "url": "https://hcfl.gov/businesses/doing-business-with-hillsborough/vendors/procurement-policy/procurement-policy-chapter-3-source-selection-and-contract-formation/3-201-to-3-203",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "hlb-renewal",
+   "state": "FL",
+   "gov": "Hillsborough County",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Software renewals, Hillsborough County",
+   "covers": "Hillsborough County can renew a software license and its support without competition.",
+   "things": [
+    "software renewal",
+    "software license renewal"
+   ],
+   "min": null,
+   "max": null,
+   "only": "Only renewing software the county already has",
+   "conditions": [
+    {
+     "text": "Write down why, and why this supplier.",
+     "quote": "The determination shall include the basis for each procurement under this section as well as the basis for selecting a particular vendor",
+     "cite": "Procurement Policy § 3-208"
+    }
+   ],
+   "limits": [],
+   "approver": {
+    "text": "The director of procurement decides, in writing.",
+    "quote": "only when the Director of Procurement determines in writing that it is impractical, impracticable, and/or otherwise not in the County’s best interest to solicit competition",
+    "cite": "Procurement Policy § 3-208"
+   },
+   "papers": [],
+   "quote": "Renewal of software licenses and associated proprietary maintenance and/or support services.",
+   "cite": "Procurement Policy § 3-208(1)(f)",
+   "source": {
+    "label": "Hillsborough County Procurement Policy, chapter 3",
+    "url": "https://hcfl.gov/businesses/doing-business-with-hillsborough/vendors/procurement-policy/procurement-policy-chapter-3-source-selection-and-contract-formation/3-201-to-3-203",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "hlb-governments",
+   "state": "FL",
+   "gov": "Hillsborough County",
+   "entity": null,
+   "use": "rule",
+   "path": "interlocal",
+   "name": "Other governments, Hillsborough County",
+   "covers": "Hillsborough County can buy from another government or under an agreement with one without competition.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": "Only what another government supplies, or an agreement with one covers",
+   "conditions": [
+    {
+     "text": "Write down why, and why this supplier.",
+     "quote": "The determination shall include the basis for each procurement under this section as well as the basis for selecting a particular vendor",
+     "cite": "Procurement Policy § 3-208"
+    }
+   ],
+   "limits": [],
+   "approver": {
+    "text": "The director of procurement decides, in writing.",
+    "quote": "only when the Director of Procurement determines in writing that it is impractical, impracticable, and/or otherwise not in the County’s best interest to solicit competition",
+    "cite": "Procurement Policy § 3-208"
+   },
+   "papers": [],
+   "quote": "Goods and/or services provided by other government entities (cities, counties, states, colleges, universities, political subdivisions, etc.) and/or through interlocal, and intergovernmental agreements.",
+   "cite": "Procurement Policy § 3-208(1)(n)",
+   "source": {
+    "label": "Hillsborough County Procurement Policy, chapter 3",
+    "url": "https://hcfl.gov/businesses/doing-business-with-hillsborough/vendors/procurement-policy/procurement-policy-chapter-3-source-selection-and-contract-formation/3-201-to-3-203",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "hlb-secondhand",
+   "state": "FL",
+   "gov": "Hillsborough County",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Used equipment from a government, Hillsborough County",
+   "covers": "Hillsborough County can buy used vehicles and equipment from another government without competition.",
+   "things": [
+    "used vehicle",
+    "used equipment"
+   ],
+   "min": null,
+   "max": null,
+   "only": "Only used goods sold by a government",
+   "conditions": [
+    {
+     "text": "Write down why, and why this supplier.",
+     "quote": "The determination shall include the basis for each procurement under this section as well as the basis for selecting a particular vendor",
+     "cite": "Procurement Policy § 3-208"
+    }
+   ],
+   "limits": [],
+   "approver": {
+    "text": "The director of procurement decides, in writing.",
+    "quote": "only when the Director of Procurement determines in writing that it is impractical, impracticable, and/or otherwise not in the County’s best interest to solicit competition",
+    "cite": "Procurement Policy § 3-208"
+   },
+   "papers": [],
+   "quote": "Purchases of secondhand vehicles, equipment, materials, and supplies from any federal, state, or local governmental unit or agency.",
+   "cite": "Procurement Policy § 3-208(1)(cc)",
+   "source": {
+    "label": "Hillsborough County Procurement Policy, chapter 3",
+    "url": "https://hcfl.gov/businesses/doing-business-with-hillsborough/vendors/procurement-policy/procurement-policy-chapter-3-source-selection-and-contract-formation/3-201-to-3-203",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "hlb-media",
+   "state": "FL",
+   "gov": "Hillsborough County",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Library books and media, Hillsborough County",
+   "covers": "Hillsborough County can buy library books and media straight from the publisher without competition.",
+   "things": [
+    "library books",
+    "books"
+   ],
+   "min": null,
+   "max": null,
+   "only": "Only library books and media from the publisher or its distributor",
+   "conditions": [
+    {
+     "text": "Buy from the publisher, its authorized distributor or a similar source.",
+     "quote": "where such materials are purchased directly from the producer, publisher or authorized distributor",
+     "cite": "Procurement Policy § 3-208(1)(x)"
+    },
+    {
+     "text": "Write down why, and why this supplier.",
+     "quote": "The determination shall include the basis for each procurement under this section as well as the basis for selecting a particular vendor",
+     "cite": "Procurement Policy § 3-208"
+    }
+   ],
+   "limits": [],
+   "approver": {
+    "text": "The director of procurement decides, in writing.",
+    "quote": "only when the Director of Procurement determines in writing that it is impractical, impracticable, and/or otherwise not in the County’s best interest to solicit competition",
+    "cite": "Procurement Policy § 3-208"
+   },
+   "papers": [],
+   "quote": "Purchase of library books, reference books and materials, electronic books, audio books",
+   "cite": "Procurement Policy § 3-208(1)(x)",
+   "source": {
+    "label": "Hillsborough County Procurement Policy, chapter 3",
+    "url": "https://hcfl.gov/businesses/doing-business-with-hillsborough/vendors/procurement-policy/procurement-policy-chapter-3-source-selection-and-contract-formation/3-201-to-3-203",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "hlb-ads",
+   "state": "FL",
+   "gov": "Hillsborough County",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Advertising, Hillsborough County",
+   "covers": "Hillsborough County can buy advertising and public notices without competition.",
+   "things": [
+    "advertising",
+    "public notice"
+   ],
+   "min": null,
+   "max": null,
+   "only": "Only advertising",
+   "conditions": [
+    {
+     "text": "Write down why, and why this supplier.",
+     "quote": "The determination shall include the basis for each procurement under this section as well as the basis for selecting a particular vendor",
+     "cite": "Procurement Policy § 3-208"
+    }
+   ],
+   "limits": [],
+   "approver": {
+    "text": "The director of procurement decides, in writing.",
+    "quote": "only when the Director of Procurement determines in writing that it is impractical, impracticable, and/or otherwise not in the County’s best interest to solicit competition",
+    "cite": "Procurement Policy § 3-208"
+   },
+   "papers": [],
+   "quote": "Advertising including, but not limited to, meeting notices, advertisement for solicitations, employment offerings, marketing campaigns",
+   "cite": "Procurement Policy § 3-208(1)(o)",
+   "source": {
+    "label": "Hillsborough County Procurement Policy, chapter 3",
+    "url": "https://hcfl.gov/businesses/doing-business-with-hillsborough/vendors/procurement-policy/procurement-policy-chapter-3-source-selection-and-contract-formation/3-201-to-3-203",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
    "id": "ga-change",
    "state": "GA",
    "gov": null,
@@ -34954,6 +35399,305 @@
     "label": "Idaho Code Title 67, chapter 92, State Procurement Act",
     "url": "https://legislature.idaho.gov/wp-content/uploads/statutesrules/idstat/Title67/T67CH92.pdf",
     "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "mer-coop",
+   "state": "ID",
+   "gov": "City of Meridian",
+   "entity": null,
+   "use": "rule",
+   "path": "coop",
+   "name": "Co-op contracts, Meridian",
+   "covers": "Meridian can buy through a co-op that bid its contract.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Send the contract papers with the request.",
+     "quote": "All contract documentation should accompany the purchase request.",
+     "cite": "Procurement Policy, Procurement Methods vii.vi"
+    }
+   ],
+   "limits": [
+    {
+     "text": "Not for construction.",
+     "quote": "PUBLIC WORKS CONSTRUCTION PROCUREMENTS ARE EXCLUDED FROM COOPERATIVE PURCHASING.",
+     "cite": "Procurement Policy, Procurement Methods vii.iii"
+    }
+   ],
+   "approver": {
+    "text": "The procurement manager approves.",
+    "quote": "With the approval of the Procurement Manager, purchases may be completed using cooperative purchasing agreements",
+    "cite": "Procurement Policy, Procurement Methods vii.i"
+   },
+   "papers": [],
+   "quote": "Purchases may also be completed utilizing any purchasing cooperative that offers goods and/or services as a result of competitive solicitation in accordance with I.C. §67-2807, and that have been approved by the Procurement Manager.",
+   "cite": "Procurement Policy, Procurement Methods vii.ii",
+   "source": {
+    "label": "City of Meridian Procurement Policy",
+    "url": "https://hansen8train.meridiancity.org/media/laamqtjn/procurement-policy-12-9-2024-final.pdf",
+    "dated": "December 9, 2024"
+   },
+   "how": "official",
+   "asks": "Has the procurement manager approved this co-op?"
+  },
+  {
+   "id": "mer-contract",
+   "state": "ID",
+   "gov": "City of Meridian",
+   "entity": null,
+   "use": "rule",
+   "path": "state",
+   "name": "State, federal and local contracts, Meridian",
+   "covers": "Meridian can buy from contracts set up by the state, the federal government or a city or county.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "Not for construction.",
+     "quote": "PUBLIC WORKS CONSTRUCTION PROCUREMENTS ARE EXCLUDED FROM COOPERATIVE PURCHASING.",
+     "cite": "Procurement Policy, Procurement Methods vii.iii"
+    }
+   ],
+   "approver": {
+    "text": "The procurement manager approves.",
+    "quote": "With the approval of the Procurement Manager, purchases may be completed using cooperative purchasing agreements",
+    "cite": "Procurement Policy, Procurement Methods vii.i"
+   },
+   "papers": [],
+   "quote": "The Department may use the established state, federal, city, or county contracts to make purchases.",
+   "cite": "Procurement Policy, Procurement Methods vii.iv",
+   "source": {
+    "label": "City of Meridian Procurement Policy",
+    "url": "https://hansen8train.meridiancity.org/media/laamqtjn/procurement-policy-12-9-2024-final.pdf",
+    "dated": "December 9, 2024"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "mer-piggyback",
+   "state": "ID",
+   "gov": "City of Meridian",
+   "entity": null,
+   "use": "rule",
+   "path": "piggyback",
+   "name": "Other cities’ and counties’ bids, Meridian",
+   "covers": "Meridian can buy on another city’s or county’s bid.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The price matches the original bid, and that bid followed Idaho law.",
+     "quote": "if the pricing is consistent with the original bid and the bid process followed I.C. Title 67.",
+     "cite": "Procurement Policy, Procurement Methods vii.v"
+    }
+   ],
+   "limits": [
+    {
+     "text": "Not for construction.",
+     "quote": "PUBLIC WORKS CONSTRUCTION PROCUREMENTS ARE EXCLUDED FROM COOPERATIVE PURCHASING.",
+     "cite": "Procurement Policy, Procurement Methods vii.iii"
+    }
+   ],
+   "approver": {
+    "text": "The procurement manager approves.",
+    "quote": "With the approval of the Procurement Manager, purchases may be completed using cooperative purchasing agreements",
+    "cite": "Procurement Policy, Procurement Methods vii.i"
+   },
+   "papers": [],
+   "quote": "the City may also piggyback on other city or county bids",
+   "cite": "Procurement Policy, Procurement Methods vii.v",
+   "source": {
+    "label": "City of Meridian Procurement Policy",
+    "url": "https://hansen8train.meridiancity.org/media/laamqtjn/procurement-policy-12-9-2024-final.pdf",
+    "dated": "December 9, 2024"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "mer-emergency",
+   "state": "ID",
+   "gov": "City of Meridian",
+   "entity": null,
+   "use": "rule",
+   "path": "emergency",
+   "name": "Emergencies, Meridian",
+   "covers": "Meridian can buy without bids to protect life, health or property.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "It protects life, health or property.",
+     "quote": "The emergency purchase is necessary to safeguard life, health or property.",
+     "cite": "Procurement Policy, Procurement Methods viii.ii.1"
+    }
+   ],
+   "limits": [],
+   "approver": {
+    "text": "The city council declares the emergency within 60 days.",
+    "quote": "The City Council must declare that an emergency exists within 60 days of the emergency event.",
+    "cite": "Procurement Policy, Procurement Methods viii.ii.2"
+   },
+   "papers": [],
+   "quote": "Emergency purchases may be completed without the requirement of a solicitation (I.C. §67-2808)(1).",
+   "cite": "Procurement Policy, Procurement Methods viii.i",
+   "source": {
+    "label": "City of Meridian Procurement Policy",
+    "url": "https://hansen8train.meridiancity.org/media/laamqtjn/procurement-policy-12-9-2024-final.pdf",
+    "dated": "December 9, 2024"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "mer-sole-small",
+   "state": "ID",
+   "gov": "City of Meridian",
+   "entity": null,
+   "use": "rule",
+   "path": "sole_source",
+   "name": "Only one supplier, up to $50,000, Meridian",
+   "covers": "Meridian can buy from the only supplier with the procurement manager’s approval, up to $50,000.",
+   "things": [],
+   "min": null,
+   "max": 50000,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Only one source is reasonably available.",
+     "quote": "Only one source is reasonably available.",
+     "cite": "Procurement Policy, Procurement Methods ix"
+    }
+   ],
+   "limits": [],
+   "approver": {
+    "text": "The procurement manager approves.",
+    "quote": "Procurement Manager approval is required",
+    "cite": "Procurement Policy, Procurement Methods ix.ii.1"
+   },
+   "papers": [],
+   "quote": "Category 1 - Sole Source Purchases up to $50,000.",
+   "cite": "Procurement Policy, Procurement Methods ix.ii",
+   "source": {
+    "label": "City of Meridian Procurement Policy",
+    "url": "https://hansen8train.meridiancity.org/media/laamqtjn/procurement-policy-12-9-2024-final.pdf",
+    "dated": "December 9, 2024"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "mer-sole-large",
+   "state": "ID",
+   "gov": "City of Meridian",
+   "entity": null,
+   "use": "rule",
+   "path": "sole_source",
+   "name": "Only one supplier, over $50,000, Meridian",
+   "covers": "Meridian can buy from the only supplier over $50,000 once it has advertised that and the council approves.",
+   "things": [],
+   "min": 50000.01,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Only one source is reasonably available.",
+     "quote": "Only one source is reasonably available.",
+     "cite": "Procurement Policy, Procurement Methods ix"
+    },
+    {
+     "text": "Advertise it in the local paper 14 days before buying.",
+     "quote": "Sole Source must be advertised in the local paper fourteen (14) calendar days PRIOR to making purchase.",
+     "cite": "Procurement Policy, Procurement Methods ix.iii.3"
+    }
+   ],
+   "limits": [],
+   "approver": {
+    "text": "The procurement manager and the city council approve first.",
+    "quote": "Procurement Manager & City Council approval is required prior to purchase.",
+    "cite": "Procurement Policy, Procurement Methods ix.iii.2"
+   },
+   "papers": [],
+   "quote": "Category 2 - Sole Source Purchases above $50,000 (I.C. §67-2808)(2).",
+   "cite": "Procurement Policy, Procurement Methods ix.iii",
+   "source": {
+    "label": "City of Meridian Procurement Policy",
+    "url": "https://hansen8train.meridiancity.org/media/laamqtjn/procurement-policy-12-9-2024-final.pdf",
+    "dated": "December 9, 2024"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "mer-advisers",
+   "state": "ID",
+   "gov": "City of Meridian",
+   "entity": null,
+   "use": "rule",
+   "path": "professional",
+   "name": "Lawyers, accountants and planners, Meridian",
+   "covers": "Meridian hires lawyers, accountants and planners without asking for bids.",
+   "things": [
+    "attorney",
+    "accountant",
+    "planner"
+   ],
+   "min": null,
+   "max": null,
+   "only": "Only professional services such as law, accounting and planning",
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Purchases in this category are exempt from any solicitation requirement.",
+   "cite": "Procurement Policy, Purchasing Categories iii.ii",
+   "source": {
+    "label": "City of Meridian Procurement Policy",
+    "url": "https://hansen8train.meridiancity.org/media/laamqtjn/procurement-policy-12-9-2024-final.pdf",
+    "dated": "December 9, 2024"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "mer-repair",
+   "state": "ID",
+   "gov": "City of Meridian",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Heavy equipment repair, Meridian",
+   "covers": "Meridian can have heavy equipment repaired without asking for bids.",
+   "things": [
+    "heavy equipment repair"
+   ],
+   "min": null,
+   "max": null,
+   "only": "Only repair of heavy equipment",
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Purchases in this category are exempt from solicitation requirement. See I.C. §67-2803(14)",
+   "cite": "Procurement Policy, Purchasing Categories v",
+   "source": {
+    "label": "City of Meridian Procurement Policy",
+    "url": "https://hansen8train.meridiancity.org/media/laamqtjn/procurement-policy-12-9-2024-final.pdf",
+    "dated": "December 9, 2024"
    },
    "how": "official",
    "asks": null

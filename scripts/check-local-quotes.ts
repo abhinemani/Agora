@@ -31,7 +31,9 @@ function textOf(file: string): string {
   let text = "";
   if (file.endsWith(".pdf")) {
     for (const args of [[file, "-"], ["-layout", file, "-"]]) {
-      text += plain(execFileSync("pdftotext", args, { maxBuffer: 1 << 28, stdio: ["ignore", "pipe", "ignore"] }).toString());
+      const words = execFileSync("pdftotext", args, { maxBuffer: 1 << 28, stdio: ["ignore", "pipe", "ignore"] }).toString();
+      // An ordinance can number its lines, and the numbers fall inside sentences: kept with and without them.
+      text += plain(words) + (args.length > 2 ? ` ${plain(words.replace(/^\s*\d{1,2}(?=\s|$)/gm, ""))}` : "");
     }
   } else if (/\.(html?|txt|md)$/.test(file)) {
     const raw = readFileSync(file, "utf8").replace(/<(script|style)[\s\S]*?<\/\1>/g, " ").replace(/<[^>]+>/g, " ");

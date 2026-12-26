@@ -1102,6 +1102,30 @@ export const RULE_LIMIT_CASES: Case[] = [
     ],
   },
   {
+    id: "limits.guard.saved-documents-four",
+    task: "rules_read",
+    title: "Meridian, Hillsborough County and Douglas County's schools answer from their own policies on each side of their lines",
+    canned: {},
+    run: async () => {
+      const at = (name: string, st: string, item: string, total: number, id: string, entity: Who["entity"] = "municipality") => fitOf(gov(name, st, entity), item, total, id)?.fit ?? "none";
+      return {
+        sole: [50_000, 50_001].map((n) => `${at("City of Meridian", "ID", "water meters", n, "mer-sole-small")}-${at("City of Meridian", "ID", "water meters", n, "mer-sole-large")}`).join(),
+        coop: at("City of Meridian", "ID", "office chairs", 90_000, "mer-coop"),
+        mississippi: at("City of Meridian", "MS", "office chairs", 90_000, "mer-coop"),
+        renewal: [at("Hillsborough County", "FL", "software license renewal", 90_000, "hlb-renewal", "county"), at("Hillsborough County", "FL", "office chairs", 90_000, "hlb-renewal", "county")].join(),
+        school: at("Douglas County School District", "CO", "architect", 90_000, "dsd-professional", "school_district"),
+        county: at("Douglas County", "CO", "architect", 90_000, "dsd-professional", "county"),
+      };
+    },
+    expect: [
+      is<S>("one supplier: the manager up to $50,000, the council over it", (v) => /^(if|open)-closed,closed-(if|open)$/.test(v.sole!)),
+      is<S>("a co-op waits for the manager's approval", (v) => v.coop === "if"),
+      is<S>("never Meridian, Mississippi", (v) => v.mississippi === "none"),
+      is<S>("a software renewal, and never chairs", (v) => /^(if|open),none$/.test(v.renewal!)),
+      is<S>("the schools' rule, never the county's", (v) => /^(if|open)$/.test(v.school!) && v.county === "none"),
+    ],
+  },
+  {
     id: "limits.guard.city-policies",
     task: "rules_read",
     title: "Sacramento's services and building work, Burleson's exceptions and Cincinnati's shared contracts answer as written",

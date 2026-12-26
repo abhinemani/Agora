@@ -13,6 +13,7 @@ const CLARK_SCHOOLS = doc("Clark County School District Regulation 3312", "https
 const LITTLE_ROCK = doc("City of Little Rock Purchasing Guidelines", "https://littlerock.gov/wp-content/uploads/procurment-policies-and-procedures.pdf", "October 2022");
 const NEWARK = doc("City of Newark Purchasing Manual", "https://newarkde.gov/DocumentCenter/View/19323/Newark-Purchasing-Manual_FINAL", "2024");
 const BOISE_COUNTY = doc("Boise County Procurement Policy and Procedure Manual, Resolution 2023-01", "https://www.boisecounty.us/wp-content/uploads/2023/01/Res-2023-01-Procurement-Policy-Procedure-Manual.pdf", "2023");
+const MERIDIAN = doc("City of Meridian Procurement Policy", "https://hansen8train.meridiancity.org/media/laamqtjn/procurement-policy-12-9-2024-final.pdf", "December 9, 2024");
 const POLK = doc("Polk County Internal Procurement Policies", "https://www.polkcountyiowa.gov/media/itjlvsob/internal-procurement-policies.pdf", "June 2023");
 const BILLINGS = doc("City of Billings Purchasing Procedures", "https://billingsmt.gov/DocumentCenter/View/53808/2025-PURCHASING-PROCEDURES", "June 19, 2025");
 const YELLOWSTONE = doc("Yellowstone County Purchasing Policy 25-139", "https://www.yellowstonecountymt.gov/BOCCDocs/2025/BOCCREG/20251230_1525/15899_Yellowstone_County_Purchasing_Policy_25-139.pdf", "December 30, 2025");
@@ -141,6 +142,22 @@ export const MORE_POLICIES: LocalPolicy[] = [
     ],
     missing: [],
     notes: ["Public works have higher steps: informal bids from $50,000 to $200,000, and sealed bids above that.", "The county's copy is a scan, so check a figure against the page before relying on it."],
+  },
+  {
+    agency: "City of Meridian", state: "ID", entity: "municipality", metro: null, read_on: "2026-12-26", main: MERIDIAN,
+    rules: [
+      { id: "mrd-small", kind: "discretion", from: 0, above: false, text: "Up to $15,000, goods need no quote. Services need one.", quote: "Purchases up to $15,000 do not require a quote.", source: MERIDIAN },
+      { id: "mrd-quotes", kind: "quotes", from: 15_000, above: true, quotes: 3, text: "Over $15,000 and up to $75,000, the city gets three written quotes.", quote: "Purchases greater than $15,000 to $75,000 require three written quotes.", source: MERIDIAN },
+      { id: "mrd-informal", kind: "quotes", from: 75_000, above: true, quotes: 3, text: "Over $75,000 and up to $150,000, it runs an informal bid, sent to at least three suppliers and open for three days.", quote: "Purchases greater than $75,000 to $150,000 require an informal bid process.", source: MERIDIAN },
+      { id: "mrd-formal", kind: "formal", from: 150_000, above: true, text: "Over $150,000, the city takes formal bids.", quote: "Purchases greater than $150,000 require a formal bid process.", source: MERIDIAN },
+      { id: "mrd-staff", kind: "approval", from: 0, above: false, who: "Department director", text: "A department director, or staff they name, signs up to $15,000.", quote: "Purchase Orders and Contracts in this range may be signed by any Department Director or Authorized City Personnel.", source: MERIDIAN },
+      { id: "mrd-manager", kind: "approval", from: 15_000, above: true, who: "Procurement manager or mayor", text: "Over $15,000, the procurement manager or the mayor signs.", quote: "Purchase Orders and Contracts in this range must be signed by either the Procurement Manager, the Mayor or their respective designees, prior to the purchase.", source: MERIDIAN },
+      { id: "mrd-council", kind: "approval", from: 200_000, above: true, who: "City council", elected: true, text: "Contracts over $200,000 need legal review and the city council’s approval.", quote: "All contracts in this range require legal review and City Council approval.", source: MERIDIAN },
+      { id: "mrd-coop", kind: "coop", step: "Check that the procurement manager has approved this co-op.", from: null, above: false, text: "The city can use a co-op that bid its contract, if the procurement manager approves. Construction is left out.", quote: "Purchases may also be completed utilizing any purchasing cooperative that offers goods and/or services as a result of competitive solicitation in accordance with I.C. §67-2807, and that have been approved by the Procurement Manager.", source: MERIDIAN },
+      { id: "mrd-split", kind: "paperwork", from: 0, above: false, text: "Splitting a purchase to avoid competition isn’t allowed.", quote: "by splitting purchases or creating false emergency situations.", source: MERIDIAN },
+    ],
+    missing: [],
+    notes: ["Construction has its own amounts: one quote up to $25,000, three up to $50,000, an informal bid up to $200,000 and formal bids over that.", "Engineers, architects, construction managers and surveyors are chosen on qualifications, with a formal request over $50,000."],
   },
   {
     agency: "Polk County", state: "IA", entity: "county", metro: null, read_on: "2026-12-26", main: POLK,

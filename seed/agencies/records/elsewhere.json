@@ -858,6 +858,370 @@
    }
   },
   {
+   "id": "gov_id_meridian",
+   "name": "City of Meridian",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "ID",
+    "kind": "municipality",
+    "county": "Out of State",
+    "metro": null,
+    "people": 139740
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Up to $15,000",
+     "from": 0,
+     "needs": "No quotes needed",
+     "set_by": [
+      "local"
+     ],
+     "approver": "Department director"
+    },
+    {
+     "amount": "Over $15,000, up to $75,000",
+     "from": 15000,
+     "needs": "Three quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": "Procurement manager or mayor"
+    },
+    {
+     "amount": "Over $75,000, under $100,000",
+     "from": 75000,
+     "needs": "Three quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": "Procurement manager or mayor"
+    },
+    {
+     "amount": "From $100,000, up to $150,000",
+     "from": 100000,
+     "needs": "Three quotes",
+     "set_by": [
+      "state",
+      "local"
+     ],
+     "approver": "Procurement manager or mayor"
+    },
+    {
+     "amount": "Over $150,000, up to $200,000",
+     "from": 150000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": "Procurement manager or mayor"
+    },
+    {
+     "amount": "Over $200,000, up to $250,000",
+     "from": 200000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": "City council"
+    },
+    {
+     "amount": "Over $250,000",
+     "from": 250000,
+     "needs": "A formal bid",
+     "set_by": [
+      "state",
+      "local"
+     ],
+     "approver": "City council"
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:mrd-small",
+     "topic": "amount",
+     "text": "Up to $15,000, goods need no quote. Services need one.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Purchases up to $15,000 do not require a quote.",
+     "cite": null,
+     "url": "https://hansen8train.meridiancity.org/media/laamqtjn/procurement-policy-12-9-2024-final.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:mrd-staff",
+     "topic": "approve",
+     "text": "A department director, or staff they name, signs up to $15,000.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "Department director",
+     "quote": "Purchase Orders and Contracts in this range may be signed by any Department Director or Authorized City Personnel.",
+     "cite": null,
+     "url": "https://hansen8train.meridiancity.org/media/laamqtjn/procurement-policy-12-9-2024-final.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:mrd-coop",
+     "topic": "contract",
+     "text": "The city can use a co-op that bid its contract, if the procurement manager approves. Construction is left out.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Purchases may also be completed utilizing any purchasing cooperative that offers goods and/or services as a result of competitive solicitation in accordance with I.C. §67-2807, and that have been approved by the Procurement Manager.",
+     "cite": null,
+     "url": "https://hansen8train.meridiancity.org/media/laamqtjn/procurement-policy-12-9-2024-final.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:mrd-split",
+     "topic": "paper",
+     "text": "Splitting a purchase to avoid competition isn’t allowed.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "by splitting purchases or creating false emergency situations.",
+     "cite": null,
+     "url": "https://hansen8train.meridiancity.org/media/laamqtjn/procurement-policy-12-9-2024-final.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:mer-coop",
+     "topic": "contract",
+     "text": "Meridian can buy through a co-op that bid its contract.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The procurement manager approves.",
+     "quote": "Purchases may also be completed utilizing any purchasing cooperative that offers goods and/or services as a result of competitive solicitation in accordance with I.C. §67-2807, and that have been approved by the Procurement Manager.",
+     "cite": "Procurement Policy, Procurement Methods vii.ii",
+     "url": "https://hansen8train.meridiancity.org/media/laamqtjn/procurement-policy-12-9-2024-final.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:mer-contract",
+     "topic": "contract",
+     "text": "Meridian can buy from contracts set up by the state, the federal government or a city or county.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The procurement manager approves.",
+     "quote": "The Department may use the established state, federal, city, or county contracts to make purchases.",
+     "cite": "Procurement Policy, Procurement Methods vii.iv",
+     "url": "https://hansen8train.meridiancity.org/media/laamqtjn/procurement-policy-12-9-2024-final.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:mer-piggyback",
+     "topic": "contract",
+     "text": "Meridian can buy on another city’s or county’s bid.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The procurement manager approves.",
+     "quote": "the City may also piggyback on other city or county bids",
+     "cite": "Procurement Policy, Procurement Methods vii.v",
+     "url": "https://hansen8train.meridiancity.org/media/laamqtjn/procurement-policy-12-9-2024-final.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:mer-emergency",
+     "topic": "special",
+     "text": "Meridian can buy without bids to protect life, health or property.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The city council declares the emergency within 60 days.",
+     "quote": "Emergency purchases may be completed without the requirement of a solicitation (I.C. §67-2808)(1).",
+     "cite": "Procurement Policy, Procurement Methods viii.i",
+     "url": "https://hansen8train.meridiancity.org/media/laamqtjn/procurement-policy-12-9-2024-final.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:mer-sole-small",
+     "topic": "special",
+     "text": "Meridian can buy from the only supplier with the procurement manager’s approval, up to $50,000.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The procurement manager approves.",
+     "quote": "Category 1 - Sole Source Purchases up to $50,000.",
+     "cite": "Procurement Policy, Procurement Methods ix.ii",
+     "url": "https://hansen8train.meridiancity.org/media/laamqtjn/procurement-policy-12-9-2024-final.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:mer-advisers",
+     "topic": "exempt",
+     "text": "Meridian hires lawyers, accountants and planners without asking for bids.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Purchases in this category are exempt from any solicitation requirement.",
+     "cite": "Procurement Policy, Purchasing Categories iii.ii",
+     "url": "https://hansen8train.meridiancity.org/media/laamqtjn/procurement-policy-12-9-2024-final.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:mer-repair",
+     "topic": "exempt",
+     "text": "Meridian can have heavy equipment repaired without asking for bids.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Purchases in this category are exempt from solicitation requirement. See I.C. §67-2803(14)",
+     "cite": "Procurement Policy, Purchasing Categories v",
+     "url": "https://hansen8train.meridiancity.org/media/laamqtjn/procurement-policy-12-9-2024-final.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:mrd-quotes",
+     "topic": "amount",
+     "text": "Over $15,000 and up to $75,000, the city gets three written quotes.",
+     "from": 15000,
+     "above": true,
+     "quotes": 3,
+     "approver": null,
+     "quote": "Purchases greater than $15,000 to $75,000 require three written quotes.",
+     "cite": null,
+     "url": "https://hansen8train.meridiancity.org/media/laamqtjn/procurement-policy-12-9-2024-final.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:mrd-manager",
+     "topic": "approve",
+     "text": "Over $15,000, the procurement manager or the mayor signs.",
+     "from": 15000,
+     "above": true,
+     "quotes": null,
+     "approver": "Procurement manager or mayor",
+     "quote": "Purchase Orders and Contracts in this range must be signed by either the Procurement Manager, the Mayor or their respective designees, prior to the purchase.",
+     "cite": null,
+     "url": "https://hansen8train.meridiancity.org/media/laamqtjn/procurement-policy-12-9-2024-final.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:mer-sole-large",
+     "topic": "special",
+     "text": "Meridian can buy from the only supplier over $50,000 once it has advertised that and the council approves.",
+     "from": 50000,
+     "above": true,
+     "quotes": null,
+     "approver": "The procurement manager and the city council approve first.",
+     "quote": "Category 2 - Sole Source Purchases above $50,000 (I.C. §67-2808)(2).",
+     "cite": "Procurement Policy, Procurement Methods ix.iii",
+     "url": "https://hansen8train.meridiancity.org/media/laamqtjn/procurement-policy-12-9-2024-final.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:mrd-informal",
+     "topic": "amount",
+     "text": "Over $75,000 and up to $150,000, it runs an informal bid, sent to at least three suppliers and open for three days.",
+     "from": 75000,
+     "above": true,
+     "quotes": 3,
+     "approver": null,
+     "quote": "Purchases greater than $75,000 to $150,000 require an informal bid process.",
+     "cite": null,
+     "url": "https://hansen8train.meridiancity.org/media/laamqtjn/procurement-policy-12-9-2024-final.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:mrd-formal",
+     "topic": "amount",
+     "text": "Over $150,000, the city takes formal bids.",
+     "from": 150000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "Purchases greater than $150,000 require a formal bid process.",
+     "cite": null,
+     "url": "https://hansen8train.meridiancity.org/media/laamqtjn/procurement-policy-12-9-2024-final.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:mrd-council",
+     "topic": "approve",
+     "text": "Contracts over $200,000 need legal review and the city council’s approval.",
+     "from": 200000,
+     "above": true,
+     "quotes": null,
+     "approver": "City council",
+     "quote": "All contracts in this range require legal review and City Council approval.",
+     "cite": null,
+     "url": "https://hansen8train.meridiancity.org/media/laamqtjn/procurement-policy-12-9-2024-final.pdf",
+     "read": "checked"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 141409",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "HGACBuy",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the HGACBuy member list",
+       "url": "https://www.hgacbuy.org",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "City of Meridian Procurement Policy",
+     "url": "https://hansen8train.meridiancity.org/media/laamqtjn/procurement-policy-12-9-2024-final.pdf",
+     "dated": "December 9, 2024",
+     "saved_as": "research/documents/boise/city-of-meridian-procurement-policy-december-9-2024.pdf",
+     "read": "checked"
+    }
+   ],
+   "waiting": null,
+   "notes": [
+    "Construction has its own amounts: one quote up to $25,000, three up to $50,000, an informal bid up to $200,000 and formal bids over that.",
+    "Engineers, architects, construction managers and surveyors are chosen on qualifications, with a formal request over $50,000."
+   ],
+   "missing": [],
+   "law": {
+    "as": "ID municipality",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
    "id": "gov_ia_polk-county",
    "name": "Polk County",
    "also_called": [],

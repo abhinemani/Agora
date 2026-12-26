@@ -20,9 +20,18 @@
    },
    "limits": [
     {
-     "amount": "Up to $100,000",
+     "amount": "Up to $5,000",
      "from": 0,
-     "needs": "Quotes",
+     "needs": "One quote",
+     "set_by": [
+      "local"
+     ],
+     "approver": "Purchasing agent"
+    },
+    {
+     "amount": "Over $5,000, up to $100,000",
+     "from": 5000,
+     "needs": "Three quotes",
      "set_by": [
       "local"
      ],
@@ -41,55 +50,81 @@
    ],
    "local_rules": [
     {
-     "id": "policy:epc-quotes",
+     "id": "policy:epc-one",
      "topic": "amount",
-     "text": "Up to $100,000, the county's buyers take quotes. The guide sets no number.",
+     "text": "Under $5,000, a verified price from one vendor is enough, written or spoken.",
      "from": null,
      "above": false,
-     "quotes": null,
+     "quotes": 1,
      "approver": null,
-     "quote": "QUOTATIONS (Informal Bids; <$100,000)",
+     "quote": "On purchases of less than $5,000.00 required to obtain/solicit a verified price from at least one qualified vendor, written or verbal.",
      "cite": null,
-     "url": "https://www.epcounty.com/DocumentCenter/View/1290",
+     "url": "https://www.epcountytx.gov/DocumentCenter/View/1285",
      "read": "checked"
     },
     {
      "id": "policy:epc-agent",
      "topic": "approve",
-     "text": "The purchasing agent approves every purchase.",
+     "text": "The purchasing agent is responsible for purchases under $100,000.",
      "from": null,
      "above": false,
      "quotes": null,
      "approver": "Purchasing agent",
-     "quote": "all purchases must be approved and coordinated through the Purchasing Agent",
+     "quote": "aids in the purchasing process at all dollar levels and is directly responsible for purchases under $100,000",
      "cite": null,
-     "url": "https://www.epcounty.com/DocumentCenter/View/1290",
+     "url": "https://www.epcountytx.gov/DocumentCenter/View/1285",
+     "read": "checked"
+    },
+    {
+     "id": "policy:epc-coop",
+     "topic": "contract",
+     "text": "Beyond the state's own programs, the county can use a co-op's contract once it has joined that co-op with the Commissioners Court's approval.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "the County must register as a participant in the cooperative as approved by Commissioners Court",
+     "cite": null,
+     "url": "https://www.epcountytx.gov/DocumentCenter/View/1285",
+     "read": "checked"
+    },
+    {
+     "id": "policy:epc-three",
+     "topic": "amount",
+     "text": "From $5,000.01 to $100,000, the county asks for at least three written quotes. A vendor that answers with no bid counts.",
+     "from": 5000,
+     "above": true,
+     "quotes": 3,
+     "approver": null,
+     "quote": "On purchases from $5,000.01 to $100,000.00 required to obtain/solicit a minimum of three (3) written quotations.",
+     "cite": null,
+     "url": "https://www.epcountytx.gov/DocumentCenter/View/1285",
      "read": "checked"
     },
     {
      "id": "policy:epc-formal",
      "topic": "amount",
-     "text": "Over $100,000, the county takes sealed bids or proposals.",
+     "text": "Over $100,000, the county takes sealed bids. Purchases of one kind of item across the whole county in a year count together.",
      "from": 100000,
      "above": true,
      "quotes": null,
      "approver": null,
-     "quote": "FORMAL SOLICITATIONS (Bids, Proposals, Qualifications; >$100,000)",
+     "quote": "bids (Invitation for Bid, also called IFB) will be used for contracts exceeding or anticipated to exceed $100,000.",
      "cite": null,
-     "url": "https://www.epcounty.com/DocumentCenter/View/1290",
+     "url": "https://www.epcountytx.gov/DocumentCenter/View/1285",
      "read": "checked"
     },
     {
      "id": "policy:epc-court",
      "topic": "approve",
-     "text": "The Commissioners Court also approves purchases over $100,000.",
+     "text": "The Commissioners Court approves awards over $100,000, on a co-op's contract too.",
      "from": 100000,
      "above": true,
      "quotes": null,
      "approver": "Commissioners Court",
-     "quote": "any purchases greater than $100,000 require additional approval from the County Commissioners Court",
+     "quote": "Awards greater than $100,000 must be approved by the Commissioners Court",
      "cite": null,
-     "url": "https://www.epcounty.com/DocumentCenter/View/1290",
+     "url": "https://www.epcountytx.gov/DocumentCenter/View/1285",
      "read": "checked"
     }
    ],
@@ -180,21 +215,19 @@
    },
    "documents": [
     {
-     "label": "El Paso County Vendor Guide",
-     "url": "https://www.epcounty.com/DocumentCenter/View/1290",
-     "dated": null,
-     "saved_as": "research/documents/el-paso/el-paso-county-vendor-guide-documentcenter-1290.pdf",
+     "label": "El Paso County Purchasing Policies and Procedures, revision 5",
+     "url": "https://www.epcountytx.gov/DocumentCenter/View/1285",
+     "dated": "September 1, 2025",
+     "saved_as": "research/documents/el-paso/el-paso-county-purchasing-policies-procedures-manual.pdf",
      "read": "checked"
     }
    ],
    "waiting": null,
    "notes": [
-    "This is the county's guide for vendors, with no date on it."
+    "The manual says two things about buying through an agreement with another government: page 28 says it doesn't go to the Commissioners Court, whatever it costs, and page 31 says it does at any amount. Plan for the Commissioners Court's approval until the purchasing agent says which is right.",
+    "The purchasing agent can set aside the steps for purchases under $100,000 when that serves the county."
    ],
-   "missing": [
-    "How many quotes the county asks for, and whether very small purchases need any.",
-    "The county's rule on co-ops, and its purchasing policy manual."
-   ],
+   "missing": [],
    "law": {
     "as": "TX county",
     "state": {

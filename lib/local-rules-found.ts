@@ -19,7 +19,7 @@ const GREGG = read("Gregg County Purchasing Policies and Procedures Manual", "ht
 const GREGG_WEB = read("Gregg County, How to do business", "https://greggcounty.texas.gov/departments/purchasing/how-to-do-business", null);
 const TAYLOR = read("Taylor County Policy and Procedures Manual", "https://www.taylorcounty.texas.gov/DocumentCenter/View/1604", "December 1, 2026");
 const NUECES = read("Nueces County Purchasing Policy and Procedures Manual", "https://nuecesco.com/home/showpublisheddocument/22459/636966439092930000", "February 7, 2018");
-const EL_PASO_COUNTY = read("El Paso County Vendor Guide", "https://www.epcounty.com/DocumentCenter/View/1290", null);
+const EL_PASO_COUNTY = read("El Paso County Purchasing Policies and Procedures, revision 5", "https://www.epcountytx.gov/DocumentCenter/View/1285", "September 1, 2025");
 const COLUMBUS = read("City of Columbus Supplier Development Program Manual", "https://www.columbus.gov/files/sharedassets/city/v/1/diversity-and-inclusion/2026-odi-supplier-development-program-manual-march-2026.pdf", "March 2026");
 const LEWISVILLE = read("City of Lewisville, How to do business", "https://www.cityoflewisville.com/city-hall/city-departments/purchasing/how-to-do-business", null);
 const MILWAUKEE_COUNTY = read("Milwaukee County Administrative Manual, procedure 15.01", "https://county.milwaukee.gov/files/county/administrative-services/AMOP/Chapter-15--CBDP/15.01---Contracting-Administration-Process.pdf", "July 21, 2026");
@@ -221,13 +221,15 @@ export const FOUND_POLICIES: LocalPolicy[] = [
   {
     agency: "El Paso County", state: "TX", entity: "county", metro: "El Paso", read_on: "2026-12-26", main: EL_PASO_COUNTY,
     rules: [
-      { id: "epc-quotes", kind: "quotes", from: 0, above: false, quotes: null, text: "Up to $100,000, the county's buyers take quotes. The guide sets no number.", quote: "QUOTATIONS (Informal Bids; <$100,000)", source: EL_PASO_COUNTY },
-      { id: "epc-formal", kind: "formal", from: 100_000, above: true, text: "Over $100,000, the county takes sealed bids or proposals.", quote: "FORMAL SOLICITATIONS (Bids, Proposals, Qualifications; >$100,000)", source: EL_PASO_COUNTY },
-      { id: "epc-agent", kind: "approval", from: 0, above: false, who: "Purchasing agent", text: "The purchasing agent approves every purchase.", quote: "all purchases must be approved and coordinated through the Purchasing Agent", source: EL_PASO_COUNTY },
-      { id: "epc-court", kind: "approval", from: 100_000, above: true, who: "Commissioners Court", elected: true, text: "The Commissioners Court also approves purchases over $100,000.", quote: "any purchases greater than $100,000 require additional approval from the County Commissioners Court", source: EL_PASO_COUNTY },
+      { id: "epc-one", kind: "quotes", from: 0, above: false, quotes: 1, text: "Under $5,000, a verified price from one vendor is enough, written or spoken.", quote: "On purchases of less than $5,000.00 required to obtain/solicit a verified price from at least one qualified vendor, written or verbal.", source: EL_PASO_COUNTY },
+      { id: "epc-three", kind: "quotes", from: 5_000, above: true, quotes: 3, text: "From $5,000.01 to $100,000, the county asks for at least three written quotes. A vendor that answers with no bid counts.", quote: "On purchases from $5,000.01 to $100,000.00 required to obtain/solicit a minimum of three (3) written quotations.", source: EL_PASO_COUNTY },
+      { id: "epc-formal", kind: "formal", from: 100_000, above: true, text: "Over $100,000, the county takes sealed bids. Purchases of one kind of item across the whole county in a year count together.", quote: "bids (Invitation for Bid, also called IFB) will be used for contracts exceeding or anticipated to exceed $100,000.", source: EL_PASO_COUNTY },
+      { id: "epc-agent", kind: "approval", from: 0, above: false, who: "Purchasing agent", text: "The purchasing agent is responsible for purchases under $100,000.", quote: "aids in the purchasing process at all dollar levels and is directly responsible for purchases under $100,000", source: EL_PASO_COUNTY },
+      { id: "epc-court", kind: "approval", from: 100_000, above: true, who: "Commissioners Court", elected: true, text: "The Commissioners Court approves awards over $100,000, on a co-op's contract too.", quote: "Awards greater than $100,000 must be approved by the Commissioners Court", source: EL_PASO_COUNTY },
+      { id: "epc-coop", kind: "coop", from: null, above: false, step: "Check that the county has joined the co-op, with the Commissioners Court's approval.", text: "Beyond the state's own programs, the county can use a co-op's contract once it has joined that co-op with the Commissioners Court's approval.", quote: "the County must register as a participant in the cooperative as approved by Commissioners Court", source: EL_PASO_COUNTY },
     ],
-    missing: ["How many quotes the county asks for, and whether very small purchases need any.", "The county's rule on co-ops, and its purchasing policy manual."],
-    notes: ["This is the county's guide for vendors, with no date on it."],
+    missing: [],
+    notes: ["The manual says two things about buying through an agreement with another government: page 28 says it doesn't go to the Commissioners Court, whatever it costs, and page 31 says it does at any amount. Plan for the Commissioners Court's approval until the purchasing agent says which is right.", "The purchasing agent can set aside the steps for purchases under $100,000 when that serves the county."],
   },
   {
     agency: "City of Columbus", state: "OH", entity: "municipality", metro: "Columbus", read_on: "2026-12-26", main: COLUMBUS,

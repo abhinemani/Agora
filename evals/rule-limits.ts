@@ -172,7 +172,7 @@ export const RULE_LIMIT_CASES: Case[] = [
       is<S>("El Paso and Gregg County start bids below the state's $100,000", (v) => /From \$50,000, up to \$100,000: A formal bid \(local/.test(v.elPaso!) && /Over \$50,000, up to \$100,000: A formal bid \(local/.test(v.gregg!)),
       is<S>("Milwaukee County's bids start at $25,000", (v) => /From \$25,000, up to \$50,000: A formal bid \(local/.test(v.milwaukee!)),
       is<S>("no D.C. purchasing law over an authority three governments made by compact", (v) => /Over \$350,000/.test(v.wmata!) && !/state/.test(v.wmata!)),
-      is<S>("El Paso County takes quotes to $100,000, then a bid and a vote; Columbus asks three bidders to $50,000", (v) => /^Up to \$100,000: Quotes \(local/.test(v.elPasoCounty!) && /Over \$100,000: A formal bid \(state\+local, Commissioners Court/.test(v.elPasoCounty!) && /^Up to \$50,000: Three quotes \(local/.test(v.columbus!) && /Over \$50,000.*A formal bid/.test(v.columbus!)),
+      is<S>("El Paso County takes one quote to $5,000 and three to $100,000, then a bid and a vote; Columbus asks three bidders to $50,000", (v) => /^Up to \$5,000: One quote.*\nOver \$5,000, up to \$100,000: Three quotes \(local/.test(v.elPasoCounty!) && /Over \$100,000: A formal bid \(state\+local, Commissioners Court/.test(v.elPasoCounty!) && /^Up to \$50,000: Three quotes \(local/.test(v.columbus!) && /Over \$50,000.*A formal bid/.test(v.columbus!)),
       is<S>("no namesake, no second record, and nobody both read and listed as a gap", (v) => v.namesake === "undefined" && v.both === "" && v.lost === ""),
     ],
   },

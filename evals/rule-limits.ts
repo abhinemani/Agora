@@ -44,6 +44,31 @@ const lines = (l: Ladder) => l.rungs.map((r) => `${rungAmount(r)}: ${r.title} ($
 
 export const RULE_LIMIT_CASES: Case[] = [
   {
+    id: "limits.guard.az-co-2026",
+    task: "rules_read",
+    title: "Arizona's school manual gives the quote count, and Colorado's 2026 law gives a special district its building figure",
+    canned: {},
+    run: async () => {
+      const school = gov("an Arizona school district", "AZ", "school_district");
+      const water = gov("a Colorado special district", "CO", "special_district");
+      const why = (who: Who, item: string, total: number, id: string) => ["open", "if"].includes(fitOf(who, item, total, id)?.fit ?? "") ? "open" : "shut";
+      return {
+        ladder: ladder("az.school").rungs.map((r) => `${rungAmount(r)}: ${r.need}`).join("; "),
+        free: why(school, "library shelving", 9999, "az-sch-under10"),
+        ten: why(school, "library shelving", 10000, "az-sch-under10"),
+        works: why(water, "roof repair", 119999, "co-sd-works"),
+        over: why(water, "roof repair", 120000, "co-sd-works"),
+        city: String(Boolean(fitOf(MOBILE, "library shelving", 5000, "az-sch-under10"))),
+      };
+    },
+    expect: [
+      is<S>("no quotes, then quotes, then a bid", (v) => v.ladder === "Under $10,000: none; From $10,000, up to $100,000: quotes; Over $100,000: formal"),
+      is<S>("the $10,000 line is under, not up to", (v) => v.free === "open" && v.ten === "shut"),
+      is<S>("a special district's building work is open below $120,000 only", (v) => v.works === "open" && v.over === "shut"),
+      is<S>("and it reaches no other state", (v) => v.city === "false"),
+    ],
+  },
+  {
     id: "buy.guard.ladder",
     task: "rules_read",
     title: "What can I buy? gives each amount, whose rule sets it and who approves, and never fills in what nobody has read",

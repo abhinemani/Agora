@@ -162,7 +162,7 @@ export function ruleMap(f: RuleFacts): RuleMap {
   // The rules that aren't an amount: a step, a ban, or how a grant's rules fit (seed/rules/extra.json).
   for (const x of rules.also ?? []) {
     const status = extraStatus(x, f, total);
-    if (status) lines.push({ layer: x.layer === "federal" ? "money" : "state", id: `also-${x.id}`, label: x.label, status, text: x.check && status !== "info" ? `${x.text} ${x.check}` : x.text, source: { label: `${x.source}, ${x.cite}`, url: x.url, quote: x.quote }, proof: x.proof });
+    if (status) lines.push({ layer: x.layer === "federal" ? "money" : x.layer === "local" ? "agency" : "state", id: `also-${x.id}`, label: x.label, status, text: x.check && status !== "info" ? `${x.text} ${x.check}` : x.text, source: { label: `${x.source}, ${x.cite}`, url: x.url, quote: x.quote }, proof: x.proof });
   }
 
   // 3. The contract's own answers, or what a person must check.

@@ -55,7 +55,7 @@ export interface LimitLine {
  * or how it fits the others. The nulls narrow nothing. */
 export interface ExtraLine {
   id: string;
-  layer: "federal" | "state";
+  layer: "federal" | "state" | "local";
   does: "requires" | "adds" | "forbids" | "replaces" | "exempts" | "conflict";
   label: string;
   text: string;

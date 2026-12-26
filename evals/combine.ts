@@ -115,6 +115,22 @@ export const COMBINE_CASES: Case[] = [
     ],
   },
   {
+    id: "combine.guard.own",
+    task: "rules_read",
+    title: "One government's own added rule reaches that government and no other, and stays off a shared contract it exempts",
+    canned: {},
+    run: async () => {
+      const at = (city: string, x: Partial<Purchase> = {}, amount = 150000) => buy(who(city, "municipality"), "office chairs", amount, x);
+      return { dallas: at("City of Dallas"), edge: at("City of Dallas", {}, 100000), shared: at("City of Dallas", through("omnia")), plano: at("City of Plano") } as B;
+    },
+    expect: [
+      is<B>("Dallas's small-business goal starts above $100,000", (v) => line(v.dallas, "dax-drive") && !line(v.edge, "dax-drive")),
+      is<B>("not on a co-op contract, which the policy exempts", (v) => !line(v.shared, "dax-drive")),
+      is<B>("and never in Plano", (v) => !line(v.plano, "dax-drive")),
+      is<B>("it stands as Dallas's rule, beside the state's notice", (v) => v.dallas.map.lines.some((l) => l.id === "also-dax-drive" && l.layer === "agency") && v.dallas.map.lines.some((l) => l.label === "A city's bid notice")),
+    ],
+  },
+  {
     id: "combine.guard.pile",
     task: "rules_read",
     title: "The picture keeps every layer in view at every amount, in every state, and a contract meets a rule without hiding it",
@@ -135,7 +151,7 @@ export const COMBINE_CASES: Case[] = [
     expect: [
       is<Record<string, string>>("four rows that each cover every amount, everywhere", (v) => v.gaps === ""),
       is<Record<string, string>>("Dallas shows the state's bid and its own together", (v) => v.state === "No state bid x2; Formal bid x2" && v.local === "No quotes x1; Three quotes x1; Formal bid x2"),
-      is<Record<string, string>>("added steps carry their amounts", (v) => v.added === "Contact two certified small businesses, over $3,000, under $100,000; Form 1295, from $1,000,000"),
+      is<Record<string, string>>("added steps carry their amounts", (v) => v.added === "Contact two certified small businesses, over $3,000, under $100,000; A city's bid notice, over $100,000; Dallas's small-business goal, over $100,000; Form 1295, from $1,000,000"),
       is<Record<string, string>>("on a contract the state's bid is still there, met by the contract", (v) => v.met.endsWith("Formal bid (met) x2")),
     ],
   },

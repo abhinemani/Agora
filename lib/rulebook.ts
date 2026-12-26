@@ -79,7 +79,7 @@ export interface Rule {
   cite: string | null;
   source: { label: string; url: string | null; dated: string | null };
   /** The document itself, a passage a search returned, or a line of the 50-state research. */
-  how: "official" | "excerpt" | "research";
+  how: "official" | "excerpt" | "once" | "research";
   fit: Fit;
   /** What it does to a purchase. Null for a past purchase or a research note, which do nothing. */
   does: "requires" | "adds" | "exempts" | "replaces" | "forbids" | "conflict" | null;
@@ -137,7 +137,7 @@ export function ruleOfLine(r: PolicyRule, at: { state: string; gov: string | nul
     asks: need ? { need, quotes: r.quotes ?? null } : null,
     approver: r.kind === "approval" && r.who ? { who: r.who, vote: Boolean(r.elected), quote: r.quote, cite: r.source.label } : null,
     money: r.kind === "federal" ? "federal" : null,
-    quote: r.quote, source: { label: r.source.label, url: r.source.url, dated: r.source.dated }, how: r.source.how === "excerpt" ? "excerpt" : "official", status: r.source.how === "excerpt" ? "lead" : "confirmed",
+    quote: r.quote, source: { label: r.source.label, url: r.source.url, dated: r.source.dated }, how: r.source.how === "excerpt" || r.source.how === "once" ? r.source.how : "official", status: r.source.how === "excerpt" ? "lead" : r.source.how === "once" ? "partly" : "confirmed",
     does: r.kind === "discretion" ? "exempts" : r.kind === "coop" ? "replaces" : r.kind === "approval" || r.kind === "paperwork" ? "adds" : "requires",
     fit: at.gov ? "adds" : r.kind === "coop" ? "allows" : r.kind === "paperwork" ? "adds" : "floor",
   };

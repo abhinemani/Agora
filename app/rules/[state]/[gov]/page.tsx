@@ -2,7 +2,7 @@
 
 import type { Metadata } from "next";
 import Link from "next/link";
-import { notFound } from "next/navigation";
+import { notFound, redirect } from "next/navigation";
 import { AskRules } from "@/components/AskRules";
 import { RouteList } from "@/components/RouteList";
 import { Ladder } from "@/components/RulesExplorer";
@@ -30,7 +30,9 @@ export default async function GovPage({ params, searchParams }: Props) {
   const { state, gov } = await params;
   const g = localGov(state, gov);
   const own = g ? routesOf(g.state, g.agency) : [];
-  if (!g || !own.length) notFound();
+  if (!g) notFound();
+  // Its limits are read, but no way out of a bid by name: "What can I buy?" holds what Agora has.
+  if (!own.length) redirect(`/what-can-i-buy?who=${g.state.toLowerCase()}.${gov}`);
   const who = theGov(g.agency);
   const st = stateRule(g.state)!;
   const q = await searchParams;

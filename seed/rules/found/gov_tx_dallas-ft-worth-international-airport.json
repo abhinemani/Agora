@@ -14,7 +14,7 @@
    "chars": 0,
    "dated": "Web page, copy of December 5, 2026; policy effective June 1, 2020",
    "read_on": "2026-12-25",
-   "kind": "signers",
+   "kind": "manual",
    "unturned": [],
    "dropped": 0,
    "unread_parts": 0,
@@ -367,9 +367,9 @@
   {
    "kind": "manual",
    "name": "Purchasing policy or manual",
-   "status": "missing",
-   "url": null,
-   "why": "Nothing turned up on the agency's own site or in its published code."
+   "status": "read",
+   "url": "https://www.dfwairport.com/business/opportunities/procurement/proc-faqs/",
+   "why": null
   },
   {
    "kind": "code",

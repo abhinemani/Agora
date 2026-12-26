@@ -14,7 +14,7 @@
    "chars": 0,
    "dated": "Revised 05/20/2020 (tiers confirmed in the November 2026 vendor guide)",
    "read_on": "2026-12-25",
-   "kind": "signers",
+   "kind": "manual",
    "unturned": [],
    "dropped": 0,
    "unread_parts": 0,
@@ -507,9 +507,9 @@
   {
    "kind": "manual",
    "name": "Purchasing policy or manual",
-   "status": "missing",
-   "url": null,
-   "why": "Nothing turned up on the agency's own site or in its published code."
+   "status": "read",
+   "url": "https://www.ntta.org/sites/default/files/2022-10/Procurement%20Policy.pdf",
+   "why": null
   },
   {
    "kind": "code",

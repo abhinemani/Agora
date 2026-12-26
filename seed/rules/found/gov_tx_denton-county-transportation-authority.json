@@ -14,7 +14,7 @@
    "chars": 0,
    "dated": "Revised December 2021",
    "read_on": "2026-12-25",
-   "kind": "signers",
+   "kind": "manual",
    "unturned": [],
    "dropped": 0,
    "unread_parts": 0,
@@ -644,9 +644,9 @@
   {
    "kind": "manual",
    "name": "Purchasing policy or manual",
-   "status": "found",
-   "url": "https://www.dcta.net/sites/default/files/2026-10/2026-10-22%20FINAL%20Board%20Agenda%20Meeting%20Packet%20804am.pdf",
-   "why": "Site returned an error; may show newer procurement limits"
+   "status": "read",
+   "url": "https://www.dcta.net/sites/default/files/2022-01/Procurement%20Policy%20and%20Procedures%20Manual%2012-29-21.pdf",
+   "why": null
   },
   {
    "kind": "code",

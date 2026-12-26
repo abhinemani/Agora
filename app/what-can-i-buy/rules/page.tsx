@@ -14,6 +14,7 @@ import { agenciesIn, METROS, metroOf, readIn } from "@/lib/metros";
 import { gapsOf, regionOf, rulesIn } from "@/lib/region";
 import { theGov } from "@/lib/route-words";
 import { askerFor, askerOf, askersIn } from "@/lib/rule-lanes";
+import { READ_ONCE } from "@/lib/rule-map";
 import { bearsOn, searchRules } from "@/lib/rule-search";
 import { govSlug } from "@/lib/buy-routes";
 import { amountText, rulesReaching, TOPICS, type Fit, type Layer, type StackedRule } from "@/lib/rulebook";
@@ -114,7 +115,7 @@ export default async function RulesExplorer({ searchParams }: { searchParams: Se
         <h1 className="mt-2 font-heading text-heading-xl font-bold leading-tight text-ink">{region ? `Buying rules in ${region.name}` : `Every rule for ${said}`}</h1>
         <p data-rule-counts className="mt-2 max-w-[62ch] text-body-sm text-base-darker">
           {all.length} on file: {count("federal")} federal, {count("state")} state and {count("local") ? `${count("local")} local` : "no local ones read yet"}.
-          {spot && ` Local rules are read for ${spot.read} of ${spot.total} cities, counties and school districts here.`}
+          {spot && ` Local rules are read for ${spot.read} of ${spot.total} agencies here.`}
         </p>
         <ul className="mt-4 flex flex-wrap gap-2" aria-label="Metro areas">
           {METROS.map((m) => (
@@ -359,6 +360,7 @@ function Row({ rule: r, topic, whom }: { rule: StackedRule; topic: string | null
         {r.since && <p>In effect since {day(r.since)}.</p>}
         {r.check && <p>{r.check}</p>}
         {r.how === "excerpt" && <p className="font-bold">{r.key.startsWith("extra:") ? "A lead: Agora couldn't open the document it comes from, so check it." : "Agora saw this only in a search result, so check it."}</p>}
+        {r.how === "once" && <p>{READ_ONCE}</p>}
         <Words source={{ label: [r.cite, r.source.label, r.source.dated].filter((x, i, all) => x && all.indexOf(x) === i).join(", "), url: r.source.url, quote: r.quote }} />
         {extra.map((x) => (
           <div key={x.key}>

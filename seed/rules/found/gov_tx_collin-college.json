@@ -14,7 +14,7 @@
    "chars": 0,
    "dated": "Approved September 23, 2025",
    "read_on": "2026-12-25",
-   "kind": "code",
+   "kind": "manual",
    "unturned": [],
    "dropped": 0,
    "unread_parts": 0,
@@ -262,9 +262,9 @@
   {
    "kind": "manual",
    "name": "Purchasing policy or manual",
-   "status": "found",
-   "url": "https://inside.collin.edu/purchasing/general_procedures.html",
-   "why": "The site's robots file could not be read, so no page on this host was opened."
+   "status": "read",
+   "url": "https://www.collin.edu/hr/boardpolicies/september-2025/cflocal-approved-9-23-25.pdf",
+   "why": null
   },
   {
    "kind": "code",

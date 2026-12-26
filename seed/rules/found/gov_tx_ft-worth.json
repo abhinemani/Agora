@@ -14,7 +14,7 @@
    "chars": 0,
    "dated": "Rev. 05, effective September 25, 2025",
    "read_on": "2026-12-25",
-   "kind": "signers",
+   "kind": "manual",
    "unturned": [],
    "dropped": 0,
    "unread_parts": 0,
@@ -360,9 +360,9 @@
   {
    "kind": "manual",
    "name": "Purchasing policy or manual",
-   "status": "found",
-   "url": "https://codelibrary.amlegal.com/codes/ftworth/latest/ftworth_tx/0-0-0-1114",
-   "why": "Save by hand. City Code section 2-9 (council approval). The code host bars Claude's readers; save by hand."
+   "status": "read",
+   "url": "https://www.fortworthtexas.gov/files/assets/public/v/2/finance/transparency-information/procurement-transparency/adobe-searchable-file.pdf",
+   "why": null
   },
   {
    "kind": "code",

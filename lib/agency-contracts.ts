@@ -24,6 +24,8 @@ export interface HeldContract {
   source: string;
   url: string;
   check: string;
+  /** What the list says about renewing it, in its own words. */
+  renewals?: string | null;
 }
 export interface ContractList {
   agency: string;
@@ -40,10 +42,16 @@ const { contracts, lists } = data as { read: string; contracts: HeldContract[]; 
 export const HELD_CONTRACTS = contracts;
 export const CONTRACT_LISTS = lists;
 
+/** Past the last date on file. It may have been renewed, so this is a reason to ask, not proof that it's over. */
+export const hasEnded = (c: HeldContract, today = new Date().toISOString().slice(0, 10)) => c.end !== null && c.end < today;
+
 /** What is on file for one agency, with a sentence on what is missing that belongs beside any list of its contracts. */
-export function contractsOf(who: Pick<Who, "name" | "state">): { contracts: HeldContract[]; lists: ContractList[]; caution: string } {
+export function contractsOf(who: Pick<Who, "name" | "state">, today = new Date().toISOString().slice(0, 10)): { contracts: HeldContract[]; lists: ContractList[]; caution: string } {
   const id = knownAgency(who)?.id;
-  const held = contracts.filter((c) => c.agency === id);
+  const all = contracts.filter((c) => c.agency === id);
+  // A list is a snapshot: a contract past its last date may have been renewed since, so it stays, after the ones in force.
+  const held = [...all.filter((c) => !hasEnded(c, today)), ...all.filter((c) => hasEnded(c, today))];
+  const past = held.filter((c) => hasEnded(c, today)).length;
   const own = lists.filter((l) => l.agency === id);
   const caution = own.some((l) => l.complete === "complete")
     ? "This is the agency's full published list."
@@ -52,5 +60,5 @@ export function contractsOf(who: Pick<Who, "name" | "state">): { contracts: Held
       : held.length
         ? "These come from single agenda items. The agency's own contract list hasn't been read, so it will hold others."
         : "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none.";
-  return { contracts: held, lists: own, caution };
+  return { contracts: held, lists: own, caution: past ? `${caution} ${past === 1 ? "One is" : `${past} are`} past the end date on file, so check whether ${past === 1 ? "it was" : "they were"} renewed.` : caution };
 }

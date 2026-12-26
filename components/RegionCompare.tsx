@@ -135,21 +135,28 @@ export function RegionShares({ region: r }: { region: Region }) {
       </section>
       <section data-region-layers>
         <h2 className={h2}>What is read, and what is missing</h2>
-        <p className="mt-1 max-w-[62ch] text-body-sm text-base-darker">Each layer for the agencies read so far and the largest others: ✓ is on file, – isn&apos;t. Regional means a local co-op names it. Open one to see which documents to find.</p>
-        <Layers list={r.agencies} state={r.metro.state} />
-        <details className={`${box} mt-2 px-4 sm:px-6`}>
-          <summary className={fold}>Regional bodies ({r.bodies.length})</summary>
-          <p className="max-w-[62ch] pb-3 text-ui-xs text-base-darker">Councils of governments, transit, water and other districts. Each one buys under rules of its own.</p>
-          <Layers list={r.bodies} state={r.metro.state} bare />
-        </details>
+        <p className="mt-1 max-w-[62ch] text-body-sm text-base-darker">Each layer, agency by agency: ✓ is on file, – isn&apos;t. Regional means a local co-op names it. Open one to see which documents to find.</p>
+        {([
+          ["Own rules not read yet, largest first", r.agencies.filter((a) => a.local !== "read"), null],
+          ["Own rules read", r.agencies.filter((a) => a.local === "read"), null],
+          ["Regional bodies", r.bodies, "Councils of governments, transit, water, colleges and other districts. Each one buys under rules of its own."],
+        ] as const).map(([name, list, note]) => (
+          <details key={name} className={`${box} mt-2 px-4 sm:px-6`}>
+            <summary className={fold}>
+              {name} ({list.length})
+            </summary>
+            {note && <p className="max-w-[62ch] pb-3 text-ui-xs text-base-darker">{note}</p>}
+            <Layers list={list} state={r.metro.state} />
+          </details>
+        ))}
       </section>
     </>
   );
 }
 
-function Layers({ list, state, bare = false }: { list: RegionAgency[]; state: string; bare?: boolean }) {
+function Layers({ list, state }: { list: readonly RegionAgency[]; state: string }) {
   return (
-    <div className={`divide-y divide-base-lighter ${bare ? "border-t border-base-lighter" : `${box} mt-3 px-4 sm:px-6`}`}>
+    <div className="divide-y divide-base-lighter border-t border-base-lighter">
       {list.map((a) => {
         const layers: [string, boolean][] = [["Federal", true], ["State", a.state], ["Regional", a.regional.length > 0], ["Local", a.local === "read"]];
         return (

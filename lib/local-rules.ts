@@ -1,12 +1,14 @@
-// What seventeen governments' own documents say about buying, and the state laws that sit on top of them, each with the words
-// it rests on. They cover three metro areas: Dallas, Denver and Phoenix. Every line was read on December 25 or 26, 2026, from the
-// address it names; one marked `excerpt` was seen only as a passage a search returned, and the page says so. Nothing here
+// What real governments' own documents say about buying, and the state laws that sit on top of them, each with the words
+// it rests on. They cover three metro areas: Dallas, Denver and Phoenix. Every line was read on the policy's `read_on` date,
+// from the address it names; one marked `excerpt` was seen only as a passage a search returned, and one marked `once` was read by
+// Agora's metro research and not opened a second time. The page says which. Nothing here
 // is legal advice, and these governments are examples, not customers.
 //
 // A new government goes here only with its document read and quoted. Anyone else's rules are read on /rules
 // (lib/policy-read.ts) and kept with the agency's settings. Client-safe.
 
 import accepted from "@/seed/rules/accepted.json";
+import { DFW_GAPS, DFW_POLICIES } from "./local-rules-dfw";
 import type { Buyer, EntityType, Policy, PolicyRule, RuleSource } from "./types";
 
 const READ_ON = "2026-12-25";
@@ -15,6 +17,13 @@ const doc = (label: string, url: string, dated: string | null, how: RuleSource["
 const DALLAS = doc("City of Dallas ordinance amending Code §§ 2-30 to 2-32", "https://files.amlegal.com/pdffiles/Dallas/33255.pdf", "October 8, 2025");
 const DALLAS_REPORT = doc("City of Dallas Procurement Accountability Report", "https://dallascityhall.com/government/citymanager/Documents/Council%20Materials/Monthly%20Procurement%20Accountability%20Report%20-%20Information%20as%20of%20October%2031,%202026.pdf", "October 31, 2026");
 const DALLAS_COUNTY = doc("Dallas County Purchasing Manual", "https://www.dallascounty.org/Assets/uploads/docs/purchasing/Purchasing-Manual-Revised-2022.pdf", "September 7, 2022");
+const FORT_WORTH = doc("City of Fort Worth Administrative Regulation C-13, Procurement of Goods and Services", "https://www.fortworthtexas.gov/files/assets/public/v/2/finance/transparency-information/procurement-transparency/adobe-searchable-file.pdf", "September 25, 2025");
+const PLANO = doc("City of Plano Suppliers' Guide", "https://content.civicplus.com/api/assets/adf3fb59-ef04-43d7-8979-d159db7b4823", "June 2026");
+const GARLAND = doc("City of Garland City Council policies", "https://www.garlandtx.gov/DocumentCenter/View/23163/2026-Council-rules-of-order-and-policies-FINAL-APPROVED", "2026");
+const ARLINGTON = doc("City of Arlington Procurement Policy", "https://www.arlingtontx.gov/files/assets/city/v/3/finance/documents/financial-transparency/contracts-and-procurement/procurement-policy.pdf", "September 16, 2025", "once");
+const PLANO_POLICY = doc("City of Plano Policy 330.000, Procurement of Goods and Services", "https://content.civicplus.com/api/assets/74e2899d-9052-43db-9f37-856b40cd9b25", "September 1, 2023");
+const GARLAND_AUDIT = doc("City of Garland contract procurement audit", "https://www.garlandtx.gov/DocumentCenter/View/14084/Contract-Procurement-Audit-PDF", "April 27, 2023");
+const DENTON_COUNTY = doc("Denton County Purchasing Policies and Procedures", "https://www.dentoncounty.gov/DocumentCenter/View/11425/Purchasing-Policy-and-Procedure-Manual-PDF", "September 16, 2025");
 const DENVER = doc("Denver Purchasing Policy and Procedure Manual", "https://www.denvergov.org/content/dam/denvergov/Portals/573/documents/Purchasing%20Policy%20Manual%2009202017.pdf", "September 20, 2017");
 const DENVER_XO8 = doc("Denver Executive Order 8, Memorandum 8A", "https://www.denvergov.org/files/assets/public/v/1/executive-orders/documents/2025/xo8-memo-a-2025-final-10k-po-threshold-increasedatesign.pdf", "April 15, 2025");
 const DENVER_CODE = doc("Denver Revised Municipal Code, chapter 20, article IV", "https://library.municode.com/co/denver/codes/code_of_ordinances?nodeId=TITIIREMUCO_CH20FI_ARTIVCOPUCO_DIV2PU", "sections last changed January 6, 2025");
@@ -51,6 +60,15 @@ export interface LocalPolicy extends Policy {
   main: RuleSource;
 }
 
+/** A government whose rules were looked for and not found: what was tried, and the page a person can open. */
+export interface LocalGap {
+  agency: string;
+  state: string;
+  looked_on: string;
+  found: string;
+  url: string;
+}
+
 /** The ones read by hand, in the order the page lists them, then any whose rules the reader found and a person accepted
  * (scripts/review-rules.ts writes seed/rules/accepted.json). */
 export const LOCAL_POLICIES: LocalPolicy[] = [
@@ -82,6 +100,74 @@ export const LOCAL_POLICIES: LocalPolicy[] = [
     missing: ["How many quotes the county wants from $3,001 to $49,999.", "Which co-ops the Commissioners Court has approved a contract with."],
     notes: ["The manual was last changed in 2022, before the state raised its own figure to $100,000. The county may have followed since."],
   },
+  {
+    agency: "City of Fort Worth", state: "TX", entity: "municipality", metro: "Dallas", read_on: "2026-12-26", main: FORT_WORTH,
+    rules: [
+      { id: "fw-small", kind: "discretion", from: 0, above: false, text: "Under $3,000 with one supplier in a fiscal year, counted across the whole city, no competition is needed.", quote: "This means there is no requirement to engage in a competitive bid, perform a HUB check, or utilize the Small Business Preference.", source: FORT_WORTH },
+      { id: "fw-quotes", kind: "quotes", from: 3_000, above: false, quotes: null, text: "From $3,000 to $100,000, the department sends out a request for quotes. It goes to at least two historically underutilized businesses, if the state lists any nearby, and the city's small business preference applies. The regulation sets no number of quotes.", quote: "the department shall ensure that the HUB requirements are satisfied, to utilize the Small Business Preference, and follow the RFQt informal process.", source: FORT_WORTH },
+      { id: "fw-formal", kind: "formal", from: 100_000, above: true, text: "Over $100,000, Fort Worth advertises for formal bids or proposals.", quote: "procurements that involve an expenditure of more than $100,000 and that must be published in a newspaper as required by and in accordance with state law", source: FORT_WORTH },
+      { id: "fw-dept", kind: "approval", from: 0, above: false, who: "Department head or a delegate", text: "Department staff can complete a purchase under $3,000 that needs no signed agreement.", quote: "designate staff to complete purchases under $3,000 where a signed agreement is not required", source: FORT_WORTH },
+      { id: "fw-cpo", kind: "approval", from: 3_000, above: false, who: "Chief procurement officer, for the city manager", text: "The chief procurement officer signs new agreements up to $100,000, including purchases through a co-op.", quote: "New agreements up to $100,000 for Cooperative Agreement Purchases;", source: FORT_WORTH },
+      { id: "fw-council", kind: "approval", from: 100_000, above: true, who: "City council", elected: true, text: "The city council approves every contract over $100,000.", quote: "All contracts and agreements that exceed $100,000 (City Code Section 2-9);", source: FORT_WORTH },
+      { id: "fw-coop", kind: "coop", from: 3_000, above: true, text: "A co-op purchase over $3,000 takes a co-op requisition, with a waiver from the City Manager's Office attached and a completed checklist.", quote: "an attached copy of the waiver from the City Manager's Office authorizing use of the Co-op", source: FORT_WORTH },
+    ],
+    missing: ["How many quotes Fort Worth wants from $3,000 to $100,000. The regulation leaves the steps to the Purchasing Division.", "Which co-ops the city has approved."],
+    notes: ["The regulation says it is due for review in June 2026. The copy on the city's site was still revision 5 on December 26, 2026."],
+  },
+  {
+    agency: "City of Arlington", state: "TX", entity: "municipality", metro: "Dallas", read_on: "2026-12-25", main: ARLINGTON,
+    rules: [
+      { id: "arl-small", kind: "discretion", from: 0, above: false, text: "Up to $3,000, the department finds fair and reasonable pricing, with quotes in writing when possible.", quote: "For purchases of goods or services totaling $3,000 or less, the End User shall find a vendor that provides fair and reasonable pricing, that's in the best interest of the City.", source: ARLINGTON },
+      { id: "arl-quotes", kind: "quotes", from: 3_000, above: true, quotes: 3, text: "Over $3,000 and up to $50,000, the department gets at least three quotes, rotating vendors and preferring Arlington's where practical.", quote: "the End User Department will obtain quotations from a minimum of three vendors, on a rotating basis with preference being provided to Arlington vendors, to the extent reasonably practical.", source: ARLINGTON },
+      { id: "arl-office", kind: "quotes", from: 50_000, above: true, quotes: null, text: "Over $50,000 and up to $100,000, the procurement office gets the quotes through the city's online system.", quote: "For purchases of non-contract goods or services totaling between $50,000 and $100,000, the O.P. will solicit quotations from vendors via the Electronic Procurement Platform.", source: ARLINGTON },
+      { id: "arl-formal", kind: "formal", from: 100_000, above: true, text: "Over $100,000, Arlington takes sealed bids or proposals, unless an exemption applies.", quote: "purchases that require an expenditure of more than $100K require that a competitive sealed bid or a competitive sealed proposal process be utilized, unless an exemption applies.", source: ARLINGTON },
+      { id: "arl-office-ok", kind: "approval", from: 3_000, above: true, who: "The procurement office", text: "The procurement office approves, or a purchase order is in place, before a department authorizes any work.", quote: "under no circumstances is the End User Department allowed to authorize work without the prior approval from the O.P. and/or an approved purchase order.", source: ARLINGTON },
+      { id: "arl-council", kind: "approval", from: 100_000, above: true, who: "City council", elected: true, text: "The city council approves every purchase over $100,000.", quote: "City Council approval, which is required for all purchases greater than $100,000.", source: ARLINGTON },
+      { id: "arl-coop", kind: "coop", from: null, above: false, text: "The city council approves each new co-op agreement. Over $100,000, the procurement office compares prices among co-ops first.", quote: "Before entering into any new agreement, the O.P. researches and recommends cooperatives to City Council for approval.", source: ARLINGTON },
+    ],
+    missing: ["Which co-ops the city council has approved. The city's contract list shows 89 contracts made through one."],
+    notes: ["Two older pages on the city's site still give $50,000 as the bid limit: its purchasing questions and answers, and its 2024 Procurement Manual. Agora uses the policy, which is newer and matches the state's current figure."],
+  },
+  {
+    agency: "City of Plano", state: "TX", entity: "municipality", metro: "Dallas", read_on: "2026-12-26", main: PLANO,
+    rules: [
+      { id: "plano-small", kind: "discretion", from: 0, above: false, text: "Up to $3,000, the department can buy on a single quotation.", quote: "$0 - $3,000: Purchases may be made by the using department based on a single quotation.", source: PLANO },
+      { id: "plano-quotes", kind: "quotes", from: 3_000, above: true, quotes: null, text: "Over $3,000 and under $100,000, the Procurement Department handles the purchase. The guide sets no number of quotes.", quote: "$3,000 - $100,000: Procurements are coordinated through the Procurement Department, with consideration for applicable Texas state law", source: PLANO },
+      { id: "plano-formal", kind: "formal", from: 100_000, above: false, text: "At $100,000 or more, Plano uses a formal competition, unless state law exempts the purchase.", quote: "$100,000 and above: Procurements are subject to formal competitive processes, unless otherwise exempted by the state law.", source: PLANO },
+      { id: "plano-director", kind: "approval", from: 0, above: false, who: "Department director", text: "A department director signs agreements of $50,000 or less.", quote: "Directors have signature authority on any agreement binding the City in instances requiring an expenditure of $50,000 or less.", source: PLANO_POLICY },
+      { id: "plano-manager", kind: "approval", from: 50_000, above: true, who: "City manager or a delegate", text: "The city manager or a delegate signs every larger agreement.", quote: "All other agreements must be signed by the City Manager or his designee.", source: PLANO_POLICY },
+      { id: "plano-council", kind: "approval", from: 100_000, above: true, who: "City council", elected: true, text: "A purchase order over $100,000 needs the city council, or the city manager in writing in its place.", quote: "The Procurement Division may not issue a Purchase Order for greater than $100,000 unless:", source: PLANO_POLICY },
+      { id: "plano-coop", kind: "coop", from: null, above: false, text: "Procurement can compare prices among co-ops. Neither document names one.", quote: "Procurement may garner competition within cooperatives to obtain the best value for the City.", source: PLANO_POLICY },
+    ],
+    missing: ["How many quotes Plano wants from $3,000 to $100,000.", "Which co-ops the city has agreements with."],
+    notes: ["Plano's documents disagree. The 2023 policy asks for sealed bids over $50,000, and the June 2026 guide says $100,000, the state's current figure. Agora uses the guide for the amounts and the policy for who approves.", "The guide says two things about a purchase of exactly $100,000: formal at \"$100,000 and above\", and for goods \"exceeding $100,000\". Agora uses the stricter one."],
+  },
+  {
+    agency: "City of Garland", state: "TX", entity: "municipality", metro: "Dallas", read_on: "2026-12-26", main: GARLAND,
+    rules: [
+      { id: "gar-manager", kind: "approval", from: 0, above: false, who: "City manager", text: "The city manager can approve and sign purchases up to and including $250,000.", quote: "The City Manager is authorized to approve and execute by and on behalf of the City purchases or other contracts requiring expenditures up to and including the amount of $250,000.00.", source: GARLAND },
+      { id: "gar-council", kind: "approval", from: 250_000, above: true, who: "City council", elected: true, text: "The city manager's authority stops at $250,000, so a larger purchase goes to the city council.", quote: "purchases or other contracts requiring expenditures up to and including the amount of $250,000.00.", source: GARLAND },
+      { id: "gar-formal", kind: "formal", from: 50_000, above: true, text: "Over $50,000, Garland takes competitive bids, by the city's 2023 audit.", quote: "purchases above $50,000 must be presented for competitive bidding", source: GARLAND_AUDIT },
+      { id: "gar-coop", kind: "coop", from: null, above: false, text: "A purchase through a co-op or another government's contract doesn't need a bid of its own.", quote: "exemptions include interlocal and cooperative purchase agreements", source: GARLAND_AUDIT },
+    ],
+    missing: ["Garland's Purchasing Directive 1, its own rulebook: the current bid limit, and how many quotes it wants below that.", "Which co-ops the city uses, and on what conditions."],
+    notes: ["The $50,000 bid limit comes from a 2023 audit, before the state's limit rose to $100,000 on September 1, 2025. Agora uses it until the city's directive is read, because it is the stricter one."],
+  },
+  {
+    agency: "Denton County", state: "TX", entity: "county", metro: "Dallas", read_on: "2026-12-26", main: DENTON_COUNTY,
+    rules: [
+      { id: "dnc-small", kind: "quotes", from: 0, above: false, quotes: 1, text: "Below $10,000, the department attaches a quote to its requisition. Purchasing can ask for more.", quote: "Quotes must be attached to the requisition.", source: DENTON_COUNTY },
+      { id: "dnc-two", kind: "quotes", from: 10_000, above: false, quotes: 2, text: "From $10,000 to $49,999, the department sends the request to Purchasing or gets two written quotes.", quote: "Solicit 2 written quotes if applicable.", source: DENTON_COUNTY },
+      { id: "dnc-purchasing", kind: "quotes", from: 50_000, above: false, quotes: null, text: "From $50,000, Purchasing decides how the county competes the purchase.", quote: "Decision on solicitation method will be made by Purchasing", source: DENTON_COUNTY },
+      { id: "dnc-formal", kind: "formal", from: 100_000, above: true, text: "Over $100,000, the county takes formal bids. It counts everything the county buys of one kind in a fiscal year.", quote: "Formal competitive bidding with expenditures in excess of $100,000 requires formal approval by Commissioners Court", source: DENTON_COUNTY },
+      { id: "dnc-director", kind: "approval", from: 0, above: false, who: "Director of Purchasing", text: "The Director of Purchasing signs purchases and contracts under $100,000, including those through a co-op.", quote: "The Commissioners Court has delegated the authority to the Director of Purchasing, or designee, to sign documents with a value of less than $100,000 on all purchases and contracts, and Competitively Bid Cooperative Contract purchases.", source: DENTON_COUNTY },
+      { id: "dnc-court", kind: "approval", from: 100_000, above: false, who: "Commissioners Court", elected: true, text: "At $100,000 or more, the Commissioners Court votes.", quote: "Any document requiring a signature that has a value of $100,000 or greater shall be approved by the Commissioners Court and signed by the County Judge or a Commissioner in the Judge’s absence.", source: DENTON_COUNTY },
+      { id: "dnc-coop", kind: "coop", from: null, above: false, text: "The county may buy through a co-op. The Director of Purchasing can sign the co-op agreements, Purchasing compares prices among co-ops, and the co-op's quote goes in with the requisition.", quote: "The Director of Purchasing has authority to execute interlocal cooperative purchase agreements, satisfying competitive bid requirements, in compliance with statutes and as determined to be the best value and in the best interest of Denton County.", source: DENTON_COUNTY },
+    ],
+    missing: ["Which co-ops the county has signed agreements with."],
+    notes: ["For a co-op contract of exactly $100,000, one section sends it to the Commissioners Court and another only above $100,000. Agora uses the stricter one."],
+  },
+  ...DFW_POLICIES,
   {
     agency: "Tarrant County", state: "TX", entity: "county", metro: "Dallas", read_on: "2026-12-26", main: TARRANT,
     rules: [
@@ -260,7 +346,7 @@ export const LOCAL_POLICIES: LocalPolicy[] = [
       { id: "mesa-coop", kind: "coop", from: null, above: false, text: "On another government's or a co-op's contract, the department has to show the prices are the city's best value, that the competition met Mesa's own standard, and that the contract was set up to be shared.", quote: "Due diligence must be performed to ensure the Contract provides the best value for the City", source: MESA },
     ],
     missing: ["Mesa's Procurement Rules, which the policy points to for how a formal process runs."],
-    notes: ["Professional services over $100,000 go to the city manager or an assistant or deputy, not the city council.", "Renewing a software license counts as a professional service. It goes by competition, a co-op contract, one source, or several quotes (section V.H)."],
+    notes: ["Professional services over $100,000 go to the city manager or an assistant or deputy, not the city council.", "Renewing a software license counts as a professional service. It goes by competition, a co-op contract, one source, or several quotes (section V.H).", "The city's web page still says formal bids start above $50,000. The policy, revised in July 2023, says $100,000, and Agora uses the policy."],
   },
   {
     agency: "City of Scottsdale", state: "AZ", entity: "municipality", metro: "Phoenix", read_on: "2026-12-26", main: SCOTTSDALE,
@@ -272,7 +358,7 @@ export const LOCAL_POLICIES: LocalPolicy[] = [
       { id: "scot-coop", kind: "coop", from: null, above: false, text: "The city may use another government's contract if the contractor will extend it to Scottsdale. Over $50,000, the purchasing director approves the request.", quote: "the Director shall approve a written request for the use of a contract issued by or for use by another governmental agency in the City's contract file, provided the contractor is willing to extend the contract to the City.", source: SCOTTSDALE },
     ],
     missing: [],
-    notes: ["The city council awards construction and professional services over $25,000 (section 2-201). Goods and other services are awarded by the purchasing office."],
+    notes: ["The city council awards construction and professional services over $25,000 (section 2-201). Goods and other services are awarded by the purchasing office.", "A newer edition of the code, effective April 18, 2026, gives the same $25,000 and $50,000. Agora read it once and hasn't compared the rest."],
   },
   {
     agency: "City of Glendale", state: "AZ", entity: "municipality", metro: "Phoenix", read_on: "2026-12-26", main: GLENDALE,
@@ -285,7 +371,7 @@ export const LOCAL_POLICIES: LocalPolicy[] = [
       { id: "glen-coop", kind: "coop", from: null, above: false, text: "A co-op purchase takes a linking agreement between the city and the supplier, at any amount. The city council approves it at $100,000 or more.", quote: "A Linking Agreement is required whether purchasing a good or service from a cooperative contract.", source: GLENDALE },
     ],
     missing: ["Which co-ops the city belongs to."],
-    notes: ["Under $10,000, the policy's definitions speak of three verbal quotes where practical, and its section 701 allows a direct purchase at a fair price. Agora follows section 701."],
+    notes: ["Under $10,000, the policy's definitions speak of three verbal quotes where practical, and its section 701 allows a direct purchase at a fair price. Agora follows section 701.", "The city's web page is stricter than its policy: it starts quotes at $5,000, with at least three, spoken or written, up to $9,999. Ask purchasing which it follows (glendaleaz.gov, read December 25, 2026)."],
   },
   ...(accepted as unknown as LocalPolicy[]),
 ];
@@ -316,14 +402,19 @@ export const STATE_LAW: Record<string, StateLaw[]> = {
   ],
 };
 
-const plain = (s: string) => s.toLowerCase().replace(/^(the )?(city and county|city|town|county) of /, "").replace(/[^a-z ]/g, "").replace(/\s+/g, " ").trim();
+const plain = (s: string) => s.toLowerCase().replace(/^(the )?(city and county|city|town|county) of /, "").replace(/[^a-z ]/g, "").replace(/\s+/g, " ").trim().replace(/^ft /, "fort ").replace(/ independent school district$/, " isd").replace(/ college district$/, " college");
+/** "Dallas County", and not "Denton County Transportation Authority". */
+const isCounty = (name: string) => /\bcounty\b/i.test(name) && !/^city and county/i.test(name) && !/\b(district|authority|college|hospital|department|office|isd|mud)\b/i.test(name);
 
 /** The held policy for a government, by its name and state together: there is a Dallas County in five states. */
 export function heldPolicy(b: Partial<Pick<Buyer, "name" | "state">> | null | undefined): LocalPolicy | null {
   if (!b?.name || !b.state) return null;
-  const county = /\bcounty\b(?! college)/i.test(b.name) && !/^city and county/i.test(b.name);
+  const county = isCounty(b.name);
   return LOCAL_POLICIES.find((p) => p.state === b.state && (p.entity === "county") === county && plain(p.agency) === plain(b.name!)) ?? null;
 }
+
+/** What Agora tried for a government whose rules it hasn't read, or null where nobody has looked. */
+export const localGap = (state: string, name: string): LocalGap | null => DFW_GAPS.find((g) => g.state === state && plain(g.agency) === plain(name)) ?? null;
 
 /** One state's lines for one kind of government, as they stood on a day when one is given. */
 export const stateLaw = (state: string | null | undefined, entity: EntityType, on?: string): StateLaw[] =>

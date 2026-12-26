@@ -35,7 +35,7 @@ const link = "font-bold text-primary underline underline-offset-2 hover:text-pri
 const pick = (on: boolean) => `flex min-h-[44px] items-center border px-3 py-1 text-ui-2xs font-bold no-underline ${on ? "border-primary bg-primary text-white" : "border-base-light bg-white text-ink hover:border-primary"}`;
 const submit = "min-h-[48px] bg-primary px-6 text-ui-xs font-bold text-white hover:bg-primary-dark";
 const short = (n: string) => n.replace(/^(City and County|City|Town) of /, "").replace(/ Independent School District$/, " ISD");
-const KINDS = [["county", "Counties"], ["municipality", "Cities and towns"], ["school_district", "School districts"]] as const;
+const KINDS = [["county", "Counties"], ["municipality", "Cities and towns"], ["school_district", "School districts"], ["higher_education", "Colleges"], ["special_district", "Water, transit, health and other districts"]] as const;
 
 /** Each one ends differently, so pressing through them teaches how the rules meet. */
 const EXAMPLES: { title: string; text: string; q: Record<string, string> }[] = [
@@ -233,7 +233,7 @@ function Metro({ id, at }: { id: string; at: string }) {
       </ul>
       <h3 className="mt-4 text-ui-xs font-bold text-ink">Not read yet</h3>
       <p className="text-ui-2xs text-base-darker">
-        Federal and state law only. Agora has read {read.length} of the {all.length} cities, counties and school districts here.
+        Federal and state law only. Agora has read {read.length} of the {all.length} cities, counties, school districts and other agencies here.
       </p>
       <ul className="mt-2 flex flex-wrap gap-2">
         {top.map((g) => (
@@ -250,7 +250,7 @@ function Metro({ id, at }: { id: string; at: string }) {
             All {all.length} in {m.name}
           </label>
           <select id="buy-metro" name="who" key={m.id} className={field}>
-            {KINDS.map(([kind, name]) => (
+            {KINDS.filter(([kind]) => all.some((g) => g.entity === kind)).map(([kind, name]) => (
               <optgroup key={kind} label={name}>
                 {all
                   .filter((g) => g.entity === kind)

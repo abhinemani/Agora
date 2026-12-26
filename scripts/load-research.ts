@@ -31,8 +31,11 @@ for (const [url, file] of kept) if (linked.has(url) && existsSync(join(SOURCE, f
 
 const rows = directoryRows(state);
 const plain = (s: string) => s.toLowerCase().replace(/\bisd\b/, "independent school district").replace(/&/g, "and").replace(/[^a-z ]/g, " ").replace(/\b(the|of|city|town|texas|district|system)\b/g, " ").replace(/\s+/g, " ").trim();
+/** Names the research gives to a government the directory holds more than once, and the record its rules are kept under. */
+const AS: Record<string, string> = { "Parkland Health (Dallas County Hospital District)": "gov_tx_parkland-health-and-hospital-system", "JPS Health Network (Tarrant County Hospital District)": "gov_tx_tarrant-county-hospital-district-dba-jps-health-network" };
 /** The directory's record for a name as the research writes it: as it stands, or either name of "One (Other)". */
 function govFor(name: string) {
+  if (AS[name]) return rows.find((r) => r.id === AS[name]) ?? null;
   const both = name.match(/^(.*?)\s*\((.*)\)\s*$/);
   for (const n of [name, ...(both ? [both[1], both[2]] : [])]) {
     const held = heldPolicy({ name: n, state });

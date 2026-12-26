@@ -5,6 +5,7 @@
 // Three sources, in this order: seed/coops/memberships.json (documents read by hand, and member lists for a region), the
 // co-ops' own lists in the directory (lib/directory.ts), and state law for who may join. Server only.
 
+import memberLists from "@/seed/coops/member-lists.json";
 import data from "@/seed/coops/memberships.json";
 import { PUBLISHED_COOPS, SEED_COOPS } from "./coops";
 import { findGovernment, getGovernment } from "./directory";
@@ -40,6 +41,8 @@ interface Program {
   /** The member list Agora holds. `partial` says what part of it. */
   list: { name: string; url: string; as_of: string; states: string[] | null; partial?: string } | null;
   no_list: string | null;
+  /** The directory record of the government that runs it. */
+  run_by?: string;
   eligible: { types: string[]; url: string }[];
   note: string | null;
 }
@@ -63,6 +66,17 @@ export interface KnownAgency {
   /** Its records in the co-op directory. Some governments are listed there under more than one name. */
   directory: string[];
 }
+/** A co-op's whole member list, name by name as it prints them, each with its directory record where one was found. */
+export interface MemberList {
+  read: string;
+  /** Matches a person made, and null where a person checked and there is none. */
+  by_hand: Record<string, string | null>;
+  /** Names that more than one government goes by, with the record of each. The list doesn't say which it means. */
+  shared_names: Record<string, string[]>;
+  members: { name: string; id: string | null }[];
+}
+export const MEMBER_LISTS = memberLists as Record<string, MemberList>;
+
 interface Data {
   read: string;
   programs: Program[];
@@ -105,6 +119,11 @@ function listed(p: Program, who: Who, govs: DirectoryGovernment[]): Fact {
   const all = govs.flatMap((g) => g.coops).filter((c) => c.coop_id === p.id);
   const on = all.find((c) => c.listed);
   if (on && p.list) return fact("yes", `Named on the ${p.list.name}${on.member_id ? `, member ${on.member_id}` : ""}`, p.list.url, p.list.as_of, "the co-op's own list");
+  const whole = MEMBER_LISTS[p.id]?.members.find((m) => m.id && govs.some((g) => g.id === m.id));
+  if (whole && p.list) return fact("yes", `Named on the ${p.list.name} as "${whole.name}"`, p.list.url, p.list.as_of, "the co-op's own list");
+  const shared = Object.entries(MEMBER_LISTS[p.id]?.shared_names ?? {}).find(([, ids]) => govs.some((g) => ids.includes(g.id)))?.[0];
+  if (shared && p.list) return fact("lead", `The ${p.list.name} names "${shared}", a name more than one government goes by`, p.list.url, p.list.as_of, "the co-op's own list");
+  if (p.run_by && govs.some((g) => g.id === p.run_by)) return fact("not_checked", "It runs this program, so the member list doesn't name it", p.url);
   const said = all.find((c) => c.evidence === "agency" && !boughtRecord(c.source_url, govs));
   if (said?.source_url) return fact("yes", "The agency's own page names this co-op", said.source_url, "2026-11-13", "the agency's own page");
   if (p.list && !p.list.partial && (!p.list.states || p.list.states.includes(who.state)))
@@ -131,7 +150,8 @@ function bought(p: Program, who: Who, govs: DirectoryGovernment[]): Fact {
 export function membershipsOf(who: Who): MembershipRow[] {
   const found = findGovernment(who);
   const known = knownAgency(who, found);
-  const govs = [...new Set([...(known?.directory ?? []), ...(found ? [found.id] : [])])].map((id) => getGovernment(id)).filter((g): g is DirectoryGovernment => g !== null);
+  // Two districts can share a name (Wylie ISD), so the hand-checked record decides which one this is.
+  const govs = (known?.directory.length ? known.directory : found ? [found.id] : []).map((id) => getGovernment(id)).filter((g): g is DirectoryGovernment => g !== null);
   const metro = known?.metro ?? metroOf(who.state, found?.name ?? who.name)?.id ?? null;
   const mine = known ? facts.filter((f) => f.agency === known.id) : [];
   const kept = (coop: string, name: FactName) =>

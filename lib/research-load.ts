@@ -64,6 +64,7 @@ export function fromResearch(r: Research, row: Row, gov: { id: string; name: str
   const listed = (r.documents ?? []).filter((d) => d.agency === row.agency);
   const main = web(row.source_link);
   const docs = new Map<string, FoundDoc>();
+  // The document a row rests on is the one with the amounts, whatever it calls itself.
   const docFor = (link: string | null) => {
     const url = link ?? main;
     const id = hash(url ?? row.document_title ?? row.agency, 8);
@@ -71,7 +72,7 @@ export function fromResearch(r: Research, row: Row, gov: { id: string; name: str
       const d = listed.find((x) => x.link === url);
       const label = d?.document ?? (url === main ? row.document_title : null) ?? `A document of ${gov.name}`;
       const copy = url ? copies.get(url) : undefined;
-      docs.set(id, { id, label, url, file: copy?.file ?? null, sha: copy ? hash(flat(copy.text), 16) : "", chars: copy?.text.length ?? 0, dated: d?.date ?? (url === main ? (row.effective_or_revision_date ?? null) : null), read_on: on, kind: kindOf(gov.entity, label, url) ?? "manual", unturned: [], dropped: 0, unread_parts: 0, by: "research" });
+      docs.set(id, { id, label, url, file: copy?.file ?? null, sha: copy ? hash(flat(copy.text), 16) : "", chars: copy?.text.length ?? 0, dated: d?.date ?? (url === main ? (row.effective_or_revision_date ?? null) : null), read_on: on, kind: url === main && gov.entity !== "school_district" ? "manual" : (kindOf(gov.entity, label, url) ?? "manual"), unturned: [], dropped: 0, unread_parts: 0, by: "research" });
     }
     return docs.get(id)!;
   };
@@ -94,6 +95,6 @@ export function fromResearch(r: Research, row: Row, gov: { id: string; name: str
   // What a person has to save is a lead with its address, not a document nobody could find.
   const leads = [...(row.save_by_hand ?? []).map((s) => ({ url: s.link, title: s.reason, why: s.reason })), ...listed.filter((d) => /^save by hand/i.test(d.how_to_get_it ?? "")).map((d) => ({ url: d.link, title: d.document, why: d.how_to_get_it! }))]
     .filter((l) => web(l.url))
-    .map((l) => ({ ...l, kind: kindOf(gov.entity, l.title, l.url) ?? "manual" }));
+    .map((l) => ({ ...l, why: l.why.replace(/Claude's readers/g, "automated readers"), kind: kindOf(gov.entity, l.title, l.url) ?? "manual" }));
   return { id: gov.id, agency: gov.name, state: gov.state, entity: gov.entity, read_on: on, docs: [...docs.values()], rules: [...rules.values()], wanted: wantedNow(gov.entity, [...docs.values()], leads) };
 }

@@ -9,9 +9,9 @@
    "id": "4fac50d8",
    "label": "Second source: Supplier guide",
    "url": "https://www.friscotexas.gov/DocumentCenter/View/41034/Doing-Business-Brochure",
-   "file": null,
-   "sha": "",
-   "chars": 0,
+   "file": "frisco-supplier-guide-2018.pdf",
+   "sha": "7c7653d1e3ca529c",
+   "chars": 9881,
    "dated": "",
    "read_on": "2026-12-25",
    "kind": "manual",
@@ -37,9 +37,7 @@
    "way": "any",
    "federal": false,
    "things": [],
-   "doubts": [
-    "Quoted by the research, and not yet compared with the document."
-   ],
+   "doubts": [],
    "doc": "4fac50d8",
    "review": null,
    "seen_on": "2026-12-25"
@@ -59,9 +57,7 @@
    "way": "any",
    "federal": false,
    "things": [],
-   "doubts": [
-    "Quoted by the research, and not yet compared with the document."
-   ],
+   "doubts": [],
    "doc": "4fac50d8",
    "review": null,
    "seen_on": "2026-12-25"
@@ -82,7 +78,7 @@
    "federal": false,
    "things": [],
    "doubts": [
-    "Quoted by the research, and not yet compared with the document."
+    "These words aren't in the copy Agora keeps."
    ],
    "doc": "4fac50d8",
    "review": null,
@@ -109,7 +105,7 @@
    "federal": false,
    "things": [],
    "doubts": [
-    "Quoted by the research, and not yet compared with the document."
+    "These words aren't in the copy Agora keeps."
    ],
    "doc": "4fac50d8",
    "review": null,
@@ -131,7 +127,7 @@
    "federal": false,
    "things": [],
    "doubts": [
-    "Quoted by the research, and not yet compared with the document."
+    "These words aren't in the copy Agora keeps."
    ],
    "doc": "4fac50d8",
    "review": null,

@@ -8,7 +8,7 @@ import { wantedFor } from "./agency-docs";
 import { govSlug } from "./buy-routes";
 import { getGovernment } from "./directory";
 import { foundFor, type Wanted } from "./found-rules";
-import { heldPolicy, stateLaw } from "./local-rules";
+import { heldPolicy, localGap, stateLaw } from "./local-rules";
 import { membershipsOf, shownToBelong } from "./memberships";
 import { agenciesIn, METROS, readIn, type Metro } from "./metros";
 import { askerOf, stackOf, type LaneId } from "./rule-lanes";
@@ -87,8 +87,11 @@ export function gapsOf(state: string, name: string, entity: EntityType): RegionA
   // For an agency read by hand, a person has already written down what is missing.
   const lead = (w: Wanted) => ({ name: w.name, holds: kinds.find((k) => k.kind === w.kind)?.holds ?? null, url: w.url, why: w.why });
   if (held) return [...held.missing.map((m) => ({ name: m, holds: null, url: null, why: null })), ...(found?.wanted.filter((w) => w.status === "found").map(lead) ?? [])];
-  if (found) return found.wanted.filter((w) => w.status !== "read").map(lead);
-  return kinds.map((k) => ({ name: k.name, holds: k.holds, url: null, why: null }));
+  // Somebody looked for its rules and couldn't open them: that page comes first, with what happened.
+  const shut = localGap(state, name);
+  const first = shut ? [{ name: `${name}'s purchasing page`, holds: null, url: shut.url, why: shut.found }] : [];
+  if (found) return [...first, ...found.wanted.filter((w) => w.status !== "read" && w.url !== shut?.url).map(lead)];
+  return [...first, ...kinds.map((k) => ({ name: k.name, holds: k.holds, url: null, why: null }))];
 }
 
 function agency(m: Metro, a: { id: string | null; name: string; entity: EntityType; size: number; kind?: string }, local: string[]): RegionAgency {
@@ -128,7 +131,7 @@ export function regionOf(id: string): Region | null {
     count.set(r.coop.id, c);
   }
   // The read ones first, then the largest: a district with 100,000 students isn't smaller than a city of 150,000.
-  const top = [...all.filter((a) => a.read), ...all.filter((a) => !a.read && a.entity !== "school_district").slice(0, TOP - 4), ...all.filter((a) => !a.read && a.entity === "school_district").slice(0, 4)];
+  const top = [...all.filter((a) => a.read && KIND[a.entity]), ...all.filter((a) => !a.read && a.entity !== "school_district").slice(0, TOP - 4), ...all.filter((a) => !a.read && a.entity === "school_district").slice(0, 4)];
   const region: Region = {
     metro: m,
     total: all.length,

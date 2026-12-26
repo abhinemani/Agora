@@ -12,14 +12,14 @@
    "name": "Purchasing policy or manual",
    "status": "found",
    "url": "https://irvingtx.gov/purchasing",
-   "why": "City purchasing page. The site bars Claude's readers; save by hand."
+   "why": "City purchasing page. The site bars automated readers; save by hand."
   },
   {
    "kind": "code",
    "name": "City code and charter on purchasing",
    "status": "found",
    "url": "https://ecode360.com/45598597",
-   "why": "City Code Chapter 16. The code host bars Claude's readers; save by hand."
+   "why": "City Code Chapter 16. The code host bars automated readers; save by hand."
   },
   {
    "kind": "signers",

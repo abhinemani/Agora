@@ -28,6 +28,7 @@ const buy = (w: Who, item: string, amount: number, x: Partial<Purchase> = {}) =>
 const through = (...programs: string[]) => ({ by: { programs } });
 type B = Record<string, Bought>;
 const has = (b: Bought, re: RegExp) => b.answer.needs.some((n) => re.test(n));
+type Bans = { works: string; goods: string; unnamed: Bought["answer"]; virginia: Bought["answer"]; left_out: string; vehicles: string; services: string; schools: string; real: string };
 const line = (b: Bought, id: string) => b.map.lines.some((l) => l.id === `also-${id}`);
 const BID = /^Run a formal bid/;
 
@@ -98,6 +99,39 @@ export const COMBINE_CASES: Case[] = [
       is<{ read: number }>("all 64 read", (v) => v.read === 64),
       is<{ differ: string[] }>(`only the explained differences (${Object.keys(DIFFER).join(", ")})`, (v) => v.differ.join() === Object.keys(DIFFER).join()),
       is<{ silent: string[] }>("every “can't tell yet” names the missing fact and who has it", (v) => !v.silent.length),
+    ],
+  },
+  {
+    id: "combine.guard.state-coop-bans",
+    task: "rules_read",
+    title: "What a state bars from a shared contract is a no, and one that turns on who ran the bid asks first",
+    canned: {},
+    run: async () => {
+      const ask = (state: string, item: string, amount: number, via = "Sourcewell", entity: EntityType = "municipality", name = "City of Example") => canBuy({ who: { state, name, entity, population: null }, item, amount: { amount }, money: "local", by: { programs: [via] }, on: DAY }).answer;
+      const words = (rows: [string, string, number, string?, EntityType?][]) => rows.map((r) => ask(...r).word).join();
+      const station = "construction of a new fire station";
+      return {
+        works: ["NV", "NY", "TN", "OR", "NJ", "MA", "WI"].map((s) => ask(s, station, 900_000).word).join(),
+        goods: ["NV", "NY", "TN", "OR", "NJ", "MA", "WI"].map((s) => ask(s, "office chairs", 60_000).word).join(),
+        unnamed: ask("TN", station, 900_000, "OMNIA Partners"),
+        virginia: ask("VA", station, 900_000),
+        left_out: words([["VA", "roof replacement", 200_000], ["TN", "ambulance", 200_000], ["WI", "paving", 30_000]]),
+        vehicles: ask("TN", "patrol cars", 60_000).word,
+        services: ask("MA", "janitorial services", 80_000).word,
+        schools: words([["AR", "school construction", 1_500_000, "Sourcewell", "school_district"], ["AR", "school construction", 500_000, "Sourcewell", "school_district"], ["OK", "construction of a new school", 900_000, "Sourcewell", "school_district"], ["OK", "roof replacement", 200_000, "Sourcewell", "school_district"]]),
+        real: [ask("NV", "roof replacement", 200_000, "Sourcewell", "county", "Clark County").word, ask("NY", "road paving", 60_000, "Sourcewell", "municipality", "Town of Babylon").word].join(),
+      };
+    },
+    expect: [
+      is<Bans>("building work through a national co-op refused in all seven states", (v) => v.works === Array(7).fill("No").join()),
+      is<Bans>("the same co-op still open for goods there", (v) => v.goods === Array(7).fill("Yes, if").join()),
+      is<Bans>("a co-op whose lead agency nobody has named to be asked about, not refused", (v) => v.unnamed.word === "Can't tell yet" && /^Which state's government ran the bid/.test(v.unnamed.why) && !v.unnamed.why.includes("..")),
+      is<Bans>("Virginia to ask whether the locality runs on its own rules", (v) => v.virginia.word === "Can't tell yet" && /own buying rules/.test(v.virginia.why)),
+      is<Bans>("the things each ban leaves out to stay open", (v) => v.left_out === "Yes, if,Yes, if,Yes, if"),
+      is<Bans>("ordinary new cars refused in Tennessee", (v) => v.vehicles === "No"),
+      is<Bans>("services refused in Massachusetts", (v) => v.services === "No"),
+      is<Bans>("Arkansas's yearly cap and Oklahoma's ban on new school buildings", (v) => v.schools === "No,Yes, if,No,Yes, if"),
+      is<Bans>("a Las Vegas roof and a Long Island road both refused", (v) => v.real === "No,No"),
     ],
   },
   {

@@ -267,6 +267,7 @@ These were downloaded on December 25 and 26, 2026, from sites whose robots rules
 | `nj-lfn-2025-08.pdf` | New Jersey Local Finance Notice 2025-08, on bidding thresholds | https://www.nj.gov/dca/dlgs/lfns/2025/2025-08.pdf |
 | `nj-threshold-tables-2025.pdf` | New Jersey, tables of local and school contracting thresholds, July 2025 | https://www.nj.gov/dca/dlgs/programs/lpcl_docs/Contracting%20Threshold%20Tables.pdf |
 | `nm-home-rule-municipalities.pdf` | New Mexico Legislature, list of home rule municipalities | https://www.nmlegis.gov/Publications/handbook/home_rule_municipalities_24.pdf |
+| `nj-statutes-52-34-6-2-cooperative-purchasing.txt` | N.J.S.A. 52:34-6.2, cooperative purchasing, copied from the Legislature's statutes file of December 25, 2026 | https://pub.njleg.state.nj.us/statutes/STATUTES-TEXT.zip |
 | `ny-comptroller-piggybacking.pdf` | New York State Comptroller, on the piggybacking law | https://www.osc.ny.gov/localgov/pubs/piggybackinglaw.pdf |
 | `ok-senate-session-highlights-2022.pdf` | Oklahoma Senate, 2022 session highlights | https://www.oksenate.gov/sites/default/files/2023-11/2022%20Session%20Highlights_0.pdf |
 | `ok-senate-session-overview-2021.pdf` | Oklahoma Senate, 2021 session overview | https://www.oksenate.gov/sites/default/files/2022-08/2021%20Session%20Overview.pdf |

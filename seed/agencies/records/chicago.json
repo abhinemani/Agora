@@ -789,6 +789,136 @@
      "read": "checked"
     },
     {
+     "id": "route:cps-piggyback",
+     "topic": "contract",
+     "text": "The district can buy from a contract another government competed, if that competition largely met the district's own rules.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The chief procurement officer approves it. Over $500,000 a year, the board approves it too.",
+     "quote": "The CPO is authorized to approve the purchase of Non-biddable Items and Biddable Items based on contracts between another governmental entity and its respective vendors",
+     "cite": "Rule 7-4(b)",
+     "url": "https://cps.edu/sites/cps-policy-rules/board-rules/chapter-7/7-4",
+     "read": "checked"
+    },
+    {
+     "id": "route:cps-coop",
+     "topic": "contract",
+     "text": "The district can buy through the Illinois School Purchasing Network, or from another government's contract offered through a government co-op.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The chief procurement officer approves it. Over $500,000 a year, the board approves it too.",
+     "quote": "procured from another governmental agency and offered by or through a government purchasing cooperative in which the contracts were entered into in accordance with the purchasing laws and regulations of the procuring government entity",
+     "cite": "Rule 7-4(e)",
+     "url": "https://cps.edu/sites/cps-policy-rules/board-rules/chapter-7/7-4",
+     "read": "checked"
+    },
+    {
+     "id": "route:cps-sole",
+     "topic": "special",
+     "text": "Over $35,000, a purchase that doesn't need a bid can go to one supplier when a review committee finds it meets the district's reasons.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The chief procurement officer approves it after the committee's review.",
+     "quote": "A sole or single source contract or purchase may be approved by the Chief Procurement Officer after the Single/Sole Source Committee determines that it meets one or more of the following criteria",
+     "cite": "Manual, chapter 7",
+     "url": "https://cps.edu/globalassets/cps-pages/procurement/external-procurement-manual-2024-.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:cps-emergency",
+     "topic": "special",
+     "text": "The district can buy at once after a fire, an accident or a threat to health, safety or the school day.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "A chief officer and the chief procurement officer approve it, and then three quarters of the board.",
+     "quote": "such action is necessary to prevent material loss or damage to property, bodily injury or loss of life",
+     "cite": "Manual 6.1",
+     "url": "https://cps.edu/globalassets/cps-pages/procurement/external-procurement-manual-2024-.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:cps-technology",
+     "topic": "exempt",
+     "text": "Data processing and telecommunications equipment, software and services need no sealed bid. Over $35,000, they need three written quotes.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The board approves anything over $500,000.",
+     "quote": "purchases and contracts for the use, purchase, delivery, movement or installation of data processing equipment, software or services and telecommunications and interconnect equipment, software and services",
+     "cite": "Rule 7-2(c)",
+     "url": "https://www.cps.edu/sites/cps-policy-rules/board-rules/chapter-7/7-2",
+     "read": "checked"
+    },
+    {
+     "id": "route:cps-food",
+     "topic": "exempt",
+     "text": "Perishable food and drinks need no sealed bid.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The board approves anything over $500,000.",
+     "quote": "contracts for the purchase of perishable foods and perishable beverages",
+     "cite": "Rule 7-2(c)",
+     "url": "https://www.cps.edu/sites/cps-policy-rules/board-rules/chapter-7/7-2",
+     "read": "checked"
+    },
+    {
+     "id": "route:cps-professional",
+     "topic": "exempt",
+     "text": "Services that turn on a person's high professional skill need no sealed bid.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The board approves anything over $500,000.",
+     "quote": "contracts for the services of individuals possessing a high degree of professional skill where the ability or fitness of the individual plays an important part",
+     "cite": "Rule 7-2(c)",
+     "url": "https://www.cps.edu/sites/cps-policy-rules/board-rules/chapter-7/7-2",
+     "read": "checked"
+    },
+    {
+     "id": "route:cps-maker",
+     "topic": "exempt",
+     "text": "The maker of a piece of equipment, or its authorized agent, can service it or supply its parts without a sealed bid.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The board approves anything over $500,000.",
+     "quote": "where such contracts are made with the manufacturer or authorized service agent of that equipment",
+     "cite": "Rule 7-2(c)",
+     "url": "https://www.cps.edu/sites/cps-policy-rules/board-rules/chapter-7/7-2",
+     "read": "checked"
+    },
+    {
+     "id": "route:cps-government",
+     "topic": "contract",
+     "text": "Goods or services from another governmental agency need no sealed bid.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The board approves anything over $500,000.",
+     "quote": "contracts for goods or services procured from another governmental agency",
+     "cite": "Rule 7-2(c)",
+     "url": "https://www.cps.edu/sites/cps-policy-rules/board-rules/chapter-7/7-2",
+     "read": "checked"
+    },
+    {
+     "id": "route:cps-categories",
+     "topic": "exempt",
+     "text": "The chief procurement officer keeps a list of things that can't sensibly be competed. The rule names utility costs, airfare, conferences and seminars, advertising and marketing.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The chief procurement officer approves the category first.",
+     "quote": "including but not limited to public utility costs, airfare, conference or seminar attendance, advertising, and/or marketing services",
+     "cite": "Rule 7-1(e)",
+     "url": "https://cps.edu/sites/cps-policy-rules/board-rules/chapter-7/7-1",
+     "read": "checked"
+    },
+    {
      "id": "policy:cps-formal",
      "topic": "amount",
      "text": "Over $35,000, the district takes sealed bids for anything that can be bid.",
@@ -900,6 +1030,13 @@
      "url": "https://www.cps.edu/sites/cps-policy-rules/board-rules/chapter-7/7-2",
      "dated": "December 14, 2023",
      "saved_as": "research/documents/chicago/chicago-public-schools-board-of-education-of-the-c-board-rule-7-2-and-the-2024-procurement-manual.html",
+     "read": "checked"
+    },
+    {
+     "label": "Chicago Board of Education Rule 7-1",
+     "url": "https://cps.edu/sites/cps-policy-rules/board-rules/chapter-7/7-1",
+     "dated": "April 26, 2023",
+     "saved_as": "research/documents/chicago/chicago-public-schools-board-of-education-of-the-c-board-rule-7-1.html",
      "read": "checked"
     }
    ],
@@ -2417,13 +2554,31 @@
      "approver": null
     },
     {
-     "amount": "Over $40,000",
+     "amount": "Over $40,000, up to $50,000",
      "from": 40000,
      "needs": "A formal bid",
      "set_by": [
       "local"
      ],
      "approver": "Vice president of purchasing"
+    },
+    {
+     "amount": "Over $50,000, up to $250,000",
+     "from": 50000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": "President"
+    },
+    {
+     "amount": "Over $250,000",
+     "from": 250000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": "Chicago Transit Board"
     }
    ],
    "local_rules": [
@@ -2454,6 +2609,84 @@
      "read": "checked"
     },
     {
+     "id": "route:cta-sole",
+     "topic": "special",
+     "text": "The CTA can negotiate with one supplier when it is the only reasonable source for what the agency needs.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "A review committee approves the reason, or the purchasing director for a small purchase. The board approves anything over $100,000.",
+     "quote": "only one reasonably available source for goods or services, including construction",
+     "cite": "CTA 9.2(A)",
+     "url": "https://www.transitchicago.com/assets/1/28/CTA_Procurement_Policies_and_Procedures.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:cta-emergency",
+     "topic": "special",
+     "text": "In an emergency, the CTA can negotiate with one source or get limited competition.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The president or the vice president of purchasing authorizes it, with the general counsel's agreement and the chairman's approval.",
+     "quote": "Emergency procurements may be negotiated with one source or on a limited competition basis depending upon the circumstances.",
+     "cite": "CTA 4.3(A)",
+     "url": "https://www.transitchicago.com/assets/1/28/CTA_Procurement_Policies_and_Procedures.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:cta-piggyback",
+     "topic": "contract",
+     "text": "The CTA can buy on a contract another government, a transit agency or a public co-op awarded, if that contract lets other agencies join.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The usual approval limits apply.",
+     "quote": "Contracts awarded by other governmental agencies, transportation agencies, or public cooperative purchasing organizations if such contracts permit participation by other government agencies.",
+     "cite": "CTA 4.4(A)(i)",
+     "url": "https://www.transitchicago.com/assets/1/28/CTA_Procurement_Policies_and_Procedures.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:cta-state",
+     "topic": "contract",
+     "text": "The CTA can buy goods, supplies and services on a contract the State of Illinois let.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "For purchases of personal property, supplies and services under any contract let by the State of Illinois pursuant to lawful procurement procedures.",
+     "cite": "CTA 1.4(H)",
+     "url": "https://www.transitchicago.com/assets/1/28/CTA_Procurement_Policies_and_Procedures.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:cta-gsa",
+     "topic": "contract",
+     "text": "The CTA can order information technology services from the federal government's schedule 70.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "For information technology services only, orders may be placed under United States General Services Administration Schedule 70.",
+     "cite": "CTA 4.4(B)",
+     "url": "https://www.transitchicago.com/assets/1/28/CTA_Procurement_Policies_and_Procedures.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:cta-professional",
+     "topic": "exempt",
+     "text": "Professional services, and work that needs technical or artistic skill, need no competitive bid when no federal money is used.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Where the procurement is for professional services, or requires technical or artistic skill, and federal funds are not utilized.",
+     "cite": "CTA 1.4(B)",
+     "url": "https://www.transitchicago.com/assets/1/28/CTA_Procurement_Policies_and_Procedures.pdf",
+     "read": "checked"
+    },
+    {
      "id": "policy:cta-formal",
      "topic": "amount",
      "text": "Over $40,000, the CTA takes competitive bids and advertises them.",
@@ -2475,6 +2708,32 @@
      "quotes": null,
      "approver": "Vice president of purchasing",
      "quote": "may authorize and execute contracts up to a maximum of $50,000.",
+     "cite": null,
+     "url": "https://www.transitchicago.com/assets/1/28/CTA_Procurement_Policies_and_Procedures.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:cta-president",
+     "topic": "approve",
+     "text": "The president or the chairman signs contracts up to $250,000. For construction and single-source contracts, that stops at $100,000.",
+     "from": 50000,
+     "above": true,
+     "quotes": null,
+     "approver": "President",
+     "quote": "sole source contracts up to $100,000",
+     "cite": null,
+     "url": "https://www.transitchicago.com/assets/1/28/CTA_Procurement_Policies_and_Procedures.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:cta-board",
+     "topic": "approve",
+     "text": "The board approves a contract over $250,000. For construction and single-source contracts, it does so over $100,000.",
+     "from": 250000,
+     "above": true,
+     "quotes": null,
+     "approver": "Chicago Transit Board",
+     "quote": "by IFB over $250,000; and contracts",
      "cite": null,
      "url": "https://www.transitchicago.com/assets/1/28/CTA_Procurement_Policies_and_Procedures.pdf",
      "read": "checked"
@@ -2535,7 +2794,6 @@
    },
    "notes": [],
    "missing": [
-    "The amount above which the board approves a contract that was bid.",
     "Another page to save by hand. Save by hand. Found by search, not read. The site's reader rules were not checked",
     "Another page to save by hand. Save by hand. Found by search, not read. The site's reader rules were not checked",
     "Another page to save by hand. Save by hand. Found by search, not read. The site's reader rules were not checked"

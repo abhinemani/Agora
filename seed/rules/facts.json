@@ -392,7 +392,7 @@
    "moves": "2027-10-01"
   },
   "az-sch-small": {
-   "quotes": "some"
+   "quotes": 3
   },
   "az-sch-works": {
    "quotes": "some"
@@ -711,6 +711,41 @@
   },
   "add-r-small": {
    "quotes": 0
+  },
+  "wdc-small": {
+   "quotes": 0
+  },
+  "wdc-quotes": {
+   "quotes": "some"
+  },
+  "prm-quotes": {
+   "quotes": 3,
+   "counts": "A year's purchases"
+  },
+  "prm-works": {
+   "quotes": 3,
+   "buys": "works",
+   "counts": "The whole project"
+  },
+  "pra-micro": {
+   "quotes": 1
+  },
+  "pra-informal": {
+   "quotes": 3
+  },
+  "az-sch-under10": {
+   "quotes": 0,
+   "counts": "A fiscal year's purchases of like items"
+  },
+  "az-sch-quotes3": {
+   "quotes": 3,
+   "counts": "A fiscal year's purchases of like items"
+  },
+  "co-sd-works": {
+   "quotes": 0,
+   "buys": "works",
+   "counts": "Each contract",
+   "moves": "2028-07-01"
   }
  },
  "only": {
@@ -995,6 +1030,13 @@
   "Only water districts under Water Code chapter 49": {
    "says": "chapter 49",
    "like": "water|utility|drainage|levee|flood"
+  },
+  "Up to the level the Chief Procurement Officer has set, which may be lower": {
+   "more": true
+  },
+  "Only counties of 20,000 people or fewer with one public golf course": {
+   "max": 20000,
+   "purpose": true
   }
  }
 }

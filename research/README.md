@@ -1,0 +1,65 @@
+# Research and analysis behind the rules
+
+The working papers behind Agora's rules, kept as they were written. The documents they were read from are in `seed/`, and [DOCUMENTS.md](../DOCUMENTS.md) lists everything by state and agency.
+
+None of this is legal advice, and nothing on the site reads these files. A finding reaches Agora only as a record under `seed/` with its own quotation, section and source. Where a file here and a record differ, the record is the later reading.
+
+"Lead" means a search result or an earlier note that nobody has confirmed in the document itself.
+
+## Dallas-Fort Worth handoff, December 26, 2026
+
+`handoff-2026-12-26/`. Made by the product owner with an AI research assistant. It covers Dallas-Fort Worth only. The tables join on `agency_id`, listed in `agencies.csv`.
+
+| File | What it is | How far to trust it |
+|---|---|---|
+| `method-for-combining-rules.md` | How federal, state and local rules combine on one purchase: eight legal routes, ten steps, eight checks | Each statement is marked as law, record, logic or a lawyer's question |
+| `how-the-rules-combine-working-logic.md` | The shorter introduction to that method | Same |
+| `open-questions-and-next-steps.md` | Gaps, dead ends and where to look next | Written when the research stopped partway |
+| `claude-code-to-do-list.md` | The build list that came with the files | A plan, and most of it is done |
+| `texas-rules-read-from-the-statutes.csv` | 35 Texas and federal rules | 27 read in the statute itself; see the status column |
+| `agencies.csv` | 268 agencies with ids | Good |
+| `co-op-memberships.csv` | 500 agency and co-op pairs | 345 come from three published lists; 42 are leads |
+| `sharing-arrangements.csv` | 39 programs and agreements | Good |
+| `existing-contracts.csv` | 69 contracts | Rough: mostly single purchases, not full lists |
+| `dollar-limits.csv` | 38 limits for 20 agencies | Weak: half are leads |
+| `test-purchases.csv` | 64 real purchases with the method's answer | Facts come from agendas. No agency has confirmed an answer |
+| `written-rules-against-practice.csv` | 30 audits, opinions and policies set against what happened | Good; 16 are marked unclear |
+| `source-list.csv` | 272 documents used, with links | Links only |
+| `downloads-list.csv` | Every state's purchasing documents, with links and whether a PDF was found | Many links weren't opened |
+| `download-notes.md`, `save-purchasing-pdfs.sh` | How the PDFs were saved, and the script that saved them | Working notes |
+| `raw/` | The unedited findings behind the tables, with notes on each search | Read through a tool that can paraphrase: check a quotation in the original first |
+
+## Three metros, read December 25, 2026
+
+`metros-2026-12-25/`. Made by an AI research assistant for the product owner, from official documents. Each has a row per agency, the exact quotations with section and page, the state and federal layer, and the documents still to save. "Not found" means it was searched for and not found, never that there is no rule.
+
+| File | What it is | How far to trust it |
+|---|---|---|
+| `dallas-fort-worth.json` | Dallas-Fort Worth agencies' buying rules, co-op memberships and documents | Quotations carry their section. Confirm in the document before relying on one |
+| `denver.xlsx` | 48 agencies around Denver | A formal-bid limit was found for 29. Littleton's row is a 2023 first reading and Douglas County School District's is from 2019 |
+| `phoenix.xlsx` | 37 agencies around Phoenix | A formal-bid limit was found for 19. Five rest on one stored page each |
+
+## Agora's own notes
+
+`agora-notes/`. Written while building Agora, December 25 and 26, 2026.
+
+| File | What it is | How far to trust it |
+|---|---|---|
+| `coverage.md` | What is read and what is missing, by agency around Dallas, Denver and Phoenix, and by state | A count on December 26, 2026, before the research above was loaded |
+| `documents-by-state.md` | What the owner's folder of 318 PDFs held, by place | A count on December 25, 2026 |
+| `documents-not-stored.md` | Documents linked but not saved then, with the reason | Some have been saved since: DOCUMENTS.md is current |
+| `north-texas-findings.md` | What search results said about 11 North Texas agencies | Leads only: none of those documents had been opened |
+| `txshare-pages.md` | TXShare's 80 contract categories and 442 supplier pages, from its sitemap | Shows a page exists, not that its contract is current |
+| `sites-to-allow.txt` | Sites that hold documents still to collect | A list |
+| `download-results.json`, `download-results-owner-folder.csv` | What each download attempt returned | A log |
+
+## Research kept elsewhere
+
+- The 50-state cooperative purchasing research of November 13, 2026: `seed/states/source/`
+- The co-op directory's sources and member lists: `seed/coops/source/` and `seed/coops/member-lists.json`
+- The contract catalog's sources, with how each was collected: `seed/catalog/source/README.md`
+- The rules themselves, with quotations: `seed/rules/`, explained in the main README
+
+## Adding to it
+
+Put each new batch in a folder named for what it is and the day it was made, add its rows here, put its documents in `seed/rules/source/` or `seed/agencies/source/`, and run `npm run index:documents`. Read every file for personal details first.

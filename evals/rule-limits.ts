@@ -2,6 +2,8 @@
 // figures that change on a date, which governments a rule reaches, and conditions still to be confirmed. The governments
 // are real and the purchases are made up.
 
+import { readFileSync } from "node:fs";
+import { INDEX_FILE, documentIndex } from "../scripts/document-index-build";
 import { allRoutes, deepStates, fitRoutes, limitsFor, localGovs, missingFor, routesOf, waysFor } from "../lib/buy-routes";
 import { ceilingOf, rulesFor, stateFigure } from "../lib/buying-rules";
 import { homeRuleDoubt, homeRuleIn, homeRuleOf, homeRuleStates } from "../lib/home-rule";
@@ -43,6 +45,45 @@ const named = (name: string, state: string, entity_type: EntityType = "municipal
 const lines = (l: Ladder) => l.rungs.map((r) => `${rungAmount(r)}: ${r.title} (${r.by.join("+") || "unread"}, ${r.approver?.who ?? "approver not on file"})`).join("\n");
 
 export const RULE_LIMIT_CASES: Case[] = [
+  {
+    id: "documents.guard.index",
+    task: "rules_read",
+    title: "Every document and research file held is described, and in the one list by state and agency",
+    canned: {},
+    run: async () => {
+      const { text, problems } = documentIndex();
+      return { problems: problems.join("; "), current: String(readFileSync(INDEX_FILE, "utf8") === text) };
+    },
+    expect: [
+      is<S>("no file left out of its README", (v) => v.problems === ""),
+      is<S>("DOCUMENTS.md to be current (npm run index:documents)", (v) => v.current === "true"),
+    ],
+  },
+  {
+    id: "limits.guard.az-co-2026",
+    task: "rules_read",
+    title: "Arizona's school manual gives the quote count, and Colorado's 2026 law gives a special district its building figure",
+    canned: {},
+    run: async () => {
+      const school = gov("an Arizona school district", "AZ", "school_district");
+      const water = gov("a Colorado special district", "CO", "special_district");
+      const why = (who: Who, item: string, total: number, id: string) => ["open", "if"].includes(fitOf(who, item, total, id)?.fit ?? "") ? "open" : "shut";
+      return {
+        ladder: ladder("az.school").rungs.map((r) => `${rungAmount(r)}: ${r.need}`).join("; "),
+        free: why(school, "library shelving", 9999, "az-sch-under10"),
+        ten: why(school, "library shelving", 10000, "az-sch-under10"),
+        works: why(water, "roof repair", 119999, "co-sd-works"),
+        over: why(water, "roof repair", 120000, "co-sd-works"),
+        city: String(Boolean(fitOf(MOBILE, "library shelving", 5000, "az-sch-under10"))),
+      };
+    },
+    expect: [
+      is<S>("no quotes, then quotes, then a bid", (v) => v.ladder === "Under $10,000: none; From $10,000, up to $100,000: quotes; Over $100,000: formal"),
+      is<S>("the $10,000 line is under, not up to", (v) => v.free === "open" && v.ten === "shut"),
+      is<S>("a special district's building work is open below $120,000 only", (v) => v.works === "open" && v.over === "shut"),
+      is<S>("and it reaches no other state", (v) => v.city === "false"),
+    ],
+  },
   {
     id: "buy.guard.ladder",
     task: "rules_read",

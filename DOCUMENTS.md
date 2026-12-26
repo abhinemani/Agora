@@ -2,7 +2,7 @@
 
 The laws, codes, manuals, policies and contract papers Agora has collected, and the research done on them. Written by `npm run index:documents` from the README beside each set, so change those and run it again.
 
-**523 documents**, 278 of them read for a rule or a contract, and **35 research files**.
+**526 documents**, 281 of them read for a rule or a contract, and **35 research files**.
 
 What couldn't be stored, with its link and the reason, is under [Not kept here](seed/rules/source/README.md#not-kept-here).
 
@@ -53,7 +53,7 @@ What couldn't be stored, with its link and the reason, is under [Not kept here](
 | [South Carolina](#south-carolina) | 5 | 0 | 2 |
 | [South Dakota](#south-dakota) | 2 | 0 | 0 |
 | [Tennessee](#tennessee) | 9 | 5 | 1 |
-| [Texas](#texas) | 57 | 56 | 10 |
+| [Texas](#texas) | 60 | 59 | 13 |
 | [Utah](#utah) | 9 | 2 | 1 |
 | [Vermont](#vermont) | 2 | 1 | 0 |
 | [Virginia](#virginia) | 5 | 0 | 1 |
@@ -819,11 +819,23 @@ What each file is, who made it and how far to trust it: [research/README.md](res
 - [City of Dallas, monthly procurement accountability report, October 2026](seed/rules/source/dallas-procurement-accountability-report-2026-10.pdf) ([official source](https://dallascityhall.com/government/citymanager/Documents/Council%20Materials/Monthly%20Procurement%20Accountability%20Report%20-%20Information%20as%20of%20October%2031,%202026.pdf))
 - [Texas, Dallas-Fort Worth: City of Dallas, DRIVE vendor policy (March 1, 2026)](seed/rules/source/tx-dallas-drive-vendor-policy.pdf) ([official source](https://dallascityhall.com/departments/procurement/Documents/DRIVE%20Policy.pdf))
 
+### City of Fort Worth Administrative Regulation
+
+- [City of Fort Worth Administrative Regulation C-13, Procurement of Goods and Services, revision 5, September 25, 2025](seed/rules/source/fort-worth-procurement-regulation-2025.pdf) ([official source](https://www.fortworthtexas.gov/files/assets/public/v/2/finance/transparency-information/procurement-transparency/adobe-searchable-file.pdf))
+
 ### City of Frisco
 
 - [City of Frisco community development grant manual, 2026-2027. Its amounts are for those federal grant purchases only, so no city rule rests on it](seed/rules/source/frisco-cdbg-manual-2026.pdf) ([official source](https://friscotexas.gov/DocumentCenter/View/25972/2026-2027-CDBG-Grant-Manual?bidId=))
 - [City of Frisco, the governments and co-ops it has purchasing agreements with. Not loaded yet](seed/agencies/source/frisco-interlocal-agreements-2026.pdf) ([official source](https://www.friscotexas.gov/DocumentCenter/View/41328))
 - [City of Frisco, Doing Business supplier guide, March 2018. Its amounts are older than the city's web page](seed/rules/source/frisco-supplier-guide-2018.pdf) ([official source](https://www.friscotexas.gov/DocumentCenter/View/41034/Doing-Business-Brochure))
+
+### City of Garland
+
+- [City of Garland, 2026 City Council rules of order and policies](seed/rules/source/garland-council-policies-2026.pdf) ([official source](https://www.garlandtx.gov/DocumentCenter/View/23163/2026-Council-rules-of-order-and-policies-FINAL-APPROVED))
+
+### City of Plano Suppliers' Guide
+
+- [City of Plano Suppliers' Guide, revised June 2026](seed/rules/source/plano-suppliers-guide-2026.pdf) ([official source](https://content.civicplus.com/api/assets/adf3fb59-ef04-43d7-8979-d159db7b4823))
 
 ### Collin County
 

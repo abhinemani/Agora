@@ -259,6 +259,28 @@
    "disagreements": [],
    "coops": [
     {
+     "name": "Texas DIR contracts",
+     "facts": {
+      "agreed": {
+       "status": "yes",
+       "proof": "Named on the list of signed agreements for Texas DIR Cooperative Contracts, out-of-state buyers. The list has no date",
+       "url": "https://dir.texas.gov/it-solutions-and-services/organization-outside-texas/icc",
+       "as_of": null
+      }
+     }
+    },
+    {
+     "name": "NASPO ValuePoint",
+     "facts": {
+      "agreed": {
+       "status": "yes",
+       "proof": "Named on the list of signed agreements for NASPO ValuePoint. The list has no date",
+       "url": "https://www.naspovaluepoint.org/?p=1355",
+       "as_of": null
+      }
+     }
+    },
+    {
      "name": "Sourcewell",
      "facts": {
       "listed": {

@@ -55,7 +55,10 @@ const covers = (text: string, words: string[]) => Math.max(...words.map((w) => f
 /** A supplier can match on one shared word: sun shades that keep people cool, for cooling. The contract's title has to name
  * the thing too, and renting it is another purchase unless that is what was asked. */
 const RENTS = /\b(rent(al|als|ing)?|leas(e|es|ing))\b/i;
-const titled = (title: string, words: string[]) => covers(title, words) >= 50 && (!RENTS.test(title) || words.some((w) => RENTS.test(w)));
+/** Words for the work, not the thing: a contract for auto glass replacement is no answer to a roof replacement. */
+const WORK = /\b(replac\w*|repairs?|install\w*|maintenance|services?|removal|upgrades?)\b/gi;
+const thingIn = (w: string) => w.replace(WORK, " ").trim() || w;
+const titled = (title: string, words: string[]) => covers(title, words.map(thingIn)) >= 50 && (!RENTS.test(title) || words.some((w) => RENTS.test(w)));
 const ORDER: Record<Standing, number> = { member: 0, lead: 1, open: 2, ask: 3 };
 
 /** Every way on file to get one item. `words` are the item and other names for it, best first. */

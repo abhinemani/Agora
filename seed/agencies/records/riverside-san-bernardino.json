@@ -118,6 +118,17 @@
        "as_of": "2026-11-13"
       }
      }
+    },
+    {
+     "name": "SoCal Procurement Alliance",
+     "facts": {
+      "listed": {
+       "status": "lead",
+       "proof": "On a list of contacts or possible members of SoCal Procurement Alliance, as \"County of Riverside\"",
+       "url": "https://cpo.oc.gov/sites/cpo/files/2026-08/SoCal%20Procurement%20Alliance%20-%20Roster%208.19.26.pdf",
+       "as_of": "2026-08-19"
+      }
+     }
     }
    ],
    "contracts": {
@@ -500,6 +511,17 @@
        "as_of": "2026-11-13"
       }
      }
+    },
+    {
+     "name": "SoCal Procurement Alliance",
+     "facts": {
+      "listed": {
+       "status": "lead",
+       "proof": "On a list of contacts or possible members of SoCal Procurement Alliance",
+       "url": "https://cpo.oc.gov/sites/cpo/files/2026-08/SoCal%20Procurement%20Alliance%20-%20Roster%208.19.26.pdf",
+       "as_of": "2026-08-19"
+      }
+     }
     }
    ],
    "contracts": {
@@ -612,6 +634,39 @@
        "proof": "Named on the E&I member directory",
        "url": "https://www.eandi.org/member-center/member-locator/",
        "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "Education Technology Joint Powers Authority (Ed Tech JPA)",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the member list Education Technology Joint Powers Authority (Ed Tech JPA) publishes. The list has no date",
+       "url": "https://edtechjpa.org/about/our-ed-tech-jpa-members",
+       "as_of": null
+      }
+     }
+    },
+    {
+     "name": "Super Co-Op Joint Powers Authority",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the member list Super Co-Op Joint Powers Authority publishes, as \"CORONA NORCO USD\". The list has no date",
+       "url": "https://docs.google.com/spreadsheets/d/1K9V-KKJ36JSxve8J2l6vNZFn_SmdzPJ6um1zcLBP89U/edit?usp=sharing",
+       "as_of": null
+      }
+     }
+    },
+    {
+     "name": "SoCal Procurement Alliance",
+     "facts": {
+      "listed": {
+       "status": "lead",
+       "proof": "On a list of contacts or possible members of SoCal Procurement Alliance, as \"Corona - Norco Unified School District\"",
+       "url": "https://cpo.oc.gov/sites/cpo/files/2026-08/SoCal%20Procurement%20Alliance%20-%20Roster%208.19.26.pdf",
+       "as_of": "2026-08-19"
       }
      }
     }

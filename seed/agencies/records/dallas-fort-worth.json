@@ -686,6 +686,17 @@
      }
     },
     {
+     "name": "CPV Cooperative Purchasing Venture",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the member list Cooperative Purchasing Venture (CPV) publishes. The list has no date",
+       "url": "https://mn.gov/admin-stat/osp/download/cpvusers.csv",
+       "as_of": null
+      }
+     }
+    },
+    {
      "name": "Texas DIR contracts",
      "facts": {
       "bought": {
@@ -3630,6 +3641,17 @@
        "proof": "Commissioners Court order 2026-204-02-16",
        "url": "https://eagenda.collincountytx.gov/docs/2026/CC/20260216_3176/59573%5F204%20%2D%2059573%2Epdf",
        "as_of": "2026-02-16"
+      }
+     }
+    },
+    {
+     "name": "Texas Interlocal Purchasing Cooperative (TIPC)",
+     "facts": {
+      "agreed": {
+       "status": "yes",
+       "proof": "Named on the list of signed agreements for Texas Interlocal Purchasing Cooperative (TIPC), as \"COLLIN COUNTY\". The list has no date",
+       "url": "https://www.austintexas.gov/tipc",
+       "as_of": null
       }
      }
     },
@@ -8864,6 +8886,17 @@
      }
     },
     {
+     "name": "CPV Cooperative Purchasing Venture",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the member list Cooperative Purchasing Venture (CPV) publishes. The list has no date",
+       "url": "https://mn.gov/admin-stat/osp/download/cpvusers.csv",
+       "as_of": null
+      }
+     }
+    },
+    {
      "name": "791 Purchasing Cooperative",
      "facts": {
       "agreed": {
@@ -8871,6 +8904,17 @@
        "proof": "An interlocal agreement on a council agenda",
        "url": "https://agenda.friscotexas.gov/OnBaseAgendaOnline/Meetings/ViewMeeting?id=5421&doctype=1",
        "as_of": "2025-11-04"
+      }
+     }
+    },
+    {
+     "name": "Texas Coalition for Affordable Power (TCAP)",
+     "facts": {
+      "listed": {
+       "status": "lead",
+       "proof": "Named on the member list Texas Coalition for Affordable Power (TCAP) publishes",
+       "url": "https://interchange.puc.texas.gov/Documents/26280_1671_1415864.PDF",
+       "as_of": "2024-08-01"
       }
      }
     }
@@ -10025,6 +10069,17 @@
      }
     },
     {
+     "name": "CPV Cooperative Purchasing Venture",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the member list Cooperative Purchasing Venture (CPV) publishes. The list has no date",
+       "url": "https://mn.gov/admin-stat/osp/download/cpvusers.csv",
+       "as_of": null
+      }
+     }
+    },
+    {
      "name": "NCPA",
      "facts": {
       "bought": {
@@ -10054,6 +10109,17 @@
        "proof": "6 contract(s) in the city's 2023 list name it, e.g. Airgas, Oxygen & Acetylene Gases/Cylinder Rental (22085)",
        "url": "https://www.gptx.org/files/sharedassets/public/v/4/departments/purchasing/documents/annual-contract-listing-08_24_2023.pdf",
        "as_of": "2023-08-24"
+      }
+     }
+    },
+    {
+     "name": "Texas Coalition for Affordable Power (TCAP)",
+     "facts": {
+      "listed": {
+       "status": "lead",
+       "proof": "Named on the member list Texas Coalition for Affordable Power (TCAP) publishes",
+       "url": "https://interchange.puc.texas.gov/Documents/26280_1671_1415864.PDF",
+       "as_of": "2024-08-01"
       }
      }
     }
@@ -12448,6 +12514,29 @@
      }
     },
     {
+     "name": "Central Texas Purchasing Alliance",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the member list Central Texas Purchasing Alliance (CTPA) publishes. The list has no date",
+       "url": "https://docs.google.com/spreadsheets/d/1DkDiolsfcEdhHcMs62Lop8twp8CPb4GUBf_sETiJpzA/edit?usp=sharing",
+       "as_of": null
+      },
+      "agreed": {
+       "status": "lead",
+       "proof": "Named in the district's Sept 2026 purchasing manual list of cooperatives, pp. 19-20",
+       "url": "https://resources.finalsite.net/images/v1790783638/dallasisdorg/pk0zcl7h9sa8pprgwghp/PurchasingManual_September2026_2.pdf",
+       "as_of": "2026-09"
+      },
+      "bought": {
+       "status": "yes",
+       "proof": "District awarded-bid list: 250373 (CTPA La Porte ISD 24-009)",
+       "url": "https://www2.dallasisd.org/inside_disd/depts/business/support/purchasing/awardedbids.cfm?page=42",
+       "as_of": "2026"
+      }
+     }
+    },
+    {
      "name": "Sourcewell",
      "facts": {
       "listed": {
@@ -12580,23 +12669,6 @@
        "proof": "District awarded-bid list: 250072-1 (ESC 19 24-7474, consulting and training)",
        "url": "https://www2.dallasisd.org/inside_disd/depts/business/support/purchasing/awardedbids.cfm?page=34",
        "as_of": "2026-07"
-      }
-     }
-    },
-    {
-     "name": "Central Texas Purchasing Alliance",
-     "facts": {
-      "agreed": {
-       "status": "lead",
-       "proof": "Named in the district's Sept 2026 purchasing manual list of cooperatives, pp. 19-20",
-       "url": "https://resources.finalsite.net/images/v1790783638/dallasisdorg/pk0zcl7h9sa8pprgwghp/PurchasingManual_September2026_2.pdf",
-       "as_of": "2026-09"
-      },
-      "bought": {
-       "status": "yes",
-       "proof": "District awarded-bid list: 250373 (CTPA La Porte ISD 24-009)",
-       "url": "https://www2.dallasisd.org/inside_disd/depts/business/support/purchasing/awardedbids.cfm?page=42",
-       "as_of": "2026"
       }
      }
     },
@@ -13175,6 +13247,17 @@
        "as_of": "2026-09"
       }
      }
+    },
+    {
+     "name": "Texas Coalition for Affordable Power (TCAP)",
+     "facts": {
+      "listed": {
+       "status": "lead",
+       "proof": "Named on the member list Texas Coalition for Affordable Power (TCAP) publishes",
+       "url": "https://interchange.puc.texas.gov/Documents/26280_1671_1415864.PDF",
+       "as_of": "2024-08-01"
+      }
+     }
     }
    ],
    "contracts": {
@@ -13664,6 +13747,17 @@
    "disagreements": [],
    "coops": [
     {
+     "name": "Texas Interlocal Purchasing Cooperative (TIPC)",
+     "facts": {
+      "agreed": {
+       "status": "yes",
+       "proof": "Named on the list of signed agreements for Texas Interlocal Purchasing Cooperative (TIPC), as \"CITY OF RICHARDSON\". The list has no date",
+       "url": "https://www.austintexas.gov/tipc",
+       "as_of": null
+      }
+     }
+    },
+    {
      "name": "BuyBoard",
      "facts": {
       "listed": {
@@ -14016,6 +14110,17 @@
        "as_of": "2026-09"
       }
      }
+    },
+    {
+     "name": "Texas Coalition for Affordable Power (TCAP)",
+     "facts": {
+      "listed": {
+       "status": "lead",
+       "proof": "Named on the member list Texas Coalition for Affordable Power (TCAP) publishes",
+       "url": "https://interchange.puc.texas.gov/Documents/26280_1671_1415864.PDF",
+       "as_of": "2024-08-01"
+      }
+     }
     }
    ],
    "contracts": {
@@ -14242,6 +14347,17 @@
    "disagreements": [],
    "coops": [
     {
+     "name": "Texas Interlocal Purchasing Cooperative (TIPC)",
+     "facts": {
+      "agreed": {
+       "status": "yes",
+       "proof": "Named on the list of signed agreements for Texas Interlocal Purchasing Cooperative (TIPC), as \"DALLAS COLLEGE\". The list has no date",
+       "url": "https://www.austintexas.gov/tipc",
+       "as_of": null
+      }
+     }
+    },
+    {
      "name": "Sourcewell",
      "facts": {
       "listed": {
@@ -14304,6 +14420,28 @@
        "proof": "Named on the E&I member directory",
        "url": "https://www.eandi.org/member-center/member-locator/",
        "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "Region 6 EPIC6",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the member list EPIC6, Educational Purchasing Interlocal Cooperative publishes. The list has no date",
+       "url": "https://www.esc6.net/current-members",
+       "as_of": null
+      }
+     }
+    },
+    {
+     "name": "ESC Region 7 Purchasing Cooperative",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the member list ESC Region 7 Purchasing Cooperative publishes, as \"Dallas College*\"",
+       "url": "https://purchasing.esc7.net/pages/3",
+       "as_of": "2026-10-07"
       }
      }
     },
@@ -14558,6 +14696,17 @@
        "proof": "Named on the E&I member directory",
        "url": "https://www.eandi.org/member-center/member-locator/",
        "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "Central Texas Purchasing Alliance",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the member list Central Texas Purchasing Alliance (CTPA) publishes. The list has no date",
+       "url": "https://docs.google.com/spreadsheets/d/1DkDiolsfcEdhHcMs62Lop8twp8CPb4GUBf_sETiJpzA/edit?usp=sharing",
+       "as_of": null
       }
      }
     },
@@ -14920,6 +15069,34 @@
      }
     },
     {
+     "name": "Central Texas Purchasing Alliance",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the member list Central Texas Purchasing Alliance (CTPA) publishes. The list has no date",
+       "url": "https://docs.google.com/spreadsheets/d/1DkDiolsfcEdhHcMs62Lop8twp8CPb4GUBf_sETiJpzA/edit?usp=sharing",
+       "as_of": null
+      },
+      "agreed": {
+       "status": "lead",
+       "proof": "Named on the district's own \"Purchasing Cooperatives\" page",
+       "url": "https://friscoisd.org/departments/procurement/becoming-a-vendor/purchasing-cooperatives",
+       "as_of": null
+      }
+     }
+    },
+    {
+     "name": "Region 6 EPIC6",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the member list EPIC6, Educational Purchasing Interlocal Cooperative publishes. The list has no date",
+       "url": "https://www.esc6.net/current-members",
+       "as_of": null
+      }
+     }
+    },
+    {
      "name": "Texas DIR contracts",
      "facts": {
       "agreed": {
@@ -14960,17 +15137,6 @@
     },
     {
      "name": "Texas SmartBuy",
-     "facts": {
-      "agreed": {
-       "status": "lead",
-       "proof": "Named on the district's own \"Purchasing Cooperatives\" page",
-       "url": "https://friscoisd.org/departments/procurement/becoming-a-vendor/purchasing-cooperatives",
-       "as_of": null
-      }
-     }
-    },
-    {
-     "name": "Central Texas Purchasing Alliance",
      "facts": {
       "agreed": {
        "status": "lead",
@@ -15435,6 +15601,17 @@
        "as_of": "2024-06-17"
       }
      }
+    },
+    {
+     "name": "Texas Coalition for Affordable Power (TCAP)",
+     "facts": {
+      "listed": {
+       "status": "lead",
+       "proof": "Named on the member list Texas Coalition for Affordable Power (TCAP) publishes",
+       "url": "https://interchange.puc.texas.gov/Documents/26280_1671_1415864.PDF",
+       "as_of": "2024-08-01"
+      }
+     }
     }
    ],
    "contracts": {
@@ -15627,6 +15804,23 @@
      }
     },
     {
+     "name": "Central Texas Purchasing Alliance",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the member list Central Texas Purchasing Alliance (CTPA) publishes. The list has no date",
+       "url": "https://docs.google.com/spreadsheets/d/1DkDiolsfcEdhHcMs62Lop8twp8CPb4GUBf_sETiJpzA/edit?usp=sharing",
+       "as_of": null
+      },
+      "bought": {
+       "status": "lead",
+       "proof": "Consent item 24-08-15-05: MoakCasey consulting, estimated $150,000, method shown as \"CTPA LISD\"",
+       "url": "https://www.aisd.net/wp-content/files/2024.08.15-Regular-Meeting-Agenda-Complete-Packet.pdf",
+       "as_of": "2024-08-15"
+      }
+     }
+    },
+    {
      "name": "Sourcewell",
      "facts": {
       "listed": {
@@ -15687,17 +15881,6 @@
       "bought": {
        "status": "lead",
        "proof": "Consent item 24-08-15-09: Walmart Business, estimated $150,000. No contract number",
-       "url": "https://www.aisd.net/wp-content/files/2024.08.15-Regular-Meeting-Agenda-Complete-Packet.pdf",
-       "as_of": "2024-08-15"
-      }
-     }
-    },
-    {
-     "name": "Central Texas Purchasing Alliance",
-     "facts": {
-      "bought": {
-       "status": "lead",
-       "proof": "Consent item 24-08-15-05: MoakCasey consulting, estimated $150,000, method shown as \"CTPA LISD\"",
        "url": "https://www.aisd.net/wp-content/files/2024.08.15-Regular-Meeting-Agenda-Complete-Packet.pdf",
        "as_of": "2024-08-15"
       }
@@ -15972,6 +16155,17 @@
        "proof": "Named on the co-op's member table",
        "url": "https://epcnt.esc11.net/current_members.php",
        "as_of": "2026-09-29"
+      }
+     }
+    },
+    {
+     "name": "Central Texas Purchasing Alliance",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the member list Central Texas Purchasing Alliance (CTPA) publishes. The list has no date",
+       "url": "https://docs.google.com/spreadsheets/d/1DkDiolsfcEdhHcMs62Lop8twp8CPb4GUBf_sETiJpzA/edit?usp=sharing",
+       "as_of": null
       }
      }
     },
@@ -16388,6 +16582,40 @@
      }
     },
     {
+     "name": "Central Texas Purchasing Alliance",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the member list Central Texas Purchasing Alliance (CTPA) publishes. The list has no date",
+       "url": "https://docs.google.com/spreadsheets/d/1DkDiolsfcEdhHcMs62Lop8twp8CPb4GUBf_sETiJpzA/edit?usp=sharing",
+       "as_of": null
+      },
+      "agreed": {
+       "status": "lead",
+       "proof": "District page: \"Plano ISD is affiliated with the cooperative purchasing organizations listed below.\"",
+       "url": "https://www.pisd.edu/departments-66/purchasing-services/purchasing-cooperatives",
+       "as_of": "2026-06-23"
+      }
+     }
+    },
+    {
+     "name": "Region 6 EPIC6",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the member list EPIC6, Educational Purchasing Interlocal Cooperative publishes. The list has no date",
+       "url": "https://www.esc6.net/current-members",
+       "as_of": null
+      },
+      "agreed": {
+       "status": "lead",
+       "proof": "District page: \"Plano ISD is affiliated with the cooperative purchasing organizations listed below.\"",
+       "url": "https://www.pisd.edu/departments-66/purchasing-services/purchasing-cooperatives",
+       "as_of": "2026-06-23"
+      }
+     }
+    },
+    {
      "name": "Equalis Group",
      "facts": {
       "listed": {
@@ -16451,28 +16679,6 @@
     },
     {
      "name": "Allied States Cooperative (Region 19)",
-     "facts": {
-      "agreed": {
-       "status": "lead",
-       "proof": "District page: \"Plano ISD is affiliated with the cooperative purchasing organizations listed below.\"",
-       "url": "https://www.pisd.edu/departments-66/purchasing-services/purchasing-cooperatives",
-       "as_of": "2026-06-23"
-      }
-     }
-    },
-    {
-     "name": "Central Texas Purchasing Alliance",
-     "facts": {
-      "agreed": {
-       "status": "lead",
-       "proof": "District page: \"Plano ISD is affiliated with the cooperative purchasing organizations listed below.\"",
-       "url": "https://www.pisd.edu/departments-66/purchasing-services/purchasing-cooperatives",
-       "as_of": "2026-06-23"
-      }
-     }
-    },
-    {
-     "name": "Region 6 EPIC6",
      "facts": {
       "agreed": {
        "status": "lead",
@@ -17489,6 +17695,40 @@
      }
     },
     {
+     "name": "Central Texas Purchasing Alliance",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the member list Central Texas Purchasing Alliance (CTPA) publishes. The list has no date",
+       "url": "https://docs.google.com/spreadsheets/d/1DkDiolsfcEdhHcMs62Lop8twp8CPb4GUBf_sETiJpzA/edit?usp=sharing",
+       "as_of": null
+      },
+      "agreed": {
+       "status": "lead",
+       "proof": "Yearly co-op fee report to the board: $150 yearly fee",
+       "url": "https://meetings.boardbook.org/Documents/DownloadPDF/9dbe1216-647d-49da-9a75-5bc6ea55777d?org=949",
+       "as_of": "2024-07-01"
+      }
+     }
+    },
+    {
+     "name": "Region 6 EPIC6",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the member list EPIC6, Educational Purchasing Interlocal Cooperative publishes. The list has no date",
+       "url": "https://www.esc6.net/current-members",
+       "as_of": null
+      },
+      "agreed": {
+       "status": "lead",
+       "proof": "District page: \"The District is affiliated with the following purchasing cooperatives and governmental entities:\"",
+       "url": "https://www.dentonisd.org/our-district/departments-services/purchasing/doing-business-with-disd",
+       "as_of": null
+      }
+     }
+    },
+    {
      "name": "Texas DIR contracts",
      "facts": {
       "agreed": {
@@ -17552,28 +17792,6 @@
     },
     {
      "name": "Allied States Cooperative (Region 19)",
-     "facts": {
-      "agreed": {
-       "status": "lead",
-       "proof": "District page: \"The District is affiliated with the following purchasing cooperatives and governmental entities:\"",
-       "url": "https://www.dentonisd.org/our-district/departments-services/purchasing/doing-business-with-disd",
-       "as_of": null
-      }
-     }
-    },
-    {
-     "name": "Central Texas Purchasing Alliance",
-     "facts": {
-      "agreed": {
-       "status": "lead",
-       "proof": "Yearly co-op fee report to the board: $150 yearly fee",
-       "url": "https://meetings.boardbook.org/Documents/DownloadPDF/9dbe1216-647d-49da-9a75-5bc6ea55777d?org=949",
-       "as_of": "2024-07-01"
-      }
-     }
-    },
-    {
-     "name": "Region 6 EPIC6",
      "facts": {
       "agreed": {
        "status": "lead",
@@ -18056,6 +18274,17 @@
      }
     },
     {
+     "name": "CPV Cooperative Purchasing Venture",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the member list Cooperative Purchasing Venture (CPV) publishes. The list has no date",
+       "url": "https://mn.gov/admin-stat/osp/download/cpvusers.csv",
+       "as_of": null
+      }
+     }
+    },
+    {
      "name": "Texas DIR contracts",
      "facts": {
       "bought": {
@@ -18063,6 +18292,17 @@
        "proof": "Suppliers reported $483,388 of sales to it, September 2025 to September 2026",
        "url": "https://data.texas.gov/resource/a743-wj72.json",
        "as_of": "2026-09"
+      }
+     }
+    },
+    {
+     "name": "Texas Coalition for Affordable Power (TCAP)",
+     "facts": {
+      "listed": {
+       "status": "lead",
+       "proof": "Named on the member list Texas Coalition for Affordable Power (TCAP) publishes",
+       "url": "https://interchange.puc.texas.gov/Documents/26280_1671_1415864.PDF",
+       "as_of": "2024-08-01"
       }
      }
     }
@@ -18370,6 +18610,17 @@
        "proof": "Suppliers reported $786,096 of sales to it, September 2025 to September 2026",
        "url": "https://data.texas.gov/resource/a743-wj72.json",
        "as_of": "2026-08"
+      }
+     }
+    },
+    {
+     "name": "Texas Coalition for Affordable Power (TCAP)",
+     "facts": {
+      "listed": {
+       "status": "lead",
+       "proof": "Named on the member list Texas Coalition for Affordable Power (TCAP) publishes",
+       "url": "https://interchange.puc.texas.gov/Documents/26280_1671_1415864.PDF",
+       "as_of": "2024-08-01"
       }
      }
     }
@@ -19582,6 +19833,17 @@
      }
     },
     {
+     "name": "CPV Cooperative Purchasing Venture",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the member list Cooperative Purchasing Venture (CPV) publishes. The list has no date",
+       "url": "https://mn.gov/admin-stat/osp/download/cpvusers.csv",
+       "as_of": null
+      }
+     }
+    },
+    {
      "name": "Texas DIR contracts",
      "facts": {
       "bought": {
@@ -20225,6 +20487,28 @@
        "proof": "Named on the forum's member list",
        "url": "https://www.collincountytx.gov/docs/default-source/purchasing/documents/ccgpf-member-list-02-16-26.pdf?sfvrsn=7e8e85ff_5",
        "as_of": "2025-12-17"
+      }
+     }
+    },
+    {
+     "name": "CPV Cooperative Purchasing Venture",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the member list Cooperative Purchasing Venture (CPV) publishes. The list has no date",
+       "url": "https://mn.gov/admin-stat/osp/download/cpvusers.csv",
+       "as_of": null
+      }
+     }
+    },
+    {
+     "name": "Region 6 EPIC6",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the member list EPIC6, Educational Purchasing Interlocal Cooperative publishes. The list has no date",
+       "url": "https://www.esc6.net/current-members",
+       "as_of": null
       }
      }
     },

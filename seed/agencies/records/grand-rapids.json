@@ -239,6 +239,17 @@
        "as_of": "2026-11-13"
       }
      }
+    },
+    {
+     "name": "MITN Purchasing Cooperative",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the member list MITN Purchasing Cooperative publishes",
+       "url": "https://www.fhgov.com/media/uimjdnvf/mitn-purchasing-cooperative-members-2025-updated.pdf",
+       "as_of": "2026-12-07"
+      }
+     }
     }
    ],
    "contracts": {
@@ -447,6 +458,17 @@
        "proof": "Named on the Sourcewell participating agency list, member 222647",
        "url": "https://www.sourcewell-mn.gov/become-member/search",
        "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "MITN Purchasing Cooperative",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the member list MITN Purchasing Cooperative publishes",
+       "url": "https://www.fhgov.com/media/uimjdnvf/mitn-purchasing-cooperative-members-2025-updated.pdf",
+       "as_of": "2026-12-07"
       }
      }
     }

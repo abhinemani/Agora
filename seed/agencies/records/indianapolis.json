@@ -60,6 +60,17 @@
        "as_of": "2026-11-13"
       }
      }
+    },
+    {
+     "name": "CPV Cooperative Purchasing Venture",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the member list Cooperative Purchasing Venture (CPV) publishes. The list has no date",
+       "url": "https://mn.gov/admin-stat/osp/download/cpvusers.csv",
+       "as_of": null
+      }
+     }
     }
    ],
    "contracts": {
@@ -370,6 +381,17 @@
        "as_of": "2026-11-13"
       }
      }
+    },
+    {
+     "name": "Indiana road salt program (state quantity purchase agreements)",
+     "facts": {
+      "bought": {
+       "status": "lead",
+       "proof": "Named as a buyer or participant in a bid of Indiana road salt program (state quantity purchase agreements). That isn't membership, and no order was checked. The list is from 2022, so check that it still holds",
+       "url": "https://contracts.idoa.in.gov/idoacontractsweb/PUBLIC/0000000000000000000064521-000.pdf",
+       "as_of": "2022-08-01"
+      }
+     }
     }
    ],
    "contracts": {
@@ -425,7 +447,19 @@
    "limits": null,
    "local_rules": [],
    "disagreements": [],
-   "coops": [],
+   "coops": [
+    {
+     "name": "CPV Cooperative Purchasing Venture",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the member list Cooperative Purchasing Venture (CPV) publishes. The list has no date",
+       "url": "https://mn.gov/admin-stat/osp/download/cpvusers.csv",
+       "as_of": null
+      }
+     }
+    }
+   ],
    "contracts": {
     "on_file": [],
     "past_end_date": 0,
@@ -514,6 +548,17 @@
        "proof": "Named on the Tarrant County list of participating entities as \"Indianapolis Airport Authority\"",
        "url": "https://www.tarrantcountytx.gov/content/dam/main/purchasing/Cooperative_Purchasing/ParticipatingEntities.pdf",
        "as_of": "2026-11"
+      }
+     }
+    },
+    {
+     "name": "Indiana road salt program (state quantity purchase agreements)",
+     "facts": {
+      "bought": {
+       "status": "lead",
+       "proof": "Named as a buyer or participant in a bid of Indiana road salt program (state quantity purchase agreements). That isn't membership, and no order was checked. The list is from 2022, so check that it still holds",
+       "url": "https://contracts.idoa.in.gov/idoacontractsweb/PUBLIC/0000000000000000000064521-000.pdf",
+       "as_of": "2022-08-01"
       }
      }
     }

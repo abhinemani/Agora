@@ -501,6 +501,23 @@
    "disagreements": [],
    "coops": [
     {
+     "name": "Miami-Dade County User Access Program",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Miami-Dade County User Access Program member list as \"City of St Petersburg\"",
+       "url": "https://www.miamidade.gov/resources/strategic-procurement/documents/uap-members-list.pdf",
+       "as_of": "2026-05-14"
+      },
+      "agreed": {
+       "status": "yes",
+       "proof": "Named on the list of signed agreements for Miami-Dade County User Access Program (UAP)",
+       "url": "https://www.miamidade.gov/resources/strategic-procurement/documents/uap-members-list.pdf",
+       "as_of": "2026-05-14"
+      }
+     }
+    },
+    {
      "name": "Sourcewell",
      "facts": {
       "listed": {
@@ -530,17 +547,6 @@
        "proof": "Named on the HGACBuy member list",
        "url": "https://www.hgacbuy.org",
        "as_of": "2026-11-13"
-      }
-     }
-    },
-    {
-     "name": "Miami-Dade County User Access Program",
-     "facts": {
-      "listed": {
-       "status": "yes",
-       "proof": "Named on the Miami-Dade County User Access Program member list as \"City of St Petersburg\"",
-       "url": "https://www.miamidade.gov/resources/strategic-procurement/documents/uap-members-list.pdf",
-       "as_of": "2026-05-14"
       }
      }
     }
@@ -792,6 +798,17 @@
        "proof": "Named on the E&I member directory",
        "url": "https://www.eandi.org/member-center/member-locator/",
        "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "Bay Area Schools Purchasing Consortium (BASPC)",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the member list Bay Area Schools Purchasing Consortium (BASPC) publishes. The list has no date",
+       "url": "https://leeschools.net/our_district/departments/business_services/procurement_services/business_with_the_district/expanding_your_business_consortium_bids",
+       "as_of": null
       }
      }
     }

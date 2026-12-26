@@ -171,6 +171,22 @@ export default function DataPage() {
         <p className="mt-3 max-w-[68ex] text-ui-3xs text-base-dark">
           Each column has its own scale. &ldquo;None held&rdquo; under governments means Agora has no member list for the program, not that nobody belongs. Being listed isn&apos;t proof of a signed agreement.
         </p>
+        <div data-state-lists className="mt-10 max-w-3xl">
+          <h3 className="font-heading text-heading-sm font-bold text-ink">Co-op lists from every state</h3>
+          <p className="mb-4 mt-1 max-w-[68ex] text-ui-xs text-base-darker">
+            Research on {n(c.stateLists.coops)} co-ops and programs names {n(c.stateLists.agencies)} agencies. Each pair below is one agency on one list, and the kind of list says what it shows. Some pairs are also counted above, so the two aren&apos;t added together.
+          </p>
+          <Parts
+            label={`${n(c.stateLists.pairs)} pairs of an agency and a co-op`}
+            parts={[
+              { name: "on a member list the co-op publishes", count: c.stateLists.member, cls: "bg-primary-darker" },
+              { name: "on a list of signed agreements", count: c.stateLists.signed, cls: "bg-primary" },
+              { name: "with an agreement with one other government, which isn't a co-op", count: c.stateLists.two_way, cls: "bg-primary-light" },
+              { name: "that took part in a bid, which doesn't show membership", count: c.stateLists.bidders, cls: "bg-warning-dark" },
+              { name: "other leads, such as old lists and contacts, which don't show membership", count: c.stateLists.leads, cls: "bg-base-light" },
+            ]}
+          />
+        </div>
       </Section>
 
       <Section id="checked" title="How much has been checked" intro="Finding a rule is the first step. It counts more once somebody has read the words in the document itself.">

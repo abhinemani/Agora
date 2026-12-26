@@ -22,6 +22,7 @@
     "import:naspo": "NODE_USE_ENV_PROXY=1 node scripts/import-naspo.mjs",
     "import:coops": "tsx scripts/import-coop-data.ts",
     "load:lists": "tsx scripts/load-research-lists.ts",
+    "load:states": "tsx scripts/load-state-lists.ts",
     "import:member-lists": "tsx scripts/match-member-lists.ts",
     "report:memberships": "tsx scripts/report-memberships.ts",
     "import:njstart": "tsx scripts/import-njstart.ts",

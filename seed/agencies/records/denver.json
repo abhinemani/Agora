@@ -596,6 +596,17 @@
    ],
    "coops": [
     {
+     "name": "Texas DIR contracts",
+     "facts": {
+      "agreed": {
+       "status": "yes",
+       "proof": "Named on the list of signed agreements for Texas DIR Cooperative Contracts, out-of-state buyers. The list has no date",
+       "url": "https://dir.texas.gov/it-solutions-and-services/organization-outside-texas/icc",
+       "as_of": null
+      }
+     }
+    },
+    {
      "name": "Sourcewell",
      "facts": {
       "listed": {
@@ -636,6 +647,17 @@
        "proof": "Named on the TXShare list of participating organizations as \"Denver, CO\"",
        "url": "https://www.txshare.org/participating-organizations",
        "as_of": "2026-12-26"
+      }
+     }
+    },
+    {
+     "name": "CPV Cooperative Purchasing Venture",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the member list Cooperative Purchasing Venture (CPV) publishes. The list has no date",
+       "url": "https://mn.gov/admin-stat/osp/download/cpvusers.csv",
+       "as_of": null
       }
      }
     },
@@ -857,6 +879,17 @@
        "proof": "Named on the HGACBuy member list",
        "url": "https://www.hgacbuy.org",
        "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "CPV Cooperative Purchasing Venture",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the member list Cooperative Purchasing Venture (CPV) publishes. The list has no date",
+       "url": "https://mn.gov/admin-stat/osp/download/cpvusers.csv",
+       "as_of": null
       }
      }
     },
@@ -1680,6 +1713,17 @@
        "proof": "Named on the HGACBuy member list",
        "url": "https://www.hgacbuy.org",
        "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "CPV Cooperative Purchasing Venture",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the member list Cooperative Purchasing Venture (CPV) publishes. The list has no date",
+       "url": "https://mn.gov/admin-stat/osp/download/cpvusers.csv",
+       "as_of": null
       }
      }
     },
@@ -3380,6 +3424,17 @@
        "proof": "Named on the Choice Partners member table",
        "url": "https://www.choicepartners.org/view-members/",
        "as_of": "2026-11-14"
+      }
+     }
+    },
+    {
+     "name": "CPV Cooperative Purchasing Venture",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the member list Cooperative Purchasing Venture (CPV) publishes, as \"City of Aurora, Colorado\". The list has no date",
+       "url": "https://mn.gov/admin-stat/osp/download/cpvusers.csv",
+       "as_of": null
       }
      }
     },
@@ -5650,6 +5705,17 @@
      }
     },
     {
+     "name": "CPV Cooperative Purchasing Venture",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the member list Cooperative Purchasing Venture (CPV) publishes. The list has no date",
+       "url": "https://mn.gov/admin-stat/osp/download/cpvusers.csv",
+       "as_of": null
+      }
+     }
+    },
+    {
      "name": "TIPS",
      "facts": {
       "listed": {
@@ -5797,6 +5863,17 @@
    ],
    "disagreements": [],
    "coops": [
+    {
+     "name": "Texas DIR contracts",
+     "facts": {
+      "agreed": {
+       "status": "yes",
+       "proof": "Named on the list of signed agreements for Texas DIR Cooperative Contracts, out-of-state buyers. The list has no date",
+       "url": "https://dir.texas.gov/it-solutions-and-services/organization-outside-texas/icc",
+       "as_of": null
+      }
+     }
+    },
     {
      "name": "Sourcewell",
      "facts": {
@@ -5999,6 +6076,17 @@
    "disagreements": [],
    "coops": [
     {
+     "name": "Texas DIR contracts",
+     "facts": {
+      "agreed": {
+       "status": "yes",
+       "proof": "Named on the list of signed agreements for Texas DIR Cooperative Contracts, out-of-state buyers. The list has no date",
+       "url": "https://dir.texas.gov/it-solutions-and-services/organization-outside-texas/icc",
+       "as_of": null
+      }
+     }
+    },
+    {
      "name": "Sourcewell",
      "facts": {
       "listed": {
@@ -6050,6 +6138,17 @@
        "proof": "Named on the 1GPA member list, an old copy",
        "url": "https://1gpa.org/about-us/faq/",
        "as_of": "2023-08-28"
+      }
+     }
+    },
+    {
+     "name": "CPV Cooperative Purchasing Venture",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the member list Cooperative Purchasing Venture (CPV) publishes. The list has no date",
+       "url": "https://mn.gov/admin-stat/osp/download/cpvusers.csv",
+       "as_of": null
       }
      }
     },
@@ -6499,6 +6598,17 @@
        "proof": "Named on the HGACBuy member list",
        "url": "https://www.hgacbuy.org",
        "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "CPV Cooperative Purchasing Venture",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the member list Cooperative Purchasing Venture (CPV) publishes. The list has no date",
+       "url": "https://mn.gov/admin-stat/osp/download/cpvusers.csv",
+       "as_of": null
       }
      }
     },
@@ -7240,6 +7350,17 @@
        "as_of": null
       }
      }
+    },
+    {
+     "name": "Colorado BOCES Association Food Cooperative (and AEPA/CBA contracts)",
+     "facts": {
+      "listed": {
+       "status": "lead",
+       "proof": "Belongs to a group whose members may use Colorado BOCES Association Food Cooperative (and AEPA/CBA contracts)",
+       "url": "https://www.coloradoboces.org/boces-amp-districts/",
+       "as_of": "2026-11-24"
+      }
+     }
     }
    ],
    "contracts": {
@@ -7761,6 +7882,17 @@
    "local_rules": [],
    "disagreements": [],
    "coops": [
+    {
+     "name": "Texas DIR contracts",
+     "facts": {
+      "agreed": {
+       "status": "yes",
+       "proof": "Named on the list of signed agreements for Texas DIR Cooperative Contracts, out-of-state buyers, as \"Commerce City\". The list has no date",
+       "url": "https://dir.texas.gov/it-solutions-and-services/organization-outside-texas/icc",
+       "as_of": null
+      }
+     }
+    },
     {
      "name": "Sourcewell",
      "facts": {
@@ -8380,6 +8512,17 @@
        "as_of": "2026-11-13"
       }
      }
+    },
+    {
+     "name": "Colorado BOCES Association Food Cooperative (and AEPA/CBA contracts)",
+     "facts": {
+      "listed": {
+       "status": "lead",
+       "proof": "Belongs to a group whose members may use Colorado BOCES Association Food Cooperative (and AEPA/CBA contracts), as \"Douglas County Schools\"",
+       "url": "https://www.coloradoboces.org/boces-amp-districts/",
+       "as_of": "2026-11-24"
+      }
+     }
     }
    ],
    "contracts": {
@@ -8559,6 +8702,17 @@
      }
     },
     {
+     "name": "CPV Cooperative Purchasing Venture",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the member list Cooperative Purchasing Venture (CPV) publishes, as \"Cherry Creek School District #5\". The list has no date",
+       "url": "https://mn.gov/admin-stat/osp/download/cpvusers.csv",
+       "as_of": null
+      }
+     }
+    },
+    {
      "name": "KCDA (King County Directors' Association)",
      "facts": {
       "listed": {
@@ -8610,6 +8764,17 @@
        "proof": "District purchasing guide names CEPC",
        "url": "https://www.cherrycreekschools.org/programs-and-services/purchasingstrategic-sourcing-and-supplier-management/strategic-sourcing-and-supplier-management/purchasing-guide",
        "as_of": null
+      }
+     }
+    },
+    {
+     "name": "Colorado BOCES Association Food Cooperative (and AEPA/CBA contracts)",
+     "facts": {
+      "listed": {
+       "status": "lead",
+       "proof": "Belongs to a group whose members may use Colorado BOCES Association Food Cooperative (and AEPA/CBA contracts), as \"Cherry Creek Schools\"",
+       "url": "https://www.coloradoboces.org/boces-amp-districts/",
+       "as_of": "2026-11-24"
       }
      }
     }
@@ -8757,6 +8922,17 @@
    ],
    "disagreements": [],
    "coops": [
+    {
+     "name": "Texas DIR contracts",
+     "facts": {
+      "agreed": {
+       "status": "yes",
+       "proof": "Named on the list of signed agreements for Texas DIR Cooperative Contracts, out-of-state buyers. The list has no date",
+       "url": "https://dir.texas.gov/it-solutions-and-services/organization-outside-texas/icc",
+       "as_of": null
+      }
+     }
+    },
     {
      "name": "Sourcewell",
      "facts": {
@@ -8974,6 +9150,17 @@
        "proof": "Named on the HGACBuy member list",
        "url": "https://www.hgacbuy.org",
        "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "CPV Cooperative Purchasing Venture",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the member list Cooperative Purchasing Venture (CPV) publishes. The list has no date",
+       "url": "https://mn.gov/admin-stat/osp/download/cpvusers.csv",
+       "as_of": null
       }
      }
     },
@@ -10020,6 +10207,17 @@
        "as_of": "2026-11-13"
       }
      }
+    },
+    {
+     "name": "CPV Cooperative Purchasing Venture",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the member list Cooperative Purchasing Venture (CPV) publishes. The list has no date",
+       "url": "https://mn.gov/admin-stat/osp/download/cpvusers.csv",
+       "as_of": null
+      }
+     }
     }
    ],
    "contracts": {
@@ -10099,6 +10297,17 @@
    "local_rules": [],
    "disagreements": [],
    "coops": [
+    {
+     "name": "Texas DIR contracts",
+     "facts": {
+      "agreed": {
+       "status": "yes",
+       "proof": "Named on the list of signed agreements for Texas DIR Cooperative Contracts, out-of-state buyers. The list has no date",
+       "url": "https://dir.texas.gov/it-solutions-and-services/organization-outside-texas/icc",
+       "as_of": null
+      }
+     }
+    },
     {
      "name": "Sourcewell",
      "facts": {
@@ -10312,6 +10521,17 @@
        "proof": "Named on the E&I member directory",
        "url": "https://www.eandi.org/member-center/member-locator/",
        "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "Colorado BOCES Association Food Cooperative (and AEPA/CBA contracts)",
+     "facts": {
+      "listed": {
+       "status": "lead",
+       "proof": "Belongs to a group whose members may use Colorado BOCES Association Food Cooperative (and AEPA/CBA contracts)",
+       "url": "https://www.coloradoboces.org/boces-amp-districts/",
+       "as_of": "2026-11-24"
       }
      }
     }
@@ -11128,6 +11348,17 @@
        "as_of": "2026-11-13"
       }
      }
+    },
+    {
+     "name": "CPV Cooperative Purchasing Venture",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the member list Cooperative Purchasing Venture (CPV) publishes. The list has no date",
+       "url": "https://mn.gov/admin-stat/osp/download/cpvusers.csv",
+       "as_of": null
+      }
+     }
     }
    ],
    "contracts": {
@@ -11450,6 +11681,23 @@
    "disagreements": [],
    "coops": [
     {
+     "name": "NASPO ValuePoint",
+     "facts": {
+      "agreed": {
+       "status": "yes",
+       "proof": "Named on the list of signed agreements for NASPO ValuePoint. The list has no date",
+       "url": "https://www.naspovaluepoint.org/?p=1355",
+       "as_of": null
+      },
+      "bought": {
+       "status": "lead",
+       "proof": "ServiceNow renewal, Carahsoft, purchase order 257058, $504,706.95 and $555,177.65, NASPO AR2472 and State of Colorado 139963",
+       "url": "https://cdn.rtd-denver.com/image/upload/v1763562843/Part_II_OCTOBER_2025_MONTHLY_PURCHASE_ACTIVITY_REPORT_FOR_NEW_PURCHASES_lcuap9.pdf",
+       "as_of": "2025-10"
+      }
+     }
+    },
+    {
      "name": "Sourcewell",
      "facts": {
       "listed": {
@@ -11485,17 +11733,6 @@
        "proof": "Aruba wireless support, CounterTrade Products, purchase order 261892, $22,750, \"TIPS-USA #230105\"",
        "url": "https://cdn.rtd-denver.com/image/upload/v1781791928/Part_II_MAY_2026_MONTHLY_PURCHASE_ACTIVITY_REPORT_FOR_NEW_PURCHASES_tjov9f.pdf",
        "as_of": "2026-05"
-      }
-     }
-    },
-    {
-     "name": "NASPO ValuePoint",
-     "facts": {
-      "bought": {
-       "status": "lead",
-       "proof": "ServiceNow renewal, Carahsoft, purchase order 257058, $504,706.95 and $555,177.65, NASPO AR2472 and State of Colorado 139963",
-       "url": "https://cdn.rtd-denver.com/image/upload/v1763562843/Part_II_OCTOBER_2025_MONTHLY_PURCHASE_ACTIVITY_REPORT_FOR_NEW_PURCHASES_lcuap9.pdf",
-       "as_of": "2025-10"
       }
      }
     },

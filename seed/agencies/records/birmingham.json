@@ -315,6 +315,17 @@
        "as_of": "2026-11-13"
       }
      }
+    },
+    {
+     "name": "Purchasing Association of Central Alabama (PACA)",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the member list Purchasing Association of Central Alabama (PACA) publishes",
+       "url": "https://paca.jccal.org/Sites/PACA/Documents/Newsletters/JUNE 2024 NEWSLETTER-FINAL.pdf",
+       "as_of": "2024-06"
+      }
+     }
     }
    ],
    "contracts": {
@@ -435,6 +446,17 @@
        "proof": "Named on the E&I member directory",
        "url": "https://www.eandi.org/member-center/member-locator/",
        "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "Purchasing Association of Central Alabama (PACA)",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the member list Purchasing Association of Central Alabama (PACA) publishes",
+       "url": "https://paca.jccal.org/Sites/PACA/Documents/Newsletters/JUNE 2024 NEWSLETTER-FINAL.pdf",
+       "as_of": "2024-06"
       }
      }
     }

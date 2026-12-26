@@ -724,6 +724,17 @@
    ],
    "coops": [
     {
+     "name": "Texas DIR contracts",
+     "facts": {
+      "agreed": {
+       "status": "yes",
+       "proof": "Named on the list of signed agreements for Texas DIR Cooperative Contracts, out-of-state buyers. The list has no date",
+       "url": "https://dir.texas.gov/it-solutions-and-services/organization-outside-texas/icc",
+       "as_of": null
+      }
+     }
+    },
+    {
      "name": "Sourcewell",
      "facts": {
       "listed": {
@@ -865,6 +876,12 @@
     {
      "name": "OMNIA Partners",
      "facts": {
+      "listed": {
+       "status": "lead",
+       "proof": "Runs bids for OMNIA Partners, Public Sector, which doesn't make it a buying member. The list has no date",
+       "url": "https://www.omniapartners.com/resources/public-sector-resources/contracting-process",
+       "as_of": null
+      },
       "agreed": {
        "status": "lead",
        "proof": "County purchasing page names OMNIA Partners as one of four co-ops it partners with",
@@ -881,6 +898,17 @@
        "proof": "County purchasing page names Public Promise Procurement (NACo) as one of four co-ops it partners with",
        "url": "https://www.maricopa.gov/5240",
        "as_of": null
+      }
+     }
+    },
+    {
+     "name": "Kitsap County purchasing agreements",
+     "facts": {
+      "agreed": {
+       "status": "yes",
+       "proof": "Named on a published list of two-way agreements: Kitsap County purchasing agreements",
+       "url": "https://kitsap.gov/das/Pages/Purchasing-Agreements.aspx",
+       "as_of": "2023-09-06"
       }
      }
     }
@@ -3962,6 +3990,17 @@
    "disagreements": [],
    "coops": [
     {
+     "name": "Washington DES Cooperative contracts (users outside Washington)",
+     "facts": {
+      "agreed": {
+       "status": "yes",
+       "proof": "Named on the list of signed agreements for Washington DES Cooperative contracts (users outside Washington), as \"CITY OF PHOENIX\"",
+       "url": "https://apps.des.wa.gov/DESContracts/Home/CooperativeCUA",
+       "as_of": "2026"
+      }
+     }
+    },
+    {
      "name": "Sourcewell",
      "facts": {
       "listed": {
@@ -4967,6 +5006,17 @@
      }
     },
     {
+     "name": "CPV Cooperative Purchasing Venture",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the member list Cooperative Purchasing Venture (CPV) publishes. The list has no date",
+       "url": "https://mn.gov/admin-stat/osp/download/cpvusers.csv",
+       "as_of": null
+      }
+     }
+    },
+    {
      "name": "TIPS",
      "facts": {
       "agreed": {
@@ -5258,6 +5308,17 @@
        "proof": "Named on the 1GPA member list, an old copy",
        "url": "https://1gpa.org/about-us/faq/",
        "as_of": "2023-08-28"
+      }
+     }
+    },
+    {
+     "name": "KCDA (King County Directors' Association)",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the member list KCDA Purchasing Cooperative (King County Directors Association) publishes, as \"Town of Gilbert, Gilbert AZ\". The list has no date",
+       "url": "https://www.kcda.org/membership/members-by-state",
+       "as_of": null
       }
      }
     },
@@ -9663,6 +9724,23 @@
    "disagreements": [],
    "coops": [
     {
+     "name": "Texas DIR contracts",
+     "facts": {
+      "agreed": {
+       "status": "yes",
+       "proof": "Named on the list of signed agreements for Texas DIR Cooperative Contracts, out-of-state buyers. The list has no date",
+       "url": "https://dir.texas.gov/it-solutions-and-services/organization-outside-texas/icc",
+       "as_of": null
+      },
+      "bought": {
+       "status": "yes",
+       "proof": "City contracts 325000603 (DIR-CPO-4909) and 327000017 (DIR-CPO-6214), linking agreements, Quisitive Ltd",
+       "url": "https://services1.arcgis.com/9fVTQQSiODPjLUTa/ArcGIS/rest/services/Glendale_Contract_Spend_Report/FeatureServer/0",
+       "as_of": "2026-12-10"
+      }
+     }
+    },
+    {
      "name": "1GPA",
      "facts": {
       "listed": {
@@ -9732,17 +9810,6 @@
        "proof": "Printed as \"City of Glendale\" on the list of agencies that signed the SAVE agreement, as of September 25, 2026",
        "url": "https://www.mesaaz.gov/files/assets/public/v/6/business-development/procurement/save-member-agency-list.pdf",
        "as_of": "2026-09-25"
-      }
-     }
-    },
-    {
-     "name": "Texas DIR contracts",
-     "facts": {
-      "bought": {
-       "status": "yes",
-       "proof": "City contracts 325000603 (DIR-CPO-4909) and 327000017 (DIR-CPO-6214), linking agreements, Quisitive Ltd",
-       "url": "https://services1.arcgis.com/9fVTQQSiODPjLUTa/ArcGIS/rest/services/Glendale_Contract_Spend_Report/FeatureServer/0",
-       "as_of": "2026-12-10"
       }
      }
     },
@@ -11641,6 +11708,17 @@
    "disagreements": [],
    "coops": [
     {
+     "name": "Washington DES Cooperative contracts (users outside Washington)",
+     "facts": {
+      "agreed": {
+       "status": "yes",
+       "proof": "Named on the list of signed agreements for Washington DES Cooperative contracts (users outside Washington), as \"CITY OF SCOTTSDALE\"",
+       "url": "https://apps.des.wa.gov/DESContracts/Home/CooperativeCUA",
+       "as_of": "2026"
+      }
+     }
+    },
+    {
      "name": "Mohave Educational Services Cooperative",
      "facts": {
       "listed": {
@@ -11847,6 +11925,34 @@
    "disagreements": [],
    "coops": [
     {
+     "name": "Miami-Dade County User Access Program",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Miami-Dade County User Access Program member list as \"City of Peoria, Arizona\"",
+       "url": "https://www.miamidade.gov/resources/strategic-procurement/documents/uap-members-list.pdf",
+       "as_of": "2026-05-14"
+      },
+      "agreed": {
+       "status": "yes",
+       "proof": "Named on the list of signed agreements for Miami-Dade County User Access Program (UAP), as \"City of Peoria, Arizona\"",
+       "url": "https://www.miamidade.gov/resources/strategic-procurement/documents/uap-members-list.pdf",
+       "as_of": "2026-05-14"
+      }
+     }
+    },
+    {
+     "name": "Texas DIR contracts",
+     "facts": {
+      "agreed": {
+       "status": "yes",
+       "proof": "Named on the list of signed agreements for Texas DIR Cooperative Contracts, out-of-state buyers. The list has no date",
+       "url": "https://dir.texas.gov/it-solutions-and-services/organization-outside-texas/icc",
+       "as_of": null
+      }
+     }
+    },
+    {
      "name": "Sourcewell",
      "facts": {
       "listed": {
@@ -11913,13 +12019,13 @@
      }
     },
     {
-     "name": "Miami-Dade County User Access Program",
+     "name": "CPV Cooperative Purchasing Venture",
      "facts": {
       "listed": {
        "status": "yes",
-       "proof": "Named on the Miami-Dade County User Access Program member list as \"City of Peoria, Arizona\"",
-       "url": "https://www.miamidade.gov/resources/strategic-procurement/documents/uap-members-list.pdf",
-       "as_of": "2026-05-14"
+       "proof": "Named on the member list Cooperative Purchasing Venture (CPV) publishes. The list has no date",
+       "url": "https://mn.gov/admin-stat/osp/download/cpvusers.csv",
+       "as_of": null
       }
      }
     },
@@ -12715,6 +12821,17 @@
    "disagreements": [],
    "coops": [
     {
+     "name": "Texas DIR contracts",
+     "facts": {
+      "agreed": {
+       "status": "yes",
+       "proof": "Named on the list of signed agreements for Texas DIR Cooperative Contracts, out-of-state buyers. The list has no date",
+       "url": "https://dir.texas.gov/it-solutions-and-services/organization-outside-texas/icc",
+       "as_of": null
+      }
+     }
+    },
+    {
      "name": "Sourcewell",
      "facts": {
       "listed": {
@@ -12935,6 +13052,17 @@
     "Buckeye's web page says a purchase under $10,000 needs no quotes. Its 2017 purchasing policy asks for phone quotes from $5,000 and written ones from $15,000."
    ],
    "coops": [
+    {
+     "name": "ASPIN (food buying program of Mohave Educational Services Cooperative)",
+     "facts": {
+      "agreed": {
+       "status": "yes",
+       "proof": "Named on the list of signed agreements for ASPIN (food buying program of Mohave Educational Services Cooperative), as \"Buckeye, City of\". The list has no date",
+       "url": "https://mesc.org/aspin-member-list/",
+       "as_of": null
+      }
+     }
+    },
     {
      "name": "Sourcewell",
      "facts": {
@@ -13551,6 +13679,17 @@
      }
     },
     {
+     "name": "CPV Cooperative Purchasing Venture",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the member list Cooperative Purchasing Venture (CPV) publishes. The list has no date",
+       "url": "https://mn.gov/admin-stat/osp/download/cpvusers.csv",
+       "as_of": null
+      }
+     }
+    },
+    {
      "name": "SAVE (Strategic Alliance for Volume Expenditures)",
      "facts": {
       "listed": {
@@ -14095,6 +14234,17 @@
      }
     },
     {
+     "name": "KCDA (King County Directors' Association)",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the member list KCDA Purchasing Cooperative (King County Directors Association) publishes, as \"City of Maricopa, Maricopa AZ\". The list has no date",
+       "url": "https://www.kcda.org/membership/members-by-state",
+       "as_of": null
+      }
+     }
+    },
+    {
      "name": "Mohave Educational Services Cooperative",
      "facts": {
       "listed": {
@@ -14240,6 +14390,17 @@
    "disagreements": [],
    "coops": [
     {
+     "name": "Texas DIR contracts",
+     "facts": {
+      "agreed": {
+       "status": "yes",
+       "proof": "Named on the list of signed agreements for Texas DIR Cooperative Contracts, out-of-state buyers. The list has no date",
+       "url": "https://dir.texas.gov/it-solutions-and-services/organization-outside-texas/icc",
+       "as_of": null
+      }
+     }
+    },
+    {
      "name": "Sourcewell",
      "facts": {
       "listed": {
@@ -14291,6 +14452,39 @@
        "proof": "Named on the E&I member directory",
        "url": "https://www.eandi.org/member-center/member-locator/",
        "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "Mohave Educational Services Cooperative",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the member list Mohave Educational Services Cooperative (MESC) publishes, as \"Casa Grande, City of\"",
+       "url": "https://mesc.org/current-mohave-members/",
+       "as_of": "2026-12-25"
+      }
+     }
+    },
+    {
+     "name": "SAVE (Strategic Alliance for Volume Expenditures)",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the member list Strategic Alliance for Volume Expenditures (SAVE) publishes",
+       "url": "https://www.mesaaz.gov/files/assets/public/v/1/business-development/procurement/save-member-agency-list.pdf",
+       "as_of": "2026-09-25"
+      }
+     }
+    },
+    {
+     "name": "Arizona State Purchasing Cooperative",
+     "facts": {
+      "listed": {
+       "status": "lead",
+       "proof": "Named on the member list Arizona State Purchasing Cooperative publishes, as \"Casa Grande, City of\". The list is from 2015, so check that it still holds",
+       "url": "https://spo.az.gov/sites/default/files/Entity_Coop_List_PUB%2012.10.15.pdf",
+       "as_of": "2015-12-10"
       }
      }
     }
@@ -15524,6 +15718,50 @@
        "as_of": "2023-08-28"
       }
      }
+    },
+    {
+     "name": "CPV Cooperative Purchasing Venture",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the member list Cooperative Purchasing Venture (CPV) publishes. The list has no date",
+       "url": "https://mn.gov/admin-stat/osp/download/cpvusers.csv",
+       "as_of": null
+      }
+     }
+    },
+    {
+     "name": "Mohave Educational Services Cooperative",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the member list Mohave Educational Services Cooperative (MESC) publishes, as \"Apache Junction, City of\"",
+       "url": "https://mesc.org/current-mohave-members/",
+       "as_of": "2026-12-25"
+      }
+     }
+    },
+    {
+     "name": "SAVE (Strategic Alliance for Volume Expenditures)",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the member list Strategic Alliance for Volume Expenditures (SAVE) publishes",
+       "url": "https://www.mesaaz.gov/files/assets/public/v/1/business-development/procurement/save-member-agency-list.pdf",
+       "as_of": "2026-09-25"
+      }
+     }
+    },
+    {
+     "name": "Arizona State Purchasing Cooperative",
+     "facts": {
+      "listed": {
+       "status": "lead",
+       "proof": "Named on the member list Arizona State Purchasing Cooperative publishes, as \"Apache Junction, City of\". The list is from 2015, so check that it still holds",
+       "url": "https://spo.az.gov/sites/default/files/Entity_Coop_List_PUB%2012.10.15.pdf",
+       "as_of": "2015-12-10"
+      }
+     }
     }
    ],
    "contracts": {
@@ -15842,6 +16080,17 @@
    "disagreements": [],
    "coops": [
     {
+     "name": "ASPIN (food buying program of Mohave Educational Services Cooperative)",
+     "facts": {
+      "agreed": {
+       "status": "yes",
+       "proof": "Named on the list of signed agreements for ASPIN (food buying program of Mohave Educational Services Cooperative), as \"Peoria USD No.11\". The list has no date",
+       "url": "https://mesc.org/aspin-member-list/",
+       "as_of": null
+      }
+     }
+    },
+    {
      "name": "Sourcewell",
      "facts": {
       "listed": {
@@ -15871,6 +16120,39 @@
        "proof": "Named on the 1GPA member list, an old copy",
        "url": "https://1gpa.org/about-us/faq/",
        "as_of": "2023-08-28"
+      }
+     }
+    },
+    {
+     "name": "Mohave Educational Services Cooperative",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the member list Mohave Educational Services Cooperative (MESC) publishes, as \"Peoria USD No.11\"",
+       "url": "https://mesc.org/current-mohave-members/",
+       "as_of": "2026-12-25"
+      }
+     }
+    },
+    {
+     "name": "SAVE (Strategic Alliance for Volume Expenditures)",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the member list Strategic Alliance for Volume Expenditures (SAVE) publishes",
+       "url": "https://www.mesaaz.gov/files/assets/public/v/1/business-development/procurement/save-member-agency-list.pdf",
+       "as_of": "2026-09-25"
+      }
+     }
+    },
+    {
+     "name": "Arizona State Purchasing Cooperative",
+     "facts": {
+      "listed": {
+       "status": "lead",
+       "proof": "Named on the member list Arizona State Purchasing Cooperative publishes. The list is from 2015, so check that it still holds",
+       "url": "https://spo.az.gov/sites/default/files/Entity_Coop_List_PUB%2012.10.15.pdf",
+       "as_of": "2015-12-10"
       }
      }
     }
@@ -16211,6 +16493,17 @@
    "disagreements": [],
    "coops": [
     {
+     "name": "ASPIN (food buying program of Mohave Educational Services Cooperative)",
+     "facts": {
+      "agreed": {
+       "status": "yes",
+       "proof": "Named on the list of signed agreements for ASPIN (food buying program of Mohave Educational Services Cooperative), as \"Gilbert USD No.41\". The list has no date",
+       "url": "https://mesc.org/aspin-member-list/",
+       "as_of": null
+      }
+     }
+    },
+    {
      "name": "Sourcewell",
      "facts": {
       "listed": {
@@ -16240,6 +16533,39 @@
        "proof": "Named on the E&I member directory",
        "url": "https://www.eandi.org/member-center/member-locator/",
        "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "Mohave Educational Services Cooperative",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the member list Mohave Educational Services Cooperative (MESC) publishes, as \"Gilbert USD No.41\"",
+       "url": "https://mesc.org/current-mohave-members/",
+       "as_of": "2026-12-25"
+      }
+     }
+    },
+    {
+     "name": "SAVE (Strategic Alliance for Volume Expenditures)",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the member list Strategic Alliance for Volume Expenditures (SAVE) publishes",
+       "url": "https://www.mesaaz.gov/files/assets/public/v/1/business-development/procurement/save-member-agency-list.pdf",
+       "as_of": "2026-09-25"
+      }
+     }
+    },
+    {
+     "name": "Arizona State Purchasing Cooperative",
+     "facts": {
+      "listed": {
+       "status": "lead",
+       "proof": "Named on the member list Arizona State Purchasing Cooperative publishes, as \"Gilbert Public Schools\". The list is from 2015, so check that it still holds",
+       "url": "https://spo.az.gov/sites/default/files/Entity_Coop_List_PUB%2012.10.15.pdf",
+       "as_of": "2015-12-10"
       }
      }
     }
@@ -16341,6 +16667,17 @@
    "disagreements": [],
    "coops": [
     {
+     "name": "ASPIN (food buying program of Mohave Educational Services Cooperative)",
+     "facts": {
+      "agreed": {
+       "status": "yes",
+       "proof": "Named on the list of signed agreements for ASPIN (food buying program of Mohave Educational Services Cooperative), as \"Paradise Valley SD No.69\". The list has no date",
+       "url": "https://mesc.org/aspin-member-list/",
+       "as_of": null
+      }
+     }
+    },
+    {
      "name": "Sourcewell",
      "facts": {
       "listed": {
@@ -16370,6 +16707,39 @@
        "proof": "Named on the 1GPA member list, an old copy",
        "url": "https://1gpa.org/about-us/faq/",
        "as_of": "2023-08-28"
+      }
+     }
+    },
+    {
+     "name": "Mohave Educational Services Cooperative",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the member list Mohave Educational Services Cooperative (MESC) publishes, as \"Paradise Valley SD No.69\"",
+       "url": "https://mesc.org/current-mohave-members/",
+       "as_of": "2026-12-25"
+      }
+     }
+    },
+    {
+     "name": "SAVE (Strategic Alliance for Volume Expenditures)",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the member list Strategic Alliance for Volume Expenditures (SAVE) publishes",
+       "url": "https://www.mesaaz.gov/files/assets/public/v/1/business-development/procurement/save-member-agency-list.pdf",
+       "as_of": "2026-09-25"
+      }
+     }
+    },
+    {
+     "name": "Arizona State Purchasing Cooperative",
+     "facts": {
+      "listed": {
+       "status": "lead",
+       "proof": "Named on the member list Arizona State Purchasing Cooperative publishes, as \"Paradise Valley Unified School Dist. #69\". The list is from 2015, so check that it still holds",
+       "url": "https://spo.az.gov/sites/default/files/Entity_Coop_List_PUB%2012.10.15.pdf",
+       "as_of": "2015-12-10"
       }
      }
     }
@@ -16462,6 +16832,17 @@
    "local_rules": [],
    "disagreements": [],
    "coops": [
+    {
+     "name": "ASPIN (food buying program of Mohave Educational Services Cooperative)",
+     "facts": {
+      "agreed": {
+       "status": "yes",
+       "proof": "Named on the list of signed agreements for ASPIN (food buying program of Mohave Educational Services Cooperative), as \"Phoenix UHSD No.210\". The list has no date",
+       "url": "https://mesc.org/aspin-member-list/",
+       "as_of": null
+      }
+     }
+    },
     {
      "name": "Sourcewell",
      "facts": {
@@ -16698,6 +17079,17 @@
    "disagreements": [],
    "coops": [
     {
+     "name": "ASPIN (food buying program of Mohave Educational Services Cooperative)",
+     "facts": {
+      "agreed": {
+       "status": "yes",
+       "proof": "Named on the list of signed agreements for ASPIN (food buying program of Mohave Educational Services Cooperative), as \"Dysart USD No.89\". The list has no date",
+       "url": "https://mesc.org/aspin-member-list/",
+       "as_of": null
+      }
+     }
+    },
+    {
      "name": "Sourcewell",
      "facts": {
       "listed": {
@@ -16716,6 +17108,39 @@
        "proof": "Named on the 1GPA member list, an old copy",
        "url": "https://1gpa.org/about-us/faq/",
        "as_of": "2023-08-28"
+      }
+     }
+    },
+    {
+     "name": "Mohave Educational Services Cooperative",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the member list Mohave Educational Services Cooperative (MESC) publishes, as \"Dysart USD No.89\"",
+       "url": "https://mesc.org/current-mohave-members/",
+       "as_of": "2026-12-25"
+      }
+     }
+    },
+    {
+     "name": "SAVE (Strategic Alliance for Volume Expenditures)",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the member list Strategic Alliance for Volume Expenditures (SAVE) publishes, as \"Dysart Unified School District # 89\"",
+       "url": "https://www.mesaaz.gov/files/assets/public/v/1/business-development/procurement/save-member-agency-list.pdf",
+       "as_of": "2026-09-25"
+      }
+     }
+    },
+    {
+     "name": "Arizona State Purchasing Cooperative",
+     "facts": {
+      "listed": {
+       "status": "lead",
+       "proof": "Named on the member list Arizona State Purchasing Cooperative publishes. The list is from 2015, so check that it still holds",
+       "url": "https://spo.az.gov/sites/default/files/Entity_Coop_List_PUB%2012.10.15.pdf",
+       "as_of": "2015-12-10"
       }
      }
     }
@@ -16802,6 +17227,17 @@
    "disagreements": [],
    "coops": [
     {
+     "name": "ASPIN (food buying program of Mohave Educational Services Cooperative)",
+     "facts": {
+      "agreed": {
+       "status": "yes",
+       "proof": "Named on the list of signed agreements for ASPIN (food buying program of Mohave Educational Services Cooperative), as \"Scottsdale USD No.48\". The list has no date",
+       "url": "https://mesc.org/aspin-member-list/",
+       "as_of": null
+      }
+     }
+    },
+    {
      "name": "Sourcewell",
      "facts": {
       "listed": {
@@ -16831,6 +17267,39 @@
        "proof": "Named on the 1GPA member list, an old copy",
        "url": "https://1gpa.org/about-us/faq/",
        "as_of": "2023-08-28"
+      }
+     }
+    },
+    {
+     "name": "Mohave Educational Services Cooperative",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the member list Mohave Educational Services Cooperative (MESC) publishes, as \"Scottsdale USD No.48\"",
+       "url": "https://mesc.org/current-mohave-members/",
+       "as_of": "2026-12-25"
+      }
+     }
+    },
+    {
+     "name": "SAVE (Strategic Alliance for Volume Expenditures)",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the member list Strategic Alliance for Volume Expenditures (SAVE) publishes, as \"Scottsdale Unified School District # 48\"",
+       "url": "https://www.mesaaz.gov/files/assets/public/v/1/business-development/procurement/save-member-agency-list.pdf",
+       "as_of": "2026-09-25"
+      }
+     }
+    },
+    {
+     "name": "Arizona State Purchasing Cooperative",
+     "facts": {
+      "listed": {
+       "status": "lead",
+       "proof": "Named on the member list Arizona State Purchasing Cooperative publishes. The list is from 2015, so check that it still holds",
+       "url": "https://spo.az.gov/sites/default/files/Entity_Coop_List_PUB%2012.10.15.pdf",
+       "as_of": "2015-12-10"
       }
      }
     }
@@ -17016,6 +17485,17 @@
        "proof": "Named on the 1GPA member list, an old copy",
        "url": "https://1gpa.org/about-us/faq/",
        "as_of": "2023-08-28"
+      }
+     }
+    },
+    {
+     "name": "SAVE (Strategic Alliance for Volume Expenditures)",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the member list Strategic Alliance for Volume Expenditures (SAVE) publishes",
+       "url": "https://www.mesaaz.gov/files/assets/public/v/1/business-development/procurement/save-member-agency-list.pdf",
+       "as_of": "2026-09-25"
       }
      }
     }
@@ -17438,6 +17918,50 @@
        "as_of": "2023-08-28"
       }
      }
+    },
+    {
+     "name": "CPV Cooperative Purchasing Venture",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the member list Cooperative Purchasing Venture (CPV) publishes, as \"Phoenix Mesa Gateway Airport Authority\". The list has no date",
+       "url": "https://mn.gov/admin-stat/osp/download/cpvusers.csv",
+       "as_of": null
+      }
+     }
+    },
+    {
+     "name": "Mohave Educational Services Cooperative",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the member list Mohave Educational Services Cooperative (MESC) publishes",
+       "url": "https://mesc.org/current-mohave-members/",
+       "as_of": "2026-12-25"
+      }
+     }
+    },
+    {
+     "name": "SAVE (Strategic Alliance for Volume Expenditures)",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the member list Strategic Alliance for Volume Expenditures (SAVE) publishes",
+       "url": "https://www.mesaaz.gov/files/assets/public/v/1/business-development/procurement/save-member-agency-list.pdf",
+       "as_of": "2026-09-25"
+      }
+     }
+    },
+    {
+     "name": "Arizona State Purchasing Cooperative",
+     "facts": {
+      "listed": {
+       "status": "lead",
+       "proof": "Named on the member list Arizona State Purchasing Cooperative publishes. The list is from 2015, so check that it still holds",
+       "url": "https://spo.az.gov/sites/default/files/Entity_Coop_List_PUB%2012.10.15.pdf",
+       "as_of": "2015-12-10"
+      }
+     }
     }
    ],
    "contracts": {
@@ -17828,6 +18352,17 @@
        "as_of": "2026-11-13"
       }
      }
+    },
+    {
+     "name": "Mohave Educational Services Cooperative",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the member list Mohave Educational Services Cooperative (MESC) publishes",
+       "url": "https://mesc.org/current-mohave-members/",
+       "as_of": "2026-12-25"
+      }
+     }
     }
    ],
    "contracts": {
@@ -17909,6 +18444,28 @@
        "proof": "Named on the HGACBuy member list",
        "url": "https://www.hgacbuy.org",
        "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "Mohave Educational Services Cooperative",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the member list Mohave Educational Services Cooperative (MESC) publishes",
+       "url": "https://mesc.org/current-mohave-members/",
+       "as_of": "2026-12-25"
+      }
+     }
+    },
+    {
+     "name": "SAVE (Strategic Alliance for Volume Expenditures)",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the member list Strategic Alliance for Volume Expenditures (SAVE) publishes",
+       "url": "https://www.mesaaz.gov/files/assets/public/v/1/business-development/procurement/save-member-agency-list.pdf",
+       "as_of": "2026-09-25"
       }
      }
     }
@@ -18105,6 +18662,28 @@
        "proof": "Named on the Sourcewell participating agency list, member 95532",
        "url": "https://www.sourcewell-mn.gov/become-member/search",
        "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "Mohave Educational Services Cooperative",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the member list Mohave Educational Services Cooperative (MESC) publishes",
+       "url": "https://mesc.org/current-mohave-members/",
+       "as_of": "2026-12-25"
+      }
+     }
+    },
+    {
+     "name": "SAVE (Strategic Alliance for Volume Expenditures)",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the member list Strategic Alliance for Volume Expenditures (SAVE) publishes",
+       "url": "https://www.mesaaz.gov/files/assets/public/v/1/business-development/procurement/save-member-agency-list.pdf",
+       "as_of": "2026-09-25"
       }
      }
     }

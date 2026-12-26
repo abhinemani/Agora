@@ -3,7 +3,7 @@
 // folded: the page above them is about what the agency can buy.
 
 import { contractsOf, hasEnded, type HeldContract } from "@/lib/agency-contracts";
-import { FACTS, membershipsOf, shownToBelong, type Fact, type FactName, type FactStatus, type Who } from "@/lib/memberships";
+import { FACTS, membershipsOf, shownToBelong, type Fact, type FactName, type FactStatus, type MembershipRow, type Who } from "@/lib/memberships";
 
 const FACT: Record<FactName, string> = { eligible: "Can it join?", listed: "Is it on a member list?", agreed: "Is there a signed agreement?", bought: "Has it bought this way?", ordered: "Was an order placed correctly?" };
 const WORD: Record<FactStatus, string> = { yes: "Yes", no: "No", not_found: "Looked, not found", not_checked: "Not checked yet", lead: "A lead, not confirmed" };
@@ -31,23 +31,20 @@ export function AgencyShared({ who, said }: { who: Who; said: string }) {
           <details className="border border-base-light bg-white px-4 sm:px-6">
             <summary className={summary}>Which co-ops, and how Agora knows ({coops.length})</summary>
             <ul className="divide-y divide-base-lighter border-t border-base-lighter">
-              {coops.map((r) => (
-                <li key={r.coop.id} data-coop={r.coop.id}>
-                  <details>
-                    <summary className={summary}>
-                      {r.coop.name}
-                      <span className={`${tag} ${TONE[headline(r).status]}`}>{headline(r).text}</span>
-                    </summary>
-                    <dl className="space-y-2 pb-4 text-ui-xs leading-relaxed text-ink">
-                      {FACTS.map((f) => (
-                        <Row key={f} name={FACT[f]} fact={r[f]} />
-                      ))}
-                    </dl>
-                    {r.note && <p className="max-w-[65ch] pb-4 text-ui-xs leading-relaxed text-ink">{r.note}</p>}
-                  </details>
-                </li>
+              {coops.slice(0, FIRST_COOPS).map((r) => (
+                <CoopRow key={r.coop.id} r={r} />
               ))}
             </ul>
+            {coops.length > FIRST_COOPS && (
+              <details className="border-t border-base-lighter">
+                <summary className={summary}>Show {coops.length - FIRST_COOPS} more</summary>
+                <ul className="divide-y divide-base-lighter border-t border-base-lighter">
+                  {coops.slice(FIRST_COOPS).map((r) => (
+                    <CoopRow key={r.coop.id} r={r} />
+                  ))}
+                </ul>
+              </details>
+            )}
           </details>
         )}
         <details data-agency-contracts className="border border-base-light bg-white px-4 sm:px-6">
@@ -74,6 +71,28 @@ export function AgencyShared({ who, said }: { who: Who; said: string }) {
         </details>
       </div>
     </section>
+  );
+}
+
+/** The strongest proof comes first, so what folds is mostly leads and co-ops nobody has checked. */
+const FIRST_COOPS = 10;
+function CoopRow({ r }: { r: MembershipRow }) {
+  const { text, status } = headline(r);
+  return (
+    <li data-coop={r.coop.id}>
+      <details>
+        <summary className={summary}>
+          <span className="min-w-0 break-words">{r.coop.name}</span>
+          <span className={`${tag} ${TONE[status]}`}>{text}</span>
+        </summary>
+        <dl className="space-y-2 pb-4 text-ui-xs leading-relaxed text-ink">
+          {FACTS.map((f) => (
+            <Row key={f} name={FACT[f]} fact={r[f]} />
+          ))}
+        </dl>
+        {r.note && <p className="max-w-[65ch] pb-4 text-ui-xs leading-relaxed text-ink">{r.note}</p>}
+      </details>
+    </li>
   );
 }
 
@@ -121,7 +140,8 @@ function ContractRow({ c }: { c: HeldContract }) {
 }
 
 /** The strongest thing known, in a few words. */
-function headline(r: Record<FactName, Fact>): { text: string; status: FactStatus } {
+function headline(r: MembershipRow): { text: string; status: FactStatus } {
+  if (r.pair) return { text: "An agreement with one agency, not a co-op", status: "not_checked" };
   if (r.agreed.status === "yes") return { text: "Agreement on record", status: "yes" };
   if (r.listed.status === "yes") return { text: "On the member list", status: "yes" };
   if (r.bought.status === "yes") return { text: "Has bought through it", status: "not_checked" };
@@ -137,7 +157,7 @@ function Row({ name, fact }: { name: string; fact: Fact }) {
         {name} <span className={`${tag} ${TONE[fact.status]}`}>{WORD[fact.status]}</span>
       </dt>
       <dd className="max-w-[65ch] break-words">
-        {fact.proof}
+        {fact.proof.replace(/\.$/, "")}
         {fact.as_of && `, as of ${day(fact.as_of)}`}.
         {fact.url && (
           <>

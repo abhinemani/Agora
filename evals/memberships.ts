@@ -1,14 +1,16 @@
 // Guard cases for the co-op table and the contracts agencies hold: the facts stay apart, a lead never counts as a yes, a
 // name missing from a list is never read as "not a member", and a short contract list is never read as a full one.
 
+import type { Bought } from "../lib/can-buy";
+import { canBuy } from "../lib/can-buy";
 import { catalogIndex } from "../lib/catalog";
 import { contractsOf, CONTRACT_LISTS, hasEnded, HELD_CONTRACTS } from "../lib/agency-contracts";
 import { getDb } from "../lib/db";
 import { getGovernment } from "../lib/directory";
-import { FACTS, MEMBER_LISTS, MEMBERSHIP_DATA, membershipsOf, metroAgencies, shownToBelong, type MembershipRow } from "../lib/memberships";
+import { FACTS, MEMBER_LISTS, MEMBERSHIP_DATA, membershipsOf, metroAgencies, shownToBelong, stateListCounts, stateLists, type MembershipRow } from "../lib/memberships";
 import { programOf } from "../lib/shared-routes";
 import { today } from "../lib/route-facts";
-import type { Asker } from "../lib/rule-lanes";
+import { stackOf, type Asker, type Stack } from "../lib/rule-lanes";
 import type { EntityType } from "../lib/types";
 import { waysToGet, type Ways } from "../lib/ways-to-get";
 import txshare from "../seed/catalog/source/txshare/contracts.json";
@@ -141,6 +143,60 @@ export const MEMBERSHIP_CASES: Case[] = [
       is<unknown>("no TXShare price, since nobody has opened its price sheets", () => catalogIndex().offerings.every((o) => o.coop !== "TXShare")),
       is<unknown>("Sourcewell's suppliers never listed as TXShare's", () => catalogIndex().contracts.every((c) => c.coop !== "TXShare" || !/sourcewell/i.test(catalogIndex().supplierById.get(c.supplier)?.name ?? ""))),
       is<unknown>("its contracts to follow Texas's legal routes", () => programOf("TX", "coop_txshare")?.id === "txshare"),
+    ],
+  },
+  {
+    id: "memberships.guard.all-states",
+    task: "rules_read",
+    title: "The 50-state co-op lists keep each kind of proof apart, and none counts for more than it shows",
+    canned: {},
+    run: async () => ({ burlingame: of("City of Burlingame", "CA"), tucson: of("City of Tucson", "AZ"), addison: of("Addison", "IL"), anniston: of("City of Anniston", "AL"), warren: of("Warren County", "MS", "county"), dallas: of("City of Dallas") }),
+    expect: [
+      is<Rows>("a signed agreement on the state's list to count", (v) => row(v.warren, "route_dir")?.agreed.status === "yes" && shownToBelong(row(v.warren, "route_dir")!)),
+      is<Rows>("a bid participant never shown as a member", (v) => row(v.burlingame, "coop_ca_bacc")?.bought.status === "lead" && !shownToBelong(row(v.burlingame, "coop_ca_bacc")!)),
+      is<Rows>("running bids for a co-op not read as buying through it", (v) => /doesn't make it a buying member/.test(row(v.tucson, "coop_omnia")?.listed.proof ?? "")),
+      is<Rows>("a list from 2017 to stay a lead and give its year", (v) => row(v.anniston, "coop_al_eacpa")?.listed.status === "lead" && /2017/.test(row(v.anniston, "coop_al_eacpa")?.listed.proof ?? "")),
+      is<Rows>("a name a city and a township share to stay a lead, with the reason", (v) => v.addison.some((r) => r.listed.status === "lead" && /city or the township/.test(r.listed.proof)) && v.addison.every((r) => !/city or the township/.test(r.listed.proof) || r.listed.status !== "yes")),
+      is<Rows>("a row checked by hand to stand", (v) => row(v.dallas, "coop_hgacbuy")?.bought.status === "yes" && row(v.dallas, "coop_txshare")?.bought.status === "lead"),
+      is<unknown>("only member lists and agreements ever a yes", () => stateLists().data.facts.every((f) => f.status === "lead" || (["member", "signed", "two_way"].includes(f.kind) && !f.old))),
+      is<unknown>("a link on every listing, and every co-op and agency to exist", () => {
+        const { data } = stateLists();
+        const [coops, agencies] = [new Set(data.programs.map((p) => p.id)), new Set(data.agencies.map((a) => a.id))];
+        return data.facts.every((f) => /^https?:\/\//.test(f.url) && coops.has(f.coop) && agencies.has(f.agency)) && data.agencies.every((a) => a.directory.every((id) => getGovernment(id)));
+      }),
+      is<unknown>("no email address or phone number kept", () => !/[\w.]+@[\w-]+\.\w|\(\d{3}\) ?\d{3}-\d{4}/.test(JSON.stringify(stateLists().data))),
+      is<unknown>("the kinds to add up to every pair", () => {
+        const c = stateListCounts();
+        return c.pairs === 28_676 && c.member + c.signed + c.two_way + c.bidders + c.leads === c.pairs;
+      }),
+    ],
+  },
+  {
+    id: "memberships.guard.state-first",
+    task: "rules_read",
+    title: "Being on a co-op's list never gets past a state's limit on using one",
+    canned: {},
+    run: async () => {
+      const ask = (name: string, state: string, entity: EntityType, item: string, amount: number) => canBuy({ who: { name, state, entity, population: null }, item, amount: { amount }, money: "local", by: { programs: [] } });
+      return {
+        ms: ask("Warren County", "MS", "county", "office furniture", 90_000),
+        hi: ask("Maui County", "HI", "county", "office furniture", 120_000),
+        roof: ask("Clark County", "NV", "county", "roof replacement", 200_000),
+        chairs: ask("Clark County", "NV", "county", "office furniture", 200_000),
+        paving: ask("Town of Babylon", "NY", "municipality", "road paving", 60_000),
+        page: stackOf({ asker: { state: "NV", name: "Clark County", key: "", said: "it", read: false, entity: "county", population: null, named: true } as Asker, item: "roof replacement", total: 200_000, grant: false, coop: false }),
+        ways: await waysToGet(getDb(), { asker: { state: "NV", name: "Clark County", key: "", said: "it", read: false, entity: "county", population: null, named: true } as Asker, item: "roof replacement", total: 200_000, grant: false }),
+      };
+    },
+    expect: [
+      is<unknown>("every one of them to be on a co-op's list or agreement", () => [of("Warren County", "MS", "county"), of("Maui County", "HI", "county"), of("Clark County", "NV", "county"), of("Town of Babylon", "NY")].every((r) => r.some(shownToBelong))),
+      is<Record<string, Bought>>("Mississippi to turn on the state's approval of the co-op", (v) => v.ms.answer.word === "Can't tell yet" && /state purchasing office has opened/.test(v.ms.answer.why)),
+      is<Record<string, Bought>>("Hawaii's agreement and policy board rules on the page", (v) => v.hi.answer.word !== "Yes" && v.hi.map.lines.some((l) => /policy board/.test(l.text))),
+      is<Record<string, Bought>>("Nevada to close a co-op for work that needs a contractor's license", (v) => v.roof.answer.word === "No"),
+      is<{ page: Stack }>("the page not to offer a contract already bid where the state bars one", (v) => v.page.shared_closed),
+      is<{ ways: Ways }>("nothing listed for a roof but roofing, and all of it closed", (v) => v.ways.shared.every((w) => /roof/i.test(w.title) && w.answer.word === "No")),
+      is<Record<string, Bought>>("Nevada to leave it open for goods", (v) => v.chairs.answer.word === "Yes, if"),
+      is<Record<string, Bought>>("New York not to pass road paving", (v) => !v.paving.answer.word.startsWith("Yes")),
     ],
   },
 ];

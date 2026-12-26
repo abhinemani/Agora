@@ -368,6 +368,17 @@
        "as_of": "2026-09"
       }
      }
+    },
+    {
+     "name": "City of Seattle interlocal purchasing agreements",
+     "facts": {
+      "agreed": {
+       "status": "lead",
+       "proof": "Named on a published list of two-way agreements: City of Seattle interlocal purchasing agreements, as \"Austin, City of\". The list is from 2011, so check that it still holds",
+       "url": "https://www.seattle.gov/documents/departments/fas/purchasingandcontracting/purchasing/interlocal.pdf",
+       "as_of": "2011-05-25"
+      }
+     }
     }
    ],
    "contracts": {
@@ -727,6 +738,17 @@
      }
     },
     {
+     "name": "Central Texas Purchasing Alliance",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the member list Central Texas Purchasing Alliance (CTPA) publishes. The list has no date",
+       "url": "https://docs.google.com/spreadsheets/d/1DkDiolsfcEdhHcMs62Lop8twp8CPb4GUBf_sETiJpzA/edit?usp=sharing",
+       "as_of": null
+      }
+     }
+    },
+    {
      "name": "Texas DIR contracts",
      "facts": {
       "bought": {
@@ -888,6 +910,17 @@
    "disagreements": [],
    "coops": [
     {
+     "name": "Texas Interlocal Purchasing Cooperative (TIPC)",
+     "facts": {
+      "agreed": {
+       "status": "yes",
+       "proof": "Named on the list of signed agreements for Texas Interlocal Purchasing Cooperative (TIPC), as \"CAPITAL METROPOLITAN TRANSPORTATION AUTHORITY\". The list has no date",
+       "url": "https://www.austintexas.gov/tipc",
+       "as_of": null
+      }
+     }
+    },
+    {
      "name": "Sourcewell",
      "facts": {
       "listed": {
@@ -895,6 +928,17 @@
        "proof": "Named on the Sourcewell participating agency list, member 46432",
        "url": "https://www.sourcewell-mn.gov/become-member/search",
        "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "CPV Cooperative Purchasing Venture",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the member list Cooperative Purchasing Venture (CPV) publishes. The list has no date",
+       "url": "https://mn.gov/admin-stat/osp/download/cpvusers.csv",
+       "as_of": null
       }
      }
     }

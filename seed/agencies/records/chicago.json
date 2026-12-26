@@ -80,6 +80,17 @@
    "disagreements": [],
    "coops": [
     {
+     "name": "Texas DIR contracts",
+     "facts": {
+      "agreed": {
+       "status": "yes",
+       "proof": "Named on the list of signed agreements for Texas DIR Cooperative Contracts, out-of-state buyers, as \"Cook County Government\". The list has no date",
+       "url": "https://dir.texas.gov/it-solutions-and-services/organization-outside-texas/icc",
+       "as_of": null
+      }
+     }
+    },
+    {
      "name": "Sourcewell",
      "facts": {
       "listed": {
@@ -422,6 +433,17 @@
        "proof": "Named on the HGACBuy member list",
        "url": "https://www.hgacbuy.org",
        "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "Suburban Purchasing Cooperative (SPC)",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the member list Suburban Purchasing Cooperative (SPC) publishes",
+       "url": "https://nwmc-cog.org/media/vfrcdike/2027-spc-program.pdf",
+       "as_of": "2027"
       }
      }
     }
@@ -1402,6 +1424,17 @@
        "as_of": "2026-11-13"
       }
      }
+    },
+    {
+     "name": "Suburban Purchasing Cooperative (SPC)",
+     "facts": {
+      "listed": {
+       "status": "lead",
+       "proof": "Named on the member list Suburban Purchasing Cooperative (SPC) publishes. Not confirmed, because the list doesn't say whether it means the city or the township of this name",
+       "url": "https://nwmc-cog.org/media/vfrcdike/2027-spc-program.pdf",
+       "as_of": "2027"
+      }
+     }
     }
    ],
    "contracts": {
@@ -1524,6 +1557,28 @@
        "proof": "Named on the HGACBuy member list",
        "url": "https://www.hgacbuy.org",
        "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "CPV Cooperative Purchasing Venture",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the member list Cooperative Purchasing Venture (CPV) publishes. The list has no date",
+       "url": "https://mn.gov/admin-stat/osp/download/cpvusers.csv",
+       "as_of": null
+      }
+     }
+    },
+    {
+     "name": "Suburban Purchasing Cooperative (SPC)",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the member list Suburban Purchasing Cooperative (SPC) publishes, as \"Naperville\"",
+       "url": "https://nwmc-cog.org/media/vfrcdike/2027-spc-program.pdf",
+       "as_of": "2027"
       }
      }
     }
@@ -1654,6 +1709,17 @@
        "proof": "Named on the Sourcewell participating agency list, member 71525",
        "url": "https://www.sourcewell-mn.gov/become-member/search",
        "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "Suburban Purchasing Cooperative (SPC)",
+     "facts": {
+      "listed": {
+       "status": "lead",
+       "proof": "Named on the member list Suburban Purchasing Cooperative (SPC) publishes. Not confirmed, because the list doesn't say whether it means the city or the township of this name",
+       "url": "https://nwmc-cog.org/media/vfrcdike/2027-spc-program.pdf",
+       "as_of": "2027"
       }
      }
     }
@@ -1827,6 +1893,17 @@
    "disagreements": [],
    "coops": [
     {
+     "name": "Texas DIR contracts",
+     "facts": {
+      "agreed": {
+       "status": "yes",
+       "proof": "Named on the list of signed agreements for Texas DIR Cooperative Contracts, out-of-state buyers. The list has no date",
+       "url": "https://dir.texas.gov/it-solutions-and-services/organization-outside-texas/icc",
+       "as_of": null
+      }
+     }
+    },
+    {
      "name": "Sourcewell",
      "facts": {
       "listed": {
@@ -1995,6 +2072,17 @@
        "as_of": "2026-11-14"
       }
      }
+    },
+    {
+     "name": "Suburban Purchasing Cooperative (SPC)",
+     "facts": {
+      "listed": {
+       "status": "lead",
+       "proof": "Named on the member list Suburban Purchasing Cooperative (SPC) publishes. Not confirmed, because the list doesn't say whether it means the city or the township of this name",
+       "url": "https://nwmc-cog.org/media/vfrcdike/2027-spc-program.pdf",
+       "as_of": "2027"
+      }
+     }
     }
    ],
    "contracts": {
@@ -2105,6 +2193,28 @@
        "proof": "Named on the HGACBuy member list",
        "url": "https://www.hgacbuy.org",
        "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "Suburban Purchasing Cooperative (SPC)",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the member list Suburban Purchasing Cooperative (SPC) publishes, as \"Evanston\"",
+       "url": "https://nwmc-cog.org/media/vfrcdike/2027-spc-program.pdf",
+       "as_of": "2027"
+      }
+     }
+    },
+    {
+     "name": "Northern Illinois Municipal Partnering Initiative",
+     "facts": {
+      "bought": {
+       "status": "lead",
+       "proof": "Named as a buyer or participant in a bid of Northern Illinois Municipal Partnering Initiative. That isn't membership, and no order was checked. The list is from 2012, so check that it still holds",
+       "url": "https://www.icma.org/sites/default/files/303441_Northen%20Illinois%20Municipal%20Partnering%20Initiative%20-%20ICMA-Jan%202012.pdf",
+       "as_of": "2012-01"
       }
      }
     }
@@ -2746,6 +2856,17 @@
    "disagreements": [],
    "coops": [
     {
+     "name": "Washington DES Cooperative contracts (users outside Washington)",
+     "facts": {
+      "agreed": {
+       "status": "yes",
+       "proof": "Named on the list of signed agreements for Washington DES Cooperative contracts (users outside Washington), as \"CHICAGO TRANSIT AUTHORITY\"",
+       "url": "https://apps.des.wa.gov/DESContracts/Home/CooperativeCUA",
+       "as_of": "2026"
+      }
+     }
+    },
+    {
      "name": "Sourcewell",
      "facts": {
       "listed": {
@@ -3249,6 +3370,17 @@
    "disagreements": [],
    "coops": [
     {
+     "name": "Texas DIR contracts",
+     "facts": {
+      "agreed": {
+       "status": "yes",
+       "proof": "Named on the list of signed agreements for Texas DIR Cooperative Contracts, out-of-state buyers. The list has no date",
+       "url": "https://dir.texas.gov/it-solutions-and-services/organization-outside-texas/icc",
+       "as_of": null
+      }
+     }
+    },
+    {
      "name": "E&I Cooperative Services",
      "facts": {
       "listed": {
@@ -3382,6 +3514,17 @@
        "proof": "Named on the Sourcewell participating agency list, member 42098",
        "url": "https://www.sourcewell-mn.gov/become-member/search",
        "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "CPV Cooperative Purchasing Venture",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the member list Cooperative Purchasing Venture (CPV) publishes. The list has no date",
+       "url": "https://mn.gov/admin-stat/osp/download/cpvusers.csv",
+       "as_of": null
       }
      }
     }

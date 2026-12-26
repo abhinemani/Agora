@@ -161,7 +161,7 @@ export default async function StatePage({ params, searchParams }: Props) {
         {missing.length > 0 && <Missing items={missing} />}
         <p className="text-ui-3xs leading-relaxed text-base-darker">
           State law researched {STATE_RULES_RESEARCHED}
-          {all.length > 0 && `; ways to buy without a bid read ${day(ROUTES_READ_ON)}`}. [mirror] means read on a third-party site, and [secondary] means from a league, firm or vendor. Not legal advice.
+          {all.length > 0 && `; ways to buy without a bid read ${day(ROUTES_READ_ON)}`}. “Unofficial copy” means read on a site other than the official code, and “second-hand source” means taken from a league, firm or vendor. Not legal advice.
         </p>
       </section>
     </div>

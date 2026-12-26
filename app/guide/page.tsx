@@ -328,8 +328,8 @@ export default function GuidePage() {
               </>,
             ],
             [
-              "[mirror], [secondary], [unverified]",
-              "Flags on a state rule that say how well it was sourced: read on a third-party site and not the official code; taken from a league, law firm or vendor; or not confirmed in anything read. “Currency unconfirmed” means the text may have been amended since.",
+              "Unofficial copy, second-hand source, not confirmed",
+              "Notes on a state rule that say how well it was sourced: read on a third-party site and not the official code; taken from a league, law firm or vendor; or not confirmed in anything read. “May have changed since” means the text may have been amended since.",
             ],
             [
               "Read as",

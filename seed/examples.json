@@ -13,7 +13,7 @@
     "quantity": 80,
     "needed_by": null,
     "department": "Justice of the Peace courts",
-    "made_at": "2026-12-26T01:20:47.855Z",
+    "made_at": "2026-12-26T01:30:15.047Z",
     "funding": "no",
     "details": {
      "from": "Example requester",
@@ -418,7 +418,7 @@
      "label": "Justification memo"
     }
    ],
-   "built_at": "2026-12-26T01:20:49.406Z"
+   "built_at": "2026-12-26T01:30:16.876Z"
   }
  },
  {
@@ -435,7 +435,7 @@
     "quantity": 60,
     "needed_by": null,
     "department": "Park and Recreation",
-    "made_at": "2026-12-26T01:20:49.416Z",
+    "made_at": "2026-12-26T01:30:16.885Z",
     "funding": "no",
     "details": {
      "from": "Example requester",
@@ -786,7 +786,7 @@
      "label": "Justification memo"
     }
    ],
-   "built_at": "2026-12-26T01:20:49.461Z"
+   "built_at": "2026-12-26T01:30:16.942Z"
   }
  },
  {
@@ -803,7 +803,7 @@
     "quantity": 25,
     "needed_by": null,
     "department": "Public Health",
-    "made_at": "2026-12-26T01:20:49.471Z",
+    "made_at": "2026-12-26T01:30:16.952Z",
     "funding": "yes",
     "details": {
      "from": "Example requester",
@@ -1272,7 +1272,7 @@
      "label": "Justification memo"
     }
    ],
-   "built_at": "2026-12-26T01:20:49.557Z"
+   "built_at": "2026-12-26T01:30:17.011Z"
   }
  },
  {
@@ -1289,7 +1289,7 @@
     "quantity": 40,
     "needed_by": null,
     "department": "Police",
-    "made_at": "2026-12-26T01:20:49.564Z",
+    "made_at": "2026-12-26T01:30:17.018Z",
     "funding": "no",
     "details": {
      "from": "Example requester",
@@ -1641,7 +1641,7 @@
      "label": "Justification memo"
     }
    ],
-   "built_at": "2026-12-26T01:20:49.597Z"
+   "built_at": "2026-12-26T01:30:17.051Z"
   }
  },
  {
@@ -1658,7 +1658,7 @@
     "quantity": 12,
     "needed_by": null,
     "department": "Parks and Recreation",
-    "made_at": "2026-12-26T01:20:49.605Z",
+    "made_at": "2026-12-26T01:30:17.056Z",
     "funding": "no",
     "details": {
      "from": "Example requester",
@@ -2004,7 +2004,7 @@
      "label": "Justification memo"
     }
    ],
-   "built_at": "2026-12-26T01:20:49.635Z"
+   "built_at": "2026-12-26T01:30:17.081Z"
   }
  },
  {
@@ -2021,7 +2021,7 @@
     "quantity": 1,
     "needed_by": null,
     "department": "Flood Control",
-    "made_at": "2026-12-26T01:20:49.641Z",
+    "made_at": "2026-12-26T01:30:17.087Z",
     "funding": "no",
     "details": {
      "from": "Example requester",
@@ -2210,11 +2210,11 @@
      "kind": "memo",
      "written_by": "template",
      "title": "Purchase justification memo",
-     "text": "MEMORANDUM\n\nTo: Purchasing, Maricopa County\nFrom: Example requester, Flood Control\nDate: December 26, 2026\nSubject: Submersible drone\n\n1. Decision needed\n  Get one price for a submersible drone, under $10,000.\n  Yes, if it costs under $10,000. Maricopa County's own rules let staff buy under $10,000 from any store, with no quotes and no contract. Agora has no price for this, so the price decides.\n\n2. The purchase\n  What it's for: Inspects dams without sending divers\n  Supplier: To be chosen\n  Contract: None needed\n  Allowed by: Under $10,000, one supplier (Maricopa County, MC1-347.E.1), if the price fits\n  Price basis: No price on file\n  Needed by: September 1, 2027\n  Deliver to: [Deliver to]\n  Grant or federal money: No\n  Account code: [Account code]\n  Total: to be set by quote\n\n3. Before anything is ordered\n  - The amount decides: Maricopa County lets staff buy under $10,000 without quotes, asks for three quotes from $10,000, and takes formal bids from $100,000. The total decides which.\n\nWhat lets it be bought this way\n  Under $10,000, one supplier, Maricopa County: Staff may pick one supplier for a purchase under $10,000, without quotes.\n  - Follow the Chief Procurement Officer's procedures and keep records an auditor can follow.\n  - Limit: Do not split one need into smaller orders to stay under the limit.\n  - Limit: Construction and its design work have their own rules in Article 5.\n  - “Purchases less than $10,000 may utilize a single selection process based on vendor experience, stock availability and delivery requirements.” MC1-347.E.1\n\n4. Options considered\n  - The agency's own contracts: none covers it\n  - Priced products and suppliers in Agora: none matches\n  - State contracts: none covers it\n  - Co-op contracts: none covers it\n  - Contracts closed to the agency: none found\n  - Local suppliers: none on file for it\n\n5. What is not known\n  - What it will cost. Agora holds no price for it.\n  - From the requester: deliver to, account code.\n  - Which co-op agreements the Board has approved.",
-     "label": "Justification memo"
+     "text": "PURCHASE RECORD\n\nFor: The file, Maricopa County\nFrom: Example requester, Flood Control\nDate: December 26, 2026\nSubject: Submersible drone\n\nGet one price for a submersible drone, under $10,000. Yes, if it costs under $10,000. Maricopa County's own rules let staff buy under $10,000 from any store, with no quotes and no contract. Agora has no price for this, so the price decides.\n\n  What it's for: Inspects dams without sending divers\n  Bought from: [Bought from]\n  Allowed by: Under $10,000, one supplier (Maricopa County, MC1-347.E.1), if the price fits\n  Grant or federal money: No\n  Account code: [Account code]\n  Total: [Total]\n\nThe rule\n  Under $10,000, one supplier, Maricopa County: Staff may pick one supplier for a purchase under $10,000, without quotes.\n  “Purchases less than $10,000 may utilize a single selection process based on vendor experience, stock availability and delivery requirements.” MC1-347.E.1\n\nTo do\n  - Keep with this: The receipt or invoice, and the price that was found.\n\nNot known yet\n  - What it will cost. Agora holds no price for it.",
+     "label": "Purchase record"
     }
    ],
-   "built_at": "2026-12-26T01:20:49.665Z"
+   "built_at": "2026-12-26T01:30:17.112Z"
   }
  }
 ]

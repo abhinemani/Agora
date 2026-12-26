@@ -75,8 +75,7 @@ export function StateRulesTable() {
         ))}
       </div>
       <p className="mt-2 text-ui-3xs text-base-dark">
-        Research of {STATE_RULES_RESEARCHED}. Flags: [mirror] read on a third-party site, [secondary] from a league, firm or vendor source, [unverified] not confirmed,
-        [currency unconfirmed] may have been amended. Not legal advice.
+        Research of {STATE_RULES_RESEARCHED}. “Unofficial copy” means read on a site other than the official code, and “second-hand source” means taken from a league, firm or vendor. Not legal advice.
       </p>
     </div>
   );

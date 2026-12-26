@@ -4,6 +4,7 @@
 // Research, not legal advice. Client-safe: the state research arrives as `state`, never imported here.
 
 import { FEDERAL_NOTE, bandFor, countUnread, countWord, federalMicro, fromPhrase, reaches, ruleAt, rulesAt, rulesOwner, stepAt, type RuleSet } from "./buying-rules";
+import { plainFlags } from "./route-words";
 import { stateLaw } from "./local-rules";
 import type { CheckSource, ContractCheck, EntityType, FundingAnswer, PolicyRule, RuleSource } from "./types";
 
@@ -128,11 +129,11 @@ export function ruleMap(f: RuleFacts): RuleMap {
   if (step && !stateFormal) {
     const over = need === "formal";
     add("state", "state-limit", over ? "Competitive bids" : step.quotes === 0 ? "No state bid at this size" : "Quotes", steps!.sure && over ? "needed" : "confirm", `${step.text}${over ? " This purchase is over that." : ""}${steps!.doubt ? ` ${steps!.doubt}` : ""}`, { label: `${step.label}, ${step.cite}`, url: step.url, quote: step.quote });
-    if (f.route === "coop" && f.row && !laws.length) add("state", "state-coop", "Buying through a co-op", "confirm", `${f.row.authority}.`, { label: `${f.row.source}, from Agora's 50-state research`, url: "/data", quote: null });
+    if (f.route === "coop" && f.row && !laws.length && !cond) add("state", "state-coop", "Buying through a co-op", "confirm", plainFlags(`${f.row.authority}.`), { label: `${plainFlags(f.row.source)}, from Agora's 50-state research`, url: "/data", quote: null });
   } else if (!laws.length && f.row) {
-    const src = { label: `${f.row.source}, from Agora's 50-state research`, url: "/data", quote: null };
-    add("state", "state-row", "Bids and quotes", "confirm", `${f.row.state}. Quotes: ${f.row.quotes}. Formal bids: ${f.row.formal_bid}.`, src);
-    if (f.route === "coop") add("state", "state-coop", "Buying through a co-op", "confirm", `${f.row.authority}.`, src);
+    const src = { label: `${plainFlags(f.row.source)}, from Agora's 50-state research`, url: "/data", quote: null };
+    add("state", "state-row", "Bids and quotes", "confirm", plainFlags(`${f.row.state}. Quotes: ${f.row.quotes}. Formal bids: ${f.row.formal_bid}.`), src);
+    if (f.route === "coop" && !cond) add("state", "state-coop", "Buying through a co-op", "confirm", plainFlags(`${f.row.authority}.`), src);
   } else if (laws.length && !stateFormal) add("state", "state-local", "Competitive bids", "info", `Agora found no ${f.row?.state ?? "state"} bid figure for this kind of government, so its own rules set the amount.`);
 
   // 3. The contract's own answers, or what a person must check.

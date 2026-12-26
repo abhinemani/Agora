@@ -5,8 +5,10 @@
 import * as A from "../lib/actions";
 import { inScope } from "../lib/db";
 import { legwork } from "../lib/legwork";
-import { memoOf } from "../lib/memo";
+import { memoOf, memoText } from "../lib/memo";
 import type { Packet } from "../lib/packet";
+import { plainFlags, ruleOf } from "../lib/route-words";
+import { allStateRules } from "../lib/state-rules";
 import { statedAmount } from "../lib/stated-amount";
 import type { Buyer } from "../lib/types";
 import type { Case, Check } from "./cases";
@@ -58,7 +60,7 @@ export const ANSWER_CASES: Case[] = [
       is<P>("a $300 chair can be bought from any store, however the price came in", (v) => [v.chair, v.later].every((p) => p.verdict.answer === "Yes, from any store" && p.verdict.amount === 300 && p.route.total === null)),
       is<P>("$60,000 of chairs can't", (v) => !/^Yes, from any/.test(v.large.verdict.answer) && v.large.verdict.small === null),
       is<P>("with no price, the step is to give one", (v) => v.unsaid.verdict.answer === "Yes, if it costs under $25,000" && legwork(v.unsaid.verdict, FOUND).step.to === "price"),
-      is<P>("the memo names the figure as the requester's, and never a contract the purchase doesn't need", (v) => memoOf(v.truck).facts.some((f) => f.label === "Price basis" && f.value === "The requester's own figure") && memoOf(v.chair).facts.some((f) => f.label === "Contract" && f.value === "None needed")),
+      is<P>("the memo names the figure as the requester's, and never a contract the purchase doesn't need", (v) => memoOf(v.truck).facts.some((f) => f.label === "Price basis" && f.value === "The requester's own figure") && /^The requester's own figure/.test(memoOf(v.chair).cost_note ?? "") && !memoOf(v.chair).facts.some((f) => f.label === "Contract")),
     ],
   },
   {
@@ -72,6 +74,35 @@ export const ANSWER_CASES: Case[] = [
       is<P>("the memo asks for that first, and the rule map lists it as unconfirmed", (v) => /^Confirm this contract meets Alabama law's condition/.test(memoOf(v.mobile).ask) && v.mobile.map.lines.some((l) => l.id === "coop-condition" && l.status === "confirm")),
       is<P>("no other city is held to Alabama's condition", (v) => v.aurora.verdict.gate === null && !/Alabama/.test(v.aurora.verdict.reason)),
     ],
+  },
+  {
+    id: "answers.guard.record",
+    task: "rules_read",
+    title: "A purchase staff can make from anyone gets a one-page record with its rule, and one that needs a decision keeps the whole memo",
+    canned: {},
+    run: async () => ({ small: await packet(AURORA, "a chair, about $300"), unread: await packet(MOBILE, "a chair, about $300"), large: await packet(MOBILE, "office furniture, about $45,000") }),
+    expect: [
+      is<P>("the record asks nobody for a decision, quotes its rule and names no quotes to collect", (v) => {
+        const m = memoOf(v.small);
+        return m.record && /^Buy a chair from any store/.test(m.ask) && Boolean(m.way?.quote) && !m.lines.length && !/quotes? on a chair|Decision/.test(memoText(m));
+      }),
+      is<P>("where the agency's rules are unread, the record says to check its limit", (v) => memoOf(v.unread).record && /^Probably/.test(v.unread.verdict.answer) && memoOf(v.unread).first.some((x) => /own limit/.test(x.label))),
+      is<P>("the larger one keeps its proof, and rests on Alabama's law on co-ops", (v) => {
+        const m = memoOf(v.large);
+        return !m.record && m.lines.length > 3 && m.unknowns.length > 0 && /41-16-51\(a\)\(16\)/.test(m.way?.cite ?? "");
+      }),
+    ],
+  },
+  {
+    id: "answers.guard.plain-words",
+    task: "rules_read",
+    title: "Every flag in the state research is put in words, and each way to buy says whose rule it is",
+    canned: {},
+    run: async () => {
+      const texts = allStateRules().flatMap((s) => Object.values(s).filter((v): v is string => typeof v === "string"));
+      return { left: texts.map(plainFlags).filter((t) => /\[(mirror|secondary|unverified|currency)/.test(t)).length, had: texts.filter((t) => /\[(mirror|secondary|unverified)/.test(t)).length, whose: [ruleOf(null), ruleOf("City of Aurora"), ruleOf("Maricopa County")].join() };
+    },
+    expect: [is<{ left: number; had: number; whose: string }>("no bracketed flag left, and the three tags", (v) => v.left === 0 && v.had > 20 && v.whose === "State law,City rule,County rule")],
   },
   {
     id: "answers.guard.everyday-thing",

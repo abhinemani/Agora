@@ -73,6 +73,7 @@ export function answerOf(f: RuleFacts, map: RuleMap, a: AnswerFacts): Answer {
   if (line("also-fedx-transit")?.status === "confirm") missing.push({ fact: shared?.lead ? `Whether ${f.item ?? "this"} is something the vehicle needs to run. A transit grant can buy that from another state's contract, but not an accessory` : "Which state's agency ran the bid. A federal transit grant generally can't use another state's contract, except for vehicles", who: "the program" });
   const ban = extras.find((l) => l.id === "also-txx-design" && l.status === "confirm");
   if (ban) missing.push({ fact: "Whether the ban on buying design work through a co-op reaches this program", who: "the agency's attorney" });
+  missing.push(...extras.flatMap((l) => l.turns_on ?? []));
   const gate = line("coop-condition");
   if (gate && rules.limits?.coop?.head) missing.push({ fact: gate.text.replace(/\.$/, ""), who: "purchasing" });
   if (total === null && !onContract && !a.claim) missing.push({ fact: "What it costs", who: "a supplier's quote" });
@@ -94,7 +95,7 @@ export function answerOf(f: RuleFacts, map: RuleMap, a: AnswerFacts): Answer {
     if (shared?.public_bid) needs.push("Show that the original bid said others could use it, and that the supplier agrees.");
     for (const l of local) if (l.status === "needed") needs.push(l.step ?? `Meet its own rule on co-ops: ${l.text}`);
   }
-  for (const l of extras) if (l.status === "needed" || (l.status === "confirm" && l !== ban && l.id !== "also-fedx-transit" && (l.layer === "state" || l.source?.quote))) needs.push(`${l.status === "confirm" ? "Check whether this applies. " : ""}${l.label}` + (l.proof ? `: ${l.proof.charAt(0).toLowerCase()}${l.proof.slice(1)}.` : "."));
+  for (const l of extras) if (l.status === "needed" || (l.status === "confirm" && l !== ban && !l.turns_on && l.id !== "also-fedx-transit" && (l.layer === "state" || l.source?.quote))) needs.push(`${l.status === "confirm" ? "Check whether this applies. " : ""}${l.label}` + (l.proof ? `: ${l.proof.charAt(0).toLowerCase()}${l.proof.slice(1)}.` : "."));
   if (f.funding === "yes" && total !== null && line("money-micro")?.status === "needed" && !borrowed) needs.push("Follow the federal grant's own buying rules.");
   if (f.funding !== "yes" && f.funding !== "no") needs.push("Say whether a grant or federal money pays for it.");
   if (borrowed && rules.basis === "typical") needs.push(`Check ${own} own rules on co-ops and who approves. Agora hasn't read them.`);

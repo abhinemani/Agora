@@ -186,7 +186,7 @@ export const stateLines = (m: Metro) =>
  * that reaches cities and counties alike is there once. */
 export function rulesIn(m: Metro): StackedRule[] {
   const out = new Map<string, StackedRule>();
-  for (const state of inStates(m)) for (const entity of ["municipality", "county", "school_district"] as const) for (const r of rulesReaching({ state, name: null, entity, population: null }).rules) if (!out.has(r.key)) out.set(r.key, r);
+  for (const state of inStates(m)) for (const entity of new Set<EntityType>(["municipality", "county", "school_district", ...readIn(m).filter((p) => p.state === state).map((p) => p.entity)])) for (const r of rulesReaching({ state, name: null, entity, population: null }).rules) if (!out.has(r.key)) out.set(r.key, r);
   for (const p of readIn(m)) for (const r of rulesReaching({ state: p.state, name: p.agency, entity: p.entity, population: null }).rules) if (r.layer === "local" && !out.has(r.key)) out.set(r.key, r);
   return [...out.values()];
 }

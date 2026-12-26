@@ -1,0 +1,190 @@
+{
+ "id": "gov_il_aurora",
+ "agency": "City of Aurora",
+ "state": "IL",
+ "entity": "municipality",
+ "read_on": "2026-12-26",
+ "docs": [
+  {
+   "id": "b7c61315",
+   "label": "City Purchasing: Frequently Asked Questions",
+   "url": "https://www.aurora.il.us/Property-Business/City-Purchasing/Frequently-Asked-Questions",
+   "file": null,
+   "sha": "",
+   "chars": 0,
+   "dated": "web page, no date",
+   "read_on": "2026-12-26",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  }
+ ],
+ "rules": [
+  {
+   "id": "6528cd0e48",
+   "about": "amount",
+   "does": "requires",
+   "name": "No-quote limit",
+   "says": null,
+   "quote": "Goods and Services less than $500 can be awarded based upon a written quote.",
+   "lead": null,
+   "cite": "FAQ, page web page",
+   "amount": {
+    "from": null,
+    "above": false,
+    "to": 500,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "b7c61315",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "9c4afacccf",
+   "about": "amount",
+   "does": "requires",
+   "name": "Quotes",
+   "says": null,
+   "quote": "Goods and Services exceeding $5,000 but less than $24,999",
+   "lead": null,
+   "cite": "FAQ, page web page",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "b7c61315",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "cbb784a9ca",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "Goods and Services exceeding $25,000",
+   "lead": null,
+   "cite": "FAQ, page web page",
+   "amount": {
+    "from": 25000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "b7c61315",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "d926411d55",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "The award must be confirmed through City Council.",
+   "lead": null,
+   "cite": "FAQ, page web page",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "b7c61315",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "6c049aff61",
+   "about": "exempt",
+   "does": "exempts",
+   "name": "Exceptions",
+   "says": null,
+   "quote": "An emergency can only be declared an emergency by the Mayor.",
+   "lead": null,
+   "cite": "FAQ, page web page",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "b7c61315",
+   "review": null,
+   "seen_on": "2026-12-26"
+  }
+ ],
+ "wanted": [
+  {
+   "kind": "manual",
+   "name": "Purchasing policy or manual",
+   "status": "read",
+   "url": "https://www.aurora.il.us/Property-Business/City-Purchasing/Frequently-Asked-Questions",
+   "why": null
+  },
+  {
+   "kind": "code",
+   "name": "City code and charter on purchasing",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "signers",
+   "name": "Who can sign and approve, by amount",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "coop",
+   "name": "The vote or agreement to use each co-op",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "grants",
+   "name": "Rules for spending federal grants",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "card",
+   "name": "Purchasing card policy",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  }
+ ]
+}

@@ -1,0 +1,151 @@
+{
+ "id": "gov_fl_miami",
+ "agency": "City of Miami",
+ "state": "FL",
+ "entity": "municipality",
+ "read_on": "2026-12-26",
+ "docs": [
+  {
+   "id": "1448412f",
+   "label": "Guide to Doing Business With the City of Miami",
+   "url": "https://www.miami.gov/Business-Licenses/Doing-Business-with-the-City/Guide-to-Doing-Business-With-the-City-of-Miami",
+   "file": null,
+   "sha": "",
+   "chars": 0,
+   "dated": "no date shown",
+   "read_on": "2026-12-26",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  }
+ ],
+ "rules": [
+  {
+   "id": "2f78079912",
+   "about": "amount",
+   "does": "requires",
+   "name": "Quotes",
+   "says": null,
+   "quote": "Responses to Informal solicitations (up to $25,000)",
+   "lead": null,
+   "cite": "Section 4",
+   "amount": {
+    "from": null,
+    "above": false,
+    "to": 25000,
+    "through": true
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "1448412f",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "73410dd67c",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "Over $25,000 - Competitive sealed bids, public notice and public opening.",
+   "lead": null,
+   "cite": "Invitation for Bids",
+   "amount": {
+    "from": 25000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "1448412f",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "aa4f522205",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "Over $50,000 - Competitive sealed Proposals, public notice and receipt of Proposals recorded by City Clerk.",
+   "lead": null,
+   "cite": "Requests for Proposals",
+   "amount": {
+    "from": 50000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "1448412f",
+   "review": null,
+   "seen_on": "2026-12-26"
+  }
+ ],
+ "wanted": [
+  {
+   "kind": "manual",
+   "name": "Purchasing policy or manual",
+   "status": "read",
+   "url": "https://www.miami.gov/Business-Licenses/Doing-Business-with-the-City/Guide-to-Doing-Business-With-the-City-of-Miami",
+   "why": null
+  },
+  {
+   "kind": "code",
+   "name": "City code and charter on purchasing",
+   "status": "found",
+   "url": "https://library.municode.com/fl/miami/codes/code_of_ordinances?nodeId=PTIITHCO_CH18FI_ARTIIICIMIPROR_S18-88SMPU",
+   "why": "code host bars AI readers"
+  },
+  {
+   "kind": "signers",
+   "name": "Who can sign and approve, by amount",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "coop",
+   "name": "The vote or agreement to use each co-op",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "grants",
+   "name": "Rules for spending federal grants",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "card",
+   "name": "Purchasing card policy",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  }
+ ]
+}

@@ -69,6 +69,8 @@ export interface KnownAgency {
 /** A co-op's whole member list, name by name as it prints them, each with its directory record where one was found. */
 export interface MemberList {
   read: string;
+  /** The state its names are in, unless a name ends in one. Texas where this is left out. */
+  state?: string;
   /** Matches a person made, and null where a person checked and there is none. */
   by_hand: Record<string, string | null>;
   /** Names that more than one government goes by, with the record of each. The list doesn't say which it means. */

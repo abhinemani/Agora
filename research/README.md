@@ -82,6 +82,14 @@ The `fetch documents` workflow does the same from GitHub, which can reach sites 
 | `sites-to-allow.txt` | Sites that hold documents still to collect | A list |
 | `download-results.json`, `download-results-owner-folder.csv` | What each download attempt returned | A log |
 
+## What each download returned
+
+`download-results/`. One file per batch, with each link, where the file is kept, and why not when it isn't.
+
+| File | What it is | How far to trust it |
+|---|---|---|
+| `2026-12-26-five-metros.csv` | The documents tried for Houston, Los Angeles, Chicago, Atlanta and Miami, with a few for Phoenix and Denver | A log |
+
 ## Research kept elsewhere
 
 - What the metro research and Agora's reader found in each agency's documents, one file per agency: `seed/rules/found/`. Nothing in it is used until a person accepts it. The regional bodies and local shared-buying groups are in `seed/rules/regions.json`

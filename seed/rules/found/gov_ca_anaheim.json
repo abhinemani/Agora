@@ -1,0 +1,263 @@
+{
+ "id": "gov_ca_anaheim",
+ "agency": "City of Anaheim",
+ "state": "CA",
+ "entity": "municipality",
+ "read_on": "2026-12-26",
+ "docs": [
+  {
+   "id": "3d317122",
+   "label": "Draft ordinance amending Municipal Code 1.04.270",
+   "url": "https://local.anaheim.net/docs_agend/questys_pub/29668/29698/29699/29990/30006/Ordinance30006.pdf",
+   "file": "ca-anaheim-draft-ordinance-on-purchases-code-section-1-04-270.pdf",
+   "sha": "3e5b3f775a8f3703",
+   "chars": 3611,
+   "dated": "2021",
+   "read_on": "2026-12-26",
+   "kind": "code",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  },
+  {
+   "id": "9fb6b9c9",
+   "label": "City Council minutes, April 13, 2021, Item 18: Ordinance 6509 and Resolution 2021-031 on purchasing limits",
+   "url": "https://local.anaheim.net/docs_agend/questys_pub/31952/31982/31983/32371/32397/1.%20Minutes%20(04_13_21)32397.pdf",
+   "file": null,
+   "sha": "",
+   "chars": 0,
+   "dated": "2021-04-13",
+   "read_on": "2026-12-26",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  },
+  {
+   "id": "21961aaa",
+   "label": "Doing Business with the City",
+   "url": "https://www.anaheim.net/599/Doing-Business-with-the-City",
+   "file": null,
+   "sha": "",
+   "chars": 0,
+   "dated": "",
+   "read_on": "2026-12-26",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  },
+  {
+   "id": "3fdd7b22",
+   "label": "Council Policy 4.0, Purchasing Procedures (2010 copy)",
+   "url": "https://local.anaheim.net/docs_agend/questys_pub/MG35546/AS35585/AS35588/AI36749/DO36752/DO_36752.pdf",
+   "file": "ca-anaheim-council-policy-4-0.pdf",
+   "sha": "04ee98b716a7183b",
+   "chars": 8741,
+   "dated": "2010-11-09",
+   "read_on": "2026-12-26",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  }
+ ],
+ "rules": [
+  {
+   "id": "e6a998003f",
+   "about": "amount",
+   "does": "requires",
+   "name": "Quotes",
+   "says": null,
+   "quote": "For purchases valued at over Ten Thousand Dollars but not greater than Fifty Thousand Dollars",
+   "lead": null,
+   "cite": "Draft ordinance, Section 1 (Municipal Code 1.04.270)",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [],
+   "doc": "3d317122",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "ead0af515c",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "when the contract amount does not exceed $200,000.",
+   "lead": null,
+   "cite": "Item 18, page 8-15",
+   "amount": {
+    "from": null,
+    "above": false,
+    "to": 200000,
+    "through": true
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "9fb6b9c9",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "1373189d1c",
+   "about": "amount",
+   "does": "requires",
+   "name": "Quotes",
+   "says": null,
+   "quote": "competitive quotes for purchases of $5,000 - $20,000",
+   "lead": null,
+   "cite": "Doing Business with the City",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "21961aaa",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "9487d86edb",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "formal bids or requests for proposals for purchases in excess of $20,000",
+   "lead": null,
+   "cite": "Doing Business with the City",
+   "amount": {
+    "from": 20000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "21961aaa",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "5120267d6c",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "not exceeding $100,000 in value",
+   "lead": null,
+   "cite": "Section 3H (Council Policy 4.0, 2010 copy), page 2",
+   "amount": {
+    "from": null,
+    "above": false,
+    "to": 100000,
+    "through": true
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [],
+   "doc": "3fdd7b22",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "6c40ed944c",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "Any contract awarded by the Purchasing Agent using pre-established cooperative purchasing agreements",
+   "lead": null,
+   "cite": "Section 6F (Council Policy 4.0, 2010 copy), page 4",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [],
+   "doc": "3fdd7b22",
+   "review": null,
+   "seen_on": "2026-12-26"
+  }
+ ],
+ "wanted": [
+  {
+   "kind": "manual",
+   "name": "Purchasing policy or manual",
+   "status": "read",
+   "url": "https://local.anaheim.net/docs_agend/questys_pub/31952/31982/31983/32371/32397/1.%20Minutes%20(04_13_21)32397.pdf",
+   "why": null
+  },
+  {
+   "kind": "code",
+   "name": "City code and charter on purchasing",
+   "status": "read",
+   "url": "https://local.anaheim.net/docs_agend/questys_pub/29668/29698/29699/29990/30006/Ordinance30006.pdf",
+   "why": null
+  },
+  {
+   "kind": "signers",
+   "name": "Who can sign and approve, by amount",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "coop",
+   "name": "The vote or agreement to use each co-op",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "grants",
+   "name": "Rules for spending federal grants",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "card",
+   "name": "Purchasing card policy",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "page:c85dba23",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://codelibrary.amlegal.com/codes/anaheim/latest/anaheim_ca/0-0-0-52685",
+   "why": "names Claude as barred in robots.txt"
+  }
+ ]
+}

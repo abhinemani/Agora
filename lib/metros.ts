@@ -20,10 +20,16 @@ export interface Metro {
 }
 
 const list = (s: string) => s.split(" ");
+const same = (a: string, b: string) => a.toLowerCase() === b.toLowerCase();
 export const METROS: Metro[] = [
   { id: "dallas-fort-worth", name: "Dallas–Fort Worth", state: "TX", policy: "Dallas", counties: ["Collin", "Dallas", "Denton", "Ellis", "Hunt", "Johnson", "Kaufman", "Parker", "Rockwall", "Tarrant", "Wise"], also: [] },
   { id: "denver", name: "Denver", state: "CO", policy: "Denver", counties: ["Adams", "Arapahoe", "Broomfield", "Clear Creek", "Denver", "Douglas", "Elbert", "Gilpin", "Jefferson", "Park"], also: list("denver aurora lakewood thornton arvada westminster castle-rock broomfield commerce-city parker littleton northglenn wheat-ridge black-hawk westminster-public-schools") },
   { id: "phoenix", name: "Phoenix", state: "AZ", policy: "Phoenix", counties: ["Maricopa", "Pinal"], also: list("phoenix mesa gilbert scottsdale peoria tempe buckeye avondale queen-creek maricopa casa-grande apache-junction el-mirage florence coolidge eloy paradise-valley tolleson wickenburg cave-creek") },
+  { id: "houston", name: "Houston", state: "TX", policy: "Houston", counties: ["Austin", "Brazoria", "Chambers", "Fort Bend", "Galveston", "Harris", "Liberty", "Montgomery", "San Jacinto", "Waller"], also: list("cleveland-isd") },
+  { id: "los-angeles", name: "Los Angeles", state: "CA", policy: "Los Angeles", counties: ["Los Angeles", "Orange"], also: list("los-angeles long-beach anaheim irvine santa-clarita glendale palmdale orange pasadena west-covina burbank inglewood norwalk south-gate lakewood baldwin-park san-clemente gardena monterey-park fountain-valley cypress brea la-mirada culver-city monrovia bell-gardens san-dimas beverly-hills los-angeles-usd norwalk-la-mirada-usd") },
+  { id: "chicago", name: "Chicago", state: "IL", policy: "Chicago", counties: ["Cook", "DeKalb", "DuPage", "Grundy", "Kane", "Kendall", "Lake", "McHenry", "Will"], also: list("aurora naperville waukegan evanston arlington-heights palatine skokie des-plaines mt-prospect berwyn tinley-park wheaton hoffman-estates downers-grove glenview buffalo-grove crystal-lake streamwood wheeling hanover-park addison calumet-city northbrook glendale-heights elk-grove highland-park gurnee niles wilmette vernon-hills south-elgin morton-grove westmont melrose-park rolling-meadows maywood roselle villa-park geneva dolton libertyville lake-zurich lake-forest brookfield homewood shorewood country-club-hills warrenville chicago-ridge forest-park western-springs la-grange-park plano palos-heights bensenville-elementary-school-district-2 berwyn-north-school-district-98 community-high-school-district-117 downers-grove-grade-school-district-58 forest-park-school-district-91 gavin-school-district-37 harvey-public-schools-district-152 lombard-school-district-44 oak-grove-school-district-68 community-consolidated-school-district-64 winnetka-public-schools-district-36") },
+  { id: "atlanta", name: "Atlanta", state: "GA", policy: "Atlanta", counties: ["Barrow", "Bartow", "Butts", "Carroll", "Cherokee", "Clayton", "Cobb", "Coweta", "Dawson", "DeKalb", "Douglas", "Fayette", "Forsyth", "Fulton", "Gwinnett", "Haralson", "Heard", "Henry", "Jasper", "Lumpkin", "Meriwether", "Morgan", "Newton", "Paulding", "Pickens", "Pike", "Rockdale", "Spalding", "Walton"], also: list("atlanta roswell marietta brookhaven newnan peachtree-city woodstock east-point kennesaw stockbridge duluth griffin norcross lilburn") },
+  { id: "miami", name: "Miami", state: "FL", policy: "Miami", counties: ["Broward", "Miami-Dade", "Palm Beach"], also: list("miami hialeah ft-lauderdale hollywood miramar west-palm-beach miami-gardens davie boca-raton deerfield-beach homestead doral miami-beach coconut-creek coral-gables north-miami-beach greenacres aventura cooper-city sunny-isles-beach miami-springs north-palm-beach south-miami lantana") },
 ];
 
 export interface MetroAgency {
@@ -51,8 +57,8 @@ export function agenciesIn(m: Metro): MetroAgency[] {
     .filter((r) => {
       if (heldPolicy({ name: r.name, state: m.state })?.metro === m.policy) return true;
       if (m.also.some((x) => r.id === `gov_${m.state.toLowerCase()}_${x}`)) return true;
-      if (r.entity_type === "county") return m.counties.some((c) => r.name === `${c} County`);
-      return (r.county ?? "").split("/").some((c) => m.counties.includes(c.trim()));
+      if (r.entity_type === "county") return m.counties.some((c) => same(r.name, `${c} County`));
+      return (r.county ?? "").split("/").some((c) => m.counties.some((x) => same(x, c.trim())));
     })
     .map((r) => ({ id: r.id, name: r.name, entity: r.entity_type, size: r.population ?? r.enrollment ?? 0, read: Boolean(heldPolicy({ name: r.name, state: m.state })) }))
     // A read government the directory has no record of, such as a council of governments, is still in the list.

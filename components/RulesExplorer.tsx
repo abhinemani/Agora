@@ -7,7 +7,7 @@ import { Feedback } from "./Feedback";
 import { useStore } from "./store";
 import { Alert, Button, Card, Checkbox, ErrorNote, Loading } from "./ui";
 import { fromPhrase, reaches, ruleSetOf, rulesFor, rulesOwner, type ItemLimits } from "@/lib/buying-rules";
-import { LOCAL_POLICIES } from "@/lib/local-rules";
+import { LOCAL_POLICIES, METRO_NAMES } from "@/lib/local-rules";
 import { LAYER_LABEL, ruleMap, ruleSteps, type LayerId, type LineStatus, type RuleLine, type RuleMap, type StateRow, type Step } from "@/lib/rule-map";
 import type { Buyer, Policy } from "@/lib/types";
 import { stateName } from "@/lib/vehicles";
@@ -20,7 +20,6 @@ interface Reading {
 }
 
 const AMOUNTS = [5_000, 20_000, 75_000, 250_000, 1_000_000];
-const METROS = ["Dallas", "Denver", "Phoenix"] as const;
 const ACCEPT = ".pdf,.docx,.doc,.rtf,.txt,.md,.xlsx,.xls,.jpg,.jpeg,.png";
 const usd = (n: number) => `$${n.toLocaleString("en-US")}`;
 const chip = (on: boolean) => `min-h-[44px] border px-3 text-ui-2xs font-bold ${on ? "border-primary bg-primary text-white" : "border-base-light bg-white text-ink hover:border-primary"}`;
@@ -98,7 +97,7 @@ export function RulesExplorer() {
         <DirectorySearch label="Which government is buying?" placeholder="Type a city, county or school district" onPick={(g) => pick({ name: g.name, state: g.state, entity_type: g.entity_type, population: null, domain: g.domain, directory_id: g.id })} />
         <div className="mt-4 space-y-2">
           <p className={label}>Or one Agora has already read</p>
-          {METROS.map((m) => (
+          {METRO_NAMES.map((m) => (
             <div key={m} className="flex flex-wrap items-center gap-2">
               <span className="w-full text-ui-3xs text-base-dark sm:w-28">{m} area</span>
               {LOCAL_POLICIES.filter((p) => p.metro === m).map((p) => {

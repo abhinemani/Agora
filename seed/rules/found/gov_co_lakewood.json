@@ -43,8 +43,7 @@
    "federal": false,
    "things": [],
    "doubts": [
-    "Quoted by the research, and not yet compared with the document.",
-    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+    "Quoted by the research, and not yet compared with the document."
    ],
    "doc": "45242206",
    "review": null,
@@ -66,8 +65,7 @@
    "federal": false,
    "things": [],
    "doubts": [
-    "Quoted by the research, and not yet compared with the document.",
-    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+    "Quoted by the research, and not yet compared with the document."
    ],
    "doc": "45242206",
    "review": null,
@@ -94,8 +92,7 @@
    "federal": false,
    "things": [],
    "doubts": [
-    "Quoted by the research, and not yet compared with the document.",
-    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+    "Quoted by the research, and not yet compared with the document."
    ],
    "doc": "45242206",
    "review": null,
@@ -122,8 +119,7 @@
    "federal": false,
    "things": [],
    "doubts": [
-    "Quoted by the research, and not yet compared with the document.",
-    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+    "Quoted by the research, and not yet compared with the document."
    ],
    "doc": "45242206",
    "review": null,
@@ -145,8 +141,7 @@
    "federal": false,
    "things": [],
    "doubts": [
-    "Quoted by the research, and not yet compared with the document.",
-    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+    "Quoted by the research, and not yet compared with the document."
    ],
    "doc": "45242206",
    "review": null,
@@ -168,8 +163,7 @@
    "federal": false,
    "things": [],
    "doubts": [
-    "Quoted by the research, and not yet compared with the document.",
-    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+    "Quoted by the research, and not yet compared with the document."
    ],
    "doc": "45242206",
    "review": null,
@@ -189,7 +183,7 @@
    "name": "City code and charter on purchasing",
    "status": "found",
    "url": "https://www.lakewoodco.gov/files/assets/public/v/1/city-clerks-office/pdfs/city-council-ordinances/2022/o-2022-15.pdf",
-   "why": "Save by hand. Opens, but is a scanned image with no readable text; this is the city's purchasing ordinance (chapter 3.04)"
+   "why": "opens, but is a scanned image with no readable text; this is the city's purchasing ordinance (chapter 3.04)"
   },
   {
    "kind": "signers",
@@ -224,7 +218,7 @@
    "name": "Another page to save by hand",
    "status": "found",
    "url": "https://lakewood.municipal.codes/",
-   "why": "Save by hand. Robots file disallows automated reading"
+   "why": "robots file disallows automated reading"
   }
  ]
 }

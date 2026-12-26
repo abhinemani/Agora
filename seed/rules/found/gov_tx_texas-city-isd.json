@@ -1,0 +1,92 @@
+{
+ "id": "gov_tx_texas-city-isd",
+ "agency": "Texas City Independent School District",
+ "state": "TX",
+ "entity": "school_district",
+ "read_on": "2026-12-26",
+ "docs": [
+  {
+   "id": "6f89a725",
+   "label": "Purchasing Guidelines, General Funds",
+   "url": "https://www.tcisd.org/uploaded/Departments/Business_Office/Purchasing/Brooke/Purchasing_Guidelines_-_General_Fund_UPDATED_THRESHOLD.pdf",
+   "file": null,
+   "sha": "",
+   "chars": 0,
+   "dated": "not dated",
+   "read_on": "2026-12-26",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  }
+ ],
+ "rules": [
+  {
+   "id": "6e5af8f0a0",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "Board Action",
+   "lead": null,
+   "cite": "slide 1, page 1",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "6f89a725",
+   "review": null,
+   "seen_on": "2026-12-26"
+  }
+ ],
+ "wanted": [
+  {
+   "kind": "code",
+   "name": "Board policy on purchasing",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "manual",
+   "name": "Purchasing policy or manual",
+   "status": "read",
+   "url": "https://www.tcisd.org/uploaded/Departments/Business_Office/Purchasing/Brooke/Purchasing_Guidelines_-_General_Fund_UPDATED_THRESHOLD.pdf",
+   "why": null
+  },
+  {
+   "kind": "signers",
+   "name": "Who can sign and approve, by amount",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "coop",
+   "name": "The vote or agreement to use each co-op",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "grants",
+   "name": "Rules for spending federal grants",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "card",
+   "name": "Purchasing card policy",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  }
+ ]
+}

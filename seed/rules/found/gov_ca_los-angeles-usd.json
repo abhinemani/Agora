@@ -1,0 +1,265 @@
+{
+ "id": "gov_ca_los-angeles-usd",
+ "agency": "Los Angeles Unified School District",
+ "state": "CA",
+ "entity": "school_district",
+ "read_on": "2026-12-26",
+ "docs": [
+  {
+   "id": "5ce69253",
+   "label": "Procurement Services Division Frequently Asked Questions",
+   "url": "https://procurement.lausd.org/apps/pages/FAQs",
+   "file": null,
+   "sha": "",
+   "chars": 0,
+   "dated": "",
+   "read_on": "2026-12-26",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  },
+  {
+   "id": "84e95796",
+   "label": "Procurement Manual, 9th Edition",
+   "url": "https://www.lausd.org/cms/lib/CA01000043/Centricity/Domain/98/Procurement_Manual_9th_Edition.pdf",
+   "file": null,
+   "sha": "",
+   "chars": 0,
+   "dated": "July 2022",
+   "read_on": "2026-12-26",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  }
+ ],
+ "rules": [
+  {
+   "id": "6f4fb15a41",
+   "about": "amount",
+   "does": "requires",
+   "name": "Quotes",
+   "says": null,
+   "quote": "may speed up the process. But this is not required.",
+   "lead": null,
+   "cite": "FAQ",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "5ce69253",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "fedff293ba",
+   "about": "amount",
+   "does": "requires",
+   "name": "No-quote limit",
+   "says": null,
+   "quote": "up to $5,000 per purchase and up to $40,000 per month.",
+   "lead": null,
+   "cite": "FAQ, card limits",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "5ce69253",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "f98e11ab17",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "The California Department of Education annually adjusts the dollar threshold",
+   "lead": null,
+   "cite": "Manual, Chapter 1, Section D, page 3",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "84e95796",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "1020bf9798",
+   "about": "amount",
+   "does": "requires",
+   "name": "Quotes",
+   "says": null,
+   "quote": "Obtaining three quotes is a recommended practice to make a selection",
+   "lead": null,
+   "cite": "Manual, Chapter 2, Section D, page 12",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "84e95796",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "c4753f8f4e",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "Contract amendments over $250,000",
+   "lead": null,
+   "cite": "Manual, Chapter 2, Section D, page 13",
+   "amount": {
+    "from": 250000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "84e95796",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "90c0a9ac5a",
+   "about": "exempt",
+   "does": "exempts",
+   "name": "Exceptions",
+   "says": null,
+   "quote": "DON'T submit an RFPA with a Single Source Justification, if competition can be obtained",
+   "lead": null,
+   "cite": "Manual, Chapter 2, DD-9, page 17",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "84e95796",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "91961c3a57",
+   "about": "fit",
+   "does": "adds",
+   "name": "Federal money",
+   "says": null,
+   "quote": "There are restrictions on the types of procurements that are permissible with categorical funds and grants",
+   "lead": null,
+   "cite": "Manual, Chapter 2, Section B.1.c, page 9",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": true,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "84e95796",
+   "review": null,
+   "seen_on": "2026-12-26"
+  }
+ ],
+ "wanted": [
+  {
+   "kind": "code",
+   "name": "Board policy on purchasing",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "manual",
+   "name": "Purchasing policy or manual",
+   "status": "read",
+   "url": "https://procurement.lausd.org/apps/pages/FAQs",
+   "why": null
+  },
+  {
+   "kind": "signers",
+   "name": "Who can sign and approve, by amount",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "coop",
+   "name": "The vote or agreement to use each co-op",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "grants",
+   "name": "Rules for spending federal grants",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "card",
+   "name": "Purchasing card policy",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "page:c2190a35",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://my.lausd.net/eLibraryPrivate/DocView.aspx?id=222003&dbid=0&repo=eLibrary&searchid=2d9e19a5-ae00-4ed6-b407-28e1a3be2ac8",
+   "why": "Save by hand. Staff library, may need a login"
+  },
+  {
+   "kind": "page:ee0c61f9",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://www.lausd.org/cms/lib/CA01000043/Centricity/Domain/1505/Procurement Job-aid-7-16-25.pdf",
+   "why": "Save by hand. The site returned an error"
+  },
+  {
+   "kind": "page:e2de6fa7",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://media.edlio.net/dabfff96/0d31bfe6/7bd41f1c/0039461d533a4a559333e2e070f823ea?_=06b-contractor_code_of_conduct.pdf",
+   "why": "Save by hand. Found by search, not read. The site's reader rules were not checked"
+  }
+ ]
+}

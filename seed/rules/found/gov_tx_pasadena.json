@@ -1,0 +1,74 @@
+{
+ "id": "gov_tx_pasadena",
+ "agency": "City of Pasadena",
+ "state": "TX",
+ "entity": "municipality",
+ "read_on": "2026-12-26",
+ "docs": [],
+ "rules": [],
+ "wanted": [
+  {
+   "kind": "manual",
+   "name": "Purchasing policy or manual",
+   "status": "found",
+   "url": "https://www.pasadenatx.gov/DocumentCenter/View/10945/IFB-26-006-VEHICLE-BODY-REPAIR-AND-PAINTING",
+   "why": "Save by hand. Found by search, not read. The site's reader rules were not checked"
+  },
+  {
+   "kind": "code",
+   "name": "City code and charter on purchasing",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "signers",
+   "name": "Who can sign and approve, by amount",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "coop",
+   "name": "The vote or agreement to use each co-op",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "grants",
+   "name": "Rules for spending federal grants",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "card",
+   "name": "Purchasing card policy",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "page:deabfe8d",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://www.pasadenatx.gov/DocumentCenter/View/11388/RFP-26-008-Management-and-Operations-of-WWTPs",
+   "why": "Save by hand. Found by search, not read. The site's reader rules were not checked"
+  },
+  {
+   "kind": "page:1ce15809",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://www.pasadenatx.gov/AgendaCenter/ViewFile/Agenda/_02172026-662",
+   "why": "Save by hand. Found by search, not read. The site's reader rules were not checked"
+  },
+  {
+   "kind": "page:b72284f9",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://pasadenatx.gov/AgendaCenter/ViewFile/Agenda/_02032026-660",
+   "why": "Save by hand. Found by search, not read. The site's reader rules were not checked"
+  }
+ ]
+}

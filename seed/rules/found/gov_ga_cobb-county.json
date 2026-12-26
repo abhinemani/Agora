@@ -1,0 +1,88 @@
+{
+ "id": "gov_ga_cobb-county",
+ "agency": "Cobb County",
+ "state": "GA",
+ "entity": "county",
+ "read_on": "2026-12-26",
+ "docs": [],
+ "rules": [],
+ "wanted": [
+  {
+   "kind": "manual",
+   "name": "Purchasing policy or manual",
+   "status": "found",
+   "url": "https://s3.amazonaws.com/cobbcounty.org.if-us-east-1/s3fs-public/2025-01/Policy_for_Procurement_of_Professional_Services_FINAL_111423.pdf",
+   "why": "County robots file names ClaudeBot, Claude-Web and anthropic-ai as barred"
+  },
+  {
+   "kind": "code",
+   "name": "Court or board orders on purchasing",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "signers",
+   "name": "Who can sign and approve, by amount",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "coop",
+   "name": "The vote or agreement to use each co-op",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "grants",
+   "name": "Rules for spending federal grants",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "card",
+   "name": "Purchasing card policy",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "page:b0be7a30",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://s3.amazonaws.com/cobbcounty.org.if-us-east-1/s3fs-public/2025-11/2025%20Nov%20Chapter%202%20PH2%20Draft.pdf",
+   "why": "County robots file names ClaudeBot, Claude-Web and anthropic-ai as barred"
+  },
+  {
+   "kind": "page:0d304ecd",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://s3.us-west-2.amazonaws.com/cobbcounty.org.if-us-west-2/prod/2021-03/Purchasing-Policy-for-Procurement-of-Professional-Services_0.pdf",
+   "why": "County robots file names ClaudeBot, Claude-Web and anthropic-ai as barred"
+  },
+  {
+   "kind": "page:44f1c349",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://cobbcounty.org/procurement-services",
+   "why": "County robots file names ClaudeBot, Claude-Web and anthropic-ai as barred"
+  },
+  {
+   "kind": "page:469bb22e",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://cobbcounty.org/node/339",
+   "why": "County robots file names ClaudeBot, Claude-Web and anthropic-ai as barred"
+  },
+  {
+   "kind": "page:96e0aeb7",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://cobbcounty.org/node/340",
+   "why": "County robots file names ClaudeBot, Claude-Web and anthropic-ai as barred"
+  }
+ ]
+}

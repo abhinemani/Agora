@@ -278,7 +278,7 @@ export const RULE_READER_CASES: Case[] = [
         return { id: m.id, region: r, twice: rules.length - keys.size, lost: lost.map((x) => x.key), odd: odd.length, at75: outcomesIn(m, 75_000, false) };
       }),
     expect: [
-      is<{ twice: number; lost: string[]; odd: number }[]>("no rule lost or repeated, and the agency pages' own answers", (v) => v.length === 3 && v.every((m) => !m.twice && !m.lost.length && !m.odd)),
+      is<{ twice: number; lost: string[]; odd: number }[]>("no rule lost or repeated, and the agency pages' own answers", (v) => v.length === METROS.length && v.every((m) => !m.twice && !m.lost.length && !m.odd)),
       is<{ region: Region }[]>("every agency not read lists what to find, and a regional body is read only when its own rules are on file", (v) => v.every((m) => m.region.agencies.every((a) => a.local === "read" || a.gaps.length > 0) && m.region.bodies.every((b) => !b.state && (b.local === "read" ? b.key !== null : b.gaps.length > 0)))),
       is<{ id: string; at75: Outcome[] }[]>("Dallas and Dallas County part ways at $75,000", (v) => v[0].at75.find((o) => o.key === "tx.city-of-dallas")!.takes === "Three quotes" && v[0].at75.find((o) => o.key === "tx.dallas-county")!.vote),
     ],

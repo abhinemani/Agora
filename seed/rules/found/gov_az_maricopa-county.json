@@ -27,7 +27,7 @@
    "file": null,
    "sha": "",
    "chars": 0,
-   "dated": null,
+   "dated": "",
    "read_on": "2026-12-25",
    "kind": "manual",
    "unturned": [],
@@ -98,8 +98,7 @@
    "federal": false,
    "things": [],
    "doubts": [
-    "Quoted by the research, and not yet compared with the document.",
-    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+    "Quoted by the research, and not yet compared with the document."
    ],
    "doc": "c2fc9e55",
    "review": null,

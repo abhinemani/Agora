@@ -1,0 +1,141 @@
+{
+ "id": "gov_ca_capistrano-usd",
+ "agency": "Capistrano Unified School District",
+ "state": "CA",
+ "entity": "school_district",
+ "read_on": "2026-12-26",
+ "docs": [
+  {
+   "id": "882f6343",
+   "label": "Purchasing Department: federal purchases",
+   "url": "https://www.capousd.org/subsites/Purchasing/documents/Home/Federal-Purchases-policy%20manual%20link.pdf",
+   "file": null,
+   "sha": "",
+   "chars": 0,
+   "dated": "",
+   "read_on": "2026-12-26",
+   "kind": "grants",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  }
+ ],
+ "rules": [
+  {
+   "id": "308d28cb95",
+   "about": "fit",
+   "does": "adds",
+   "name": "Federal money",
+   "says": null,
+   "quote": "While the federal rules in 2 CFR 200.320 provide a basic structure for each procurement method.",
+   "lead": null,
+   "cite": "Methods, page 1",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": true,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "882f6343",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "e5fcd717c8",
+   "about": "fit",
+   "does": "adds",
+   "name": "Federal money",
+   "says": null,
+   "quote": "The micro-purchase threshold was increased from $3,500 to $10,000.",
+   "lead": null,
+   "cite": "Micro-purchase, page 2",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": true,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "882f6343",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "1e457fcb3b",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "lower bid threshold of $15,000 that is not adjusted for inflation.",
+   "lead": null,
+   "cite": "Public projects, page 2",
+   "amount": {
+    "from": 15000,
+    "above": false,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "882f6343",
+   "review": null,
+   "seen_on": "2026-12-26"
+  }
+ ],
+ "wanted": [
+  {
+   "kind": "code",
+   "name": "Board policy on purchasing",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "manual",
+   "name": "Purchasing policy or manual",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "signers",
+   "name": "Who can sign and approve, by amount",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "coop",
+   "name": "The vote or agreement to use each co-op",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "grants",
+   "name": "Rules for spending federal grants",
+   "status": "read",
+   "url": "https://www.capousd.org/subsites/Purchasing/documents/Home/Federal-Purchases-policy%20manual%20link.pdf",
+   "why": null
+  },
+  {
+   "kind": "card",
+   "name": "Purchasing card policy",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  }
+ ]
+}

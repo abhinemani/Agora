@@ -1,0 +1,253 @@
+{
+ "id": "gov_fl_jackson-health-system",
+ "agency": "Jackson Health System",
+ "state": "FL",
+ "entity": "special_district",
+ "read_on": "2026-12-26",
+ "docs": [
+  {
+   "id": "9fc34bc9",
+   "label": "Procurement Regulation, Policy No. 248",
+   "url": "https://storage.googleapis.com/jackson-library/procurement/procurement-regulation.pdf",
+   "file": null,
+   "sha": "",
+   "chars": 0,
+   "dated": "2026-02-19",
+   "read_on": "2026-12-26",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  }
+ ],
+ "rules": [
+  {
+   "id": "e2987e3b7f",
+   "about": "amount",
+   "does": "requires",
+   "name": "No-quote limit",
+   "says": null,
+   "quote": "Any procurement of goods and services, including professional services, not exceeding an aggregate total of $250,000",
+   "lead": null,
+   "cite": "V.B.1, page 9",
+   "amount": {
+    "from": 250000,
+    "above": false,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "9fc34bc9",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "93f39351b8",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "the estimated amount of the procurement exceeds $250,000",
+   "lead": null,
+   "cite": "V.C.1, page 10",
+   "amount": {
+    "from": 250000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "9fc34bc9",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "17027adcd0",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "All non-competitive contracts of $250,000 or more shall be submitted to the Board for approval",
+   "lead": null,
+   "cite": "VII.A.3, page 14",
+   "amount": {
+    "from": 250000,
+    "above": false,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "9fc34bc9",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "a2cc81e7e0",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "The Trust may participate in, sponsor, conduct, or administer a cooperative purchasing agreement",
+   "lead": null,
+   "cite": "V.F.1, page 11",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "9fc34bc9",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "eb10595695",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "The Trust may participate in one or more Group Purchasing Organizations",
+   "lead": null,
+   "cite": "V.G.2, page 12",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "9fc34bc9",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "44e1c9006f",
+   "about": "exempt",
+   "does": "exempts",
+   "name": "Exceptions",
+   "says": null,
+   "quote": "There is only one source for the required supply, good, service or construction item",
+   "lead": null,
+   "cite": "VII.A.1.a, page 13",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "9fc34bc9",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "2c55ab20c3",
+   "about": "special",
+   "does": "adds",
+   "name": "Local preference",
+   "says": null,
+   "quote": "preference shall be given to local businesses in accordance with Section 2-8.5 of the Code of Miami-Dade County.",
+   "lead": null,
+   "cite": "XVI.D.1.a, page 29",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "9fc34bc9",
+   "review": null,
+   "seen_on": "2026-12-26"
+  }
+ ],
+ "wanted": [
+  {
+   "kind": "manual",
+   "name": "Purchasing policy or manual",
+   "status": "read",
+   "url": "https://storage.googleapis.com/jackson-library/procurement/procurement-regulation.pdf",
+   "why": null
+  },
+  {
+   "kind": "code",
+   "name": "The law that set it up, and its board's rules",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "signers",
+   "name": "Who can sign and approve, by amount",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "coop",
+   "name": "The vote or agreement to use each co-op",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "grants",
+   "name": "Rules for spending federal grants",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "card",
+   "name": "Purchasing card policy",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "page:0b164e3e",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://storage.googleapis.com/jackson-library/procurement/JHS-Standard-Terms-Conditions.pdf",
+   "why": "Save by hand. Found by search, not read. The site's reader rules were not checked"
+  },
+  {
+   "kind": "page:1e466a06",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://storage.googleapis.com/jackson-library/procurement/Sourcing-for-Resiliency-and-Lower-Total-Cost-of-Ownership.pdf",
+   "why": "Save by hand. Found by search, not read. The site's reader rules were not checked"
+  }
+ ]
+}

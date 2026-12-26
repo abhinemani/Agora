@@ -38,8 +38,7 @@
    "federal": false,
    "things": [],
    "doubts": [
-    "Quoted by the research, and not yet compared with the document.",
-    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+    "Quoted by the research, and not yet compared with the document."
    ],
    "doc": "af53374f",
    "review": null,
@@ -61,8 +60,7 @@
    "federal": false,
    "things": [],
    "doubts": [
-    "Quoted by the research, and not yet compared with the document.",
-    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+    "Quoted by the research, and not yet compared with the document."
    ],
    "doc": "af53374f",
    "review": null,
@@ -117,21 +115,21 @@
    "name": "Another page to save by hand",
    "status": "found",
    "url": "https://files.arapahoeco.gov/Facilities%20and%20Fleet%20Management/How%20to%20Do%20Business%20With%20Arapahoe%20County.pdf",
-   "why": "Save by hand. Host's robots file disallows automated reading"
+   "why": "host's robots file disallows automated reading"
   },
   {
    "kind": "page:276bc79b",
    "name": "Another page to save by hand",
    "status": "found",
    "url": "https://www.arapahoeco.gov/your_county/county_departments/finance/purchasing.php",
-   "why": "Save by hand. Page refused (client error); older version of the purchasing page"
+   "why": "page refused (client error); older version of the purchasing page"
   },
   {
    "kind": "page:a3f77675",
    "name": "Another page to save by hand",
    "status": "found",
    "url": "https://www.arapahoeco.gov/files/sharedassets/city/v/1/finance/documents/2027-recommended-budget-updated.pdf",
-   "why": "Save by hand. Readable, but the policy appendices (pp. 330-337) lie beyond the length limit"
+   "why": "readable, but the policy appendices (pp. 330-337) lie beyond the length limit"
   }
  ]
 }

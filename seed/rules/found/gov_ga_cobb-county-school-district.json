@@ -1,0 +1,266 @@
+{
+ "id": "gov_ga_cobb-county-school-district",
+ "agency": "Cobb County School District",
+ "state": "GA",
+ "entity": "school_district",
+ "read_on": "2026-12-26",
+ "docs": [
+  {
+   "id": "249d1374",
+   "label": "Cobb County School District Purchasing Regulations, FY27",
+   "url": "https://media.cobbk12.org/media/WWWCobb/medialib/purchasingregulationsfy27.2e93e8131493.pdf",
+   "file": null,
+   "sha": "",
+   "chars": 0,
+   "dated": "Revised April 2026",
+   "read_on": "2026-12-26",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  }
+ ],
+ "rules": [
+  {
+   "id": "c7c07f9d05",
+   "about": "amount",
+   "does": "requires",
+   "name": "No-quote limit",
+   "says": null,
+   "quote": "Purchases less than $10,000 and not already on an existing contract may be accomplished without multiple quotes.",
+   "lead": null,
+   "cite": "VII.A.1, page 15",
+   "amount": {
+    "from": null,
+    "above": false,
+    "to": 10000,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "249d1374",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "1f05a3a390",
+   "about": "amount",
+   "does": "requires",
+   "name": "Quotes",
+   "says": null,
+   "quote": "Purchases from $10,000 to $99,999.99 and not already on an existing contract",
+   "lead": null,
+   "cite": "VII.A.2, page 15",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "249d1374",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "2a976f9a4a",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "Purchases of $100,000 or more that are not already on an existing contract require Procurement to issue a formal IFB or RFP.",
+   "lead": null,
+   "cite": "VII.A.3, page 15",
+   "amount": {
+    "from": 100000,
+    "above": false,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "249d1374",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "20bfe8b624",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "Board approval is required for the award of IFBs/RFPs greater than $200,000",
+   "lead": null,
+   "cite": "VII.A.3, page 15",
+   "amount": {
+    "from": 200000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "249d1374",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "504e76fd9a",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "may participate in, sponsor, conduct, or administer a cooperative/piggyback purchasing agreement",
+   "lead": null,
+   "cite": "VIII.E, page 33",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "249d1374",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "7574829842",
+   "about": "exempt",
+   "does": "exempts",
+   "name": "Exceptions",
+   "says": null,
+   "quote": "Sole/Single Source Purchase - When supplies or services are readily available from one responsible source.",
+   "lead": null,
+   "cite": "VII.B.1, page 16",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "249d1374",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "f8c49e2359",
+   "about": "special",
+   "does": "adds",
+   "name": "Local preference",
+   "says": null,
+   "quote": "Preference to an in-county vendor;",
+   "lead": null,
+   "cite": "VIII.A.28, page 28",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "249d1374",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "02fb743fd7",
+   "about": "fit",
+   "does": "adds",
+   "name": "Federal money",
+   "says": null,
+   "quote": "Purchases at the Simplified Acquisition Threshold of $250,000 or more require a formal solicitation",
+   "lead": null,
+   "cite": "VII.A.4.c, page 15",
+   "amount": {
+    "from": 250000,
+    "above": false,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": true,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "249d1374",
+   "review": null,
+   "seen_on": "2026-12-26"
+  }
+ ],
+ "wanted": [
+  {
+   "kind": "code",
+   "name": "Board policy on purchasing",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "manual",
+   "name": "Purchasing policy or manual",
+   "status": "read",
+   "url": "https://media.cobbk12.org/media/WWWCobb/medialib/purchasingregulationsfy27.2e93e8131493.pdf",
+   "why": null
+  },
+  {
+   "kind": "signers",
+   "name": "Who can sign and approve, by amount",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "coop",
+   "name": "The vote or agreement to use each co-op",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "grants",
+   "name": "Rules for spending federal grants",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "card",
+   "name": "Purchasing card policy",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  }
+ ]
+}

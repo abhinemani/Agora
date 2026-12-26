@@ -9,6 +9,7 @@
 import { execFileSync } from "node:child_process";
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
+import { govSlug } from "../lib/buy-routes";
 import { directoryRows, matchGovernment } from "../lib/directory";
 import { foundPath, heldLines, mergeFound, samePassage, type FoundFile } from "../lib/found-rules";
 import { heldPolicy } from "../lib/local-rules";
@@ -38,13 +39,8 @@ const AS: Record<string, string> = { "Parkland Health (Dallas County Hospital Di
   "South Suburban Parks and Recreation": "gov_co_south-suburban-park-and-recreation-district",
   "Valleywise Health (Maricopa County Special Health Care District)": "gov_az_maricopa-county-special-health-care-district-dba-valleywise-",
   "Valley Metro (Regional Public Transportation Authority and Valley Metro Rail)": "gov_az_valley-metro-regional-public-transportation-authority" };
-/** A government with rules on file that the directory doesn't list. */
-const UNLISTED: Record<string, { id: string; name: string; entity_type: EntityType }> = {
-  "Denver Regional Council of Governments (DRCOG)": { id: "gov_co_denver-regional-council-of-governments", name: "Denver Regional Council of Governments", entity_type: "special_district" },
-};
 /** The directory's record for a name as the research writes it: as it stands, or either name of "One (Other)". */
 function govFor(name: string): { id: string; name: string; entity_type: EntityType } | null {
-  if (UNLISTED[name]) return UNLISTED[name];
   if (AS[name]) return rows.find((r) => r.id === AS[name]) ?? null;
   const both = name.match(/^(.*?)\s*\((.*)\)\s*$/);
   for (const n of [name, ...(both ? [both[1], both[2]] : [])]) {
@@ -52,7 +48,9 @@ function govFor(name: string): { id: string; name: string; entity_type: EntityTy
     const g = rows.find((r) => r.name === (held?.agency ?? n)) ?? rows.find((r) => plain(r.name) === plain(n)) ?? matchGovernment(n, state);
     if (g) return g;
   }
-  return null;
+  // One with rules on file that the directory doesn't list.
+  const held = [name, ...(both ? [both[1], both[2]] : [])].map((n) => heldPolicy({ name: n, state })).find(Boolean);
+  return held ? { id: `gov_${state.toLowerCase()}_${govSlug(held.agency)}`, name: held.agency, entity_type: held.entity } : null;
 }
 
 let rules = 0, checked = 0, known = 0;

@@ -1,0 +1,162 @@
+{
+ "id": "gov_tx_lone-star-college-system",
+ "agency": "Lone Star College System",
+ "state": "TX",
+ "entity": "higher_education",
+ "read_on": "2026-12-26",
+ "docs": [
+  {
+   "id": "0c718776",
+   "label": "Board Policy Manual, Section III.D, Purchasing",
+   "url": "https://www.lonestar.edu/purchasing-acquisitions.htm",
+   "file": null,
+   "sha": "",
+   "chars": 0,
+   "dated": "Section III.D.1 adopted November 1, 2018; III.D.2 adopted July 10, 2017",
+   "read_on": "2026-12-26",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  }
+ ],
+ "rules": [
+  {
+   "id": "c73de263c8",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "The Board must approve purchases or contracts of $250,000 or more over the contract term, including renewal options.",
+   "lead": null,
+   "cite": "III.D.1, page web page",
+   "amount": {
+    "from": 250000,
+    "above": false,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "0c718776",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "fe904f0e00",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "Purchases may be made through an interlocal agreement without a competitive bid process.",
+   "lead": null,
+   "cite": "III.D.2, page web page",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "0c718776",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "a7e0c91aad",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "The System may participate in cooperative purchasing programs with a local cooperative organization.",
+   "lead": null,
+   "cite": "III.D.2, page web page",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "0c718776",
+   "review": null,
+   "seen_on": "2026-12-26"
+  }
+ ],
+ "wanted": [
+  {
+   "kind": "manual",
+   "name": "Purchasing policy or manual",
+   "status": "read",
+   "url": "https://www.lonestar.edu/purchasing-acquisitions.htm",
+   "why": null
+  },
+  {
+   "kind": "code",
+   "name": "The law that set it up, and its board's rules",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "signers",
+   "name": "Who can sign and approve, by amount",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "coop",
+   "name": "The vote or agreement to use each co-op",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "grants",
+   "name": "Rules for spending federal grants",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "card",
+   "name": "Purchasing card policy",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "page:41d77ba4",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://www.lonestar.edu/policy.htm",
+   "why": "Save by hand. Found by search, not read. The site limits automated reading in places"
+  },
+  {
+   "kind": "page:3ef912e1",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://www.lonestar.edu/doing-business-with.htm",
+   "why": "Save by hand. Found by search, not read. The site limits automated reading in places"
+  },
+  {
+   "kind": "page:c17e43c1",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://lonestar.edu/purchasing.htm",
+   "why": "Save by hand. Found by search, not read. The site limits automated reading in places"
+  }
+ ]
+}

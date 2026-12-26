@@ -1,0 +1,234 @@
+{
+ "id": "gov_ca_orange-county-fire-authority",
+ "agency": "Orange County Fire Authority",
+ "state": "CA",
+ "entity": "special_district",
+ "read_on": "2026-12-26",
+ "docs": [
+  {
+   "id": "ffe79804",
+   "label": "Procurement Policy (Purchasing Manual)",
+   "url": "https://ocfa.org/Uploads/Purchasing/OCFA%20Procurement%20Policy.pdf",
+   "file": null,
+   "sha": "",
+   "chars": 0,
+   "dated": "2021-09-22",
+   "read_on": "2026-12-26",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  }
+ ],
+ "rules": [
+  {
+   "id": "a67cb763e9",
+   "about": "amount",
+   "does": "requires",
+   "name": "No-quote limit",
+   "says": null,
+   "quote": "competitive written quotes from multiple sources are not required.",
+   "lead": null,
+   "cite": "5.2, page 6",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "ffe79804",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "653aec0dd5",
+   "about": "amount",
+   "does": "requires",
+   "name": "Quotes",
+   "says": null,
+   "quote": "Whenever practicable, no less than three (3) suppliers must be notified of the RFQ.",
+   "lead": null,
+   "cite": "7.1, page 8",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "ffe79804",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "d13e952aa4",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "a formal competitive solicitation process.",
+   "lead": null,
+   "cite": "5.2, page 6",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "ffe79804",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "2f498a060d",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "if the contract exceeds $200,000.",
+   "lead": null,
+   "cite": "12, page 17",
+   "amount": {
+    "from": 200000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "ffe79804",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "2b67f6efd5",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "must be approved by the Executive Committee prior to award.",
+   "lead": null,
+   "cite": "9, page 15",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "ffe79804",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "eb72b343e1",
+   "about": "special",
+   "does": "adds",
+   "name": "Local preference",
+   "says": null,
+   "quote": "A local preference shall not be applied when evaluating bids or proposals.",
+   "lead": null,
+   "cite": "14, page 20",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "ffe79804",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "a8ee0a635a",
+   "about": "fit",
+   "does": "adds",
+   "name": "Federal money",
+   "says": null,
+   "quote": "OCFA self-certifies a micro-purchase threshold of $50,000.",
+   "lead": null,
+   "cite": "5.1, page 6",
+   "amount": {
+    "from": 50000,
+    "above": false,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": true,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "ffe79804",
+   "review": null,
+   "seen_on": "2026-12-26"
+  }
+ ],
+ "wanted": [
+  {
+   "kind": "manual",
+   "name": "Purchasing policy or manual",
+   "status": "read",
+   "url": "https://ocfa.org/Uploads/Purchasing/OCFA%20Procurement%20Policy.pdf",
+   "why": null
+  },
+  {
+   "kind": "code",
+   "name": "The law that set it up, and its board's rules",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "signers",
+   "name": "Who can sign and approve, by amount",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "coop",
+   "name": "The vote or agreement to use each co-op",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "grants",
+   "name": "Rules for spending federal grants",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "card",
+   "name": "Purchasing card policy",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  }
+ ]
+}

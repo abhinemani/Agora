@@ -1,0 +1,194 @@
+{
+ "id": "gov_tx_harris-county-hospital-district",
+ "agency": "Harris County Hospital District",
+ "state": "TX",
+ "entity": "special_district",
+ "read_on": "2026-12-26",
+ "docs": [
+  {
+   "id": "f32ac6e2",
+   "label": "Board of Trustees meeting packet, purchasing items",
+   "url": "https://www.harrishealth.org/about-us-hh/board/Documents/2026/Board%20Documents/Packets/12.14.26_non-confidential_board_packet_v2.pdf",
+   "file": null,
+   "sha": "",
+   "chars": 0,
+   "dated": "December 14, 2026",
+   "read_on": "2026-12-26",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  },
+  {
+   "id": "feb42e5c",
+   "label": "Policy 3.46 Contract Initiation Review",
+   "url": "https://www.harrishealth.org/SiteCollectionDocuments/vendor-documents/3.46-Contract-Initiation-Review.pdf",
+   "file": null,
+   "sha": "",
+   "chars": 0,
+   "dated": "04/13/2021",
+   "read_on": "2026-12-26",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  }
+ ],
+ "rules": [
+  {
+   "id": "1f23ddb41c",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "All recommendations are within the guidelines established by Harris County and Harris Health.",
+   "lead": null,
+   "cite": "Purchasing Agent letter, page 75",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "f32ac6e2",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "53b649e367",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "Houston-Galveston Area Council (H-GAC) Cooperative Purchasing Program",
+   "lead": null,
+   "cite": "Item B13, page 84",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "f32ac6e2",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "2de8078e30",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "State of Texas Department of Information Resources (DIR) Cooperative Contract",
+   "lead": null,
+   "cite": "Items B1-B2, page 83",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "f32ac6e2",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "be68969f57",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "the designated entity for the procurement of goods and services for Harris Health.",
+   "lead": null,
+   "cite": "Policy 3.46, page 4",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "feb42e5c",
+   "review": null,
+   "seen_on": "2026-12-26"
+  }
+ ],
+ "wanted": [
+  {
+   "kind": "manual",
+   "name": "Purchasing policy or manual",
+   "status": "read",
+   "url": "https://www.harrishealth.org/about-us-hh/board/Documents/2026/Board%20Documents/Packets/12.14.26_non-confidential_board_packet_v2.pdf",
+   "why": null
+  },
+  {
+   "kind": "code",
+   "name": "The law that set it up, and its board's rules",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "signers",
+   "name": "Who can sign and approve, by amount",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "coop",
+   "name": "The vote or agreement to use each co-op",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "grants",
+   "name": "Rules for spending federal grants",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "card",
+   "name": "Purchasing card policy",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "page:cc8be865",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://purchasing.harriscountytx.gov/Portals/",
+   "why": "robots.txt bars /Portals/"
+  },
+  {
+   "kind": "page:e5aea6e2",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://purchasing.harriscountytx.gov/Portals/purchasing/Documents/2024%20Harris%20Health%20Purchasing%20Policy%20(1).pdf?ver=sNnPQ0ldYgft86wbrNco-w%3d%3d",
+   "why": "Save by hand. The site's rules bar automated reading of its /Portals/ folder"
+  },
+  {
+   "kind": "page:88fdc30f",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://purchasing.harriscountytx.gov/Harris-Health/Doing-Business-with-Harris-Health",
+   "why": "Save by hand. Found by search, not read. The site limits automated reading in places"
+  }
+ ]
+}

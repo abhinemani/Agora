@@ -1,0 +1,242 @@
+{
+ "id": "gov_il_chicago-public-schools",
+ "agency": "Chicago Public Schools",
+ "state": "IL",
+ "entity": "school_district",
+ "read_on": "2026-12-26",
+ "docs": [
+  {
+   "id": "b2700157",
+   "label": "Board Rule 7-2 and the 2024 Procurement Manual",
+   "url": "https://www.cps.edu/sites/cps-policy-rules/board-rules/chapter-7/7-2",
+   "file": "il-chicago-board-of-education-rule-7-2.pdf",
+   "sha": "a41c52b3f9aa3366",
+   "chars": 9470,
+   "dated": "rules adopted December 14, 2023; manual January 2024",
+   "read_on": "2026-12-26",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  },
+  {
+   "id": "3fb8f9e2",
+   "label": "External Procurement Manual",
+   "url": "https://cps.edu/globalassets/cps-pages/procurement/external-procurement-manual-2024-.pdf",
+   "file": "il-chicago-public-schools-procurement-manual.pdf",
+   "sha": "db900641d2babcfb",
+   "chars": 96421,
+   "dated": "January 2024",
+   "read_on": "2026-12-26",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  },
+  {
+   "id": "df35f979",
+   "label": "Board Rule 7-4: purchases through other governments and cooperatives",
+   "url": "https://cps.edu/sites/cps-policy-rules/board-rules/chapter-7/7-4",
+   "file": "il-chicago-board-of-education-rule-7-4.pdf",
+   "sha": "694511cc815fad2e",
+   "chars": 8808,
+   "dated": "",
+   "read_on": "2026-12-26",
+   "kind": "coop",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  }
+ ],
+ "rules": [
+  {
+   "id": "2f2f0958ff",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "all contracts for the purchases of supplies, materials or work in excess of $35,000",
+   "lead": null,
+   "cite": "Rule 7-2, page web page",
+   "amount": {
+    "from": 35000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [],
+   "doc": "b2700157",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "49e209c408",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "All contracts and purchases of Biddable Items in excess of $500,000 per year must be approved by the Board.",
+   "lead": null,
+   "cite": "Rule 7-2, page web page",
+   "amount": {
+    "from": 500000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [],
+   "doc": "b2700157",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "d8fbbc18d2",
+   "about": "amount",
+   "does": "requires",
+   "name": "No-quote limit",
+   "says": null,
+   "quote": "shall be completed via a Purchase Order",
+   "lead": null,
+   "cite": "4.1, page 12",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [],
+   "doc": "3fb8f9e2",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "13bf2de306",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "shall substantially comply with the competitive procurement requirements of these Rules.",
+   "lead": null,
+   "cite": "Rule 7-4, page web page",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "These words aren't in the copy Agora keeps."
+   ],
+   "doc": "df35f979",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "a48b13bd8e",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "those purchases over $500,000 per year require Board approval.",
+   "lead": null,
+   "cite": "Rule 7-4, page web page",
+   "amount": {
+    "from": 500000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [],
+   "doc": "df35f979",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "68744f381c",
+   "about": "exempt",
+   "does": "exempts",
+   "name": "Exceptions",
+   "says": null,
+   "quote": "involving an expenditure not to exceed $50,000",
+   "lead": null,
+   "cite": "Rule 7-2, page web page",
+   "amount": {
+    "from": null,
+    "above": false,
+    "to": 50000,
+    "through": true
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [],
+   "doc": "b2700157",
+   "review": null,
+   "seen_on": "2026-12-26"
+  }
+ ],
+ "wanted": [
+  {
+   "kind": "code",
+   "name": "Board policy on purchasing",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "manual",
+   "name": "Purchasing policy or manual",
+   "status": "read",
+   "url": "https://www.cps.edu/sites/cps-policy-rules/board-rules/chapter-7/7-2",
+   "why": null
+  },
+  {
+   "kind": "signers",
+   "name": "Who can sign and approve, by amount",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "coop",
+   "name": "The vote or agreement to use each co-op",
+   "status": "read",
+   "url": "https://cps.edu/sites/cps-policy-rules/board-rules/chapter-7/7-4",
+   "why": null
+  },
+  {
+   "kind": "grants",
+   "name": "Rules for spending federal grants",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "card",
+   "name": "Purchasing card policy",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  }
+ ]
+}

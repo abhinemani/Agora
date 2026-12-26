@@ -26,7 +26,8 @@ export const Research = z.object({
       document_title: text,
       effective_or_revision_date: text,
       source_link: text,
-      read_date: day.nullish(),
+      // Blank where nothing could be opened.
+      read_date: z.union([day, z.literal("").transform(() => null)]).nullish(),
       exact_quotes: z.array(z.object({ topic: z.string(), section: text, page: z.union([z.string(), z.number()]).nullish(), text: z.string(), link: text })),
       save_by_hand: z.array(z.object({ link: z.string(), reason: z.string() })).nullish(),
     }),

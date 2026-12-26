@@ -19,7 +19,7 @@
    "name": "Purchasing policy or manual",
    "status": "found",
    "url": "https://www.pxu.org/page/purchasing/",
-   "why": "Save by hand. page opens without its text; a person can open and save it"
+   "why": "page opens without its text; a person can open and save it"
   },
   {
    "kind": "signers",
@@ -54,7 +54,7 @@
    "name": "Another page to save by hand",
    "status": "found",
    "url": "https://www.phoenixunion.org/Page/4503",
-   "why": "Save by hand. The district's older site; its robots file could not be read, so it was skipped"
+   "why": "the district's older site; its robots file could not be read, so it was skipped"
   }
  ]
 }

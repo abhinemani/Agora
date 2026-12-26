@@ -1,0 +1,67 @@
+{
+ "id": "gov_ca_transportation-corridor-agencies",
+ "agency": "Transportation Corridor Agencies",
+ "state": "CA",
+ "entity": "special_district",
+ "read_on": "2026-12-26",
+ "docs": [],
+ "rules": [],
+ "wanted": [
+  {
+   "kind": "manual",
+   "name": "Purchasing policy or manual",
+   "status": "found",
+   "url": "https://thetollroads.com/media/3wolr4wx/caps_manual_02_11_21_final.pdf",
+   "why": "the site shows a bot check page"
+  },
+  {
+   "kind": "code",
+   "name": "The law that set it up, and its board's rules",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "signers",
+   "name": "Who can sign and approve, by amount",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "coop",
+   "name": "The vote or agreement to use each co-op",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "grants",
+   "name": "Rules for spending federal grants",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "card",
+   "name": "Purchasing card policy",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "page:0345214e",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://www.thetollroads.com/media/mgfggkoc/fetca-administrative-code.pdf",
+   "why": "Save by hand. The site shows a bot check page"
+  },
+  {
+   "kind": "page:2c01471b",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://thetollroads.com/about/about-tca/doing-business-with-us",
+   "why": "Save by hand. The site shows a bot check page"
+  }
+ ]
+}

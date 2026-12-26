@@ -1,0 +1,124 @@
+{
+ "id": "gov_fl_boca-raton",
+ "agency": "City of Boca Raton",
+ "state": "FL",
+ "entity": "municipality",
+ "read_on": "2026-12-26",
+ "docs": [
+  {
+   "id": "f771c080",
+   "label": "How to Do Business with the City Guide",
+   "url": "https://myboca.us/DocumentCenter/View/23732/How-to-do-Business-with-the-City-Guide---Updated-June-2026-PDF?bidId=",
+   "file": "fl-boca-raton-how-to-do-business-with-the-city.pdf",
+   "sha": "10a0dd498cd1c868",
+   "chars": 13634,
+   "dated": "2026-06",
+   "read_on": "2026-12-26",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  }
+ ],
+ "rules": [
+  {
+   "id": "ceb22c4e29",
+   "about": "amount",
+   "does": "requires",
+   "name": "Quotes",
+   "says": null,
+   "quote": "These purchases shall be procured in accordance with the City of Boca Raton Procurement Code.",
+   "lead": null,
+   "cite": "Guide, page 5",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [],
+   "doc": "f771c080",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "f0160b1cbb",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "the procurement award requires City Manager or Council approval based on the award amount.",
+   "lead": null,
+   "cite": "Guide, page 5",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [],
+   "doc": "f771c080",
+   "review": null,
+   "seen_on": "2026-12-26"
+  }
+ ],
+ "wanted": [
+  {
+   "kind": "manual",
+   "name": "Purchasing policy or manual",
+   "status": "read",
+   "url": "https://myboca.us/DocumentCenter/View/23732/How-to-do-Business-with-the-City-Guide---Updated-June-2026-PDF?bidId=",
+   "why": null
+  },
+  {
+   "kind": "code",
+   "name": "City code and charter on purchasing",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "signers",
+   "name": "Who can sign and approve, by amount",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "coop",
+   "name": "The vote or agreement to use each co-op",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "grants",
+   "name": "Rules for spending federal grants",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "card",
+   "name": "Purchasing card policy",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "page:c7d5a07c",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://www.myboca.us/1706/Purchase-Order-Terms-Conditions",
+   "why": "Save by hand. Found by search, not read. The site limits automated reading in places"
+  },
+  {
+   "kind": "page:b876141f",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://myboca.us/faq.aspx?TID=19",
+   "why": "Save by hand. The FAQ path is barred to AI readers"
+  }
+ ]
+}

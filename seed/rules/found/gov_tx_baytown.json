@@ -1,0 +1,196 @@
+{
+ "id": "gov_tx_baytown",
+ "agency": "City of Baytown",
+ "state": "TX",
+ "entity": "municipality",
+ "read_on": "2026-12-26",
+ "docs": [
+  {
+   "id": "b3f46b9e",
+   "label": "Purchasing Policy (web page)",
+   "url": "https://baytown.org/1510/Purchasing-Policy",
+   "file": "tx-baytown-purchasing-policy-page.pdf",
+   "sha": "4480683a49ee6f4e",
+   "chars": 47052,
+   "dated": "not dated",
+   "read_on": "2026-12-26",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  }
+ ],
+ "rules": [
+  {
+   "id": "4972aff146",
+   "about": "amount",
+   "does": "requires",
+   "name": "No-quote limit",
+   "says": null,
+   "quote": "Purchases up to $3,000 require one informal quote.",
+   "lead": null,
+   "cite": "page text, page web page",
+   "amount": {
+    "from": null,
+    "above": false,
+    "to": 3000,
+    "through": true
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [],
+   "doc": "b3f46b9e",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "5d53d5806b",
+   "about": "amount",
+   "does": "requires",
+   "name": "Quotes",
+   "says": null,
+   "quote": "require a minimum of three (3) written quotes",
+   "lead": null,
+   "cite": "page text, page web page",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [],
+   "doc": "b3f46b9e",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "79a57d122f",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "Before the City may enter into a contract that requires an expenditure of more than $50,000",
+   "lead": null,
+   "cite": "page text, page web page",
+   "amount": {
+    "from": 50000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [],
+   "doc": "b3f46b9e",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "cbd240e494",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "City Council must approve all other purchases, except when an emergency purchase exists.",
+   "lead": null,
+   "cite": "page text, page web page",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "These words aren't in the copy Agora keeps."
+   ],
+   "doc": "b3f46b9e",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "75397e9728",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "must include a written quote from the vendor with cooperative agreement name, contract number",
+   "lead": null,
+   "cite": "page text, page web page",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [],
+   "doc": "b3f46b9e",
+   "review": null,
+   "seen_on": "2026-12-26"
+  }
+ ],
+ "wanted": [
+  {
+   "kind": "manual",
+   "name": "Purchasing policy or manual",
+   "status": "read",
+   "url": "https://baytown.org/1510/Purchasing-Policy",
+   "why": null
+  },
+  {
+   "kind": "code",
+   "name": "City code and charter on purchasing",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "signers",
+   "name": "Who can sign and approve, by amount",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "coop",
+   "name": "The vote or agreement to use each co-op",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "grants",
+   "name": "Rules for spending federal grants",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "card",
+   "name": "Purchasing card policy",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "page:ee598721",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://baytown.org/1211/Purchasing-and-Bid-Information",
+   "why": "Save by hand. Found by search, not read. The site limits automated reading in places"
+  },
+  {
+   "kind": "page:a5142d45",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://baytown.org/563/Bids-Vendor-Information",
+   "why": "Save by hand. Found by search, not read. The site limits automated reading in places"
+  }
+ ]
+}

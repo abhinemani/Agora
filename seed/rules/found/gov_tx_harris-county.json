@@ -1,0 +1,245 @@
+{
+ "id": "gov_tx_harris-county",
+ "agency": "Harris County",
+ "state": "TX",
+ "entity": "county",
+ "read_on": "2026-12-26",
+ "docs": [
+  {
+   "id": "ab942704",
+   "label": "Doing Business with Harris County",
+   "url": "https://purchasing.harriscountytx.gov/Services/Doing-Business-with-Harris-County",
+   "file": "tx-doing-business-with-harris-county.pdf",
+   "sha": "dbca3ea424b47299",
+   "chars": 8844,
+   "dated": "not dated",
+   "read_on": "2026-12-26",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  }
+ ],
+ "rules": [
+  {
+   "id": "d200d0b1fb",
+   "about": "amount",
+   "does": "requires",
+   "name": "Quotes",
+   "says": null,
+   "quote": "Purchases of goods and services for $100,000 or less are posted here.",
+   "lead": null,
+   "cite": "page text, page web page",
+   "amount": {
+    "from": null,
+    "above": false,
+    "to": 100000,
+    "through": true
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [],
+   "doc": "ab942704",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "56289fdf18",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "provides that notice of a proposed purchase exceeding $100,001 must be published at least once a week",
+   "lead": null,
+   "cite": "page text, page web page",
+   "amount": {
+    "from": 100001,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [],
+   "doc": "ab942704",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "5c5b387b02",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "Upon approval of the contract by Commissioners Court (if required), the County Purchasing Agent will notify the successful bidder",
+   "lead": null,
+   "cite": "page text, page web page",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [],
+   "doc": "ab942704",
+   "review": null,
+   "seen_on": "2026-12-26"
+  }
+ ],
+ "wanted": [
+  {
+   "kind": "manual",
+   "name": "Purchasing policy or manual",
+   "status": "read",
+   "url": "https://purchasing.harriscountytx.gov/Services/Doing-Business-with-Harris-County",
+   "why": null
+  },
+  {
+   "kind": "code",
+   "name": "Court or board orders on purchasing",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "signers",
+   "name": "Who can sign and approve, by amount",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "coop",
+   "name": "The vote or agreement to use each co-op",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "grants",
+   "name": "Rules for spending federal grants",
+   "status": "found",
+   "url": "https://purchasing.harriscountytx.gov/Portals/purchasing/Documents/Harris%20County%20Federal%20Procurement%20Policy%20CC%20APPROVED%20MAY%2014%202026.pdf?ver=VEimd3LksBexO2ZtF_mX-g%3d%3d",
+   "why": "Save by hand. The site's rules bar automated reading of its /Portals/ folder"
+  },
+  {
+   "kind": "card",
+   "name": "Purchasing card policy",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "page:cc8be865",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://purchasing.harriscountytx.gov/Portals/",
+   "why": "robots.txt bars /Portals/ for all automated readers"
+  },
+  {
+   "kind": "page:3f07906d",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://purchasing.harriscountytx.gov/Portals/purchasing/Documents/HC%20Local%20Procurement%20Policy%20-%20Final%20for%2010.30.2025.pdf?ver=v30ejYG-v2Wq95ECU5tz3A%3d%3d",
+   "why": "Save by hand. The site's rules bar automated reading of its /Portals/ folder"
+  },
+  {
+   "kind": "page:6318a3b8",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://purchasing.harriscountytx.gov/Portals/purchasing/Documents/FTA%20Procurement%20Policies%20and%20Procedures.pdf?ver=51FqhLXhPdO9QyUDAO6aIg%3d%3d",
+   "why": "Save by hand. The site's rules bar automated reading of its /Portals/ folder"
+  },
+  {
+   "kind": "page:1d40c8fe",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://purchasing.harriscountytx.gov/Portals/purchasing/Documents/Harris%20County%20Protest%20Policy%20and%20Procedures%20(May%202026).pdf?ver=mXahX4FXfyRAyJ8eIBX45g%3d%3d",
+   "why": "Save by hand. The site's rules bar automated reading of its /Portals/ folder"
+  },
+  {
+   "kind": "page:f5c48d96",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://purchasing.harriscountytx.gov/Portals/purchasing/Documents/Harris%20County%20MWBE%20Policy.pdf?ver=Kxa-sn-vPoFizcQoZANR0w%3d%3d",
+   "why": "Save by hand. The site's rules bar automated reading of its /Portals/ folder"
+  },
+  {
+   "kind": "page:bf3fbf79",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://purchasing.harriscountytx.gov/Portals/purchasing/Documents/Harris%20County%20Standard%20Terms%20and%20Conditions%20Rev12022021.pdf?ver=ikJ-Mi4QADpnh_A3xvUTyg%3d%3d",
+   "why": "Save by hand. The site's rules bar automated reading of its /Portals/ folder"
+  },
+  {
+   "kind": "page:faddaa24",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://purchasing.harriscountytx.gov/Portals/purchasing/Documents/Minimum%20Wage%20Policy%20for%20Contract%20Workers_3.27.2025.pdf?ver=goG_wID6QL4klkNMds6t7A%3d%3d",
+   "why": "Save by hand. The site's rules bar automated reading of its /Portals/ folder"
+  },
+  {
+   "kind": "page:44e78023",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://purchasing.harriscountytx.gov/Portals/purchasing/Documents/PurTmpInvitationforBid.pdf?ver=cM29Ss7TPYMCjTXakEVUXg%3d%3d",
+   "why": "Save by hand. The site's rules bar automated reading of its /Portals/ folder"
+  },
+  {
+   "kind": "page:53534a6b",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://purchasing.harriscountytx.gov/Portals/purchasing/Documents/PurTmpRequestforProposal.pdf?ver=Bokz06OhJNpiFcXl88BLDQ%3d%3d",
+   "why": "Save by hand. The site's rules bar automated reading of its /Portals/ folder"
+  },
+  {
+   "kind": "page:7072bcec",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://purchasing.harriscountytx.gov/Portals/purchasing/Documents/PurTmpRequestforQualifications.pdf?ver=fZJDWO5lXihchMG8M5VPRg%3d%3d",
+   "why": "Save by hand. The site's rules bar automated reading of its /Portals/ folder"
+  },
+  {
+   "kind": "page:f3c4fbfc",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://purchasing.testint.hctx.net:443/Documents/Harris%20County%20Purchasing%20Manual%20.pdf",
+   "why": "Save by hand. Test server copy, use the main site instead"
+  },
+  {
+   "kind": "page:c95da585",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://purchasing.testint.hctx.net:443/Documents/Harris%20County%20Federal%20Procurement%20Policy%20Manual%20.pdf",
+   "why": "Save by hand. Test server copy, use the main site instead"
+  },
+  {
+   "kind": "page:f835054b",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://auditor.harriscountytx.gov/portals/auditor/documents/AuditDocs/Purchasing%20Procurement%20Audit.pdf",
+   "why": "Save by hand. The site's rules bar automated reading of its /Portals/ folder"
+  },
+  {
+   "kind": "page:2f0d3838",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://auditor.harriscountytx.gov/portals/auditor/documents/AuditDocs/100625Memorandum - Procurement Contract Review - Flood Control District 10.6.2025.pdf",
+   "why": "Save by hand. The site's rules bar automated reading of its /Portals/ folder"
+  },
+  {
+   "kind": "page:74742bbf",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://www.cclerk.hctx.net/commctagenda/2025/08-26-2025/Exceptions/08-26-25%20exceptions.pdf",
+   "why": "Save by hand. Found by search, not read. The site's reader rules were not checked"
+  }
+ ]
+}

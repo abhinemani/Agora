@@ -1,0 +1,204 @@
+{
+ "id": "gov_ca_los-angeles-county-metropolitan-transportation-authority",
+ "agency": "Los Angeles County Metropolitan Transportation Authority",
+ "state": "CA",
+ "entity": "special_district",
+ "read_on": "2026-12-26",
+ "docs": [
+  {
+   "id": "5dbd3e64",
+   "label": "Acquisition Policy",
+   "url": "https://libraryarchives.metro.net/DB_Attachments/BP-Links/policy-2012-03-22-acquisition-policy.pdf",
+   "file": null,
+   "sha": "",
+   "chars": 0,
+   "dated": "2012-03-22",
+   "read_on": "2026-12-26",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  }
+ ],
+ "rules": [
+  {
+   "id": "9fdfce7155",
+   "about": "amount",
+   "does": "requires",
+   "name": "No-quote limit",
+   "says": null,
+   "quote": "Micro Purchase Limit -$3,000 or as otherwise set forth in the Public Utility Code.",
+   "lead": null,
+   "cite": "2.10, page 5",
+   "amount": {
+    "from": 3000,
+    "above": false,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "5dbd3e64",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "10a7e890e5",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "The threshold below which the Contracting Officer may use simplified methods of acquisition.",
+   "lead": null,
+   "cite": "2.11, page 5",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "5dbd3e64",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "afef00d2d4",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "All other contract awards to $500K",
+   "lead": null,
+   "cite": "10.3.1, page 11",
+   "amount": {
+    "from": 500,
+    "above": false,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "5dbd3e64",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "59822c39f7",
+   "about": "exempt",
+   "does": "exempts",
+   "name": "Exceptions",
+   "says": null,
+   "quote": "Contracting without providing for full and open competition shall not be justified on the basis of",
+   "lead": null,
+   "cite": "6.2, page 8",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "5dbd3e64",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "0867ceaef5",
+   "about": "fit",
+   "does": "adds",
+   "name": "Federal money",
+   "says": null,
+   "quote": "Acquisitions shall be conducted in accordance with all applicable federal and state laws and regulations",
+   "lead": null,
+   "cite": "8.1, page 8",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": true,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "5dbd3e64",
+   "review": null,
+   "seen_on": "2026-12-26"
+  }
+ ],
+ "wanted": [
+  {
+   "kind": "manual",
+   "name": "Purchasing policy or manual",
+   "status": "read",
+   "url": "https://libraryarchives.metro.net/DB_Attachments/BP-Links/policy-2012-03-22-acquisition-policy.pdf",
+   "why": null
+  },
+  {
+   "kind": "code",
+   "name": "The law that set it up, and its board's rules",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "signers",
+   "name": "Who can sign and approve, by amount",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "coop",
+   "name": "The vote or agreement to use each co-op",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "grants",
+   "name": "Rules for spending federal grants",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "card",
+   "name": "Purchasing card policy",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "page:0736f778",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://boardarchives.metro.net/Items/2010/01_January/20100121EMACItem41.pdf",
+   "why": "Save by hand. Found by search, not read. The site's reader rules were not checked"
+  },
+  {
+   "kind": "page:44814496",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://thesource.metro.net/big-news-for-small-businesses-metro-simplifies-prequalification-rules-for-certain-contracts/",
+   "why": "Save by hand. Found by search, not read. The site's reader rules were not checked"
+  }
+ ]
+}

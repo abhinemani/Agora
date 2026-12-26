@@ -2,7 +2,7 @@
 
 The laws, codes, manuals, policies and contract papers Agora has collected, and the research done on them. Written by `npm run index:documents` from the README beside each set, so change those and run it again.
 
-**619 documents**, 528 of them read for a rule or a contract, and **220 research files**. **49 more** were saved from the research's links and [nobody has read them yet](#saved-and-not-read-yet).
+**694 documents**, 603 of them read for a rule or a contract, and **221 research files**. **49 more** were saved from the research's links and [nobody has read them yet](#saved-and-not-read-yet).
 
 What couldn't be stored, with its link and the reason, is under [Not kept here](seed/rules/source/README.md#not-kept-here).
 
@@ -11,18 +11,18 @@ What couldn't be stored, with its link and the reason, is under [Not kept here](
 | [Federal](#federal) | 17 | 14 | 0 |
 | [Alabama](#alabama) | 7 | 7 | 0 |
 | [Alaska](#alaska) | 10 | 4 | 0 |
-| [Arizona](#arizona) | 35 | 30 | 9 |
+| [Arizona](#arizona) | 36 | 31 | 9 |
 | [Arkansas](#arkansas) | 19 | 18 | 1 |
-| [California](#california) | 6 | 5 | 2 |
-| [Colorado](#colorado) | 52 | 49 | 8 |
+| [California](#california) | 27 | 26 | 13 |
+| [Colorado](#colorado) | 53 | 50 | 8 |
 | [Connecticut](#connecticut) | 6 | 3 | 0 |
 | [Delaware](#delaware) | 7 | 6 | 1 |
 | [District of Columbia](#district-of-columbia) | 4 | 1 | 0 |
-| [Florida](#florida) | 7 | 6 | 0 |
-| [Georgia](#georgia) | 8 | 6 | 1 |
+| [Florida](#florida) | 23 | 22 | 6 |
+| [Georgia](#georgia) | 18 | 16 | 8 |
 | [Hawaii](#hawaii) | 8 | 6 | 0 |
 | [Idaho](#idaho) | 5 | 5 | 1 |
-| [Illinois](#illinois) | 9 | 7 | 0 |
+| [Illinois](#illinois) | 26 | 24 | 6 |
 | [Indiana](#indiana) | 9 | 8 | 0 |
 | [Iowa](#iowa) | 19 | 19 | 1 |
 | [Kansas](#kansas) | 12 | 12 | 1 |
@@ -53,7 +53,7 @@ What couldn't be stored, with its link and the reason, is under [Not kept here](
 | [South Carolina](#south-carolina) | 6 | 5 | 2 |
 | [South Dakota](#south-dakota) | 2 | 2 | 0 |
 | [Tennessee](#tennessee) | 9 | 9 | 1 |
-| [Texas](#texas) | 112 | 102 | 20 |
+| [Texas](#texas) | 121 | 111 | 32 |
 | [Utah](#utah) | 9 | 7 | 1 |
 | [Vermont](#vermont) | 2 | 2 | 0 |
 | [Virginia](#virginia) | 5 | 4 | 1 |
@@ -76,6 +76,7 @@ What each file is, who made it and how far to trust it: [research/README.md](res
 - [agora-notes/state-files-compared.md](research/agora-notes/state-files-compared.md)
 - [agora-notes/txshare-pages.md](research/agora-notes/txshare-pages.md)
 - [document-links.csv](research/document-links.csv)
+- [download-results/2026-12-26-five-metros.csv](research/download-results/2026-12-26-five-metros.csv)
 - [download-results/2026-12-26-states-and-coops.csv](research/download-results/2026-12-26-states-and-coops.csv)
 - [handoff-2026-12-26/agencies.csv](research/handoff-2026-12-26/agencies.csv)
 - [handoff-2026-12-26/claude-code-to-do-list.md](research/handoff-2026-12-26/claude-code-to-do-list.md)
@@ -286,7 +287,7 @@ What each file is, who made it and how far to trust it: [research/README.md](res
 - [received/metro-research-loose-files/denver-buying-rules-by-agency.json](research/received/metro-research-loose-files/denver-buying-rules-by-agency.json)
 - [received/metro-research-loose-files/phoenix-buying-rules-by-agency.json](research/received/metro-research-loose-files/phoenix-buying-rules-by-agency.json)
 - [save-by-hand.md](research/save-by-hand.md)
-- [What each agency's documents were found to say](seed/rules/found/): 150 agencies, waiting for a person to check
+- [What each agency's documents were found to say](seed/rules/found/): 289 agencies, waiting for a person to check
 - [The 50-state cooperative purchasing research](seed/states/source/)
 - [The co-op directory's sources and member lists](seed/coops/source/)
 - [The contract catalog's sources](seed/catalog/source/README.md)
@@ -345,6 +346,7 @@ What each file is, who made it and how far to trust it: [research/README.md](res
 
 ### City of Casa Grande
 
+- [Arizona, Phoenix: City of Casa Grande fiscal 2026 budget book, June 16, 2025.](seed/rules/source/az-casa-grande-fiscal-2026-budget-book.pdf) ([official source](https://casagrandeaz.gov/DocumentCenter/View/6431/CoCG-FY26-Budget-Book))
 - [Arizona, Phoenix: City of Casa Grande, invitation for bids 1054-26-CG](seed/rules/source/az-casa-grande-ifb-1054-26.pdf) ([official source](https://casagrandeaz.gov/DocumentCenter/View/5073/Firework-Display-IFB-1054-26-CG-Final?bidId=)). Not yet used by a rule
 
 ### City of Glendale
@@ -429,15 +431,69 @@ What each file is, who made it and how far to trust it: [research/README.md](res
 - [**OLD: dated 2016, so check for a newer one.** California, Los Angeles: County of Los Angeles, Purchasing Policy A-0300 Departmental Authority and dollar limits (2016)](seed/rules/source/ca-county-los-angeles-purchasing-policy-a-0300-departmental-authority-and-dollar-2016.pdf) ([official source](https://doingbusiness.lacounty.gov/wp-content/uploads/2018/01/A-0300.pdf))
 - [**OLD: dated 2004, so check for a newer one.** California, Los Angeles: County of Los Angeles, Purchasing Policy M-1100 Bid Protest (2004)](seed/rules/source/ca-county-los-angeles-purchasing-policy-m-1100-bid-protest-2004.pdf) ([official source](https://doingbusiness.lacounty.gov/wp-content/uploads/2018/01/M-1100.pdf)). Not yet used by a rule
 - [California Department of Education, school bid threshold letter, December 3, 2026](seed/rules/source/ca-education-school-bid-threshold-letter-2026-12-03.pdf) ([official source](https://www.cde.ca.gov/fg/ac/co/bidthreshold2026.asp))
+- [California, Los Angeles: HACLA board report on the micro-purchase limit, May 19, 2026.](seed/rules/source/ca-hacla-board-report-on-the-micro-purchase-limit.pdf) ([official source](https://www.hacla.org/sites/default/files/2026-05/2026.05.19%20Item%20B7%20-%20Micro%20Purchase%20Threshold.pdf))
+- [California, Los Angeles: HACLA Procurement Policy, chapter 109, June 24, 2021.](seed/rules/source/ca-hacla-procurement-policy-chapter-109.pdf) ([official source](https://www.hacla.org/sites/default/files/Hacla%20images/procurement_policy.pdf))
+- [California, Los Angeles: How to Do Business With the City of Santa Clarita. The web page, saved as a PDF](seed/rules/source/ca-how-to-do-business-with-the-city-of-santa-clarita.pdf) ([official source](https://santaclarita.gov/informationservices/purchasing/how-to-do-business-with-the-city/))
+- [California, Los Angeles: LACDA board letter on building materials and supplies, July 12, 2022.](seed/rules/source/ca-lacda-board-letter-on-building-materials-and-supplies.pdf) ([official source](https://file.lacounty.gov/SDSInter/bos/supdocs/170483.pdf))
+- [California, Los Angeles: County of Los Angeles, Report on the Simplified Acquisition Program, September 2025. No rule rests on it yet](seed/rules/source/ca-los-angeles-report-on-the-simplified-acquisition-program-september-2025.pdf) ([official source](https://file.lacounty.gov/SDSInter/bos/bc/1192916_ISD-4thQuarterlyReportIncreasedDelegatedAuthoritySimplifiedAcquisitionProgram-September2025.pdf))
+- [California, Los Angeles: Metrolink Procurement and Contracting Policies, April 1, 2026.](seed/rules/source/ca-metrolink-procurement-and-contracting-policies.pdf) ([official source](https://metrolinktrains.com/globalassets/about/dbe/contract-documents/procurement-and-contracting-policies-rev-2026-04-01.pdf))
+- [California, Los Angeles: County of Orange, Contract paragraph 74A, Cooperative Contract. No rule rests on it yet](seed/rules/source/ca-orange-contract-paragraph-74a-cooperative-contract.pdf) ([official source](https://cpo.oc.gov/sites/cpo/files/2022-03/74A%20-%20Cooperative%20Contract.pdf))
+- [California, Los Angeles: SCAG Contracts Manual, July 2021.](seed/rules/source/ca-scag-contracts-manual.pdf) ([official source](https://sp.scag.ca.gov/sites/default/files/2024-09/contracts_manual.pdf))
 - [California: State Controller CUCCAC, Uniform Construction Cost Accounting Manual for local agencies, 2025 edition, copy on City of Ojai site (2025)](seed/rules/source/ca-state-controller-cuccac-uniform-construction-cost-accounting-manual-for-local-agencies-2025.pdf) ([official source](https://ojai.ca.gov/DocumentCenter/View/2715/cuccac-manual-2025-edition))
+
+### City of Anaheim
+
+- [California, Los Angeles: City of Anaheim council minutes, item 18, April 13, 2021.](seed/rules/source/ca-anaheim-council-minutes-item-18.pdf) ([official source](https://local.anaheim.net/docs_agend/questys_pub/31952/31982/31983/32371/32397/1.%20Minutes%20%2804_13_21%2932397.pdf))
+- [California, Los Angeles: City of Anaheim Council Policy 4.0, 2010.](seed/rules/source/ca-anaheim-council-policy-4-0.pdf) ([official source](https://local.anaheim.net/docs_agend/questys_pub/MG35546/AS35585/AS35588/AI36749/DO36752/DO_36752.pdf))
+- [California, Los Angeles: City of Anaheim draft ordinance on purchases, code section 1.04.270, April 13, 2021.](seed/rules/source/ca-anaheim-draft-ordinance-on-purchases-code-section-1-04-270.pdf) ([official source](https://local.anaheim.net/docs_agend/questys_pub/29668/29698/29699/29990/30006/Ordinance30006.pdf))
+
+### City of Irvine Doing Business Guide. The
+
+- [California, Los Angeles: City of Irvine Doing Business Guide. The web page, saved as a PDF](seed/rules/source/ca-irvine-doing-business-guide.pdf) ([official source](https://cityofirvine.gov/index.php/purchasing/doing-business-guide))
+
+### City of Long Beach
+
+- [California, Los Angeles: City of Long Beach announcement on local preference, October 7, 2024. The web page, saved as a PDF](seed/rules/source/ca-long-beach-announcement-on-local-preference.pdf) ([official source](https://longbeach.gov/press-releases/city-expands-local-preference-program-for-procurements-to-enhance-opportunities-for-long-beach-businesses/))
+
+### City of Los Angeles Contractor's Handbook.
+
+- [California, Los Angeles: City of Los Angeles Contractor's Handbook.](seed/rules/source/ca-los-angeles-contractor-s-handbook.pdf) ([official source](https://bca.lacity.gov/sites/default/files/Uploads/cca/Contractors%20Handbook.pdf))
+
+### City of Pasadena Ordinance
+
+- [California, Los Angeles: City of Pasadena Ordinance 7428, July 15, 2024.](seed/rules/source/ca-pasadena-ordinance-7428.pdf) ([official source](https://www.cityofpasadena.net/public-notices/wp-content/uploads/sites/16/2024-07-15-ORDINANCE-7428.pdf))
 
 ### City of San Diego
 
 - [California, San Diego: City of San Diego, Procurement Manual (no date seen)](seed/rules/source/ca-san-diego-procurement-manual.pdf) ([official source](https://www.sandiego.gov/sites/default/files/sd_procurement_manual.pdf))
 
+### City of Santa Monica Competitive Bidding Thresholds
+
+- [California, Los Angeles: City of Santa Monica Competitive Bidding Thresholds, July 27, 2022. The web page, saved as a PDF](seed/rules/source/ca-santa-monica-competitive-bidding-thresholds.pdf) ([official source](https://santamonica.gov/competitive-bidding-thresholds))
+
+### City of West Covina
+
+- [California, Los Angeles: City of West Covina, Let's Do Business. The web page, saved as a PDF](seed/rules/source/ca-west-covina-let-s-do-business.pdf) ([official source](https://www.westcovina.gov/262/Lets-Do-Business))
+
+### Long Beach Unified School District
+
+- [California, Los Angeles: Long Beach Unified School District Purchasing and Contracts Manual, February 19, 2024.](seed/rules/source/ca-long-beach-unified-school-district-purchasing-and-contracts-manual.pdf) ([official source](https://resources.finalsite.net/images/v1715022639/lbusdk12caus/oqfzfuqnf0r1777kuicd/LBUSDPURCHASINGMANUAL_FINAL.pdf))
+
 ### Los Angeles County
 
 - [California: Los Angeles County Office of Education, School Bid Threshold Bulletin 7088 (no date seen)](seed/rules/source/ca-los-angeles-county-education-school-bid-threshold-bulletin-7088.pdf) ([official source](https://www.lacoe.edu/content/dam/lacoeedu/bulletin/7088.pdf))
+
+### Orange County
+
+- [California, Los Angeles: Orange County 2026 Contract Policy Manual, July 24, 2026.](seed/rules/source/ca-orange-county-2026-contract-policy-manual.pdf) ([official source](https://cpo.oc.gov/sites/cpo/files/2026-07/2026-Contract-Policy-Manual_July.pdf))
+
+### Santa Ana Unified School District
+
+- [California, Los Angeles: Santa Ana Unified School District Contract Guide for Consultants and Partners, 2023.](seed/rules/source/ca-santa-ana-unified-school-district-contract-guide-for-consultants-and-partners.pdf) ([official source](https://resources.finalsite.net/images/v1756506778/sausdus/l9pxprddka1yhekozkvc/contractguide-revised.pdf))
+
+### South Orange County Community College District
+
+- [California, Los Angeles: South Orange County Community College District Administrative Regulation 6340, December 5, 2024.](seed/rules/source/ca-south-orange-county-community-college-district-administrative-regulation-6340.pdf) ([official source](https://socccd.edu/sites/default/files/2024-12/6340-AR_Purchasing%20Contracts%20and%20Bids%2012.5.24.pdf))
 
 ## Colorado
 
@@ -459,6 +515,7 @@ What each file is, who made it and how far to trust it: [research/README.md](res
 - [Colorado Revised Statutes 2024, title 38 (Property)](seed/rules/source/co-crs-title-38-2024.pdf) ([official source](https://content.leg.colorado.gov/sites/default/files/images/olls/crs2024-title-38.pdf))
 - [Colorado Revised Statutes 2024, title 43 (Transportation)](seed/rules/source/co-crs-title-43-2024.pdf) ([official source](https://content.leg.colorado.gov/sites/default/files/images/olls/crs2024-title-43.pdf))
 - [Colorado, Denver: Highlands Ranch Water, 2025 adopted budget](seed/rules/source/co-highlands-ranch-water-budget-2025.pdf) ([official source](https://www.highlandsranchwater.org/files/28d394740/HRWSD+2025+ADOPTED+BUDGET.pdf))
+- [Colorado, Denver: Highlands Ranch Water Purchasing Practices and General Guidelines.](seed/rules/source/co-highlands-ranch-water-purchasing-practices-and-general-guidelines.pdf) ([official source](https://www.highlandsranchwater.org/files/ef3bdbee8/PurchasingGuidelines+Aug+2.pdf))
 - [Colorado, Denver: Jeffco Public Schools, Doing Business with Jeffco Public Schools](seed/rules/source/co-jeffco-public-schools-doing-business.pdf) ([official source](https://resources.finalsite.net/images/v1703954868/jeffcopublicschoolsorg/wrogg2kfpvgkvidb6chv/doing-business-with-jeffco-public-schools.pdf))
 - [Colorado Legislative Council, Local Government Handbook, 2023](seed/rules/source/co-local-government-handbook-2023.pdf) ([official source](https://content.leg.colorado.gov/sites/default/files/local_gov_hb_web_0.pdf))
 - [Colorado, Denver: Metro Water Recovery, board minutes (November 18, 2025)](seed/rules/source/co-metro-water-recovery-minutes-2025-11-18.pdf) ([official source](https://www.metrowaterrecovery.com/wp-content/uploads/2025/12/November-18-2025.pdf)). Not yet used by a rule
@@ -550,22 +607,87 @@ What each file is, who made it and how far to trust it: [research/README.md](res
 ## Florida
 
 - [Florida: Florida Department of Financial Services, Reference guide for state expenditures (no date seen)](seed/rules/source/fl-financial-services-reference-guide-for-state-expenditures.pdf) ([official source](https://www.myfloridacfo.com/docs-sf/accounting-and-auditing-libraries/manuals/agencies/reference-guide-for-state-expenditures.pdf)). Not yet used by a rule
+- [Florida, Miami: Memorial Healthcare System Business and Procurement Code.](seed/rules/source/fl-memorial-healthcare-system-business-and-procurement-code.pdf) ([official source](https://www.mhs.net/-/media/mhs/files/about-us/rfps/vendor/memorial-business-and-procurement-code.pdf))
+- [Florida, Miami: Miami Dade College Procurement Process page. The web page, saved as a PDF](seed/rules/source/fl-miami-dade-college-procurement-process-page.pdf) ([official source](https://mdc.edu/purchasing/procurement-process/))
 - [Florida, Miami: Miami-Dade County, Implementing Order 3-38 procurement procedures (no date seen)](seed/rules/source/fl-miami-dade-county-implementing-order-3-38-procurement-procedures.pdf) ([official source](https://documents.miamidade.gov/ao-io/IO/IO-03-38.pdf))
 - [Florida, Miami: Miami-Dade County, Procurement Guidance and Best Practices Manual (no date seen)](seed/rules/source/fl-miami-dade-county-procurement-guidance-and-best-practices-manual.pdf) ([official source](https://www.miamidade.gov/resources/strategic-procurement/documents/procurement-guidance-and-best-practices-manual.pdf))
+- [Florida, Miami: Miami-Dade County User Access Program, member list, May 14, 2026.](seed/rules/source/fl-miami-dade-county-user-access-program-member-list.pdf) ([official source](https://www.miamidade.gov/resources/strategic-procurement/documents/uap-members-list.pdf))
+- [Florida, Miami: School District of Palm Beach County, Chapter 20, Cooperative Purchasing. No rule rests on it yet](seed/rules/source/fl-school-district-of-palm-beach-county-chapter-20-cooperative-purchasing.pdf) ([official source](https://resources.finalsite.net/images/v1726077901/palmbeachschoolsorg/uyhbuwpz9ssrsttnzpu9/chapter-cooperativepurchasing.pdf))
+- [Florida, Miami: School District of Palm Beach County, Chapter 4, Exempt Purchases. No rule rests on it yet](seed/rules/source/fl-school-district-of-palm-beach-county-chapter-4-exempt-purchases.pdf) ([official source](https://resources.finalsite.net/images/v1747422537/palmbeachschoolsorg/umrdjdsylw7l66tpbdmx/chapter4-exemptpurchases-51625.pdf))
+- [Florida, Miami: School District of Palm Beach County Purchasing Manual, chapter 3, June 29, 2026.](seed/rules/source/fl-school-district-of-palm-beach-county-purchasing-manual-chapter-3.pdf) ([official source](https://resources.finalsite.net/images/v1782902760/palmbeachschoolsorg/ur5iuclqusjvxnzsyeph/Chapter3requirementsthresholds.pdf))
+- [Florida, Miami: South Florida Water Management District, Doing Business with the District, June 2024.](seed/rules/source/fl-south-florida-water-management-district-doing-business-with-the-district.pdf) ([official source](https://www.sfwmd.gov/sites/default/files/documents/doing_business_with_the_district.pdf))
 - [Florida Statutes 2026, § 189.053](seed/rules/source/fl-stat-189-053.pdf) ([official source](https://www.flsenate.gov/Laws/Statutes/2026/189.053))
 - [Florida Statutes 2026, § 287.017](seed/rules/source/fl-stat-287-017.pdf) ([official source](https://www.flsenate.gov/Laws/Statutes/2026/287.017))
 - [Florida Statutes 2026, § 287.057](seed/rules/source/fl-stat-287-057.pdf) ([official source](https://www.flsenate.gov/Laws/Statutes/2026/287.057))
 - [Florida: Florida State Board of Education Rule 6A-1.012, School district purchasing rule including cooperative buying, St Johns County Schools copy (no date seen)](seed/rules/source/fl-state-board-education-rule-school-district-purchasing-rule-including-cooperative-buying-st.pdf) ([official source](https://www.stjohns.k12.fl.us/purchasing/wp-content/uploads/sites/30/2026/02/Florida-State-Board-of-Education-Rule-6A-1.012.pdf))
+
+### Broward County
+
+- [Florida, Miami: Broward County Housing Authority Procurement Policy, February 21, 2023.](seed/rules/source/fl-broward-county-housing-authority-procurement-policy.pdf) ([official source](https://bchafl.org/wp-content/uploads/2024/06/BCHA-Procurement-Policy-rev-2-21-23-Final.pdf))
+
+### City of Boca Raton
+
+- [Florida, Miami: City of Boca Raton, How to Do Business with the City, June 2026.](seed/rules/source/fl-boca-raton-how-to-do-business-with-the-city.pdf) ([official source](https://myboca.us/DocumentCenter/View/23732/How-to-do-Business-with-the-City-Guide---Updated-June-2026-PDF?bidId=))
+
+### City of Coral Gables Vendor Information Guide. The
+
+- [Florida, Miami: City of Coral Gables Vendor Information Guide. The web page, saved as a PDF](seed/rules/source/fl-coral-gables-vendor-information-guide.pdf) ([official source](https://www.coralgables.com/department/procurement/vendor-information-guide))
+
+### City of Hialeah Bidding Guidelines. The
+
+- [Florida, Miami: City of Hialeah Bidding Guidelines. The web page, saved as a PDF](seed/rules/source/fl-hialeah-bidding-guidelines.pdf) ([official source](https://www.hialeahfl.gov/310/Bidding-Guidelines))
+
+### City of Palm Beach Gardens
+
+- [Florida, Miami: City of Palm Beach Gardens Procurement Policy and Procedures Manual, August 2025.](seed/rules/source/fl-palm-beach-gardens-procurement-policy-and-procedures-manual.pdf) ([official source](https://www.pbgfl.gov/DocumentCenter/View/22084/Procurement-Policy-and-Procedures-Manual--082025))
+
+### Palm Beach County
+
+- [Florida, Miami: Palm Beach County, Board agenda, April 21, 2026. No rule rests on it yet](seed/rules/source/fl-palm-beach-county-board-agenda-april-21-2026.pdf) ([official source](https://discover.pbc.gov/countycommissioners/Agenda_Master/20260421.pdf))
+- [Florida, Miami: Palm Beach County, County Administrative Code. No rule rests on it yet](seed/rules/source/fl-palm-beach-county-county-administrative-code.pdf) ([official source](https://discover.pbc.gov/PDF/CodeManual/ADMNCODE.pdf))
+- [Florida, Miami: Palm Beach County Procurement Department page. The web page, saved as a PDF](seed/rules/source/fl-palm-beach-county-procurement-department-page.pdf) ([official source](https://discover.pbc.gov/procurement/Pages/default.aspx))
+- [Florida, Miami: Palm Beach County, Revisions to the County's Purchasing Code, February 15, 2024.](seed/rules/source/fl-palm-beach-county-revisions-to-the-county-s-purchasing-code.pdf) ([official source](https://discover.pbc.gov/onecountyonepenny/PDF/FDO_Purchasing_Ordinance_Revisions-February_2024.pdf))
 
 ## Georgia
 
 - [Georgia: Georgia Department of Administrative Services, Competitive bid threshold scenarios and guidance (2025)](seed/rules/source/ga-administrative-services-competitive-bid-threshold-scenarios-and-guidance-2025.pdf) ([official source](https://doas.ga.gov/sites/default/files/2025-12/Georgia%20Competitive%20Bid%20Threshold%20Sample%20Scenarios%20and%20Guidance%20121825b.pdf)). Not yet used by a rule
 - [Georgia: Georgia Department of Administrative Services, Georgia Procurement Manual June 2026 updates announcement (2026)](seed/rules/source/ga-administrative-services-georgia-procurement-manual-june-2026-updates-announcement.pdf) ([official source](https://doas.ga.gov/sites/default/files/2026-06/SPD%20Official%20Announcement%2026%2008%20GPM%20Updates%20for%20GA%20AT%20WORK%20Executed.pdf)). Not yet used by a rule
 - [Georgia: Georgia Department of Administrative Services, Georgia Procurement Manual version 12 (2026)](seed/rules/source/ga-administrative-services-georgia-procurement-manual-version-12-2026.pdf) ([official source](https://doas.ga.gov/sites/default/files/2026-02/Georgia%20Procurement%20Manual%20V12%20February%202026.pdf))
+- [Georgia, Atlanta: Atlanta Regional Commission Purchasing and Procurement Policy, July 1, 2021.](seed/rules/source/ga-atlanta-regional-commission-purchasing-and-procurement-policy.pdf) ([official source](https://procurement.atlantaregional.org/wp-content/uploads/2026/01/Purchasing-Procurement-Policy.pdf))
 - [Georgia House Bill 137 (2025), as passed: the current § 36-91-22(a) and (g)](seed/rules/source/ga-hb-137-2025.pdf) ([official source](https://www.legis.ga.gov/api/legislation/document/20252026/238483))
 - [Georgia House Bill 322 (2019), as passed: §§ 36-80-27 and 36-91-20(b)(1)](seed/rules/source/ga-hb-322-2019.pdf) ([official source](https://www.legis.ga.gov/legislation/54997))
 - [Georgia House Bill 489 (2018), as passed. HB 322 changed it a year later](seed/rules/source/ga-hb-489-2018.pdf) ([official source](https://legiscan.com/GA/text/HB489/2017))
+- [Georgia, Atlanta: MARTA Procurement Procedure Manual, revision 4.0, July 14, 2026.](seed/rules/source/ga-marta-procurement-procedure-manual-revision-4-0.pdf) ([official source](https://itsmarta.com/uploadedFiles/Procurement%20Procedure%20Manual%20-%20Updated%207.14.26%20REV%203.0.1%20New.pdf))
 - [Official Code of Georgia, § 36-91-20, 2017 edition](seed/rules/source/ga-ocga-36-91-20-2017.pdf) ([official source](https://law.justia.com/codes/georgia/2017/title-36/provisions/chapter-91/article-2/section-36-91-20))
+- [Georgia, Atlanta: State Road and Tollway Authority Procurement Policy.](seed/rules/source/ga-state-road-and-tollway-authority-procurement-policy.pdf) ([official source](https://srta.ga.gov/wp-content/uploads/2026/02/State-Road-and-Tollway-Authority-SRTA-Procurement-Policy.pdf))
+
+### Barrow County
+
+- [Georgia, Atlanta: Barrow County Purchasing and Procurement Policy, April 25, 2023.](seed/rules/source/ga-barrow-county-purchasing-and-procurement-policy.pdf) ([official source](https://barrowga.org/251/Purchasing-Policy-PDF))
+
+### Cherokee County
+
+- [Georgia, Atlanta: Cherokee County, Changes to County Procurement Practices, February 9, 2022.](seed/rules/source/ga-cherokee-county-changes-to-county-procurement-practices.pdf) ([official source](https://cherokeecountyga.gov/Procurement/_resources//Procurement-Ordinance-Changes-100K-and-Federal-Grants186.pdf))
+
+### City of Sandy Springs Financial Management Policy
+
+- [Georgia, Atlanta: City of Sandy Springs Financial Management Policy, June 17, 2025.](seed/rules/source/ga-sandy-springs-financial-management-policy.pdf) ([official source](https://up.sandyspringsga.gov/sites/default/files/2025-07/COSS%20Financial%20Management%20Policy%20-%20Final%20Copy%201.pdf))
+
+### City of Stonecrest
+
+- [Georgia, Atlanta: City of Stonecrest Purchasing Policy, March 10, 2025.](seed/rules/source/ga-stonecrest-purchasing-policy.pdf) ([official source](https://www.stonecrestga.gov/DocumentCenter/View/1165/Purchasing-Policy-3-24-25-PDF))
+
+### Clayton County
+
+- [Georgia, Atlanta: Clayton County Purchasing Ordinance, 2017-45, June 6, 2017.](seed/rules/source/ga-clayton-county-purchasing-ordinance-2017-45.pdf) ([official source](https://claytoncountyga.gov/wp-content/uploads/2022/05/ClaytonCountyPurchasingOrd.pdf))
+
+### DeKalb County
+
+- [Georgia, Atlanta: DeKalb County Audit of Low Bid Procurement, May 2026.](seed/rules/source/ga-dekalb-county-audit-of-low-bid-procurement.pdf) ([official source](https://dekalbcountyga.gov/sites/default/files/2026-05/FINAL%20REPORT-Audit%20of%20Low%20Bid%20Procurement%20%20Report%20No.-%202024-0237-PC_0.pdf))
+
+### Douglas County
+
+- [Georgia, Atlanta: Douglas County Purchasing Department, General Information, January 2017.](seed/rules/source/ga-douglas-county-purchasing-department-general-information.pdf) ([official source](https://douglascountyga.gov/DocumentCenter/View/1185))
 
 ### Fulton County
 
@@ -600,10 +722,45 @@ What each file is, who made it and how far to trust it: [research/README.md](res
 - [Illinois 55 ILCS 5/5-1022](seed/rules/source/il-55-ilcs-5-5-1022.pdf) ([official source](https://www.ilga.gov/Documents/legislation/ilcs/documents/005500050K5-1022.htm))
 - [Illinois 65 ILCS 5/8-9-1](seed/rules/source/il-65-ilcs-5-8-9-1.pdf) ([official source](https://www.ilga.gov/Documents/legislation/ilcs/documents/006500050K8-9-1.htm))
 - [Illinois 65 ILCS 5/8-9-2](seed/rules/source/il-65-ilcs-5-8-9-2.pdf) ([official source](https://www.ilga.gov/Documents/legislation/ilcs/documents/006500050K8-9-2.htm))
+- [Illinois, Chicago: Chicago Board of Education Rule 7-2, December 14, 2023. The web page, saved as a PDF](seed/rules/source/il-chicago-board-of-education-rule-7-2.pdf) ([official source](https://www.cps.edu/sites/cps-policy-rules/board-rules/chapter-7/7-2))
+- [Illinois, Chicago: Chicago Board of Education Rule 7-4. The web page, saved as a PDF](seed/rules/source/il-chicago-board-of-education-rule-7-4.pdf) ([official source](https://cps.edu/sites/cps-policy-rules/board-rules/chapter-7/7-4))
+- [Illinois, Chicago: Chicago Park District Code, chapter 11, January 25, 2023.](seed/rules/source/il-chicago-park-district-code-chapter-11.pdf) ([official source](https://www.chicagoparkdistrict.com/media/49521/download?inline))
+- [Illinois, Chicago: Chicago Public Schools Procurement Manual, January 2024.](seed/rules/source/il-chicago-public-schools-procurement-manual.pdf) ([official source](https://cps.edu/globalassets/cps-pages/procurement/external-procurement-manual-2024-.pdf))
 - [Illinois: Chief Procurement Office General Services, Joint purchasing guide for participant agencies on small purchases of 20000 dollars and above (2025)](seed/rules/source/il-chief-procurement-office-general-joint-purchasing-guide-for-participant-agencies-on-small-2025.pdf) ([official source](https://cpo-general.illinois.gov/content/dam/soi/en/web/cpo-general/general/upp-documents/participant-agency-jp-small-purchase-20000-and-above-v25-3-published-04-10-2025.pdf)). Not yet used by a rule
 - [Illinois: Chief Procurement Office General Services, Notice 2023.01 small purchase maximum (2022)](seed/rules/source/il-chief-procurement-office-general-notice-2023-01-small-purchase-maximum-2022.pdf) ([official source](https://cpo-general.illinois.gov/content/dam/soi/en/web/cpo-general/general/documents/cpo-notice-2023-01-small-purchase-maximum.pdf))
 - [Illinois: Chief Procurement Office General Services, Notice 2026.01 legislative updates to procurement law (2025)](seed/rules/source/il-chief-procurement-office-general-notice-2026-01-legislative-updates-to-procurement-law-2025.pdf) ([official source](https://cpo-general.illinois.gov/content/dam/soi/en/web/cpo-general/documents/cpo-notice-2026-01-2025-legislative-updates.pdf)). Not yet used by a rule
+- [Illinois, Chicago: City Colleges of Chicago Board Policies and Procedures, May 9, 2019.](seed/rules/source/il-city-colleges-of-chicago-board-policies-and-procedures.pdf) ([official source](https://www.ccc.edu/departments/Documents/Board%20Office/BOARD%20POLICIES%20AND%20PROCEDURES.pdf))
+- [Illinois, Chicago: CTA Procurement Policies and Procedures, version 7.07, May 7, 2026.](seed/rules/source/il-cta-procurement-policies-and-procedures-version-7-07.pdf) ([official source](https://www.transitchicago.com/assets/1/28/CTA_Procurement_Policies_and_Procedures.pdf))
+- [Illinois, Chicago: How the MWRD Procures Goods and Services. The web page, saved as a PDF](seed/rules/source/il-how-the-mwrd-procures-goods-and-services.pdf) ([official source](https://mwrd.org/doing-business/procurement-and-materials-management/how-mwrd-procures-goods-and-services))
+- [Illinois, Chicago: MWRD Procurement Quick Guide, February 2025.](seed/rules/source/il-mwrd-procurement-quick-guide.pdf) ([official source](https://mwrd.org/sites/default/files/2025-02/Procurement_Quick_Guide_250220.pdf))
+- [Illinois, Chicago: Pace Ordinance SBD 23-74, Public Bidding Regulations, October 18, 2023.](seed/rules/source/il-pace-ordinance-sbd-23-74-public-bidding-regulations.pdf) ([official source](https://www.pacebus.com/sites/default/files/2024-03/SBD%2023-74%20Ordinance%20Public%20Bidding%20Regulations%20rev.pdf))
 - [Illinois: State Board of Education, School procurement guidance (2026)](seed/rules/source/il-state-board-education-school-procurement-guidance-2026.pdf) ([official source](https://www.isbe.net/Documents/N-Procurement.pdf))
+
+### City of Elgin Bids
+
+- [Illinois, Chicago: City of Elgin Bids and Requests for Proposals page. The web page, saved as a PDF](seed/rules/source/il-elgin-bids-and-requests-for-proposals-page.pdf) ([official source](https://elginil.gov/93/Bids-Request-for-Proposals))
+
+### City of Naperville Bids
+
+- [Illinois, Chicago: City of Naperville Bids and RFPs page. The web page, saved as a PDF](seed/rules/source/il-naperville-bids-and-rfps-page.pdf) ([official source](https://www.naperville.il.us/bidsrfps))
+
+### Cook County
+
+- [Illinois, Chicago: Cook County, Doing Business With Cook County. No rule rests on it yet](seed/rules/source/il-cook-county-doing-business-with-cook-county.pdf) ([official source](https://www.cookcountyil.gov/sites/g/files/ywwepo161/files/documents/2024-05/Doing%20Business%20With%20Cook%20County%20-%20May%202024%20PDF_0.pdf))
+- [Illinois, Chicago: Cook County Health and Hospitals System Procurement Policy, October 27, 2011.](seed/rules/source/il-cook-county-health-and-hospitals-system-procurement-policy.pdf) ([official source](https://cookcountyhealth.org/wp-content/uploads/CCHHS-Procurement-Policy-1.pdf))
+- [Illinois, Chicago: Cook County, The Procurement Process. The web page, saved as a PDF](seed/rules/source/il-cook-county-the-procurement-process.pdf) ([official source](https://www.cookcountyil.gov/service/procurement-process))
+
+### Kane County
+
+- [Illinois, Chicago: Kane County Departmental Purchasing Policies, May 14, 2024.](seed/rules/source/il-kane-county-departmental-purchasing-policies.pdf) ([official source](https://www.kanecountyil.gov/Documents/Finance%20Department/Finance%20and%20Budget%20Policies/04-Departmental%20Purchasing%20Policies.pdf))
+
+### Lake County
+
+- [Illinois, Chicago: Lake County Health Department Purchasing Ordinance, October 28, 2026.](seed/rules/source/il-lake-county-health-department-purchasing-ordinance.pdf) ([official source](https://www.lakecountyil.gov/DocumentCenter/View/4447))
+
+### Will County
+
+- [Illinois, Chicago: Will County Purchasing Process page. The web page, saved as a PDF](seed/rules/source/il-will-county-purchasing-process-page.pdf) ([official source](https://willcounty.gov/County-Offices/Administration/Purchasing/Purchasing-Process))
 
 ## Indiana
 
@@ -1027,6 +1184,8 @@ What each file is, who made it and how far to trust it: [research/README.md](res
 - [Dallas County Commissioners Court Order 2026-1022: Guardianship programs for the probate courts](seed/agencies/source/dallas-county-court-order-2026-1022.pdf) ([official source](https://www.dallascounty.org/Assets/uploads/docs/purchasing/bidtabs/2026/2026-022-7107%20Court%20Order%202026-1022.pdf))
 - [Dallas County Commissioners Court Order 2026-1190: E-Rate internet and network equipment](seed/agencies/source/dallas-county-court-order-2026-1190.pdf) ([official source](https://www.dallascounty.org/Assets/uploads/docs/purchasing/bidtabs/2026/2026-002-7087%20Court%20Order%202026-1190.pdf))
 - [Texas, Dallas-Fort Worth: Collin College, board policy CF (LOCAL) (September 23, 2025)](seed/rules/source/tx-collin-college-policy-cf-local-2025.pdf) ([official source](https://www.collin.edu/hr/boardpolicies/september-2025/cflocal-approved-9-23-25.pdf))
+- [Texas, Houston: Doing Business with Harris County. The web page, saved as a PDF](seed/rules/source/tx-doing-business-with-harris-county.pdf) ([official source](https://purchasing.harriscountytx.gov/Services/Doing-Business-with-Harris-County))
+- [Texas, Houston: Doing Business with the City of Sugar Land.](seed/rules/source/tx-doing-business-with-the-city-of-sugar-land.pdf) ([official source](https://sugarlandtx.gov/DocumentCenter/View/38133/Vendor-Guide))
 - [Texas Education Code, chapter 44 (School district purchasing). Rests on it: TX-SCHOOL-01 to 05](seed/rules/source/tx-ed-code-44.pdf) ([official source](https://statutes.capitol.texas.gov/Docs/ED/htm/ED.44.htm))
 - [Texas, Dallas-Fort Worth: Fort Worth ISD, procurement training for administrators (September 2026)](seed/rules/source/tx-fort-worth-isd-procurement-training-2026.pdf) ([official source](https://resources.finalsite.net/images/v1789579029/fwisdorg/mu8er0fss5csgexc89qx/POFirst_AdministratorTraining_9-14-2026_1.pdf))
 - [Texas Government Code, chapter 2054 (Information resources). Rests on it: route F, the state's technology contracts, by section 2054.0565](seed/rules/source/tx-gov-code-2054.pdf) ([official source](https://tcss.legis.texas.gov/resources/GV/pdf/GV.2054.pdf))
@@ -1042,6 +1201,7 @@ What each file is, who made it and how far to trust it: [research/README.md](res
 - [Texas Senate Research Center, analysis of H.B. 2223 (2011). It names Dallas Area Rapid Transit and the Fort Worth Transportation Authority as buying under chapter 452](seed/rules/source/tx-hb-2223-analysis-2011.pdf) ([official source](https://capitol.texas.gov/tlodocs/82R/analysis/pdf/HB02223E.pdf))
 - [Texas, Dallas-Fort Worth: JPS Health Network, board agenda (May 8, 2025)](seed/rules/source/tx-jps-health-board-agenda-2025-05-08.pdf) ([official source](https://www.jpshealthnet.org/sites/default/files/2025-05/Board-of-Managers-meeting-agenda-May-8-2025.pdf)). Not yet used by a rule
 - [Texas, Dallas-Fort Worth: JPS Health Network, board minutes (April 10, 2025)](seed/rules/source/tx-jps-health-board-minutes-2025-04-10.pdf) ([official source](https://www.jpshealthnet.org/sites/default/files/2026-01/Board-of-Managers-meeting-minutes-April-10-2025.pdf)). Not yet used by a rule
+- [Texas, Houston: Lee College, Purchasing Thresholds and Required Actions, 2026. The web page, saved as a PDF](seed/rules/source/tx-lee-college-purchasing-thresholds-and-required-actions.pdf) ([official source](https://lee.edu/purchasing/po-thresholds))
 - [Texas: Legislature, Water Code Ch 49 - Water Districts General Law (no date seen)](seed/rules/source/tx-legislature-water-code-ch-49-water-districts-general-law.pdf) ([official source](https://tcss.legis.texas.gov/resources/WA/pdf/WA.49.pdf))
 - [Texas Local Government Code, chapter 252. Rests on it: TX-CITY-01 to 07](seed/rules/source/tx-local-gov-code-252.pdf) ([official source](https://tcss.legis.texas.gov/resources/LG/htm/LG.252.htm))
 - [Texas Local Government Code, chapter 262. Rests on it: TX-COUNTY-01 to 03](seed/rules/source/tx-local-gov-code-262.pdf) ([official source](https://tcss.legis.texas.gov/resources/LG/htm/LG.262.htm))
@@ -1051,7 +1211,13 @@ What each file is, who made it and how far to trust it: [research/README.md](res
 - [Texas, Dallas-Fort Worth: North Texas Tollway Authority, notice to vendors (November 19, 2025)](seed/rules/source/tx-ntta-vendor-notice-2025.pdf) ([official source](https://www.ntta.org/sites/default/files/2025-11/Notice%20to%20Vendors%20re%20DMWSBE%20and%20SB%20Program_11.19.25.pdf)). Not yet used by a rule
 - [Texas, Dallas-Fort Worth: Parkland Health, budget packet (November 17, 2026)](seed/rules/source/tx-parkland-budget-packet-2026-11-17.pdf) ([official source](https://www.parklandhealth.org/Uploads/Public/Documents/PDFs/BOM/2026/2026-11-17%20Budget%20Packet.pdf))
 - [Texas, Dallas-Fort Worth: Parkland Health, Purchasing Practices and Procedures Manual, revision 2 (2023)](seed/rules/source/tx-parkland-purchasing-manual-2023.pdf) ([official source](https://www.parklandhealth.org/Uploads/public/documents/PDFs/Dallas%20County%20Hospital%20District%20Purchasing%20Practices%20Manual%20V2%202023.pdf))
+- [Texas, Houston: Port Houston Procurement Manual, November 6, 2024.](seed/rules/source/tx-port-houston-procurement-manual.pdf) ([official source](https://porthouston.com/wp-content/uploads/2024/11/Procurement-Manual-11-6-24.pdf))
+- [Texas, Houston: Port Houston Procurement Procedures page. The web page, saved as a PDF](seed/rules/source/tx-port-houston-procurement-procedures-page.pdf) ([official source](https://porthouston.com/business/strategic-sourcing/procedures/))
 - [Texas Comptroller, Procurement and Contract Management Guide, version 4.0, for state agencies. A text copy of the official PDF, not the PDF itself. Rests on it: TX-STATE-01 and 02](seed/rules/source/tx-procurement-contract-guide-v4.txt) ([official source](https://comptroller.texas.gov/purchasing/publications/procurement-contract.php))
+- [Texas, Houston: San Jacinto College Procedure III.3007.A.a, Purchasing, November 12, 2025.](seed/rules/source/tx-san-jacinto-college-procedure-iii-3007-a-a-purchasing.pdf) ([official source](https://accessibilityapp.sanjac.edu/about/policies-procedures/III-3007-A-a-Purchasing.pdf))
+- [Texas, Houston: San Jacinto College Procedure III.3007.D.a, Bidding, November 12, 2025.](seed/rules/source/tx-san-jacinto-college-procedure-iii-3007-d-a-bidding.pdf) ([official source](https://accessibilityapp.sanjac.edu/about/policies-procedures/III-3007-D-a-Bidding.pdf))
+- [Texas, Houston: San Jacinto River Authority Procurement and Contract Policy and Procedure Manual, April 25, 2022.](seed/rules/source/tx-san-jacinto-river-authority-procurement-and-contract-policy-and-procedure-manual.pdf) ([official source](https://www.sjra.net/wp-content/uploads/2022/05/Procurement-and-Contract-Policy-and-Procedure-Manual.pdf))
+- [Texas, Houston: San Jacinto River Authority Procurement Policy, Resolution 2026-R-02, February 26, 2026.](seed/rules/source/tx-san-jacinto-river-authority-procurement-policy-resolution-2026-r-02.pdf) ([official source](https://www.sjra.net/wp-content/uploads/2026/06/Procurement-Policy-Resolution-2026-R-02.pdf))
 - [Texas Senate Research Center, analysis of S.B. 948 (2013). It names the Denton County Transportation Authority as working under chapter 460](seed/rules/source/tx-sb-948-analysis-2013.pdf) ([official source](https://capitol.texas.gov/tlodocs/83R/analysis/pdf/SB00948I.pdf))
 - [Texas Transportation Code, chapter 452 (Regional transportation authorities)](seed/rules/source/tx-transportation-code-452.pdf) ([official source](https://tcss.legis.texas.gov/resources/TN/pdf/TN.452.pdf))
 - [Texas Transportation Code, chapter 460 (Coordinated county transportation authorities)](seed/rules/source/tx-transportation-code-460.pdf) ([official source](https://tcss.legis.texas.gov/resources/TN/pdf/TN.460.pdf))
@@ -1060,6 +1226,10 @@ What each file is, who made it and how far to trust it: [research/README.md](res
 - [Texas, Dallas-Fort Worth: Trinity Metro, committee packet with proposed procurement policy changes (February 14, 2022)](seed/rules/source/tx-trinity-metro-procurement-policy-changes-2022.pdf) ([official source](https://ridetrinitymetro.org/wp-content/uploads/2022/02/Planning-Ops-Marketing-Packet-Feb-14-2022.pdf))
 - [Texas Water Code, chapter 49 (Water districts). A text copy of the official PDF, not the PDF itself. Rests on it: TX-WATER-01 to 03](seed/rules/source/tx-water-code-49.txt) ([official source](https://statutes.capitol.texas.gov/Docs/WA/htm/WA.49.htm))
 
+### Brazoria County
+
+- [Texas, Houston: Brazoria County Toll Road Authority Purchasing Policy, Resolution R2025-35, November 13, 2025.](seed/rules/source/tx-brazoria-county-toll-road-authority-purchasing-policy-resolution-r2025-35.pdf) ([official source](https://www.bctra-tx.com/page/open/878/0/BCTRA%20Purchasing%20Policy%2011-13-2025))
+
 ### City of Anna
 
 - [Texas, Dallas-Fort Worth: City of Anna, Purchasing policy (no date seen)](seed/rules/source/tx-anna-purchasing-policy.pdf) ([official source](https://www.annatexas.gov/DocumentCenter/View/4630))
@@ -1067,6 +1237,10 @@ What each file is, who made it and how far to trust it: [research/README.md](res
 ### City of Arlington
 
 - [City of Arlington, its list of goods and services contracts. Loaded, without the city staff it names](seed/agencies/source/arlington-goods-services-contracts-2026-07-10.pdf) ([official source](https://www.arlingtontx.gov/files/assets/city/v/2/finance/documents/purchasing/goods-services-contracts.pdf))
+
+### City of Baytown
+
+- [Texas, Houston: City of Baytown Purchasing Policy page. The web page, saved as a PDF](seed/rules/source/tx-baytown-purchasing-policy-page.pdf) ([official source](https://baytown.org/1510/Purchasing-Policy))
 
 ### City of Dallas
 
@@ -1077,30 +1251,18 @@ What each file is, who made it and how far to trust it: [research/README.md](res
 - [Dallas Ordinance 33255, amending chapter 2 (a scan)](seed/rules/source/dallas-ordinance-33255.pdf) ([official source](https://files.amlegal.com/pdffiles/Dallas/33255.pdf))
 - [Dallas Park and Recreation Board, briefing on contracts and amendments, February 18, 2016](seed/rules/source/dallas-park-board-contracting-briefing-2016.pdf) ([official source](https://dallascityhall.com/government/meetings/DCH%20Documents/park-board/Briefing_021816%20Consultant%20and%20Contractor%20Procurement%20and%20Contract%20Amendments.pdf))
 - [City of Dallas, monthly procurement accountability report, October 2026](seed/rules/source/dallas-procurement-accountability-report-2026-10.pdf) ([official source](https://dallascityhall.com/government/citymanager/Documents/Council%20Materials/Monthly%20Procurement%20Accountability%20Report%20-%20Information%20as%20of%20October%2031,%202026.pdf))
-- [Texas, Dallas-Fort Worth: City of Dallas, administrative actions, contracts staff approved (September 2026)](seed/rules/source/tx-dallas-administrative-actions-2026-09.pdf) ([official source](https://dallascityhall.com/departments/procurement/DCH%20Documents/Sep2026_admin-actions.pdf))
 - [Texas, Dallas-Fort Worth: City of Dallas, administrative actions, contracts staff approved (October 2026)](seed/rules/source/tx-dallas-administrative-actions-2026-10.pdf) ([official source](https://dallascityhall.com/departments/procurement/DCH%20Documents/Oct2026_admin-actions.pdf))
 - [Texas, Dallas-Fort Worth: City of Dallas, council briefing on raising the bid limit](seed/rules/source/tx-dallas-bid-threshold-increase.pdf) ([official source](https://dallascityhall.com/government/citymanager/Documents/Council%20Materials/Competitive-Bid-Threshold-Increase-&-Code-Alignment.pdf)). Not yet used by a rule
-- [Texas, Dallas-Fort Worth: City of Dallas, committee briefing on changes to City Code chapters 2 and 15B (March 2018)](seed/rules/source/tx-dallas-code-chapter-2-changes-briefing-2018.pdf) ([official source](https://dallascityhall.com/government/Council%20Meeting%20Documents/gpfm_4_procurement-recommended-changes-to-chapter-2-and-chapter-15b-of-dallas-city-code_combined_031918.pdf))
 - [Texas, Dallas-Fort Worth: Dallas College, approved budget book (fiscal year 2026)](seed/rules/source/tx-dallas-college-budget-2026.pdf) ([official source](https://www.dallascollege.edu/media/dallas-college/content-assets/documents/about-dallas-college/financial/reports/approved-budget/Budget-Book-FY2026_Approved_8.12.2025-Revised_2.5.2026.pdf))
-- [Texas, Dallas-Fort Worth: City of Dallas, memos to the council, with the revised draft Living Wage Policy (September 3, 2026)](seed/rules/source/tx-dallas-council-memos-2026-09.pdf) ([official source](https://dallascityhall.com/government/citymanager/Documents/FY25-26%20Memos/Combined%20Memos_09032026.pdf))
-- [Texas, Dallas-Fort Worth: City of Dallas, council minutes, the two items on buying: the Living Wage Policy and a co-op purchase (September 9, 2026). The speakers' names and home addresses are left out](seed/rules/source/tx-dallas-council-minutes-2026-09-09-items-read.txt) ([official source](https://citysecretary2.dallascityhall.com/pdf/CC2026/090926Min.pdf))
-- [Texas, Dallas-Fort Worth: City of Dallas, council briefing on the DRIVE vendor policy (December 3, 2025)](seed/rules/source/tx-dallas-drive-policy-briefing.pdf) ([official source](https://dallascityhall.com/government/citymanager/Documents/Council%20Materials/ii.%20DRIVE%20-%20Developing%20Regional%20&%20Inclusive%20Vendor%20Enterprises%20Policy.pdf))
 - [Texas, Dallas-Fort Worth: City of Dallas, DRIVE vendor policy (March 1, 2026)](seed/rules/source/tx-dallas-drive-vendor-policy.pdf) ([official source](https://dallascityhall.com/departments/procurement/Documents/DRIVE%20Policy.pdf))
-- [Texas, Dallas-Fort Worth: City of Dallas, council briefing on federal grant compliance (October 1, 2025)](seed/rules/source/tx-dallas-federal-compliance-briefing-2025-10.pdf) ([official source](https://dallascityhall.com/government/citymanager/Documents/Council%20Materials/Federal-Grant-Compliance-Task-Force-Briefing.pdf))
-- [Texas, Dallas-Fort Worth: City of Dallas, grant workshop on procurement procedures (May 10, 2018)](seed/rules/source/tx-dallas-grant-workshop-procurement-2018.pdf) ([official source](https://dallascityhall.com/departments/budget/communitydevelopment/DCH%20Documents/City%20of%20Dallas%20Grant%20Workshop%20-%20Procurement%20Procedures%205-10-18.pdf))
-- [Texas, Dallas-Fort Worth: City of Dallas, ordinance 28705, the 2012 bid and council limits, since replaced (June 27, 2012)](seed/rules/source/tx-dallas-ordinance-28705-2012.pdf) ([official source](https://citysecretary2.dallascityhall.com/resolutions/2012/06-27-12/12-1711.PDF))
-- [Texas, Dallas-Fort Worth: City of Dallas, park board briefing on the purchasing process, with the limits of the time (April 19, 2018)](seed/rules/source/tx-dallas-park-board-purchasing-overview-2018.pdf) ([official source](https://dallascityhall.com/government/meetings/DCH%20Documents/park-board/Purchasing%20Process%20Overview.pdf))
-- [Texas, Dallas-Fort Worth: City of Dallas, council briefing on the purchasing office (June 4, 2025)](seed/rules/source/tx-dallas-procurement-briefing-2025-06.pdf) ([official source](https://dallascityhall.com/government/citymanager/Documents/Council%20Materials/Item%20C.%20Reimagining%20Procurement%20Services.pdf))
-- [Texas, Dallas-Fort Worth: City of Dallas, memos to the council, with the state purchasing card agreement (October 31, 2025)](seed/rules/source/tx-dallas-purchasing-card-memo-2025-10.pdf) ([official source](https://dallascityhall.com/government/citymanager/Documents/FY25-26%20Memos/10.31.25%20Combined%20Memo%20Packet.pdf))
-- [Texas, Dallas-Fort Worth: City of Dallas, resolution 22-0872, vehicle parts through BuyBoard and Sourcewell (June 8, 2022)](seed/rules/source/tx-dallas-resolution-22-0872-vehicle-parts-coops-2022.pdf) ([official source](https://citysecretary2.dallascityhall.com/resolutions/2022/06-08-22/22-0872.pdf))
-- [Texas, Dallas-Fort Worth: City of Dallas, resolution 23-1411, police cameras through Sourcewell (October 11, 2023)](seed/rules/source/tx-dallas-resolution-23-1411-cameras-sourcewell-2023.pdf) ([official source](https://citysecretary2.dallascityhall.com/resolutions/2023/10-11-23/23-1411.pdf))
-- [Texas, Dallas-Fort Worth: City of Dallas, resolution 24-0845, vehicles and equipment through named co-ops for five years (June 12, 2024)](seed/rules/source/tx-dallas-resolution-24-0845-vehicles-coops-2024.pdf) ([official source](https://citysecretary2.dallascityhall.com/resolutions/2024/06-12-24/24-0845.pdf))
-- [Texas, Dallas-Fort Worth: City of Dallas, resolution 24-1674, agreements with grant subrecipients (November 13, 2024)](seed/rules/source/tx-dallas-resolution-24-1674-grant-subrecipients-2024.pdf) ([official source](https://citysecretary2.dallascityhall.com/resolutions/2024/11-13-24/24-1674.pdf))
-- [Texas, Dallas-Fort Worth: City of Dallas, resolution 25-1904, police cameras through Sourcewell, amended (December 10, 2025)](seed/rules/source/tx-dallas-resolution-25-1904-cameras-sourcewell-2025.pdf) ([official source](https://citysecretary2.dallascityhall.com/resolutions/2025/12-10-25/25-1904.pdf))
 
 ### City of Fort Worth Administrative Regulation
 
 - [City of Fort Worth Administrative Regulation C-13, Procurement of Goods and Services, revision 5, September 25, 2025](seed/rules/source/fort-worth-procurement-regulation-2025.pdf) ([official source](https://www.fortworthtexas.gov/files/assets/public/v/2/finance/transparency-information/procurement-transparency/adobe-searchable-file.pdf))
+
+### City of Freeport
+
+- [Texas, Houston: City of Freeport Purchasing Policy, Resolution 2025-2998, November 3, 2025.](seed/rules/source/tx-freeport-purchasing-policy-resolution-2025-2998.pdf) ([official source](https://www.freeporttx.gov/media/pdf/Financial%20Documents/Policy%20Docs/Purchasing%20Policy%202025.pdf))
 
 ### City of Frisco
 
@@ -1108,10 +1270,30 @@ What each file is, who made it and how far to trust it: [research/README.md](res
 - [City of Frisco, the governments and co-ops it has purchasing agreements with. Not loaded yet](seed/agencies/source/frisco-interlocal-agreements-2026.pdf) ([official source](https://www.friscotexas.gov/DocumentCenter/View/41328))
 - [City of Frisco, Doing Business supplier guide, March 2018. Its amounts are older than the city's web page](seed/rules/source/frisco-supplier-guide-2018.pdf) ([official source](https://www.friscotexas.gov/DocumentCenter/View/41034/Doing-Business-Brochure))
 
+### City of Galveston
+
+- [Texas, Houston: City of Galveston Purchasing Policy, December 21, 2023.](seed/rules/source/tx-galveston-purchasing-policy.pdf) ([official source](https://galvestontx.gov/DocumentCenter/View/18367/Purchasing-Policy-Updated-for-2024))
+
 ### City of Garland
 
 - [City of Garland, 2026 City Council rules of order and policies](seed/rules/source/garland-council-policies-2026.pdf) ([official source](https://www.garlandtx.gov/DocumentCenter/View/23163/2026-Council-rules-of-order-and-policies-FINAL-APPROVED))
 - [Texas, Dallas-Fort Worth: City of Garland, auditor's report on contract procurement (April 2023)](seed/rules/source/tx-garland-procurement-audit-2023.pdf) ([official source](https://www.garlandtx.gov/DocumentCenter/View/14084/Contract-Procurement-Audit-PDF))
+
+### City of Houston
+
+- [Texas, Houston: City of Houston, AP 5-7 Procurement Standards. No rule rests on it yet](seed/rules/source/tx-houston-ap-5-7-procurement-standards.pdf) ([official source](https://houstontx.gov/policies/adminpolicies/5-7.pdf))
+- [Texas, Houston: City of Houston, Hire Houston First program rules. The web page, saved as a PDF No rule rests on it yet](seed/rules/source/tx-houston-hire-houston-first-program-rules.pdf) ([official source](https://houstontx.gov/obo/hirehoustonfirst))
+- [Texas, Houston: City of Houston housing department, Procurement Standard Operating Procedures, January 21, 2026.](seed/rules/source/tx-houston-housing-department-procurement-standard-operating-procedures.pdf) ([official source](https://houstontx.gov/hcdrecovery/policies/05-08_Procurement_Standard_Operating_Procedures-032426.pdf))
+
+### City of Houston Administrative Procedure
+
+- [Texas, Houston: City of Houston Administrative Procedure 5-11, Cooperative and Interlocal Purchasing, December 12, 2022.](seed/rules/source/tx-houston-administrative-procedure-5-11-cooperative-and-interlocal-purchasing.pdf) ([official source](https://houstontx.gov/policies/adminpolicies/5-11.pdf))
+- [Texas, Houston: City of Houston Administrative Procedure 5-8, Informal Procurement, November 6, 2023.](seed/rules/source/tx-houston-administrative-procedure-5-8-informal-procurement.pdf) ([official source](https://houstontx.gov/policies/adminpolicies/5-8.pdf))
+- [Texas, Houston: City of Houston Administrative Procedure 5-9, Formal Procurement, August 8, 2022.](seed/rules/source/tx-houston-administrative-procedure-5-9-formal-procurement.pdf) ([official source](https://houstontx.gov/policies/adminpolicies/5-9.pdf))
+
+### City of League City
+
+- [Texas, Houston: City of League City, Submitting and Awarding Bids. The web page, saved as a PDF](seed/rules/source/tx-league-city-submitting-and-awarding-bids.pdf) ([official source](https://www.leaguecitytx.gov/3059/Submitting-Awarding-Bids))
 
 ### City of Mesquite
 
@@ -1120,9 +1302,17 @@ What each file is, who made it and how far to trust it: [research/README.md](res
 - [Texas, Dallas-Fort Worth: City of Mesquite, Purchasing Manual, a scan (March 20, 2017)](seed/rules/source/tx-mesquite-purchasing-manual-2017.pdf) ([official source](https://www.cityofmesquite.com/DocumentCenter/View/9783)). Not yet used by a rule
 - [Texas, Dallas-Fort Worth: City of Mesquite, vendor guide](seed/rules/source/tx-mesquite-vendor-guide.pdf) ([official source](https://www.cityofmesquite.com/DocumentCenter/View/29149/Vendor-Guide)). Not yet used by a rule
 
+### City of Missouri City
+
+- [Texas, Houston: City of Missouri City Procurement Policy, March 1, 2017.](seed/rules/source/tx-missouri-city-procurement-policy.pdf) ([official source](https://missouricitytx.gov/DocumentCenter/View/6808/Purchasing-Policy-30117?bidId=))
+
 ### City of Plano Suppliers' Guide
 
 - [City of Plano Suppliers' Guide, revised June 2026](seed/rules/source/plano-suppliers-guide-2026.pdf) ([official source](https://content.civicplus.com/api/assets/adf3fb59-ef04-43d7-8979-d159db7b4823))
+
+### City of Rosenberg
+
+- [Texas, Houston: City of Rosenberg Procurement Policies and Procedures, May 7, 2024.](seed/rules/source/tx-rosenberg-procurement-policies-and-procedures.pdf) ([official source](https://rosenbergtx.gov/DocumentCenter/View/5668/Procurement-Policy---May-7-2024?bidId=))
 
 ### Collin County
 
@@ -1150,11 +1340,23 @@ What each file is, who made it and how far to trust it: [research/README.md](res
 - [**REPLACED by the September 2025 edition above.** Texas, Dallas-Fort Worth: Ellis County, Purchasing Policies and Procedures Manual (2013)](seed/rules/source/tx-ellis-county-purchasing-manual-2013.pdf) ([official source](https://www.elliscountytx.gov/DocumentCenter/View/13816/Ellis-County-Purchasing-Manual))
 - [Texas, Dallas-Fort Worth: Ellis County, Purchasing Policies and Procedures Manual, a scan (September 16, 2025)](seed/rules/source/tx-ellis-county-purchasing-manual-2025.pdf) ([official source](https://www.elliscountytx.gov/DocumentCenter/View/4203))
 
+### Fort Bend County
+
+- [Texas, Houston: Fort Bend County Purchasing Manual, July 6, 2021.](seed/rules/source/tx-fort-bend-county-purchasing-manual.pdf) ([official source](https://agendalink.fortbendcountytx.gov/docs/2021/CCTR/20210706_3518/46148%5Fpurchasing%5Fmanual%2E7%2E6%2E21%2Epdf))
+
 ### Garland ISD
 
 - [Texas, Dallas-Fort Worth: Garland ISD, campus and department accounting procedures, purchasing sections (July 2023)](seed/rules/source/tx-garland-isd-accounting-procedures-2023.pdf) ([official source](https://garlandisd.net/media/17868/download))
 - [Texas, Dallas-Fort Worth: Garland ISD, bid documents (March 2026)](seed/rules/source/tx-garland-isd-bid-documents-2026.pdf) ([official source](https://garlandisd.net/sites/default/files/2026-03/hardcopy_for_distribution.pdf)). Not yet used by a rule
 - [Texas, Dallas-Fort Worth: Garland ISD, regulation CH, Purchasing and Acquisition, a scan (October 2020)](seed/rules/source/tx-garland-isd-ch-regulation-2020.pdf) ([official source](https://www.garlandisd.net/media/10851/download?inline))
+
+### Harris County
+
+- [Texas, Houston: Harris County Housing Authority Procurement Policy, Resolution 19-30, May 15, 2019.](seed/rules/source/tx-harris-county-housing-authority-procurement-policy-resolution-19-30.pdf) ([official source](https://hchatexas.org/wp-content/uploads/Action-Item-9-Procurement-Policy-accepted-05.15.2019.pdf))
+
+### Katy ISD
+
+- [Texas, Houston: Katy ISD Purchasing Procedures Manual, August 30, 2026.](seed/rules/source/tx-katy-isd-purchasing-procedures-manual.pdf) ([official source](https://resources.finalsite.net/images/v1788120556/katyisdorg/zw29xrv9e7sl5p0m6izr/purchasing_procedures_manual.pdf))
 
 ### North Texas Municipal Water District
 

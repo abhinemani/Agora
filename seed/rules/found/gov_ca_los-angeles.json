@@ -1,0 +1,267 @@
+{
+ "id": "gov_ca_los-angeles",
+ "agency": "City of Los Angeles",
+ "state": "CA",
+ "entity": "municipality",
+ "read_on": "2026-12-26",
+ "docs": [
+  {
+   "id": "31590ea9",
+   "label": "Contractor's Handbook: a guide to business opportunities with the City of Los Angeles",
+   "url": "https://bca.lacity.gov/sites/default/files/Uploads/cca/Contractors%20Handbook.pdf",
+   "file": "ca-los-angeles-contractor-s-handbook.pdf",
+   "sha": "e7f9a971c966a086",
+   "chars": 22197,
+   "dated": "",
+   "read_on": "2026-12-26",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  },
+  {
+   "id": "6719c0d0",
+   "label": "Supply Services: purchasing process, preferences and forms",
+   "url": "https://gsd.lacity.gov/supply-services/",
+   "file": null,
+   "sha": "",
+   "chars": 0,
+   "dated": "",
+   "read_on": "2026-12-26",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  },
+  {
+   "id": "ada04e80",
+   "label": "Workforce department Procurement and Contract Execution Guidelines",
+   "url": "https://docs.lms.lacity.gov/OnlineDocs/2024/24-0643_misc_6-18-24.pdf",
+   "file": null,
+   "sha": "",
+   "chars": 0,
+   "dated": "2024-07-01",
+   "read_on": "2026-12-26",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  }
+ ],
+ "rules": [
+  {
+   "id": "a26bb42481",
+   "about": "amount",
+   "does": "requires",
+   "name": "No-quote limit",
+   "says": null,
+   "quote": "Opportunities under $25,000 are not competitively bid.",
+   "lead": null,
+   "cite": "Navigating the City",
+   "amount": {
+    "from": null,
+    "above": false,
+    "to": 25000,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [],
+   "doc": "31590ea9",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "1f0dab5f23",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "Only the Purchasing Agent is authorized to commit the City for the purchase of equipment, materials or supplies.",
+   "lead": null,
+   "cite": "Supply Services page",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "6719c0d0",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "000984763d",
+   "about": "special",
+   "does": "adds",
+   "name": "Local preference",
+   "says": null,
+   "quote": "on City contracts in excess of $150,000.",
+   "lead": null,
+   "cite": "Supply Services page",
+   "amount": {
+    "from": 150000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "6719c0d0",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "0c35fcf065",
+   "about": "fit",
+   "does": "adds",
+   "name": "Federal money",
+   "says": null,
+   "quote": "For small purchases between $50,001 and $250,000, a Request for Quote (RFQ) must be used.",
+   "lead": null,
+   "cite": "Workforce department guidelines, page 6-259",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": true,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "ada04e80",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "81a32b1d0b",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "may be used when an organization has been procured by another federal, state, local agency.",
+   "lead": null,
+   "cite": "Workforce department guidelines, page 6-262",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "ada04e80",
+   "review": null,
+   "seen_on": "2026-12-26"
+  }
+ ],
+ "wanted": [
+  {
+   "kind": "manual",
+   "name": "Purchasing policy or manual",
+   "status": "read",
+   "url": "https://bca.lacity.gov/sites/default/files/Uploads/cca/Contractors%20Handbook.pdf",
+   "why": null
+  },
+  {
+   "kind": "code",
+   "name": "City code and charter on purchasing",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "signers",
+   "name": "Who can sign and approve, by amount",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "coop",
+   "name": "The vote or agreement to use each co-op",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "grants",
+   "name": "Rules for spending federal grants",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "card",
+   "name": "Purchasing card policy",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "page:757ddf1e",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://codelibrary.amlegal.com/codes/los_angeles/latest/laac/0-0-0-38667",
+   "why": "names Claude as barred in robots.txt"
+  },
+  {
+   "kind": "page:f81c7281",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://www.rampla.org/sfc/servlet.shepherd/document/download/069Ql00000WIHj7IAH",
+   "why": "Save by hand. Found by search, not read. The site's reader rules were not checked"
+  },
+  {
+   "kind": "page:39636ae7",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://controller.lacity.gov/audits/contractingequity",
+   "why": "Save by hand. Found by search, not read. The site's reader rules were not checked"
+  },
+  {
+   "kind": "page:4315fd18",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://drive.google.com/file/d/1qhg4WlxXIASDFtMkITX8VwFDzq5jxCyJ/view",
+   "why": "Save by hand. Found by search, not read. The site's reader rules were not checked"
+  },
+  {
+   "kind": "page:6d8fe134",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://codelibrary.amlegal.com/codes/los_angeles/latest/laac/0-0-0-37569",
+   "why": "Save by hand. Names Claude as barred in robots.txt"
+  },
+  {
+   "kind": "page:27d1f789",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://codelibrary.amlegal.com/codes/los_angeles/latest/laac/0-0-0-38656",
+   "why": "Save by hand. Names Claude as barred in robots.txt"
+  },
+  {
+   "kind": "page:a77218d4",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://codelibrary.amlegal.com/codes/los_angeles/latest/laac/0-0-0-37645",
+   "why": "Save by hand. Names Claude as barred in robots.txt"
+  }
+ ]
+}

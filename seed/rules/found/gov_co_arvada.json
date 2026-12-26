@@ -38,8 +38,7 @@
    "federal": false,
    "things": [],
    "doubts": [
-    "Quoted by the research, and not yet compared with the document.",
-    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+    "Quoted by the research, and not yet compared with the document."
    ],
    "doc": "b7903ed4",
    "review": null,
@@ -61,8 +60,7 @@
    "federal": false,
    "things": [],
    "doubts": [
-    "Quoted by the research, and not yet compared with the document.",
-    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+    "Quoted by the research, and not yet compared with the document."
    ],
    "doc": "b7903ed4",
    "review": null,
@@ -84,8 +82,7 @@
    "federal": false,
    "things": [],
    "doubts": [
-    "Quoted by the research, and not yet compared with the document.",
-    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+    "Quoted by the research, and not yet compared with the document."
    ],
    "doc": "b7903ed4",
    "review": null,
@@ -107,8 +104,7 @@
    "federal": false,
    "things": [],
    "doubts": [
-    "Quoted by the research, and not yet compared with the document.",
-    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+    "Quoted by the research, and not yet compared with the document."
    ],
    "doc": "b7903ed4",
    "review": null,
@@ -128,7 +124,7 @@
    "name": "City code and charter on purchasing",
    "status": "found",
    "url": "https://www.arvadaco.gov/191/Purchasing",
-   "why": "Save by hand. Page opens, but the 'City of Arvada Purchasing Ordinance' PDF linked on it has no address in the readable text; a person needs to click it"
+   "why": "page opens, but the 'City of Arvada Purchasing Ordinance' PDF linked on it has no address in the readable text; a person needs to click it"
   },
   {
    "kind": "signers",

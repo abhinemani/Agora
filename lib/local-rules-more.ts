@@ -1,4 +1,4 @@
-// Governments outside the three metro areas whose own buying rules are read and quoted, in the shape lib/local-rules.ts
+// Governments mostly outside the metro areas whose own buying rules are read and quoted, in the shape lib/local-rules.ts
 // describes. Their documents are in seed/rules/source/. Client-safe.
 
 import type { LocalPolicy } from "./local-rules";
@@ -251,7 +251,7 @@ export const MORE_POLICIES: LocalPolicy[] = [
     notes: ["The county opted out of parts of Kansas's county bidding law by this charter resolution."],
   },
   {
-    agency: "Miami-Dade County", state: "FL", entity: "county", metro: null, read_on: "2026-12-26", main: MIAMI_DADE,
+    agency: "Miami-Dade County", state: "FL", entity: "county", metro: "Miami", read_on: "2026-12-26", main: MIAMI_DADE,
     rules: [
       { id: "mdc-small", kind: "discretion", from: 0, above: false, text: "Up to $25,000, the department issues a small purchase order itself.", quote: "Small purchase orders represent the decentralized delegation of purchase authority to authorized personnel in County departments.", source: MIAMI_DADE },
       { id: "mdc-informal", kind: "quotes", from: 25_000, above: true, quotes: null, text: "Over $25,000 and up to $250,000, the county follows its purchasing office's guidelines, which allow informal bids.", quote: "Purchases over $25,000 and up to $250,000 shall be in accordance with the SPD Procurement Guidelines.", source: MIAMI_DADE },
@@ -264,7 +264,7 @@ export const MORE_POLICIES: LocalPolicy[] = [
     notes: ["The county's guidance manual has the purchasing director award up to $500,000, and the mayor from there to $5,000,000."],
   },
   {
-    agency: "Fulton County", aka: ["Fulton County Government"], state: "GA", entity: "county", metro: null, read_on: "2026-12-26", main: FULTON,
+    agency: "Fulton County", aka: ["Fulton County Government"], state: "GA", entity: "county", metro: "Atlanta", read_on: "2026-12-26", main: FULTON,
     rules: [
       { id: "ful-small", kind: "discretion", from: 0, above: false, text: "Up to $5,000, no quotes are needed.", quote: "No bids or quotes required; however, competition should be obtained whenever practical.", source: FULTON },
       { id: "ful-quote", kind: "quotes", from: 5000, above: true, quotes: null, text: "Over $5,000 and up to $100,000, Purchasing gets quotes online.", quote: "Commodities and time and material services are procured via an electronic quote through Purchasing.", source: FULTON },
@@ -445,7 +445,7 @@ export const MORE_POLICIES: LocalPolicy[] = [
     notes: ["Something bought again and again over 12 months goes to sealed bids rather than an invitation to quote (section 1.2)."],
   },
   {
-    agency: "Los Angeles County", state: "CA", entity: "county", metro: null, read_on: "2026-12-26", main: LOS_ANGELES_COUNTY,
+    agency: "Los Angeles County", state: "CA", entity: "county", metro: "Los Angeles", read_on: "2026-12-26", main: LOS_ANGELES_COUNTY,
     rules: [
       { id: "lac-one", kind: "quotes", from: 0, above: false, quotes: 1, text: "Up to $1,500, one quote is enough. Two are encouraged.", quote: "Up to $1,500 – Only one quote is required.", source: LOS_ANGELES_COUNTY },
       { id: "lac-three", kind: "quotes", from: 1_500, above: true, quotes: 3, text: "Over $1,500, the department gets three quotes. One is enough from a certified local small, social or disabled veteran business up to $5,000.", quote: "A Minimum of three quotes are required, unless a department uses a PPE to fulfill the requirement", source: LOS_ANGELES_COUNTY },
@@ -456,7 +456,7 @@ export const MORE_POLICIES: LocalPolicy[] = [
       { id: "lac-ppe", kind: "paperwork", from: 5_000, above: true, text: "From $5,001 to $24,999, a department can buy straight from certified local small, social or disabled veteran businesses with two bids.", quote: "A Minimum of two quotes are required from a PPE.", source: LOS_ANGELES_COUNTY },
     ],
     missing: ["A newer edition. This one took effect November 22, 2016.", "The amount where the county’s Purchasing Division takes formal bids, and which co-ops the county uses."],
-    notes: ["County agreements come first. Buying the same thing elsewhere is allowed only at a lower price (page 2).", "Orders on a county agreement have limits of their own: $250,000 for copiers, and $100,000 for computers and for furniture (page 1)."],
+    notes: ["County agreements come first. Buying the same thing elsewhere is allowed only at a lower price (page 2).", "Orders on a county agreement have limits of their own: $250,000 for copiers, and $100,000 for computers and for furniture (page 1).", "A county purchasing manual from March 2019 uses a request for bids, its preferred kind of bidding, over $10,000. This 2016 policy asks for three quotes up to $15,000. The two weren’t reconciled: ask the Purchasing Division."],
   },
   {
     agency: "Albuquerque Bernalillo County Water Utility Authority", state: "NM", entity: "special_district", metro: null, read_on: "2026-12-26", main: ABQ_WATER,

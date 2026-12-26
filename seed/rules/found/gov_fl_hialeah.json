@@ -1,0 +1,199 @@
+{
+ "id": "gov_fl_hialeah",
+ "agency": "City of Hialeah",
+ "state": "FL",
+ "entity": "municipality",
+ "read_on": "2026-12-26",
+ "docs": [
+  {
+   "id": "64be8438",
+   "label": "Bidding Guidelines",
+   "url": "https://www.hialeahfl.gov/310/Bidding-Guidelines",
+   "file": "fl-hialeah-bidding-guidelines.pdf",
+   "sha": "8b903d52183268a0",
+   "chars": 6832,
+   "dated": "no date shown",
+   "read_on": "2026-12-26",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  }
+ ],
+ "rules": [
+  {
+   "id": "779f7bb646",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "are established at $65,000.00 for goods, supplies, equipment, materials, and/or services",
+   "lead": null,
+   "cite": "Bidding Guidelines",
+   "amount": {
+    "from": 65000,
+    "above": false,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [],
+   "doc": "64be8438",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "5c021a7599",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "at $100,000.00 for construction, including, without limitation, public works",
+   "lead": null,
+   "cite": "Bidding Guidelines",
+   "amount": {
+    "from": 100000,
+    "above": false,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [],
+   "doc": "64be8438",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "24a194b279",
+   "about": "amount",
+   "does": "requires",
+   "name": "Quotes",
+   "says": null,
+   "quote": "a minimum of three price quotations in the absence of competitive bidding and advertisement.",
+   "lead": null,
+   "cite": "Bidding Guidelines",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "These words aren't in the copy Agora keeps."
+   ],
+   "doc": "64be8438",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "e8b77dc29c",
+   "about": "exempt",
+   "does": "exempts",
+   "name": "Exceptions",
+   "says": null,
+   "quote": "competitive bidding is excepted for professional services in the nature of consultants, accountants, and attorneys.",
+   "lead": null,
+   "cite": "Bidding Guidelines",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "These words aren't in the copy Agora keeps."
+   ],
+   "doc": "64be8438",
+   "review": null,
+   "seen_on": "2026-12-26"
+  }
+ ],
+ "wanted": [
+  {
+   "kind": "manual",
+   "name": "Purchasing policy or manual",
+   "status": "read",
+   "url": "https://www.hialeahfl.gov/310/Bidding-Guidelines",
+   "why": null
+  },
+  {
+   "kind": "code",
+   "name": "City code and charter on purchasing",
+   "status": "found",
+   "url": "https://library.municode.com/fl/hialeah/codes/code_of_ordinances?nodeId=PTIICOOR_CH2AD_ARTIVPUCOBI_DIV2COBIPR_S2-812COBIRE",
+   "why": "code host bars AI readers"
+  },
+  {
+   "kind": "signers",
+   "name": "Who can sign and approve, by amount",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "coop",
+   "name": "The vote or agreement to use each co-op",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "grants",
+   "name": "Rules for spending federal grants",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "card",
+   "name": "Purchasing card policy",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "page:3ec73211",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://www.hialeahfl.gov/960/Doing-Business-With-The-City",
+   "why": "Save by hand. Found by search, not read. The site limits automated reading in places"
+  },
+  {
+   "kind": "page:cb2d76d4",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://www.hialeahfl.gov/818/Contracts",
+   "why": "Save by hand. Found by search, not read. The site limits automated reading in places"
+  },
+  {
+   "kind": "page:654e2328",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://www.hialeahfl.gov/DocumentCenter/View/9138/Vendor-Application",
+   "why": "Save by hand. Found by search, not read. The site limits automated reading in places"
+  },
+  {
+   "kind": "page:b34549e1",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://library.municode.com/fl/hialeah/codes/code_of_ordinances?nodeId=PTICH_ARTICOEXFOGOBOPO_S1.04POCI",
+   "why": "Save by hand. The code host bars AI readers"
+  },
+  {
+   "kind": "page:3f059868",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://library.municode.com/fl/hialeah/codes/code_of_ordinances?nodeId=PTIICOOR_CH2AD_ARTIVPUCOBI_DIV2COBIPR_S2-812.1SMPU",
+   "why": "Save by hand. The code host bars AI readers"
+  }
+ ]
+}

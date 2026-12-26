@@ -1,0 +1,228 @@
+{
+ "id": "gov_ga_metropolitan-atlanta-rapid-transit-authority",
+ "agency": "Metropolitan Atlanta Rapid Transit Authority",
+ "state": "GA",
+ "entity": "special_district",
+ "read_on": "2026-12-26",
+ "docs": [
+  {
+   "id": "e4b1cd47",
+   "label": "MARTA Procurement Procedure Manual",
+   "url": "https://itsmarta.com/uploadedFiles/Procurement%20Procedure%20Manual%20-%20Updated%207.14.26%20REV%203.0.1%20New.pdf",
+   "file": "ga-marta-procurement-procedure-manual-revision-4-0.pdf",
+   "sha": "27a0e6cd40ff55d9",
+   "chars": 343310,
+   "dated": "July 14, 2026 (Rev. 4.0 on the cover)",
+   "read_on": "2026-12-26",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  },
+  {
+   "id": "6e2aa04e",
+   "label": "MARTA bid site",
+   "url": "https://martabid.marta.net/Default.aspx",
+   "file": null,
+   "sha": "",
+   "chars": 0,
+   "dated": "",
+   "read_on": "2026-12-26",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  }
+ ],
+ "rules": [
+  {
+   "id": "13aa49f079",
+   "about": "amount",
+   "does": "requires",
+   "name": "Quotes",
+   "says": null,
+   "quote": "Services, supplies, equipment and material procurements which do not exceed $200,000, the small purchase threshold.",
+   "lead": null,
+   "cite": "Definitions, Small Purchases, page not shown",
+   "amount": {
+    "from": null,
+    "above": false,
+    "to": 200000,
+    "through": true
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [],
+   "doc": "e4b1cd47",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "5965a510ec",
+   "about": "amount",
+   "does": "requires",
+   "name": "Quotes",
+   "says": null,
+   "quote": "For solicitations less than $200K",
+   "lead": null,
+   "cite": "Home page, page not shown",
+   "amount": {
+    "from": null,
+    "above": false,
+    "to": 200,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "6e2aa04e",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "9f971ef744",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "For solicitations greater than $100K",
+   "lead": null,
+   "cite": "Home page, page not shown",
+   "amount": {
+    "from": 100,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "6e2aa04e",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "6e6b46d4a3",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "The action by the Board of Directors or the General Manager/CEO, or his/her delegate",
+   "lead": null,
+   "cite": "Definitions, Award, page not shown",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [],
+   "doc": "e4b1cd47",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "44b85467a9",
+   "about": "exempt",
+   "does": "exempts",
+   "name": "Exceptions",
+   "says": null,
+   "quote": "A Justification memorandum is required and must be approved by Legal Services.",
+   "lead": null,
+   "cite": "Definitions, Sole Source Contract, page not shown",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "These words aren't in the copy Agora keeps."
+   ],
+   "doc": "e4b1cd47",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "34bb3597e3",
+   "about": "fit",
+   "does": "adds",
+   "name": "Federal money",
+   "says": null,
+   "quote": "by periodic review of the FTA Master Agreement and 2 CFR 200.",
+   "lead": null,
+   "cite": "1.3(B), page not shown",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": true,
+   "things": [],
+   "doubts": [
+    "These words aren't in the copy Agora keeps."
+   ],
+   "doc": "e4b1cd47",
+   "review": null,
+   "seen_on": "2026-12-26"
+  }
+ ],
+ "wanted": [
+  {
+   "kind": "manual",
+   "name": "Purchasing policy or manual",
+   "status": "read",
+   "url": "https://itsmarta.com/uploadedFiles/Procurement%20Procedure%20Manual%20-%20Updated%207.14.26%20REV%203.0.1%20New.pdf",
+   "why": null
+  },
+  {
+   "kind": "code",
+   "name": "The law that set it up, and its board's rules",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "signers",
+   "name": "Who can sign and approve, by amount",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "coop",
+   "name": "The vote or agreement to use each co-op",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "grants",
+   "name": "Rules for spending federal grants",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "card",
+   "name": "Purchasing card policy",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  }
+ ]
+}

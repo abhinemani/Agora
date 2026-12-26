@@ -1,0 +1,268 @@
+{
+ "id": "gov_ga_roswell",
+ "agency": "City of Roswell",
+ "state": "GA",
+ "entity": "municipality",
+ "read_on": "2026-12-26",
+ "docs": [
+  {
+   "id": "565df93f",
+   "label": "City of Roswell Purchasing Policy",
+   "url": "https://roswellgov.com/home/showpublisheddocument/5290/636282904650430000",
+   "file": null,
+   "sha": "",
+   "chars": 0,
+   "dated": "Revised April 2015",
+   "read_on": "2026-12-26",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  }
+ ],
+ "rules": [
+  {
+   "id": "91e0adf937",
+   "about": "amount",
+   "does": "requires",
+   "name": "No-quote limit",
+   "says": null,
+   "quote": "when the dollar value of the purchase does not exceed $2,500",
+   "lead": null,
+   "cite": "IV.D, page 22",
+   "amount": {
+    "from": null,
+    "above": false,
+    "to": 2500,
+    "through": true
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "565df93f",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "5d6da44ef2",
+   "about": "amount",
+   "does": "requires",
+   "name": "Quotes",
+   "says": null,
+   "quote": "the purchasing agent shall obtain, where possible, at least three written quotes.",
+   "lead": null,
+   "cite": "III, page 19",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "565df93f",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "5b3f7db7da",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "For goods and services above $75,000, the purchasing agent will use a formal procurement process.",
+   "lead": null,
+   "cite": "III, page 19",
+   "amount": {
+    "from": 75000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "565df93f",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "bfbb27a42e",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "Review and approve all requisitions above $25,000. (City Administrator)",
+   "lead": null,
+   "cite": "II, page 16",
+   "amount": {
+    "from": 25000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "565df93f",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "58a2e997fd",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "The Purchasing Agent may, independent of the requirements of bid process of this article, procure",
+   "lead": null,
+   "cite": "IV.E, page 22",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "565df93f",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "2075b8da09",
+   "about": "exempt",
+   "does": "exempts",
+   "name": "Exceptions",
+   "says": null,
+   "quote": "when the City Administrator determines that an Emergency Situation exists",
+   "lead": null,
+   "cite": "IV.C, page 21",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "565df93f",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "88f2edf0f5",
+   "about": "special",
+   "does": "adds",
+   "name": "Local preference",
+   "says": null,
+   "quote": "A local vendor's bid will be awarded if the bid is within two percent (2%) of the non-local vendor's bid",
+   "lead": null,
+   "cite": "Definitions, item 36, page 12",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "565df93f",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "32e61272b3",
+   "about": "fit",
+   "does": "adds",
+   "name": "Federal money",
+   "says": null,
+   "quote": "Both federal and state procurement policy supersedes City of Roswell's purchasing requirements",
+   "lead": null,
+   "cite": "V, page 23",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": true,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "565df93f",
+   "review": null,
+   "seen_on": "2026-12-26"
+  }
+ ],
+ "wanted": [
+  {
+   "kind": "manual",
+   "name": "Purchasing policy or manual",
+   "status": "read",
+   "url": "https://roswellgov.com/home/showpublisheddocument/5290/636282904650430000",
+   "why": null
+  },
+  {
+   "kind": "code",
+   "name": "City code and charter on purchasing",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "signers",
+   "name": "Who can sign and approve, by amount",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "coop",
+   "name": "The vote or agreement to use each co-op",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "grants",
+   "name": "Rules for spending federal grants",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "card",
+   "name": "Purchasing card policy",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "page:b255ed44",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://form.jotform.com/91334585740157",
+   "why": "Save by hand. Found by search, not read. The site's reader rules were not checked"
+  }
+ ]
+}

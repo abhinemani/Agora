@@ -1,0 +1,81 @@
+{
+ "id": "gov_fl_miami-beach",
+ "agency": "City of Miami Beach",
+ "state": "FL",
+ "entity": "municipality",
+ "read_on": "2026-12-26",
+ "docs": [],
+ "rules": [],
+ "wanted": [
+  {
+   "kind": "manual",
+   "name": "Purchasing policy or manual",
+   "status": "found",
+   "url": "https://www.miamibeachfl.gov",
+   "why": "PDF files barred for everyone"
+  },
+  {
+   "kind": "code",
+   "name": "City code and charter on purchasing",
+   "status": "found",
+   "url": "https://www.miamibeachfl.gov/wp-content/uploads/2022/03/2022-32047-2.pdf",
+   "why": "Save by hand. PDFs on this site are barred to readers"
+  },
+  {
+   "kind": "signers",
+   "name": "Who can sign and approve, by amount",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "coop",
+   "name": "The vote or agreement to use each co-op",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "grants",
+   "name": "Rules for spending federal grants",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "card",
+   "name": "Purchasing card policy",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "page:00e52a70",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://miamibeachfl.gov/wp-content/uploads/2024/12/Procurement.pdf",
+   "why": "Save by hand. PDFs on this site are barred to readers"
+  },
+  {
+   "kind": "page:07b2bece",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://www.miamibeachfl.gov/wp-content/uploads/2022/07/Formal-Solicitations-Terms-Conditions-Goods-and-Services-General-7.7.2022.pdf",
+   "why": "Save by hand. PDFs on this site are barred to readers"
+  },
+  {
+   "kind": "page:e462d14a",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://www.miamibeachfl.gov/wp-content/uploads/2017/08/07-Procurement.pdf",
+   "why": "Save by hand. PDFs on this site are barred to readers"
+  },
+  {
+   "kind": "page:53ac2659",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://www.miamibeachfl.gov/wp-content/uploads/2017/08/Procurement-Division-Operational-12-20-12.pdf",
+   "why": "Save by hand. PDFs on this site are barred to readers"
+  }
+ ]
+}

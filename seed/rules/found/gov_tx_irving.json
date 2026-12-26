@@ -3,16 +3,195 @@
  "agency": "City of Irving",
  "state": "TX",
  "entity": "municipality",
- "read_on": "2026-12-25",
- "docs": [],
- "rules": [],
+ "read_on": "2026-12-26",
+ "docs": [
+  {
+   "id": "57e106ec",
+   "label": "Irving City Council agenda, August 29, 2024 (not a purchasing policy)",
+   "url": "https://swagit-attachments.granicus.com/archive/agendas/206541/original/August%2029%20Long%20Agenda.pdf?1724981856=",
+   "file": null,
+   "sha": "",
+   "chars": 0,
+   "dated": "August 29, 2024",
+   "read_on": "2026-12-26",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  },
+  {
+   "id": "8d7f5b5b",
+   "label": "Second source: Vendor/Member contract form, Section I",
+   "url": "https://texascityattorneys.org/wp-content/uploads/2020/06/McDonald_Paper-TCAA-CO-OP_FINAL.pdf",
+   "file": null,
+   "sha": "",
+   "chars": 0,
+   "dated": "",
+   "read_on": "2026-12-26",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  },
+  {
+   "id": "aaa1ed29",
+   "label": "Second source: Item 9",
+   "url": "https://swagit-attachments.granicus.com/archive/agendas/204147/original/5-4%20IrvingCC.pdf",
+   "file": null,
+   "sha": "",
+   "chars": 0,
+   "dated": "",
+   "read_on": "2026-12-26",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  }
+ ],
+ "rules": [
+  {
+   "id": "1860eeeac4",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "which was approved by Administrative Award No. 9327 on August 19, 2024 and expires on May 31, 2025.",
+   "lead": null,
+   "cite": "Item 45, page 37",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "57e106ec",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "6b7477dd88",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "Conditioned upon purchase being approved by the Irving City Council, or approval being made administratively, for VENDOR, to provide certain goods and services as set out in the Purchase Order(s) as may be submitted,",
+   "lead": null,
+   "cite": "Vendor/Member contract form, Section I, page not numbered",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "8d7f5b5b",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "bed900f81a",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "WHEREAS, IRVING is authorized pursuant to Sections 271.102 and 271.083, Texas Local Government Code, and Section 791.025, Texas Government Code, to enter into cooperative purchase agreements and is deemed thereby to satisfy state laws requiring competitive bidding; and",
+   "lead": null,
+   "cite": "Vendor/Member contract form, recitals, page not numbered",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "8d7f5b5b",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "13aee6d36d",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "This project utilizes State of Texas Local Government Statewide Purchasing Cooperative Agreement (BuyBoard)",
+   "lead": null,
+   "cite": "Item 26, page 21",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "57e106ec",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "9478d4a779",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "This purchase is supported by a Vendor/Member contract between the City of Irving and Boundtree Medical, LLC,",
+   "lead": null,
+   "cite": "Item 43, page 36",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "57e106ec",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "cf8684d6e7",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "through the Interlocal Purchasing System (TIPS)",
+   "lead": null,
+   "cite": "Item 9, page 2",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "aaa1ed29",
+   "review": null,
+   "seen_on": "2026-12-26"
+  }
+ ],
  "wanted": [
   {
    "kind": "manual",
    "name": "Purchasing policy or manual",
-   "status": "found",
-   "url": "https://irvingtx.gov/purchasing",
-   "why": "City purchasing page. The site bars automated readers; save by hand."
+   "status": "read",
+   "url": "https://swagit-attachments.granicus.com/archive/agendas/206541/original/August%2029%20Long%20Agenda.pdf?1724981856=",
+   "why": null
   },
   {
    "kind": "code",
@@ -54,7 +233,35 @@
    "name": "Another page to save by hand",
    "status": "found",
    "url": "https://irvingtx.gov/doing-business-with-irving",
-   "why": "City vendor page. Same reason."
+   "why": "Site bars automated reading. Save the page; it is the most likely place for the quote and bid limits."
+  },
+  {
+   "kind": "page:350ca98c",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://ecode360.com/45598597",
+   "why": "Code host bars automated reading. Save Chapter 16 (Finance and Taxation), the purchasing sections."
+  },
+  {
+   "kind": "page:70b3a8f7",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://irvingtx.gov/corecode/storage/uber_resource/uploaded_pdfs/Small%20Business%20Guide_1748278256.pdf",
+   "why": "Small Business Resource Guide. Same site rule. Save the PDF and check its section on selling to the city."
+  },
+  {
+   "kind": "page:c346c1c2",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://irvingtx.gov/corecode/storage/uber_resource/uploaded_pdfs/Bid_Protest_1785967422.pdf",
+   "why": "Division of Purchasing bid protest document marked 4.10.26. Same site rule. Save the PDF."
+  },
+  {
+   "kind": "page:b2675112",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://irvingtx.gov/purchasing",
+   "why": "City purchasing page. The site bars automated readers; save by hand."
   }
  ]
 }

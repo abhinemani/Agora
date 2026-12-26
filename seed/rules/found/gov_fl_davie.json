@@ -1,0 +1,179 @@
+{
+ "id": "gov_fl_davie",
+ "agency": "Town of Davie",
+ "state": "FL",
+ "entity": "municipality",
+ "read_on": "2026-12-26",
+ "docs": [
+  {
+   "id": "5572f874",
+   "label": "Procurement Policies and Procedures Manual",
+   "url": "https://www.davie-fl.gov/DocumentCenter/View/19226/Town-of-Davie-Procurement-Policies-and-Procedures-Manual",
+   "file": null,
+   "sha": "",
+   "chars": 0,
+   "dated": "2022-12-05",
+   "read_on": "2026-12-26",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  }
+ ],
+ "rules": [
+  {
+   "id": "ff17f8a503",
+   "about": "amount",
+   "does": "requires",
+   "name": "No-quote limit",
+   "says": null,
+   "quote": "$0 - 5,000 Minimum of One (1) Quote Required",
+   "lead": null,
+   "cite": "Threshold table, page 16",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "5572f874",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "ca855047d8",
+   "about": "amount",
+   "does": "requires",
+   "name": "No-quote limit",
+   "says": null,
+   "quote": "A minimum of one quote either verbal or written is required when reasonable",
+   "lead": null,
+   "cite": "Category One, page 17",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "5572f874",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "ef0ca430e2",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "$35,000.01 - $65,000 Formal solicitation w/Town Administrator Approval",
+   "lead": null,
+   "cite": "Threshold table, page 16",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "5572f874",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "019eb0a1ca",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "Formal solicitation requires Town Council Approval",
+   "lead": null,
+   "cite": "Threshold table, page 16",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "5572f874",
+   "review": null,
+   "seen_on": "2026-12-26"
+  }
+ ],
+ "wanted": [
+  {
+   "kind": "manual",
+   "name": "Purchasing policy or manual",
+   "status": "read",
+   "url": "https://www.davie-fl.gov/DocumentCenter/View/19226/Town-of-Davie-Procurement-Policies-and-Procedures-Manual",
+   "why": null
+  },
+  {
+   "kind": "code",
+   "name": "City code and charter on purchasing",
+   "status": "found",
+   "url": "https://www.davie-fl.gov/DocumentCenter/View/19093/Davie-Procurement-Code-of-Ordinances",
+   "why": "Save by hand. Found by search, not read. The site limits automated reading in places"
+  },
+  {
+   "kind": "signers",
+   "name": "Who can sign and approve, by amount",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "coop",
+   "name": "The vote or agreement to use each co-op",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "grants",
+   "name": "Rules for spending federal grants",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "card",
+   "name": "Purchasing card policy",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "page:c4ab3e7a",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://www.davie-fl.gov/DocumentCenter/View/12248/Purchasing-Manual-Revised-May-9th-2020",
+   "why": "Save by hand. Found by search, not read. The site limits automated reading in places"
+  },
+  {
+   "kind": "page:641a3cdb",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://www.davie-fl.gov/DocumentCenter/View/9367/Purchasing-Manual-Final-Version-8-28-19",
+   "why": "Save by hand. Found by search, not read. The site limits automated reading in places"
+  },
+  {
+   "kind": "page:617580f3",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://davie-fl.gov/DocumentCenter/View/5302/How-To-Do-Business-With-The-Town-of-Davie?bidId=",
+   "why": "Save by hand. Found by search, not read. The site limits automated reading in places"
+  }
+ ]
+}

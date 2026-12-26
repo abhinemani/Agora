@@ -1,0 +1,81 @@
+{
+ "id": "gov_fl_hollywood",
+ "agency": "City of Hollywood",
+ "state": "FL",
+ "entity": "municipality",
+ "read_on": "2026-12-26",
+ "docs": [],
+ "rules": [],
+ "wanted": [
+  {
+   "kind": "manual",
+   "name": "Purchasing policy or manual",
+   "status": "found",
+   "url": "https://hollywoodfl.org/",
+   "why": "access denied page"
+  },
+  {
+   "kind": "code",
+   "name": "City code and charter on purchasing",
+   "status": "found",
+   "url": "https://codelibrary.amlegal.com/codes/hollywood/latest/hollywood_fl/0-0-0-48481",
+   "why": "Save by hand. Code host bars AI readers"
+  },
+  {
+   "kind": "signers",
+   "name": "Who can sign and approve, by amount",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "coop",
+   "name": "The vote or agreement to use each co-op",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "grants",
+   "name": "Rules for spending federal grants",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "card",
+   "name": "Purchasing card policy",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "page:bc1805d6",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://hollywoodfl.org/DocumentCenter/View/18539/2026-Procurement-Manual?bidId=",
+   "why": "Save by hand. The site turned the reader away"
+  },
+  {
+   "kind": "page:20f655f7",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://www.hollywoodfl.org/1306/Procurement-Manual",
+   "why": "Save by hand. The site turned the reader away"
+  },
+  {
+   "kind": "page:304a300e",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://www.hollywoodfl.org/231/Vendor-Handbook",
+   "why": "Save by hand. The site turned the reader away"
+  },
+  {
+   "kind": "page:2729ceaf",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://hollywoodfl.org/DocumentCenter/View/6612/Terms-and-Conditions?bidId=",
+   "why": "Save by hand. The site turned the reader away"
+  }
+ ]
+}

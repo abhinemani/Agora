@@ -1,0 +1,239 @@
+{
+ "id": "gov_tx_houston-galveston-area-council",
+ "agency": "Houston-Galveston Area Council",
+ "state": "TX",
+ "entity": "special_district",
+ "read_on": "2026-12-26",
+ "docs": [
+  {
+   "id": "41a57d44",
+   "label": "Procurement Policy and Procedure Manual",
+   "url": "https://h-gac.com/getmedia/c81d606a-3407-4bd3-99c5-2fec1271a59b/H-GAC-Procurement-Policy-and-Procedure-Manual",
+   "file": null,
+   "sha": "",
+   "chars": 0,
+   "dated": "Revised November 2020",
+   "read_on": "2026-12-26",
+   "kind": "manual",
+   "unturned": [],
+   "dropped": 0,
+   "unread_parts": 0,
+   "by": "research"
+  }
+ ],
+ "rules": [
+  {
+   "id": "5c68c5dfe0",
+   "about": "amount",
+   "does": "requires",
+   "name": "No-quote limit",
+   "says": null,
+   "quote": "single purchases of $500 and under for certain approved items are allowed.",
+   "lead": null,
+   "cite": "Preface, page 4",
+   "amount": {
+    "from": null,
+    "above": false,
+    "to": 500,
+    "through": true
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "41a57d44",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "404b275382",
+   "about": "amount",
+   "does": "requires",
+   "name": "Quotes",
+   "says": null,
+   "quote": "at least one (1) written price quotation is required for purchases over $500.",
+   "lead": null,
+   "cite": "3.0.1, page 17",
+   "amount": {
+    "from": 500,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "41a57d44",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "922e972e0a",
+   "about": "amount",
+   "does": "requires",
+   "name": "Quotes",
+   "says": null,
+   "quote": "price quotations should be solicited from an adequate number of qualified contractors/vendors.",
+   "lead": null,
+   "cite": "3.0.2, page 17",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "41a57d44",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "0ec9d282b5",
+   "about": "amount",
+   "does": "requires",
+   "name": "Formal bid",
+   "says": null,
+   "quote": "H-GAC solicits formal sealed bids using an Invitation to Bid for contracts over $50,000.",
+   "lead": null,
+   "cite": "Article V, page 28",
+   "amount": {
+    "from": 50000,
+    "above": true,
+    "to": null,
+    "through": false
+   },
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "41a57d44",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "11ddeab5d3",
+   "about": "approve",
+   "does": "adds",
+   "name": "Who approves",
+   "says": null,
+   "quote": "Board of Directors $50,000.01 and over.",
+   "lead": null,
+   "cite": "2.4, page 14",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "41a57d44",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "bcd05f0d11",
+   "about": "contract",
+   "does": "replaces",
+   "name": "Co-ops and other governments' contracts",
+   "says": null,
+   "quote": "H-GAC is deemed to have satisfied state bid laws for the purchase of the goods or services.",
+   "lead": null,
+   "cite": "9.3, page 45",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "coop",
+   "federal": false,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "41a57d44",
+   "review": null,
+   "seen_on": "2026-12-26"
+  },
+  {
+   "id": "c3b0e27ca8",
+   "about": "fit",
+   "does": "adds",
+   "name": "Federal money",
+   "says": null,
+   "quote": "geographic preference (when using federal funds) except for any authorized domestic preference per 2 CFR 200.322.",
+   "lead": null,
+   "cite": "2.8, page 15",
+   "amount": null,
+   "quotes": null,
+   "approver": null,
+   "way": "any",
+   "federal": true,
+   "things": [],
+   "doubts": [
+    "Quoted by the research, and not yet compared with the document."
+   ],
+   "doc": "41a57d44",
+   "review": null,
+   "seen_on": "2026-12-26"
+  }
+ ],
+ "wanted": [
+  {
+   "kind": "manual",
+   "name": "Purchasing policy or manual",
+   "status": "read",
+   "url": "https://h-gac.com/getmedia/c81d606a-3407-4bd3-99c5-2fec1271a59b/H-GAC-Procurement-Policy-and-Procedure-Manual",
+   "why": null
+  },
+  {
+   "kind": "code",
+   "name": "The law that set it up, and its board's rules",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "signers",
+   "name": "Who can sign and approve, by amount",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "coop",
+   "name": "The vote or agreement to use each co-op",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "grants",
+   "name": "Rules for spending federal grants",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "card",
+   "name": "Purchasing card policy",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  }
+ ]
+}

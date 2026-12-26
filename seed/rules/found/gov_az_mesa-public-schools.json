@@ -38,8 +38,7 @@
    "federal": false,
    "things": [],
    "doubts": [
-    "Quoted by the research, and not yet compared with the document.",
-    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+    "Quoted by the research, and not yet compared with the document."
    ],
    "doc": "51fd5aab",
    "review": null,
@@ -61,8 +60,7 @@
    "federal": false,
    "things": [],
    "doubts": [
-    "Quoted by the research, and not yet compared with the document.",
-    "The research links every quote to the agency's main document, so these words may come from another one. The section says which."
+    "Quoted by the research, and not yet compared with the document."
    ],
    "doc": "51fd5aab",
    "review": null,
@@ -117,14 +115,14 @@
    "name": "Another page to save by hand",
    "status": "found",
    "url": "https://departments.mpsaz.org/o/departments/page/doing-business/",
-   "why": "Save by hand. Page opens without its text; a person can open and save it"
+   "why": "page opens without its text; a person can open and save it"
   },
   {
    "kind": "page:eb12a702",
    "name": "Another page to save by hand",
    "status": "found",
    "url": "https://departments.mpsaz.org/o/departments/page/buyer-resources",
-   "why": "Save by hand. Page opens without its text; a person can open and save it"
+   "why": "page opens without its text; a person can open and save it"
   }
  ]
 }

@@ -1,0 +1,81 @@
+{
+ "id": "gov_fl_palm-beach-state-college",
+ "agency": "Palm Beach State College",
+ "state": "FL",
+ "entity": "higher_education",
+ "read_on": "2026-12-26",
+ "docs": [],
+ "rules": [],
+ "wanted": [
+  {
+   "kind": "manual",
+   "name": "Purchasing policy or manual",
+   "status": "found",
+   "url": "https://employees.pbsc.edu/procurement/purchasing/index.php",
+   "why": "needs a college sign-in"
+  },
+  {
+   "kind": "code",
+   "name": "The law that set it up, and its board's rules",
+   "status": "found",
+   "url": "https://www.pbsc.edu/about/district-board-of-trustees/policies/section-4/4.11.php",
+   "why": "Save by hand. The site refuses automated reading"
+  },
+  {
+   "kind": "signers",
+   "name": "Who can sign and approve, by amount",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "coop",
+   "name": "The vote or agreement to use each co-op",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "grants",
+   "name": "Rules for spending federal grants",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "card",
+   "name": "Purchasing card policy",
+   "status": "missing",
+   "url": null,
+   "why": "Nothing turned up on the agency's own site or in its published code."
+  },
+  {
+   "kind": "page:dbac0fac",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://www.pbsc.edu",
+   "why": "site rules refuse automated reading"
+  },
+  {
+   "kind": "page:2700ad73",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://www.pbsc.edu/about/district-board-of-trustees/policies/section-4/4.75.php",
+   "why": "Save by hand. The site refuses automated reading"
+  },
+  {
+   "kind": "page:99d67173",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://www.palmbeachstate.edu/purchasing/documents/purchasing-101-requisition-buying-guide.pdf",
+   "why": "Save by hand. The documents folder is barred to readers"
+  },
+  {
+   "kind": "page:6db83445",
+   "name": "Another page to save by hand",
+   "status": "found",
+   "url": "https://www.palmbeachstate.edu/purchasing/documents/corporate-card-manual.pdf",
+   "why": "Save by hand. The documents folder is barred to readers"
+  }
+ ]
+}

@@ -207,6 +207,11 @@ export default async function BuyPage({ searchParams }: { searchParams: Search }
           ))}
         </ul>
         <Metro id={metro.id} at={asker?.key ?? ""} />
+        <p className="mt-3">
+          <Link href={`/what-can-i-buy/rules?region=${metro.id}`} data-region-link className="inline-flex min-h-[44px] items-center text-ui-sm font-bold text-primary underline">
+            Compare the rules across {metro.name}
+          </Link>
+        </p>
         <details className="mt-4 border border-base-light bg-white px-4 sm:px-5">
           <summary className="flex min-h-[52px] cursor-pointer items-center text-body-sm font-bold text-ink">Any other state</summary>
           <form action={PATH} data-state-form className="flex flex-wrap items-end gap-3 pb-4">

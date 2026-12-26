@@ -6,13 +6,14 @@
 
 import { existsSync, readFileSync, readdirSync, writeFileSync } from "node:fs";
 import { basename, join } from "node:path";
+import { sortLink, SORT_NAMES, type LinkSort } from "../lib/link-sort";
 import { heldDocuments } from "./document-index-build";
 import { csv, readTable, type Cells } from "./research-tables";
 
 const UNTRIED = "Not downloaded yet";
 const RESULTS = "research/download-results";
 const OUT = "research/document-links.csv";
-const COLUMNS = ["saved", "state", "metro", "agency", "document", "date", "link", "kept_at", "reason", "named_in"];
+const COLUMNS = ["saved", "state", "metro", "agency", "document", "date", "link", "kept_at", "reason", "sort", "rule", "named_in"];
 
 /** One address, however it was written. */
 const keyOf = (link: string) => {
@@ -31,6 +32,11 @@ for (const f of existsSync(RESULTS) ? readdirSync(RESULTS).filter((x) => x.endsW
 }
 const log = JSON.parse(readFileSync("research/agora-notes/download-results.json", "utf8")) as Record<string, { ok: boolean; why?: string }>;
 for (const [link, r] of Object.entries(log)) if (!r.ok && !why.has(keyOf(link))) why.set(keyOf(link), `A download was tried and failed: ${r.why?.trim() ?? "no reason logged"}`);
+
+/** Every address a rule, a membership or a contract in the app names, so what the app rests on can be fetched first. */
+const RESTS_ON = ["seed/rules", "seed/rules/found", "seed/coops", "seed/agencies"].flatMap((d) => readdirSync(d).filter((f) => f.endsWith(".json")).map((f) => join(d, f)));
+RESTS_ON.push(...readdirSync("lib").filter((f) => /^(local-rules|region|agency-contracts|memberships).*\.ts$/.test(f)).map((f) => join("lib", f)));
+const inApp = new Set(RESTS_ON.flatMap((f) => [...readFileSync(f, "utf8").matchAll(/https?:\/\/[^\s"'`<>\\]+/g)].map((m) => keyOf(m[0]))));
 
 const files = readTable("research/received/files.csv");
 const seen = new Set<string>();
@@ -71,9 +77,11 @@ function reasonOf(e: Cells): string {
 }
 
 const all = [...rows.values()].sort((a, b) => `${a.state}|${a.metro}|${a.agency}|${a.document}`.localeCompare(`${b.state}|${b.metro}|${b.agency}|${b.document}`));
-writeFileSync(OUT, csv(COLUMNS, all.map((r) => ({ ...r, named_in: r.from }))));
+writeFileSync(OUT, csv(COLUMNS, all.map((r) => ({ ...r, sort: r.saved === "yes" ? "" : sortLink(r.link, r.reason), rule: inApp.has(keyOf(r.link)) ? "yes" : "", named_in: r.from }))));
 for (const [from, c] of Object.entries(counts)) console.log(`${from}: ${c.links} links, ${c.saved} saved`);
 const saved = all.filter((r) => r.saved === "yes").length;
 console.log(`${all.length} different links: ${saved} saved, ${all.length - saved} not, each with its reason.`);
-const reasons = all.filter((r) => r.saved === "no").reduce<Record<string, number>>((n, r) => ({ ...n, [r.reason.split(/[.:]/)[0]]: (n[r.reason.split(/[.:]/)[0]] ?? 0) + 1 }), {});
-console.log(Object.entries(reasons).sort((a, b) => b[1] - a[1]).map(([r, n]) => `  ${n} ${r}`).join("\n"));
+for (const s of Object.keys(SORT_NAMES) as LinkSort[]) {
+  const mine = all.filter((r) => r.saved === "no" && sortLink(r.link, r.reason) === s);
+  console.log(`  ${mine.length} ${s}: ${SORT_NAMES[s]}. The app rests on ${mine.filter((r) => inApp.has(keyOf(r.link))).length} of them.`);
+}

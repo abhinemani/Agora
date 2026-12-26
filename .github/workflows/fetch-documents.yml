@@ -1,0 +1,73 @@
+name: fetch documents
+
+# Downloads the documents and web pages that research/document-links.csv lists as
+# not kept yet, and puts them on a new branch for a pull request. Started by hand.
+# No model, no key and no cost. It asks each site's robots.txt first, goes slowly,
+# and leaves alone the sites that bar programs (scripts/fetch-documents.ts).
+#
+# The repository is public, so what it saves is too. Nothing reaches the site until
+# a person merges the branch.
+
+on:
+  workflow_dispatch:
+    inputs:
+      max:
+        description: Most links to try (blank for all)
+        type: string
+        required: false
+
+concurrency:
+  group: fetch-documents
+
+permissions:
+  contents: write
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      # The token is left out of the folder, so nothing that reads a downloaded file can use it.
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - run: npm ci
+
+      - run: sudo apt-get update && sudo apt-get install -y poppler-utils
+
+      - name: Download
+        shell: bash
+        env:
+          MAX: ${{ inputs.max }}
+        run: |
+          set -o pipefail
+          npm run fetch:documents -- --pages --mb 1500 --max "${MAX:-0}" --log "$(date +%F)-run-$GITHUB_RUN_ID" 2>&1 | tee fetch.log
+          npm run index:links | tee -a fetch.log
+          npm run index:documents | tee -a fetch.log
+
+      - name: Put the result on the run's page
+        if: always() && hashFiles('fetch.log') != ''
+        run: |
+          {
+            echo '```'
+            cat fetch.log
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
+          rm fetch.log
+
+      - name: Save it on a new branch
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git switch -c "documents/fetched-$GITHUB_RUN_ID"
+          git add research DOCUMENTS.md
+          git commit -m "Save the documents the research links to"
+          git push "https://x-access-token:$GH_TOKEN@github.com/$GITHUB_REPOSITORY.git" HEAD

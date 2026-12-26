@@ -57,6 +57,14 @@ Many rows in the state files cite Agora's own pages, so they aren't a second sou
 
 To add a package: `npm run store:research -- <folder>`, look at any email address or phone number it prints, then `npm run index:links` and `npm run index:documents`. Results of a download go in `research/download-results/` as a CSV with the columns link, kept_at and reason.
 
+## Documents saved from the links
+
+`documents/`, by metro area or state. Copies of the documents and web pages those links lead to, saved by `npm run fetch:documents` as they were on the day, without a page's scripts. Nobody has read them yet and no rule rests on them. One that a rule comes to rest on belongs in `seed/rules/source/`.
+
+`download-results/` says what became of each link that was tried: where it is kept, or why it isn't. The `sort` column in `document-links.csv` tells a file from a web page, a site that only a person can save from, and a link that isn't a purchasing document; `rule` marks a link that something in the app already names.
+
+The `fetch documents` workflow does the same from GitHub, which can reach sites a cloud session can't. It leaves its results on a branch.
+
 ## Agora's own notes
 
 `agora-notes/`. Written while building Agora, December 25 and 26, 2026.

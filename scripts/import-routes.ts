@@ -57,7 +57,7 @@ interface Reach extends Line {
   nots: string[];
 }
 const STATES: Record<string, string> = Object.fromEntries(allStateRules().map((s) => [s.state, s.code]));
-const ENTITY: Record<string, string> = { cities: "municipality", counties: "county", schools: "school_district", "water districts": "special_district", "state agencies": "state_agency" };
+const ENTITY: Record<string, string> = { cities: "municipality", counties: "county", schools: "school_district", "water districts": "special_district", "special districts": "special_district", "state agencies": "state_agency" };
 /** Research files for one metro area; the others are named for their state's code. */
 const METROS: Record<string, string> = { dallas: "TX", denver: "CO", phoenix: "AZ" };
 const NAMES: Record<string, string> = { Phoenix: "City of Phoenix", Denver: "City and County of Denver", Dallas: "City of Dallas", Aurora: "City of Aurora" };
@@ -73,7 +73,7 @@ if (!folder || !docs.length) throw new Error("Give the research folder and at le
  * it goes. Texas's PDFs print a wide space as "AA", which goes too. */
 const PAGE_LINES = /^\f?(.*Page \d+ of \d+|\s*(Page )?\d+|\s*(TITLE II - REVISED MUNICIPAL CODE|Chapter 20 - FINANCE|ARTICLE IV\. - CONTRACTS, PURCHASES AND CONVEYANCES|DIVISION 2\. PURCHASES)|Denver, Colorado, Code of Ordinances.*|\(Supp\. No\. .*\))\s*$/gm;
 /** Printed in columns, so its layout would run them together. */
-const COLUMNS = /us-fta-circulars-notice/;
+const COLUMNS = /(^|\/)us-(2|23)-cfr-|us-fta-circulars-notice/;
 const pdfText = (file: string) => {
   const text = execFileSync("pdftotext", [...(COLUMNS.test(file) ? [] : ["-layout"]), file, "-"], { encoding: "utf8", maxBuffer: 1 << 26, stdio: ["ignore", "pipe", "ignore"] }).replace(PAGE_LINES, "");
   // Georgia prints a number beside every line of a bill.
@@ -129,7 +129,7 @@ for (const f of readdirSync(folder).filter((x) => x.endsWith(".json") && x !== "
     const r = { ...raw, ...edit };
     if (seen.has(r.id)) bad.push(`${r.id}: used twice`);
     seen.add(r.id);
-    const at = r.gov.match(/^(.+?)(?: (cities|counties|schools|water districts|state agencies))?$/)!;
+    const at = r.gov.match(/^(.+?)(?: (cities|counties|schools|water districts|special districts|state agencies))?$/)!;
     const wide = STATES[at[1]] ? at : null;
     const agency = NAMES[r.gov] ?? r.gov;
     const local = LOCAL_POLICIES.find((p) => p.agency === agency);

@@ -8322,7 +8322,7 @@
     "dated": "Read December 26, 2026"
    },
    "how": "official",
-   "asks": "How many quotes, and from what price, is in the State Board of Education’s rules (A.A.C. R7-2-1002 and following), which Agora hasn’t read."
+   "asks": "The Auditor General’s manual asks for three written quotes from $10,000. The State Board of Education’s own rules (A.A.C. R7-2-1002 and following) haven’t been read."
   },
   {
    "id": "az-sch-works",
@@ -9753,6 +9753,130 @@
     "label": "City of Scottsdale Procurement Code",
     "url": "https://ww2.scottsdaleaz.gov/Assets/ScottsdaleAZ/Purchasing/Procurement+Code.pdf",
     "dated": "May 10, 2023"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "az-sch-under10",
+   "state": "AZ",
+   "gov": null,
+   "entity": "school_district",
+   "use": "rule",
+   "path": "small",
+   "name": "School purchases under $10,000",
+   "covers": "A school district needs no quotes for a purchase under $10,000. It uses reasonable judgment.",
+   "things": [],
+   "min": null,
+   "max": 9999.99,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "This doesn’t cover purchases from employees or board members, or with federal grant money.",
+     "quote": "Except for purchases from employees and governing board members and purchases using federal grant monies",
+     "cite": "VI-G-10"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "competitive purchasing is not required for purchases less than $10,000.",
+   "cite": "Uniform System of Financial Records, VI-G-10",
+   "source": {
+    "label": "Arizona Auditor General, Uniform System of Financial Records for Arizona School Districts",
+    "url": "https://www.azauditor.gov/sites/default/files/2026-06/USFR63025_0_0.pdf",
+    "dated": "Pages dated June 2019, in the 2026 edition"
+   },
+   "how": "official",
+   "asks": "The district’s own policy can be stricter."
+  },
+  {
+   "id": "az-sch-quotes3",
+   "state": "AZ",
+   "gov": null,
+   "entity": "school_district",
+   "use": "rule",
+   "path": "small",
+   "name": "School purchases from $10,000 to under $100,000",
+   "covers": "A school district gets written quotes from at least three vendors.",
+   "things": [],
+   "min": 10000,
+   "max": 99999.99,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Keep each vendor’s name, the person asked and the price. If three quotes couldn’t be had, keep the reasons.",
+     "quote": "If three written quotes were requested but could not be obtained, districts should document the vendors contacted and their reasons for not providing quotes",
+     "cite": "VI-G-10"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "The district should obtain written quotes from at least three vendors for purchases costing at least $10,000, and less than $100,000.",
+   "cite": "Uniform System of Financial Records, VI-G-9",
+   "source": {
+    "label": "Arizona Auditor General, Uniform System of Financial Records for Arizona School Districts",
+    "url": "https://www.azauditor.gov/sites/default/files/2026-06/USFR63025_0_0.pdf",
+    "dated": "Pages dated June 2019, in the 2026 edition"
+   },
+   "how": "official",
+   "asks": "The district’s own policy can be stricter."
+  },
+  {
+   "id": "az-sch-gsa",
+   "state": "AZ",
+   "gov": null,
+   "entity": "school_district",
+   "use": "rule",
+   "path": "federal",
+   "name": "Federal GSA contracts for schools",
+   "covers": "A school district can use a current General Services Administration contract, once its board finds in writing that it meets the law’s tests.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "The governing board finds in writing that the contract meets the law’s tests.",
+    "quote": "The governing board must determine in writing that all of the criteria listed in A.R.S. §15-213(K) apply to a GSA contract before authorizing purchases under the contract.",
+    "cite": "VI-G-10"
+   },
+   "papers": [],
+   "quote": "Districts may also use current General Services Administration (GSA) contracts if authorized by the governing board.",
+   "cite": "Uniform System of Financial Records, VI-G-10, citing A.R.S. 15-213(K)",
+   "source": {
+    "label": "Arizona Auditor General, Uniform System of Financial Records for Arizona School Districts",
+    "url": "https://www.azauditor.gov/sites/default/files/2026-06/USFR63025_0_0.pdf",
+    "dated": "Pages dated June 2019, in the 2026 edition"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "az-sch-nonprofit",
+   "state": "AZ",
+   "gov": null,
+   "entity": "school_district",
+   "use": "rule",
+   "path": "preference",
+   "name": "Correctional industries and disability nonprofits, for schools",
+   "covers": "A school district can buy from Arizona Correctional Industries, or a certified nonprofit that serves people with disabilities, without competition.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "districts may purchase from Arizona Correctional Industries or a certified nonprofit agency that serves individuals with disabilities without competitive purchasing.",
+   "cite": "Uniform System of Financial Records, VI-G-10",
+   "source": {
+    "label": "Arizona Auditor General, Uniform System of Financial Records for Arizona School Districts",
+    "url": "https://www.azauditor.gov/sites/default/files/2026-06/USFR63025_0_0.pdf",
+    "dated": "Pages dated June 2019, in the 2026 edition"
    },
    "how": "official",
    "asks": null
@@ -19195,9 +19319,9 @@
    "quote": "All political subdivisions and local public agencies of this state are authorized to adopt all or any part of this code and its accompanying rules.",
    "cite": "C.R.S. § 24-101-105(2)",
    "source": {
-    "label": "Colorado Revised Statutes, title 24",
-    "url": "https://content.leg.colorado.gov/sites/default/files/images/olls/crs2024-title-24.pdf",
-    "dated": "2024 edition"
+    "label": "Colorado Revised Statutes 2026, title 24",
+    "url": "https://olls.info/crs/crs2026-title-24.pdf",
+    "dated": "2026 edition"
    },
    "how": "official",
    "asks": "Check whether the local code or resolution adopts any part of the state code. Read in the 2024 edition; check for later amendments."
@@ -19239,9 +19363,9 @@
    "quote": "any public procurement unit may either participate in, sponsor, conduct, or administer a cooperative purchasing agreement for the procurement of any supplies, services, or construction",
    "cite": "C.R.S. § 24-110-201(1)",
    "source": {
-    "label": "Colorado Revised Statutes, title 24",
-    "url": "https://content.leg.colorado.gov/sites/default/files/images/olls/crs2024-title-24.pdf",
-    "dated": "2024 edition"
+    "label": "Colorado Revised Statutes 2026, title 24",
+    "url": "https://olls.info/crs/crs2026-title-24.pdf",
+    "dated": "2026 edition"
    },
    "how": "official",
    "asks": "The section on local governments (24-110-201(5)) names only supplies and services, and ties them to local rules, while this one also names construction. Get advice before using a co-op for construction. Read in the 2024 edition; check for later amendments."
@@ -19272,9 +19396,9 @@
    "quote": "A local public procurement unit may participate in, sponsor, conduct, or administer a cooperative purchasing agreement for the procurement of any supplies or services as permitted by the procurement code, ordinances, and rules of such local public procurement unit.",
    "cite": "C.R.S. § 24-110-201(5)",
    "source": {
-    "label": "Colorado Revised Statutes, title 24",
-    "url": "https://content.leg.colorado.gov/sites/default/files/images/olls/crs2024-title-24.pdf",
-    "dated": "2024 edition"
+    "label": "Colorado Revised Statutes 2026, title 24",
+    "url": "https://olls.info/crs/crs2026-title-24.pdf",
+    "dated": "2026 edition"
    },
    "how": "official",
    "asks": "Construction is not named here. Read in the 2024 edition; check for later amendments."
@@ -19310,9 +19434,9 @@
    "quote": "the public procurement unit that is participating in such agreement shall also be deemed to have complied with this code.",
    "cite": "C.R.S. § 24-110-207",
    "source": {
-    "label": "Colorado Revised Statutes, title 24",
-    "url": "https://content.leg.colorado.gov/sites/default/files/images/olls/crs2024-title-24.pdf",
-    "dated": "2024 edition"
+    "label": "Colorado Revised Statutes 2026, title 24",
+    "url": "https://olls.info/crs/crs2026-title-24.pdf",
+    "dated": "2026 edition"
    },
    "how": "official",
    "asks": "Read in the 2024 edition; check for later amendments."
@@ -19343,9 +19467,9 @@
    "quote": "Such cooperative purchasing may include, but is not limited to, joint or multiparty contracts between public procurement units and open-ended state public procurement unit contracts that are made available to local public procurement units.",
    "cite": "C.R.S. § 24-110-201(1)",
    "source": {
-    "label": "Colorado Revised Statutes, title 24",
-    "url": "https://content.leg.colorado.gov/sites/default/files/images/olls/crs2024-title-24.pdf",
-    "dated": "2024 edition"
+    "label": "Colorado Revised Statutes 2026, title 24",
+    "url": "https://olls.info/crs/crs2026-title-24.pdf",
+    "dated": "2026 edition"
    },
    "how": "official",
    "asks": "The law sets no dollar limit. The state's own sign-up terms and any user fee were not read; check each price agreement. Read in the 2024 edition; check for later amendments."
@@ -19376,9 +19500,9 @@
    "quote": "Any public procurement unit may sell to, acquire from, or use any supplies belonging to another public procurement unit or external procurement unit independent of the requirements of article 103 of this title 24.",
    "cite": "C.R.S. § 24-110-202",
    "source": {
-    "label": "Colorado Revised Statutes, title 24",
-    "url": "https://content.leg.colorado.gov/sites/default/files/images/olls/crs2024-title-24.pdf",
-    "dated": "2024 edition"
+    "label": "Colorado Revised Statutes 2026, title 24",
+    "url": "https://olls.info/crs/crs2026-title-24.pdf",
+    "dated": "2026 edition"
    },
    "how": "official",
    "asks": "It lifts the state code's bidding rules; a local code may still need its own exception. Read in the 2024 edition; check for later amendments."
@@ -19403,9 +19527,9 @@
    "quote": "Any public procurement unit may enter into an agreement, independent of the requirements of article 103 of this title 24, with any other public procurement unit or external procurement unit for the cooperative use of supplies or services",
    "cite": "C.R.S. § 24-110-203",
    "source": {
-    "label": "Colorado Revised Statutes, title 24",
-    "url": "https://content.leg.colorado.gov/sites/default/files/images/olls/crs2024-title-24.pdf",
-    "dated": "2024 edition"
+    "label": "Colorado Revised Statutes 2026, title 24",
+    "url": "https://olls.info/crs/crs2026-title-24.pdf",
+    "dated": "2026 edition"
    },
    "how": "official",
    "asks": "It lifts the state code's bidding rules; a local code may still need its own exception. Read in the 2024 edition; check for later amendments."
@@ -19433,9 +19557,9 @@
    "quote": "Any public procurement unit may enter into agreements for the common use or lease of warehousing facilities, capital equipment, and other facilities with another public procurement unit or an external procurement unit",
    "cite": "C.R.S. § 24-110-204",
    "source": {
-    "label": "Colorado Revised Statutes, title 24",
-    "url": "https://content.leg.colorado.gov/sites/default/files/images/olls/crs2024-title-24.pdf",
-    "dated": "2024 edition"
+    "label": "Colorado Revised Statutes 2026, title 24",
+    "url": "https://olls.info/crs/crs2026-title-24.pdf",
+    "dated": "2026 edition"
    },
    "how": "official",
    "asks": "Read in the 2024 edition; check for later amendments."
@@ -19481,9 +19605,9 @@
    "quote": "Governments may cooperate or contract with one another to provide any function, service, or facility lawfully authorized to each of the cooperating or contracting units",
    "cite": "C.R.S. § 29-1-203(1)",
    "source": {
-    "label": "Colorado Revised Statutes, title 29",
-    "url": "https://content.leg.colorado.gov/sites/default/files/images/olls/crs2024-title-29.pdf",
-    "dated": "2024 edition"
+    "label": "Colorado Revised Statutes 2026, title 29",
+    "url": "https://olls.info/crs/crs2026-title-29.pdf",
+    "dated": "2026 edition"
    },
    "how": "official",
    "asks": "The section says nothing about bidding, so it does not by itself excuse a purchase from a private company under the agreement. Read in the 2024 edition; check for later amendments."
@@ -19516,9 +19640,9 @@
    "quote": "The Colorado state patrol may receive moneys from a political subdivision or state agency for the procurement of law enforcement equipment suitable for counterdrug activities through the United States department of defense",
    "cite": "C.R.S. § 24-33.5-227(1)",
    "source": {
-    "label": "Colorado Revised Statutes, title 24",
-    "url": "https://content.leg.colorado.gov/sites/default/files/images/olls/crs2024-title-24.pdf",
-    "dated": "2024 edition"
+    "label": "Colorado Revised Statutes 2026, title 24",
+    "url": "https://olls.info/crs/crs2026-title-24.pdf",
+    "dated": "2026 edition"
    },
    "how": "official",
    "asks": "The law sets up how the money moves. It does not say the local government's own rules are met. Read in the 2024 edition; check for later amendments."
@@ -19625,9 +19749,9 @@
    "quote": "Competitive sealed bidding shall not be required for: (a) A state-funded public project for which the agency of local government receives no bids or for which all bids have been rejected;",
    "cite": "C.R.S. § 29-1-704(2)",
    "source": {
-    "label": "Colorado Revised Statutes, title 29",
-    "url": "https://content.leg.colorado.gov/sites/default/files/images/olls/crs2024-title-29.pdf",
-    "dated": "2024 edition"
+    "label": "Colorado Revised Statutes 2026, title 29",
+    "url": "https://olls.info/crs/crs2026-title-29.pdf",
+    "dated": "2026 edition"
    },
    "how": "official",
    "asks": "There is no co-op exception in this law. Routine upkeep is left out of its definition of a project. Read in the 2024 edition; check for later amendments."
@@ -19658,9 +19782,9 @@
    "quote": "Such agency of government itself may not undertake the proposed state-funded public project unless it shows the lowest and most responsive cost estimate.",
    "cite": "C.R.S. § 29-1-705(1)",
    "source": {
-    "label": "Colorado Revised Statutes, title 29",
-    "url": "https://content.leg.colorado.gov/sites/default/files/images/olls/crs2024-title-29.pdf",
-    "dated": "2024 edition"
+    "label": "Colorado Revised Statutes 2026, title 29",
+    "url": "https://olls.info/crs/crs2026-title-29.pdf",
+    "dated": "2026 edition"
    },
    "how": "official",
    "asks": "Read in the 2024 edition; check for later amendments."
@@ -19709,9 +19833,9 @@
    "quote": "Enter into an energy cost-savings contract with any architect, professional engineer, or other person experienced in the design and implementation of energy saving measures",
    "cite": "C.R.S. § 29-12.5-103(1)(a)",
    "source": {
-    "label": "Colorado Revised Statutes, title 29",
-    "url": "https://content.leg.colorado.gov/sites/default/files/images/olls/crs2024-title-29.pdf",
-    "dated": "2024 edition"
+    "label": "Colorado Revised Statutes 2026, title 29",
+    "url": "https://olls.info/crs/crs2026-title-29.pdf",
+    "dated": "2026 edition"
    },
    "how": "official",
    "asks": "The article sets no bidding procedure and does not say bidding is waived, so local bidding rules may still apply to choosing the company. Read in the 2024 edition; check for later amendments."
@@ -19747,9 +19871,9 @@
    "quote": "The purpose of this part 14 is to provide managerial control by the state over competitive negotiations for the acquisition of the professional services provided by architects, industrial hygienists, engineers, landscape architects, and land surveyors.",
    "cite": "C.R.S. § 24-30-1401",
    "source": {
-    "label": "Colorado Revised Statutes, title 24",
-    "url": "https://content.leg.colorado.gov/sites/default/files/images/olls/crs2024-title-24.pdf",
-    "dated": "2024 edition"
+    "label": "Colorado Revised Statutes 2026, title 24",
+    "url": "https://olls.info/crs/crs2026-title-24.pdf",
+    "dated": "2026 edition"
    },
    "how": "official",
    "asks": "The part's definitions speak of state agencies. Have counsel confirm it does not reach local governments. Read in the 2024 edition; check for later amendments."
@@ -19782,9 +19906,9 @@
    "quote": "This article shall not apply to any county, municipality, school district, special district, or political subdivision of the state",
    "cite": "C.R.S. § 24-92-104(3)",
    "source": {
-    "label": "Colorado Revised Statutes, title 24",
-    "url": "https://content.leg.colorado.gov/sites/default/files/images/olls/crs2024-title-24.pdf",
-    "dated": "2024 edition"
+    "label": "Colorado Revised Statutes 2026, title 24",
+    "url": "https://olls.info/crs/crs2026-title-24.pdf",
+    "dated": "2026 edition"
    },
    "how": "official",
    "asks": "See the separate records on city public improvements, county highway work and road-fund projects. Read in the 2024 edition; check for later amendments."
@@ -19828,9 +19952,9 @@
    "quote": "any agency may award an IPD contract for a public project under the provisions of this part 11 upon the determination by such agency that integrated project delivery represents a timely or cost-effective alternative",
    "cite": "C.R.S. § 30-20-1104(1)",
    "source": {
-    "label": "Colorado Revised Statutes, title 30",
-    "url": "https://content.leg.colorado.gov/sites/default/files/images/olls/crs2024-title-30.pdf",
-    "dated": "2024 edition"
+    "label": "Colorado Revised Statutes 2026, title 30",
+    "url": "https://olls.info/crs/crs2026-title-30.pdf",
+    "dated": "2026 edition"
    },
    "how": "official",
    "asks": "This replaces low-bid award. It does not remove competition. Read in the 2024 edition; check for later amendments."
@@ -19868,9 +19992,9 @@
    "quote": "any agency may award an IPD contract for a public project under the provisions of this part 13 upon the determination by such agency that integrated project delivery represents a timely or cost-effective alternative",
    "cite": "C.R.S. § 31-25-1304(1)",
    "source": {
-    "label": "Colorado Revised Statutes, title 31",
-    "url": "https://content.leg.colorado.gov/sites/default/files/images/olls/crs2024-title-31.pdf",
-    "dated": "2024 edition"
+    "label": "Colorado Revised Statutes 2026, title 31",
+    "url": "https://olls.info/crs/crs2026-title-31.pdf",
+    "dated": "2026 edition"
    },
    "how": "official",
    "asks": "This replaces low-bid award. It does not remove competition. Read in the 2024 edition; check for later amendments."
@@ -19909,9 +20033,9 @@
    "quote": "All work done by the city in the construction of works of public improvement of five thousand dollars or more shall be done by contract to the lowest responsible bidder on open bids after ample advertisement.",
    "cite": "C.R.S. § 31-15-712",
    "source": {
-    "label": "Colorado Revised Statutes, title 31",
-    "url": "https://content.leg.colorado.gov/sites/default/files/images/olls/crs2024-title-31.pdf",
-    "dated": "2024 edition"
+    "label": "Colorado Revised Statutes 2026, title 31",
+    "url": "https://olls.info/crs/crs2026-title-31.pdf",
+    "dated": "2026 edition"
    },
    "how": "official",
    "asks": "The bid duty starts at exactly $5,000. Home rule cities such as Aurora may set their own figure by charter or code; confirm which governs. The section speaks of cities, not towns. Read in the 2024 edition; check for later amendments."
@@ -19948,9 +20072,9 @@
    "quote": "If no bids are received or if, in the opinion of the city council, all bids received are too high, the city may enter into negotiations concerning the contract.",
    "cite": "C.R.S. § 31-15-712",
    "source": {
-    "label": "Colorado Revised Statutes, title 31",
-    "url": "https://content.leg.colorado.gov/sites/default/files/images/olls/crs2024-title-31.pdf",
-    "dated": "2024 edition"
+    "label": "Colorado Revised Statutes 2026, title 31",
+    "url": "https://olls.info/crs/crs2026-title-31.pdf",
+    "dated": "2026 edition"
    },
    "how": "official",
    "asks": "Home rule cities may have replaced this by charter or code. Read in the 2024 edition; check for later amendments."
@@ -19987,9 +20111,9 @@
    "quote": "30-11-109. Advertisement for bids on supplies. (Repealed) Source: L. 1893:",
    "cite": "C.R.S. § 30-11-109 (repealed)",
    "source": {
-    "label": "Colorado Revised Statutes, title 30",
-    "url": "https://content.leg.colorado.gov/sites/default/files/images/olls/crs2024-title-30.pdf",
-    "dated": "2024 edition"
+    "label": "Colorado Revised Statutes 2026, title 30",
+    "url": "https://olls.info/crs/crs2026-title-30.pdf",
+    "dated": "2026 edition"
    },
    "how": "official",
    "asks": "No other general supply-bidding law for counties was found in title 30, but the title was searched, not read end to end. Read in the 2024 edition; check for later amendments."
@@ -20032,9 +20156,9 @@
    "quote": "It is unlawful for any board of county commissioners of any county to accept any bid or make a purchase of any books, stationery, records, printing, lithographing, or other supplies for any officer of its county",
    "cite": "C.R.S. § 30-11-110",
    "source": {
-    "label": "Colorado Revised Statutes, title 30",
-    "url": "https://content.leg.colorado.gov/sites/default/files/images/olls/crs2024-title-30.pdf",
-    "dated": "2024 edition"
+    "label": "Colorado Revised Statutes 2026, title 30",
+    "url": "https://olls.info/crs/crs2026-title-30.pdf",
+    "dated": "2026 edition"
    },
    "how": "official",
    "asks": "It may reach co-op and out-of-state contract purchases of supplies too, since it covers any purchase, not just bids. Ask the county attorney. Read in the 2024 edition; check for later amendments."
@@ -20141,9 +20265,9 @@
    "quote": "if it be determined by the board that the bids are too high or that the proposed improvement can be made by the county for less than the bid of the lowest reliable and responsible bidder",
    "cite": "C.R.S. § 30-20-622(1)",
    "source": {
-    "label": "Colorado Revised Statutes, title 30",
-    "url": "https://content.leg.colorado.gov/sites/default/files/images/olls/crs2024-title-30.pdf",
-    "dated": "2024 edition"
+    "label": "Colorado Revised Statutes 2026, title 30",
+    "url": "https://olls.info/crs/crs2026-title-30.pdf",
+    "dated": "2026 edition"
    },
    "how": "official",
    "asks": "Read in the 2024 edition; check for later amendments."
@@ -20187,9 +20311,9 @@
    "quote": "a resident bidder shall be allowed a preference against a nonresident bidder from a state or foreign country equal to the preference given or required by the state or foreign country in which the nonresident bidder is a resident.",
    "cite": "C.R.S. § 24-103-908(2)(a)",
    "source": {
-    "label": "Colorado Revised Statutes, title 24",
-    "url": "https://content.leg.colorado.gov/sites/default/files/images/olls/crs2024-title-24.pdf",
-    "dated": "2024 edition"
+    "label": "Colorado Revised Statutes 2026, title 24",
+    "url": "https://olls.info/crs/crs2026-title-24.pdf",
+    "dated": "2026 edition"
    },
    "how": "official",
    "asks": "A preference inside a bid, not a way to skip one. The preference on goods (§ 24-103-906) is titled \"state contracts\". Read in the 2024 edition; check for later amendments."
@@ -20306,9 +20430,9 @@
    "quote": "The public entity shall pay at least ninety-five percent of the calculated value of completed work.",
    "cite": "C.R.S. § 24-91-103(1)(a)",
    "source": {
-    "label": "Colorado Revised Statutes, title 24",
-    "url": "https://content.leg.colorado.gov/sites/default/files/images/olls/crs2024-title-24.pdf",
-    "dated": "2024 edition"
+    "label": "Colorado Revised Statutes 2026, title 24",
+    "url": "https://olls.info/crs/crs2026-title-24.pdf",
+    "dated": "2026 edition"
    },
    "how": "official",
    "asks": "A duty that applies however the contract was awarded. Read in the 2024 edition; check for later amendments."
@@ -20339,9 +20463,9 @@
    "quote": "Public officers and local government officials shall not be purchasers at any sale or vendors at any purchase made by them in their official capacity.",
    "cite": "C.R.S. § 24-18-202",
    "source": {
-    "label": "Colorado Revised Statutes, title 24",
-    "url": "https://content.leg.colorado.gov/sites/default/files/images/olls/crs2024-title-24.pdf",
-    "dated": "2024 edition"
+    "label": "Colorado Revised Statutes 2026, title 24",
+    "url": "https://olls.info/crs/crs2026-title-24.pdf",
+    "dated": "2026 edition"
    },
    "how": "official",
    "asks": "A limit on every route, not a route. Read in the 2024 edition; check for later amendments."
@@ -20575,9 +20699,9 @@
    "quote": "including procedures for competitive bidding in the purchase of goods and services, except professional services, for the district",
    "cite": "C.R.S. § 22-32-109(1)(b)",
    "source": {
-    "label": "Colorado Revised Statutes 2024, title 22, as published by the state",
-    "url": "https://content.leg.colorado.gov/sites/default/files/images/olls/crs2024-title-22.pdf",
-    "dated": "2024 edition, read December 26, 2026"
+    "label": "Colorado Revised Statutes 2026, title 22",
+    "url": "https://olls.info/crs/crs2026-title-22.pdf",
+    "dated": "2026 edition"
    },
    "how": "official",
    "asks": null
@@ -20607,9 +20731,9 @@
    "quote": "goods and services, except professional services",
    "cite": "C.R.S. § 22-32-109(1)(b)",
    "source": {
-    "label": "Colorado Revised Statutes 2024, title 22, as published by the state",
-    "url": "https://content.leg.colorado.gov/sites/default/files/images/olls/crs2024-title-22.pdf",
-    "dated": "2024 edition, read December 26, 2026"
+    "label": "Colorado Revised Statutes 2026, title 22",
+    "url": "https://olls.info/crs/crs2026-title-22.pdf",
+    "dated": "2026 edition"
    },
    "how": "official",
    "asks": "The board’s own policy may still ask for proposals."
@@ -21367,6 +21491,70 @@
    "asks": null
   },
   {
+   "id": "co-sd-works",
+   "state": "CO",
+   "gov": null,
+   "entity": "special_district",
+   "use": "rule",
+   "path": "small",
+   "name": "Special district building work under $120,000",
+   "covers": "A special district can hire building work, or buy material for it, under $120,000 without publishing a notice for bids. The figure rises with inflation from July 1, 2028.",
+   "things": [
+    "construction"
+   ],
+   "min": null,
+   "max": 119999.99,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The district can reject every bid and do the work itself if that costs less.",
+     "quote": "if it appears that the special district can perform the work or secure material for less than the lowest bid, it may proceed to do so.",
+     "cite": "32-1-1001(1)(d)(I)"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "a notice shall be published for bids on all construction contracts for work or material, or both, involving an expense of one hundred twenty thousand dollars or more of public money.",
+   "cite": "C.R.S. § 32-1-1001(1)(d)(I)",
+   "source": {
+    "label": "Colorado Revised Statutes 2026, title 32",
+    "url": "https://olls.info/crs/crs2026-title-32.pdf",
+    "dated": "2026 edition"
+   },
+   "how": "official",
+   "asks": "The law speaks only of construction. For goods and services, ask the district for its own rules."
+  },
+  {
+   "id": "co-sd-state",
+   "state": "CO",
+   "gov": null,
+   "entity": "special_district",
+   "use": "rule",
+   "path": "state",
+   "name": "Through the state purchasing program",
+   "covers": "A special district needs no bid notice on building work it buys through the state purchasing program, or that another government helps pay for.",
+   "things": [
+    "construction"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Except in cases in which a special district will receive aid from a governmental agency or purchase through the state purchasing program, a notice shall be published for bids",
+   "cite": "C.R.S. § 32-1-1001(1)(d)(I)",
+   "source": {
+    "label": "Colorado Revised Statutes 2026, title 32",
+    "url": "https://olls.info/crs/crs2026-title-32.pdf",
+    "dated": "2026 edition"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
    "id": "ct-small",
    "state": "CT",
    "gov": null,
@@ -21568,6 +21756,749 @@
    },
    "how": "official",
    "asks": null
+  },
+  {
+   "id": "wdc-small",
+   "state": "DC",
+   "gov": null,
+   "entity": null,
+   "use": "rule",
+   "path": "small",
+   "name": "Up to $10,000, no competition",
+   "covers": "The Chief Procurement Officer may set a level, up to $10,000, below which one vendor is enough.",
+   "things": [],
+   "min": null,
+   "max": 10000,
+   "only": "Up to the level the Chief Procurement Officer has set, which may be lower",
+   "conditions": [],
+   "limits": [
+    {
+     "text": "Splitting a purchase to stay under the limit is barred.",
+     "quote": "Procurement requirements shall not be parceled, split, divided, or purchased over a period of time to avoid the $100,000 limitation",
+     "cite": "Sec. 407(b)"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "A noncompetitive process for entering into contracts under a dollar threshold established by the CPO not to exceed $10,000",
+   "cite": "Sec. 407(a)(2), D.C. Code 2-354.07",
+   "source": {
+    "label": "District of Columbia Procurement Practices Reform Act of 2010, as enacted",
+    "url": "https://ocp.dc.gov/sites/default/files/dc/sites/ocp/publication/attachments/PPRA.pdf",
+    "dated": "Enacted 2011"
+   },
+   "how": "official",
+   "asks": "Read from the act as passed. The Mayor's 2026 bill to change it still describes the $100,000 and $10,000 figures as the law in force. The level the officer has actually set was not found."
+  },
+  {
+   "id": "wdc-quotes",
+   "state": "DC",
+   "gov": null,
+   "entity": null,
+   "use": "rule",
+   "path": "small",
+   "name": "Up to $100,000, several vendors",
+   "covers": "Goods and services of $100,000 or less, by asking more than one vendor.",
+   "things": [],
+   "min": null,
+   "max": 100000,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Ask more than one vendor.",
+     "quote": "solicitation of contracts or orders from multiple vendors",
+     "cite": "Sec. 407(a)(1)"
+    }
+   ],
+   "limits": [
+    {
+     "text": "Splitting a purchase to stay under the limit is barred.",
+     "quote": "Procurement requirements shall not be parceled, split, divided, or purchased over a period of time to avoid the $100,000 limitation",
+     "cite": "Sec. 407(b)"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "The CPO may establish a streamlined process for entering into contracts for goods and services not exceeding $100,000.",
+   "cite": "Sec. 407(a), D.C. Code 2-354.07",
+   "source": {
+    "label": "District of Columbia Procurement Practices Reform Act of 2010, as enacted",
+    "url": "https://ocp.dc.gov/sites/default/files/dc/sites/ocp/publication/attachments/PPRA.pdf",
+    "dated": "Enacted 2011"
+   },
+   "how": "official",
+   "asks": "Read from the act as passed. The Mayor's 2026 bill to change it still describes the $100,000 and $10,000 figures as the law in force. The act does not say how many vendors."
+  },
+  {
+   "id": "wdc-sole",
+   "state": "DC",
+   "gov": null,
+   "entity": null,
+   "use": "rule",
+   "path": "sole_source",
+   "name": "Only one source",
+   "covers": "A good or service that only one source can supply.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Post notice at least 10 days before award.",
+     "quote": "Notice of intent to enter into a sole source contract shall be posted on the Internet at least 10 days prior to award.",
+     "cite": "Sec. 404(c)"
+    }
+   ],
+   "limits": [],
+   "approver": {
+    "text": "The Chief Procurement Officer signs written findings.",
+    "quote": "The CPO shall make a determination and findings justifying the sole source procurement.",
+    "cite": "Sec. 404(b)"
+   },
+   "papers": [],
+   "quote": "A contract may be awarded through noncompetitive negotiations when there is only one source for the required good or service.",
+   "cite": "Sec. 404(a), D.C. Code 2-354.04",
+   "source": {
+    "label": "District of Columbia Procurement Practices Reform Act of 2010, as enacted",
+    "url": "https://ocp.dc.gov/sites/default/files/dc/sites/ocp/publication/attachments/PPRA.pdf",
+    "dated": "Enacted 2011"
+   },
+   "how": "official",
+   "asks": "Read from the act as passed in 2011. Check the current D.C. Code for later changes."
+  },
+  {
+   "id": "wdc-emergency",
+   "state": "DC",
+   "gov": null,
+   "entity": null,
+   "use": "rule",
+   "path": "emergency",
+   "name": "Emergency",
+   "covers": "An imminent threat to health, welfare, property or safety, or a serious disruption to an agency.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Get as much competition as is practicable.",
+     "quote": "Emergency procurements shall be made with as much competition as is practicable under the circumstances",
+     "cite": "Sec. 405(b)"
+    }
+   ],
+   "limits": [
+    {
+     "text": "90 days, or 120 where the good or service takes longer than 90 to develop.",
+     "quote": "Emergency procurement procedures shall not be used for contracts exceeding 90 days",
+     "cite": "Sec. 405(d)"
+    }
+   ],
+   "approver": {
+    "text": "The Chief Procurement Officer signs written findings.",
+    "quote": "The CPO shall make a determination and findings justifying the emergency procurement.",
+    "cite": "Sec. 405(e)"
+   },
+   "papers": [
+    {
+     "text": "Post the findings and the contract within 7 days of award.",
+     "quote": "Notice of all emergency procurements shall be made available on the Internet no more than 7 days after the contract is awarded.",
+     "cite": "Sec. 405(f)"
+    }
+   ],
+   "quote": "When there is an imminent threat to the public health, welfare, property, or safety",
+   "cite": "Sec. 405(a)(1), D.C. Code 2-354.05",
+   "source": {
+    "label": "District of Columbia Procurement Practices Reform Act of 2010, as enacted",
+    "url": "https://ocp.dc.gov/sites/default/files/dc/sites/ocp/publication/attachments/PPRA.pdf",
+    "dated": "Enacted 2011"
+   },
+   "how": "official",
+   "asks": "Read from the act as passed in 2011. Check the current D.C. Code for later changes."
+  },
+  {
+   "id": "wdc-coop",
+   "state": "DC",
+   "gov": null,
+   "entity": null,
+   "use": "rule",
+   "path": "coop",
+   "name": "Cooperative purchasing",
+   "covers": "A contract bought through a cooperative purchasing agreement.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "The Chief Procurement Officer, or someone the officer names, authorizes it first.",
+    "quote": "An agency shall not enter into or participate in a cooperative purchasing agreement unless that participation is authorized by the CPO or a designee",
+    "cite": "Sec. 411(c)"
+   },
+   "papers": [],
+   "quote": "The CPO may, and is encouraged to, participate in, sponsor, conduct, or administer cooperative purchasing agreements for the procurement of goods, services, or construction.",
+   "cite": "Sec. 411(a), D.C. Code 2-354.11",
+   "source": {
+    "label": "District of Columbia Procurement Practices Reform Act of 2010, as enacted",
+    "url": "https://ocp.dc.gov/sites/default/files/dc/sites/ocp/publication/attachments/PPRA.pdf",
+    "dated": "Enacted 2011"
+   },
+   "how": "official",
+   "asks": "Read from the act as passed in 2011. Check the current D.C. Code for later changes."
+  },
+  {
+   "id": "wdc-gsa",
+   "state": "DC",
+   "gov": null,
+   "entity": null,
+   "use": "rule",
+   "path": "piggyback",
+   "name": "Federal GSA schedules",
+   "covers": "Goods or services on a General Services Administration schedule.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The price must be shown to be reasonable.",
+     "quote": "The CPO shall ensure that the price of any contract entered into under subsection (a) of this section is reasonable.",
+     "cite": "Sec. 410(b)"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "The CPO may procure goods or services through a General Services Administration schedule pursuant to 40 U.S.C.",
+   "cite": "Sec. 410(a), D.C. Code 2-354.10",
+   "source": {
+    "label": "District of Columbia Procurement Practices Reform Act of 2010, as enacted",
+    "url": "https://ocp.dc.gov/sites/default/files/dc/sites/ocp/publication/attachments/PPRA.pdf",
+    "dated": "Enacted 2011"
+   },
+   "how": "official",
+   "asks": "Read from the act as passed in 2011. Check the current D.C. Code for later changes."
+  },
+  {
+   "id": "wdc-dcss",
+   "state": "DC",
+   "gov": null,
+   "entity": null,
+   "use": "rule",
+   "path": "state",
+   "name": "D.C. Supply Schedule",
+   "covers": "Contracts already awarded to certified local businesses under the D.C. Supply Schedule.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "There is established a District of Columbia Supply Schedule program under which contracts may be awarded to certified business enterprises.",
+   "cite": "Sec. 412(a), D.C. Code 2-354.12",
+   "source": {
+    "label": "District of Columbia Procurement Practices Reform Act of 2010, as enacted",
+    "url": "https://ocp.dc.gov/sites/default/files/dc/sites/ocp/publication/attachments/PPRA.pdf",
+    "dated": "Enacted 2011"
+   },
+   "how": "official",
+   "asks": "Read from the act as passed in 2011. Check the current D.C. Code for later changes."
+  },
+  {
+   "id": "wdc-human",
+   "state": "DC",
+   "gov": null,
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Human care services",
+   "covers": "Human care services bought at a unit rate, a rate set by rule, or as needs arise.",
+   "things": [
+    "human care services"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Publish a request for qualifications first.",
+     "quote": "If a human care agreement for a human care service is to be awarded, the CPO shall publish a request for qualifications",
+     "cite": "Sec. 406(b)"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "the CPO may award a human care agreement for a human care service if the human care service to be provided is:",
+   "cite": "Sec. 406(a), D.C. Code 2-354.06",
+   "source": {
+    "label": "District of Columbia Procurement Practices Reform Act of 2010, as enacted",
+    "url": "https://ocp.dc.gov/sites/default/files/dc/sites/ocp/publication/attachments/PPRA.pdf",
+    "dated": "Enacted 2011"
+   },
+   "how": "official",
+   "asks": "Read from the act as passed in 2011. Check the current D.C. Code for later changes."
+  },
+  {
+   "id": "wdc-ex-art",
+   "state": "DC",
+   "gov": null,
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Art and artistic services",
+   "covers": "Art and artistic services, without competition.",
+   "things": [
+    "artwork",
+    "artistic services"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Artistic services or works of art",
+   "cite": "Sec. 413(1), D.C. Code 2-354.13",
+   "source": {
+    "label": "District of Columbia Procurement Practices Reform Act of 2010, as enacted",
+    "url": "https://ocp.dc.gov/sites/default/files/dc/sites/ocp/publication/attachments/PPRA.pdf",
+    "dated": "Enacted 2011"
+   },
+   "how": "official",
+   "asks": "Read from the act as passed in 2011. Check the current D.C. Code for later changes."
+  },
+  {
+   "id": "wdc-ex-legal",
+   "state": "DC",
+   "gov": null,
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Legal and negotiation services",
+   "covers": "Legal and negotiation services, without competition.",
+   "things": [
+    "attorneys",
+    "legal services",
+    "mediators",
+    "expert witnesses"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Legal services or negotiation services in connection with proceedings before administrative agencies or state or federal courts, including experts, attorneys, and mediators",
+   "cite": "Sec. 413(3), D.C. Code 2-354.13",
+   "source": {
+    "label": "District of Columbia Procurement Practices Reform Act of 2010, as enacted",
+    "url": "https://ocp.dc.gov/sites/default/files/dc/sites/ocp/publication/attachments/PPRA.pdf",
+    "dated": "Enacted 2011"
+   },
+   "how": "official",
+   "asks": "Read from the act as passed in 2011. Check the current D.C. Code for later changes."
+  },
+  {
+   "id": "wdc-ex-copyright",
+   "state": "DC",
+   "gov": null,
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Copyrighted and patented materials",
+   "covers": "Copyrighted and patented materials, without competition.",
+   "things": [
+    "books",
+    "maps",
+    "testing materials",
+    "instructional materials",
+    "copyrighted material"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Buy directly from the owner of the copyright or patent.",
+     "quote": "provided, that the materials are purchased directly from the owner of the copyright or patent",
+     "cite": "Sec. 413(4)"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Copyrighted or patented materials, including technical pamphlets, published books, maps, and testing or instructional materials",
+   "cite": "Sec. 413(4), D.C. Code 2-354.13",
+   "source": {
+    "label": "District of Columbia Procurement Practices Reform Act of 2010, as enacted",
+    "url": "https://ocp.dc.gov/sites/default/files/dc/sites/ocp/publication/attachments/PPRA.pdf",
+    "dated": "Enacted 2011"
+   },
+   "how": "official",
+   "asks": "Read from the act as passed in 2011. Check the current D.C. Code for later changes."
+  },
+  {
+   "id": "wdc-ex-members",
+   "state": "DC",
+   "gov": null,
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Trade and professional memberships",
+   "covers": "Trade and professional memberships, without competition.",
+   "things": [
+    "memberships"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Memberships in trade or professional organizations",
+   "cite": "Sec. 413(5), D.C. Code 2-354.13",
+   "source": {
+    "label": "District of Columbia Procurement Practices Reform Act of 2010, as enacted",
+    "url": "https://ocp.dc.gov/sites/default/files/dc/sites/ocp/publication/attachments/PPRA.pdf",
+    "dated": "Enacted 2011"
+   },
+   "how": "official",
+   "asks": "Read from the act as passed in 2011. Check the current D.C. Code for later changes."
+  },
+  {
+   "id": "wdc-ex-entertain",
+   "state": "DC",
+   "gov": null,
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Entertainers",
+   "covers": "Entertainers, without competition.",
+   "things": [
+    "entertainers"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Entertainers;",
+   "cite": "Sec. 413(6), D.C. Code 2-354.13",
+   "source": {
+    "label": "District of Columbia Procurement Practices Reform Act of 2010, as enacted",
+    "url": "https://ocp.dc.gov/sites/default/files/dc/sites/ocp/publication/attachments/PPRA.pdf",
+    "dated": "Enacted 2011"
+   },
+   "how": "official",
+   "asks": "Read from the act as passed in 2011. Check the current D.C. Code for later changes."
+  },
+  {
+   "id": "wdc-ex-training",
+   "state": "DC",
+   "gov": null,
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Seminars and training for employees",
+   "covers": "Seminars and training for employees, without competition.",
+   "things": [
+    "training",
+    "seminars"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Job-related seminars and training for District employees",
+   "cite": "Sec. 413(7), D.C. Code 2-354.13",
+   "source": {
+    "label": "District of Columbia Procurement Practices Reform Act of 2010, as enacted",
+    "url": "https://ocp.dc.gov/sites/default/files/dc/sites/ocp/publication/attachments/PPRA.pdf",
+    "dated": "Enacted 2011"
+   },
+   "how": "official",
+   "asks": "Read from the act as passed in 2011. Check the current D.C. Code for later changes."
+  },
+  {
+   "id": "wdc-ex-software",
+   "state": "DC",
+   "gov": null,
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Support for software only its maker can support",
+   "covers": "Support for software only its maker can support, without competition.",
+   "things": [
+    "software maintenance",
+    "software support"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Maintenance and support of existing software and technology to the extent that the creator of the intellectual property is still protected and is the only source",
+   "cite": "Sec. 413(8), D.C. Code 2-354.13",
+   "source": {
+    "label": "District of Columbia Procurement Practices Reform Act of 2010, as enacted",
+    "url": "https://ocp.dc.gov/sites/default/files/dc/sites/ocp/publication/attachments/PPRA.pdf",
+    "dated": "Enacted 2011"
+   },
+   "how": "official",
+   "asks": "Read from the act as passed in 2011. Check the current D.C. Code for later changes."
+  },
+  {
+   "id": "wdc-ex-transit",
+   "state": "DC",
+   "gov": null,
+   "entity": null,
+   "use": "money",
+   "path": "exempt",
+   "name": "Transit cards and passes",
+   "covers": "Transit cards and passes, without competition.",
+   "things": [
+    "transit passes",
+    "farecards"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Public transit farecards, passes, and tokens",
+   "cite": "Sec. 413(9), D.C. Code 2-354.13",
+   "source": {
+    "label": "District of Columbia Procurement Practices Reform Act of 2010, as enacted",
+    "url": "https://ocp.dc.gov/sites/default/files/dc/sites/ocp/publication/attachments/PPRA.pdf",
+    "dated": "Enacted 2011"
+   },
+   "how": "official",
+   "asks": "Read from the act as passed in 2011. Check the current D.C. Code for later changes."
+  },
+  {
+   "id": "wdc-ex-public",
+   "state": "DC",
+   "gov": null,
+   "entity": null,
+   "use": "rule",
+   "path": "interlocal",
+   "name": "Goods or services from another public body",
+   "covers": "Goods or services from another public body, without competition.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Personal property or services provided by another public entity, agency, or authority",
+   "cite": "Sec. 413(10), D.C. Code 2-354.13",
+   "source": {
+    "label": "District of Columbia Procurement Practices Reform Act of 2010, as enacted",
+    "url": "https://ocp.dc.gov/sites/default/files/dc/sites/ocp/publication/attachments/PPRA.pdf",
+    "dated": "Enacted 2011"
+   },
+   "how": "official",
+   "asks": "Read from the act as passed in 2011. Check the current D.C. Code for later changes."
+  },
+  {
+   "id": "wdc-ex-postage",
+   "state": "DC",
+   "gov": null,
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Postage",
+   "covers": "Postage, without competition.",
+   "things": [
+    "postage"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Postage;",
+   "cite": "Sec. 413(11), D.C. Code 2-354.13",
+   "source": {
+    "label": "District of Columbia Procurement Practices Reform Act of 2010, as enacted",
+    "url": "https://ocp.dc.gov/sites/default/files/dc/sites/ocp/publication/attachments/PPRA.pdf",
+    "dated": "Enacted 2011"
+   },
+   "how": "official",
+   "asks": "Read from the act as passed in 2011. Check the current D.C. Code for later changes."
+  },
+  {
+   "id": "wdc-ex-ads",
+   "state": "DC",
+   "gov": null,
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Advertising",
+   "covers": "Advertising, without competition.",
+   "things": [
+    "advertising"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Buy directly from the media outlet.",
+     "quote": "provided, that they are purchased directly from the media outlet",
+     "cite": "Sec. 413(12)"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Purchases of advertising in all media, including electronic, print, radio, and television",
+   "cite": "Sec. 413(12), D.C. Code 2-354.13",
+   "source": {
+    "label": "District of Columbia Procurement Practices Reform Act of 2010, as enacted",
+    "url": "https://ocp.dc.gov/sites/default/files/dc/sites/ocp/publication/attachments/PPRA.pdf",
+    "dated": "Enacted 2011"
+   },
+   "how": "official",
+   "asks": "Read from the act as passed in 2011. Check the current D.C. Code for later changes."
+  },
+  {
+   "id": "wdc-ex-fairs",
+   "state": "DC",
+   "gov": null,
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Trade and career fairs",
+   "covers": "Trade and career fairs, without competition.",
+   "things": [
+    "trade fairs",
+    "career fairs"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Trade and career fairs for District employees",
+   "cite": "Sec. 413(13), D.C. Code 2-354.13",
+   "source": {
+    "label": "District of Columbia Procurement Practices Reform Act of 2010, as enacted",
+    "url": "https://ocp.dc.gov/sites/default/files/dc/sites/ocp/publication/attachments/PPRA.pdf",
+    "dated": "Enacted 2011"
+   },
+   "how": "official",
+   "asks": "Read from the act as passed in 2011. Check the current D.C. Code for later changes."
+  },
+  {
+   "id": "wdc-ex-venues",
+   "state": "DC",
+   "gov": null,
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Special event venues",
+   "covers": "Special event venues, without competition.",
+   "things": [
+    "event venues"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Special event venues and related services as dictated by the establishment",
+   "cite": "Sec. 413(14), D.C. Code 2-354.13",
+   "source": {
+    "label": "District of Columbia Procurement Practices Reform Act of 2010, as enacted",
+    "url": "https://ocp.dc.gov/sites/default/files/dc/sites/ocp/publication/attachments/PPRA.pdf",
+    "dated": "Enacted 2011"
+   },
+   "how": "official",
+   "asks": "Read from the act as passed in 2011. Check the current D.C. Code for later changes."
+  },
+  {
+   "id": "wdc-ex-subs",
+   "state": "DC",
+   "gov": null,
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Subscriptions",
+   "covers": "Subscriptions, without competition.",
+   "things": [
+    "subscriptions",
+    "periodicals",
+    "newspapers"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Subscriptions for periodicals and newspapers",
+   "cite": "Sec. 413(15), D.C. Code 2-354.13",
+   "source": {
+    "label": "District of Columbia Procurement Practices Reform Act of 2010, as enacted",
+    "url": "https://ocp.dc.gov/sites/default/files/dc/sites/ocp/publication/attachments/PPRA.pdf",
+    "dated": "Enacted 2011"
+   },
+   "how": "official",
+   "asks": "Read from the act as passed in 2011. Check the current D.C. Code for later changes."
+  },
+  {
+   "id": "wdc-ex-tickets",
+   "state": "DC",
+   "gov": null,
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Event tickets",
+   "covers": "Event tickets, without competition.",
+   "things": [
+    "event tickets"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Ticket purchases for special events, tourist attractions, and amusement parks",
+   "cite": "Sec. 413(16), D.C. Code 2-354.13",
+   "source": {
+    "label": "District of Columbia Procurement Practices Reform Act of 2010, as enacted",
+    "url": "https://ocp.dc.gov/sites/default/files/dc/sites/ocp/publication/attachments/PPRA.pdf",
+    "dated": "Enacted 2011"
+   },
+   "how": "official",
+   "asks": "Read from the act as passed in 2011. Check the current D.C. Code for later changes."
   },
   {
    "id": "dek-professional",
@@ -56878,6 +57809,403 @@
    "asks": "The amount changes every January. The sections of the Public School Code themselves weren’t read, only the state’s notice of the amounts."
   },
   {
+   "id": "prm-quotes",
+   "state": "PR",
+   "gov": null,
+   "entity": "municipality",
+   "use": "rule",
+   "path": "small",
+   "name": "Up to $100,000, three quotes",
+   "covers": "A year's purchases of goods or services of $100,000 or less, on three quotes.",
+   "things": [],
+   "min": null,
+   "max": 100000,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Ask at least three bidders. Fewer replies are enough if the efforts are documented.",
+     "quote": "de tres (3), podrán realizar la compra considerando las cotizaciones obtenidas.",
+     "cite": "Parte III, Sección 1(1)"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "excedan de cien mil ($100,000) dólares y toda construcción, obra o mejora pública",
+   "cite": "Capítulo VIII, Parte III, Sección 1",
+   "source": {
+    "label": "Puerto Rico Reglamento 8873, municipal administration",
+    "url": "https://docs.pr.gov/files/OGP/Website_OGP/Documentos-Gerencia-Municipal/Reglamento-para-la%20Administracion-Municipal-de-2016-OCAM.pdf",
+    "dated": "December 19, 2016"
+   },
+   "how": "official",
+   "asks": "From the 2016 regulation. Check it against the current Municipal Code, which Agora has not read. The document is in Spanish."
+  },
+  {
+   "id": "prm-works",
+   "state": "PR",
+   "gov": null,
+   "entity": "municipality",
+   "use": "rule",
+   "path": "small",
+   "name": "Construction up to $200,000, three quotes",
+   "covers": "Construction or public works of $200,000 or less in total, on three quotes.",
+   "things": [
+    "construction",
+    "public works"
+   ],
+   "min": null,
+   "max": 200000,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "cuyo costo total no exceda de doscientos mil ($200,000) dólares.",
+   "cite": "Capítulo VIII, Parte III, Sección 1",
+   "source": {
+    "label": "Puerto Rico Reglamento 8873, municipal administration",
+    "url": "https://docs.pr.gov/files/OGP/Website_OGP/Documentos-Gerencia-Municipal/Reglamento-para-la%20Administracion-Municipal-de-2016-OCAM.pdf",
+    "dated": "December 19, 2016"
+   },
+   "how": "official",
+   "asks": "From the 2016 regulation. Check it against the current Municipal Code, which Agora has not read. The document is in Spanish."
+  },
+  {
+   "id": "prm-urgent",
+   "state": "PR",
+   "gov": null,
+   "entity": "municipality",
+   "use": "rule",
+   "path": "emergency",
+   "name": "Urgent equipment or materials up to $150,000",
+   "covers": "Equipment or materials for an urgent situation the mayor has declared, up to $150,000.",
+   "things": [],
+   "min": null,
+   "max": 150000,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "The mayor declares it by executive order, or the municipality by ordinance.",
+    "quote": "de urgencia decretadas por el Alcalde mediante Orden Ejecutiva u Ordenanza Municipal",
+    "cite": "Parte II, Sección 1"
+   },
+   "papers": [],
+   "quote": "hasta un máximo de ciento cincuenta mil ($150,000) dólares para atender situaciones de urgencia decretadas por el Alcalde",
+   "cite": "Capítulo VIII, Parte II, Sección 1",
+   "source": {
+    "label": "Puerto Rico Reglamento 8873, municipal administration",
+    "url": "https://docs.pr.gov/files/OGP/Website_OGP/Documentos-Gerencia-Municipal/Reglamento-para-la%20Administracion-Municipal-de-2016-OCAM.pdf",
+    "dated": "December 19, 2016"
+   },
+   "how": "official",
+   "asks": "From the 2016 regulation. Check it against the current Municipal Code, which Agora has not read. The document is in Spanish."
+  },
+  {
+   "id": "prm-emergency",
+   "state": "PR",
+   "gov": null,
+   "entity": "municipality",
+   "use": "rule",
+   "path": "emergency",
+   "name": "Emergency, any amount",
+   "covers": "In an emergency, with no dollar limit.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [
+    {
+     "text": "Write down why no public bid was held.",
+     "quote": "documentar por escrito las razones que justifican no celebrar la subasta pública",
+     "cite": "Parte II, Sección 1"
+    }
+   ],
+   "quote": "no existirá tope para la adquisición o servicio, pero el municipio deberá documentar por escrito las razones que justifican no celebrar la subasta pública.",
+   "cite": "Capítulo VIII, Parte II, Sección 1",
+   "source": {
+    "label": "Puerto Rico Reglamento 8873, municipal administration",
+    "url": "https://docs.pr.gov/files/OGP/Website_OGP/Documentos-Gerencia-Municipal/Reglamento-para-la%20Administracion-Municipal-de-2016-OCAM.pdf",
+    "dated": "December 19, 2016"
+   },
+   "how": "official",
+   "asks": "From the 2016 regulation. Check it against the current Municipal Code, which Agora has not read. The document is in Spanish."
+  },
+  {
+   "id": "prm-sole",
+   "state": "PR",
+   "gov": null,
+   "entity": "municipality",
+   "use": "rule",
+   "path": "sole_source",
+   "name": "Only one source",
+   "covers": "Something only one supplier sells, bought directly from it without a bid or quotes.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The supplier is certified as the exclusive distributor or manufacturer.",
+     "quote": "existencia de un solo suplidor, debidamente certificado como distribuidor o manufacturero exclusivo",
+     "cite": "Una Sola Fuente de Abasto"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "obtener cotizaciones y podrá contratar directamente a dicho suplidor.",
+   "cite": "Capítulo VIII, Parte II, Una Sola Fuente de Abasto",
+   "source": {
+    "label": "Puerto Rico Reglamento 8873, municipal administration",
+    "url": "https://docs.pr.gov/files/OGP/Website_OGP/Documentos-Gerencia-Municipal/Reglamento-para-la%20Administracion-Municipal-de-2016-OCAM.pdf",
+    "dated": "December 19, 2016"
+   },
+   "how": "official",
+   "asks": "From the 2016 regulation. Check it against the current Municipal Code, which Agora has not read. The document is in Spanish."
+  },
+  {
+   "id": "prm-asg",
+   "state": "PR",
+   "gov": null,
+   "entity": "municipality",
+   "use": "rule",
+   "path": "state",
+   "name": "Puerto Rico's central contracts (ASG)",
+   "covers": "Contracts the General Services Administration has already bid.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Send every order through the tools the ASG provides.",
+     "quote": "deberá tramitar todas sus órdenes de compra a través de las herramientas tecnológicas o de cualquier otro tipo que la ASG disponga para esos fines",
+     "cite": "Reglamento 9734, Artículo 16.2"
+    }
+   ],
+   "limits": [],
+   "approver": {
+    "text": "The ASG's administrator authorizes it, contract by contract.",
+    "quote": "Las solicitudes se evaluarán caso a caso y solamente serán extensivas a la contratación en la que se haya pedido participar.",
+    "cite": "Reglamento 9734, Artículo 16.1"
+   },
+   "papers": [],
+   "quote": "podrán participar de las contrataciones centralizadas y otras adquisiciones previamente licitadas y administradas por la ASG únicamente cuando se haya solicitado y obtenida autorización",
+   "cite": "Reglamento 9734, Artículo 16.1",
+   "source": {
+    "label": "Puerto Rico Reglamento 9734, uniform purchasing",
+    "url": "https://docs.pr.gov/files/OIG/Normativas/Reglamentos/Reglamento%20Num%209734%20Reglamento%20Uniforme%20de%20Compras,%20Licitaciones%20y%20Contrataciones%20de%20Bienes,%20Obras%20y%20Servicios%20No%20Profesionales.pdf",
+    "dated": "2026"
+   },
+   "how": "official",
+   "asks": "The document is in Spanish."
+  },
+  {
+   "id": "prm-repair",
+   "state": "PR",
+   "gov": null,
+   "entity": "municipality",
+   "use": "rule",
+   "path": "exempt",
+   "name": "Repairs up to $25,000",
+   "covers": "Repairs of vehicles, computers and other equipment that must be inspected before they are priced, up to $25,000 each.",
+   "things": [
+    "vehicle repair",
+    "equipment repair",
+    "computer repair"
+   ],
+   "min": null,
+   "max": 25000,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "el costo no exceda de veinticinco mil ($25,000) por cada transacción",
+   "cite": "Capítulo VIII, servicios de reparación",
+   "source": {
+    "label": "Puerto Rico Reglamento 8873, municipal administration",
+    "url": "https://docs.pr.gov/files/OGP/Website_OGP/Documentos-Gerencia-Municipal/Reglamento-para-la%20Administracion-Municipal-de-2016-OCAM.pdf",
+    "dated": "December 19, 2016"
+   },
+   "how": "official",
+   "asks": "From the 2016 regulation. Check it against the current Municipal Code, which Agora has not read. The document is in Spanish."
+  },
+  {
+   "id": "pra-micro",
+   "state": "PR",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "small",
+   "name": "Up to $5,000, one quote",
+   "covers": "A purchase of $5,000 or less, on one quote, made through the General Services Administration (ASG).",
+   "things": [],
+   "min": null,
+   "max": 5000,
+   "only": null,
+   "conditions": [
+    {
+     "text": "At least one quote.",
+     "quote": "iniciar la búsqueda de al menos una (1) cotización",
+     "cite": "Artículo 7.1.1(2)"
+    }
+   ],
+   "limits": [
+    {
+     "text": "Not for anything already on a central ASG contract.",
+     "quote": "No se podrá adquirir por el mecanismo de micro compra bienes, obras o servicios que estén bajo los contratos centralizados de la ASG.",
+     "cite": "Artículo 7.1.1(4)"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "La micro compra aplicará a aquellas adquisiciones cuyo costo no supere los cinco mil dólares ($5,000.00).",
+   "cite": "Artículo 7.1.1",
+   "source": {
+    "label": "Puerto Rico Reglamento 9734, uniform purchasing",
+    "url": "https://docs.pr.gov/files/OIG/Normativas/Reglamentos/Reglamento%20Num%209734%20Reglamento%20Uniforme%20de%20Compras,%20Licitaciones%20y%20Contrataciones%20de%20Bienes,%20Obras%20y%20Servicios%20No%20Profesionales.pdf",
+    "dated": "2026"
+   },
+   "how": "official",
+   "asks": "The document is in Spanish."
+  },
+  {
+   "id": "pra-informal",
+   "state": "PR",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "small",
+   "name": "Up to $50,000, three quotes",
+   "covers": "A purchase of $50,000 or less, on three quotes the ASG asks for.",
+   "things": [],
+   "min": null,
+   "max": 50000,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Three quotes; fewer replies don't stop the purchase.",
+     "quote": "procederá a solicitar tres (3) cotizaciones a través del sistema establecido por la ASG",
+     "cite": "Artículo 7.1(2)"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "cuando el costo total de la adquisición no exceda los cincuenta mil dólares ($50,000.00).",
+   "cite": "Artículo 7.1",
+   "source": {
+    "label": "Puerto Rico Reglamento 9734, uniform purchasing",
+    "url": "https://docs.pr.gov/files/OIG/Normativas/Reglamentos/Reglamento%20Num%209734%20Reglamento%20Uniforme%20de%20Compras,%20Licitaciones%20y%20Contrataciones%20de%20Bienes,%20Obras%20y%20Servicios%20No%20Profesionales.pdf",
+    "dated": "2026"
+   },
+   "how": "official",
+   "asks": "The document is in Spanish."
+  },
+  {
+   "id": "pra-sole",
+   "state": "PR",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "sole_source",
+   "name": "Only one source",
+   "covers": "Something only one source can supply.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "The agency asks for authorization first.",
+    "quote": "Una Entidad Peticionaria podrá solicitar autorización para realizar una Compra Excepcional",
+    "cite": "Artículo 9.1"
+   },
+   "papers": [],
+   "quote": "Cuando exista una sola fuente de abastecimiento y así conste mediante certificación del manufacturero",
+   "cite": "Artículo 9.1(4)",
+   "source": {
+    "label": "Puerto Rico Reglamento 9734, uniform purchasing",
+    "url": "https://docs.pr.gov/files/OIG/Normativas/Reglamentos/Reglamento%20Num%209734%20Reglamento%20Uniforme%20de%20Compras,%20Licitaciones%20y%20Contrataciones%20de%20Bienes,%20Obras%20y%20Servicios%20No%20Profesionales.pdf",
+    "dated": "2026"
+   },
+   "how": "official",
+   "asks": "The document is in Spanish."
+  },
+  {
+   "id": "pra-urgent",
+   "state": "PR",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "emergency",
+   "name": "Urgent need",
+   "covers": "An urgent, unexpected need that puts life, health, safety or a service at risk.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [
+    {
+     "text": "Set out the emergency, what caused it and the harm.",
+     "quote": "Será indispensable que se exponga de forma detallada la naturaleza de la emergencia administrativa",
+     "cite": "Artículo 9.1(5)(a)"
+    }
+   ],
+   "quote": "Cuando en la Entidad Gubernamental exista una situación de urgencia que genere necesidades inesperadas, imprevistas e inaplazables",
+   "cite": "Artículo 9.1(5)",
+   "source": {
+    "label": "Puerto Rico Reglamento 9734, uniform purchasing",
+    "url": "https://docs.pr.gov/files/OIG/Normativas/Reglamentos/Reglamento%20Num%209734%20Reglamento%20Uniforme%20de%20Compras,%20Licitaciones%20y%20Contrataciones%20de%20Bienes,%20Obras%20y%20Servicios%20No%20Profesionales.pdf",
+    "dated": "2026"
+   },
+   "how": "official",
+   "asks": "The document is in Spanish."
+  },
+  {
+   "id": "pra-gov",
+   "state": "PR",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "interlocal",
+   "name": "Bought from another government",
+   "covers": "Bought from the federal government, a state or a Puerto Rico public body.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "It must be the best value.",
+     "quote": "siempre que dicha adquisición represente el mejor valor",
+     "cite": "Artículo 9.1(2)"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Cuando la compra se haga al Gobierno de Estados Unidos de América, alguno de sus estados",
+   "cite": "Artículo 9.1(2)",
+   "source": {
+    "label": "Puerto Rico Reglamento 9734, uniform purchasing",
+    "url": "https://docs.pr.gov/files/OIG/Normativas/Reglamentos/Reglamento%20Num%209734%20Reglamento%20Uniforme%20de%20Compras,%20Licitaciones%20y%20Contrataciones%20de%20Bienes,%20Obras%20y%20Servicios%20No%20Profesionales.pdf",
+    "dated": "2026"
+   },
+   "how": "official",
+   "asks": "The document is in Spanish."
+  },
+  {
    "id": "ri-small",
    "state": "RI",
    "gov": null,
@@ -67518,6 +68846,385 @@
    "asks": null
   },
   {
+   "id": "tx-university",
+   "state": "TX",
+   "gov": null,
+   "entity": null,
+   "use": "rule",
+   "path": "interlocal",
+   "name": "Work done by a public university",
+   "covers": "A local government can hire a public college or university system for a governmental service, and no bid is needed when the price only covers its costs.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [
+    {
+     "text": "A contract that says payment only recovers costs.",
+     "quote": "If the terms of the contract provide for payment based on cost recovery",
+     "cite": "791.035(a)"
+    }
+   ],
+   "quote": "If the terms of the contract provide for payment based on cost recovery, any law otherwise requiring competitive procurement does not apply to the functions and services covered by the contract.",
+   "cite": "Government Code 791.035(a)",
+   "source": {
+    "label": "Texas Government Code, chapter 791, as published by the state",
+    "url": "https://tcss.legis.texas.gov/resources/GV/htm/GV.791.htm",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "tx-aid",
+   "state": "TX",
+   "gov": null,
+   "entity": null,
+   "use": "rule",
+   "path": "emergency",
+   "name": "Emergency help from another government",
+   "covers": "In a civil emergency, another local government can send help even with no agreement in place.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The head of the governing body that needs help says there is an emergency and asks.",
+     "quote": "a state of civil emergency exists in the local government that requires assistance from another local government and the presiding officer requests the assistance",
+     "cite": "791.027(a)(1)"
+    }
+   ],
+   "limits": [],
+   "approver": {
+    "text": "The helping government’s governing body authorizes it first.",
+    "quote": "authorizes that local government to provide the assistance by resolution or other official action.",
+    "cite": "791.027(a)(2)"
+   },
+   "papers": [],
+   "quote": "whether or not the local governments have previously agreed or contracted to provide that kind of assistance",
+   "cite": "Government Code 791.027(a)",
+   "source": {
+    "label": "Texas Government Code, chapter 791, as published by the state",
+    "url": "https://tcss.legis.texas.gov/resources/GV/htm/GV.791.htm",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "txk-roadstate",
+   "state": "TX",
+   "gov": null,
+   "entity": "county",
+   "use": "rule",
+   "path": "state",
+   "name": "Road equipment and tires through the state",
+   "covers": "A county can buy road machinery, tires and tubes through the state comptroller, who bids them.",
+   "things": [
+    "road machinery",
+    "road equipment",
+    "tires",
+    "tubes"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [
+    {
+     "text": "The commissioners court’s requisition, with a description and a certificate that the money is there.",
+     "quote": "must include with the requisition a general description of the item desired and a certification of the funds available to pay for the item.",
+     "cite": "262.002(c)"
+    }
+   ],
+   "quote": "may purchase through the comptroller road machinery and equipment, tires, and tubes to be used by the county.",
+   "cite": "Local Government Code 262.002(a)",
+   "source": {
+    "label": "Texas Local Government Code, chapter 262, as published by the state",
+    "url": "https://tcss.legis.texas.gov/resources/LG/htm/LG.262.htm",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "txk-golf",
+   "state": "TX",
+   "gov": null,
+   "entity": "county",
+   "use": "rule",
+   "path": "exempt",
+   "name": "A small county’s golf course",
+   "covers": "A small county with one public golf course can hire its management and landscaping without a bid.",
+   "things": [
+    "golf course management",
+    "golf course landscaping"
+   ],
+   "min": null,
+   "max": null,
+   "only": "Only counties of 20,000 people or fewer with one public golf course",
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "management services for: (A) a county-owned golf course",
+   "cite": "Local Government Code 262.0241(b)",
+   "source": {
+    "label": "Texas Local Government Code, chapter 262, as published by the state",
+    "url": "https://tcss.legis.texas.gov/resources/LG/htm/LG.262.htm",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "txw-emergency",
+   "state": "TX",
+   "gov": null,
+   "entity": "special_district",
+   "use": "rule",
+   "path": "emergency",
+   "name": "A water district emergency",
+   "covers": "A district can negotiate short contracts for urgent repairs when waiting would risk health or a serious loss.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "Special water authorities can’t use it.",
+     "quote": "This section does not apply to special water authorities.",
+     "cite": "49.274"
+    }
+   ],
+   "approver": null,
+   "papers": [
+    {
+     "text": "A report of the danger to the state’s executive director, as soon as practicable.",
+     "quote": "shall submit to the executive director details describing the specific serious health hazard or unreasonable economic loss as soon as practicable",
+     "cite": "49.274"
+    }
+   ],
+   "quote": "the district may negotiate limited duration contracts to make the necessary repairs.",
+   "cite": "Water Code 49.274",
+   "source": {
+    "label": "Texas Water Code, chapter 49, as published by the state",
+    "url": "https://tcss.legis.texas.gov/resources/WA/pdf/WA.49.pdf",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "txw-auction",
+   "state": "TX",
+   "gov": null,
+   "entity": "special_district",
+   "use": "rule",
+   "path": "exempt",
+   "name": "A public auction, for a water district",
+   "covers": "A district can buy equipment, materials or machinery at a public auction without its bidding steps.",
+   "things": [
+    "auction"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "equipment, materials, or machinery purchased by the district at an auction that is open to the public",
+   "cite": "Water Code 49.278(a)",
+   "source": {
+    "label": "Texas Water Code, chapter 49, as published by the state",
+    "url": "https://tcss.legis.texas.gov/resources/WA/pdf/WA.49.pdf",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "txw-services",
+   "state": "TX",
+   "gov": null,
+   "entity": "special_district",
+   "use": "rule",
+   "path": "professional",
+   "name": "Personal and professional services, for a water district",
+   "covers": "A district’s bidding steps don’t cover personal or professional services, or a utility operator.",
+   "things": [
+    "consultant",
+    "engineer",
+    "attorney",
+    "auditor",
+    "utility operator"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "contracts for personal or professional services or for a utility service operator",
+   "cite": "Water Code 49.278(a)",
+   "source": {
+    "label": "Texas Water Code, chapter 49, as published by the state",
+    "url": "https://tcss.legis.texas.gov/resources/WA/pdf/WA.49.pdf",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "txw-source",
+   "state": "TX",
+   "gov": null,
+   "entity": "special_district",
+   "use": "rule",
+   "path": "sole_source",
+   "name": "Only one source, for a water district",
+   "covers": "A district’s bidding steps don’t cover something only one source sells, or where competition isn’t practical.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "contracts for services or property for which there is only one source or for which it is otherwise impracticable to obtain competition",
+   "cite": "Water Code 49.278(a)",
+   "source": {
+    "label": "Texas Water Code, chapter 49, as published by the state",
+    "url": "https://tcss.legis.texas.gov/resources/WA/pdf/WA.49.pdf",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "txw-power",
+   "state": "TX",
+   "gov": null,
+   "entity": "special_district",
+   "use": "rule",
+   "path": "exempt",
+   "name": "Electricity, for a water district",
+   "covers": "A district can buy electricity for its own use without its bidding steps.",
+   "things": [
+    "electricity"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "contracts for the purchase of electricity for use by the district",
+   "cite": "Water Code 49.278(a)",
+   "source": {
+    "label": "Texas Water Code, chapter 49, as published by the state",
+    "url": "https://tcss.legis.texas.gov/resources/WA/pdf/WA.49.pdf",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "txw-storm",
+   "state": "TX",
+   "gov": null,
+   "entity": "special_district",
+   "use": "rule",
+   "path": "exempt",
+   "name": "Construction storm water compliance, for a water district",
+   "covers": "A district can buy permits, erosion control and storm water monitoring for a construction site without its bidding steps.",
+   "things": [
+    "storm water compliance",
+    "erosion control"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "contracts for services related to compliance with a state or federal construction storm water requirement",
+   "cite": "Water Code 49.278(a)",
+   "source": {
+    "label": "Texas Water Code, chapter 49, as published by the state",
+    "url": "https://tcss.legis.texas.gov/resources/WA/pdf/WA.49.pdf",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "txs-blind",
+   "state": "TX",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "preference",
+   "name": "Goods and services from people who are blind",
+   "covers": "A state agency needs no bid for goods or services from people who are blind or visually impaired, sold through the state’s program at a fair market price.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "cost not more than the fair market price of similar items.",
+   "cite": "Government Code 2155.138(a)",
+   "source": {
+    "label": "Texas Government Code, chapter 2155, as published by the state",
+    "url": "https://tcss.legis.texas.gov/resources/GV/htm/GV.2155.htm",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "txs-emergency",
+   "state": "TX",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "emergency",
+   "name": "A state agency emergency",
+   "covers": "The comptroller provides for emergency purchases by a state agency, and can cap the amount.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "shall provide for emergency purchases by a state agency and may set a monetary limit on the amount of an emergency purchase.",
+   "cite": "Government Code 2155.137(a)",
+   "source": {
+    "label": "Texas Government Code, chapter 2155, as published by the state",
+    "url": "https://tcss.legis.texas.gov/resources/GV/htm/GV.2155.htm",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
    "id": "ut-building-small",
    "state": "UT",
    "gov": null,
@@ -74467,6 +76174,21 @@
    "text": "Connecticut: the $35,000 ceiling in section 7-148v took effect on October 1, 2025 (Public Act 25-92). The legislature's list of 2026 acts affecting towns shows no change to it. [Read the list](https://www.cga.ct.gov/2026/rpt/pdf/2026-R-0084.pdf)"
   },
   {
+   "state": "DC",
+   "gov": null,
+   "text": "The current text of D.C.'s procurement act and rules. Agora read the act as passed in 2011; the rules on hand are the 1988 edition."
+  },
+  {
+   "state": "DC",
+   "gov": null,
+   "text": "The dollar level the Chief Procurement Officer has set for buying without competition."
+  },
+  {
+   "state": "DC",
+   "gov": null,
+   "text": "The buying rules of D.C. agencies outside the act, such as D.C. Water and the Housing Finance Agency."
+  },
+  {
    "state": "DE",
    "gov": null,
    "text": "Delaware: cities and towns. No general bidding law for them was found in title 29, chapter 69, or in title 22, chapter 8. Their charters and local codes decide, and those were not read."
@@ -75650,6 +77372,11 @@
    "state": "PA",
    "gov": null,
    "text": "Pennsylvania Public School Code, sections 751 and 807.1 (24 P.S. 7-751 and 8-807.1): their dollar amounts are read from the state’s yearly notice, but not their own words, conditions or exemptions. The legislature’s site couldn’t be opened."
+  },
+  {
+   "state": "PR",
+   "gov": null,
+   "text": "Puerto Rico's Municipal Code, which now governs how municipalities buy. Agora read the 2016 regulation on municipal administration."
   },
   {
    "state": "RI",

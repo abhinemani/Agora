@@ -17,6 +17,7 @@
 // anyone has done in the app. When a prompt or a check changes, add a case
 // here for whatever it was changed to fix.
 
+import { askersIn } from "../lib/rule-lanes";
 import { wayBack } from "../lib/way-back";
 import { discountFor, isComputed, lessDiscount, readDiscountLine, sheetPriceIs } from "../lib/discounts";
 import { readFileSync, rmSync } from "node:fs";
@@ -95,6 +96,13 @@ interface South {
   georgia: Record<string, string>;
 }
 
+interface Places {
+  askers: string[];
+  dc: Record<string, string>[];
+  chairs: string;
+  agency: string;
+  dallas: string[];
+}
 interface States {
   read: string[];
   georgia: string;
@@ -1842,7 +1850,7 @@ export const CASES: Case[] = [
         newMexico: ask({ state: "NM", name: "Bernalillo County", entity: "county" }, "office chairs", 15000),
         nmTruck: ask({ state: "NM", name: "Bernalillo County", entity: "county" }, "used trucks", 15000),
         granite: ask({ state: "NH", name: "Grafton County", entity: "county" }, "office chairs", 12000),
-        unread: waysFor({ state: "DC", name: "District of Columbia", entity: "municipality" }, "office chairs", 5000),
+        unread: waysFor({ state: "GU", name: "Guam", entity: "municipality" }, "office chairs", 5000),
         shut: ([[4_289, null], [30_000, null], [80_000, null], [20_000, "yes"]] as const).map(([total, funding]) => decide({ rules: rulesFor(getDb(), { name: "City of Aurora", state: "CO" }), buyer: { name: "City of Aurora", state: "CO", entity_type: "municipality", population: null }, item: "chair", total, cover: "join", contract: "A co-op contract", supplier: "A supplier", coop: "A co-op", funding, state: null }).answer),
         bare: quoted.filter((r) => !r.quote || !r.cite || !r.source.url).map((r) => r.id),
         words: ["a chair for the City of Aurora, Colorado", "chairs for Jefferson County", "sand for the city", "hey, I want to buy this chair from the city of Aurora, Colorado"].map((t) => agencyIn(t)),
@@ -1904,6 +1912,29 @@ export const CASES: Case[] = [
       is<States>("an Ohio county buys without a bid below its limit, one past a figure that rises each year is to check, and a city's own limit depends on its form of government", (v) => v.ohio === "open,if" && v.ohioCity["oh-city-small"] === "if" && v.ohioCity["oh-coop"] === "if"),
       is<States>("Pennsylvania's county code exempts software by name, and not chairs", (v) => v.pennsylvania["pa-county-software"] === "open" && !("pa-county-software" in v.pennsylvaniaChair) && v.pennsylvaniaChair["pa-county-small"] === "closed"),
       is<States>("Tennessee's master agreements cover goods and not a roof", (v) => v.tennessee["tn-master"] === "if" && v.tennessee["tn-small"] === "closed" && v.tennesseeRoof["tn-master"] === "closed"),
+    ],
+  },
+  {
+    id: "routes.guard.places",
+    task: "rules_read",
+    title: "The District of Columbia and Puerto Rico answer from their own laws, by the names they use",
+    canned: {},
+    run: async () => {
+      const ask = (state: string, entity: "municipality" | "state_agency", item: string, total: number) => Object.fromEntries(waysFor({ state, name: null, entity }, item, total).fits.map((f) => [f.id, f.fit]));
+      return {
+        askers: ["DC", "PR"].map((s) => askersIn(s).map((a) => a.said).join("; ")),
+        dc: [5_000, 100_000, 100_001].map((n) => ask("DC", "municipality", "office chairs", n)),
+        chairs: [100_000, 100_001].map((n) => ask("PR", "municipality", "office chairs", n)["prm-quotes"]).join(),
+        agency: [5_000, 50_000, 50_001].map((n) => { const a = ask("PR", "state_agency", "office chairs", n); return `${a["pra-micro"]} ${a["pra-informal"]}`; }).join(),
+        dallas: Object.keys(ask("DC", "municipality", "office chairs", 5_000)).filter((id) => id.startsWith("dc-")),
+      };
+    },
+    expect: [
+      is<Places>("each place's own names", (v) => v.askers.join(" / ") === "a District of Columbia agency; a District of Columbia public school / a Puerto Rico municipality; a Puerto Rico government agency"),
+      is<Places>("the District takes quotes through $100,000, and its one-vendor level is something to check", (v) => v.dc[0]["wdc-small"] === "if" && v.dc[1]["wdc-quotes"] === "open" && v.dc[2]["wdc-quotes"] === "closed"),
+      is<Places>("a Puerto Rico municipality takes quotes through $100,000", (v) => v.chairs === "open,closed"),
+      is<Places>("a Puerto Rico agency's one-quote and three-quote steps", (v) => v.agency === "open open,closed open,closed closed"),
+      is<Places>("no Dallas County record answers for the District", (v) => v.dallas.length === 0),
     ],
   },
   {

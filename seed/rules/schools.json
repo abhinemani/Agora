@@ -66,6 +66,22 @@
    "nots": []
   },
   {
+   "state": "DC",
+   "cites": [
+    "Sec. 4"
+   ],
+   "text": "D.C. Public Schools buys on its own authority, under this act.",
+   "quote": "subject to the authority of the CPO, but shall conduct procurements in accordance with the provisions of this act:",
+   "cite": "Sec. 201(b)",
+   "source": {
+    "label": "District of Columbia Procurement Practices Reform Act of 2010, as enacted",
+    "url": "https://ocp.dc.gov/sites/default/files/dc/sites/ocp/publication/attachments/PPRA.pdf",
+    "dated": "Enacted 2011"
+   },
+   "drops": [],
+   "nots": []
+  },
+  {
    "state": "DE",
    "cites": [
     "29 Del. C. 69"

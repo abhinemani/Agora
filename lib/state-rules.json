@@ -130,6 +130,22 @@
    "threshold_source": "29 Del. C. ch. 69; 9 Del. C. § 314",
    "detail": "**Authority.** The state procurement code (29 Del. C. ch. 69) excludes local government units from \"agency,\" so municipalities and counties have no express piggyback statute; municipal authority rests on individual charters **[unverified]** ([29 Del. C. ch. 69, subch. I](https://delcode.delaware.gov/title29/c069/sc01/index.html)). State contracts are open to local governments. **Schools.** School districts are agencies under ch. 69. Section 6933 lets the State procurement Section, with its director's written approval, join cooperative agreements for materiel or nonprofessional services with units in Delaware or another state, and grant temporary approval to another agency ([§ 6933](https://delcode.delaware.gov/title29/c069/sc03/)). That a district needs this approval to use a national co-op directly is the notes' inference, not a stated agency position. **List.** None; control is case-by-case written approval. **Thresholds (state agencies and school districts).** Materiel and nonprofessional services: under **$50,000** open market; **$50,000–$99,999.99** three written quotes; **$100,000+** formal bid. Public works: $150,000 and $250,000 ([MyMarketplace](https://mymarketplace.delaware.gov/agencies/spp.shtml)). Counties have followed the same amounts since July 21, 2023: 9 Del. C. § 314 asks for sealed proposals above the limits the state's Contracting and Purchasing Advisory Council sets ([§ 314](https://delcode.delaware.gov/title9/c003/sc01/index.html); [the 2023 act](https://legis.delaware.gov/SessionLaws/Chapter/GetPdfDocument?fileAttachmentId=628835); [the state's accounting manual](https://budget.delaware.gov/accounting-manual/documents/chapter05.pdf?ver=1105)). It doesn't say in so many words that a county must also take the three quotes. Municipal thresholds are set by charter **[unverified]**."
   },
+  "DC": {
+   "state": "District of Columbia",
+   "tier": 4,
+   "tier_label": "Express statute with procedural steps or limits",
+   "local": "Cooperative purchasing under D.C. Code 2-354.11, once the Chief Procurement Officer authorizes it",
+   "schools": "The same statute: D.C. Public Schools follow the act and do their own contracting",
+   "state_list": "The D.C. Supply Schedule, for certified local businesses",
+   "agreement": "The Chief Procurement Officer or a designee authorizes each agreement",
+   "lead_test": "Follow District contracting law as far as practicable",
+   "excluded": "Bodies the act lists, such as D.C. Water, follow their own rules",
+   "no_competition": "Up to $10,000, or the lower level the Chief Procurement Officer sets",
+   "quotes": "Up to $100,000, from more than one vendor",
+   "formal_bid": "Over $100,000",
+   "threshold_source": "D.C. Code 2-354.02, 2-354.07 (act as passed in 2011)",
+   "detail": "**Authority.** The Chief Procurement Officer \"may, and is encouraged to,\" take part in cooperative purchasing agreements, and an agency may join one only with that officer's authorization ([Procurement Practices Reform Act of 2010, section 411](https://ocp.dc.gov/sites/default/files/dc/sites/ocp/publication/attachments/PPRA.pdf)). Section 410 also opens federal GSA schedules, where the price is shown to be reasonable. **Thresholds.** Section 407 allows a streamlined process up to $100,000, and no competition below a level the officer sets, at most $10,000. Section 402 calls for sealed bids above $100,000. A bill the Mayor proposed in 2026 would raise $10,000 to $25,000; it is not law in the copy Agora holds. **[currency unconfirmed]**: this is the act as passed in 2011."
+  },
   "FL": {
    "state": "Florida",
    "tier": 3,
@@ -609,6 +625,22 @@
    "formal_bid": "Over $24,500 (2026), $25,200 (2027) [secondary]",
    "threshold_source": "8 Pa.C.S. § 1402; 11 Pa.C.S. §§ 11901.1, 11903.1; 16 Pa.C.S. §§ 15101, 15102; yearly notice in the Pennsylvania Bulletin",
    "detail": "**Authority.** 62 Pa.C.S. § 1902 lets a public procurement unit join a cooperative purchasing agreement for supplies, services or construction with other units or external procurement activities; § 1901 defines local units to include political subdivisions and external activities to include out-of-state buying organizations ([title 62, chapter 19](https://www.palegis.us/statutes/consolidated/view-statute?txtType=HTM&ttl=62&div=0&chpt=19)). **Conditions.** Only an agreement between participants; no resolution, notice or savings finding in the statute. Other laws still bind construction: prevailing wage, steel procurement, bonding and, for schools, separate prime contracts **[secondary]** ([Fox Rothschild](https://production.jdsupra.com/legalnews/purchasing-co-ops-procurement-law-53445)). **Schools.** Covered as political subdivisions. **List.** None; the state program is COSTARS. **Thresholds (2026).** Below **$13,200**, nothing required; **$13,200 to $24,500**, three written or telephonic quotes; over **$24,500**, advertised bids. These figures come from association notices; the Pennsylvania Bulletin notice itself could not be fetched **[secondary]** ([PSAB](https://www.boroughs.org/fullnotice.php?id=979); [PSATS](https://www.psats.org/2026-bid-limits-published-early/)). The laws themselves start from $18,500 and $10,000 and adjust both each January. From January 1, 2027 the amounts are **$25,200** and **$13,600** **[secondary]** ([PSATS](https://www.psats.org/2027-bid-thresholds-announced/)). Third class cities have no quotes step in their law."
+  },
+  "PR": {
+   "state": "Puerto Rico",
+   "tier": 3,
+   "tier_label": "Partial: one class of buyer, or reach unclear",
+   "local": "Municipalities may use the General Services Administration's (ASG) contracts with its authorization; no rule on national co-ops was found",
+   "schools": "Public schools belong to a central government department, which buys through the ASG [unverified]",
+   "state_list": "The ASG's central contracts",
+   "agreement": "The ASG's administrator authorizes a municipality contract by contract",
+   "lead_test": "—",
+   "excluded": "—",
+   "no_competition": "None found: central agencies need one quote up to $5,000",
+   "quotes": "Municipalities: three quotes up to $100,000, or $200,000 for construction. Central agencies: three quotes up to $50,000",
+   "formal_bid": "Municipalities: over $100,000, or $200,000 for construction. Central agencies: informal bids over $50,000, formal over $250,000",
+   "threshold_source": "Reglamento 8873 (2016), Capítulo VIII; Reglamento 9734 (2026), Artículos 7.1 to 7.3",
+   "detail": "**Authority.** Municipalities may take part in contracts the General Services Administration (ASG) has already bid once its administrator authorizes it ([Reglamento 9734, article 16.1](https://docs.pr.gov/files/OIG/Normativas/Reglamentos/Reglamento%20Num%209734%20Reglamento%20Uniforme%20de%20Compras,%20Licitaciones%20y%20Contrataciones%20de%20Bienes,%20Obras%20y%20Servicios%20No%20Profesionales.pdf)). **Thresholds.** Municipalities hold a public bid above $100,000, or $200,000 for construction, and get three quotes below that ([Reglamento 8873 of 2016](https://docs.pr.gov/files/OGP/Website_OGP/Documentos-Gerencia-Municipal/Reglamento-para-la%20Administracion-Municipal-de-2016-OCAM.pdf)). **[currency unconfirmed]**: Agora has not read the current Municipal Code. The documents are in Spanish."
   },
   "RI": {
    "state": "Rhode Island",

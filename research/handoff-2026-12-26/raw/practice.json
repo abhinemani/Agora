@@ -1,0 +1,1166 @@
+[
+ {
+  "id": "case-waco-ctwp-2021",
+  "agency": "City of Waco (outside DFW; binding interest statewide)",
+  "kind": "court_case",
+  "date": "2021-12-30",
+  "written_rule": "Local Gov't Code 271.102(c): a local government that buys under a cooperative program satisfies competitive-bid law.",
+  "what_happened": "Staff looked up vendors on BuyBoard's site, then contacted them directly for 'cooperative pricing'. BuyBoard never got a purchase order and did not know of the deal until a competing copier dealer sued. The city's immunity plea failed on this point: whether it was a co-op purchase at all was a fact issue, so the losing dealer's s. 252.061 injunction claim went ahead. The declaratory claim was dismissed.",
+  "gap": "practice looser",
+  "why_it_matters_for_a_rules_engine": "Being on a co-op contract is not enough. The engine should require evidence that the purchase went through the co-op: contract number on quote and PO, and PO copy sent to the co-op where its rules require it. Without that, treat the bid exemption as unproven.",
+  "quotes": [
+   {
+    "text": "BuyBoard must have a copy of the purchase order in order for the purchase to be considered a BuyBoard procurement.",
+    "where": "slip op. p. 6, quoting BuyBoard materials"
+   },
+   {
+    "text": "That, at the very least, creates a material issue of fact",
+    "where": "slip op., s. 271.102(c) discussion"
+   },
+   {
+    "text": "This is not a BuyBoard purchase.",
+    "where": "slip op. p. 6, vendor representative's testimony"
+   }
+  ],
+  "my_reading": "The strongest authority found: a competitor can get past immunity when the co-op steps were skipped. It decides jurisdiction only; it does not hold that the contract was void.",
+  "sources": [
+   {
+    "title": "City of Waco and Texas Document Solutions, Inc. v. CTWP, No. 07-21-00280-CV (Tex. App.-Amarillo)",
+    "url": "https://law.justia.com/cases/texas/seventh-court-of-appeals/2021/07-21-00280-cv.html",
+    "locator": "s. 271.102(c) discussion, pp. 4-6",
+    "doc_date": "2021-12-30",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   }
+  ],
+  "unconfirmed": "What happened after remand; no later opinion was found or searched for exhaustively. Memorandum opinion."
+ },
+ {
+  "id": "case-austin-utility-2017",
+  "agency": "City of Austin (outside DFW)",
+  "kind": "court_case",
+  "date": "2017-03-24",
+  "written_rule": "Local Gov't Code 252.061: contract made without complying with ch. 252 can be enjoined, but only certain people can sue.",
+  "what_happened": "A losing body-camera bidder and a resident sued over a Ch. 252 award. The court kept only the resident's claim to stop performance. The losing vendor had no standing under s. 252.061 because it was not a resident property taxpayer and the contract was not for public works. Meanwhile city staff put a smaller $4 million buy from the same vendor on the agenda through a co-op run by the Texas Association of School Boards; plaintiffs said it circumvented the injunction but did not dispute the co-op method itself.",
+  "gap": "unclear",
+  "why_it_matters_for_a_rules_engine": "Model challenge risk by who can sue. Also flag the pattern of moving a disputed purchase to a co-op after a challenge: it was not ruled on here.",
+  "quotes": [
+   {
+    "text": "makes no mention of a further remedy of re-awarding the contract to any other vendor",
+    "where": "slip op., s. 252.061 discussion"
+   }
+  ],
+  "my_reading": "Courts have not squarely ruled a properly run co-op buy invalid in anything I found. The remedy is stopping performance, not winning the contract.",
+  "sources": [
+   {
+    "title": "City of Austin v. Utility Associates, Inc., Nos. 03-16-00565-CV and 03-16-00586-CV (Tex. App.-Austin)",
+    "url": "https://law.justia.com/cases/texas/third-court-of-appeals/2017/03-16-00586-cv.html",
+    "locator": "background; s. 252.061 discussion",
+    "doc_date": "2017-03-24",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   }
+  ],
+  "unconfirmed": "The legality of the co-op route was not decided."
+ },
+ {
+  "id": "ag-jc-0037-1999",
+  "agency": "Texas school districts (statewide)",
+  "kind": "ag_opinion",
+  "date": "1999-04-28",
+  "written_rule": "Education Code 44.031 lists the methods for school purchases; ch. 791 and ch. 271 allow interlocal and co-op buying.",
+  "what_happened": "The AG said an interlocal contract made for a district need not be competitively procured unless the district requires it (federal law may still require it). A buy through a co-op program is deemed to satisfy state bid law, but because the law was ambiguous the 'safest course' is to apply the 44.031 factors when deciding whether to use a co-op.",
+  "gap": "unclear",
+  "why_it_matters_for_a_rules_engine": "Separate two questions for schools: 'is a bid required?' (no) and 'must the district still weigh best value?' (advisable). Show the second as a documented caution, not a legal block.",
+  "quotes": [
+   {
+    "text": "Given the ambiguity in the law, the safest course for school districts to follow is to adhere to section 44.031",
+    "where": "p. 9"
+   },
+   {
+    "text": "Contracts made through a cooperative purchasing program are deemed to comply with state laws requiring",
+    "where": "p. 10, summary"
+   },
+   {
+    "text": "competitive bidding so that a school district need not undertake separate competitive purchasing procedures.",
+    "where": "p. 11, summary (same sentence)"
+   }
+  ],
+  "my_reading": "Old but still the main AG statement on point. Its $25,000 figure and section references are out of date; do not copy numbers from it.",
+  "sources": [
+   {
+    "title": "Tex. Att'y Gen. Op. JC-0037",
+    "url": "https://www.oag.state.tx.us/sites/default/files/opinion-files/opinion/1999/jc0037.pdf",
+    "locator": "pp. 8-11",
+    "doc_date": "1999-04-28",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   }
+  ],
+  "unconfirmed": "Whether any later opinion narrows it; none was found on the AG category pages read. AG opinions are advisory, not binding on courts."
+ },
+ {
+  "id": "ag-jc-0492-2002",
+  "agency": "Texas school districts (statewide)",
+  "kind": "ag_opinion",
+  "date": "2002-04-22",
+  "written_rule": "Education Code 44.031 methods; interlocal contracts under Gov't Code ch. 791.",
+  "what_happened": "The AG said a school district may not use a purchasing method from a statute outside the Education Code unless that statute expressly includes school districts. Chapter 271 co-op programs pass because they name school districts. An electricity-buying corporation did not pass.",
+  "gap": "unclear",
+  "why_it_matters_for_a_rules_engine": "Eligibility must be checked by entity type AND by statute. 'Any local government may join' does not mean a school district may use it.",
+  "quotes": [
+   {
+    "text": "a school district may not use a purchasing method provided by a statute outside of the Education Code",
+    "where": "p. 6 (sentence continues)"
+   },
+   {
+    "text": "expressly includes school districts in its list of local governments that may participate",
+    "where": "p. 6, on ch. 271"
+   }
+  ],
+  "my_reading": "The general rule matters more than the electricity result, which the Legislature later changed (GA-0494 p. 5 n. 4 notes political subdivision corporations were added as a permitted method).",
+  "sources": [
+   {
+    "title": "Tex. Att'y Gen. Op. JC-0492 (UNT Portal to Texas History copy)",
+    "url": "https://texashistory.unt.edu/ark:/67531/metapth274802/m2/1/high_res_d/JC0492.pdf",
+    "locator": "pp. 5-9",
+    "doc_date": "2002-04-22",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   },
+   {
+    "title": "Tex. Att'y Gen. Op. GA-0494",
+    "url": "https://www.oag.state.tx.us/sites/default/files/opinion-files/opinion/2006/ga0494.pdf",
+    "locator": "p. 5 n. 4",
+    "doc_date": "2006-12-22",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   }
+  ],
+  "unconfirmed": ""
+ },
+ {
+  "id": "ag-dm-0350-1995",
+  "agency": "Counties and other local governments (statewide)",
+  "kind": "ag_opinion",
+  "date": "1995-06-06",
+  "written_rule": "Local Gov't Code ch. 271 subch. D (state contracts, 271.081-271.083).",
+  "what_happened": "The AG said buying through the state's catalogue procedure as a member of the state program satisfies otherwise applicable bid requirements.",
+  "gap": "none",
+  "why_it_matters_for_a_rules_engine": "Supports a separate rule path for state (Comptroller) contracts: exemption depends on program membership under subch. D, not on ch. 791.",
+  "quotes": [
+   {
+    "text": "satisfies any state law requiring the local government to seek competitive bids for the purchase of the item",
+    "where": "p. 1866, quoting s. 271.083(b)"
+   }
+  ],
+  "my_reading": "Confirms the statutory route. The state catalogue procedure it describes is dated.",
+  "sources": [
+   {
+    "title": "Tex. Att'y Gen. Op. DM-350",
+    "url": "https://www.oag.state.tx.us/sites/default/files/opinion-files/opinion/1995/dm0350.pdf",
+    "locator": "pp. 1865-1869",
+    "doc_date": "1995-06-06",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   }
+  ],
+  "unconfirmed": "Not checked against today's DIR/TXMAS statutes."
+ },
+ {
+  "id": "ag-jc-0230-2000",
+  "agency": "Local governments (statewide)",
+  "kind": "ag_opinion",
+  "date": "2000-06-07",
+  "written_rule": "Local Gov't Code 271.103 (subch. G): local governments may buy from federal supply schedules and are treated as having bid.",
+  "what_happened": "The AG said that to the extent federal law stops opening GSA schedules to local governments, 271.103 'is without effect'. Dallas in October 2025 approved two buys through a GSA cooperative purchasing program (items 2 and 3).",
+  "gap": "unclear",
+  "why_it_matters_for_a_rules_engine": "For GSA contracts, the state exemption only works if federal law currently opens that schedule category to local governments. Add a second, federal eligibility check by GSA category.",
+  "quotes": [
+   {
+    "text": "is without effect",
+    "where": "p. 3, summary, on s. 271.103"
+   },
+   {
+    "text": "through the General Services Administration Cooperative Purchasing Program",
+    "where": "Dallas agenda 2025-10-22, item 3 (25-2835A)"
+   }
+  ],
+  "my_reading": "A clear example of a state rule that depends on a federal one. Whether Dallas's helicopter-services and software buys fell inside open GSA categories was not checked; nothing suggests they did not.",
+  "sources": [
+   {
+    "title": "Tex. Att'y Gen. Op. JC-0230",
+    "url": "https://www.oag.state.tx.us/sites/default/files/opinion-files/opinion/2000/jc0230.pdf",
+    "locator": "pp. 1-3",
+    "doc_date": "2000-06-07",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   },
+   {
+    "title": "Dallas City Council annotated agenda, October 22, 2025",
+    "url": "https://citysecretary2.dallascityhall.com/pdf/CC2025/102225AN.pdf",
+    "locator": "items 2 and 3",
+    "doc_date": "2025-10-22",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   }
+  ],
+  "unconfirmed": "Current GSA Cooperative Purchasing category scope was not researched here."
+ },
+ {
+  "id": "ag-ga-0247-2004",
+  "agency": "Counties (statewide)",
+  "kind": "ag_opinion",
+  "date": "2004-09-08",
+  "written_rule": "County Purchasing Act (Local Gov't Code ch. 262 subch. C) and 113.065.",
+  "what_happened": "The AG said a county contract awarded outside the Purchasing Act is 'not void ab initio but may be voided by a court', yet the county auditor may not approve claims on it and the commissioners court cannot cure it by ratifying.",
+  "gap": "none",
+  "why_it_matters_for_a_rules_engine": "For counties, a failed exemption means the auditor cannot pay. A county rule needs a hard stop where a city rule might be a warning.",
+  "quotes": [
+   {
+    "text": "not void ab initio but may be voided by a court",
+    "where": "opinion, on contracts not awarded under the Purchasing Act"
+   }
+  ],
+  "my_reading": "The opinion is not about co-ops. Applying it to a county co-op buy that turns out not to qualify is my inference.",
+  "sources": [
+   {
+    "title": "Tex. Att'y Gen. Op. GA-0247, as filed in a Fort Bend County agenda packet",
+    "url": "https://agendalink.fortbendcountytx.gov/mindocs/2025/CCTR/20251023_4039/minutes/3825%5F18B%5Fletter%5F%28ag%5Fopinion%5Fga%2D0247%29%2Epdf",
+    "locator": "whole opinion",
+    "doc_date": "2004-09-08",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   }
+  ],
+  "unconfirmed": "The AG's own copy was not opened. Whether a request in 2025-26 (RQ-0651-KP, on a county's unauthorised purchase) has been answered."
+ },
+ {
+  "id": "law-791-011-h-j",
+  "agency": "All Texas local governments using a purchasing co-op under ch. 791",
+  "kind": "law_change",
+  "date": "2013-09-01 (subsection (j) added by H.B. 1050)",
+  "written_rule": "Gov't Code 791.011(h): no engineering or architectural services through a purchasing co-op. 791.011(j): construction-related buys over $50,000 through a co-op need a written certification that no sealed plans are required, or that they have been prepared.",
+  "what_happened": "The 2025 threshold law (S.B. 1173) moved many $50,000 limits to $100,000 but does not touch 791.011. The co-op construction trigger therefore stays at $50,000.",
+  "gap": "none",
+  "why_it_matters_for_a_rules_engine": "Keep a separate $50,000 trigger for construction certification even where the bid limit is now $100,000. Block A/E services through ch. 791 co-ops outright.",
+  "quotes": [
+   {
+    "text": "An interlocal contract between a governmental entity and a purchasing cooperative may not be used to purchase",
+    "where": "791.011(h), followed by 'engineering or architectural services.'"
+   },
+   {
+    "text": "through a purchasing cooperative under this chapter in an amount greater than $50,000 unless a person",
+    "where": "791.011(j)"
+   },
+   {
+    "text": "designated by the local government certifies in writing that:",
+    "where": "791.011(j)"
+   }
+  ],
+  "my_reading": "An easy mistake in 2025-26 is to raise every $50,000 to $100,000. This one did not move.",
+  "sources": [
+   {
+    "title": "Tex. Gov't Code 791.011 (public.law copy of the statute)",
+    "url": "https://texas.public.law/statutes/tex._gov't_code_section_791.011",
+    "locator": "subsections (d), (h), (j)",
+    "doc_date": "current text as shown; last listed amendment eff. 2013-09-01",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   },
+   {
+    "title": "H.B. 1050, 83rd Leg., enrolled",
+    "url": "https://capitol.texas.gov/tlodocs/83R/billtext/html/HB01050F.htm",
+    "locator": "s. 1 and s. 12",
+    "doc_date": "eff. 2013-09-01",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   },
+   {
+    "title": "S.B. 1173, 89th Leg., enrolled",
+    "url": "https://capitol.texas.gov/tlodocs/89R/billtext/html/SB01173F.htm",
+    "locator": "whole bill; no mention of 791",
+    "doc_date": "eff. 2025-09-01",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   }
+  ],
+  "unconfirmed": "The wording covers contracts 'under this chapter' (791). Whether a co-op joined only under ch. 271 subch. F escapes it is untested in anything I found; treat it as applying. A lawyers' conference deck says an architect or engineer must certify; the statute says 'a person designated by the local government'."
+ },
+ {
+  "id": "audit-untd-2022",
+  "agency": "University of North Texas at Dallas",
+  "kind": "audit",
+  "date": "2022-09-08",
+  "written_rule": "State rules require architects and engineers to be chosen on qualifications first, price second.",
+  "what_happened": "State Comptroller auditors found the university used a building-improvement contract from a group purchasing program to buy engineering and architectural services (Contract B, $211,728 total). The university called it an oversight and agreed to follow the right method.",
+  "gap": "practice looser",
+  "why_it_matters_for_a_rules_engine": "Real local proof that the A/E bar is broken by scope creep: the co-op contract was fine for the building work but not for the design work inside it. Ask 'does the scope include design?' for every facility job.",
+  "quotes": [
+   {
+    "text": "they used the building contract under the group purchasing program for engineering and architect services",
+    "where": "p. 9"
+   },
+   {
+    "text": "Auditors identified one contract where the University failed to select the correct procurement method",
+    "where": "p. 9"
+   }
+  ],
+  "my_reading": "The only DFW audit found with an outright 'co-op not allowed here' finding. The university is a state body under Education Code 51.9335, not ch. 791, but the outcome matches 791.011(h) for cities and counties.",
+  "sources": [
+   {
+    "title": "Post-payment audit, University of North Texas at Dallas, Report 773-21-01 (Texas Comptroller)",
+    "url": "https://fmx.cpa.texas.gov/fm/audit/ar23-1q/UNTD.pdf",
+    "locator": "pp. 9-10",
+    "doc_date": "2022-09-08",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   }
+  ],
+  "unconfirmed": "How much of the $211,728 was design work."
+ },
+ {
+  "id": "audit-garland-2023",
+  "agency": "City of Garland",
+  "kind": "audit",
+  "date": "2023-04-27",
+  "written_rule": "No written comparison rule existed; the auditor measured practice against best value.",
+  "what_happened": "City auditors found 38% of sampled requisitions, and 55% of those over $50,000, used interlocal or co-op contracts, more than any other method, chosen for speed. Files held no evidence of comparison, even between co-ops. Four of eight nearby cities surveyed require comparison formally or informally. Management only 'Partially' agreed, promising to vet new co-ops, not to compare per purchase.",
+  "gap": "practice looser",
+  "why_it_matters_for_a_rules_engine": "Comparison is a local good-practice rule in about half of nearby cities, not state law. Model it as a per-agency switch with its own source, and never assume a price check happened.",
+  "quotes": [
+   {
+    "text": "as no evidence of comparisons was found.",
+    "where": "p. 12, Observation 3"
+   },
+   {
+    "text": "55% of the sampled PRs above $50,000 were procured through interlocal or cooperative purchase agreements",
+    "where": "p. 10"
+   },
+   {
+    "text": "50% of the cities formally or informally require comparisons.",
+    "where": "p. 12"
+   },
+   {
+    "text": "The Purchasing Department will also strictly evaluate any new purchasing cooperative",
+    "where": "p. 14, management response"
+   }
+  ],
+  "my_reading": "There was no breach of law or policy. The gap is between best-value talk and what the files show.",
+  "sources": [
+   {
+    "title": "Contract Procurement Audit, Report 202303 (City of Garland Internal Audit)",
+    "url": "https://www.garlandtx.gov/DocumentCenter/View/14084/Contract-Procurement-Audit-PDF",
+    "locator": "pp. 9-14",
+    "doc_date": "2023-04-27",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   }
+  ],
+  "unconfirmed": "The eight cities are not matched to answers. Page numbers come from page footers and may be off by one. Whether Garland has since adopted a comparison step."
+ },
+ {
+  "id": "policy-burleson-512",
+  "agency": "City of Burleson",
+  "kind": "policy_condition",
+  "date": "2023-10-16",
+  "written_rule": "Council Policy 36 s. 5.12(d): co-op quotes over $50,000 must come with documentation that the price is competitive with the market. State law has no such step.",
+  "what_happened": "Staff memos to council vary. June 2024 (nine vehicles via TIPS, $425,160): the memo reports quotes from several vendors up to $459,000. February 2025 (vacuum truck via BuyBoard, $517,845.57): market exploration and demonstrations, no competing prices. September 2025 (six trucks via BuyBoard, $260,995.50): no price check mentioned.",
+  "gap": "unclear",
+  "why_it_matters_for_a_rules_engine": "The best local example of a stricter written condition. Record it as 'evidence required: market price check over $50,000' and ask the user to attach it, because the council memo may not show it.",
+  "quotes": [
+   {
+    "text": "Cooperative quotes that exceed $50,000 must also be accompanied by documentation of steps taken",
+    "where": "Policy 36 s. 5.12(d), pp. 10-11"
+   },
+   {
+    "text": "to provide assurance that the cooperative price is competitive with current market pricing.",
+    "where": "Policy 36 s. 5.12(d)"
+   },
+   {
+    "text": "received quotes ranging from $425,160 to $459,000.",
+    "where": "Council memo, 2024-06-17"
+   },
+   {
+    "text": "explored several options in the marketplace to include in-the-field demonstrations by multiple vendors.",
+    "where": "Council memo, 2025-02-03"
+   }
+  ],
+  "my_reading": "Silence in a council memo is not proof the check was skipped; the paperwork may sit in the purchasing file. I read this as unclear, not a breach.",
+  "sources": [
+   {
+    "title": "Council Policy 36, Purchasing Policy, rev. 10-16-2023",
+    "url": "https://burlesontx.com/DocumentCenter/View/35754/Policy-36---Purchasing-Policy-rev-10-16-2023",
+    "locator": "s. 5.12, pp. 10-11",
+    "doc_date": "2023-10-16",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   },
+   {
+    "title": "Procurement Procedures",
+    "url": "https://www.burlesontx.com/DocumentCenter/View/26789",
+    "locator": "s. 3.8",
+    "doc_date": "2022-02-14",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   },
+   {
+    "title": "Council memo, nine vehicles via TIPS",
+    "url": "https://mccmeetingspublic.blob.core.usgovcloudapi.net/burlesontx-meet-8003f096a34741eaa9dbde947f2e9643/ITEM-Attachment-004-9054c343cb8c4296a88c307f7c3b9dab.pdf",
+    "locator": "memo",
+    "doc_date": "2024-06-17",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   },
+   {
+    "title": "Council memo, combination vacuum truck via BuyBoard",
+    "url": "https://mccmeetingspublic.blob.core.usgovcloudapi.net/burlesontx-meet-379e59e8a330416a9d31450c0371046a/ITEM-Attachment-001-7ff013c6dd564ff48f7df51c419718fb.pdf",
+    "locator": "memo",
+    "doc_date": "2025-02-03",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   },
+   {
+    "title": "Council memo, six light-duty trucks via BuyBoard",
+    "url": "https://mccmeetingspublic.blob.core.usgovcloudapi.net/burlesontx-meet-4e46e9a7a51c426682f90be947e9666f/ITEM-Attachment-004-42cd6dc1eab542998245ea269dbea76f.pdf",
+    "locator": "memo",
+    "doc_date": "2025-09-15",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   }
+  ],
+  "unconfirmed": "Only three memos were sampled, not chosen at random. Whether the $50,000 trigger moved to $100,000 after S.B. 1173."
+ },
+ {
+  "id": "practice-burleson-2026",
+  "agency": "City of Burleson",
+  "kind": "agenda_practice",
+  "date": "2026-01-20 and 2026-03-04",
+  "written_rule": "Policy 36 allows co-ops when in the city's best interest.",
+  "what_happened": "Staff told council the city used co-op agreements for 32 contracts over the bid threshold in FY2025 and estimated $73,824 saved in staff cost alone. A March 2026 committee memo recommends co-ops for all fleet replacement and says staff will try competitive bidding the following year to compare.",
+  "gap": "none",
+  "why_it_matters_for_a_rules_engine": "Co-op use is the default for large buys here, not the exception. Savings claims are staff-time estimates, not price savings: label them that way.",
+  "quotes": [
+   {
+    "text": "32 contracts over the competitive bidding threshold in FY 25.",
+    "where": "Council slides, 2026-01-20"
+   },
+   {
+    "text": "saved the City of Burleson $73,824 in administrative costs alone.",
+    "where": "Council slides, 2026-01-20"
+   },
+   {
+    "text": "will look to utilize competitive bidding in the following year to assess the best process moving forward",
+    "where": "Finance Committee memo, 2026-03-04"
+   }
+  ],
+  "my_reading": "Useful scale figure from a mid-size city. The city itself has not yet tested co-op prices against its own bids.",
+  "sources": [
+   {
+    "title": "Citywide procurement presentation",
+    "url": "https://mccmeetingspublic.blob.core.usgovcloudapi.net/burlesontx-meet-786b312229dd4faca42731b919780043/ITEM-Attachment-001-6d1ab9bbc99d4a8cbeb1294b195ea3c7.pdf",
+    "locator": "co-op slides",
+    "doc_date": "2026-01-20",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   },
+   {
+    "title": "Finance Committee memo, fleet replacement procurement method",
+    "url": "https://mccmeetingspublic.blob.core.usgovcloudapi.net/burlesontx-meet-73fba9f15dea43fda54084cc003c7166/ITEM-Attachment-005-860f00ac5ce840a8ada6ab7ba6eb664d.pdf",
+    "locator": "memo",
+    "doc_date": "2026-03-04",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   }
+  ],
+  "unconfirmed": ""
+ },
+ {
+  "id": "policy-carrollton-2024",
+  "agency": "City of Carrollton",
+  "kind": "policy_condition",
+  "date": "2024-03",
+  "written_rule": "Purchasing Policy Manual s. IV: co-op buys are exempt from bidding and quotes, but council must approve exempt contracts over $50,000 and the department must verify the co-op contract stays current for the life of the purchase.",
+  "what_happened": "No agenda or audit evidence on whether departments do this was found.",
+  "gap": "unclear",
+  "why_it_matters_for_a_rules_engine": "Three conditions to encode that state law does not spell out: council vote over the local limit even though no bid is needed; a contract-still-current check for the whole purchase, not only at order; invoice prices matched to the co-op contract.",
+  "quotes": [
+   {
+    "text": "for verifying that a current cooperative remains available for use throughout the life of the purchase.",
+    "where": "s. IV.3, p. 6"
+   },
+   {
+    "text": "the pricing and terms contained in the referenced cooperative and, in the case of negotiable cooperatives",
+    "where": "s. IV.3, p. 6"
+   },
+   {
+    "text": "If an exempt process is used, and the total cost of services is greater than $50,000,",
+    "where": "s. IV.2, p. 5, followed by 'Council approval is required to enter into a contract.'"
+   }
+  ],
+  "my_reading": "'Exempt from bidding' and 'exempt from council' are separate. Carrollton keeps the second.",
+  "sources": [
+   {
+    "title": "Purchasing Policy Manual, March 2024 (City of Carrollton)",
+    "url": "https://cityofcarrollton.com/home/showpublisheddocument/37961/638513883946570000",
+    "locator": "s. IV.2-IV.3, pp. 5-6; s. VI.b.3",
+    "doc_date": "2024-03",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   }
+  ],
+  "unconfirmed": "Whether limits changed after S.B. 1173 (September 2025). No practice evidence."
+ },
+ {
+  "id": "policy-addison-2023",
+  "agency": "Town of Addison",
+  "kind": "policy_condition",
+  "date": "2023",
+  "written_rule": "Purchasing Manual: the Purchasing Manager may sign co-op agreements and buy budgeted items off co-op or other entities' bid contracts without further council approval.",
+  "what_happened": "No practice evidence was gathered.",
+  "gap": "unclear",
+  "why_it_matters_for_a_rules_engine": "The opposite of Carrollton, next door. Council approval must be an agency-level setting; never infer it from region or size.",
+  "quotes": [
+   {
+    "text": "without further Council approval.",
+    "where": "Ch. 1 s. 2, Expenditure Authority F.2"
+   },
+   {
+    "text": "A purchase from an approved Cooperative or Interlocal Agreement satisfies the requirement for competitive bidding.",
+    "where": "Ch. 2 subch. A s. 2"
+   }
+  ],
+  "my_reading": "Gov't Code 791.011(d)(1) says an interlocal contract must be authorised by each governing body. A standing delegation may meet that; the manual alone does not show it.",
+  "sources": [
+   {
+    "title": "Purchasing Manual 2023 (Town of Addison)",
+    "url": "https://addisontx.gov/files/sharedassets/main/v/1/finance/documents/purchasing_manual_2023.pdf",
+    "locator": "Ch. 1 s. 2; Ch. 2 subch. A s. 2",
+    "doc_date": "2023",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   },
+   {
+    "title": "Tex. Gov't Code 791.011 (public.law copy of the statute)",
+    "url": "https://texas.public.law/statutes/tex._gov't_code_section_791.011",
+    "locator": "subsections (d), (h), (j)",
+    "doc_date": "current text as shown; last listed amendment eff. 2013-09-01",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   }
+  ],
+  "unconfirmed": "Chapter 3 s. 1 on interlocal purchasing was past the part read. Whether a council delegation is on file."
+ },
+ {
+  "id": "policy-planoisd-2024",
+  "agency": "Plano ISD",
+  "kind": "policy_condition",
+  "date": "2024",
+  "written_rule": "Purchasing Manual: with federal money, three quotes are required even from an awarded co-op vendor; board approval is required for co-op buys of $50,000 and up. The co-op name and contract number must be on the quote.",
+  "what_happened": "No audit or board-item evidence on compliance was gathered.",
+  "gap": "unclear",
+  "why_it_matters_for_a_rules_engine": "Funding source changes the co-op answer. Same item, same co-op: local funds need the contract number on the quote; federal funds also need three quotes, and an independent estimate and price analysis at $250,000.",
+  "quotes": [
+   {
+    "text": "NOTE: If using a cooperative, cooperative name and contract number MUST be on quote.",
+    "where": "p. 17"
+   },
+   {
+    "text": "Awarded Cooperative Vendor",
+    "where": "p. 21, federal funds table, rows showing '3 Quotes'"
+   },
+   {
+    "text": "REQUIRED for Cooperative Purchase",
+    "where": "p. 21, Board approval, $250,000 and over"
+   }
+  ],
+  "my_reading": "State law treats the co-op buy as bid. The district adds quotes mainly to satisfy federal rules.",
+  "sources": [
+   {
+    "title": "Purchasing Manual 2024 (Plano ISD)",
+    "url": "https://www.pisd.edu/cms/lib/TX02215173/Centricity/Domain/152/Plano ISD Purchasing Manual 2024.pdf",
+    "locator": "pp. 11, 17, 21",
+    "doc_date": "2024",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   }
+  ],
+  "unconfirmed": "Limits may have moved after S.B. 1173. Whether local-fund co-op buys over $10,000 also need three quotes is not clear from p. 17."
+ },
+ {
+  "id": "policy-dcta-2021",
+  "agency": "Denton County Transportation Authority (DCTA)",
+  "kind": "policy_condition",
+  "date": "2021-12-29",
+  "written_rule": "Procurement manual s. 2-120: options taken from another agency's contract must have terms substantially similar to the original and a price better than the market; if the first agency never evaluated the options, treat it as sole source. Section 2-115: cost or price analysis for all procurements.",
+  "what_happened": "No federal review finding against DCTA on this was found.",
+  "gap": "unclear",
+  "why_it_matters_for_a_rules_engine": "Transit agencies need their own rule set. 'Was the option priced and evaluated in the original award?' is a gate, and failing it changes the method to sole source.",
+  "quotes": [
+   {
+    "text": "DCTA shall determine that the option price is better than pricing available in the marketplace.",
+    "where": "s. 2-120(1)(b), p. 26"
+   },
+   {
+    "text": "Award shall be treated as sole source procurement if the awarding agency failed to evaluate the options",
+    "where": "s. 2-120(1)(c), p. 26"
+   },
+   {
+    "text": "Procurement and staff shall perform a cost or price analysis for all procurements",
+    "where": "s. 2-115(4), p. 23"
+   }
+  ],
+  "my_reading": "Much stricter than city co-op practice, and driven by federal transit rules.",
+  "sources": [
+   {
+    "title": "Procurement Policy and Procedures Manual, 12-29-21 (DCTA)",
+    "url": "https://www.dcta.net/sites/default/files/2022-01/Procurement%20Policy%20and%20Procedures%20Manual%2012-29-21.pdf",
+    "locator": "ss. 2-115, 2-120, 6-101",
+    "doc_date": "2021-12-29",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   }
+  ],
+  "unconfirmed": "May have been replaced since the January 2025 federal circular (4220.1G). The joint and piggyback pages of that circular (V-29 to V-34) could not be read. No DART, Trinity Metro or DCTA triennial or procurement review finding on co-ops was found."
+ },
+ {
+  "id": "policy-tarrant-2016",
+  "agency": "Tarrant County",
+  "kind": "policy_condition",
+  "date": "2016-02",
+  "written_rule": "2016 manual s. 11: co-op buys (BuyBoard, TCPN, DIR) over $50,000 need Commissioners Court award; buys under an interlocal agreement with another government do not, at any cost.",
+  "what_happened": "No audit evidence was found. The current manual's interlocal section could not be read.",
+  "gap": "unclear",
+  "why_it_matters_for_a_rules_engine": "Direct government-to-government interlocal and private co-op buys can have different approval rules inside one agency. The engine needs contract source type, not one 'co-op' flag.",
+  "quotes": [
+   {
+    "text": "An exemption exists for purchases made as a result of Interlocal agreements with other governmental agencies.",
+    "where": "s. 11, Contract Award, p. 42"
+   }
+  ],
+  "my_reading": "A real split between two things usually lumped together. Treat as historic until the current manual is checked.",
+  "sources": [
+   {
+    "title": "Purchasing Policies and Procedures, February 2016 (Tarrant County)",
+    "url": "https://www.tarrantcountytx.gov/content/dam/main/purchasing/Policies%20and%20Procedures%20Manual/TCPurchPolProced-Feb2016.pdf",
+    "locator": "s. 11, pp. 41-46",
+    "doc_date": "2016-02",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   },
+   {
+    "title": "Policies and Procedures Manual, current link (Tarrant County)",
+    "url": "https://www.tarrantcountytx.gov/content/dam/main/purchasing/Policies%20and%20Procedures%20Manual/PoliciesProceduresManual.pdf",
+    "locator": "table of contents and ss. 7.6.6-9.1 only",
+    "doc_date": "not shown",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   }
+  ],
+  "unconfirmed": "Current manual s. 12 (pp. 54-57, incl. 12.6 'Other Cooperative Agencies') is past what the tool returns. The 2016 rule may be superseded."
+ },
+ {
+  "id": "policy-collin-2025",
+  "agency": "Collin County",
+  "kind": "policy_condition",
+  "date": "2025-09-19",
+  "written_rule": "Purchasing Manual: repeats the state-law conditions for co-op participation and adds no quote, comparison, court-approval or verification step specific to co-ops.",
+  "what_happened": "No practice evidence was gathered.",
+  "gap": "none",
+  "why_it_matters_for_a_rules_engine": "Good baseline: 'state minimum only'. Lets the engine show what stricter neighbours add.",
+  "quotes": [
+   {
+    "text": "Be responsible for a Vendor's compliance with provisions relating to the quality of items and terms of delivery",
+    "where": "s. X.I, p. 35"
+   }
+  ],
+  "my_reading": "A policy that says nothing extra is itself useful data.",
+  "sources": [
+   {
+    "title": "Collin County Purchasing Manual, Final 9.19.25 (in agenda packet of 2025-10-06)",
+    "url": "https://eagenda.collincountytx.gov/docs/2025/CC/20251006_3144/58891%5FCollin%20County%20Purchasing%20Manual%20%2D%20FINAL%209%2E19%2E25%2Epdf",
+    "locator": "ss. X.B-X.I, pp. 33-35",
+    "doc_date": "2025-09-19",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   }
+  ],
+  "unconfirmed": "Absence is based on one reading of the manual by a summarising tool. Whether the court adopted this draft on 2025-10-06."
+ },
+ {
+  "id": "policy-anna-2025",
+  "agency": "City of Anna",
+  "kind": "policy_condition",
+  "date": "2020-04-14, rev. 2025-10",
+  "written_rule": "Manual Ch. 4 s. 3: co-op agreements must be Inter-local Cooperative Agreements presented to council; state program needs a council resolution.",
+  "what_happened": "No practice evidence was gathered.",
+  "gap": "none",
+  "why_it_matters_for_a_rules_engine": "Council acts on joining, separately from the later purchase. Store two approvals: membership and purchase.",
+  "quotes": [
+   {
+    "text": "City Council must pass a Resolution authorizing the City to participate in the program.",
+    "where": "Ch. 4 s. 3, p. 26"
+   },
+   {
+    "text": "must be presented to Council for them to authorize the City Manager to execute the agreement.",
+    "where": "Ch. 4 s. 3, p. 26"
+   }
+  ],
+  "my_reading": "Follows Gov't Code 791.011(d)(1). The manual does not say if its three-quote rule applies to co-op buys.",
+  "sources": [
+   {
+    "title": "Purchasing and Procedures Manual (City of Anna)",
+    "url": "https://www.annatexas.gov/DocumentCenter/View/4630",
+    "locator": "Ch. 3 s. 3; Ch. 4 s. 3, p. 26",
+    "doc_date": "2020-04-14, rev. 2025-10",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   },
+   {
+    "title": "Tex. Gov't Code 791.011 (public.law copy of the statute)",
+    "url": "https://texas.public.law/statutes/tex._gov't_code_section_791.011",
+    "locator": "subsections (d), (h), (j)",
+    "doc_date": "current text as shown; last listed amendment eff. 2013-09-01",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   }
+  ],
+  "unconfirmed": ""
+ },
+ {
+  "id": "audit-dallascounty-2020",
+  "agency": "Dallas County",
+  "kind": "audit",
+  "date": "2020-06-12 (released 2020-10-02)",
+  "written_rule": "Purchasing Manual requires a contract number or co-op contract number on pick-up purchase orders.",
+  "what_happened": "County auditors sampled 40 pick-up purchase orders from FY2017-18: none carried one. They also found the manual lacked due-diligence steps for buying through state programs (TPASS, TXMAS, DIR). Management agreed to update the manual and train staff.",
+  "gap": "practice looser",
+  "why_it_matters_for_a_rules_engine": "Missing contract numbers is the most checkable failure, and the same weakness that hurt Waco in court. Make co-op name plus contract number a required field.",
+  "quotes": [
+   {
+    "text": "all 40 PUPOs did not reference a contract number and/or a cooperative contract number",
+    "where": "p. 21"
+   },
+   {
+    "text": "and did not contain due diligence procedures and policies for items purchased through government procurement programs",
+    "where": "pp. 19-21, County Code Procedures"
+   },
+   {
+    "text": "The Contract Number or Cooperative Contract Number is required to be referenced on the pick-up purchase order.",
+    "where": "p. 22"
+   }
+  ],
+  "my_reading": "Small-dollar orders (management says $500 or less), so the money at risk is low, but the failure rate was total.",
+  "sources": [
+   {
+    "title": "Purchasing Audit FY2017-FY2018 (Dallas County Auditor)",
+    "url": "https://www.dallascounty.org/Assets/uploads/docs/auditor/Audits/Final_Audit_Report_Purchasing_FY_17-18.pdf",
+    "locator": "pp. 6, 19-23",
+    "doc_date": "2020-06-12",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   }
+  ],
+  "unconfirmed": "Whether the manual was later changed."
+ },
+ {
+  "id": "audit-dallasisd-2025",
+  "agency": "Dallas ISD",
+  "kind": "audit",
+  "date": "2025-02-18",
+  "written_rule": "District purchasing rules and Education Code 44.031 best-value factors.",
+  "what_happened": "The internal audit rated five purchasing findings, including awards that did not consider best value and unreliable contract data. Co-ops appear once, as a method that need not be bid; the audit did not test them.",
+  "gap": "unclear",
+  "why_it_matters_for_a_rules_engine": "Shows a blind spot: co-op buys can fall outside audit testing because they are treated as already competed.",
+  "quotes": [
+   {
+    "text": "such as cooperatives, sole source, and contracts, which aren't required to be competitively bid.",
+    "where": "p. 6"
+   }
+  ],
+  "my_reading": "No conclusion about Dallas ISD's co-op use can be drawn from this report.",
+  "sources": [
+   {
+    "title": "Procurement Audit Report (Dallas ISD Office of Internal Audit)",
+    "url": "https://resources.finalsite.net/images/v1740062666/dallasisdorg/womnclhv68kojdxpp7ot/ProcurementAuditReport.pdf",
+    "locator": "pp. 6, 10-23",
+    "doc_date": "2025-02-18",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   }
+  ],
+  "unconfirmed": ""
+ },
+ {
+  "id": "practice-dallas-2026-04",
+  "agency": "City of Dallas",
+  "kind": "agenda_practice",
+  "date": "2026-04-30",
+  "written_rule": "City Manager may approve buys up to $300,000 for general goods and services ($500,000 for design and construction); above that goes to council. A 2020 staff briefing says a co-op is not an exception to bidding but another way to meet it.",
+  "what_happened": "The monthly report lists 19 of 51 items (my count) as co-op or interlocal buys, about $4.28 million, all approved, or pending, within staff approval limits. They include roofing and playground work and a vet-services buy off Fort Worth's contract. Several say 'cooperative' without naming which co-op or contract.",
+  "gap": "unclear",
+  "why_it_matters_for_a_rules_engine": "The bulk of mid-size co-op use never shows on a council agenda, so agenda data undercounts it. Require a named co-op and contract number, and treat construction-type items as needing the 791.011(j) certificate.",
+  "quotes": [
+   {
+    "text": "Not an exception to competitive bidding; it is an alternative way for the City to meet the competitive bidding requirement",
+    "where": "Park Board briefing 2020-02-06, slide 16"
+   },
+   {
+    "text": "up to $300,000 for general goods and services and up to $500,000 for architecture, engineering, and construction (AEC).",
+    "where": "April 2026 report"
+   }
+  ],
+  "my_reading": "Nothing in the report shows a breach. It does not state whether plans were certified for the roofing and building items over $50,000, or whether prices were compared.",
+  "sources": [
+   {
+    "title": "Procurement Accountability Report, information as of April 30, 2026",
+    "url": "https://dallascityhall.com/government/citymanager/Documents/Council%20Materials/Procurement%20Accountability%20Report%20April%202026.pdf",
+    "locator": "pp. 3-9",
+    "doc_date": "2026-04-30",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   },
+   {
+    "title": "Procurement Accountability Report, information as of March 31, 2026",
+    "url": "https://dallascityhall.com/government/citymanager/Documents/Council%20Materials/H.%20PAR%20Mar%2031%202026.pdf",
+    "locator": "pp. 3-6",
+    "doc_date": "2026-03-31",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   },
+   {
+    "title": "Procurement Briefing to Park Board, 2-6-20",
+    "url": "https://dallascityhall.com:443/government/meetings/DCH%20Documents/park-board/Procurement%20Briefing%20to%20Park%20Board%202-6-20.pdf",
+    "locator": "slides 16-17",
+    "doc_date": "2020-02-06",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   }
+  ],
+  "unconfirmed": "Counts and totals are added up from tool-extracted tables and may be off by one or two items."
+ },
+ {
+  "id": "practice-dallas-council-2025-26",
+  "agency": "City of Dallas",
+  "kind": "agenda_practice",
+  "date": "2025-08-13 to 2026-10-28",
+  "written_rule": "Local Gov't Code 271.102 and Gov't Code ch. 791; no city policy text on price comparison was found.",
+  "what_happened": "Council items use DIR, OMNIA, Sourcewell, BuyBoard, TIPS, GSA, TXShare and a neighbour agency (DART) as co-op sources. Two staff memos on large co-op buys give no price comparison: $25.4 million of Microsoft licences via DIR (October 2026) and $3.15 million of firefighter gear via BuyBoard (May 2026), later adopted on consent. In August 2025 a council member pulled three co-op items for discussion; all passed unanimously.",
+  "gap": "unclear",
+  "why_it_matters_for_a_rules_engine": "Show 'price comparison: not stated' when a public memo is silent. Also allow a transit agency's contract as a source for a city.",
+  "quotes": [
+   {
+    "text": "through the interlocal cooperative agreement with Dallas Area Rapid Transit - Estimated amount of $325,000.00",
+    "where": "Agenda 2025-10-22, item 37 (25-2825A)"
+   },
+   {
+    "text": "Share Cooperative Purchasing Program for the Street Resurfacing, Sidewalk Replacement, and Capital Improvement",
+    "where": "Agenda 2025-10-22, item 20 (25-2750A), TXShare"
+   },
+   {
+    "text": "Adopted as part of the consent agenda.",
+    "where": "Minutes 2026-05-27, item 2 (firefighter gear)"
+   }
+  ],
+  "my_reading": "Silence in a memo is not proof that no comparison was made. A news summary says staff told council in August 2025 that they check co-op savings periodically; I could not confirm it in the minutes.",
+  "sources": [
+   {
+    "title": "Dallas City Council annotated agenda, October 22, 2025",
+    "url": "https://citysecretary2.dallascityhall.com/pdf/CC2025/102225AN.pdf",
+    "locator": "items 2, 3, 7, 20, 37",
+    "doc_date": "2025-10-22",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   },
+   {
+    "title": "Dallas City Council minutes, August 13, 2025",
+    "url": "https://citysecretary2.dallascityhall.com/pdf/CC2025/081325MIN.pdf",
+    "locator": "items 4, 53, 54",
+    "doc_date": "2025-08-13",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   },
+   {
+    "title": "Upcoming Agenda Item 26-3256A memo, Microsoft Government Enterprise",
+    "url": "https://dallascityhall.com/government/citymanager/Documents/FY26-27%20Memos/Upcoming%20Agenda%20Item%2026-3256A%20-%20Microsoft%20Government%20Enterprise.pdf",
+    "locator": "memo",
+    "doc_date": "2026-10-23",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   },
+   {
+    "title": "Firefighting PPE memo, draft item 26-1632A",
+    "url": "https://dallascityhall.com/government/citymanager/Documents/Council%20Materials/Item%20T.%20DFRs%20PPE%20Memo.pdf",
+    "locator": "pp. 1-2",
+    "doc_date": "2026-05-11",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   },
+   {
+    "title": "Dallas City Council minutes, May 27, 2026",
+    "url": "https://citysecretary2.dallascityhall.com/pdf/CC2026/052726Min.pdf",
+    "locator": "item 2 (26-0864)",
+    "doc_date": "2026-05-27",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   },
+   {
+    "title": "News summary of the August 13, 2025 meeting (third-party site, low reliability)",
+    "url": "https://cp.soar.com/articles/5655526/Dallas/Dallas-County/Texas/Dallas-City-Council-Explores-Cooperative-Procurement-and-Pepsi-Contract-Terms",
+    "locator": "article",
+    "doc_date": "2025-08-13 meeting",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   }
+  ],
+  "unconfirmed": "The city's Administrative Directive 4-5 and City Code co-op text could not be read. The firefighter gear memo's background section describes a different training contract, which looks like a drafting error."
+ },
+ {
+  "id": "audit-hays-hgac-2017",
+  "agency": "Hays County (outside DFW), using Houston-Galveston Area Council contracts",
+  "kind": "audit",
+  "date": "2017-06-22",
+  "written_rule": "Federal grant rules (2 CFR 200) apply to purchases with FEMA money, whatever state law says about co-ops.",
+  "what_happened": "Homeland Security's inspector general recommended disallowing $1,473,045 ($1,104,784 federal share) for two debris contracts bought through H-GAC, a regional council like NCTCOG. H-GAC demanded experience far beyond the county's need (three jobs of at least 1 million cubic yards; the county needed about 150,000), and did not take all required steps to include small and minority firms.",
+  "gap": "practice looser",
+  "why_it_matters_for_a_rules_engine": "A regional council's contract can satisfy Texas law and still fail federal rules. If funding is federal, look behind the co-op award: were its requirements reasonable for this buyer, and were the outreach steps taken? The buyer carries the loss.",
+  "quotes": [
+   {
+    "text": "the use of these shared services does not relieve the grant recipient or subrecipient of its responsibility",
+    "where": "p. 3"
+   },
+   {
+    "text": "HGAC required its prospective debris removers to have performed three debris removal projects",
+    "where": "p. 4"
+   },
+   {
+    "text": "HGAC did not take all of these required affirmative steps",
+    "where": "p. 6"
+   },
+   {
+    "text": "Disallow as ineligible $1,473,045 ($1,104,784 Federal share)",
+    "where": "p. 8"
+   }
+  ],
+  "my_reading": "The best single example for this project, because NCTCOG/TXShare sits in the same position in DFW. It says nothing about TXShare contracts themselves.",
+  "sources": [
+   {
+    "title": "OIG-17-77-D, FEMA Should Disallow $1.5 Million in Grant Funds Awarded to Hays County, Texas",
+    "url": "https://www.oversight.gov/sites/default/files/oig-reports/OIG-17-77-D-Jun17.pdf",
+    "locator": "pp. 3-9",
+    "doc_date": "2017-06-22",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   }
+  ],
+  "unconfirmed": "FEMA's final decision: the report leaves recommendation 1 open and FEMA said it would review the claims. Federal outreach rules have changed since 2017; check the current 2 CFR 200.321."
+ },
+ {
+  "id": "audit-houston-2022-04",
+  "agency": "City of Houston (outside DFW)",
+  "kind": "audit",
+  "date": "2021-08-17",
+  "written_rule": "Administrative Policy 5-11 s. 5.4: a department must complete a 'Request to Purchase from Cooperative/Interlocal' form. Procedures also require an up-to-date list of approved agreements.",
+  "what_happened": "Auditors found emergency vehicles bought through interlocal agreements without the form, and purchasing managers who did not know the approved list existed.",
+  "gap": "practice looser",
+  "why_it_matters_for_a_rules_engine": "Even where a stricter rule exists, the form and the approved list are what get missed. Surface the agency's own list and form inside the workflow.",
+  "quotes": [
+   {
+    "text": "SPD Division Managers are unaware of a listing of approved Interlocal and Cooperative Purchasing Agreements.",
+    "where": "p. 13, Finding 4"
+   },
+   {
+    "text": "is unable to locate documentation to support this variance from policy",
+    "where": "p. 12, Finding 3"
+   }
+  ],
+  "my_reading": "Shows the same pattern as Dallas County: the purchase was probably lawful, the paper trail was not there.",
+  "sources": [
+   {
+    "title": "Procurement Performance Audit, Report 2022-04 (Houston Controller)",
+    "url": "https://311.houstontx.gov/controller/audit/reports/2022-04.pdf",
+    "locator": "pp. 12-13, 19",
+    "doc_date": "2021-08-17",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   }
+  ],
+  "unconfirmed": ""
+ },
+ {
+  "id": "audit-hisd-2025",
+  "agency": "Houston ISD (outside DFW)",
+  "kind": "audit",
+  "date": "2025-01-10",
+  "written_rule": "Board approval of large purchases.",
+  "what_happened": "Ten co-op projects started after August 10, 2023, each with total purchases over $1 million, had not gone to the board. Internal audit found normal system approvals and budget limits were followed; the projects were set for after-the-fact ratification on January 16, 2025.",
+  "gap": "unclear",
+  "why_it_matters_for_a_rules_engine": "Track running total by co-op vendor or project, not each order. Orders that are each within staff authority can add up past the board limit.",
+  "quotes": [
+   {
+    "text": "All 10 cooperative projects adhered to standard approval processes within SAP.",
+    "where": "Results section"
+   }
+  ],
+  "my_reading": "A co-op's bid exemption does not remove the board's own approval limit.",
+  "sources": [
+   {
+    "title": "Internal Audit Memo, Cooperative Purchases as of 01-10-25 (Houston ISD)",
+    "url": "https://www.houstonisd.org/cms/lib2/TX01001591/Centricity/domain/40609/reports/HISD%20Internal%20Audit%20Memo%20-%20Cooperative%20Purchases%20as%20of%2001-10-25%20.pdf",
+    "locator": "Summary; Background; Results",
+    "doc_date": "2025-01-10",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   }
+  ],
+  "unconfirmed": "The memo does not quote the board rule that was missed; the $1 million figure comes from the audit scope. Whether the board ratified."
+ },
+ {
+  "id": "rule-edcode-44-0331",
+  "agency": "Texas school districts",
+  "kind": "policy_condition",
+  "date": "not shown (current text)",
+  "written_rule": "Education Code 44.0331: a district with a co-op contract of $25,000 or more must document every contract-related fee and report it each year as an agenda item in an open board meeting.",
+  "what_happened": "No DFW board item showing the annual report was located in this pass. It was not searched for district by district.",
+  "gap": "unclear",
+  "why_it_matters_for_a_rules_engine": "School-only duty that follows the co-op contract, not the purchase. Its $25,000 trigger did not move with S.B. 1173.",
+  "quotes": [
+   {
+    "text": "The written report must appear as an agenda item.",
+    "where": "44.0331(b)"
+   },
+   {
+    "text": "shall document a contract-related fee, including a management fee, paid by or to the district",
+    "where": "44.0331(a)"
+   }
+  ],
+  "my_reading": "Easy to miss because it sits outside 44.031 and applies after the buy.",
+  "sources": [
+   {
+    "title": "Tex. Educ. Code 44.0331 (public.law copy)",
+    "url": "https://texas.public.law/statutes/tex._educ._code_section_44.0331",
+    "locator": "subsections (a)-(c)",
+    "doc_date": "not shown",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   },
+   {
+    "title": "S.B. 1173, 89th Leg., enrolled",
+    "url": "https://capitol.texas.gov/tlodocs/89R/billtext/html/SB01173F.htm",
+    "locator": "list of amended sections",
+    "doc_date": "eff. 2025-09-01",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   }
+  ],
+  "unconfirmed": "Compliance by DFW districts. No AG opinion on school co-op fees was found."
+ },
+ {
+  "id": "law-sb1173-2025",
+  "agency": "Texas cities, counties, school districts and others",
+  "kind": "law_change",
+  "date": "2025-09-01",
+  "written_rule": "Bid threshold raised from $50,000 to $100,000 in Educ. Code 44.031, Local Gov't Code 252.021, 252.0215, 262.003, 262.023, 271.024, 271.054 and others.",
+  "what_happened": "The bill does not mention co-ops or interlocal contracts. Many DFW manuals still tie co-op steps (council vote, price check) to $50,000, and local limits do not move by themselves.",
+  "gap": "unclear",
+  "why_it_matters_for_a_rules_engine": "Store state limits and local limits separately, each with an effective date. Purchases before September 1, 2025 keep the old rule.",
+  "quotes": [
+   {
+    "text": "This Act takes effect September 1, 2025.",
+    "where": "s. 12"
+   },
+   {
+    "text": "The changes in law made by this Act apply only to a purchase made on or after the effective date of this Act.",
+    "where": "s. 11"
+   }
+  ],
+  "my_reading": "Between $50,000 and $100,000 a co-op is no longer needed to avoid a state bid, so it may matter less there. That is my inference.",
+  "sources": [
+   {
+    "title": "S.B. 1173, 89th Leg., enrolled",
+    "url": "https://capitol.texas.gov/tlodocs/89R/billtext/html/SB01173F.htm",
+    "locator": "ss. 1-12",
+    "doc_date": "eff. 2025-09-01",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   }
+  ],
+  "unconfirmed": ""
+ },
+ {
+  "id": "law-hb223-2025",
+  "agency": "Texas cities",
+  "kind": "law_change",
+  "date": "2025-09-01",
+  "written_rule": "Local Gov't Code 252.022(a)(4): the exemption for personal, professional or planning services no longer covers lobbying or government relations. Existing 252.022(a)(12)(D) exempts personal property sold under a co-op interlocal contract run by a regional planning commission.",
+  "what_happened": "The change is narrow and does not alter co-op law. Re-reading 252.022 turned up the regional council exemption, which covers 'personal property' only.",
+  "gap": "none",
+  "why_it_matters_for_a_rules_engine": "Two rules. Lobbying contracts now need competition over the limit. And for NCTCOG/TXShare contracts, 252.022(a)(12)(D) supports goods only; services must rest on 271.102 or 791.025 instead.",
+  "quotes": [
+   {
+    "text": "other than lobbying, government relations, or similar services",
+    "where": "252.022(a)(4) as amended"
+   },
+   {
+    "text": "under an interlocal contract for cooperative purchasing administered by a regional planning commission",
+    "where": "252.022(a)(12)(D)"
+   }
+  ],
+  "my_reading": "The goods-only point is my reading of the words 'personal property sold'. In practice 271.102(c) covers 'goods or services', so TXShare services still have a route.",
+  "sources": [
+   {
+    "title": "H.B. 223, 89th Leg., enrolled",
+    "url": "https://capitol.texas.gov/tlodocs/89R/billtext/html/HB00223F.htm",
+    "locator": "s. 1 (252.022(a)(4), (12)); ss. 2-3",
+    "doc_date": "eff. 2025-09-01",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   },
+   {
+    "title": "Tex. Local Gov't Code 271.102 (public.law copy)",
+    "url": "https://texas.public.law/statutes/tex._local_gov%27t_code_section_271.102",
+    "locator": "subsection (c)",
+    "doc_date": "not shown",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   }
+  ],
+  "unconfirmed": "No authority found that tests the goods-only reading."
+ },
+ {
+  "id": "law-sb1225-2025-dead",
+  "agency": "Texas local governments",
+  "kind": "law_change",
+  "date": "2025 session (did not pass)",
+  "written_rule": "Proposed Local Gov't Code 302.009: no co-op purchase over $50,000 of utility audits or design services tied to energy savings contracts, under either ch. 791 or ch. 271 subch. F.",
+  "what_happened": "Referred to Senate Business & Commerce on 2025-02-28 and listed as dead on 2025-06-02.",
+  "gap": "none",
+  "why_it_matters_for_a_rules_engine": "Not law: do not encode. Useful as a signal of where limits may come next, and it names both co-op statutes, unlike 791.011(h).",
+  "quotes": [
+   {
+    "text": "A local government may not use a purchasing cooperative under Chapter 791, Government Code",
+    "where": "s. 2, proposed 302.009(b), as introduced"
+   }
+  ],
+  "my_reading": "No enacted 2025 change to Gov't Code ch. 791 or Local Gov't Code ch. 271 subch. F was found.",
+  "sources": [
+   {
+    "title": "S.B. 1225, 89th Leg., introduced",
+    "url": "https://capitol.texas.gov/tlodocs/89R/billtext/html/SB01225I.htm",
+    "locator": "s. 2",
+    "doc_date": "2025",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   },
+   {
+    "title": "BillTrack50 page for S.B. 1225",
+    "url": "https://www.billtrack50.com/billdetail/1827968",
+    "locator": "status",
+    "doc_date": "2025-06-02",
+    "read_date": "2026-12-26",
+    "read_level": "read"
+   }
+  ],
+  "unconfirmed": "Status comes from a tracking site, not the Legislature's own history page. 'No enacted change' rests on searches and the bills read, not a full session index."
+ }
+]

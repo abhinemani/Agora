@@ -3455,16 +3455,25 @@
      "set_by": [
       "local"
      ],
-     "approver": null
+     "approver": "Director or assistant director"
     },
     {
-     "amount": "Over $3,000, under $50,000",
+     "amount": "Over $3,000, up to $25,000",
      "from": 3000,
      "needs": "Three quotes",
      "set_by": [
       "local"
      ],
-     "approver": null
+     "approver": "Director or assistant director"
+    },
+    {
+     "amount": "Over $25,000, under $50,000",
+     "from": 25000,
+     "needs": "Three quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": "City manager or assistant city manager"
     },
     {
      "amount": "Exactly $50,000",
@@ -3510,6 +3519,19 @@
      "read": "checked"
     },
     {
+     "id": "policy:bay-director",
+     "topic": "approve",
+     "text": "A director or assistant director signs up to $25,000.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "Director or assistant director",
+     "quote": "Up to $25,000 Director or Assistant Director",
+     "cite": null,
+     "url": "https://baytown.org/1510/Purchasing-Policy",
+     "read": "checked"
+    },
+    {
      "id": "policy:bay-coop",
      "topic": "contract",
      "text": "The city can use a co-op. The supplier's quote must name the co-op and its contract number.",
@@ -3523,6 +3545,45 @@
      "read": "checked"
     },
     {
+     "id": "route:baytp-interlocal",
+     "topic": "contract",
+     "text": "Baytown can use another public agency’s contract through an agreement between the two.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Inter-local agreements are used when two public entities agree in advance to utilize the other’s contract",
+     "cite": "Purchasing Policy, Competitive Bidding Exemptions",
+     "url": "https://baytown.org/1510/Purchasing-Policy",
+     "read": "checked"
+    },
+    {
+     "id": "route:baytp-sole",
+     "topic": "special",
+     "text": "Baytown can skip bids for something only one source has, such as patented items or captive replacement parts.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "is exempt from competitive purchasing requirements",
+     "cite": "Purchasing Policy, Competitive Bidding Exemptions",
+     "url": "https://baytown.org/1510/Purchasing-Policy",
+     "read": "checked"
+    },
+    {
+     "id": "route:baytp-professional",
+     "topic": "exempt",
+     "text": "Baytown doesn’t have to bid personal, professional or planning services.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "professional services are exempt from competitive purchasing requirements for purchases of personal, professional, or planning services",
+     "cite": "Purchasing Policy, Competitive Bidding Exemptions",
+     "url": "https://baytown.org/1510/Purchasing-Policy",
+     "read": "checked"
+    },
+    {
      "id": "policy:bay-quotes",
      "topic": "amount",
      "text": "Over $3,000 and up to $49,999.99, Baytown gets at least three written quotes, two of them from minority-owned or historically underutilized businesses.",
@@ -3531,6 +3592,19 @@
      "quotes": 3,
      "approver": null,
      "quote": "Purchases between $3,000.01 to $49,999.99 require a minimum of three (3) written quotes",
+     "cite": null,
+     "url": "https://baytown.org/1510/Purchasing-Policy",
+     "read": "checked"
+    },
+    {
+     "id": "policy:bay-manager",
+     "topic": "approve",
+     "text": "From $25,000.01 to $49,999.99, the city manager or an assistant city manager signs.",
+     "from": 25000,
+     "above": true,
+     "quotes": null,
+     "approver": "City manager or assistant city manager",
+     "quote": "$25,000.01 - $49,999.99 City Manager or Assistant City Manager",
      "cite": null,
      "url": "https://baytown.org/1510/Purchasing-Policy",
      "read": "checked"
@@ -3674,9 +3748,11 @@
     "passages": 5,
     "file": "seed/rules/found/gov_tx_baytown.json"
    },
-   "notes": [],
+   "notes": [
+    "The limits count everything the city pays one supplier, across departments and years."
+   ],
    "missing": [
-    "The date of the policy. The page still uses $50,000, from before the state's bid limit rose.",
+    "Whether the policy has changed since October 2023. It still uses $50,000, from before the state's bid limit rose.",
     "Another page to save by hand. Save by hand. Found by search, not read. The site limits automated reading in places",
     "Another page to save by hand. Save by hand. Found by search, not read. The site limits automated reading in places"
    ],

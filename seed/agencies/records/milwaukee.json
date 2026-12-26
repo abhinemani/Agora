@@ -72,6 +72,19 @@
      "read": "checked"
     },
     {
+     "id": "policy:mkc-sign",
+     "topic": "paper",
+     "text": "A written contract isn't valid until the comptroller, the county executive and the corporation counsel, or people they name, have signed it.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Contracts cannot be valid without the signature of the Comptroller, OCC, and the County Executive, or each of their approved designees.",
+     "cite": null,
+     "url": "https://county.milwaukee.gov/files/county/administrative-services/AMOP/Chapter-15--CBDP/15.01---Contracting-Administration-Process.pdf",
+     "read": "checked"
+    },
+    {
      "id": "policy:mkc-coop",
      "topic": "contract",
      "text": "The county can buy on contracts that another government or an association already competed. The county's procurement office keeps its co-op agreements.",
@@ -81,6 +94,32 @@
      "approver": null,
      "quote": "Purchases made through existing competitive solicitations that were performed by other units of government or association memberships.",
      "cite": null,
+     "url": "https://county.milwaukee.gov/files/county/administrative-services/AMOP/Chapter-15--CBDP/15.01---Contracting-Administration-Process.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:milwc-coop",
+     "topic": "contract",
+     "text": "Milwaukee County can buy through a contract another government or an association already competed.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Purchases made through existing competitive solicitations that were performed by other units of government or association memberships.",
+     "cite": "AMOP 15.01 § 4.N",
+     "url": "https://county.milwaukee.gov/files/county/administrative-services/AMOP/Chapter-15--CBDP/15.01---Contracting-Administration-Process.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:milwc-exception",
+     "topic": "special",
+     "text": "A Milwaukee County department can ask the county’s procurement office for an exception to competition.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The county’s procurement office decides.",
+     "quote": "must complete a Request for Exception to Purchasing and Bidding Form and attach supporting documentation",
+     "cite": "AMOP 15.01 § 4.AA",
      "url": "https://county.milwaukee.gov/files/county/administrative-services/AMOP/Chapter-15--CBDP/15.01---Contracting-Administration-Process.pdf",
      "read": "checked"
     },

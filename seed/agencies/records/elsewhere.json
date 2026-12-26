@@ -140,6 +140,84 @@
      "read": "checked"
     },
     {
+     "id": "route:goffq-tech",
+     "topic": "special",
+     "text": "Goffstown can get quotes instead of sealed bids for technology the Select Board calls critical.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The finance director.",
+     "quote": "may be exempt from the RFP and bid requirements, instead only requiring an appropriate amount of quotes",
+     "cite": "Purchasing Policy § 2.5(a)",
+     "url": "https://goffstownnh.gov/DocumentCenter/View/1453/PurchasingPolicyAmended01242022",
+     "read": "checked"
+    },
+    {
+     "id": "route:goffq-subscription",
+     "topic": "special",
+     "text": "Goffstown can renew technology and service subscriptions it already approved without new quotes or bids.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The finance director.",
+     "quote": "As the goal of these arrangements is continuation of previously approved services, such requirements shall not apply.",
+     "cite": "Purchasing Policy § 1.12",
+     "url": "https://goffstownnh.gov/DocumentCenter/View/1453/PurchasingPolicyAmended01242022",
+     "read": "checked"
+    },
+    {
+     "id": "route:goffq-beatstate",
+     "topic": "special",
+     "text": "Goffstown can skip bids when a vendor offers equal value for less than the state or co-op contract.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The finance director.",
+     "quote": "may be exempt from bid and quote procedures. Evidence and documentation must be presented",
+     "cite": "Purchasing Policy § 2.5(c)",
+     "url": "https://goffstownnh.gov/DocumentCenter/View/1453/PurchasingPolicyAmended01242022",
+     "read": "checked"
+    },
+    {
+     "id": "route:goffq-diagnostic",
+     "topic": "special",
+     "text": "Goffstown can have the shop that diagnosed a repair do the work without bids.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The finance director.",
+     "quote": "would otherwise require duplication of work to have done elsewhere",
+     "cite": "Purchasing Policy § 2.5(f)",
+     "url": "https://goffstownnh.gov/DocumentCenter/View/1453/PurchasingPolicyAmended01242022",
+     "read": "checked"
+    },
+    {
+     "id": "route:goffq-maker",
+     "topic": "special",
+     "text": "Goffstown can skip bids for service on equipment when the maker limits who may repair it.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The finance director.",
+     "quote": "where use of service and repair vendors is explicitly restricted by the manufacturer",
+     "cite": "Purchasing Policy § 2.5(h)",
+     "url": "https://goffstownnh.gov/DocumentCenter/View/1453/PurchasingPolicyAmended01242022",
+     "read": "checked"
+    },
+    {
+     "id": "route:goffq-list",
+     "topic": "special",
+     "text": "Goffstown can use a vendor from a list the Select Board approved, in place of sealed bids.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The Select Board approves the list.",
+     "quote": "may be selected to provide such services in the place of formal sealed bidding procedure requirement",
+     "cite": "Purchasing Policy § 7.2(f)",
+     "url": "https://goffstownnh.gov/DocumentCenter/View/1453/PurchasingPolicyAmended01242022",
+     "read": "checked"
+    },
+    {
      "id": "policy:goff-official",
      "topic": "paper",
      "text": "Buying from one of the town's own elected officials takes open bids over $200.",
@@ -259,7 +337,7 @@
    ],
    "waiting": null,
    "notes": [
-    "The policy lists its own exceptions: critical technology, one supplier, repairs that start with a diagnosis, emergencies, and repairs only the maker's shops may do. Each needs its own memo.",
+    "The policy lists its own exceptions: critical technology, one supplier, repairs that start with a diagnosis, emergencies, and repairs only the maker's shops may do. Each needs its own memo, and the finance director approves it.",
     "The town's link still names the January 2022 edition. The policy it opens was adopted December 9, 2024."
    ],
    "missing": [
@@ -1098,6 +1176,71 @@
      "approver": null,
      "quote": "It is not required to obtain bids for used personal property.",
      "cite": "Procurement Manual, item 13",
+     "url": "https://www.boisecounty.us/wp-content/uploads/2023/01/Res-2023-01-Procurement-Policy-Procedure-Manual.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:boisq-state",
+     "topic": "contract",
+     "text": "Boise County can buy straight from Idaho’s statewide contracts and federal GSA schedules.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "because such contracts have already been competitively bid",
+     "cite": "Procurement Policy and Procedure Manual § IX.A.1",
+     "url": "https://www.boisecounty.us/wp-content/uploads/2023/01/Res-2023-01-Procurement-Policy-Procedure-Manual.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:boisq-professional",
+     "topic": "exempt",
+     "text": "Boise County doesn’t have to bid the services of an independent contractor.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "exempts the procurement of personal or professional services of an independent contractor from bidding requirements",
+     "cite": "Procurement Policy and Procedure Manual § IX.A.4",
+     "url": "https://www.boisecounty.us/wp-content/uploads/2023/01/Res-2023-01-Procurement-Policy-Procedure-Manual.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:boisq-resale",
+     "topic": "special",
+     "text": "Boise County doesn’t have to bid goods it buys only to resell.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Procurement of Goods for Direct Resale",
+     "cite": "Procurement Policy and Procedure Manual § IX.A.14",
+     "url": "https://www.boisecounty.us/wp-content/uploads/2023/01/Res-2023-01-Procurement-Policy-Procedure-Manual.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:boisq-waste",
+     "topic": "exempt",
+     "text": "Boise County doesn’t have to bid solid waste contracts.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "The award of solid waste contracts are exempted from the bidding process",
+     "cite": "Procurement Policy and Procedure Manual § IX.A.9",
+     "url": "https://www.boisecounty.us/wp-content/uploads/2023/01/Res-2023-01-Procurement-Policy-Procedure-Manual.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:boisq-auction",
+     "topic": "special",
+     "text": "Boise County can buy equipment at a public auction the commissioners approved beforehand.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The county commissioners, beforehand.",
+     "quote": "the Commissioners may preauthorize the purchase of equipment at a public auction",
+     "cite": "Procurement Policy and Procedure Manual § IX.A.15",
      "url": "https://www.boisecounty.us/wp-content/uploads/2023/01/Res-2023-01-Procurement-Policy-Procedure-Manual.pdf",
      "read": "checked"
     },
@@ -1958,6 +2101,32 @@
      "read": "checked"
     },
     {
+     "id": "route:billq-professional",
+     "topic": "exempt",
+     "text": "Up to $49,999.99, Billings can negotiate directly with architects, engineers, surveyors, software firms and consultants.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "for which the fees are estimated not to exceed $49,999.99 may contract for those professional services by direct negotiation",
+     "cite": "Purchasing Procedures § B.1.5",
+     "url": "https://billingsmt.gov/DocumentCenter/View/53808/2025-PURCHASING-PROCEDURES",
+     "read": "checked"
+    },
+    {
+     "id": "route:billq-surplus",
+     "topic": "special",
+     "text": "Billings can get items through Montana’s surplus property program.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "The City is an organization permitted to dispose of and procure items through the program",
+     "cite": "Purchasing Procedures § E.1",
+     "url": "https://billingsmt.gov/DocumentCenter/View/53808/2025-PURCHASING-PROCEDURES",
+     "read": "checked"
+    },
+    {
      "id": "policy:bil-admin",
      "topic": "approve",
      "text": "At $10,000 or more, the city administrator approves the purchase order too.",
@@ -2053,6 +2222,8 @@
    ],
    "waiting": null,
    "notes": [
+    "Over $80,000, the City Council also approves a co-op purchase or one with a single source.",
+    "A used vehicle over $25,000 needs two quotes for comparable ones.",
     "Professional services can be negotiated directly up to $49,999.99. Above that, the city asks for proposals or qualifications."
    ],
    "missing": [],
@@ -3211,21 +3382,31 @@
     {
      "amount": "From $10,000, under $25,000",
      "from": 10000,
-     "needs": "Quotes",
+     "needs": "Three quotes",
      "set_by": [
       "local"
      ],
-     "approver": "Division director"
+     "approver": "Purchasing director"
     },
     {
-     "amount": "$25,000 or more",
+     "amount": "From $25,000, under $50,000",
      "from": 25000,
      "needs": "A formal bid",
      "set_by": [
       "state",
       "local"
      ],
-     "approver": "Division director"
+     "approver": "County manager"
+    },
+    {
+     "amount": "$50,000 or more",
+     "from": 50000,
+     "needs": "A formal bid",
+     "set_by": [
+      "state",
+      "local"
+     ],
+     "approver": "Board of County Commissioners"
     }
    ],
    "local_rules": [
@@ -3399,14 +3580,40 @@
      "read": "checked"
     },
     {
+     "id": "route:sedgq-undercover",
+     "topic": "special",
+     "text": "The Sheriff’s Office can buy undercover vehicles without bids.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The purchasing director alone.",
+     "quote": "undercover vehicle purchases shall be approved solely by the Purchasing Director",
+     "cite": "Charter Resolution No. 68 § 4(D)",
+     "url": "https://sedgwickcounty.org/media/66401/2401-charter-68-purchasing-and-contracting-procedures.pdf",
+     "read": "checked"
+    },
+    {
      "id": "policy:sgw-informal",
      "topic": "amount",
-     "text": "From $10,000 and under $25,000, it offers the purchase publicly by informal bid or request for quotes.",
+     "text": "From $10,000 and under $25,000, it asks at least three vendors, by informal bid or request for quotes.",
+     "from": 10000,
+     "above": false,
+     "quotes": 3,
+     "approver": null,
+     "quote": "The Purchasing Division will send the RFQ/informal solicitation to at least three (3) vendors",
+     "cite": null,
+     "url": "https://sedgwickcounty.org/media/66401/2401-charter-68-purchasing-and-contracting-procedures.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:sgw-purchasing",
+     "topic": "approve",
+     "text": "From $10,000 and under $25,000, the purchasing director decides.",
      "from": 10000,
      "above": false,
      "quotes": null,
-     "approver": null,
-     "quote": "Purchases between $10,000 and $24,999.99 shall be offered by means of an RFQ/informal bid/proposal process",
+     "approver": "Purchasing director",
+     "quote": "the Purchasing Director shall make the final determination as to which bidder(s) meets the required threshold",
      "cite": null,
      "url": "https://sedgwickcounty.org/media/66401/2401-charter-68-purchasing-and-contracting-procedures.pdf",
      "read": "checked"
@@ -3420,6 +3627,32 @@
      "quotes": null,
      "approver": null,
      "quote": "Purchases of $25,000 or more shall be offered by means of a sealed bid/proposal process",
+     "cite": null,
+     "url": "https://sedgwickcounty.org/media/66401/2401-charter-68-purchasing-and-contracting-procedures.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:sgw-manager",
+     "topic": "approve",
+     "text": "From $25,000 and under $50,000, the county manager decides, and may send it to the Bid Board.",
+     "from": 25000,
+     "above": false,
+     "quotes": null,
+     "approver": "County manager",
+     "quote": "the County Manager shall make the final determination as to which bidder(s) meets the required threshold",
+     "cite": null,
+     "url": "https://sedgwickcounty.org/media/66401/2401-charter-68-purchasing-and-contracting-procedures.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:sgw-board",
+     "topic": "approve",
+     "text": "At $50,000 or more, the county commissioners decide, after the Bid Board recommends.",
+     "from": 50000,
+     "above": false,
+     "quotes": null,
+     "approver": "Board of County Commissioners",
+     "quote": "the Board of County Commissioners shall make the final determination as to which bidder(s) meets the required threshold",
      "cite": null,
      "url": "https://sedgwickcounty.org/media/66401/2401-charter-68-purchasing-and-contracting-procedures.pdf",
      "read": "checked"
@@ -3499,11 +3732,11 @@
    ],
    "waiting": null,
    "notes": [
+    "A contract of several years counts at its full cost, year by year added up.",
     "The county opted out of parts of Kansas's county bidding law by this charter resolution."
    ],
    "missing": [
-    "A newer edition. This one took effect April 10, 2017.",
-    "Who approves from $10,000. The resolution sends bids to a Bid Board and the county commissioners."
+    "A newer edition. This one took effect April 10, 2017."
    ],
    "law": {
     "as": "KS county",

@@ -4669,7 +4669,7 @@
      "set_by": [
       "local"
      ],
-     "approver": "Executive director"
+     "approver": "Board of commissioners"
     }
    ],
    "local_rules": [
@@ -4739,6 +4739,19 @@
      "read": "checked"
     },
     {
+     "id": "route:hadcp-surplus",
+     "topic": "special",
+     "text": "The authority can use federal or state surplus property instead of buying new.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "The HADC may use Federal or State excess and surplus property instead of purchasing new equipment and property",
+     "cite": "Procurement Policy, Cooperative Purchasing/Intergovernmental Agreements",
+     "url": "http://www.dekalbhousing.org/pdfs/hadc_procurement_policy.pdf",
+     "read": "checked"
+    },
+    {
      "id": "policy:hdc-three",
      "topic": "amount",
      "text": "Over $2,000 and up to $100,000, the authority gets at least three quotes.",
@@ -4773,6 +4786,19 @@
      "quotes": null,
      "approver": null,
      "quote": "Sealed bidding shall be used for all contracts that exceed the small purchase threshold",
+     "cite": null,
+     "url": "http://www.dekalbhousing.org/pdfs/hadc_procurement_policy.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:hdc-board",
+     "topic": "approve",
+     "text": "The board approves a contract over $100,000 beforehand.",
+     "from": 100000,
+     "above": true,
+     "quotes": null,
+     "approver": "Board of commissioners",
+     "quote": "are required to be pre-approved by the Board of Commissioners",
      "cite": null,
      "url": "http://www.dekalbhousing.org/pdfs/hadc_procurement_policy.pdf",
      "read": "checked"
@@ -4819,8 +4845,7 @@
    },
    "notes": [],
    "missing": [
-    "A newer policy than this one, from 2010. It rests on federal limits that have since changed.",
-    "The board's approval line."
+    "A newer policy than this one, from 2010. It rests on federal limits that have since changed."
    ],
    "law": {
     "as": "GA special_district",

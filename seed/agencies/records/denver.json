@@ -12744,6 +12744,19 @@
      "read": "checked"
     },
     {
+     "id": "route:jcplm-professional",
+     "topic": "exempt",
+     "text": "The library negotiates with architects, engineers, lawyers and consultants on competence and qualifications.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The Board of Trustees, for a contract of $100,000 or more.",
+     "quote": "shall be negotiated on the basis of demonstrated competence and qualifications at fees not in excess of market rates",
+     "cite": "Procurement Manual, General Procurement Guidelines, section IV",
+     "url": "https://jeffcolibrary.org/wp-content/uploads/sites/46/2025/11/Procurement-Manual.pdf",
+     "read": "checked"
+    },
+    {
      "id": "policy:jcl-quotes",
      "topic": "amount",
      "text": "Over $25,000 and under $100,000, the library gets quotes from at least three suppliers.",

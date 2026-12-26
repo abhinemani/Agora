@@ -23,6 +23,7 @@ import type { DiveFilter, DiveItem, DiveQuestion, DiveState } from "@/lib/dive";
 import { foldVariants, offRamp, routeFor, ROUTE_LABEL, toSearch, type FrontDoorUrl, type OffRampPath, type Route, type VariantGroup } from "@/lib/front-door";
 import type { FundingAnswer, Request } from "@/lib/types";
 import { rulesFor, type RuleSet } from "@/lib/buying-rules";
+import { statedAmount } from "@/lib/stated-amount";
 import { decide, itemFacts, itemOthers, leadItem } from "@/lib/verdict";
 import { VerdictCard } from "./VerdictCard";
 import { WaysToBuy } from "./WaysToBuy";
@@ -41,7 +42,7 @@ const QUANTITIES = [1, 10, 25, 50, 100];
 
 interface Context {
   /** A contract the agency is already on that covers the item by quote, when nothing on the shortlist can be bought today. */
-  open: { supplier: string; program: string; contract_number: string } | null;
+  open: { supplier: string; program: string; contract_number: string; coop?: string | null } | null;
   rules: RuleSet;
   rule: { state: string; quotes: string; formal_bid: string; source: string; researched: string } | null;
 }
@@ -99,6 +100,7 @@ export function FrontDoor({ initial, onNewSearch }: { initial: FrontDoorUrl; onN
   const [qty, setQty] = useState<number | null>(initial.quantity ?? null);
   const [qtyStated, setQtyStated] = useState(Boolean(initial.quantity));
   const [funding, setFunding] = useState<FundingAnswer | null>(initial.funding ?? null);
+  const [price, setPrice] = useState<number | null>(initial.price ?? null);
   const [qtyDraft, setQtyDraft] = useState("");
   const [skipped, setSkipped] = useState<string[]>([]);
   const [picking, setPicking] = useState(false);
@@ -120,10 +122,10 @@ export function FrontDoor({ initial, onNewSearch }: { initial: FrontDoorUrl; onN
   // The address keeps the shortlist, so refresh, back and a shared link come back to it. Replaced, not pushed:
   // the back button leaves the guided search rather than undoing one answer at a time.
   const remember = useCallback(
-    (s: DiveState, n: number | null, f: FundingAnswer | null = funding) => {
-      window.history.replaceState(window.history.state, "", `/${toSearch({ need, query: s.query, filters: s.filters, quantity: n ?? undefined, funding: f ?? undefined })}`);
+    (s: DiveState, n: number | null, f: FundingAnswer | null = funding, p: number | null = price) => {
+      window.history.replaceState(window.history.state, "", `/${toSearch({ need, query: s.query, filters: s.filters, quantity: n ?? undefined, funding: f ?? undefined, price: p ?? undefined })}`);
     },
-    [need, funding],
+    [need, funding, price],
   );
 
   const summary = (s: DiveState) =>
@@ -138,7 +140,7 @@ export function FrontDoor({ initial, onNewSearch }: { initial: FrontDoorUrl; onN
     try {
       // The quantity chosen here goes into the request's own words when the buyer didn't type one.
       const words = qty && qty > 1 && !qtyStated ? `${qty} ${need}` : need;
-      const { request, needsPreference } = await act<{ request: Request; needsPreference: boolean }>("createRequest", { text: words, funding });
+      const { request, needsPreference } = await act<{ request: Request; needsPreference: boolean }>("createRequest", { text: words, funding, amount: price });
       if (opts.listingId) {
         // Agora's own listings can be confirmed, so the results page opens on the buying plan. If the results don't
         // offer this listing for the request, the page opens on the confirm step instead.
@@ -219,8 +221,13 @@ export function FrontDoor({ initial, onNewSearch }: { initial: FrontDoorUrl; onN
   };
   const setQuantity = (n: number) => {
     setQty(n);
+    setPrice(null);
     say("you", `${n.toLocaleString()} ${n === 1 ? "unit" : "units"}`);
-    if (state) remember(state, n);
+    if (state) remember(state, n, funding, null);
+  };
+  const enterPrice = (p: number | null) => {
+    setPrice(p);
+    if (state) remember(state, qty, funding, p);
   };
 
   const answerFunding = (f: FundingAnswer) => {
@@ -234,14 +241,14 @@ export function FrontDoor({ initial, onNewSearch }: { initial: FrontDoorUrl; onN
   const ask: Ask | null = !state || picked ? null : qty == null ? { kind: "quantity" } : diveQ ? { kind: "dive", q: diveQ } : null;
 
   const n = qty ?? 1;
+  // The price typed in, or the one in the request's own words. It decides the answer until a product with a price does.
+  const stated = price != null ? { total: price, ceiling: false, whole: false } : statedAmount(need, n);
   const rules = ctx?.rules ?? rulesFor(db ?? { agency_settings: [] }, buyer);
   const limit = rules.quick_buy_limit;
   const ramp = state ? offRamp(state, n, rules) : null;
   const topFit = Math.max(0, ...(state?.items ?? []).map((i) => i.fit));
   // The answer first, chosen as the results page chooses it (leadItem in lib/verdict.ts).
   const rec = leadItem(state?.items ?? [], Boolean(buyer));
-  // The ways out open by themselves only when there is no product to recommend.
-  const rampLoud = Boolean(ramp?.loud && !rec);
   // Size variants of one product show as one card with a size switch; the recommended product's sizes go with it.
   const groups = foldVariants(state?.items ?? []);
   const recGroup = rec ? groups.find((g) => g.items.includes(rec)) : undefined;
@@ -252,8 +259,13 @@ export function FrontDoor({ initial, onNewSearch }: { initial: FrontDoorUrl; onN
   // a match by quote. The same rules answer on the results page and in the packet.
   const open = ctx?.open ?? state?.by_quote.find((c) => c.usable) ?? null;
   const lead = picked ?? shown;
-  const facts = state && itemFacts(lead, { rules, buyer, query: state.query, quantity: n, funding, state: ctx?.rule ?? null, open: lead && lead === picked ? null : open });
+  const facts = state && itemFacts(lead, { rules, buyer, query: state.query, quantity: n, funding, stated: picked ? null : stated, state: ctx?.rule ?? null, open: lead && lead === picked ? null : open });
   const verdict = facts && decide(facts);
+  const small = verdict?.small ?? null;
+  // A product on a contract the agency can't use yet is there to compare, never what to buy.
+  const recommend = Boolean(rec && (!buyer || shown?.usable) && !small);
+  // The ways out open by themselves only when there is no product to recommend.
+  const rampLoud = Boolean(ramp?.loud && !rec && !small);
   // The step left for a person. The product goes with the request only when the verdict is about it, not about a contract
   // that sells a match by quote.
   const mine = lead && facts?.total != null ? { listingId: lead.listing_id, offeringId: lead.offering_id } : {};
@@ -280,7 +292,7 @@ export function FrontDoor({ initial, onNewSearch }: { initial: FrontDoorUrl; onN
     <div className="space-y-4">
     <VerdictCard
       verdict={verdict}
-      provisional={qty == null ? "This is the answer for one. It follows the quantity." : null}
+      provisional={qty == null && !stated ? "This is the answer for one. It follows the quantity." : null}
       others={picked || !state ? [] : itemOthers(state.items.filter((i) => i === shown || !recGroup?.items.includes(i)), shown, n)}
       funding={funding}
       onFunding={answerFunding}
@@ -289,11 +301,13 @@ export function FrontDoor({ initial, onNewSearch }: { initial: FrontDoorUrl; onN
         ...work,
         href: work.step.to === "site" && lead?.contract_id ? goHref(lead.contract_id, { listing: lead.listing_id, offering: lead.offering_id }) : undefined,
         onStep: () => void takeStep(),
+        onPrice: enterPrice,
+        onQuotes: () => void openRequest({ to: (rid) => `/request/${rid}/quotes` }),
         onPaper: (kind) => void openRequest({ ...mine, to: (rid) => `/request/${rid}/packet#draft-${kind}` }),
         error: stepError,
       }}
     />
-    <WaysToBuy buyer={buyer} item={state!.query} total={verdict.total} />
+    <WaysToBuy buyer={buyer} item={state!.query} total={verdict.amount} />
     </div>
   );
 
@@ -480,6 +494,16 @@ export function FrontDoor({ initial, onNewSearch }: { initial: FrontDoorUrl; onN
                     {qty.toLocaleString()} {qtyStated && turns.length < 3 ? "· from the request" : ""} <span aria-hidden>×</span>
                   </button>
                 )}
+                {stated && !picked && (
+                  <span className="inline-flex min-h-[32px] items-center gap-1.5 bg-primary-lighter px-2 text-ui-2xs font-bold text-primary-darker">
+                    {stated.ceiling ? "Up to" : "About"} {usd(stated.total)} in all
+                    {price != null && (
+                      <button type="button" onClick={() => enterPrice(null)} aria-label="Remove the price" className="-mr-2 inline-flex h-8 w-8 items-center justify-center">
+                        <span aria-hidden>×</span>
+                      </button>
+                    )}
+                  </span>
+                )}
                 {state.filters.map((f, i) => (
                   <button
                     key={i}
@@ -508,7 +532,7 @@ export function FrontDoor({ initial, onNewSearch }: { initial: FrontDoorUrl; onN
               )}
 
               {verdictCard}
-              {rec && (
+              {rec && recommend && (
                 <Recommended
                   item={shown!}
                   onSize={(i) => setSizeId(i.id)}
@@ -532,10 +556,10 @@ export function FrontDoor({ initial, onNewSearch }: { initial: FrontDoorUrl; onN
                   <Feedback id={state.reading.log_id} className="ml-auto" />
                 </div>
               )}
-              {rec && groups.length > 1 && <h2 className={`${label} pt-2 text-base-dark`}>Other options</h2>}
+              {groups.length > (recommend ? 1 : 0) && <h2 className={`${label} pt-2 text-base-dark`}>{recommend ? "Other options" : "Products on contract, for comparison"}</h2>}
 
               {groups
-                .filter((g) => g !== recGroup)
+                .filter((g) => !recommend || g !== recGroup)
                 .map((g) => (
                   <OptionCard key={g.items.map((i) => i.id).join(" ")} group={g} quantity={n} rules={rules} busy={working} onChoose={setPicked} />
                 ))}
@@ -609,7 +633,7 @@ function OptionCard({ group, quantity, rules, busy, onChoose }: { group: Variant
   const limit = rules.quick_buy_limit;
   const { route } = routeFor(total, rules, { onContract: Boolean(i.contract_id) });
   return (
-    <article className={`grid grid-cols-[minmax(0,1fr)_auto] gap-x-4 gap-y-2 border border-base-lighter px-4 py-3.5 ${i.fit_verdict === "no" ? "bg-base-lightest" : "bg-white"}`}>
+    <article className={`grid grid-cols-1 gap-x-4 gap-y-2 border border-base-lighter px-4 py-3.5 sm:grid-cols-[minmax(0,1fr)_auto] ${i.fit_verdict === "no" ? "bg-base-lightest" : "bg-white"}`}>
       <div className="flex min-w-0 flex-col gap-1.5">
         <span className="flex flex-wrap items-center gap-2">
           <span className="text-body-md font-bold text-ink">{sized ? group.base : i.name}</span>
@@ -627,14 +651,14 @@ function OptionCard({ group, quantity, rules, busy, onChoose }: { group: Variant
         <span className={`text-ui-2xs ${i.usable ? "text-success-darker" : "text-base-dark"}`}>{i.access}</span>
         {i.fit_verdict && <FitLine verdict={i.fit_verdict} reason={i.fit_reason} />}
       </div>
-      <div className="text-right text-ui-2xs text-base-dark">
+      <div className="text-ui-2xs text-base-dark sm:max-w-[16rem] sm:text-right">
         <div className="text-lg font-bold tabular-nums text-ink">
           {i.price != null ? usd(i.price) : i.list != null ? `List ${usd(i.list)}` : "No price"}
           {(i.price ?? i.list) != null && i.unit && <span className="text-ui-3xs font-normal text-base-dark"> / {i.unit}</span>}
         </div>
-        <div className="max-w-[16rem]">{i.price_note}</div>
+        <div>{i.price_note}</div>
       </div>
-      <div className="col-span-2 flex flex-wrap items-center gap-x-3 gap-y-1 border-t border-dashed border-base-lighter pt-2 text-ui-2xs text-base-darker">
+      <div className="flex flex-wrap items-center gap-x-3 gap-y-1 border-t border-dashed sm:col-span-2 border-base-lighter pt-2 text-ui-2xs text-base-darker">
         <RoutePill route={route} />
         <span>
           {total != null ? (

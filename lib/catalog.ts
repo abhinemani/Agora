@@ -13,6 +13,7 @@
 // is "Join to use" until the agency is on the co-op, and GSA's cooperative-purchasing
 // flag doesn't settle which schedules a city may use.
 
+import { specialKind } from "./things";
 import { readFileSync } from "node:fs";
 import { join } from "node:path";
 import { gunzipSync } from "node:zlib";
@@ -454,6 +455,7 @@ export function catalogCoopHits(db: Db, item: string, buyer: Buyer | null, opts:
   for (const i of pool_) {
     const c = idx.contracts[i];
     if (expired(c) || seeded.has(c.id)) continue;
+    if (specialKind(`${idx.supplierById.get(c.supplier)?.name ?? ""} ${c.title}`, item)) continue;
     const titleFit = fitScoreSets(itemTokens, idx.cTitle[i], idx.cScope[i], idx.cWeights);
     // A document match counts only on a contract about the same kind of thing (agreesWith).
     const docRank = subject && docOrder.has(c.id) && agreesWith(subject, c, item, docHits.get(c.id)) ? docOrder.get(c.id) : undefined;
@@ -677,7 +679,18 @@ export function catalogProducts(db: Db, item: string, buyer: Buyer | null, limit
       return at != null && fitScoreSets(itemTokens, idx.cTitle[at], idx.cScope[at], idx.cWeights) >= NAMED_FOR;
     });
   };
-  const inKind = [...merged.values()].filter((h) => inSubject(h) && !inPassing(h));
+  // A thing made for a playground isn't the everyday thing of the same name: a giant chair for children to climb on is no
+  // answer to "a chair". It stays when the request says so, or when it asks for something found mostly on playgrounds (swings, slides).
+  const forPlay = (h: CatalogProductHit) => {
+    if (!h.kind || /\bplay/i.test(item)) return false;
+    const k = h.kind.toLowerCase();
+    const played = (p: CatalogProduct) => (p.aliases ?? []).some((a) => /^playground\b/i.test(a));
+    const made = idx.productById.get(h.product_id);
+    if (!made || !played(made)) return false;
+    const all = idx.pByKind.get(k) ?? [];
+    return !item.toLowerCase().includes(k) || all.filter((i) => played(idx.products[i])).length * 2 < all.length;
+  };
+  const inKind = [...merged.values()].filter((h) => inSubject(h) && !inPassing(h) && !forPlay(h));
   // Once something here is the kind of thing asked for, a product called something else altogether goes: a pallet jack
   // that runs on batteries, for "batteries". One that shares a word stays, further down: a whiteboard eraser.
   const exact = inKind.some((h) => h.kind_match > 0);

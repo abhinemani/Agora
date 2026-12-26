@@ -2,6 +2,8 @@
 
 import type { Buyer, Request } from "@/lib/types";
 import { money } from "@/components/ui";
+import { isRealBuyer } from "@/lib/demo";
+import { amountOfRequest } from "@/lib/stated-amount";
 
 const label = "eyebrow";
 
@@ -17,8 +19,13 @@ function Field({ name, value, note, missing = false, flagged = false }: { name: 
 
 /** The request as a formal query: what was read from the buyer's words, field by field.
  * The words themselves sit underneath, small, as the record of what was entered. */
-export function RequestSummary({ request, buyer, counts, onAgency, changing }: { request: Request; buyer: Buyer | null; counts: string | null; onAgency: () => void; changing: boolean }) {
+export function RequestSummary({ request, amount, buyer, counts, onAgency, changing }: { request: Request; /** The size of purchase the answer was worked out for (lib/verdict.ts). */ amount: number | null; buyer: Buyer | null; counts: string | null; onAgency: () => void; changing: boolean }) {
   const p = request.parsed;
+  const stated = amountOfRequest(request);
+  // An estimate from the demo's own listings says nothing about a real government's purchase.
+  const total = amount ?? stated?.total ?? (isRealBuyer(buyer) ? null : p.est_total || null);
+  // The reader guesses a department from the demo city's list, so a real government sees one only if the request names it.
+  const department = p.department && (!isRealBuyer(buyer) || request.raw_text.toLowerCase().includes(p.department.toLowerCase())) ? p.department : null;
   const item = p.item ? p.item.charAt(0).toUpperCase() + p.item.slice(1) : request.raw_text;
   return (
     <div className="bg-brand-deep px-5 pb-5 pt-4 text-onbrand">
@@ -30,8 +37,8 @@ export function RequestSummary({ request, buyer, counts, onAgency, changing }: {
         <Field name="Item" value={item} note={p.category ?? undefined} />
         <Field name="Quantity" value={String(p.quantity)} />
         <Field name="Needed by" value={p.deadline ? p.deadline.charAt(0).toUpperCase() + p.deadline.slice(1) : "Not specified"} missing={!p.deadline} />
-        {p.department && <Field name="Department" value={p.department} />}
-        <Field name="Estimated total" value={p.est_total ? `About ${money(p.est_total, false)}` : "Not priced"} missing={!p.est_total} note={request.preference_answer === "yes" ? "Local and MBE preference applied" : undefined} />
+        {department && <Field name="Department" value={department} />}
+        <Field name="Estimated total" value={total ? `${stated?.ceiling && stated.total === total ? "Up to" : "About"} ${money(total, false)}` : "Not priced"} missing={!total} note={stated && stated.total === total ? (request.price_entered ? "The price entered" : "From the request") : request.preference_answer === "yes" ? "Local and MBE preference applied" : undefined} />
         {request.funding && <Field name="Grant or federal money" value={request.funding === "yes" ? "Yes" : request.funding === "no" ? "No" : "Not sure"} note={request.funding === "not_sure" ? "Sent to purchasing" : undefined} />}
         <Field name="Agency" value={buyer ? buyer.name : "Not selected"} note={buyer ? buyer.state : "Required to check eligibility"} flagged={!buyer} />
       </dl>

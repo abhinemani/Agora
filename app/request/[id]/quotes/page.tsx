@@ -17,6 +17,8 @@ interface View {
   round: QuoteRound | null;
   taken: boolean;
   required: number;
+  /** Small enough that the rules ask for no quotes. */
+  small: { limit: string } | null;
   on_contract: boolean;
   suggestions: { name: string; from: string }[];
   can_start: boolean;
@@ -59,7 +61,7 @@ export default function QuotesPage() {
         ← Back to the request
       </Link>
       <PageTitle eyebrow="Quotes" title={`${view.quantity.toLocaleString("en-US")} × ${view.item}`}>
-        {view.on_contract ? "The price comes from the contract's holder, so one quote is needed." : `The rules ask for ${view.required} quote${view.required === 1 ? "" : "s"}.`} Each supplier gets a link of its own to answer with, and sees no one else's price.
+        {view.on_contract ? "The price comes from the contract's holder, so one quote is needed." : view.small ? `The rules ask for no quotes ${/^under/.test(view.small.limit) ? view.small.limit : `at ${view.small.limit}`}, so one price is enough. Asking more than one supplier is a choice.` : `The rules ask for ${view.required} quote${view.required === 1 ? "" : "s"}.`} Each supplier gets a link of its own to answer with, and sees no one else's price.
       </PageTitle>
       {view.taken ? (
         <Alert type="info" heading="Someone else asked for quotes on this request.">
@@ -132,7 +134,7 @@ const chosenNames = (picks: Pick[]) => picks.filter((p) => p.on).map((p) => ({ n
 
 function Start({ view, requestId, reload }: { view: View; requestId: string; reload: () => Promise<void> }) {
   const { act } = useStore();
-  const [picks, setPicks] = useState<Pick[]>(view.suggestions.map((s, i) => ({ ...s, on: i < Math.max(3, view.required), isNew: false })));
+  const [picks, setPicks] = useState<Pick[]>(view.suggestions.map((s, i) => ({ ...s, on: i < (view.small ? 1 : Math.max(3, view.required)), isNew: false })));
   const [due, setDue] = useState(inDays(14));
   const [details, setDetails] = useState(view.words);
   const [deliverTo, setDeliverTo] = useState("");
@@ -162,7 +164,7 @@ function Start({ view, requestId, reload }: { view: View; requestId: string; rel
           <>
             <SupplierPicker picks={picks} setPicks={setPicks} />
             {names.length < view.required && <p className="mt-2 text-sm text-ink">{names.length} chosen. The rules ask for {view.required} quotes, so ask at least that many.</p>}
-            {names.length > 0 && !names.some((n) => n.isNew) && <p className="mt-2 text-ui-2xs text-base-darker">None is marked as new to the agency. Asking at least one keeps the list from being the usual names.</p>}
+            {!view.small && names.length > 0 && !names.some((n) => n.isNew) && <p className="mt-2 text-ui-2xs text-base-darker">None is marked as new to the agency. Asking at least one keeps the list from being the usual names.</p>}
           </>
         )}
       </div>

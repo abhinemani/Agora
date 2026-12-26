@@ -591,6 +591,8 @@ export interface Request {
   review?: PurchasingReview;
   /** What only the requester can say, for the memo and the requisition. Absent until given. */
   details?: RequestDetails;
+  /** The total the requester found themselves, for a purchase small enough to make from anyone. */
+  price_entered?: number | null;
   /** Where its quotes stand. The round itself, with the suppliers' links, stays on the server. */
   quotes?: QuoteSummary;
 }

@@ -2,7 +2,8 @@
 // exactly one place per action.
 
 import { randomBytes } from "node:crypto";
-import { offContractLimit, rulesFor, rulesProblem, rulesFromPolicy } from "./buying-rules";
+import { isRealBuyer } from "./demo";
+import { bandFor, offContractLimit, quotesToAsk, rulesAt, rulesFor, rulesProblem, rulesFromPolicy } from "./buying-rules";
 import { readingById } from "./policy-read";
 import { buildResults, estimateTotal, finishCoopSection, kindMatch, namePhrase, requestTokens, tokens, findSimilarSolicitation, mentionsPreference, offlineParse, parseRequest, ruleFor, type Results } from "./assistant";
 import { catalogAccess, catalogContract, catalogCoopHits, catalogIndex, catalogKindCandidates, catalogOffering, catalogProducts, catalogRetrieved, catalogStateRetrieved, catalogSupplierById, materializeSupplier, type CatalogProductHit } from "./catalog";
@@ -44,6 +45,7 @@ import { buildPacket, type Packet } from "./packet";
 import { isOpen, MAX_SUPPLIERS, mustExplain, pricedAsks, summarize, withQuote } from "./quotes";
 import { renewalBrief } from "./renewal-brief";
 import { renewalsFor } from "./renewals";
+import { amountOfRequest, statedAmount } from "./stated-amount";
 import { decide, leadItem, resultsFacts, resultsVerdict, routeOf } from "./verdict";
 import { askedFor, briefTemplate, neededBy, needSentence, questionFor, type Audience, type Brief, type BriefStart, type Said } from "./brief";
 import { readMaterial, wordBrief } from "./brief-ai";
@@ -73,12 +75,14 @@ export class ActionError extends Error {}
 
 // ---------------------------------------------------------------- buyer
 
-export async function createRequest(text: string, funding?: unknown) {
+export async function createRequest(text: string, funding?: unknown, amount?: number | null) {
   const db = getDb();
   const raw = text.trim();
   if (!raw) fail("Tell me what you need.");
   const { parsed, mode } = await parseRequest(raw, db);
-  return addRequest(raw, parsed, mode, funding);
+  const made = addRequest(raw, parsed, mode, funding);
+  if (amount) made.request.price_entered = amount;
+  return made;
 }
 
 /** Put a request that has been read on file, as this visitor's. */
@@ -126,6 +130,13 @@ export function setFunding(args: { requestId: string; answer: unknown }) {
   const request = myRequest(args.requestId);
   if (!isFunding(args.answer)) fail("Answer yes, no or not sure.");
   applyFunding(request, args.answer);
+  return request;
+}
+
+/** The price the requester found on their own, for the whole purchase. Null takes it back. */
+export function setPrice(args: { requestId: string; amount?: number | null }) {
+  const request = myRequest(args.requestId);
+  request.price_entered = args.amount && args.amount > 0 ? Math.round(args.amount * 100) / 100 : null;
   return request;
 }
 
@@ -657,7 +668,8 @@ export async function quoteRound(args: { requestId: string }) {
     round: round && runs(round, request) ? round : null,
     /** Someone else asked for these quotes. */
     taken: Boolean(round && !runs(round, request)),
-    required: on_contract ? 1 : rules.quotes_required,
+    required: on_contract ? 1 : quotesToAsk(verdict, rules),
+    small: verdict.small,
     on_contract,
     suggestions,
     can_start: verdict.kind === "quotes",
@@ -756,6 +768,16 @@ export function recordQuote(args: { requestId: string; askId: string } & AnswerI
   return keep(request, round);
 }
 
+/** How many quotes the rules ask for at the price being chosen, for the thing being bought. */
+function quotesFor(request: Request, round: QuoteRound, askId: string): number {
+  const db = getDb();
+  const buyer = db.session.buyer?.name === round.agency ? db.session.buyer : null;
+  const rules = rulesFor(db, buyer ?? { name: round.agency }, buyer && buyerLimits(buyer, request.parsed.item));
+  const total = pricedAsks(round).find((p) => p.ask.id === askId)?.total ?? null;
+  const free = isRealBuyer(buyer) && total !== null && !(rules.assumed ?? []).includes("quotes") && bandFor(total, rules, false).band === "quick_buy";
+  return free ? 1 : rulesAt(rules, total).quotes_required;
+}
+
 /** Choose a quote, or undo the choice. Choosing one that isn't the lowest, or with too few in, needs a reason. */
 export function chooseQuote(args: { requestId: string; askId: string | null; reason?: string | null }) {
   const { user, request, round } = roundToChange(args.requestId);
@@ -764,7 +786,7 @@ export function chooseQuote(args: { requestId: string; askId: string | null; rea
     if (!pricedAsks(round).some((p) => p.ask.id === args.askId)) fail("Choose a quote that has a price.");
     const reason = clean(args.reason, 1_000);
     const db = getDb();
-    const why = mustExplain(round, args.askId, round.on_contract ? 1 : rulesFor(db, db.session.buyer?.name === round.agency ? db.session.buyer : { name: round.agency }).quotes_required);
+    const why = mustExplain(round, args.askId, round.on_contract ? 1 : quotesFor(request, round, args.askId));
     if (why && !reason) fail(`Say why this one: ${why}.`);
     round.chosen = { ask_id: args.askId, reason, by: user.name, at: now() };
   }
@@ -956,7 +978,10 @@ export async function dive(args: { need?: string; query?: string; filters?: unkn
     let readFilters: DiveFilter[] = [];
     if (asked) ({ reading, filters: readFilters } = settleReading(db, need, query, asked, offered));
     const first = diveSearch(db, query, [], reading ?? {});
-    filters = cleanFilters([...offlineDiveFilters(need, first).filter((f) => f.kind === "price"), ...readFilters]);
+    // A budget for the whole purchase isn't a limit on what one of them may cost.
+    const paid = statedAmount(need, parsed.quantity);
+    const perOne: DiveFilter[] = paid && !paid.whole && (paid.ceiling || paid.total / parsed.quantity < 25_000) ? [{ kind: "price", max: Math.round((paid.total / parsed.quantity) * 100) / 100 }] : [];
+    filters = cleanFilters([...(paid ? readFilters.filter((f) => f.kind !== "price") : [...offlineDiveFilters(need, first).filter((f) => f.kind === "price"), ...readFilters]), ...perOne]);
   }
   const search = reading ? { kinds: reading.kinds, terms: reading.terms } : {};
   const message = String(args.message ?? "").trim().slice(0, 300);
@@ -998,13 +1023,13 @@ export async function dive(args: { need?: string; query?: string; filters?: unkn
 
 /** When nothing on a shortlist can be bought by this agency today, the contract it is already on that covers the item by
  * quote: the one the results page would lead with. */
-export function openContract(db: Db, item: string, items: DiveItem[]): { supplier: string; program: string; contract_number: string } | null {
+export function openContract(db: Db, item: string, items: DiveItem[]): { supplier: string; program: string; contract_number: string; coop: string | null } | null {
   if (!db.session.buyer || leadItem(items, true)?.usable) return null;
   const parsed = offlineParse(item, db);
   const request: Request = { id: "dive", raw_text: item, parsed: { ...parsed, item, est_total: 0 }, parse_mode: "offline", preference_answer: null, created_at: "", outcome: null };
   const cat = catalogCoopHits(db, item, db.session.buyer, { category: parsed.category, docHits: docHitCache.get(docHitKey(item))?.hits });
   const h = finishCoopSection(db, [...buildResults(db, request).coops.hits, ...cat.hits], db.session.buyer.name).hits.find((x) => x.member && x.eligible);
-  return h ? { supplier: h.supplier, program: h.coop, contract_number: h.contract_number } : null;
+  return h ? { supplier: h.supplier, program: h.coop, contract_number: h.contract_number, coop: h.program === "state" ? null : h.coop } : null;
 }
 
 /** Check the model's reading of a request against the catalog (lib/dive-ai.ts checkNeed), remember it by the request's

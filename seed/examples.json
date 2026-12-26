@@ -13,7 +13,7 @@
     "quantity": 80,
     "needed_by": null,
     "department": "Justice of the Peace courts",
-    "made_at": "2026-12-26T01:02:24.404Z",
+    "made_at": "2026-12-26T01:20:47.855Z",
     "funding": "no",
     "details": {
      "from": "Example requester",
@@ -37,6 +37,10 @@
     "join": null,
     "cover": "open",
     "total": 59440,
+    "amount": 59440,
+    "amount_stated": false,
+    "small": null,
+    "gate": null,
     "reason": "$59,440 is over the amount staff can order on their own. Canon USA's Sourcewell 112124-CAN covers it, so purchasing may not need a new bid.",
     "rule": "At $50,000 or more, the manual asks for a formal solicitation.",
     "rule_basis": "Read by Agora from the agency's published documents on December 25, 2026. Not legal advice.",
@@ -414,7 +418,7 @@
      "label": "Justification memo"
     }
    ],
-   "built_at": "2026-12-26T01:02:26.013Z"
+   "built_at": "2026-12-26T01:20:49.406Z"
   }
  },
  {
@@ -431,7 +435,7 @@
     "quantity": 60,
     "needed_by": null,
     "department": "Park and Recreation",
-    "made_at": "2026-12-26T01:02:26.021Z",
+    "made_at": "2026-12-26T01:20:49.416Z",
     "funding": "no",
     "details": {
      "from": "Example requester",
@@ -455,6 +459,10 @@
     "join": null,
     "cover": "open",
     "total": 42408,
+    "amount": 42408,
+    "amount_stated": false,
+    "small": null,
+    "gate": null,
     "reason": "BCI Burke Company, LLC's OMNIA Partners R220201 belongs to OMNIA Partners, a co-op.",
     "rule": "The city may buy goods through a co-op once the council has authorized it by resolution. That meets the city's bidding rule.",
     "rule_basis": "Read by Agora from the agency's published documents on December 25, 2026. Not legal advice.",
@@ -778,7 +786,7 @@
      "label": "Justification memo"
     }
    ],
-   "built_at": "2026-12-26T01:02:26.062Z"
+   "built_at": "2026-12-26T01:20:49.461Z"
   }
  },
  {
@@ -795,7 +803,7 @@
     "quantity": 25,
     "needed_by": null,
     "department": "Public Health",
-    "made_at": "2026-12-26T01:02:26.068Z",
+    "made_at": "2026-12-26T01:20:49.471Z",
     "funding": "yes",
     "details": {
      "from": "Example requester",
@@ -819,6 +827,10 @@
     "join": null,
     "cover": "open",
     "total": 18575,
+    "amount": 18575,
+    "amount_stated": false,
+    "small": null,
+    "gate": null,
     "reason": "Federal or grant money pays for this. Agora has not confirmed that Canon USA's Sourcewell 112124-CAN carries the federal procurement terms, so it doesn't count as ready.",
     "rule": "Federal money brings the federal procurement standard, above a $15,000 micro-purchase threshold.",
     "rule_basis": "Read by Agora from the agency's published documents on December 25, 2026. Not legal advice.",
@@ -1260,7 +1272,7 @@
      "label": "Justification memo"
     }
    ],
-   "built_at": "2026-12-26T01:02:26.138Z"
+   "built_at": "2026-12-26T01:20:49.557Z"
   }
  },
  {
@@ -1277,7 +1289,7 @@
     "quantity": 40,
     "needed_by": null,
     "department": "Police",
-    "made_at": "2026-12-26T01:02:26.142Z",
+    "made_at": "2026-12-26T01:20:49.564Z",
     "funding": "no",
     "details": {
      "from": "Example requester",
@@ -1301,6 +1313,10 @@
     "join": null,
     "cover": "open",
     "total": null,
+    "amount": null,
+    "amount_stated": false,
+    "small": null,
+    "gate": null,
     "reason": "Angel Armor, LLC's NASPO ValuePoint 198463 belongs to NASPO ValuePoint, a co-op.",
     "rule": "The purchasing manager authorizes joining other governments' co-op plans, when that serves the city.",
     "rule_basis": "Read by Agora from the agency's published documents on December 25, 2026. Not legal advice.",
@@ -1625,7 +1641,7 @@
      "label": "Justification memo"
     }
    ],
-   "built_at": "2026-12-26T01:02:26.174Z"
+   "built_at": "2026-12-26T01:20:49.597Z"
   }
  },
  {
@@ -1642,7 +1658,7 @@
     "quantity": 12,
     "needed_by": null,
     "department": "Parks and Recreation",
-    "made_at": "2026-12-26T01:02:26.180Z",
+    "made_at": "2026-12-26T01:20:49.605Z",
     "funding": "no",
     "details": {
      "from": "Example requester",
@@ -1666,6 +1682,10 @@
     "join": null,
     "cover": "open",
     "total": null,
+    "amount": null,
+    "amount_stated": false,
+    "small": null,
+    "gate": null,
     "reason": "Avive Solutions, Inc.'s NASPO ValuePoint EV00000354 belongs to NASPO ValuePoint, a co-op.",
     "rule": "Using another government's contract takes an approved Determination Memo.",
     "rule_basis": "Read by Agora from the agency's published documents on December 25, 2026. Not legal advice.",
@@ -1984,7 +2004,7 @@
      "label": "Justification memo"
     }
    ],
-   "built_at": "2026-12-26T01:02:26.205Z"
+   "built_at": "2026-12-26T01:20:49.635Z"
   }
  },
  {
@@ -2001,7 +2021,7 @@
     "quantity": 1,
     "needed_by": null,
     "department": "Flood Control",
-    "made_at": "2026-12-26T01:02:26.211Z",
+    "made_at": "2026-12-26T01:20:49.641Z",
     "funding": "no",
     "details": {
      "from": "Example requester",
@@ -2025,7 +2045,14 @@
     "join": null,
     "cover": "none",
     "total": null,
-    "reason": "Maricopa County's own rules let staff buy under $10,000 with no quotes and no contract. Agora has no price for this, so the price decides.",
+    "amount": null,
+    "amount_stated": false,
+    "small": {
+     "limit": "under $10,000",
+     "from": "any store"
+    },
+    "gate": null,
+    "reason": "Maricopa County's own rules let staff buy under $10,000 from any store, with no quotes and no contract. Agora has no price for this, so the price decides.",
     "rule": "Maricopa County lets staff buy under $10,000 without quotes, asks for three quotes from $10,000, and takes formal bids from $100,000. The total decides which.",
     "rule_basis": "Read by Agora from the agency's published documents on December 25, 2026. Not legal advice.",
     "approver": "Purchasing",
@@ -2038,10 +2065,10 @@
     "state_warnings": []
    },
    "route": {
-    "headline": "No route in Agora covers this yet",
-    "title": "A new solicitation",
-    "why": "Maricopa County's own rules let staff buy under $10,000 with no quotes and no contract. Agora has no price for this, so the price decides.",
-    "needed": "Purchasing's go-ahead, and a scope for the solicitation.",
+    "headline": "Buy it from any store, under $10,000",
+    "title": "Buy it from any store",
+    "why": "Maricopa County's own rules let staff buy under $10,000 from any store, with no quotes and no contract. Agora has no price for this, so the price decides.",
+    "needed": "One price. No quotes, contract or purchasing review.",
     "supplier": null,
     "contract": null,
     "total": null,
@@ -2146,7 +2173,7 @@
     "doubt": null,
     "bars": null
    },
-   "quotes_needed": 3,
+   "quotes_needed": 1,
    "price_basis": "By quote",
    "looked": [
     "The agency's own contracts: none covers it",
@@ -2168,7 +2195,7 @@
    "check": null,
    "federal": null,
    "purchasing": null,
-   "similar": [],
+   "similar": null,
    "agreement": null,
    "quotes": null,
    "drafts": [
@@ -2183,11 +2210,11 @@
      "kind": "memo",
      "written_by": "template",
      "title": "Purchase justification memo",
-     "text": "MEMORANDUM\n\nTo: Purchasing, Maricopa County\nFrom: Example requester, Flood Control\nDate: December 26, 2026\nSubject: Submersible drone\n\n1. Decision needed\n  Get a price for a submersible drone. The amount decides how it is bought.\n  Yes, if it costs under $10,000. Maricopa County's own rules let staff buy under $10,000 with no quotes and no contract. Agora has no price for this, so the price decides.\n\n2. The purchase\n  What it's for: Inspects dams without sending divers\n  Supplier: To be chosen\n  Contract: None fits\n  Allowed by: Under $10,000, one supplier (Maricopa County, MC1-347.E.1), if the price fits\n  Price basis: No price on file\n  Needed by: September 1, 2027\n  Deliver to: [Deliver to]\n  Grant or federal money: No\n  Account code: [Account code]\n  Total: to be set by quote\n\nWhat lets it be bought this way\n  Under $10,000, one supplier, Maricopa County: Staff may pick one supplier for a purchase under $10,000, without quotes.\n  - Follow the Chief Procurement Officer's procedures and keep records an auditor can follow.\n  - Limit: Do not split one need into smaller orders to stay under the limit.\n  - Limit: Construction and its design work have their own rules in Article 5.\n  - “Purchases less than $10,000 may utilize a single selection process based on vendor experience, stock availability and delivery requirements.” MC1-347.E.1\n\n3. Options considered\n  - The agency's own contracts: none covers it\n  - Priced products and suppliers in Agora: none matches\n  - State contracts: none covers it\n  - Co-op contracts: none covers it\n  - Contracts closed to the agency: none found\n  - Local suppliers: none on file for it\n\n4. What is not known\n  - What it will cost. Agora holds no price for it.\n  - From the requester: deliver to, account code.\n  - Which co-op agreements the Board has approved.",
+     "text": "MEMORANDUM\n\nTo: Purchasing, Maricopa County\nFrom: Example requester, Flood Control\nDate: December 26, 2026\nSubject: Submersible drone\n\n1. Decision needed\n  Get one price for a submersible drone, under $10,000.\n  Yes, if it costs under $10,000. Maricopa County's own rules let staff buy under $10,000 from any store, with no quotes and no contract. Agora has no price for this, so the price decides.\n\n2. The purchase\n  What it's for: Inspects dams without sending divers\n  Supplier: To be chosen\n  Contract: None needed\n  Allowed by: Under $10,000, one supplier (Maricopa County, MC1-347.E.1), if the price fits\n  Price basis: No price on file\n  Needed by: September 1, 2027\n  Deliver to: [Deliver to]\n  Grant or federal money: No\n  Account code: [Account code]\n  Total: to be set by quote\n\n3. Before anything is ordered\n  - The amount decides: Maricopa County lets staff buy under $10,000 without quotes, asks for three quotes from $10,000, and takes formal bids from $100,000. The total decides which.\n\nWhat lets it be bought this way\n  Under $10,000, one supplier, Maricopa County: Staff may pick one supplier for a purchase under $10,000, without quotes.\n  - Follow the Chief Procurement Officer's procedures and keep records an auditor can follow.\n  - Limit: Do not split one need into smaller orders to stay under the limit.\n  - Limit: Construction and its design work have their own rules in Article 5.\n  - “Purchases less than $10,000 may utilize a single selection process based on vendor experience, stock availability and delivery requirements.” MC1-347.E.1\n\n4. Options considered\n  - The agency's own contracts: none covers it\n  - Priced products and suppliers in Agora: none matches\n  - State contracts: none covers it\n  - Co-op contracts: none covers it\n  - Contracts closed to the agency: none found\n  - Local suppliers: none on file for it\n\n5. What is not known\n  - What it will cost. Agora holds no price for it.\n  - From the requester: deliver to, account code.\n  - Which co-op agreements the Board has approved.",
      "label": "Justification memo"
     }
    ],
-   "built_at": "2026-12-26T01:02:26.246Z"
+   "built_at": "2026-12-26T01:20:49.665Z"
   }
  }
 ]

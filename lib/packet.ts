@@ -89,15 +89,17 @@ export async function buildPacket(db: Db, results: Results, found: Plan, author:
   const route = routeOf(facts, verdict);
   const review = request.review ?? { sent_by: null, note: null, route: null, decision: null };
   // A price on a contract the agency isn't on is not a price it can buy at, and that contract's checks aren't this purchase's.
-  const theirs = verdict.kind === "quotes" && verdict.cover === "join";
-  const contractId = theirs || verdict.cover === "none" || verdict.cover === "off_contract" ? null : leadContract(results, found);
+  const theirs = verdict.cover === "join" && (verdict.kind === "quotes" || verdict.small !== null);
+  const contractId = theirs || verdict.small || verdict.cover === "none" || verdict.cover === "off_contract" ? null : leadContract(results, found);
   const check = contractId ? await contractCheck(db, contractId) : null;
   const coopId = contractId && (catalogContract(contractId)?.coop_id ?? db.contracts.find((c) => c.id === contractId)?.coop_id);
   const member = coopId && buyer ? membershipsFor(db, buyer.name).find((m) => m.coop_id === coopId) : null;
   const agreement = verdict.join ? { coop: verdict.join.coop, on_file: null } : member?.agreement ? { coop: db.coops.find((c) => c.id === coopId)?.name ?? "the co-op", on_file: member.agreement } : null;
-  const starting = verdict.cover === "none" || (verdict.kind === "purchasing" && verdict.cover === "off_contract");
+  const starting = (!verdict.small && verdict.cover === "none") || (verdict.kind === "purchasing" && verdict.cover === "off_contract");
   const lead = plan.routes.find((r) => r.recommended) ?? plan.routes[0];
-  const bare = !lead || verdict.cover === "none";
+  // Bought from anyone: the contracts Agora found are something to compare with, not the route.
+  const small = verdict.small;
+  const bare = !small && (!lead || verdict.cover === "none");
   const listingHref = (key: string) => (key.startsWith("contract:") ? `/contracts/${key.slice(9)}` : null);
   const sources: Packet["sources"] = plan.refs.map((r) => ({ n: r.n, label: r.label, href: listingHref(r.key) }));
   if (check && !sources.some((s) => s.href === `/contracts/${check.contract_id}` || s.label.includes(check.contract))) sources.push({ n: null, label: `${check.contract} · ${check.supplier}`, href: `/contracts/${check.contract_id}` });
@@ -107,13 +109,13 @@ export async function buildPacket(db: Db, results: Results, found: Plan, author:
   const stored = db.contracts.find((c) => c.id === contractId);
   const row = buyer ? stateRule(buyer.state) : null;
   const held = contractId ? catalogContract(contractId) : null;
-  const ways: RuleRoute = theirs || verdict.cover === "none" || verdict.cover === "off_contract" ? "open_market" : held?.state_contract || stored?.source === "state_contract" ? "state" : held || (stored && stored.source !== "own_contract") || facts.coop || verdict.cover === "join" ? "coop" : "own";
+  const ways: RuleRoute = theirs || verdict.small || verdict.cover === "none" || verdict.cover === "off_contract" ? "open_market" : held?.state_contract || stored?.source === "state_contract" ? "state" : held || (stored && stored.source !== "own_contract") || facts.coop || verdict.cover === "join" ? "coop" : "own";
   const map = ruleMap({
     rules,
     state: buyer?.state ?? null,
     entity: buyer?.entity_type ?? "municipality",
     row: row ? { state: row.state, authority: buyer!.entity_type === "school_district" ? row.schools : row.local, quotes: row.quotes, formal_bid: row.formal_bid, source: row.threshold_source } : null,
-    total: verdict.total,
+    total: verdict.amount,
     item: request.parsed.item,
     route: ways,
     program: held?.coop ?? facts.coop,
@@ -128,19 +130,19 @@ export async function buildPacket(db: Db, results: Results, found: Plan, author:
     made_by: author?.name ?? null,
     verdict,
     route: {
-      headline: bare ? "No route in Agora covers this yet" : plan.headline,
-      title: bare ? "A new solicitation" : (lead.title ?? plan.file.route),
-      why: bare ? verdict.reason : plan.file.why,
-      needed: bare ? "Purchasing's go-ahead, and a scope for the solicitation." : plan.file.needed,
-      supplier: theirs ? null : (check?.supplier ?? plan.supplier),
+      headline: small ? `Buy it from ${small.from}, ${small.limit}` : bare ? "No route in Agora covers this yet" : plan.headline,
+      title: small ? `Buy it from ${small.from}` : bare ? "A new solicitation" : (lead.title ?? plan.file.route),
+      why: small || bare ? verdict.reason : plan.file.why,
+      needed: small ? "One price. No quotes, contract or purchasing review." : bare ? "Purchasing's go-ahead, and a scope for the solicitation." : plan.file.needed,
+      supplier: theirs || small ? null : (check?.supplier ?? plan.supplier),
       contract: check?.contract ?? null,
-      total: theirs ? null : plan.total,
-      lines: (theirs ? [] : plan.lines).map((l) => ({ title: l.title, sku: l.sku, quantity: l.quantity, unit: l.unit, unit_price: l.unit_price, amount: l.amount })),
+      total: theirs || small ? null : plan.total,
+      lines: (theirs || small ? [] : plan.lines).map((l) => ({ title: l.title, sku: l.sku, quantity: l.quantity, unit: l.unit, unit_price: l.unit_price, amount: l.amount })),
     },
     others: [...(theirs && facts.contract ? [{ label: facts.contract, why: `Not open to ${buyer?.name ?? "the agency"} yet. Purchasing decides whether to join${facts.total !== null ? `. Its price there is $${facts.total.toLocaleString("en-US")}` : ""}.` }] : []), ...resultsOthers(results, plan, verdict)],
     map,
-    relied: buyer ? reliedOn({ state: buyer.state, name: buyer.name, entity: buyer.entity_type, population: peopleIn(buyer) }, request.parsed.item, verdict.total, ways) : null,
-    quotes_needed: countUnread(rules, verdict.total) ? null : rulesAt(rules, verdict.total).quotes_required,
+    relied: buyer ? reliedOn({ state: buyer.state, name: buyer.name, entity: buyer.entity_type, population: peopleIn(buyer) }, request.parsed.item, verdict.amount, ways) : null,
+    quotes_needed: verdict.small ? 1 : countUnread(rules, verdict.amount) ? null : rulesAt(rules, verdict.amount).quotes_required,
     price_basis: priceBasis(results, plan),
     looked: routesChecked(results).map((s) => s.replace(/^\s*- /, "")),
     rules_basis: verdict.rule_basis,

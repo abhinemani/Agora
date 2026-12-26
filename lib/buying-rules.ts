@@ -63,6 +63,9 @@ export interface ItemLimits {
   closed: LimitLine | null;
   /** The rule that lets this thing be bought without a bid, by name. */
   exempt: LimitLine | null;
+  /** What has to be true before a co-op's contract can be used here, or null when nothing on file limits it. `head` is the
+   * answer when the condition narrows which contracts count, and Agora can't see whether this one does. */
+  coop?: (LimitLine & { head: string | null }) | null;
 }
 
 /** The federal micro-purchase threshold Agora uses where an agency hasn't entered its own. Read at the source on December
@@ -219,6 +222,9 @@ export function rulesAt(rules: RuleSet, total: number | null): RuleSet {
   const n = total === null ? null : ruleAt(rules.policy, "quotes", total)?.quotes;
   return n ? { ...rules, quotes_required: n } : rules;
 }
+
+/** How many quotes to ask for: one price where the purchase needs none by the rules. */
+export const quotesToAsk = (v: { small: unknown; amount: number | null }, rules: RuleSet) => (v.small ? 1 : rulesAt(rules, v.amount).quotes_required);
 
 /** The step an amount falls in. Where two cover it, the one that asks for less: either may be used. */
 export function stepAt(rules: RuleSet, total: number | null): LimitStep | null {

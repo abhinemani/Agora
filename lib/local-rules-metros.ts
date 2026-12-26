@@ -90,7 +90,11 @@ export const METRO_POLICIES: LocalPolicy[] = [
       { id: "rsn-coop", kind: "coop", from: null, above: false, text: "Buying through a co-op meets the state's bid law. Procurement checks that the agreement is in place.", quote: "Purchases of goods and services through co-ops satisfy any state law requiring the City to seek competitive bids", source: read("City of Rosenberg Procurement Policies and Procedures", "https://rosenbergtx.gov/DocumentCenter/View/5668/Procurement-Policy---May-7-2024?bidId=", "May 7, 2024") },
     ],
     missing: [],
-    notes: [],
+    notes: [
+      "Requisitions under $50,000: the department director signs below $3,000, the chief procurement officer below $10,000, the finance director below $25,000, then the assistant city manager and city manager (§ 2-102).",
+      "A local bidder can win within 5% of the low bid on goods and services under $500,000 or construction under $100,000, and within 3% on goods over $500,000, if the council finds it the better deal (§ 9-104).",
+      "Anything technical, from software to a keyboard, needs the IT director's approval first, whatever it costs (§ 3-114).",
+    ],
   },
   {
     agency: "City of Galveston", state: "TX", entity: "municipality", metro: "Houston", read_on: "2026-12-26", main: read("City of Galveston Purchasing Policy", "https://galvestontx.gov/DocumentCenter/View/18367/Purchasing-Policy-Updated-for-2024", "December 21, 2023"),
@@ -101,7 +105,11 @@ export const METRO_POLICIES: LocalPolicy[] = [
       { id: "gvc-coop", kind: "coop", from: null, above: false, text: "Galveston belongs to several co-ops and can buy on their contracts. The council still approves from $15,001.", quote: "The City of Galveston belongs to several different Purchasing Cooperatives. These may be used to purchase goods and services for the City.", source: read("City of Galveston Purchasing Policy", "https://galvestontx.gov/DocumentCenter/View/18367/Purchasing-Policy-Updated-for-2024", "December 21, 2023") },
     ],
     missing: ["A dollar figure for sealed bids. The policy says they start at the state law's level."],
-    notes: [],
+    notes: [
+      "A contract can run three years. Up to five needs the votes of five council members (charter, article VII).",
+      "The charter rules out design-build and construction manager at risk for public works.",
+      "The purchase card stops at $1,000. Computers, phones and software go through IT, and furniture through Facilities.",
+    ],
   },
   {
     agency: "City of League City", state: "TX", entity: "municipality", metro: "Houston", read_on: "2026-12-26", main: read("City of League City, Submitting and Awarding Bids", "https://www.leaguecitytx.gov/3059/Submitting-Awarding-Bids", null),
@@ -151,14 +159,21 @@ export const METRO_POLICIES: LocalPolicy[] = [
   {
     agency: "Brazoria County", state: "TX", entity: "county", metro: "Houston", read_on: "2026-12-26", main: read("Brazoria County Purchasing Policy and Procedure Manual, as the county toll road authority adopted it", "https://www.bctra-tx.com/page/open/878/0/BCTRA%20Purchasing%20Policy%2011-13-2025", "August 26, 2025"),
     rules: [
+      { id: "bzc-small", kind: "discretion", from: 0, above: false, text: "Below $10,000, the purchasing department decides whether quotes are needed.", quote: "Amounts below $10,000: Informal quotations are at the discretion of the Purchasing Department.", source: read("Brazoria County Purchasing Policy and Procedure Manual, as the county toll road authority adopted it", "https://www.bctra-tx.com/page/open/878/0/BCTRA%20Purchasing%20Policy%2011-13-2025", "August 26, 2025") },
+      { id: "bzc-phone", kind: "quotes", from: 10_000, above: false, text: "From $10,000 to $25,000, the county must get prices by phone or email. The manual doesn't say how many.", quote: "Amounts between $10,000 and $25,000: Telephone or email price quotations are mandatory, with documented telephone quotes.", source: read("Brazoria County Purchasing Policy and Procedure Manual, as the county toll road authority adopted it", "https://www.bctra-tx.com/page/open/878/0/BCTRA%20Purchasing%20Policy%2011-13-2025", "August 26, 2025") },
       { id: "bzc-quotes", kind: "quotes", from: 25_000, above: false, quotes: 3, text: "From $25,000 to $50,000, the county asks for at least three written quotes when practical.", quote: "Purchases between $25,000 and $50,000: (1) Requires informal written quotes, with at least three (3) quotes solicited when practical", source: read("Brazoria County Purchasing Policy and Procedure Manual, as the county toll road authority adopted it", "https://www.bctra-tx.com/page/open/878/0/BCTRA%20Purchasing%20Policy%2011-13-2025", "August 26, 2025") },
       { id: "bzc-more", kind: "quotes", from: 50_000, above: false, quotes: 3, text: "From $50,000 to $100,000, the county gets at least three written quotes.", quote: "Purchases between $50,000 and $100,000: (1) Will require written quotes, with a minimum of three (3) quotes to be obtained", source: read("Brazoria County Purchasing Policy and Procedure Manual, as the county toll road authority adopted it", "https://www.bctra-tx.com/page/open/878/0/BCTRA%20Purchasing%20Policy%2011-13-2025", "August 26, 2025") },
       { id: "bzc-formal", kind: "formal", from: 100_000, above: false, text: "At $100,000 or more, the county takes formal bids or proposals.", quote: "Purchases of $100,000 or more: (1) Formal bids or proposals are required.", source: read("Brazoria County Purchasing Policy and Procedure Manual, as the county toll road authority adopted it", "https://www.bctra-tx.com/page/open/878/0/BCTRA%20Purchasing%20Policy%2011-13-2025", "August 26, 2025") },
       { id: "bzc-court", kind: "approval", from: 100_000, above: false, who: "Commissioners court", elected: true, text: "Commissioners court approves every competitive bid contract before it is signed.", quote: "The Commissioners Court must approve all competitive bid contracts before final execution.", source: read("Brazoria County Purchasing Policy and Procedure Manual, as the county toll road authority adopted it", "https://www.bctra-tx.com/page/open/878/0/BCTRA%20Purchasing%20Policy%2011-13-2025", "August 26, 2025") },
       { id: "bzc-coop", kind: "coop", from: null, above: false, text: "The county can buy through co-ops it belongs to, or join another government by an interlocal agreement.", quote: "Brazoria County belongs to several different Purchasing Cooperatives. These may be used to purchase goods and services for the County", source: read("Brazoria County Purchasing Policy and Procedure Manual, as the county toll road authority adopted it", "https://www.bctra-tx.com/page/open/878/0/BCTRA%20Purchasing%20Policy%2011-13-2025", "August 26, 2025") },
     ],
-    missing: ["What a purchase under $25,000 needs. The manual gives only how long it takes, and says purchasing gets competing quotes when appropriate."],
-    notes: ["Read from the copy the Brazoria County Toll Road Authority adopted on November 13, 2025. The county's own site couldn't be reached."],
+    missing: [],
+    notes: [
+      "The purchasing director can set the manual's steps aside for a purchase under $100,000 when that serves the county and the law allows it.",
+      "With federal money, three written quotes are needed over $10,000, not $25,000.",
+      "Travel, training, postage and professional memberships need a check request, not a purchase order.",
+      "A blanket order over $50,000 needs the purchasing director's approval first.",
+      "Read from the copy the Brazoria County Toll Road Authority adopted on November 13, 2025. The county's own site couldn't be reached."],
   },
   {
     agency: "Fort Bend County", state: "TX", entity: "county", metro: "Houston", read_on: "2026-12-26", main: read("Fort Bend County Purchasing Manual", "https://agendalink.fortbendcountytx.gov/docs/2021/CCTR/20210706_3518/46148%5Fpurchasing%5Fmanual%2E7%2E6%2E21%2Epdf", "July 6, 2021"),
@@ -176,12 +191,17 @@ export const METRO_POLICIES: LocalPolicy[] = [
   {
     agency: "Katy Independent School District", state: "TX", entity: "school_district", metro: "Houston", read_on: "2026-12-26", main: read("Katy ISD Purchasing Procedures Manual", "https://resources.finalsite.net/images/v1788120556/katyisdorg/zw29xrv9e7sl5p0m6izr/purchasing_procedures_manual.pdf", "August 30, 2026"),
     rules: [
+      { id: "kty-one", kind: "quotes", from: 0, above: false, quotes: 1, text: "Under $100,000 in a year, a supplier without a district contract needs one written quote. Ask the district's buyer first: it is allowed only when no awarded supplier has the item.", quote: "Schools and departments should contact the appropriate Buyer for authorization prior to obtaining a written quote for a non-awarded vendor.", source: read("Katy ISD Purchasing Procedures Manual", "https://resources.finalsite.net/images/v1788120556/katyisdorg/zw29xrv9e7sl5p0m6izr/purchasing_procedures_manual.pdf", "August 30, 2026") },
       { id: "kty-formal", kind: "formal", from: 100_000, above: false, text: "At $100,000 or more in twelve months, the district uses a formal method from the state's education code.", quote: "valued at $100,000 or more in the aggregate for a twelve-month period.", source: read("Katy ISD Purchasing Procedures Manual", "https://resources.finalsite.net/images/v1788120556/katyisdorg/zw29xrv9e7sl5p0m6izr/purchasing_procedures_manual.pdf", "August 30, 2026") },
       { id: "kty-board", kind: "approval", from: 250_000, above: false, who: "School board", elected: true, text: "The school board approves a single purchase that runs $250,000 or more past the approved budget.", quote: "Any single purchase that costs $250,000 or more than the amount included in one of the approved budgets", source: read("Katy ISD Purchasing Procedures Manual", "https://resources.finalsite.net/images/v1788120556/katyisdorg/zw29xrv9e7sl5p0m6izr/purchasing_procedures_manual.pdf", "August 30, 2026") },
       { id: "kty-coop", kind: "coop", from: null, above: false, text: "The district can use a co-op the board has approved. Its own awarded suppliers come first.", quote: "Katy ISD awarded vendors take precedence over vendors on a contract with a Board approved purchasing cooperative or alliance.", source: read("Katy ISD Purchasing Procedures Manual", "https://resources.finalsite.net/images/v1788120556/katyisdorg/zw29xrv9e7sl5p0m6izr/purchasing_procedures_manual.pdf", "August 30, 2026") },
     ],
-    missing: ["Quotes for a purchase under $100,000. They are in a table that reads differently for local and federal money: ask the district's buyer."],
-    notes: ["For federal money, the district's table asks for three written quotes above the micro-purchase limit."],
+    missing: [],
+    notes: [
+      "Any vendor contract of $3,000 or more goes through the district's contract approval before anyone signs (§ 19).",
+      "A job order contract over $500,000 for one project needs the school board (§ 16).",
+      "A purchase of school buses of $20,000 or more is bid, or bought through a co-op (§ 14(E)).",
+      "For federal money, the district's table asks for three written quotes above the micro-purchase limit."],
   },
   {
     agency: "Houston Independent School District", state: "TX", entity: "school_district", metro: "Houston", read_on: "2026-12-25", main: once("Houston ISD, How to do Business with HISD", "https://www.houstonisd.org/cms/lib2/TX01001591/Centricity/Domain/51174/Training%20-%20Vendor%20Community%20-%20How%20to%20do%20Business%20with%20HISD_v2022.pdf", "2022"),
@@ -227,7 +247,12 @@ export const METRO_POLICIES: LocalPolicy[] = [
       { id: "hcc-coop", kind: "coop", from: null, above: false, text: "Only the procurement office can buy through a co-op, and it needs a signed agreement on file.", quote: "Legal and Procurement Operations ensure an executed interlocal or membership agreement is on file.", source: once("Houston Community College Procurement Guideline No. 13, Cooperative Contracts", "https://cms.hccs.edu/media/hccsedu/content-assets/documents/about-us/departments-amp-offices/Procurement-Guideline-No.13-Cooperative-Contracts.pdf", "May 20, 2026") },
     ],
     missing: ["The board's limit for contracts that aren't through a co-op."],
-    notes: ["For a co-op contract, the research puts the board's approval at $500,000."],
+    notes: [
+      "For computers and software on a state technology contract, the college compares three catalog proposals when it can.",
+      "A contract longer than a year needs the board's approval.",
+      "Limits count everything of one kind bought across the college in a fiscal year.",
+      "An approved cell phone needs a vice chancellor, a president or the police chief to sign.",
+      "For a co-op contract, the research puts the board's approval at $500,000."],
   },
   {
     agency: "Lee College District", aka: ["Lee College"], state: "TX", entity: "higher_education", metro: "Houston", read_on: "2026-12-26", main: read("Lee College, Purchasing Thresholds and Required Actions", "https://lee.edu/purchasing/po-thresholds", "2026"),
@@ -303,13 +328,18 @@ export const METRO_POLICIES: LocalPolicy[] = [
   {
     agency: "Brazoria County Toll Road Authority", state: "TX", entity: "special_district", metro: "Houston", read_on: "2026-12-26", main: read("Brazoria County Toll Road Authority Purchasing Policy, Resolution R2025-35", "https://www.bctra-tx.com/page/open/878/0/BCTRA%20Purchasing%20Policy%2011-13-2025", "November 13, 2025"),
     rules: [
+      { id: "bct-small", kind: "discretion", from: 0, above: false, text: "Below $10,000, the purchasing department decides whether quotes are needed.", quote: "Amounts below $10,000: Informal quotations are at the discretion of the Purchasing Department.", source: read("Brazoria County Toll Road Authority Purchasing Policy, Resolution R2025-35", "https://www.bctra-tx.com/page/open/878/0/BCTRA%20Purchasing%20Policy%2011-13-2025", "November 13, 2025") },
+      { id: "bct-phone", kind: "quotes", from: 10_000, above: false, text: "From $10,000 to $25,000, the authority must get prices by phone or email. The manual doesn't say how many.", quote: "Amounts between $10,000 and $25,000: Telephone or email price quotations are mandatory, with documented telephone quotes.", source: read("Brazoria County Toll Road Authority Purchasing Policy, Resolution R2025-35", "https://www.bctra-tx.com/page/open/878/0/BCTRA%20Purchasing%20Policy%2011-13-2025", "November 13, 2025") },
       { id: "bct-quotes", kind: "quotes", from: 25_000, above: false, quotes: 3, text: "From $25,000 to $50,000, the authority asks for at least three written quotes when practical.", quote: "Purchases between $25,000 and $50,000: (1) Requires informal written quotes, with at least three (3) quotes solicited when practical", source: read("Brazoria County Toll Road Authority Purchasing Policy, Resolution R2025-35", "https://www.bctra-tx.com/page/open/878/0/BCTRA%20Purchasing%20Policy%2011-13-2025", "November 13, 2025") },
       { id: "bct-more", kind: "quotes", from: 50_000, above: false, quotes: 3, text: "From $50,000 to $100,000, the authority gets at least three written quotes.", quote: "Purchases between $50,000 and $100,000: (1) Will require written quotes, with a minimum of three (3) quotes to be obtained", source: read("Brazoria County Toll Road Authority Purchasing Policy, Resolution R2025-35", "https://www.bctra-tx.com/page/open/878/0/BCTRA%20Purchasing%20Policy%2011-13-2025", "November 13, 2025") },
       { id: "bct-formal", kind: "formal", from: 100_000, above: false, text: "At $100,000 or more, the authority takes formal bids or proposals.", quote: "Purchases of $100,000 or more: (1) Formal bids or proposals are required.", source: read("Brazoria County Toll Road Authority Purchasing Policy, Resolution R2025-35", "https://www.bctra-tx.com/page/open/878/0/BCTRA%20Purchasing%20Policy%2011-13-2025", "November 13, 2025") },
       { id: "bct-court", kind: "approval", from: 100_000, above: false, who: "Commissioners court", elected: true, text: "The county's manual, which the authority adopted, has commissioners court approve every competitive bid contract.", quote: "The Commissioners Court must approve all competitive bid contracts before final execution.", source: read("Brazoria County Toll Road Authority Purchasing Policy, Resolution R2025-35", "https://www.bctra-tx.com/page/open/878/0/BCTRA%20Purchasing%20Policy%2011-13-2025", "November 13, 2025") },
     ],
-    missing: ["What a purchase under $25,000 needs."],
-    notes: ["The authority adopted Brazoria County's purchasing manual as its own."],
+    missing: [],
+    notes: [
+      "The purchasing director can set the manual's steps aside for a purchase under $100,000 when that serves the county and the law allows it.",
+      "With federal money, three written quotes are needed over $10,000, not $25,000.",
+      "The authority adopted Brazoria County's purchasing manual as its own."],
   },
   {
     agency: "Harris County Housing Authority", state: "TX", entity: "special_district", metro: "Houston", read_on: "2026-12-26", main: read("Harris County Housing Authority Procurement Policy, Resolution 19-30", "https://hchatexas.org/wp-content/uploads/Action-Item-9-Procurement-Policy-accepted-05.15.2019.pdf", "May 15, 2019"),
@@ -566,7 +596,7 @@ export const METRO_POLICIES: LocalPolicy[] = [
       { id: "lch-coop", kind: "coop", from: null, above: false, text: "The department can join or run a co-op under the state's joint purchasing act.", quote: "may either participate in, sponsor, conduct, or administer a cooperative purchasing agreement", source: read("Lake County Health Department Purchasing Ordinance", "https://www.lakecountyil.gov/DocumentCenter/View/4447", "October 28, 2026") },
     ],
     missing: [],
-    notes: ["Section 4-101 also names a $35,000 line. Agora uses the lower one: ask which purchases the other covers."],
+    notes: ["For computers, data processing and telecommunications, sealed bids start above $35,000 instead of $30,000 (§ 4-101).", "Professional services: the area director can award under $50,000 without proposals. From $50,000 the department takes sealed proposals and the board of health approves (§ 5-102)."],
   },
   {
     agency: "Chicago Park District", state: "IL", entity: "special_district", metro: "Chicago", read_on: "2026-12-26", main: read("Chicago Park District Code, chapter 11", "https://www.chicagoparkdistrict.com/media/49521/download?inline", "January 25, 2023"),
@@ -577,7 +607,9 @@ export const METRO_POLICIES: LocalPolicy[] = [
       { id: "cpd-coop", kind: "coop", from: null, above: false, text: "The director of purchasing can join another government's contract when that is in the district's interest.", quote: "may use Cooperative Purchasing to join in another governmental entity’s contract", source: read("Chicago Park District Code, chapter 11", "https://www.chicagoparkdistrict.com/media/49521/download?inline", "January 25, 2023") },
     ],
     missing: ["What a purchase under $15,000 needs."],
-    notes: ["Changes introduced on September 9, 2026 would raise these lines to $20,000 and $50,000. The posted copy is a marked-up draft, so Agora uses the figures it strikes out, in force since January 25, 2023. Ask whether the changes have passed."],
+    notes: [
+      "Contracts bid by the park district carry goals of 25% for minority-owned and 5% for women-owned firms, and some are limited to certified firms.",
+      "Changes introduced on September 9, 2026 would raise these lines to $20,000 and $50,000. The posted copy is a marked-up draft, so Agora uses the figures it strikes out, in force since January 25, 2023. Ask whether the changes have passed."],
   },
   // Atlanta
   {
@@ -587,7 +619,10 @@ export const METRO_POLICIES: LocalPolicy[] = [
       { id: "atl-coop", kind: "coop", from: null, above: false, text: "The chief procurement officer can join a co-op agreement. In 2017 a co-op contract over $20,000 needed the city council's approval first.", quote: "City code allows the chief procurement officer to participate in a cooperative purchasing agreement", source: read("Atlanta City Auditor, Annual Contract Administration", "https://citycouncil.atlantaga.gov/home/showpublisheddocument/322/636274285223000000", "March 2017") },
     ],
     missing: ["The current text of the code on small purchases, on a site closed to automated readers, and how many quotes one needs.", "The city council's approval line. A 2017 audit puts service contracts over $100,000 before the council."],
-    notes: [],
+    notes: [
+      "Bidders must show they reached out to small, minority-owned and women-owned firms, or the bid is rejected. Sole-source, special and emergency buys are left out. As published in January 2022, this part of the code ends on December 31, 2026: ask whether it was renewed (§§ 2-1448, 2-1460).",
+      "On projects of $5,000,000 or more, the city can ask bidders to form a joint venture (§ 2-1450).",
+    ],
   },
   {
     agency: "City of Sandy Springs", state: "GA", entity: "municipality", metro: "Atlanta", read_on: "2026-12-26", main: read("City of Sandy Springs Financial Management Policy", "https://up.sandyspringsga.gov/sites/default/files/2025-07/COSS%20Financial%20Management%20Policy%20-%20Final%20Copy%201.pdf", "June 17, 2025"),
@@ -908,7 +943,10 @@ export const METRO_POLICIES: LocalPolicy[] = [
       { id: "pbg-three", kind: "quotes", from: 25_000, above: true, quotes: 3, text: "Over $25,000 and up to $65,000, staff ask at least four suppliers and try for three written quotes.", quote: "require a requisition or written request with documentation of best attempts to obtain at least three written quotations as provided below. To ensure a fair and adequate competition, at least four vendors must be solicited.", source: read("City of Palm Beach Gardens Procurement Policy and Procedures Manual", "https://www.pbgfl.gov/DocumentCenter/View/22084/Procurement-Policy-and-Procedures-Manual--082025", "August 2025") },
     ],
     missing: ["The dollar line for the city council, which is in Ordinance 13 of 2022."],
-    notes: [],
+    notes: [
+      "A contract's value counts its renewals. The city manager can extend an expiring contract by up to 180 days.",
+      "Software that holds sensitive data needs a StateRAMP authorization.",
+    ],
   },
   {
     agency: "City of Sunrise", state: "FL", entity: "municipality", metro: "Miami", read_on: "2026-12-25", main: read("City of Sunrise, The Procurement Process", "https://www.sunrisefl.gov/departments-services/purchasing/the-procurement-process", null),
@@ -1009,7 +1047,11 @@ export const METRO_POLICIES: LocalPolicy[] = [
       { id: "jhs-coop", kind: "coop", from: null, above: false, text: "The trust that runs the system can join or run a co-op.", quote: "The Trust may participate in, sponsor, conduct, or administer a cooperative purchasing agreement", source: read("Jackson Health System Procurement Regulation, Policy 248", "https://storage.googleapis.com/jackson-library/procurement/procurement-regulation.pdf", "February 19, 2026") },
     ],
     missing: [],
-    notes: [],
+    notes: [
+      "Contracts of $100,000 or less go to certified small businesses unless fewer than three can do the work (§ XVI).",
+      "A department head signs a requisition below $25,000, a vice president from $25,000, a senior vice president from $100,000 and an executive vice president from $3,000,000.",
+      "Without competition from $250,000, two thirds of the board must agree.",
+    ],
   },
   {
     agency: "Memorial Healthcare System", aka: ["South Broward Hospital District"], state: "FL", entity: "special_district", metro: "Miami", read_on: "2026-12-26", main: read("Memorial Healthcare System Business and Procurement Code", "https://www.mhs.net/-/media/mhs/files/about-us/rfps/vendor/memorial-business-and-procurement-code.pdf", null),
@@ -1236,7 +1278,11 @@ export const METRO_POLICIES: LocalPolicy[] = [
       { id: "octa-coop", kind: "coop", from: null, above: false, text: "The authority can buy from another public agency's contract.", quote: "CAMM will make the determination to purchase goods and services from other public agencies", source: read("OCTA CAMM Procurement Policy Manual, revision 21", "https://cammnet.octa.net/files/OCTA CAMM Procurement Policy Manual.pdf", "May 2026") },
     ],
     missing: [],
-    notes: [],
+    notes: [
+      "Without competition, the board approves from $100,000. For something not in the budget, it approves over $25,000 (§ III).",
+      "Public works over $50,000 goes to the board and to the lowest responsible bidder. Bus parts bought by competition can be approved by staff in any amount (§ VII(B)).",
+      "The board also approves the release of any bid or proposal request over $1,000,000 (§ III(B)).",
+    ],
   },
   {
     agency: "Southern California Regional Rail Authority", aka: ["Metrolink", "Southern California Regional Rail Authority/MetroLink"], state: "CA", entity: "special_district", metro: "Los Angeles", read_on: "2026-12-26", main: read("Metrolink Procurement and Contracting Policies", "https://metrolinktrains.com/globalassets/about/dbe/contract-documents/procurement-and-contracting-policies-rev-2026-04-01.pdf", "April 1, 2026"),

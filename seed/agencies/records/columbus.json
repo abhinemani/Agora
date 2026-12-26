@@ -174,6 +174,19 @@
      "read": "checked"
     },
     {
+     "id": "route:cbusx-rotation",
+     "topic": "special",
+     "text": "Under $100,000, Columbus can offer the work to the next certified small regional business on its rotation list.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Each SCRP opportunity is offered to the initial available certified",
+     "cite": "Supplier Development Program Manual, Section 6",
+     "url": "https://www.columbus.gov/files/sharedassets/city/v/1/diversity-and-inclusion/2026-odi-supplier-development-program-manual-march-2026.pdf",
+     "read": "checked"
+    },
+    {
      "id": "policy:cbus-formal",
      "topic": "amount",
      "text": "Over $50,000, goods and services go to a formal sealed bid or proposal.",
@@ -217,6 +230,9 @@
    ],
    "waiting": null,
    "notes": [
+    "Goals for small regional businesses start at $100,000: 10% for construction, 15% for goods and services.",
+    "A contract under $250,000 can be limited to certified small regional businesses.",
+    "Construction over $500,000 needs a prequalified contractor. Bonds are waived under $100,000.",
     "These lines come from the city's manual for its small business program, which describes how the city buys. The code itself hasn't been read.",
     "City Council must approve spending over $100,000 on one of the city's own term contracts, by section 329.19(g) of the code, as cited in the City Bulletin of December 12, 2026."
    ],

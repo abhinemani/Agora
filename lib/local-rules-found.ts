@@ -257,7 +257,11 @@ export const FOUND_POLICIES: LocalPolicy[] = [
       { id: "cbus-formal", kind: "formal", from: 50_000, above: true, text: "Over $50,000, goods and services go to a formal sealed bid or proposal.", quote: "A competitive bid, price quotation, or proposal for goods or services valued at $50,000 or less that does not require a formal sealed bid or proposal", source: COLUMBUS },
     ],
     missing: ["Chapter 329 of the city code, which holds the full rules. It is on a site closed to automated readers.", "What the smallest purchases need, who approves, and the rule on co-ops."],
-    notes: ["These lines come from the city's manual for its small business program, which describes how the city buys. The code itself hasn't been read.", "City Council must approve spending over $100,000 on one of the city's own term contracts, by section 329.19(g) of the code, as cited in the City Bulletin of December 12, 2026."],
+    notes: [
+      "Goals for small regional businesses start at $100,000: 10% for construction, 15% for goods and services.",
+      "A contract under $250,000 can be limited to certified small regional businesses.",
+      "Construction over $500,000 needs a prequalified contractor. Bonds are waived under $100,000.",
+      "These lines come from the city's manual for its small business program, which describes how the city buys. The code itself hasn't been read.", "City Council must approve spending over $100,000 on one of the city's own term contracts, by section 329.19(g) of the code, as cited in the City Bulletin of December 12, 2026."],
   },
   {
     agency: "Atlanta-region Transit Link Authority", aka: ["The ATL"], state: "GA", entity: "special_district", metro: "Atlanta", read_on: "2026-12-26", main: ATL,

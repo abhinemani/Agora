@@ -20357,6 +20357,233 @@
    "asks": null
   },
   {
+   "id": "fnox-sole",
+   "state": "CA",
+   "gov": "City of Fresno",
+   "entity": null,
+   "use": "rule",
+   "path": "sole_source",
+   "name": "Only one source, City of Fresno",
+   "covers": "Fresno can buy a product without competition when only one supplier has it.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": "Only for a product, not a service",
+   "conditions": [
+    {
+     "text": "The department shows what the product has that others lack, and its search for other suppliers.",
+     "quote": "A description of the department's efforts to locate all possible suppliers of such product.",
+     "cite": "Handbook, Section 9"
+    }
+   ],
+   "limits": [
+    {
+     "text": "Up to $50,000, a procurement specialist approves.",
+     "quote": "Sole Source requests below $50,000 are reviewed and approved by the Purchasing Division’s Procurement Specialists.",
+     "cite": "Handbook, Informal Sole Source Procurement"
+    },
+    {
+     "text": "Over $50,000, the purchasing manager approves.",
+     "quote": "All Sole Source requests above $50,000 and up to the Formal Bid Limit must be approved by the Purchasing Manager.",
+     "cite": "Handbook, Informal Sole Source Procurement"
+    },
+    {
+     "text": "Over the formal bid limit, the city council approves.",
+     "quote": "the Sole Source Resolution approved by Council is also required",
+     "cite": "Handbook, Formal Sole Source Procurement"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "In the event that there is one, and only one, source for a product, a sole-source contract may be used.",
+   "cite": "Handbook, Section 9",
+   "source": {
+    "label": "City of Fresno Purchasing Handbook, fiscal year 2026",
+    "url": "https://www.fresno.gov/wp-content/uploads/2025/07/Purchasing-Handbook-FY26-10w870.pdf",
+    "dated": "July 2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "fnox-support",
+   "state": "CA",
+   "gov": "City of Fresno",
+   "entity": null,
+   "use": "rule",
+   "path": "coop",
+   "name": "Software and hardware support, City of Fresno",
+   "covers": "Fresno can get software and hardware support through a co-op contract instead of its request for proposals.",
+   "things": [
+    "software support",
+    "software maintenance",
+    "hardware maintenance"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "It is found to be the best value.",
+     "quote": "if determined to be best value",
+     "cite": "Handbook, Non-Professional Services, Exceptions"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Technology software and hardware support/maintenance may be procured through cooperative contracts",
+   "cite": "Handbook, Non-Professional Services, Exceptions",
+   "source": {
+    "label": "City of Fresno Purchasing Handbook, fiscal year 2026",
+    "url": "https://www.fresno.gov/wp-content/uploads/2025/07/Purchasing-Handbook-FY26-10w870.pdf",
+    "dated": "July 2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "fnox-government",
+   "state": "CA",
+   "gov": "City of Fresno",
+   "entity": null,
+   "use": "rule",
+   "path": "interlocal",
+   "name": "Services from another government, City of Fresno",
+   "covers": "Fresno’s request for proposals isn’t needed for a service contract with another government.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Contracts with other governmental agencies.",
+   "cite": "Handbook, Non-Professional Services, Exceptions",
+   "source": {
+    "label": "City of Fresno Purchasing Handbook, fiscal year 2026",
+    "url": "https://www.fresno.gov/wp-content/uploads/2025/07/Purchasing-Handbook-FY26-10w870.pdf",
+    "dated": "July 2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "fnox-discretion",
+   "state": "CA",
+   "gov": "City of Fresno",
+   "entity": null,
+   "use": "rule",
+   "path": "special",
+   "name": "When quotes can’t be had, City of Fresno",
+   "covers": "Below the formal bid limit, Fresno’s purchasing manager can waive quotes or an informal bid that isn’t practical.",
+   "things": [],
+   "min": null,
+   "max": 177000,
+   "only": "Only when quotes or bids are impractical or impossible",
+   "conditions": [
+    {
+     "text": "The effort to get competing prices is written down.",
+     "quote": "Reasonable efforts to obtain competitive pricing or alternatives were made and documented",
+     "cite": "Handbook, Discretionary Purchasing Authority"
+    },
+    {
+     "text": "The reason is kept with the file.",
+     "quote": "A clear justification for any procedural deviation is recorded and maintained with the procurement file.",
+     "cite": "Handbook, Discretionary Purchasing Authority"
+    }
+   ],
+   "limits": [
+    {
+     "text": "Not above the formal bid limit.",
+     "quote": "Discretionary approvals apply only to procurements below the Formal Bid Limit.",
+     "cite": "Handbook, Discretionary Purchasing Authority"
+    }
+   ],
+   "approver": {
+    "text": "The purchasing manager.",
+    "quote": "The Purchasing Manager has discretionary authority",
+    "cite": "Handbook, Discretionary Purchasing Authority"
+   },
+   "papers": [],
+   "quote": "The Purchasing Manager has discretionary authority to approve informal procurements under the formal bid threshold when strict adherence to standard procedures",
+   "cite": "Handbook, Discretionary Purchasing Authority",
+   "source": {
+    "label": "City of Fresno Purchasing Handbook, fiscal year 2026",
+    "url": "https://www.fresno.gov/wp-content/uploads/2025/07/Purchasing-Handbook-FY26-10w870.pdf",
+    "dated": "July 2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "octax-government",
+   "state": "CA",
+   "gov": "Orange County Transportation Authority",
+   "entity": null,
+   "use": "rule",
+   "path": "interlocal",
+   "name": "Another public agency, Orange County Transportation Authority",
+   "covers": "The authority’s agreements with a city, county, state or federal agency aren’t bid.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "The same approval limits apply as for any contract.",
+     "quote": "are subject to the same approval limits",
+     "cite": "CAMM Policy Manual § II(N)"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "These contracts are not competitively bid because they involve",
+   "cite": "CAMM Policy Manual § II(N)",
+   "source": {
+    "label": "Orange County Transportation Authority CAMM Policy Manual",
+    "url": "https://cammnet.octa.net/files/OCTA CAMM Procurement Policy Manual.pdf",
+    "dated": "May 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "octax-inadequate",
+   "state": "CA",
+   "gov": "Orange County Transportation Authority",
+   "entity": null,
+   "use": "rule",
+   "path": "special",
+   "name": "Too little competition, Orange County Transportation Authority",
+   "covers": "The authority can buy without competing after it asked several sources and got too little competition.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": "Only after asking several sources",
+   "conditions": [],
+   "limits": [
+    {
+     "text": "Over $100,000 the board approves.",
+     "quote": "over $100,000 shall be approved by the Board",
+     "cite": "CAMM Policy Manual § V(E)(6)"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "After solicitation of a number of sources, competition is determined",
+   "cite": "CAMM Policy Manual § V(E)(1)",
+   "source": {
+    "label": "Orange County Transportation Authority CAMM Policy Manual",
+    "url": "https://cammnet.octa.net/files/OCTA CAMM Procurement Policy Manual.pdf",
+    "dated": "May 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
    "id": "den-g-pcard",
    "state": "CO",
    "gov": "City and County of Denver",
@@ -31922,6 +32149,307 @@
    "asks": null
   },
   {
+   "id": "parkx-utilities",
+   "state": "CO",
+   "gov": "Town of Parker",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Utilities, postage and licensing fees, Parker",
+   "covers": "Parker’s buying rules leave out public utilities, postage, and city and state licensing fees.",
+   "things": [
+    "utilities",
+    "electricity",
+    "natural gas",
+    "water service",
+    "postage",
+    "license fees"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Expenditures related to public utility services, litigation, outside",
+   "cite": "Manual, Purchasing and Cash Disbursements",
+   "source": {
+    "label": "Parker Purchasing and Financial Policies Manual",
+    "url": "https://www.parkerco.gov/DocumentCenter/View/29743/Purchasing-and-Financial-Policies-Manual",
+    "dated": "September 6, 2024"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "parkx-legal",
+   "state": "CO",
+   "gov": "Town of Parker",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Lawyers and lawsuits, Parker",
+   "covers": "Parker’s buying rules leave out lawsuits and outside lawyers.",
+   "things": [
+    "attorney",
+    "legal services"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Expenditures related to public utility services, litigation, outside",
+   "cite": "Manual, Purchasing and Cash Disbursements",
+   "source": {
+    "label": "Parker Purchasing and Financial Policies Manual",
+    "url": "https://www.parkerco.gov/DocumentCenter/View/29743/Purchasing-and-Financial-Policies-Manual",
+    "dated": "September 6, 2024"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "parkx-software",
+   "state": "CO",
+   "gov": "Town of Parker",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Yearly software licenses and maintenance, Parker",
+   "covers": "Yearly software licenses and maintenance agreements need no competition in Parker.",
+   "things": [
+    "software license",
+    "software subscription",
+    "software maintenance"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Legal and technology staff review the agreement before anyone signs.",
+     "quote": "must be reviewed by Legal and Technology",
+     "cite": "Manual, Technology-Related Services"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Annual software maintenance agreements",
+   "cite": "Manual, Exemptions",
+   "source": {
+    "label": "Parker Purchasing and Financial Policies Manual",
+    "url": "https://www.parkerco.gov/DocumentCenter/View/29743/Purchasing-and-Financial-Policies-Manual",
+    "dated": "September 6, 2024"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "parkx-advertising",
+   "state": "CO",
+   "gov": "Town of Parker",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Advertising, memberships and training, Parker",
+   "covers": "Advertising, membership fees, training courses and books need no competition in Parker.",
+   "things": [
+    "advertising",
+    "membership",
+    "training",
+    "books"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Training courses, materials and books",
+   "cite": "Manual, Exemptions",
+   "source": {
+    "label": "Parker Purchasing and Financial Policies Manual",
+    "url": "https://www.parkerco.gov/DocumentCenter/View/29743/Purchasing-and-Financial-Policies-Manual",
+    "dated": "September 6, 2024"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "parkx-temps",
+   "state": "CO",
+   "gov": "Town of Parker",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Temporary staff, Parker",
+   "covers": "Temporary staffing needs no competition in Parker.",
+   "things": [
+    "temporary staffing"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Temporary staffing solutions",
+   "cite": "Manual, Exemptions",
+   "source": {
+    "label": "Parker Purchasing and Financial Policies Manual",
+    "url": "https://www.parkerco.gov/DocumentCenter/View/29743/Purchasing-and-Financial-Policies-Manual",
+    "dated": "September 6, 2024"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "parkx-government",
+   "state": "CO",
+   "gov": "Town of Parker",
+   "entity": null,
+   "use": "rule",
+   "path": "interlocal",
+   "name": "Another government, Parker",
+   "covers": "Parker’s buying rules leave out agreements with another government.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Intergovernmental agreements (IGAs)",
+   "cite": "Manual, Exemptions",
+   "source": {
+    "label": "Parker Purchasing and Financial Policies Manual",
+    "url": "https://www.parkerco.gov/DocumentCenter/View/29743/Purchasing-and-Financial-Policies-Manual",
+    "dated": "September 6, 2024"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "parkx-sole",
+   "state": "CO",
+   "gov": "Town of Parker",
+   "entity": null,
+   "use": "rule",
+   "path": "sole_source",
+   "name": "Only one source, Parker",
+   "covers": "Parker can buy without competition when there is one responsible source, or the product is patented.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "The chief procurement officer decides and keeps the record.",
+    "quote": "responsible for maintaining records documenting",
+    "cite": "Manual, Waivers"
+   },
+   "papers": [],
+   "quote": "There exists only one responsible source",
+   "cite": "Manual, Waivers",
+   "source": {
+    "label": "Parker Purchasing and Financial Policies Manual",
+    "url": "https://www.parkerco.gov/DocumentCenter/View/29743/Purchasing-and-Financial-Policies-Manual",
+    "dated": "September 6, 2024"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "parkx-match",
+   "state": "CO",
+   "gov": "Town of Parker",
+   "entity": null,
+   "use": "rule",
+   "path": "special",
+   "name": "Matching or standard equipment, Parker",
+   "covers": "Parker can skip competition for a product that must work with, match or standardize what the town has.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": "Only to match, fit or standardize what the town already uses",
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "maintain interchangeability or",
+   "cite": "Manual, Waivers",
+   "source": {
+    "label": "Parker Purchasing and Financial Policies Manual",
+    "url": "https://www.parkerco.gov/DocumentCenter/View/29743/Purchasing-and-Financial-Policies-Manual",
+    "dated": "September 6, 2024"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "parkx-pilot",
+   "state": "CO",
+   "gov": "Town of Parker",
+   "entity": null,
+   "use": "rule",
+   "path": "special",
+   "name": "Pilots, perishables and fine art, Parker",
+   "covers": "Parker can skip competition for a test or pilot, a perishable product or a work of fine art.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": "Only a test, a perishable product or fine art",
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "The product or service is part of a test or pilot program",
+   "cite": "Manual, Waivers",
+   "source": {
+    "label": "Parker Purchasing and Financial Policies Manual",
+    "url": "https://www.parkerco.gov/DocumentCenter/View/29743/Purchasing-and-Financial-Policies-Manual",
+    "dated": "September 6, 2024"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "parkx-lease",
+   "state": "CO",
+   "gov": "Town of Parker",
+   "entity": null,
+   "use": "rule",
+   "path": "special",
+   "name": "Leasing land or buildings, Parker",
+   "covers": "Leases of land or buildings, and long capital leases, sit outside Parker’s buying rules.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": "Only leases of land or buildings, and long-term capital leases",
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Contracts for leases of real property and long-term capital leases",
+   "cite": "Manual, Leases and Legal Services",
+   "source": {
+    "label": "Parker Purchasing and Financial Policies Manual",
+    "url": "https://www.parkerco.gov/DocumentCenter/View/29743/Purchasing-and-Financial-Policies-Manual",
+    "dated": "September 6, 2024"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
    "id": "ct-small",
    "state": "CT",
    "gov": null,
@@ -39902,6 +40430,881 @@
     "label": "JTA Procurement Rule 002",
     "url": "https://sustainability.jtafla.com/media/y1xptpos/procurement-rule-no-002-final-082322.pdf",
     "dated": "September 1, 2022"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "pbgarx-legal",
+   "state": "FL",
+   "gov": "City of Palm Beach Gardens",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Legal services, City of Palm Beach Gardens",
+   "covers": "Palm Beach Gardens can hire lawyers without its competitive process.",
+   "things": [
+    "legal services",
+    "attorney"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "It is on the manual’s list of purchases exempt from competition.",
+     "quote": "Certain purchases made by the City are exempt from the competitive processes outlined in this Manual.",
+     "cite": "Procurement Manual, Exceptions to Competitive Process"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "a. Legal services.",
+   "cite": "Procurement Manual, Exceptions to Competitive Process",
+   "source": {
+    "label": "City of Palm Beach Gardens Procurement Policy and Procedures Manual",
+    "url": "https://www.pbgfl.gov/DocumentCenter/View/22084/Procurement-Policy-and-Procedures-Manual--082025",
+    "dated": "August 2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "pbgarx-resale",
+   "state": "FL",
+   "gov": "City of Palm Beach Gardens",
+   "entity": null,
+   "use": "rule",
+   "path": "special",
+   "name": "Items to sell again, City of Palm Beach Gardens",
+   "covers": "Palm Beach Gardens can buy items it will resell without its competitive process.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": "Only for items the city will sell again",
+   "conditions": [
+    {
+     "text": "It is on the manual’s list of purchases exempt from competition.",
+     "quote": "Certain purchases made by the City are exempt from the competitive processes outlined in this Manual.",
+     "cite": "Procurement Manual, Exceptions to Competitive Process"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Items purchased for re-sale.",
+   "cite": "Procurement Manual, Exceptions to Competitive Process",
+   "source": {
+    "label": "City of Palm Beach Gardens Procurement Policy and Procedures Manual",
+    "url": "https://www.pbgfl.gov/DocumentCenter/View/22084/Procurement-Policy-and-Procedures-Manual--082025",
+    "dated": "August 2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "pbgarx-recreation",
+   "state": "FL",
+   "gov": "City of Palm Beach Gardens",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Recreation programs, City of Palm Beach Gardens",
+   "covers": "Palm Beach Gardens can hire independent contractors for recreation programs without its competitive process.",
+   "things": [
+    "recreation program",
+    "recreation instructor"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "It is on the manual’s list of purchases exempt from competition.",
+     "quote": "Certain purchases made by the City are exempt from the competitive processes outlined in this Manual.",
+     "cite": "Procurement Manual, Exceptions to Competitive Process"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Recreational programs provided by independent contractors.",
+   "cite": "Procurement Manual, Exceptions to Competitive Process",
+   "source": {
+    "label": "City of Palm Beach Gardens Procurement Policy and Procedures Manual",
+    "url": "https://www.pbgfl.gov/DocumentCenter/View/22084/Procurement-Policy-and-Procedures-Manual--082025",
+    "dated": "August 2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "pbgarx-lobbying",
+   "state": "FL",
+   "gov": "City of Palm Beach Gardens",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Lobbying, City of Palm Beach Gardens",
+   "covers": "Palm Beach Gardens can hire lobbyists, and some consultants on annexations or referendums, without competing.",
+   "things": [
+    "lobbying",
+    "lobbyist"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "It is on the manual’s list of purchases exempt from competition.",
+     "quote": "Certain purchases made by the City are exempt from the competitive processes outlined in this Manual.",
+     "cite": "Procurement Manual, Exceptions to Competitive Process"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Lobbying services; certain consultants for annexations, referendums, charter changes, and other similar services.",
+   "cite": "Procurement Manual, Exceptions to Competitive Process",
+   "source": {
+    "label": "City of Palm Beach Gardens Procurement Policy and Procedures Manual",
+    "url": "https://www.pbgfl.gov/DocumentCenter/View/22084/Procurement-Policy-and-Procedures-Manual--082025",
+    "dated": "August 2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "pbgarx-training",
+   "state": "FL",
+   "gov": "City of Palm Beach Gardens",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Training, City of Palm Beach Gardens",
+   "covers": "Palm Beach Gardens can buy training, technical and management services without its competitive process.",
+   "things": [
+    "training",
+    "technical services",
+    "management services"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "It is on the manual’s list of purchases exempt from competition.",
+     "quote": "Certain purchases made by the City are exempt from the competitive processes outlined in this Manual.",
+     "cite": "Procurement Manual, Exceptions to Competitive Process"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Training, technical, and management services.",
+   "cite": "Procurement Manual, Exceptions to Competitive Process",
+   "source": {
+    "label": "City of Palm Beach Gardens Procurement Policy and Procedures Manual",
+    "url": "https://www.pbgfl.gov/DocumentCenter/View/22084/Procurement-Policy-and-Procedures-Manual--082025",
+    "dated": "August 2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "pbgarx-art",
+   "state": "FL",
+   "gov": "City of Palm Beach Gardens",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Art and performers, City of Palm Beach Gardens",
+   "covers": "Palm Beach Gardens can buy art and hire performers without its competitive process.",
+   "things": [
+    "artwork",
+    "performers",
+    "entertainment"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "It is on the manual’s list of purchases exempt from competition.",
+     "quote": "Certain purchases made by the City are exempt from the competitive processes outlined in this Manual.",
+     "cite": "Procurement Manual, Exceptions to Competitive Process"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Art, talent, and artistic services.",
+   "cite": "Procurement Manual, Exceptions to Competitive Process",
+   "source": {
+    "label": "City of Palm Beach Gardens Procurement Policy and Procedures Manual",
+    "url": "https://www.pbgfl.gov/DocumentCenter/View/22084/Procurement-Policy-and-Procedures-Manual--082025",
+    "dated": "August 2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "pbgarx-medical",
+   "state": "FL",
+   "gov": "City of Palm Beach Gardens",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Medical services, City of Palm Beach Gardens",
+   "covers": "Palm Beach Gardens can buy medical services without its competitive process.",
+   "things": [
+    "medical services"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "It is on the manual’s list of purchases exempt from competition.",
+     "quote": "Certain purchases made by the City are exempt from the competitive processes outlined in this Manual.",
+     "cite": "Procurement Manual, Exceptions to Competitive Process"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Medical services.",
+   "cite": "Procurement Manual, Exceptions to Competitive Process",
+   "source": {
+    "label": "City of Palm Beach Gardens Procurement Policy and Procedures Manual",
+    "url": "https://www.pbgfl.gov/DocumentCenter/View/22084/Procurement-Policy-and-Procedures-Manual--082025",
+    "dated": "August 2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "pbgarx-food",
+   "state": "FL",
+   "gov": "City of Palm Beach Gardens",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Food and drink, City of Palm Beach Gardens",
+   "covers": "Palm Beach Gardens can buy food and drink without its competitive process.",
+   "things": [
+    "food",
+    "catering",
+    "beverages"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "It is on the manual’s list of purchases exempt from competition.",
+     "quote": "Certain purchases made by the City are exempt from the competitive processes outlined in this Manual.",
+     "cite": "Procurement Manual, Exceptions to Competitive Process"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Food and beverage.",
+   "cite": "Procurement Manual, Exceptions to Competitive Process",
+   "source": {
+    "label": "City of Palm Beach Gardens Procurement Policy and Procedures Manual",
+    "url": "https://www.pbgfl.gov/DocumentCenter/View/22084/Procurement-Policy-and-Procedures-Manual--082025",
+    "dated": "August 2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "pbgarx-software",
+   "state": "FL",
+   "gov": "City of Palm Beach Gardens",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Software and equipment from its maker, City of Palm Beach Gardens",
+   "covers": "Palm Beach Gardens can buy software and technology equipment straight from its maker without competing.",
+   "things": [
+    "software",
+    "software licenses",
+    "computer equipment",
+    "software maintenance"
+   ],
+   "min": null,
+   "max": null,
+   "only": "Only when bought straight from the maker or developer",
+   "conditions": [
+    {
+     "text": "It is on the manual’s list of purchases exempt from competition.",
+     "quote": "Certain purchases made by the City are exempt from the competitive processes outlined in this Manual.",
+     "cite": "Procurement Manual, Exceptions to Competitive Process"
+    },
+    {
+     "text": "Buy it from the maker, developer or producer itself.",
+     "quote": "directly from the manufacturer, developer, or producer of the product or service",
+     "cite": "Procurement Manual, Exceptions to Competitive Process"
+    },
+    {
+     "text": "Software that holds sensitive city data needs StateRAMP papers before the contract is signed.",
+     "quote": "All IT software providers must demonstrate compliance with National Institute of Standards and Technology",
+     "cite": "Procurement Manual, StateRAMP Certified IT Software Purchasing Policy"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Purchase of information technology software applications and equipment directly from the manufacturer, developer, or producer of the product or service",
+   "cite": "Procurement Manual, Exceptions to Competitive Process",
+   "source": {
+    "label": "City of Palm Beach Gardens Procurement Policy and Procedures Manual",
+    "url": "https://www.pbgfl.gov/DocumentCenter/View/22084/Procurement-Policy-and-Procedures-Manual--082025",
+    "dated": "August 2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "pbgarx-public",
+   "state": "FL",
+   "gov": "City of Palm Beach Gardens",
+   "entity": null,
+   "use": "rule",
+   "path": "interlocal",
+   "name": "From another public body or a nonprofit, City of Palm Beach Gardens",
+   "covers": "Palm Beach Gardens can buy from another government or a nonprofit without its competitive process.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "It is on the manual’s list of purchases exempt from competition.",
+     "quote": "Certain purchases made by the City are exempt from the competitive processes outlined in this Manual.",
+     "cite": "Procurement Manual, Exceptions to Competitive Process"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Purchases made from other governmental, not-for-profit organizations, or public entities.",
+   "cite": "Procurement Manual, Exceptions to Competitive Process",
+   "source": {
+    "label": "City of Palm Beach Gardens Procurement Policy and Procedures Manual",
+    "url": "https://www.pbgfl.gov/DocumentCenter/View/22084/Procurement-Policy-and-Procedures-Manual--082025",
+    "dated": "August 2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "pbgarx-staffing",
+   "state": "FL",
+   "gov": "City of Palm Beach Gardens",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Specialized staffing, City of Palm Beach Gardens",
+   "covers": "Palm Beach Gardens can buy specialized staffing, such as golf course labor, without its competitive process.",
+   "things": [
+    "temporary labor",
+    "staffing services",
+    "day labor"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "It is on the manual’s list of purchases exempt from competition.",
+     "quote": "Certain purchases made by the City are exempt from the competitive processes outlined in this Manual.",
+     "cite": "Procurement Manual, Exceptions to Competitive Process"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Specialized staffing services, such as golf course labor services, recreation programmers, day laborers",
+   "cite": "Procurement Manual, Exceptions to Competitive Process",
+   "source": {
+    "label": "City of Palm Beach Gardens Procurement Policy and Procedures Manual",
+    "url": "https://www.pbgfl.gov/DocumentCenter/View/22084/Procurement-Policy-and-Procedures-Manual--082025",
+    "dated": "August 2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "pbgarx-single",
+   "state": "FL",
+   "gov": "City of Palm Beach Gardens",
+   "entity": null,
+   "use": "rule",
+   "path": "special",
+   "name": "One chosen supplier, City of Palm Beach Gardens",
+   "covers": "Palm Beach Gardens can choose one supplier among several when it has a strong, approved reason.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": "Only when the purchasing office agrees one supplier is justified",
+   "conditions": [
+    {
+     "text": "The department gives its reasons in writing.",
+     "quote": "It is the responsibility of the requesting department to justify in writing to the Procurement Management Office",
+     "cite": "Procurement Manual, Limited Competition Acquisitions"
+    }
+   ],
+   "limits": [],
+   "approver": {
+    "text": "The city council, above the city manager’s limit.",
+    "quote": "the City Manager shall forward the subject request to the City Council for approval",
+    "cite": "Procurement Manual, Award of Limited Competition Actions"
+   },
+   "papers": [],
+   "quote": "but the City has a strong reason or justification for purchasing from a specific vendor",
+   "cite": "Procurement Manual, Limited Competition Acquisitions",
+   "source": {
+    "label": "City of Palm Beach Gardens Procurement Policy and Procedures Manual",
+    "url": "https://www.pbgfl.gov/DocumentCenter/View/22084/Procurement-Policy-and-Procedures-Manual--082025",
+    "dated": "August 2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "pbgarx-waiver",
+   "state": "FL",
+   "gov": "City of Palm Beach Gardens",
+   "entity": null,
+   "use": "rule",
+   "path": "special",
+   "name": "A bid waiver, City of Palm Beach Gardens",
+   "covers": "Palm Beach Gardens can buy without formal bids when that is found to be in the city’s best interest.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": "Only when a bid waiver is approved",
+   "conditions": [
+    {
+     "text": "The department gives its reasons in writing.",
+     "quote": "It is the responsibility of the requesting department to justify in writing to the Procurement Management Office",
+     "cite": "Procurement Manual, Limited Competition Acquisitions"
+    }
+   ],
+   "limits": [],
+   "approver": {
+    "text": "The city council, above the city manager’s limit.",
+    "quote": "the City Manager shall forward the subject request to the City Council for approval",
+    "cite": "Procurement Manual, Award of Limited Competition Actions"
+   },
+   "papers": [],
+   "quote": "A bid waiver is the purchase of a good or service without formal competitive bidding, when it is determined to be in the best interest of the City.",
+   "cite": "Procurement Manual, Limited Competition Acquisitions",
+   "source": {
+    "label": "City of Palm Beach Gardens Procurement Policy and Procedures Manual",
+    "url": "https://www.pbgfl.gov/DocumentCenter/View/22084/Procurement-Policy-and-Procedures-Manual--082025",
+    "dated": "August 2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "pbgarx-standard",
+   "state": "FL",
+   "gov": "City of Palm Beach Gardens",
+   "entity": null,
+   "use": "rule",
+   "path": "special",
+   "name": "The city’s standard product, City of Palm Beach Gardens",
+   "covers": "Palm Beach Gardens can buy a brand it has made its standard without open competition.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": "Only for a brand or model approved as the city’s standard",
+   "conditions": [
+    {
+     "text": "The department head signs the request.",
+     "quote": "Upon receipt of a signed memorandum from the Department Head for a city standard purchase",
+     "cite": "Procurement Manual, City Standard"
+    }
+   ],
+   "limits": [],
+   "approver": {
+    "text": "The city council, above the city manager’s limit.",
+    "quote": "the City Manager shall forward the subject request to the City Council for approval",
+    "cite": "Procurement Manual, Award of Limited Competition Actions"
+   },
+   "papers": [],
+   "quote": "A city standard purchase is the acquisition of a good when the City has determined that a particular style, brand, make, or model is the only type that meets the City’s requirements",
+   "cite": "Procurement Manual, Limited Competition Acquisitions",
+   "source": {
+    "label": "City of Palm Beach Gardens Procurement Policy and Procedures Manual",
+    "url": "https://www.pbgfl.gov/DocumentCenter/View/22084/Procurement-Policy-and-Procedures-Manual--082025",
+    "dated": "August 2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "pbgarx-nobids",
+   "state": "FL",
+   "gov": "City of Palm Beach Gardens",
+   "entity": null,
+   "use": "rule",
+   "path": "special",
+   "name": "When nobody bids, City of Palm Beach Gardens",
+   "covers": "When a solicitation brings no offers, Palm Beach Gardens can negotiate directly with any vendor.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": "Only after a solicitation brought no offers",
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "the City shall have the right to directly negotiate an agreement for the goods or services with any vendor",
+   "cite": "Procurement Manual, No Responses to Competitive Solicitations",
+   "source": {
+    "label": "City of Palm Beach Gardens Procurement Policy and Procedures Manual",
+    "url": "https://www.pbgfl.gov/DocumentCenter/View/22084/Procurement-Policy-and-Procedures-Manual--082025",
+    "dated": "August 2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "pbgarx-auction",
+   "state": "FL",
+   "gov": "City of Palm Beach Gardens",
+   "entity": null,
+   "use": "rule",
+   "path": "special",
+   "name": "Used equipment at auction, City of Palm Beach Gardens",
+   "covers": "Palm Beach Gardens can buy used equipment at auction, up to a maximum bid approved beforehand.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": "Only for used equipment bought at auction",
+   "conditions": [
+    {
+     "text": "A qualified technician inspects it first.",
+     "quote": "A report of an inspection by a mechanic or other qualified technician",
+     "cite": "Procurement Manual, Purchase at Auction"
+    }
+   ],
+   "limits": [
+    {
+     "text": "Above the city manager’s limit, the city council approves a bid waiver before the auction.",
+     "quote": "the City Council shall approve a bid waiver prior to the auction",
+     "cite": "Procurement Manual, Purchase at Auction"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "After approval, the Department Head may bid up to the maximum bid amount to purchase the equipment.",
+   "cite": "Procurement Manual, Purchase at Auction",
+   "source": {
+    "label": "City of Palm Beach Gardens Procurement Policy and Procedures Manual",
+    "url": "https://www.pbgfl.gov/DocumentCenter/View/22084/Procurement-Policy-and-Procedures-Manual--082025",
+    "dated": "August 2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "jhsx-legacy",
+   "state": "FL",
+   "gov": "Jackson Health System",
+   "entity": null,
+   "use": "rule",
+   "path": "special",
+   "name": "Systems already in daily use, Jackson Health System",
+   "covers": "Jackson can renew, support or expand software, computers and medical systems it already relies on without competing.",
+   "things": [
+    "software licenses",
+    "software maintenance",
+    "software support",
+    "medical equipment maintenance"
+   ],
+   "min": null,
+   "max": null,
+   "only": "Only for a system already built into daily operations, strategic, or unique to its maker",
+   "conditions": [
+    {
+     "text": "It is reported to the trust’s board.",
+     "quote": "Any such purchase shall be subject to the reporting requirements of this Regulation.",
+     "cite": "Policy No. 248, § IX"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "The purchase of licenses, support, maintenance, upgrades and necessary expansions of Legacy Systems shall not be subject to the requirements of this Regulation relating to competitive processes.",
+   "cite": "Policy No. 248, § IX",
+   "source": {
+    "label": "Jackson Health System Policy No. 248, Procurement Regulation",
+    "url": "https://storage.googleapis.com/jackson-library/procurement/procurement-regulation.pdf",
+    "dated": "February 19, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "jhsx-physicians",
+   "state": "FL",
+   "gov": "Jackson Health System",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Hospital-based doctors, Jackson Health System",
+   "covers": "Jackson can contract with hospital-based doctors with whatever competition is practical.",
+   "things": [
+    "physician services",
+    "radiology services",
+    "anesthesiology services"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "From $1,000,000, the chief executive awards the contract.",
+     "quote": "The Board delegates authority to the CEO, or CEO’s designee to award",
+     "cite": "Policy No. 248, § XIX(D)(2)"
+    }
+   ],
+   "approver": {
+    "text": "The chief procurement officer, below $1,000,000.",
+    "quote": "The Chief Procurement Officer may award hospital-based physician services contracts less than $1,000,000.",
+    "cite": "Policy No. 248, § XIX(D)(1)"
+   },
+   "papers": [],
+   "quote": "Hospital-based physician services may be procured with such competition as is practicable under the circumstances.",
+   "cite": "Policy No. 248, § XIX(C)(1)",
+   "source": {
+    "label": "Jackson Health System Policy No. 248, Procurement Regulation",
+    "url": "https://storage.googleapis.com/jackson-library/procurement/procurement-regulation.pdf",
+    "dated": "February 19, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "jhsx-lobbying",
+   "state": "FL",
+   "gov": "Jackson Health System",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Lobbyists, Jackson Health System",
+   "covers": "Lobbyist agreements are outside Jackson’s purchasing regulation.",
+   "things": [
+    "lobbying",
+    "lobbyist"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The regulation lists it as outside its rules.",
+     "quote": "This Regulation does not apply to",
+     "cite": "Policy No. 248, § II(B)(2)"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Lobbyist Service Agreements",
+   "cite": "Policy No. 248, § II(B)(2)",
+   "source": {
+    "label": "Jackson Health System Policy No. 248, Procurement Regulation",
+    "url": "https://storage.googleapis.com/jackson-library/procurement/procurement-regulation.pdf",
+    "dated": "February 19, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "jhsx-reagents",
+   "state": "FL",
+   "gov": "Jackson Health System",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Laboratory reagents from a university or health system, Jackson Health System",
+   "covers": "Exclusive reagent agreements with universities or health systems are outside Jackson’s regulation.",
+   "things": [
+    "laboratory reagents"
+   ],
+   "min": null,
+   "max": null,
+   "only": "Only an exclusive agreement with a university or health system",
+   "conditions": [
+    {
+     "text": "The regulation lists it as outside its rules.",
+     "quote": "This Regulation does not apply to",
+     "cite": "Policy No. 248, § II(B)(2)"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Agreements for exclusive Laboratory Reagents with Universities and/or Healthcare Systems",
+   "cite": "Policy No. 248, § II(B)(2)",
+   "source": {
+    "label": "Jackson Health System Policy No. 248, Procurement Regulation",
+    "url": "https://storage.googleapis.com/jackson-library/procurement/procurement-regulation.pdf",
+    "dated": "February 19, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "jhsx-organs",
+   "state": "FL",
+   "gov": "Jackson Health System",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Organ and transplant costs, Jackson Health System",
+   "covers": "Organ acquisition, registry and transplant fees are outside Jackson’s purchasing regulation.",
+   "things": [
+    "organ acquisition",
+    "transplant services"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The regulation lists it as outside its rules.",
+     "quote": "This Regulation does not apply to",
+     "cite": "Policy No. 248, § II(B)(2)"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Organ acquisition, registry, surgeon, physician and transplant fees",
+   "cite": "Policy No. 248, § II(B)(2)",
+   "source": {
+    "label": "Jackson Health System Policy No. 248, Procurement Regulation",
+    "url": "https://storage.googleapis.com/jackson-library/procurement/procurement-regulation.pdf",
+    "dated": "February 19, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "jhsx-setaside",
+   "state": "FL",
+   "gov": "Jackson Health System",
+   "entity": null,
+   "use": "rule",
+   "path": "special",
+   "name": "Set aside for small businesses, Jackson Health System",
+   "covers": "Jackson can limit a contract to certified small businesses when at least three can do the work.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": "Only among certified small businesses",
+   "conditions": [
+    {
+     "text": "At least three certified small businesses can do it.",
+     "quote": "When there are at least three available SBEs capable of performing the contract",
+     "cite": "Policy No. 248, § XVI(A)(7)(a)"
+    }
+   ],
+   "limits": [],
+   "approver": {
+    "text": "The chief procurement officer.",
+    "quote": "the Chief Procurement Officer may determine it is in the best interest of the Trust",
+    "cite": "Policy No. 248, § XVI(A)(7)(a)"
+   },
+   "papers": [],
+   "quote": "to waive full and open competition and set-aside the contract for competition between certified SBEs",
+   "cite": "Policy No. 248, § XVI(A)(7)(a)",
+   "source": {
+    "label": "Jackson Health System Policy No. 248, Procurement Regulation",
+    "url": "https://storage.googleapis.com/jackson-library/procurement/procurement-regulation.pdf",
+    "dated": "February 19, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "sjx-pilot",
+   "state": "FL",
+   "gov": "St. Johns County",
+   "entity": null,
+   "use": "rule",
+   "path": "special",
+   "name": "Pilot of a new product, St. Johns County",
+   "covers": "The county can try out a design or product in a pilot without a solicitation.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": "Only a pilot to test a product",
+   "conditions": [],
+   "limits": [
+    {
+     "text": "Buying it afterward follows the normal rules.",
+     "quote": "must be acquired in accordance with this Policy and associated procedures",
+     "cite": "§ 6.2.14.3"
+    }
+   ],
+   "approver": {
+    "text": "The purchasing director approves the pilot first.",
+    "quote": "must submit a PoC request to the Purchasing Director for approval",
+    "cite": "§ 6.2.14.3"
+   },
+   "papers": [],
+   "quote": "The PoC process is exempt from the solicitation process",
+   "cite": "§ 6.2.14.3",
+   "source": {
+    "label": "St. Johns County Purchasing Policy",
+    "url": "https://www.sjcfl.us/resource_library/purchasing-policy",
+    "dated": "December 16, 2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "sjx-emergency",
+   "state": "FL",
+   "gov": "St. Johns County",
+   "entity": null,
+   "use": "rule",
+   "path": "emergency",
+   "name": "Emergency, St. Johns County",
+   "covers": "In an emergency, the county administrator or purchasing director can allow a fast purchase, with quotes where there is time.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "Over $250,000 goes to the Board afterward.",
+     "quote": "must present any emergency purchase in excess of $250,000 to the Board for ratification",
+     "cite": "§ 6.2.8"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "shall have the authority to determine an Emergency which requires immediate action",
+   "cite": "§ 6.2.8",
+   "source": {
+    "label": "St. Johns County Purchasing Policy",
+    "url": "https://www.sjcfl.us/resource_library/purchasing-policy",
+    "dated": "December 16, 2025"
    },
    "how": "official",
    "asks": null
@@ -51386,6 +52789,415 @@
     "label": "Kane County Purchasing Ordinance",
     "url": "https://kanecountyil.gov/Documents/Purchasing/Purchasing%20Ordinance.pdf",
     "dated": "2023"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "cparkx-catering",
+   "state": "IL",
+   "gov": "Chicago Park District",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Catering, Chicago Park District",
+   "covers": "The park district can hire caterers without advertising for bids.",
+   "things": [
+    "catering"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "catering services; and",
+   "cite": "Park District Code, ch. XI, § D.1.b(2)",
+   "source": {
+    "label": "Chicago Park District Code, chapter 11",
+    "url": "https://www.chicagoparkdistrict.com/media/49521/download?inline",
+    "dated": "January 25, 2023"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "cparkx-finance",
+   "state": "IL",
+   "gov": "Chicago Park District",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Financial services, Chicago Park District",
+   "covers": "The park district can hire financial professionals, for debt or otherwise, without advertising for bids.",
+   "things": [
+    "financial advisor",
+    "financial services",
+    "bond counsel"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "for professional financial services and training",
+   "cite": "Park District Code, ch. XI, § D.1.b(2)",
+   "source": {
+    "label": "Chicago Park District Code, chapter 11",
+    "url": "https://www.chicagoparkdistrict.com/media/49521/download?inline",
+    "dated": "January 25, 2023"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "cparkx-professional",
+   "state": "IL",
+   "gov": "Chicago Park District",
+   "entity": null,
+   "use": "rule",
+   "path": "professional",
+   "name": "Professional services, Chicago Park District",
+   "covers": "The park district can choose a professional without competing when one of four written reasons applies.",
+   "things": [
+    "consultant",
+    "architectural services",
+    "engineering services"
+   ],
+   "min": null,
+   "max": null,
+   "only": "Only where bidding costs too much time or money, few would offer, or one firm’s experience or special circumstances call for it",
+   "conditions": [],
+   "limits": [
+    {
+     "text": "Over $200,000, the board approves and states who and why.",
+     "quote": "the Board shall state, the identity of the contractor and the reasons for dispensing with competitive procedures in selecting that contractor",
+     "cite": "Park District Code, ch. XI, § D.1.b(2)"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "makes it appropriate to retain that contractor without recourse to competitive procedures",
+   "cite": "Park District Code, ch. XI, § D.1.b(2)",
+   "source": {
+    "label": "Chicago Park District Code, chapter 11",
+    "url": "https://www.chicagoparkdistrict.com/media/49521/download?inline",
+    "dated": "January 25, 2023"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "cparkx-trial",
+   "state": "IL",
+   "gov": "Chicago Park District",
+   "entity": null,
+   "use": "rule",
+   "path": "special",
+   "name": "A trial of one supplier’s item, Chicago Park District",
+   "covers": "The park district can skip bids to try or test an item only one supplier has.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": "Only for a trial or test of a sole supplier’s item",
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "where a sole supplier's item is needed for trial use or testing",
+   "cite": "Park District Code, ch. XI, § D.1.b(2)",
+   "source": {
+    "label": "Chicago Park District Code, chapter 11",
+    "url": "https://www.chicagoparkdistrict.com/media/49521/download?inline",
+    "dated": "January 25, 2023"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "cparkx-interest",
+   "state": "IL",
+   "gov": "Chicago Park District",
+   "entity": null,
+   "use": "rule",
+   "path": "special",
+   "name": "When the public is better served, Chicago Park District",
+   "covers": "The park district can suspend advertising and bidding when that serves the public better.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": "Only with a finding that the public interest is better served",
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "The general superintendent.",
+    "quote": "if the General Superintendent finds that the public interest will be better served",
+    "cite": "Park District Code, ch. XI, § D.1.b(2)"
+   },
+   "papers": [],
+   "quote": "if the General Superintendent finds that the public interest will be better served",
+   "cite": "Park District Code, ch. XI, § D.1.b(2)",
+   "source": {
+    "label": "Chicago Park District Code, chapter 11",
+    "url": "https://www.chicagoparkdistrict.com/media/49521/download?inline",
+    "dated": "January 25, 2023"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "cparkx-art",
+   "state": "IL",
+   "gov": "Chicago Park District",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Public art and artists, Chicago Park District",
+   "covers": "Public art and artistic services are outside the park district’s purchasing chapter.",
+   "things": [
+    "artwork",
+    "artist",
+    "performers"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "The general superintendent or a designee.",
+    "quote": "may be authorized by the General Superintendent or their designee",
+    "cite": "Park District Code, ch. XI, § A.2"
+   },
+   "papers": [],
+   "quote": "works of art for public display",
+   "cite": "Park District Code, ch. XI, § A.2",
+   "source": {
+    "label": "Chicago Park District Code, chapter 11",
+    "url": "https://www.chicagoparkdistrict.com/media/49521/download?inline",
+    "dated": "January 25, 2023"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "cparkx-utilities",
+   "state": "IL",
+   "gov": "Chicago Park District",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Utilities, Chicago Park District",
+   "covers": "Electricity, water, gas and phone service are outside the park district’s purchasing chapter.",
+   "things": [
+    "electricity",
+    "water service",
+    "natural gas",
+    "telecommunications service"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "The general superintendent or a designee.",
+    "quote": "may be authorized by the General Superintendent or their designee",
+    "cite": "Park District Code, ch. XI, § A.2"
+   },
+   "papers": [],
+   "quote": "purchase of electricity, water, gas, telecommunications service, or other rate regulated public utility",
+   "cite": "Park District Code, ch. XI, § A.2",
+   "source": {
+    "label": "Chicago Park District Code, chapter 11",
+    "url": "https://www.chicagoparkdistrict.com/media/49521/download?inline",
+    "dated": "January 25, 2023"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "lkhdx-professional",
+   "state": "IL",
+   "gov": "Lake County Health Department and Community Health Center",
+   "entity": null,
+   "use": "rule",
+   "path": "professional",
+   "name": "Professional services under $50,000, Lake County Health Department",
+   "covers": "Area directors can award professional services under $50,000 and choose whether to take proposals.",
+   "things": [
+    "consultant",
+    "accountant",
+    "appraiser",
+    "architect",
+    "engineer",
+    "physician"
+   ],
+   "min": null,
+   "max": 50000,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "have the authority to award Professional Services Contracts of less than",
+   "cite": "§ 5-102(1)",
+   "source": {
+    "label": "Lake County Health Department Purchasing Policies and Procedures",
+    "url": "https://www.lakecountyil.gov/DocumentCenter/View/4447",
+    "dated": "October 28, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "lkhdx-legal",
+   "state": "IL",
+   "gov": "Lake County Health Department and Community Health Center",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Lawyers and doctors, Lake County Health Department",
+   "covers": "The buying rules leave out legal services and employment contracts with physicians.",
+   "things": [
+    "attorney",
+    "legal services",
+    "physician"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "do not apply to the procurement of legal services or employment contracts",
+   "cite": "§ 1-102",
+   "source": {
+    "label": "Lake County Health Department Purchasing Policies and Procedures",
+    "url": "https://www.lakecountyil.gov/DocumentCenter/View/4447",
+    "dated": "October 28, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "lkhdx-software",
+   "state": "IL",
+   "gov": "Lake County Health Department and Community Health Center",
+   "entity": null,
+   "use": "rule",
+   "path": "special",
+   "name": "Existing computers, phones and software, Lake County Health Department",
+   "covers": "The deputy executive director can sign up to five more years for existing computer equipment, phone equipment and software.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": "Only for systems already in place, and named in the budget",
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "existing data processing equipment, telecommunications equipment, and software services",
+   "cite": "§ 6-102(b)",
+   "source": {
+    "label": "Lake County Health Department Purchasing Policies and Procedures",
+    "url": "https://www.lakecountyil.gov/DocumentCenter/View/4447",
+    "dated": "October 28, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "lkhdx-trial",
+   "state": "IL",
+   "gov": "Lake County Health Department and Community Health Center",
+   "entity": null,
+   "use": "rule",
+   "path": "special",
+   "name": "Trying out a product, Lake County Health Department",
+   "covers": "A trial or test of one supplier’s item may not need bids.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": "Only for a trial or a test",
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "The materials manager reviews and approves each request.",
+    "quote": "The Materials Manager will review and approve all Exempt requests",
+    "cite": "§ 6-102"
+   },
+   "papers": [],
+   "quote": "A sole supplier’s item is needed for trial use or testing",
+   "cite": "§ 6-102(c)",
+   "source": {
+    "label": "Lake County Health Department Purchasing Policies and Procedures",
+    "url": "https://www.lakecountyil.gov/DocumentCenter/View/4447",
+    "dated": "October 28, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "lkhdx-auction",
+   "state": "IL",
+   "gov": "Lake County Health Department and Community Health Center",
+   "entity": null,
+   "use": "rule",
+   "path": "special",
+   "name": "Auctions, Lake County Health Department",
+   "covers": "The health department can buy at an auction without bids.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": "Only at an auction",
+   "conditions": [
+    {
+     "text": "The finance office sets a top price in writing first.",
+     "quote": "must authorize in writing an upper expenditure limit",
+     "cite": "§ 3-104"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Notice and competitive selection are not a requirement",
+   "cite": "§ 3-104",
+   "source": {
+    "label": "Lake County Health Department Purchasing Policies and Procedures",
+    "url": "https://www.lakecountyil.gov/DocumentCenter/View/4447",
+    "dated": "October 28, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "lkhdx-government",
+   "state": "IL",
+   "gov": "Lake County Health Department and Community Health Center",
+   "entity": null,
+   "use": "rule",
+   "path": "interlocal",
+   "name": "Goods from another public body, Lake County Health Department",
+   "covers": "The health department can buy or borrow goods from another public body outside these rules.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "The Health Department may sell to, acquire from, or use any goods belonging to another public",
+   "cite": "§ 10-102",
+   "source": {
+    "label": "Lake County Health Department Purchasing Policies and Procedures",
+    "url": "https://www.lakecountyil.gov/DocumentCenter/View/4447",
+    "dated": "October 28, 2026"
    },
    "how": "official",
    "asks": null
@@ -63810,6 +65622,533 @@
     "label": "Detroit Public Schools Community District Policy 6320",
     "url": "https://resources.finalsite.net/images/v1727223153/detroitk12org/efjbksyjh5foughldpav/po6320_purchasing.pdf",
     "dated": "February 2, 2018"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "wcaax-emergency",
+   "state": "MI",
+   "gov": "Wayne County Airport Authority",
+   "entity": null,
+   "use": "rule",
+   "path": "emergency",
+   "name": "Emergencies, Wayne County Airport Authority",
+   "covers": "The airport authority can skip competition in an emergency.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "No federal money is used.",
+     "quote": "for which federal funds will not be used",
+     "cite": "Procurement Ordinance, art. III § 1(B)"
+    },
+    {
+     "text": "The chief executive writes down why.",
+     "quote": "details in writing the reason(s) for such",
+     "cite": "Procurement Ordinance, art. III § 1(B)(2)"
+    }
+   ],
+   "limits": [],
+   "approver": {
+    "text": "The chief executive, after talking to the board’s chair up to $500,000. Above that, the board.",
+    "quote": "in order to approve Emergency Procurements up to",
+    "cite": "Procurement Ordinance, art. V § 1(B)"
+   },
+   "papers": [],
+   "quote": "the contract qualifies as an Emergency Procurement",
+   "cite": "Procurement Ordinance, art. III § 1(B)(2)",
+   "source": {
+    "label": "Wayne County Airport Authority Procurement and Contracting Ordinance",
+    "url": "https://cdn.metroairport.com/uploads/Procurement%20and%20Contracting%20Ordinance%20Revisions%20RES%2026-93.pdf",
+    "dated": "July 15, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "wcaax-government",
+   "state": "MI",
+   "gov": "Wayne County Airport Authority",
+   "entity": null,
+   "use": "rule",
+   "path": "interlocal",
+   "name": "Another public agency, Wayne County Airport Authority",
+   "covers": "The airport authority can contract with another public agency without competing.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "No federal money is used.",
+     "quote": "for which federal funds will not be used",
+     "cite": "Procurement Ordinance, art. III § 1(B)"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "contracts to which all parties are Public Agencies",
+   "cite": "Procurement Ordinance, art. III § 1(B)(3)",
+   "source": {
+    "label": "Wayne County Airport Authority Procurement and Contracting Ordinance",
+    "url": "https://cdn.metroairport.com/uploads/Procurement%20and%20Contracting%20Ordinance%20Revisions%20RES%2026-93.pdf",
+    "dated": "July 15, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "wcaax-legal",
+   "state": "MI",
+   "gov": "Wayne County Airport Authority",
+   "entity": null,
+   "use": "rule",
+   "path": "professional",
+   "name": "Legal services, Wayne County Airport Authority",
+   "covers": "The airport authority can hire a law firm or expert witness without competing.",
+   "things": [
+    "attorney",
+    "legal services",
+    "expert witness"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "No federal money is used.",
+     "quote": "for which federal funds will not be used",
+     "cite": "Procurement Ordinance, art. III § 1(B)"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Competitive Solicitation is not required for Legal",
+   "cite": "Procurement Ordinance, art. III § 1(B)(12)",
+   "source": {
+    "label": "Wayne County Airport Authority Procurement and Contracting Ordinance",
+    "url": "https://cdn.metroairport.com/uploads/Procurement%20and%20Contracting%20Ordinance%20Revisions%20RES%2026-93.pdf",
+    "dated": "July 15, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "wcaax-professional",
+   "state": "MI",
+   "gov": "Wayne County Airport Authority",
+   "entity": null,
+   "use": "rule",
+   "path": "professional",
+   "name": "Professional services up to $100,000, Wayne County Airport Authority",
+   "covers": "The airport authority can hire a design firm or consultant without competing when it pays $100,000 or less.",
+   "things": [
+    "architectural services",
+    "engineering services",
+    "consultant",
+    "land surveying"
+   ],
+   "min": null,
+   "max": 100000,
+   "only": null,
+   "conditions": [
+    {
+     "text": "No federal money is used.",
+     "quote": "for which federal funds will not be used",
+     "cite": "Procurement Ordinance, art. III § 1(B)"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "the Airport Authority will pay $100,000 or less",
+   "cite": "Procurement Ordinance, art. III § 1(B)(12)",
+   "source": {
+    "label": "Wayne County Airport Authority Procurement and Contracting Ordinance",
+    "url": "https://cdn.metroairport.com/uploads/Procurement%20and%20Contracting%20Ordinance%20Revisions%20RES%2026-93.pdf",
+    "dated": "July 15, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "wcaax-it",
+   "state": "MI",
+   "gov": "Wayne County Airport Authority",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Software and technology services up to $100,000, Wayne County Airport Authority",
+   "covers": "The airport authority can sign a short technology contract without competing.",
+   "things": [
+    "software",
+    "software subscription",
+    "IT services"
+   ],
+   "min": null,
+   "max": 100000,
+   "only": null,
+   "conditions": [
+    {
+     "text": "No federal money is used.",
+     "quote": "for which federal funds will not be used",
+     "cite": "Procurement Ordinance, art. III § 1(B)"
+    },
+    {
+     "text": "It runs for less than two years.",
+     "quote": "that are less than two (2) years",
+     "cite": "Procurement Ordinance, art. III § 1(B)(13)"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "technology services contracts, including software licenses",
+   "cite": "Procurement Ordinance, art. III § 1(B)(13)",
+   "source": {
+    "label": "Wayne County Airport Authority Procurement and Contracting Ordinance",
+    "url": "https://cdn.metroairport.com/uploads/Procurement%20and%20Contracting%20Ordinance%20Revisions%20RES%2026-93.pdf",
+    "dated": "July 15, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "wcaax-special",
+   "state": "MI",
+   "gov": "Wayne County Airport Authority",
+   "entity": null,
+   "use": "rule",
+   "path": "special",
+   "name": "When competing isn’t practical, Wayne County Airport Authority",
+   "covers": "The airport authority can skip competition when its chief executive explains why in writing.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": "Only where competing isn’t appropriate or practicable, or going without it is best for the public",
+   "conditions": [
+    {
+     "text": "No federal money is used.",
+     "quote": "for which federal funds will not be used",
+     "cite": "Procurement Ordinance, art. III § 1(B)"
+    }
+   ],
+   "limits": [
+    {
+     "text": "The board approves a single source or special exception contract over $250,000.",
+     "quote": "Single Source Procurements or Special Exception",
+     "cite": "Procurement Ordinance, art. V § 1(A)(4)"
+    }
+   ],
+   "approver": {
+    "text": "The chief executive, in writing.",
+    "quote": "if the CEO determines and details in writing why",
+    "cite": "Procurement Ordinance, art. III § 1(B)(14)"
+   },
+   "papers": [],
+   "quote": "if the CEO determines and details in writing why",
+   "cite": "Procurement Ordinance, art. III § 1(B)(14)",
+   "source": {
+    "label": "Wayne County Airport Authority Procurement and Contracting Ordinance",
+    "url": "https://cdn.metroairport.com/uploads/Procurement%20and%20Contracting%20Ordinance%20Revisions%20RES%2026-93.pdf",
+    "dated": "July 15, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "wcaax-setaside",
+   "state": "MI",
+   "gov": "Wayne County Airport Authority",
+   "entity": null,
+   "use": "rule",
+   "path": "special",
+   "name": "A contract kept for small businesses, Wayne County Airport Authority",
+   "covers": "The airport authority can let only certified small businesses compete for a contract.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": "Only when the procurement administrator designates the contract",
+   "conditions": [
+    {
+     "text": "Three or more certified firms can do it.",
+     "quote": "three or more Certified",
+     "cite": "Procurement Ordinance, exhibit C § 4"
+    }
+   ],
+   "limits": [
+    {
+     "text": "Up to $750,000, or more for construction.",
+     "quote": "all other contracts the costs of which do not exceed $750,000",
+     "cite": "Procurement Ordinance, exhibit C § 4"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "identify and select those contracts for award only to Certified SBEs",
+   "cite": "Procurement Ordinance, exhibit C § 4",
+   "source": {
+    "label": "Wayne County Airport Authority Procurement and Contracting Ordinance",
+    "url": "https://cdn.metroairport.com/uploads/Procurement%20and%20Contracting%20Ordinance%20Revisions%20RES%2026-93.pdf",
+    "dated": "July 15, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "wcaax-utilities",
+   "state": "MI",
+   "gov": "Wayne County Airport Authority",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Utilities, Wayne County Airport Authority",
+   "covers": "The airport authority pays utility bills directly, without competing.",
+   "things": [
+    "electricity",
+    "natural gas",
+    "water service",
+    "telephone service"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "Over $100,000 in 12 months for the same thing, the board approves.",
+     "quote": "more than $100,000 within a consecutive",
+     "cite": "Direct Payment Policy, exhibit B § 3(B)"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "Utility bills for gas, electricity, and water/sewer costs",
+   "cite": "Direct Payment Policy, exhibit B § 4(A)",
+   "source": {
+    "label": "Wayne County Airport Authority Procurement and Contracting Ordinance",
+    "url": "https://cdn.metroairport.com/uploads/Procurement%20and%20Contracting%20Ordinance%20Revisions%20RES%2026-93.pdf",
+    "dated": "July 15, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "wcaax-ads",
+   "state": "MI",
+   "gov": "Wayne County Airport Authority",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Advertisements, Wayne County Airport Authority",
+   "covers": "The airport authority pays for advertisements directly, without competing.",
+   "things": [
+    "advertising"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "Over $100,000 in 12 months for the same thing, the board approves.",
+     "quote": "more than $100,000 within a consecutive",
+     "cite": "Direct Payment Policy, exhibit B § 3(B)"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "Advertisements",
+   "cite": "Direct Payment Policy, exhibit B § 4(A)",
+   "source": {
+    "label": "Wayne County Airport Authority Procurement and Contracting Ordinance",
+    "url": "https://cdn.metroairport.com/uploads/Procurement%20and%20Contracting%20Ordinance%20Revisions%20RES%2026-93.pdf",
+    "dated": "July 15, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "wcaax-postage",
+   "state": "MI",
+   "gov": "Wayne County Airport Authority",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Postage and express mail, Wayne County Airport Authority",
+   "covers": "The airport authority pays for postage and express mail directly.",
+   "things": [
+    "postage",
+    "courier"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "Over $100,000 in 12 months for the same thing, the board approves.",
+     "quote": "more than $100,000 within a consecutive",
+     "cite": "Direct Payment Policy, exhibit B § 3(B)"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "Postal overnight or other express mail services",
+   "cite": "Direct Payment Policy, exhibit B § 4(A)",
+   "source": {
+    "label": "Wayne County Airport Authority Procurement and Contracting Ordinance",
+    "url": "https://cdn.metroairport.com/uploads/Procurement%20and%20Contracting%20Ordinance%20Revisions%20RES%2026-93.pdf",
+    "dated": "July 15, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "wcaax-dues",
+   "state": "MI",
+   "gov": "Wayne County Airport Authority",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Dues and subscriptions, Wayne County Airport Authority",
+   "covers": "The airport authority pays dues and subscriptions directly.",
+   "things": [
+    "membership",
+    "dues",
+    "subscriptions"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "Over $100,000 in 12 months for the same thing, the board approves.",
+     "quote": "more than $100,000 within a consecutive",
+     "cite": "Direct Payment Policy, exhibit B § 3(B)"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "Subscriptions to periodicals, journals, and other similar publications",
+   "cite": "Direct Payment Policy, exhibit B § 4(A)",
+   "source": {
+    "label": "Wayne County Airport Authority Procurement and Contracting Ordinance",
+    "url": "https://cdn.metroairport.com/uploads/Procurement%20and%20Contracting%20Ordinance%20Revisions%20RES%2026-93.pdf",
+    "dated": "July 15, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "wcaax-training",
+   "state": "MI",
+   "gov": "Wayne County Airport Authority",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Conferences and training, Wayne County Airport Authority",
+   "covers": "The airport authority pays conference, training and seminar fees directly.",
+   "things": [
+    "training",
+    "conference"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "Over $100,000 in 12 months for the same thing, the board approves.",
+     "quote": "more than $100,000 within a consecutive",
+     "cite": "Direct Payment Policy, exhibit B § 3(B)"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "Conference, training and/or seminar fees",
+   "cite": "Direct Payment Policy, exhibit B § 4(A)",
+   "source": {
+    "label": "Wayne County Airport Authority Procurement and Contracting Ordinance",
+    "url": "https://cdn.metroairport.com/uploads/Procurement%20and%20Contracting%20Ordinance%20Revisions%20RES%2026-93.pdf",
+    "dated": "July 15, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "wcaax-meetings",
+   "state": "MI",
+   "gov": "Wayne County Airport Authority",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Meeting costs, such as catering, Wayne County Airport Authority",
+   "covers": "The airport authority pays for catering and rooms for meetings directly.",
+   "things": [
+    "catering",
+    "meeting room"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "Over $100,000 in 12 months for the same thing, the board approves.",
+     "quote": "more than $100,000 within a consecutive",
+     "cite": "Direct Payment Policy, exhibit B § 3(B)"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "Meeting expenses",
+   "cite": "Direct Payment Policy, exhibit B § 4(A)",
+   "source": {
+    "label": "Wayne County Airport Authority Procurement and Contracting Ordinance",
+    "url": "https://cdn.metroairport.com/uploads/Procurement%20and%20Contracting%20Ordinance%20Revisions%20RES%2026-93.pdf",
+    "dated": "July 15, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "wcaax-insurance",
+   "state": "MI",
+   "gov": "Wayne County Airport Authority",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Insurance, Wayne County Airport Authority",
+   "covers": "The airport authority pays insurance premiums directly.",
+   "things": [
+    "insurance"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "Over $100,000 in 12 months for the same thing, the board approves.",
+     "quote": "more than $100,000 within a consecutive",
+     "cite": "Direct Payment Policy, exhibit B § 3(B)"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "to pay insurance premiums when authorized by the Airport Authority",
+   "cite": "Direct Payment Policy, exhibit B § 4(F)",
+   "source": {
+    "label": "Wayne County Airport Authority Procurement and Contracting Ordinance",
+    "url": "https://cdn.metroairport.com/uploads/Procurement%20and%20Contracting%20Ordinance%20Revisions%20RES%2026-93.pdf",
+    "dated": "July 15, 2026"
    },
    "how": "official",
    "asks": null
@@ -80280,6 +82619,170 @@
    "asks": null
   },
   {
+   "id": "abqmx-professional",
+   "state": "NM",
+   "gov": "City of Albuquerque",
+   "entity": null,
+   "use": "rule",
+   "path": "professional",
+   "name": "Professional or technical services under $100,000, City of Albuquerque",
+   "covers": "Albuquerque can sign a professional or technical services contract without competition when it costs less than $100,000.",
+   "things": [
+    "consultant",
+    "accounting services",
+    "auditor",
+    "engineering services",
+    "IT services"
+   ],
+   "min": null,
+   "max": 100000,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Is this a professional or technical service under $100,000?",
+   "cite": "Procurement Manual, ch. 1",
+   "source": {
+    "label": "City of Albuquerque Procurement Manual",
+    "url": "https://www.cabq.gov/dfa/documents/city-of-albuquerque-procurement-manual_final-oct2025.pdf",
+    "dated": "October 2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "abqmx-rapid",
+   "state": "NM",
+   "gov": "City of Albuquerque",
+   "entity": null,
+   "use": "rule",
+   "path": "special",
+   "name": "Rapid procurement, City of Albuquerque",
+   "covers": "Albuquerque can buy without a formal solicitation when advertising would cause harmful delay and loss.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": "Only where the delay of advertising would harm the city",
+   "conditions": [
+    {
+     "text": "It still asks for quotes.",
+     "quote": "A Rapid Procurement shall be made by soliciting quotes with prior approval from the",
+     "cite": "Procurement Manual, ch. 4"
+    }
+   ],
+   "limits": [],
+   "approver": {
+    "text": "The chief procurement officer.",
+    "quote": "A Rapid Procurement shall be made by soliciting quotes with prior approval from the",
+    "cite": "Procurement Manual, ch. 4"
+   },
+   "papers": [],
+   "quote": "would entail unnecessary and detrimental delay and loss to the City",
+   "cite": "Procurement Manual, ch. 1",
+   "source": {
+    "label": "City of Albuquerque Procurement Manual",
+    "url": "https://www.cabq.gov/dfa/documents/city-of-albuquerque-procurement-manual_final-oct2025.pdf",
+    "dated": "October 2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "abqmx-repair",
+   "state": "NM",
+   "gov": "City of Albuquerque",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Repairs by an authorized shop, City of Albuquerque",
+   "covers": "Albuquerque can go straight to a franchised dealer or factory authorized shop for repairs.",
+   "things": [
+    "equipment repair",
+    "vehicle repair",
+    "maintenance agreement"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "if it is repaired by a franchised dealer",
+   "cite": "Procurement Manual, ch. 5",
+   "source": {
+    "label": "City of Albuquerque Procurement Manual",
+    "url": "https://www.cabq.gov/dfa/documents/city-of-albuquerque-procurement-manual_final-oct2025.pdf",
+    "dated": "October 2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "abqmx-software",
+   "state": "NM",
+   "gov": "City of Albuquerque",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Software that must match what’s in use, City of Albuquerque",
+   "covers": "Albuquerque can buy software without competition when it has to match other software in use.",
+   "things": [
+    "software",
+    "software subscription"
+   ],
+   "min": null,
+   "max": null,
+   "only": "Only software that must match other software in use, or a unique use in the public interest",
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Purchase of computer software and ancillary services required to match other",
+   "cite": "Procurement Manual, ch. 5",
+   "source": {
+    "label": "City of Albuquerque Procurement Manual",
+    "url": "https://www.cabq.gov/dfa/documents/city-of-albuquerque-procurement-manual_final-oct2025.pdf",
+    "dated": "October 2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "abqmx-match",
+   "state": "NM",
+   "gov": "City of Albuquerque",
+   "entity": null,
+   "use": "rule",
+   "path": "special",
+   "name": "Goods that must match equipment in use, City of Albuquerque",
+   "covers": "Albuquerque can buy goods without competition when they must match its equipment.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": "Only to match equipment in use, or for a unique use in the public interest",
+   "conditions": [
+    {
+     "text": "A written standardization policy is in effect.",
+     "quote": "a written standardization policy is in effect",
+     "cite": "Procurement Manual, ch. 5"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "where required to match equipment currently in use",
+   "cite": "Procurement Manual, ch. 5",
+   "source": {
+    "label": "City of Albuquerque Procurement Manual",
+    "url": "https://www.cabq.gov/dfa/documents/city-of-albuquerque-procurement-manual_final-oct2025.pdf",
+    "dated": "October 2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
    "id": "nv-small-1",
    "state": "NV",
    "gov": null,
@@ -84053,6 +86556,226 @@
    "asks": "Does the other government’s contract cover the same item, and does it meet the state’s piggybacking guidelines?"
   },
   {
+   "id": "nftx-subscriptions",
+   "state": "NY",
+   "gov": "Niagara Frontier Transportation Authority",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Subscriptions and reference materials, NFTA",
+   "covers": "The authority’s buying rules leave out periodicals, reference works and research tools.",
+   "things": [
+    "subscription",
+    "books",
+    "periodicals"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "the purchase of periodicals, reference materials, treatises or professional",
+   "cite": "Definitions 23(A)",
+   "source": {
+    "label": "NFTA Procurement Guidelines",
+    "url": "https://metro.nfta.com/sites/default/files/DocLibMediaFileUpload/Procurement%20Info/Procurement%20Guidelines%202024.pdf",
+    "dated": "April 24, 2024"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "nftx-training",
+   "state": "NY",
+   "gov": "Niagara Frontier Transportation Authority",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Memberships, courses and conferences, NFTA",
+   "covers": "The authority’s buying rules leave out membership fees, courses and conferences.",
+   "things": [
+    "membership",
+    "training",
+    "conference registration"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "the payment of membership fees, fees, or tuition associated with continuing",
+   "cite": "Definitions 23(B)",
+   "source": {
+    "label": "NFTA Procurement Guidelines",
+    "url": "https://metro.nfta.com/sites/default/files/DocLibMediaFileUpload/Procurement%20Info/Procurement%20Guidelines%202024.pdf",
+    "dated": "April 24, 2024"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "nftx-advertising",
+   "state": "NY",
+   "gov": "Niagara Frontier Transportation Authority",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Advertising space and time, NFTA",
+   "covers": "The authority’s buying rules leave out advertising space and time.",
+   "things": [
+    "advertising"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "the purchase of advertising space or advertising time in any medium",
+   "cite": "Definitions 23(D)",
+   "source": {
+    "label": "NFTA Procurement Guidelines",
+    "url": "https://metro.nfta.com/sites/default/files/DocLibMediaFileUpload/Procurement%20Info/Procurement%20Guidelines%202024.pdf",
+    "dated": "April 24, 2024"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "nftx-catering",
+   "state": "NY",
+   "gov": "Niagara Frontier Transportation Authority",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Catering, NFTA",
+   "covers": "The authority’s buying rules leave out catering.",
+   "things": [
+    "catering",
+    "food"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "the purchase of catering services",
+   "cite": "Definitions 23(E)",
+   "source": {
+    "label": "NFTA Procurement Guidelines",
+    "url": "https://metro.nfta.com/sites/default/files/DocLibMediaFileUpload/Procurement%20Info/Procurement%20Guidelines%202024.pdf",
+    "dated": "April 24, 2024"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "nftx-utilities",
+   "state": "NY",
+   "gov": "Niagara Frontier Transportation Authority",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Utilities, NFTA",
+   "covers": "The chief financial officer can approve telephone, water, power and gas service without the board.",
+   "things": [
+    "utilities",
+    "electricity",
+    "natural gas",
+    "water service",
+    "telephone service"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "The year’s total stays within the budget the board approved.",
+     "quote": "provided that the cumulative dollar amount for such purchases for the year is within the",
+     "cite": "Article 30(A)"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "may be purchased upon the authorization of the CFO or their",
+   "cite": "Article 30(A)",
+   "source": {
+    "label": "NFTA Procurement Guidelines",
+    "url": "https://metro.nfta.com/sites/default/files/DocLibMediaFileUpload/Procurement%20Info/Procurement%20Guidelines%202024.pdf",
+    "dated": "April 24, 2024"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "nftx-surplus",
+   "state": "NY",
+   "gov": "Niagara Frontier Transportation Authority",
+   "entity": null,
+   "use": "rule",
+   "path": "special",
+   "name": "Second-hand goods from another government, NFTA",
+   "covers": "The authority can buy surplus or used goods from a federal, state or local government without bids or quotes.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": "Only surplus or used goods from another government",
+   "conditions": [],
+   "limits": [
+    {
+     "text": "Over $150,000 the board approves.",
+     "quote": "($150,000) shall require Board",
+     "cite": "Article 30(B)"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "The Authority may purchase surplus and second-hand supplies, materials or",
+   "cite": "Article 30(B)",
+   "source": {
+    "label": "NFTA Procurement Guidelines",
+    "url": "https://metro.nfta.com/sites/default/files/DocLibMediaFileUpload/Procurement%20Info/Procurement%20Guidelines%202024.pdf",
+    "dated": "April 24, 2024"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "nftx-waiver",
+   "state": "NY",
+   "gov": "Niagara Frontier Transportation Authority",
+   "entity": null,
+   "use": "rule",
+   "path": "special",
+   "name": "Waiver by the board, NFTA",
+   "covers": "Two thirds of the board members present can set the buying rules aside for one purchase.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": "Only with a two-thirds vote of the board",
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "special and limited circumstances",
+   "cite": "Article 24(A)",
+   "source": {
+    "label": "NFTA Procurement Guidelines",
+    "url": "https://metro.nfta.com/sites/default/files/DocLibMediaFileUpload/Procurement%20Info/Procurement%20Guidelines%202024.pdf",
+    "dated": "April 24, 2024"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
    "id": "oh-county-small",
    "state": "OH",
    "gov": null,
@@ -85729,6 +88452,44 @@
     "label": "Greater Cleveland RTA, Code of Regulations Update",
     "url": "https://www.riderta.com/sites/default/files/pdf/presentations/2017-11-14BoardPolicyUpdate.pdf",
     "dated": "November 14, 2017"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "cbusx-rotation",
+   "state": "OH",
+   "gov": "City of Columbus",
+   "entity": null,
+   "use": "rule",
+   "path": "special",
+   "name": "The next small business in line, City of Columbus",
+   "covers": "Under $100,000, Columbus can offer the work to the next certified small regional business on its rotation list.",
+   "things": [],
+   "min": null,
+   "max": 99999,
+   "only": "Only from a certified small regional business on the city’s rotation list",
+   "conditions": [
+    {
+     "text": "The contract was picked for the rotation program.",
+     "quote": "contracts valued at less than one hundred thousand dollars",
+     "cite": "Supplier Development Program Manual, Section 6"
+    },
+    {
+     "text": "The business does at least 60 percent of the work itself.",
+     "quote": "SRBE contractors must retain sixty percent (60%) of the contract value",
+     "cite": "Supplier Development Program Manual, Section 6"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Each SCRP opportunity is offered to the initial available certified",
+   "cite": "Supplier Development Program Manual, Section 6",
+   "source": {
+    "label": "City of Columbus Supplier Development Program Manual",
+    "url": "https://www.columbus.gov/files/sharedassets/city/v/1/diversity-and-inclusion/2026-odi-supplier-development-program-manual-march-2026.pdf",
+    "dated": "March 2026"
    },
    "how": "official",
    "asks": null
@@ -95027,6 +97788,358 @@
     "label": "Greenville County Procurement Ordinance",
     "url": "https://greenvillecountysc.gov/Procurement/pdf/ProcurementOrdinance.pdf",
     "dated": "January 22, 2019"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "chcscx-conference",
+   "state": "SC",
+   "gov": "Charleston County",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Conference facilities, Charleston County",
+   "covers": "Charleston County can book conference facilities outside its purchasing steps.",
+   "things": [
+    "conference facilities",
+    "meeting space"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The ordinance lists it as exempt from its procurement procedures.",
+     "quote": "The following supplies and services are exempt from the procurement procedures outlined in this article.",
+     "cite": "Ordinance § 2-174"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "(6) Conference facilities.",
+   "cite": "Ordinance § 2-174",
+   "source": {
+    "label": "Charleston County Procurement Ordinance",
+    "url": "https://charlestoncounty.org/departments/procurement/files/ProcurementOrdinance.pdf?v2",
+    "dated": "May 10, 2022"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "chcscx-mosquito",
+   "state": "SC",
+   "gov": "Charleston County",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Mosquito control chemicals, Charleston County",
+   "covers": "Charleston County can buy chemicals for mosquito control outside its purchasing steps.",
+   "things": [
+    "mosquito control chemicals",
+    "insecticide"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The ordinance lists it as exempt from its procurement procedures.",
+     "quote": "The following supplies and services are exempt from the procurement procedures outlined in this article.",
+     "cite": "Ordinance § 2-174"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "(8) Chemicals for mosquito control.",
+   "cite": "Ordinance § 2-174",
+   "source": {
+    "label": "Charleston County Procurement Ordinance",
+    "url": "https://charlestoncounty.org/departments/procurement/files/ProcurementOrdinance.pdf?v2",
+    "dated": "May 10, 2022"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "chcscx-media",
+   "state": "SC",
+   "gov": "Charleston County",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Educational media from its only seller, Charleston County",
+   "covers": "Charleston County can buy educational films, databases and similar media sold only by their maker.",
+   "things": [
+    "educational films",
+    "databases",
+    "instructional materials"
+   ],
+   "min": null,
+   "max": null,
+   "only": "Only when just the company that provides it sells it",
+   "conditions": [
+    {
+     "text": "The ordinance lists it as exempt from its procurement procedures.",
+     "quote": "The following supplies and services are exempt from the procurement procedures outlined in this article.",
+     "cite": "Ordinance § 2-174"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "that can only be obtained from the company providing the information or service",
+   "cite": "Ordinance § 2-174",
+   "source": {
+    "label": "Charleston County Procurement Ordinance",
+    "url": "https://charlestoncounty.org/departments/procurement/files/ProcurementOrdinance.pdf?v2",
+    "dated": "May 10, 2022"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "chcscx-medical",
+   "state": "SC",
+   "gov": "Charleston County",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Medical professionals and clergy, Charleston County",
+   "covers": "Charleston County can hire doctors, dentists, nurses, pharmacists and clergy outside its purchasing steps.",
+   "things": [
+    "medical services",
+    "physician services",
+    "nursing services",
+    "pharmacist services"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The ordinance lists it as exempt from its procurement procedures.",
+     "quote": "The following supplies and services are exempt from the procurement procedures outlined in this article.",
+     "cite": "Ordinance § 2-174"
+    }
+   ],
+   "limits": [],
+   "approver": {
+    "text": "The department head.",
+    "quote": "Contracts must be approved by the department head in consultation with the Contracts and Procurement Department and the legal department.",
+    "cite": "Ordinance § 2-168"
+   },
+   "papers": [],
+   "quote": "(24) Clergy, physicians, dentists, nurses, pharmacists, and/or other medical professional services.",
+   "cite": "Ordinance § 2-174",
+   "source": {
+    "label": "Charleston County Procurement Ordinance",
+    "url": "https://charlestoncounty.org/departments/procurement/files/ProcurementOrdinance.pdf?v2",
+    "dated": "May 10, 2022"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "chcscx-insurance",
+   "state": "SC",
+   "gov": "Charleston County",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Insurance, Charleston County",
+   "covers": "Charleston County can pay insurance premiums outside its purchasing steps.",
+   "things": [
+    "insurance"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The ordinance lists it as exempt from its procurement procedures.",
+     "quote": "The following supplies and services are exempt from the procurement procedures outlined in this article.",
+     "cite": "Ordinance § 2-174"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "(19) All insurance premium and self insurance claims.",
+   "cite": "Ordinance § 2-174",
+   "source": {
+    "label": "Charleston County Procurement Ordinance",
+    "url": "https://charlestoncounty.org/departments/procurement/files/ProcurementOrdinance.pdf?v2",
+    "dated": "May 10, 2022"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "chcscx-dues",
+   "state": "SC",
+   "gov": "Charleston County",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Dues and memberships, Charleston County",
+   "covers": "Charleston County can pay professional dues, registrations and memberships outside its purchasing steps.",
+   "things": [
+    "membership dues",
+    "registration fees"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The ordinance lists it as exempt from its procurement procedures.",
+     "quote": "The following supplies and services are exempt from the procurement procedures outlined in this article.",
+     "cite": "Ordinance § 2-174"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "(12) Professional dues and registration and membership fees.",
+   "cite": "Ordinance § 2-174",
+   "source": {
+    "label": "Charleston County Procurement Ordinance",
+    "url": "https://charlestoncounty.org/departments/procurement/files/ProcurementOrdinance.pdf?v2",
+    "dated": "May 10, 2022"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "chcscx-design",
+   "state": "SC",
+   "gov": "Charleston County",
+   "entity": null,
+   "use": "rule",
+   "path": "professional",
+   "name": "Small design and survey jobs, Charleston County",
+   "covers": "Up to $50,000, Charleston County can negotiate directly with one architect, engineer or surveyor.",
+   "things": [
+    "architectural services",
+    "engineering services",
+    "land surveying"
+   ],
+   "min": null,
+   "max": 50000,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "One firm can’t be paid over $150,000 this way in 24 months.",
+     "quote": "may not exceed $150,000.00",
+     "cite": "Ordinance § 2-229(d)(2)"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "The county may secure architectural, engineering, or land surveying service which is estimated not to exceed $50,000.00 by direct negotiation and selection",
+   "cite": "Ordinance § 2-229(d)(1)",
+   "source": {
+    "label": "Charleston County Procurement Ordinance",
+    "url": "https://charlestoncounty.org/departments/procurement/files/ProcurementOrdinance.pdf?v2",
+    "dated": "May 10, 2022"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "chcscx-trial",
+   "state": "SC",
+   "gov": "Charleston County",
+   "entity": null,
+   "use": "rule",
+   "path": "special",
+   "name": "Something to try or test, Charleston County",
+   "covers": "Charleston County can buy an item for a trial or a test without competition.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": "Only for trial use or testing",
+   "conditions": [],
+   "limits": [
+    {
+     "text": "Over $1,000,000, county council approves.",
+     "quote": "A sole source or noncompetitive contract award greater than $1,000,000.00 for a supply, service, or construction item is subject to county council approval.",
+     "cite": "Ordinance § 2-187(a)"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "Where an item is required for trial use or testing.",
+   "cite": "Ordinance § 2-187(b)(2)",
+   "source": {
+    "label": "Charleston County Procurement Ordinance",
+    "url": "https://charlestoncounty.org/departments/procurement/files/ProcurementOrdinance.pdf?v2",
+    "dated": "May 10, 2022"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "chcscx-match",
+   "state": "SC",
+   "gov": "Charleston County",
+   "entity": null,
+   "use": "rule",
+   "path": "special",
+   "name": "Something that must match, Charleston County",
+   "covers": "Charleston County can buy equipment, software or parts without competition when matching what it has is essential.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": "Only when the county administrator finds that matching is essential",
+   "conditions": [],
+   "limits": [
+    {
+     "text": "Over $1,000,000, county council approves.",
+     "quote": "A sole source or noncompetitive contract award greater than $1,000,000.00 for a supply, service, or construction item is subject to county council approval.",
+     "cite": "Ordinance § 2-187(a)"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "has deemed the compatibility of equipment, accessories, services, systems, software or replacement parts is of paramount importance",
+   "cite": "Ordinance § 2-187(b)(1)",
+   "source": {
+    "label": "Charleston County Procurement Ordinance",
+    "url": "https://charlestoncounty.org/departments/procurement/files/ProcurementOrdinance.pdf?v2",
+    "dated": "May 10, 2022"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "chcscx-public",
+   "state": "SC",
+   "gov": "Charleston County",
+   "entity": null,
+   "use": "rule",
+   "path": "interlocal",
+   "name": "From another public body, Charleston County",
+   "covers": "Charleston County can get supplies from another public body outside its usual ways of buying.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "may sell to, acquire from, or use any supplies belonging to another public procurement unit independent of the requirements of division 3 and division 6 of this article",
+   "cite": "Ordinance § 2-263",
+   "source": {
+    "label": "Charleston County Procurement Ordinance",
+    "url": "https://charlestoncounty.org/departments/procurement/files/ProcurementOrdinance.pdf?v2",
+    "dated": "May 10, 2022"
    },
    "how": "official",
    "asks": null
@@ -113121,6 +116234,501 @@
    "asks": null
   },
   {
+   "id": "brazcx-repair",
+   "state": "TX",
+   "gov": "Brazoria County",
+   "entity": null,
+   "use": "rule",
+   "path": "special",
+   "name": "A repair nobody can price yet, Brazoria County",
+   "covers": "Brazoria County can have its own property repaired without quotes when the work can’t be defined beforehand.",
+   "things": [
+    "equipment repair",
+    "vehicle repair",
+    "building repair"
+   ],
+   "min": null,
+   "max": 100000,
+   "only": "Only when the repair can’t reasonably be defined before it starts",
+   "conditions": [],
+   "limits": [
+    {
+     "text": "Only below the state’s bid limit.",
+     "quote": "are less than the statutory amount",
+     "cite": "Manual § VIII(D)(1)"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "Bids or quotes may not be required for repairs (to County owned property) that cannot reasonably be defined prior to an actual repair",
+   "cite": "Manual § VIII(D)(1)",
+   "source": {
+    "label": "Brazoria County Purchasing Policy and Procedure Manual, as the county toll road authority adopted it",
+    "url": "https://www.bctra-tx.com/page/open/878/0/BCTRA%20Purchasing%20Policy%2011-13-2025",
+    "dated": "August 26, 2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "brazcx-nobids",
+   "state": "TX",
+   "gov": "Brazoria County",
+   "entity": null,
+   "use": "rule",
+   "path": "special",
+   "name": "When nobody bids twice, Brazoria County",
+   "covers": "If two formal tries bring no usable bid, Brazoria County can ask three vendors for quotes instead.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": "Only after two formal tries with no responsive bid",
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "Commissioners court.",
+    "quote": "make a recommendation to Commissioners Court for approval to award",
+    "cite": "Manual § XVII(A)(1)(c)"
+   },
+   "papers": [],
+   "quote": "If no responsive bids are received after two (2) formal procurement attempts, the County Purchasing Agent shall solicit at least three (3) vendors for informal quotes without advertisement.",
+   "cite": "Manual § XVII(A)(1)(b)",
+   "source": {
+    "label": "Brazoria County Purchasing Policy and Procedure Manual, as the county toll road authority adopted it",
+    "url": "https://www.bctra-tx.com/page/open/878/0/BCTRA%20Purchasing%20Policy%2011-13-2025",
+    "dated": "August 26, 2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "brazcx-food",
+   "state": "TX",
+   "gov": "Brazoria County",
+   "entity": null,
+   "use": "rule",
+   "path": "special",
+   "name": "Food, Brazoria County",
+   "covers": "When commissioners court grants the exemption, Brazoria County can buy food on three informal bids.",
+   "things": [
+    "food"
+   ],
+   "min": null,
+   "max": null,
+   "only": "Only when commissioners court has granted the exemption",
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "When the exemption for an item of food is granted by Commissioners Court, the purchasing agent will attempt to solicit at least three informal bids",
+   "cite": "Manual § VIII(A)(3)(c)",
+   "source": {
+    "label": "Brazoria County Purchasing Policy and Procedure Manual, as the county toll road authority adopted it",
+    "url": "https://www.bctra-tx.com/page/open/878/0/BCTRA%20Purchasing%20Policy%2011-13-2025",
+    "dated": "August 26, 2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "ntmwx-utilities",
+   "state": "TX",
+   "gov": "North Texas Municipal Water District",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Utilities, North Texas Municipal Water District",
+   "covers": "The district’s purchasing policy doesn’t cover utilities.",
+   "things": [
+    "electricity",
+    "utilities",
+    "natural gas",
+    "telephone service"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Utilities;",
+   "cite": "Finance Policies Manual § 6.9(4)",
+   "source": {
+    "label": "North Texas Municipal Water District Finance Policies Manual",
+    "url": "https://www.ntmwd.com/DocumentCenter/View/1844/Finance-Policies-Manual-PDF",
+    "dated": "2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "ntmwx-land",
+   "state": "TX",
+   "gov": "North Texas Municipal Water District",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Land, North Texas Municipal Water District",
+   "covers": "The district’s purchasing policy doesn’t cover land or right-of-way.",
+   "things": [
+    "land",
+    "right-of-way",
+    "easement"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "A purchase of land or right-of-way",
+   "cite": "Finance Policies Manual § 6.9(3)",
+   "source": {
+    "label": "North Texas Municipal Water District Finance Policies Manual",
+    "url": "https://www.ntmwd.com/DocumentCenter/View/1844/Finance-Policies-Manual-PDF",
+    "dated": "2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "ntmwx-waiver",
+   "state": "TX",
+   "gov": "North Texas Municipal Water District",
+   "entity": null,
+   "use": "rule",
+   "path": "special",
+   "name": "An approved exception to the policy, North Texas Municipal Water District",
+   "covers": "The district can make an exception to its own purchasing policy.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": "Only with a written exception approved before the purchase",
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "An assistant general manager or the general manager, in writing.",
+    "quote": "an Assistant General Manager and/or the",
+    "cite": "Finance Policies Manual § 6.18"
+   },
+   "papers": [],
+   "quote": "Exceptions to this Policy must be approved by",
+   "cite": "Finance Policies Manual § 6.18",
+   "source": {
+    "label": "North Texas Municipal Water District Finance Policies Manual",
+    "url": "https://www.ntmwd.com/DocumentCenter/View/1844/Finance-Policies-Manual-PDF",
+    "dated": "2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "rosenx-professional",
+   "state": "TX",
+   "gov": "City of Rosenberg",
+   "entity": null,
+   "use": "rule",
+   "path": "professional",
+   "name": "Professional services, City of Rosenberg",
+   "covers": "Rosenberg picks these firms on skill, then agrees a fair price. It can’t take price bids for them.",
+   "things": [
+    "architectural services",
+    "engineering services",
+    "land surveying",
+    "accounting services",
+    "real estate appraisal"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "From $50,000 the city council approves.",
+     "quote": "Exemptions over $50,000 must be approved by the City Council.",
+     "cite": "Procurement Policies § 2-105"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "on the basis of demonstrated competence and qualifications to perform the services",
+   "cite": "Procurement Policies § 2-105",
+   "source": {
+    "label": "City of Rosenberg Procurement Policies and Procedures",
+    "url": "https://rosenbergtx.gov/DocumentCenter/View/5668/Procurement-Policy---May-7-2024?bidId=",
+    "dated": "May 7, 2024"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "rosenx-exempt",
+   "state": "TX",
+   "gov": "City of Rosenberg",
+   "entity": null,
+   "use": "rule",
+   "path": "special",
+   "name": "A purchase the state’s bid law leaves out, City of Rosenberg",
+   "covers": "Rosenberg can skip bids for what state law exempts, such as sole source items, library materials, advertising and goods for resale.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": "Only for a purchase on the state’s list of exemptions",
+   "conditions": [
+    {
+     "text": "The chief procurement officer checks that the exemption fits.",
+     "quote": "After an independent review by the Chief Procurement Officer",
+     "cite": "Procurement Policies § 2-105"
+    }
+   ],
+   "limits": [
+    {
+     "text": "Over $50,000 the city council approves it.",
+     "quote": "Exemptions over $50,000 must be approved by the City Council.",
+     "cite": "Procurement Policies § 2-105"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "State law provisions exist for the exemption of following types of procurements",
+   "cite": "Procurement Policies § 2-105",
+   "source": {
+    "label": "City of Rosenberg Procurement Policies and Procedures",
+    "url": "https://rosenbergtx.gov/DocumentCenter/View/5668/Procurement-Policy---May-7-2024?bidId=",
+    "dated": "May 7, 2024"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "galvx-auction",
+   "state": "TX",
+   "gov": "City of Galveston",
+   "entity": null,
+   "use": "rule",
+   "path": "special",
+   "name": "Publicly advertised auctions, Galveston",
+   "covers": "Galveston can buy at a publicly advertised auction without bids.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": "Only at a publicly advertised auction",
+   "conditions": [],
+   "limits": [
+    {
+     "text": "Each item can cost up to $10,000. Above that the council agrees first.",
+     "quote": "with the prior approval of the Council",
+     "cite": "City Charter art. VII § 17"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "not apply to purchases made at publicly advertised auctions",
+   "cite": "City Charter art. VII § 17, in the Purchasing Policy",
+   "source": {
+    "label": "City of Galveston Purchasing Policy",
+    "url": "https://galvestontx.gov/DocumentCenter/View/18367/Purchasing-Policy-Updated-for-2024",
+    "dated": "December 21, 2023"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "galvx-professional",
+   "state": "TX",
+   "gov": "City of Galveston",
+   "entity": null,
+   "use": "rule",
+   "path": "professional",
+   "name": "Personal and professional services, Galveston",
+   "covers": "Galveston doesn’t need bids for personal or professional services.",
+   "things": [
+    "attorney",
+    "accountant",
+    "architect",
+    "engineer",
+    "consultant"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "Over $15,000 the council approves the contract.",
+     "quote": "must be presented to City Council for approval",
+     "cite": "Purchasing Policy, Selection Committee"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "Personal and Professional Services contracts are exempt from the competitive bidding requirements",
+   "cite": "Purchasing Policy, Personal and Professional Services",
+   "source": {
+    "label": "City of Galveston Purchasing Policy",
+    "url": "https://galvestontx.gov/DocumentCenter/View/18367/Purchasing-Policy-Updated-for-2024",
+    "dated": "December 21, 2023"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "katyx-registration",
+   "state": "TX",
+   "gov": "Katy Independent School District",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Conference and event registrations, Katy ISD",
+   "covers": "Registering staff for a conference or event sits outside the district’s purchase limits.",
+   "things": [
+    "conference registration",
+    "training"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Federal grant money still follows the grant’s rules.",
+     "quote": "applicable federal grant requirements must be complied with in their entirety",
+     "cite": "Manual § 12(c)"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Purchases for registrations to events and conferences",
+   "cite": "Manual § 12(c)",
+   "source": {
+    "label": "Katy ISD Purchasing Procedures Manual",
+    "url": "https://resources.finalsite.net/images/v1788120556/katyisdorg/zw29xrv9e7sl5p0m6izr/purchasing_procedures_manual.pdf",
+    "dated": "August 30, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "katyx-outings",
+   "state": "TX",
+   "gov": "Katy Independent School District",
+   "entity": null,
+   "use": "rule",
+   "path": "special",
+   "name": "Outings to a unique public place, Katy ISD",
+   "covers": "A school activity at a one-of-a-kind public place, such as the Houston Zoo, sits outside the purchase limits.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": "Only activities at a unique public organization",
+   "conditions": [
+    {
+     "text": "Federal grant money still follows the grant’s rules.",
+     "quote": "applicable federal grant requirements must be complied with in their entirety",
+     "cite": "Manual § 12(d)"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Purchases for District-organized activities at unique",
+   "cite": "Manual § 12(d)",
+   "source": {
+    "label": "Katy ISD Purchasing Procedures Manual",
+    "url": "https://resources.finalsite.net/images/v1788120556/katyisdorg/zw29xrv9e7sl5p0m6izr/purchasing_procedures_manual.pdf",
+    "dated": "August 30, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "katyx-activity",
+   "state": "TX",
+   "gov": "Katy Independent School District",
+   "entity": null,
+   "use": "rule",
+   "path": "special",
+   "name": "Student activity money, Katy ISD",
+   "covers": "Money that belongs to a student group (fund 865) is exempt from the buying rules.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": "Only student activity funds, budget code 865",
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "so they are exempt from all public procurement requirements",
+   "cite": "Manual § 12(b)",
+   "source": {
+    "label": "Katy ISD Purchasing Procedures Manual",
+    "url": "https://resources.finalsite.net/images/v1788120556/katyisdorg/zw29xrv9e7sl5p0m6izr/purchasing_procedures_manual.pdf",
+    "dated": "August 30, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "katyx-emergency",
+   "state": "TX",
+   "gov": "Katy Independent School District",
+   "entity": null,
+   "use": "rule",
+   "path": "emergency",
+   "name": "Damage or a breakdown, Katy ISD",
+   "covers": "After damage or a major breakdown, the district can use another method if waiting would stop classes or essential activities.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "The school board or its designee decides that the delay would do harm.",
+    "quote": "the Board or its designee determines the delay posed by the methods for",
+    "cite": "Manual § 14(D)"
+   },
+   "papers": [],
+   "quote": "then other procurement methods may be utilized as needed",
+   "cite": "Manual § 14(D)",
+   "source": {
+    "label": "Katy ISD Purchasing Procedures Manual",
+    "url": "https://resources.finalsite.net/images/v1788120556/katyisdorg/zw29xrv9e7sl5p0m6izr/purchasing_procedures_manual.pdf",
+    "dated": "August 30, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "katyx-waiver",
+   "state": "TX",
+   "gov": "Katy Independent School District",
+   "entity": null,
+   "use": "rule",
+   "path": "special",
+   "name": "Waiver by the purchasing director, Katy ISD",
+   "covers": "The purchasing director can waive the district’s own steps when time is short or few suppliers are known.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": "Only the district’s own steps, never federal or state law",
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "the Director of Purchasing shall have the right to waive the",
+   "cite": "Manual § 12(e)",
+   "source": {
+    "label": "Katy ISD Purchasing Procedures Manual",
+    "url": "https://resources.finalsite.net/images/v1788120556/katyisdorg/zw29xrv9e7sl5p0m6izr/purchasing_procedures_manual.pdf",
+    "dated": "August 30, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
    "id": "ut-building-small",
    "state": "UT",
    "gov": null,
@@ -120560,6 +124168,136 @@
     "label": "Milwaukee County Administrative Manual of Operating Procedures 15.01, Procurement and Contracting Administration Process",
     "url": "https://county.milwaukee.gov/files/county/administrative-services/AMOP/Chapter-15--CBDP/15.01---Contracting-Administration-Process.pdf",
     "dated": "July 21, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "wauksx-talent",
+   "state": "WI",
+   "gov": "Waukesha County",
+   "entity": null,
+   "use": "rule",
+   "path": "special",
+   "name": "Work that turns on skill or talent, Waukesha County",
+   "covers": "Waukesha County can skip competition for work that needs individual talent, training or professional skill.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": "Only when the work needs that skill, talent or training",
+   "conditions": [],
+   "limits": [
+    {
+     "text": "At $50,000 or more, the county board’s finance committee reviews a professional service contract first.",
+     "quote": "All professional services contracts for county commitment of fifty thousand dollars ($50,000) or greater prior to commitment shall be referred to the finance committee",
+     "cite": "County Code § 7-87(c)(2)"
+    }
+   ],
+   "approver": {
+    "text": "The department of administration decides.",
+    "quote": "may be determined as impractical or not advantageous to the county by the department of administration when",
+    "cite": "County Code § 7-81(c)"
+   },
+   "papers": [],
+   "quote": "Creative or individual talents, scientific knowledge, special skills or training, artistic or professional skills are required.",
+   "cite": "County Code § 7-81(c)(2)(D)",
+   "source": {
+    "label": "Waukesha County Code, chapter 7",
+    "url": "https://www.waukeshacounty.gov/media/bhyh5gc4/chapter-7-administration.pdf",
+    "dated": null
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "wauksx-technical",
+   "state": "WI",
+   "gov": "Waukesha County",
+   "entity": null,
+   "use": "rule",
+   "path": "special",
+   "name": "Technical or experimental items, Waukesha County",
+   "covers": "Waukesha County can skip competition for something technical or experimental.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": "Only when what is bought is technical or experimental",
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "The department of administration decides.",
+    "quote": "may be determined as impractical or not advantageous to the county by the department of administration when",
+    "cite": "County Code § 7-81(c)"
+   },
+   "papers": [],
+   "quote": "Is of a technical or experimental nature.",
+   "cite": "County Code § 7-81(c)(2)(C)",
+   "source": {
+    "label": "Waukesha County Code, chapter 7",
+    "url": "https://www.waukeshacounty.gov/media/bhyh5gc4/chapter-7-administration.pdf",
+    "dated": null
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "wauksx-chance",
+   "state": "WI",
+   "gov": "Waukesha County",
+   "entity": null,
+   "use": "rule",
+   "path": "special",
+   "name": "A rare buying chance, Waukesha County",
+   "covers": "Waukesha County can skip competition when a unique or opportune chance to buy comes up.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": "Only when the chance to buy is unique or opportune",
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "The department of administration decides.",
+    "quote": "may be determined as impractical or not advantageous to the county by the department of administration when",
+    "cite": "County Code § 7-81(c)"
+   },
+   "papers": [],
+   "quote": "A unique or opportune buying condition exists.",
+   "cite": "County Code § 7-81(c)(2)(E)",
+   "source": {
+    "label": "Waukesha County Code, chapter 7",
+    "url": "https://www.waukeshacounty.gov/media/bhyh5gc4/chapter-7-administration.pdf",
+    "dated": null
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "wauksx-nobids",
+   "state": "WI",
+   "gov": "Waukesha County",
+   "entity": null,
+   "use": "rule",
+   "path": "special",
+   "name": "After bids fail, Waukesha County",
+   "covers": "Waukesha County can buy without competing again after sealed bidding was tried and failed.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": "Only after competitive sealed bidding was tried without success",
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "The department of administration decides.",
+    "quote": "may be determined as impractical or not advantageous to the county by the department of administration when",
+    "cite": "County Code § 7-81(c)"
+   },
+   "papers": [],
+   "quote": "After unsuccessful competitive sealed bidding.",
+   "cite": "County Code § 7-81(c)(4)",
+   "source": {
+    "label": "Waukesha County Code, chapter 7",
+    "url": "https://www.waukeshacounty.gov/media/bhyh5gc4/chapter-7-administration.pdf",
+    "dated": null
    },
    "how": "official",
    "asks": null

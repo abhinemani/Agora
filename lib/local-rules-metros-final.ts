@@ -43,7 +43,11 @@ export const METRO_FINAL_POLICIES: LocalPolicy[] = [
       { id: "fno-coop", kind: "coop", from: null, above: false, text: "The purchasing manager approves a co-op purchase first. Above the city's formal bid limit, the council approves it too.", quote: "must be reviewed and approved by the Purchasing Manager prior to", source: read("City of Fresno Purchasing Handbook, fiscal year 2026", "https://www.fresno.gov/wp-content/uploads/2025/07/Purchasing-Handbook-FY26-10w870.pdf", "July 2025") },
     ],
     missing: ["The city's formal bid limit as reset in July 2026."],
-    notes: ["A department can keep one open purchase order a year with a supplier, up to $10,000.", "Local businesses get a 5% bid preference, except where federal or state money pays."],
+    notes: [
+      "Even under $5,000, software, computers, remodeling, vehicles and printing need the city's own department for them to sign off first.",
+      "Where the city already has a citywide contract, a department can't buy from someone else without the purchasing manager's written yes.",
+      "A purchasing card stops at $2,500 a purchase and $10,000 a month.",
+      "A department can keep one open purchase order a year with a supplier, up to $10,000.", "Local businesses get a 5% bid preference, except where federal or state money pays."],
   },
   {
     agency: "City of Hartford", state: "CT", entity: "municipality", metro: "Hartford", read_on: "2026-12-26", main: read("City of Hartford Procurement Regulations", "https://www.hartfordct.gov/files/assets/public/v/1/finance/procurement/procurement-documents/procurement_regulations.pdf", null),

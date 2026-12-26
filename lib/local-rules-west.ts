@@ -85,7 +85,11 @@ export const DENVER_POLICIES: LocalPolicy[] = [
       { id: "prk-coop", kind: "coop", from: null, above: false, text: "The town can use a co-op when that's in its best interest, or another government's contract that was competitively bid and lets others use it.", quote: "Other governmental entities' contracts may be utilized if those contracts are the result of a competitive solicitation that includes language that the contract could be used in a cooperative manner, or that the pricing and terms could be extended to other entities.", source: read("Town of Parker Purchasing and Financial Policies Manual", "https://www.parkerco.gov/DocumentCenter/View/29743/Purchasing-and-Financial-Policies-Manual", "September 6, 2024") },
     ],
     missing: [],
-    notes: ["The manual gives the town manager's limit as both $100,000 and $99,999."],
+    notes: [
+      "A department director signs contracts under $50,000. With federal money, only the town manager signs from $5,000 (Required Approvals).",
+      "Software, hardware and hosted systems need a legal and technology review first.",
+      "A price rise of more than 15% goes to the town manager, or to the town council at $100,000 or more.",
+      "The manual gives the town manager's limit as both $100,000 and $99,999."],
   },
   {
     agency: "City of Littleton", state: "CO", entity: "municipality", metro: "Denver", read_on: "2026-12-25", main: read("City of Littleton Ordinance 33 of 2023, first reading", "https://www.littletonco.gov/files/sharedassets/public/v/1/legal-notices/2023-city-clerk/o-33-2023-repealing-and-reenacting-title-1-chapter-15-of-the-city-code_1st-reading.pdf", "October 17, 2023"),

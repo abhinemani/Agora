@@ -1,0 +1,98 @@
+{
+ "rows": [
+  [
+   "New Jersey",
+   "Cities, towns and counties with a qualified purchasing agent",
+   "Two quotes, if practicable, from $7,950. Formal bids above $53,000.",
+   "N.J.S.A. 40A:11-3; LFN 2025-08, effective July 1, 2025",
+   "https://www.nj.gov/dca/dlgs/lfns/2025/2025-08.pdf"
+  ],
+  [
+   "New Jersey",
+   "Cities, towns and counties without a qualified purchasing agent",
+   "Two quotes, if practicable, from $2,625. Formal bids above $17,500.",
+   "N.J.S.A. 40A:11-3; LFN 2025-08, effective July 1, 2025",
+   "https://www.nj.gov/dca/dlgs/lfns/2025/2025-08.pdf"
+  ],
+  [
+   "New Jersey",
+   "School districts",
+   "With a qualified purchasing agent: quotes from $7,950 and formal bids above $53,000. Without one: quotes from $5,850 and formal bids above $39,000.",
+   "N.J.S.A. 18A:18A-3; LFN 2025-08, effective July 1, 2025",
+   "https://www.nj.gov/dca/dlgs/lfns/2025/2025-08.pdf"
+  ],
+  [
+   "New Jersey",
+   "County colleges",
+   "Formal bids above $44,900. The notice gives no quotes figure.",
+   "N.J.S.A. 18A:64A-25.3; LFN 2025-08, effective July 1, 2025",
+   "https://www.nj.gov/dca/dlgs/lfns/2025/2025-08.pdf"
+  ],
+  [
+   "New Jersey",
+   "State colleges",
+   "Formal bids above $119,800 for purchases that are not public works, and above $42,600 for public works.",
+   "N.J.S.A. 18A:64-54; LFN 2025-08, effective July 1, 2025",
+   "https://www.nj.gov/dca/dlgs/lfns/2025/2025-08.pdf"
+  ],
+  [
+   "New Jersey",
+   "Local governments and school districts: co-ops",
+   "National co-op contracts are allowed if the use is shown to save money after service, material and delivery charges. State guidance asks for a resolution and at least 10 days' notice above the bid limit. Public works is excluded except through a co-op bid by a New Jersey government. Members of a state-approved cooperative pricing system may buy at its prices.",
+   "N.J.S.A. 52:34-6.2(b)(3), 40A:11-11 and 40A:11-12; LFN 2012-10",
+   "https://agora.ethoslabs.us/rules/nj"
+  ],
+  [
+   "To check in the state record",
+   "New Jersey",
+   "The page's school sections use an old base of $17,500 and $25,000. The state notice gives $39,000 without a qualified purchasing agent and $53,000 with one, effective July 1, 2025.",
+   "Checked December 26, 2026",
+   "https://agora.ethoslabs.us/rules/nj"
+  ],
+  [
+   "To check in the state record",
+   "New Jersey",
+   "The page calls it unsettled whether the $17,500 limit was adjusted. The state notice lists $17,500 as the limit in force from July 1, 2025.",
+   "Checked December 26, 2026",
+   "https://agora.ethoslabs.us/rules/nj"
+  ],
+  [
+   "To check in the state record",
+   "New Jersey",
+   "The state notice lists no separate figure for authorities, transit or water agencies.",
+   "Checked December 26, 2026",
+   "https://agora.ethoslabs.us/rules/nj"
+  ]
+ ],
+ "types": {
+  "city": {
+   "text": "New Jersey cities need formal bids above $53,000 with a qualified purchasing agent, or $17,500 without one. Two quotes are needed from $7,950 or $2,625. Buyers may use national co-op contracts if they show it saves money, New Jersey cooperative pricing systems they belong to, and state contracts (N.J.S.A. 52:34-6.2, 40A:11-11 and 40A:11-12).",
+   "formal": null,
+   "nolimit": "With a qualified purchasing agent the state line is $53,000. Without one it is $17,500."
+  },
+  "county": {
+   "text": "New Jersey counties need formal bids above $53,000 with a qualified purchasing agent, or $17,500 without one. Two quotes are needed from $7,950 or $2,625. Buyers may use national co-op contracts if they show it saves money, New Jersey cooperative pricing systems they belong to, and state contracts (N.J.S.A. 52:34-6.2, 40A:11-11 and 40A:11-12).",
+   "formal": null,
+   "nolimit": "With a qualified purchasing agent the state line is $53,000. Without one it is $17,500."
+  },
+  "school district": {
+   "text": "New Jersey school districts need formal bids above $53,000 with a qualified purchasing agent, or $39,000 without one. Quotes start at $7,950 or $5,850.",
+   "formal": null,
+   "nolimit": "With a qualified purchasing agent the state line is $53,000. Without one it is $39,000."
+  },
+  "college district": {
+   "text": "New Jersey county colleges need formal bids above $44,900. State colleges have a higher line of $119,800 for purchases that are not public works. The state notice gives no quotes figure.",
+   "formal": 44900
+  },
+  "default": {
+   "text": "New Jersey state law for this kind of agency was not checked. The page covers cities, counties and school districts. The state notice lists no separate limit for authorities.",
+   "formal": null,
+   "nolimit": "No New Jersey state dollar limit for this kind of agency was checked."
+  }
+ },
+ "flags": [
+  "The page's school sections use an old base of $17,500 and $25,000. The state notice gives $39,000 without a qualified purchasing agent and $53,000 with one, effective July 1, 2025.",
+  "The page calls it unsettled whether the $17,500 limit was adjusted. The state notice lists $17,500 as the limit in force from July 1, 2025.",
+  "The state notice lists no separate figure for authorities, transit or water agencies."
+ ]
+}

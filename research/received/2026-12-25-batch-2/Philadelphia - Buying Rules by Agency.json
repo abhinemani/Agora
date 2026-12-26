@@ -1,0 +1,722 @@
+{
+ "metro": "Philadelphia",
+ "read_date": "2026-12-26",
+ "federal_and_state": [
+  {
+   "layer": "Federal",
+   "covers": "No quotes needed",
+   "rule": "$15,000 or less. An agency may certify its own limit up to $50,000 each year, in writing, if it meets the rule's conditions and state or local law allows it.",
+   "citation": "2 CFR 200.320(a)(1); amount from FAR 2.101, effective October 1, 2025",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.320"
+  },
+  {
+   "layer": "Federal",
+   "covers": "Quotes",
+   "rule": "Above $15,000 to $350,000: price or rate quotes from an adequate number of qualified sources",
+   "citation": "2 CFR 200.320(a)(2); amount from FAR 2.101",
+   "link": "https://www.federalregister.gov/documents/2025/08/27/2025-16412/"
+  },
+  {
+   "layer": "Federal",
+   "covers": "Formal",
+   "rule": "Above $350,000: public notice and formal competition",
+   "citation": "2 CFR 200.320(b)",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.320"
+  },
+  {
+   "layer": "Federal",
+   "covers": "Contracts already in place",
+   "rule": "Agencies are encouraged to use intergovernmental and inter-entity agreements, and documented use of them meets the federal competition rules",
+   "citation": "2 CFR 200.318(e)",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.318"
+  },
+  {
+   "layer": "Federal",
+   "covers": "When it applies",
+   "rule": "Only when the purchase uses federal grant money, including money passed through a state. The agency follows its own written rules and the federal ones, so the stricter line decides.",
+   "citation": "2 CFR 200.318(a)",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.318"
+  },
+  {
+   "layer": "Pennsylvania",
+   "covers": "Third class cities",
+   "rule": "Formal bids above $24,500 in 2026 and $25,200 from January 1, 2027. No quotes step.",
+   "citation": "11 Pa.C.S. 11901.4(a); base of $18,500, adjusted each January",
+   "link": "https://agora.ethoslabs.us/rules/pa"
+  },
+  {
+   "layer": "Pennsylvania",
+   "covers": "Boroughs",
+   "rule": "No quotes under $13,200. Three written or phone quotes from $13,200 to $24,500. Formal bids above $24,500. From January 1, 2027 the figures are $13,600 and $25,200.",
+   "citation": "8 Pa.C.S. 1402; 2026 amounts effective January 1, 2026",
+   "link": "https://www.boroughs.org/fullnotice.php?id=979"
+  },
+  {
+   "layer": "Pennsylvania",
+   "covers": "Counties, third to eighth class",
+   "rule": "No quotes under $13,200. Three quotes from $13,200 to $24,500. Formal bids above $24,500. From January 1, 2027 the figures are $13,600 and $25,200.",
+   "citation": "16 Pa.C.S. 15101; base of $18,500, adjusted each January",
+   "link": "https://agora.ethoslabs.us/rules/pa"
+  },
+  {
+   "layer": "Pennsylvania",
+   "covers": "School districts",
+   "rule": "Three quotes from $13,200. Formal bids from about $24,500 in 2026 (the state notice gives $24,494.80 before rounding). The amounts rise to $13,600 and $25,200 on January 1, 2027.",
+   "citation": "24 P.S. 7-751 and 8-807.1; 56 Pa.B. 7974",
+   "link": "https://www.pacodeandbulletin.gov/secure/pabulletin/data/vol56/56-50/1830.html"
+  },
+  {
+   "layer": "Pennsylvania",
+   "covers": "Local governments: 2027 amounts",
+   "rule": "From January 1, 2027, bids are needed at $25,200 and phone quotes at $13,600.",
+   "citation": "State notice of December 12, 2026, as reported by the state townships association",
+   "link": "https://www.psats.org/2027-bid-thresholds-announced/"
+  },
+  {
+   "layer": "Pennsylvania",
+   "covers": "Cities, boroughs, townships and counties: co-ops",
+   "rule": "A co-op purchase counts as meeting the buyer's own bid rules, under an agreement between the members. State contracts are open through COSTARS sign-up. A co-op can't be set up to dodge bid law.",
+   "citation": "62 Pa.C.S. 1902 and 1908",
+   "link": "https://agora.ethoslabs.us/rules/pa"
+  },
+  {
+   "layer": "To check in the state record",
+   "covers": "Pennsylvania",
+   "rule": "The amounts change on January 1, 2027 to $25,200 for bids and $13,600 for quotes. The state townships association confirms both.",
+   "citation": "Checked December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/pa"
+  },
+  {
+   "layer": "To check in the state record",
+   "covers": "Pennsylvania",
+   "rule": "The state notice behind the 2027 change (56 Pa.B. 7974) could not be opened, because the site bars automated reading.",
+   "citation": "Checked December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/pa"
+  },
+  {
+   "layer": "To check in the state record",
+   "covers": "Pennsylvania",
+   "rule": "The page gives the 2026 school figure as $24,494.80, which is the amount before rounding. The associations give $24,500.",
+   "citation": "Checked December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/pa"
+  },
+  {
+   "layer": "To check in the state record",
+   "covers": "Pennsylvania",
+   "rule": "Philadelphia, Pittsburgh, Scranton, Allegheny County, townships and authorities were not checked on the page.",
+   "citation": "Checked December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/pa"
+  },
+  {
+   "layer": "Delaware",
+   "covers": "Cities",
+   "rule": "No state bid law for cities was found. The city charter decides.",
+   "citation": "Rules page, researched November 13, 2026",
+   "link": "https://agora.ethoslabs.us/rules/de"
+  },
+  {
+   "layer": "Delaware",
+   "covers": "Counties",
+   "rule": "Open market below $50,000. Three written quotes from $50,000 to $99,999. Formal bids at $100,000 or more for goods and services.",
+   "citation": "9 Del. C. 314; 29 Del. C. 6913; state accounting manual, chapter 5",
+   "link": "https://delcode.delaware.gov/title9/c003/sc01/index.html"
+  },
+  {
+   "layer": "Delaware",
+   "covers": "Counties and schools",
+   "rule": "Public works need formal bids at $250,000 or more, with three letter bids from $150,000.",
+   "citation": "State accounting manual, chapter 5; read December 26, 2026",
+   "link": "https://budget.delaware.gov/accounting-manual/documents/chapter05.pdf?ver=1105"
+  },
+  {
+   "layer": "Delaware",
+   "covers": "School districts",
+   "rule": "Three written quotes from $50,000 to $99,999. Formal bids at $100,000 or more for goods and services.",
+   "citation": "29 Del. C. 6913 and 6922; read December 26, 2026",
+   "link": "https://delcode.delaware.gov/title29/c069/sc03/index.html"
+  },
+  {
+   "layer": "Delaware",
+   "covers": "Local governments",
+   "rule": "May buy from the state's central contracts.",
+   "citation": "29 Del. C. 6910(e); read December 26, 2026",
+   "link": "https://delcode.delaware.gov/title29/c069/sc02.html"
+  },
+  {
+   "layer": "Delaware",
+   "covers": "To check in the state record",
+   "rule": "The county and school limits follow a state council's current figures, which the rules page took from the accounting manual and an agency table.",
+   "citation": "Read December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/de"
+  },
+  {
+   "layer": "Delaware",
+   "covers": "To check in the state record",
+   "rule": "The rules page says it is not fully clear that counties must get three quotes.",
+   "citation": "Read December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/de"
+  }
+ ],
+ "agencies": [
+  {
+   "metro": "Philadelphia",
+   "agency": "City of Philadelphia",
+   "type": "city and county",
+   "county": "Philadelphia (PA)",
+   "completeness": "Rules not found",
+   "contracts_it_can_use": "Not found",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": null,
+   "no_quote_rule": "Not found",
+   "quote_rule": "Not found",
+   "formal_bid_starts_at": null,
+   "formal_rule": "Not found",
+   "elected_or_board_approval_above": null,
+   "who_approves": "Not found",
+   "exceptions": "Not found",
+   "local_preference": "Not found",
+   "local_document_on_federal_money": "Not found",
+   "state_rule": "Pennsylvania state law for this kind of agency was not checked. The page covers third class cities, boroughs, most counties and school districts. Many Pennsylvania authorities follow the same yearly notice, but that was not confirmed.",
+   "which_rule_decides_local_money": "Not settled: the local formal limit was not found, and it is the rule that decides.",
+   "with_federal_grant_money": "Can't be worked out until the local limits are found. Federal lines: quotes above $15,000, formal above $350,000.",
+   "document_title": "Bid on a supplies, equipment and non-professional services contract",
+   "document_number": "",
+   "effective_or_revision_date": "",
+   "source_link": "https://www.phila.gov/services/business-self-employment/bid-on-a-supplies-equipment-and-non-professional-services-contract/",
+   "read_date": "2026-12-26",
+   "pages_cited": "",
+   "not_confirmed": [
+    "no-quote limit",
+    "quote rules",
+    "formal bid limit",
+    "who approves",
+    "co-op rules"
+   ],
+   "notes": "The city site's robots file gave an error, so its pages were not opened. The Home Rule Charter and code sit on a site we do not open. Nothing was read.",
+   "document_has_personal_details": false,
+   "exact_quotes": [],
+   "save_by_hand": [
+    {
+     "link": "https://www.phila.gov/services/business-self-employment/bid-on-a-supplies-equipment-and-non-professional-services-contract/",
+     "reason": "site's robots file gave an error, so not opened; save by hand"
+    },
+    {
+     "link": "https://www.phila.gov/media/20190906153957/LBE-regulations-relating-to-local-bidding-preferences.pdf",
+     "reason": "site's robots file gave an error, so not opened; save by hand"
+    },
+    {
+     "link": "https://www.phila.gov/media/20170628154308/Best-Value-Guidelines-FINAL.pdf",
+     "reason": "site's robots file gave an error, so not opened; save by hand"
+    },
+    {
+     "link": "https://www.phila.gov/media/20190806095834/Rules-of-the-Road-Handout_2019.pdf",
+     "reason": "site's robots file gave an error, so not opened; save by hand"
+    },
+    {
+     "link": "https://www.phila.gov/contracts/data/commodities/faq/",
+     "reason": "site's robots file gave an error, so not opened; save by hand"
+    },
+    {
+     "link": "https://www.phila.gov/procurement/Documents/Whats_New_Vendors.pdf",
+     "reason": "site's robots file gave an error, so not opened; save by hand"
+    },
+    {
+     "link": "https://phila.gov/departments/procurement-department/contracts-information/types-of-contracts",
+     "reason": "site's robots file gave an error, so not opened; save by hand"
+    },
+    {
+     "link": "https://codelibrary.amlegal.com/codes/philadelphia/latest/philadelphia_pa/0-0-0-265716",
+     "reason": "code site we do not open; save by hand"
+    },
+    {
+     "link": "https://codelibrary.amlegal.com/codes/philadelphia/latest/philadelphia_pa/0-0-0-296268",
+     "reason": "code site we do not open; save by hand"
+    },
+    {
+     "link": "https://codelibrary.amlegal.com/codes/philadelphia/latest/philadelphia_pa/0-0-0-295349",
+     "reason": "code site we do not open; save by hand"
+    }
+   ]
+  },
+  {
+   "metro": "Philadelphia",
+   "agency": "Montgomery County",
+   "type": "county",
+   "county": "Montgomery (PA)",
+   "completeness": "Rules not found",
+   "contracts_it_can_use": "Not found",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": null,
+   "no_quote_rule": "Not found",
+   "quote_rule": "Not found",
+   "formal_bid_starts_at": null,
+   "formal_rule": "Not found",
+   "elected_or_board_approval_above": null,
+   "who_approves": "Not found",
+   "exceptions": "Not found",
+   "local_preference": "Not found",
+   "local_document_on_federal_money": "Not found",
+   "state_rule": "Counties of the third to eighth class need three quotes from $13,200 and formal bids above $24,500 in 2026. The figures are $13,600 and $25,200 from January 1, 2027. The largest counties (first and second class) were not checked. Local governments may use co-op and state (COSTARS) contracts without their own bids (62 Pa.C.S. 1902 and 1908).",
+   "which_rule_decides_local_money": "Not settled: the local formal limit was not found, and it is the rule that decides.",
+   "with_federal_grant_money": "Can't be worked out until the local limits are found. Federal lines: quotes above $15,000, formal above $350,000.",
+   "document_title": "Office of Procurement page",
+   "document_number": "",
+   "effective_or_revision_date": "",
+   "source_link": "https://www.montgomerycountypa.gov/495/Procurement",
+   "read_date": "2026-12-26",
+   "pages_cited": "",
+   "not_confirmed": [
+    "no-quote limit",
+    "quote rules",
+    "formal bid limit",
+    "who approves",
+    "co-op rules"
+   ],
+   "notes": "The county site bars Claude's reader. Searches showed no purchasing policy, only this page and meeting papers.",
+   "document_has_personal_details": false,
+   "exact_quotes": [],
+   "save_by_hand": [
+    {
+     "link": "https://www.montgomerycountypa.gov/495/Procurement",
+     "reason": "site bars Claude's reader; save by hand"
+    }
+   ]
+  },
+  {
+   "metro": "Philadelphia",
+   "agency": "New Castle County",
+   "type": "county",
+   "county": "New Castle (DE)",
+   "completeness": "Partial",
+   "contracts_it_can_use": "Not found",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": null,
+   "no_quote_rule": "Not found",
+   "quote_rule": "Quotes are used up to $99,999 for goods and non-professional services, $149,999 for professional services and software as a service, and $249,999 for construction. The page does not say how many.",
+   "formal_bid_starts_at": 100000,
+   "formal_rule": "Formal bids start at $100,000 for goods and non-professional services, $150,000 for professional services and software as a service, and $250,000 for construction.",
+   "elected_or_board_approval_above": null,
+   "who_approves": "Not found",
+   "exceptions": "Not found",
+   "local_preference": "Not found",
+   "local_document_on_federal_money": "Not found",
+   "state_rule": "Three written quotes are needed from $50,000 to $99,999. Formal bids are required at $100,000 or more for goods and services. Counties may buy from the state's central contracts (29 Del. C. 6910).",
+   "which_rule_decides_local_money": "State and local rules match: formal at about $100,000. Below that, the local quote and approval rules decide.",
+   "with_federal_grant_money": "Quotes: local start not found; needed above $15,000 at the latest. Formal at about $100,000: stricter than the federal $350,000.",
+   "document_title": "New Bid Thresholds",
+   "document_number": "",
+   "effective_or_revision_date": "",
+   "source_link": "https://www.newcastlede.gov/2694/New-Bid-Thresholds",
+   "read_date": "2026-12-26",
+   "pages_cited": "",
+   "not_confirmed": [
+    "no-quote limit",
+    "who approves",
+    "co-op rules"
+   ],
+   "notes": "The page is undated. It lists the old limits as $24,999, $49,999 and $49,999. The county code was not read.",
+   "document_has_personal_details": false,
+   "exact_quotes": [
+    {
+     "topic": "Formal bid",
+     "section": "Formal bids table",
+     "page": "",
+     "text": "FORMAL BIDS are required for Projects OVER the New Thresholds",
+     "link": "https://www.newcastlede.gov/2694/New-Bid-Thresholds"
+    },
+    {
+     "topic": "Formal bid",
+     "section": "Formal bids table, goods and non-professional services",
+     "page": "",
+     "text": "$100,000 or greater",
+     "link": "https://www.newcastlede.gov/2694/New-Bid-Thresholds"
+    },
+    {
+     "topic": "Quotes",
+     "section": "Quotes table",
+     "page": "",
+     "text": "QUOTES are Submitted for Projects UNDER the New Thresholds",
+     "link": "https://www.newcastlede.gov/2694/New-Bid-Thresholds"
+    }
+   ],
+   "save_by_hand": []
+  },
+  {
+   "metro": "Philadelphia",
+   "agency": "School District of Philadelphia",
+   "type": "school district",
+   "county": "Philadelphia (PA)",
+   "completeness": "Partial",
+   "contracts_it_can_use": "Not found",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": 9999,
+   "no_quote_rule": "Goods and construction up to $9,999 need one verbal price quote. Services up to $20,000 need no competition.",
+   "quote_rule": "Goods and construction from $10,000 to $18,500 need at least three documented quotes.",
+   "formal_bid_starts_at": 18500,
+   "formal_rule": "Goods and construction from $18,500 need a formal solicitation. Services need one from $100,000.",
+   "elected_or_board_approval_above": null,
+   "who_approves": "Not found",
+   "exceptions": "Not found",
+   "local_preference": "Not found",
+   "local_document_on_federal_money": "Not found",
+   "state_rule": "School districts need three quotes from $13,200 and formal bids from about $24,500 in 2026. The amounts rise to $13,600 and $25,200 on January 1, 2027.",
+   "which_rule_decides_local_money": "Local rule: its $18,500 formal limit is stricter than the state's $24,500. The local document is old, so confirm it.",
+   "with_federal_grant_money": "Quotes above $9,999: the local rule is stricter than the federal $15,000. Formal at about $18,500: stricter than the federal $350,000.",
+   "document_title": "Administrative Procedures for Purchases Subject to a Competitive Process (Policy 610)",
+   "document_number": "610",
+   "effective_or_revision_date": "2019-05",
+   "source_link": "https://www.philasd.org/schoolboard/wp-content/uploads/sites/892/2019/06/610_Purchases-Subject-to-Competitive-Process_Adminstrative-Procedures.pdf",
+   "read_date": "2026-12-26",
+   "pages_cited": "1, 1-2",
+   "not_confirmed": [
+    "who approves",
+    "co-op rules"
+   ],
+   "notes": "The page 3 chart calls the $18,500 to $100,000 goods step a request for quotation, while the text calls it a formal solicitation. The $10,000 and $18,500 figures rise each year with inflation, by up to 3 percent, so current figures are likely higher.",
+   "document_has_personal_details": false,
+   "exact_quotes": [
+    {
+     "topic": "No-quote limit",
+     "section": "Goods",
+     "page": "1",
+     "text": "Contracts up to $9,999 require at least one (1) verbal price quote from a vendor",
+     "link": "https://www.philasd.org/schoolboard/wp-content/uploads/sites/892/2019/06/610_Purchases-Subject-to-Competitive-Process_Adminstrative-Procedures.pdf"
+    },
+    {
+     "topic": "No-quote limit",
+     "section": "Services",
+     "page": "1",
+     "text": "For contracts up to $20,000, no competition is required",
+     "link": "https://www.philasd.org/schoolboard/wp-content/uploads/sites/892/2019/06/610_Purchases-Subject-to-Competitive-Process_Adminstrative-Procedures.pdf"
+    },
+    {
+     "topic": "Quotes",
+     "section": "Goods; construction",
+     "page": "1-2",
+     "text": "Contracts in aggregate value of $10,000* to $18,500* require soliciting a minimum of three (3) documented quotes",
+     "link": "https://www.philasd.org/schoolboard/wp-content/uploads/sites/892/2019/06/610_Purchases-Subject-to-Competitive-Process_Adminstrative-Procedures.pdf"
+    },
+    {
+     "topic": "Formal bid",
+     "section": "Goods; construction",
+     "page": "1-2",
+     "text": "Contracts in aggregate value of $18,500* to $99,999 require a formal solicitation",
+     "link": "https://www.philasd.org/schoolboard/wp-content/uploads/sites/892/2019/06/610_Purchases-Subject-to-Competitive-Process_Adminstrative-Procedures.pdf"
+    }
+   ],
+   "save_by_hand": []
+  },
+  {
+   "metro": "Philadelphia",
+   "agency": "SEPTA",
+   "type": "transit",
+   "county": " (PA)",
+   "completeness": "Rules not found",
+   "contracts_it_can_use": "Not found",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": null,
+   "no_quote_rule": "Not found",
+   "quote_rule": "Not found",
+   "formal_bid_starts_at": null,
+   "formal_rule": "Not found",
+   "elected_or_board_approval_above": null,
+   "who_approves": "Not found",
+   "exceptions": "Not found",
+   "local_preference": "Not found",
+   "local_document_on_federal_money": "Not found",
+   "state_rule": "Pennsylvania state law for this kind of agency was not checked. The page covers third class cities, boroughs, most counties and school districts. Many Pennsylvania authorities follow the same yearly notice, but that was not confirmed.",
+   "which_rule_decides_local_money": "Not settled: the local formal limit was not found, and it is the rule that decides.",
+   "with_federal_grant_money": "Can't be worked out until the local limits are found. Federal lines: quotes above $15,000, formal above $350,000.",
+   "document_title": "SEPTA procurement page",
+   "document_number": "",
+   "effective_or_revision_date": "",
+   "source_link": "https://wwww.septa.org/procurement/",
+   "read_date": "2026-12-26",
+   "pages_cited": "",
+   "not_confirmed": [
+    "no-quote limit",
+    "quote rules",
+    "formal bid limit",
+    "who approves",
+    "co-op rules"
+   ],
+   "notes": "Two searches showed no procurement manual or dollar limits, only vendor terms and bidder instructions. None were opened.",
+   "document_has_personal_details": false,
+   "exact_quotes": [],
+   "save_by_hand": []
+  }
+ ],
+ "coop_memberships": [],
+ "documents": [
+  {
+   "agency": "City of Philadelphia",
+   "document": "Bid on a supplies, equipment and non-professional services contract",
+   "date": "",
+   "link": "https://www.phila.gov/services/business-self-employment/bid-on-a-supplies-equipment-and-non-professional-services-contract/",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Site's robots file gave an error, so not opened; save by hand",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Philadelphia",
+   "document": "Local bidding preference regulations",
+   "date": "2019",
+   "link": "https://www.phila.gov/media/20190906153957/LBE-regulations-relating-to-local-bidding-preferences.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Save by hand. Site's robots file gave an error, so not opened; save by hand",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Philadelphia",
+   "document": "Best Value Guidelines",
+   "date": "2017",
+   "link": "https://www.phila.gov/media/20170628154308/Best-Value-Guidelines-FINAL.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Save by hand. Site's robots file gave an error, so not opened; save by hand",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Philadelphia",
+   "document": "Rules of the Road handout",
+   "date": "2019",
+   "link": "https://www.phila.gov/media/20190806095834/Rules-of-the-Road-Handout_2019.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Save by hand. Site's robots file gave an error, so not opened; save by hand",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Philadelphia",
+   "document": "Commodities FAQ",
+   "date": "",
+   "link": "https://www.phila.gov/contracts/data/commodities/faq/",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Site's robots file gave an error, so not opened; save by hand",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Philadelphia",
+   "document": "What's new for vendors",
+   "date": "",
+   "link": "https://www.phila.gov/procurement/Documents/Whats_New_Vendors.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Save by hand. Site's robots file gave an error, so not opened; save by hand",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Philadelphia",
+   "document": "Types of contracts",
+   "date": "",
+   "link": "https://phila.gov/departments/procurement-department/contracts-information/types-of-contracts",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Site's robots file gave an error, so not opened; save by hand",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Philadelphia",
+   "document": "Philadelphia Code or Charter section",
+   "date": "",
+   "link": "https://codelibrary.amlegal.com/codes/philadelphia/latest/philadelphia_pa/0-0-0-265716",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Code site we do not open; save by hand",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Philadelphia",
+   "document": "Philadelphia Code or Charter section",
+   "date": "",
+   "link": "https://codelibrary.amlegal.com/codes/philadelphia/latest/philadelphia_pa/0-0-0-296268",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Code site we do not open; save by hand",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Philadelphia",
+   "document": "Philadelphia Code or Charter section",
+   "date": "",
+   "link": "https://codelibrary.amlegal.com/codes/philadelphia/latest/philadelphia_pa/0-0-0-295349",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Code site we do not open; save by hand",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Montgomery County",
+   "document": "Office of Procurement page",
+   "date": "",
+   "link": "https://www.montgomerycountypa.gov/495/Procurement",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Site bars Claude's reader; save by hand",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Montgomery County",
+   "document": "Office of Procurement page (older address)",
+   "date": "",
+   "link": "https://www.montcopa.org/purchasing",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Found by search, not read. The site's reader rules were not checked",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "New Castle County",
+   "document": "New Bid Thresholds",
+   "date": "",
+   "link": "https://www.newcastlede.gov/2694/New-Bid-Thresholds",
+   "kind": "Web page",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "New Castle County",
+   "document": "Purchasing page",
+   "date": "",
+   "link": "https://www.newcastlede.gov/148/Purchasing",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "New Castle County",
+   "document": "Goods and Services Contracts",
+   "date": "",
+   "link": "https://www.newcastlede.gov/1393/Goods-and-Services-Contracts",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "School District of Philadelphia",
+   "document": "Administrative Procedures for Purchases Subject to a Competitive Process (Policy 610)",
+   "date": "2019-05",
+   "link": "https://www.philasd.org/schoolboard/wp-content/uploads/sites/892/2019/06/610_Purchases-Subject-to-Competitive-Process_Adminstrative-Procedures.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "School District of Philadelphia",
+   "document": "610 Purchases Subject to Competitive Process, policy",
+   "date": "2019",
+   "link": "https://www.philasd.org/schoolboard/wp-content/uploads/sites/892/2019/06/610_Purchases-Subject-to-Competitive-Process_Policy.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "School District of Philadelphia",
+   "document": "610 (older)",
+   "date": "2017",
+   "link": "https://www.philasd.org/schoolboard/wp-content/uploads/sites/884/2017/12/610.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "School District of Philadelphia",
+   "document": "611 Exceptions, policy",
+   "date": "2019-11",
+   "link": "https://www.philasd.org/schoolboard/wp-content/uploads/sites/892/2020/01/611_Exception-to-Purchases-Subject-to-a-Competitive-Process_Policy_November.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "School District of Philadelphia",
+   "document": "611 Exceptions, procedures",
+   "date": "2019-11",
+   "link": "https://www.philasd.org/schoolboard/wp-content/uploads/sites/892/2020/01/611_Exception-to-Purchases-Subject-to-a-Competitive-Process_Procedures_November.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "School District of Philadelphia",
+   "document": "613 Cooperative Purchasing, policy",
+   "date": "2019-11",
+   "link": "https://www.philasd.org/schoolboard/wp-content/uploads/sites/892/2020/01/613_Cooperative-Purchasing_Policy_November.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "School District of Philadelphia",
+   "document": "612 Business Diversity, policy",
+   "date": "",
+   "link": "https://philasd.org/finance/wp-content/uploads/sites/789/2024/11/612_Business-Diversity_Policy_November.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "School District of Philadelphia",
+   "document": "610.1 Disqualification of bidders, policy",
+   "date": "2019-11",
+   "link": "https://www.philasd.org/schoolboard/wp-content/uploads/sites/892/2020/01/610.1_Disqualification-Suspension-or-Debarment-of-Bidders_Policy_November.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "School District of Philadelphia",
+   "document": "610.1 Disqualification of bidders, procedures",
+   "date": "2019-11",
+   "link": "https://www.philasd.org/schoolboard/wp-content/uploads/sites/892/2020/01/610.1_Disqualification-Suspension-or-Debarment-of-Bidders_Procedures_November.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "School District of Philadelphia",
+   "document": "Procurement office policies and procedures",
+   "date": "2012-12",
+   "link": "https://www.philasd.org/procurement/wp-content/uploads/sites/93/2017/07/OPS-Policies-and-Procedures-rev-12-2012.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "SEPTA",
+   "document": "SEPTA procurement page",
+   "date": "",
+   "link": "https://wwww.septa.org/procurement/",
+   "kind": "Web page",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "SEPTA",
+   "document": "Terms and Conditions of Purchase",
+   "date": "2025-03-26",
+   "link": "https://wwww.septa.org/wp-content/uploads/page/procurement/terms-and-conditions.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Save by hand. Found by search, not read. The site's reader rules were not checked",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "SEPTA",
+   "document": "Terms and Conditions of Purchase (older)",
+   "date": "2022-02-16",
+   "link": "https://wwww.septa.org/wp-content/uploads/procurement/purchase-terms-and-conditions.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Save by hand. Found by search, not read. The site's reader rules were not checked",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "SEPTA",
+   "document": "Instructions to Bidders",
+   "date": "2021-07",
+   "link": "https://epsadmin.septa.org/handlebinary.ashx?bt=biddocument&bmdid=7667",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Found by search, not read. The site's reader rules were not checked",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "SEPTA",
+   "document": "Electronic bidding instructions",
+   "date": "",
+   "link": "http://wwww.septa.org/wp-content/uploads/procurement/eps-bidding-instructions.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Save by hand. Found by search, not read. The site's reader rules were not checked",
+   "personal_details": "None seen in the parts read"
+  }
+ ]
+}

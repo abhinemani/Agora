@@ -1,0 +1,112 @@
+{
+ "rows": [
+  [
+   "Virginia",
+   "Cities, counties, towns and other public bodies",
+   "Formal bids or negotiation above $200,000 for goods and nonprofessional services, and above $80,000 for professional services. Below that, the buyer's own written small purchase procedures decide.",
+   "Va. Code 2.2-4303(G), last amended 2024",
+   "https://law.lis.virginia.gov/vacode/title2.2/chapter43/section2.2-4303/"
+  ],
+  [
+   "Virginia",
+   "The same buyers: construction",
+   "Formal process above $300,000 for construction that is not transportation work, and above $25,000 for transportation work.",
+   "Va. Code 2.2-4303(G), last amended 2024",
+   "https://law.lis.virginia.gov/vacode/title2.2/chapter43/section2.2-4303/"
+  ],
+  [
+   "Virginia",
+   "School districts, authorities and special districts",
+   "The same public body limits apply. The act covers authorities, boards and political subdivisions created by law. The page gives no separate figures.",
+   "Va. Code 2.2-4303(G)",
+   "https://law.lis.virginia.gov/vacode/title2.2/chapter43/section2.2-4303/"
+  ],
+  [
+   "Virginia",
+   "Towns under 3,500 people",
+   "Mostly outside the procurement act.",
+   "Va. Code 2.2-4343(A)(9)",
+   "https://law.lis.virginia.gov/vacodefull/title2.2/chapter43/"
+  ],
+  [
+   "Virginia",
+   "All public bodies: co-ops",
+   "Another public body's contract may be used if its solicitation said it was a cooperative procurement. Architect and engineer services and most construction are excluded. Federal contracts are open for goods and nonprofessional services when federal rules allow.",
+   "Va. Code 2.2-4304",
+   "https://law.lis.virginia.gov/vacode/2.2-4304/"
+  ],
+  [
+   "To check in the state record",
+   "Virginia",
+   "The page gives no school figures. The statute's limits apply to every public body.",
+   "Checked December 26, 2026",
+   "https://agora.ethoslabs.us/rules/va"
+  ],
+  [
+   "To check in the state record",
+   "Virginia",
+   "The page's note and its listing disagree on whether co-op contracts can cover roofing or only roof repair from July 1, 2026.",
+   "Checked December 26, 2026",
+   "https://agora.ethoslabs.us/rules/va"
+  ],
+  [
+   "To check in the state record",
+   "Virginia",
+   "A city or county with its own adopted purchasing policy follows that policy, which may be stricter.",
+   "Checked December 26, 2026",
+   "https://agora.ethoslabs.us/rules/va"
+  ]
+ ],
+ "types": {
+  "city": {
+   "text": "Virginia needs formal bids or negotiation above $200,000 for goods and nonprofessional services, and above $80,000 for professional services. The state sets no quotes step for local buyers; written local procedures do. Another public body's contract may be used if its solicitation said it was a cooperative procurement (Va. Code 2.2-4304).",
+   "formal": 200000
+  },
+  "county": {
+   "text": "Virginia needs formal bids or negotiation above $200,000 for goods and nonprofessional services, and above $80,000 for professional services. The state sets no quotes step for local buyers; written local procedures do. Another public body's contract may be used if its solicitation said it was a cooperative procurement (Va. Code 2.2-4304).",
+   "formal": 200000
+  },
+  "school district": {
+   "text": "Virginia needs formal bids or negotiation above $200,000 for goods and nonprofessional services, and above $80,000 for professional services. The state sets no quotes step for local buyers; written local procedures do. Another public body's contract may be used if its solicitation said it was a cooperative procurement (Va. Code 2.2-4304).",
+   "formal": 200000
+  },
+  "transit": {
+   "text": "Virginia needs formal bids or negotiation above $200,000 for goods and nonprofessional services, and above $80,000 for professional services. The state sets no quotes step for local buyers; written local procedures do. The act covers authorities, boards and political subdivisions created by law. Another public body's contract may be used if its solicitation said it was a cooperative procurement (Va. Code 2.2-4304).",
+   "formal": 200000
+  },
+  "airport": {
+   "text": "Virginia needs formal bids or negotiation above $200,000 for goods and nonprofessional services, and above $80,000 for professional services. The state sets no quotes step for local buyers; written local procedures do. The act covers authorities, boards and political subdivisions created by law. Another public body's contract may be used if its solicitation said it was a cooperative procurement (Va. Code 2.2-4304).",
+   "formal": 200000
+  },
+  "port": {
+   "text": "Virginia needs formal bids or negotiation above $200,000 for goods and nonprofessional services, and above $80,000 for professional services. The state sets no quotes step for local buyers; written local procedures do. The act covers authorities, boards and political subdivisions created by law. Another public body's contract may be used if its solicitation said it was a cooperative procurement (Va. Code 2.2-4304).",
+   "formal": 200000
+  },
+  "water": {
+   "text": "Virginia needs formal bids or negotiation above $200,000 for goods and nonprofessional services, and above $80,000 for professional services. The state sets no quotes step for local buyers; written local procedures do. The act covers authorities, boards and political subdivisions created by law. Another public body's contract may be used if its solicitation said it was a cooperative procurement (Va. Code 2.2-4304).",
+   "formal": 200000
+  },
+  "housing": {
+   "text": "Virginia needs formal bids or negotiation above $200,000 for goods and nonprofessional services, and above $80,000 for professional services. The state sets no quotes step for local buyers; written local procedures do. The act covers authorities, boards and political subdivisions created by law. Another public body's contract may be used if its solicitation said it was a cooperative procurement (Va. Code 2.2-4304).",
+   "formal": 200000
+  },
+  "special district": {
+   "text": "Virginia needs formal bids or negotiation above $200,000 for goods and nonprofessional services, and above $80,000 for professional services. The state sets no quotes step for local buyers; written local procedures do. The act covers authorities, boards and political subdivisions created by law. Another public body's contract may be used if its solicitation said it was a cooperative procurement (Va. Code 2.2-4304).",
+   "formal": 200000
+  },
+  "regional council": {
+   "text": "Virginia needs formal bids or negotiation above $200,000 for goods and nonprofessional services, and above $80,000 for professional services. The state sets no quotes step for local buyers; written local procedures do. The act covers authorities, boards and political subdivisions created by law. Another public body's contract may be used if its solicitation said it was a cooperative procurement (Va. Code 2.2-4304).",
+   "formal": 200000
+  },
+  "default": {
+   "text": "Virginia's limits are written for public bodies, which include authorities, boards and political subdivisions created by law. That makes $200,000 likely, but this kind of agency was not confirmed.",
+   "formal": null,
+   "nolimit": "No Virginia state dollar limit for this kind of agency was checked."
+  }
+ },
+ "flags": [
+  "The page gives no school figures. The statute's limits apply to every public body.",
+  "The page's note and its listing disagree on whether co-op contracts can cover roofing or only roof repair from July 1, 2026.",
+  "A city or county with its own adopted purchasing policy follows that policy, which may be stricter."
+ ]
+}

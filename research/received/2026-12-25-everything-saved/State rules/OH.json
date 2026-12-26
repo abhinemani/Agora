@@ -1,0 +1,93 @@
+{
+ "rows": [
+  [
+   "Ohio",
+   "Cities (public service departments)",
+   "Formal bids above $79,568 in 2026. The figure rises 3% each January 1. A city charter can set different rules. No state quotes step.",
+   "R.C. 735.05 and 9.17, version of September 30, 2025",
+   "https://codes.ohio.gov/ohio-revised-code/section-735.05"
+  ],
+  [
+   "Ohio",
+   "Counties",
+   "Formal bids above $79,568 in 2026. The figure rises 3% each January 1. Emergency buys under $125,000 need three informal estimates and a unanimous vote.",
+   "R.C. 307.86 and 9.17, version of September 30, 2025",
+   "https://codes.ohio.gov/ohio-revised-code/section-307.86"
+  ],
+  [
+   "Ohio",
+   "Villages",
+   "Formal bids above $79,568 in 2026.",
+   "R.C. 731.14 and 9.17",
+   "https://codes.ohio.gov/ohio-revised-code/section-731.14"
+  ],
+  [
+   "Ohio",
+   "School districts",
+   "Building, repair and demolition work needs bids above $79,568 in 2026. No state limit was found for ordinary goods and services, so board policy decides. School buses need bids at any price.",
+   "R.C. 3313.46(A) and 3327.08",
+   "https://codes.ohio.gov/ohio-revised-code/section-3313.46"
+  ],
+  [
+   "Ohio",
+   "All local buyers: co-ops",
+   "Joint purchasing programs and other governments' contracts may be used if they came from a public solicitation. Once a buyer has its own bids, the program price must be lower on the same terms. State contracts are open after a filing with the state. Construction services are excluded.",
+   "R.C. 9.48 and 125.04",
+   "https://codes.ohio.gov/ohio-revised-code/section-9.48"
+  ],
+  [
+   "To check in the state record",
+   "Ohio",
+   "The 2026 figure of $79,568 was seen only in a search result. It fits the law: $75,000 raised 3% twice is $79,567.50.",
+   "Checked December 26, 2026",
+   "https://agora.ethoslabs.us/rules/oh"
+  ],
+  [
+   "To check in the state record",
+   "Ohio",
+   "The limit rises again on January 1, 2027. Three percent more is about $81,955, but no official figure was found.",
+   "Checked December 26, 2026",
+   "https://agora.ethoslabs.us/rules/oh"
+  ],
+  [
+   "To check in the state record",
+   "Ohio",
+   "Regional transit authorities have their own bid law (R.C. 306.43), with a version dated September 23, 2026. It was not read, because the state code site bars automated reading.",
+   "Checked December 26, 2026",
+   "https://agora.ethoslabs.us/rules/oh"
+  ],
+  [
+   "To check in the state record",
+   "Ohio",
+   "School districts have a dollar limit only for building and repair work, not for goods.",
+   "Checked December 26, 2026",
+   "https://agora.ethoslabs.us/rules/oh"
+  ]
+ ],
+ "types": {
+  "city": {
+   "text": "Ohio cities need formal bids above $79,568 in 2026, rising 3% each January. A city charter can set different rules. The state sets no quotes step. Buyers may use joint purchasing programs and other governments' contracts that came from a public solicitation, plus state contracts (R.C. 9.48 and 125.04).",
+   "formal": 79568
+  },
+  "county": {
+   "text": "Ohio counties need formal bids above $79,568 in 2026, rising 3% each January. The state sets no quotes step. Buyers may use joint purchasing programs and other governments' contracts that came from a public solicitation, plus state contracts (R.C. 9.48 and 125.04).",
+   "formal": 79568
+  },
+  "school district": {
+   "text": "Ohio sets no dollar limit for ordinary school goods and services. Only building and repair work has one, at $79,568 in 2026. Board policy decides the rest. Buyers may use joint purchasing programs and other governments' contracts that came from a public solicitation, plus state contracts (R.C. 9.48 and 125.04).",
+   "formal": null,
+   "nolimit": "Ohio sets no dollar limit for ordinary school goods and services."
+  },
+  "default": {
+   "text": "Ohio state law for this kind of agency was not checked. The page covers cities, villages, counties and school districts. Regional transit authorities have their own bid law (R.C. 306.43), which was not read.",
+   "formal": null,
+   "nolimit": "No Ohio state dollar limit for this kind of agency was checked."
+  }
+ },
+ "flags": [
+  "The 2026 figure of $79,568 was seen only in a search result. It fits the law: $75,000 raised 3% twice is $79,567.50.",
+  "The limit rises again on January 1, 2027. Three percent more is about $81,955, but no official figure was found.",
+  "Regional transit authorities have their own bid law (R.C. 306.43), with a version dated September 23, 2026. It was not read, because the state code site bars automated reading.",
+  "School districts have a dollar limit only for building and repair work, not for goods."
+ ]
+}

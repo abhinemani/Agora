@@ -1,0 +1,575 @@
+[
+ {
+  "agency": "City of Irving",
+  "found": false,
+  "approver": "Two routes exist: a City Council resolution, or an \"Administrative Award\" made by staff without a council vote. The dollar amount that separates them was not found.",
+  "coops": "Yes. The city signs its own short contract with the co-op's vendor (a \"Vendor/Member contract\") that brings in the co-op contract's prices and terms. The purchase still needs council approval, or approval by staff, before it goes ahead. City agendas show purchases through BuyBoard and TIPS.",
+  "doc_title": "Irving City Council agenda, August 29, 2024 (not a purchasing policy)",
+  "doc_url": "https://swagit-attachments.granicus.com/archive/agendas/206541/original/August%2029%20Long%20Agenda.pdf?1724981856=",
+  "doc_date": "August 29, 2024",
+  "note": "The bid limit is still not found. What is new comes from two council agendas (May 4, 2023 and August 29, 2024) and from Irving's own vendor contract form (revision mark 6.22.18), reprinted in a June 2020 conference paper on the Texas City Attorneys Association site. None of these is the policy, and all are older than the September 1, 2025 state change. The August 2024 agenda was read up to 100,000 of its 120,000 characters. The city's own site and the host of its code stay closed to automated reading, so the limits have to be saved by hand.",
+  "personal_info": true,
+  "quotes": [
+   {
+    "topic": "Who approves",
+    "section": "Item 45",
+    "page": "37",
+    "text": "which was approved by Administrative Award No. 9327 on August 19, 2024 and expires on May 31, 2025.",
+    "link": "https://swagit-attachments.granicus.com/archive/agendas/206541/original/August%2029%20Long%20Agenda.pdf?1724981856="
+   },
+   {
+    "topic": "Who approves",
+    "section": "Vendor/Member contract form, Section I",
+    "page": "not numbered",
+    "text": "Conditioned upon purchase being approved by the Irving City Council, or approval being made administratively, for VENDOR, to provide certain goods and services as set out in the Purchase Order(s) as may be submitted,",
+    "link": "https://texascityattorneys.org/wp-content/uploads/2020/06/McDonald_Paper-TCAA-CO-OP_FINAL.pdf"
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "Vendor/Member contract form, recitals",
+    "page": "not numbered",
+    "text": "WHEREAS, IRVING is authorized pursuant to Sections 271.102 and 271.083, Texas Local Government Code, and Section 791.025, Texas Government Code, to enter into cooperative purchase agreements and is deemed thereby to satisfy state laws requiring competitive bidding; and",
+    "link": "https://texascityattorneys.org/wp-content/uploads/2020/06/McDonald_Paper-TCAA-CO-OP_FINAL.pdf"
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "Item 26",
+    "page": "21",
+    "text": "This project utilizes State of Texas Local Government Statewide Purchasing Cooperative Agreement (BuyBoard)",
+    "link": "https://swagit-attachments.granicus.com/archive/agendas/206541/original/August%2029%20Long%20Agenda.pdf?1724981856="
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "Item 43",
+    "page": "36",
+    "text": "This purchase is supported by a Vendor/Member contract between the City of Irving and Boundtree Medical, LLC,",
+    "link": "https://swagit-attachments.granicus.com/archive/agendas/206541/original/August%2029%20Long%20Agenda.pdf?1724981856="
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "Item 9",
+    "page": "2",
+    "text": "through the Interlocal Purchasing System (TIPS)",
+    "link": "https://swagit-attachments.granicus.com/archive/agendas/204147/original/5-4%20IrvingCC.pdf"
+   }
+  ],
+  "not_found": [
+   "no-quote limit",
+   "quotes rule",
+   "formal bid limit",
+   "dollar amount that needs a council vote",
+   "exceptions",
+   "local preference",
+   "federal money rule"
+  ],
+  "blocked": [
+   {
+    "link": "https://irvingtx.gov/doing-business-with-irving",
+    "reason": "Site bars automated reading. Save the page; it is the most likely place for the quote and bid limits."
+   },
+   {
+    "link": "https://ecode360.com/45598597",
+    "reason": "Code host bars automated reading. Save Chapter 16 (Finance and Taxation), the purchasing sections."
+   },
+   {
+    "link": "https://irvingtx.gov/corecode/storage/uber_resource/uploaded_pdfs/Small%20Business%20Guide_1748278256.pdf",
+    "reason": "Small Business Resource Guide. Same site rule. Save the PDF and check its section on selling to the city."
+   },
+   {
+    "link": "https://irvingtx.gov/corecode/storage/uber_resource/uploaded_pdfs/Bid_Protest_1785967422.pdf",
+    "reason": "Division of Purchasing bid protest document marked 4.10.26. Same site rule. Save the PDF."
+   }
+  ],
+  "read": [
+   {
+    "title": "Irving City Council agenda (long version)",
+    "link": "https://swagit-attachments.granicus.com/archive/agendas/206541/original/August%2029%20Long%20Agenda.pdf?1724981856=",
+    "date": "August 29, 2024"
+   },
+   {
+    "title": "Irving City Council agenda",
+    "link": "https://swagit-attachments.granicus.com/archive/agendas/204147/original/5-4%20IrvingCC.pdf",
+    "date": "May 4, 2023"
+   },
+   {
+    "title": "Texas City Attorneys Association paper on co-op purchasing, with Irving's contract form",
+    "link": "https://texascityattorneys.org/wp-content/uploads/2020/06/McDonald_Paper-TCAA-CO-OP_FINAL.pdf",
+    "date": "June 17, 2020"
+   }
+  ]
+ },
+ {
+  "agency": "City of Lewisville",
+  "found": false,
+  "note": "Nothing new found. The city's own site and its agenda host (cityoflewisville.legistar.com) both returned errors again. One council agenda on another host (December 16, 2024) was read and states no purchasing rule. Six searches turned up no budget, audit, ordinance or bid document that gives the limits. The city's \"How To Do Business\" page is the one to save by hand.",
+  "not_found": [
+   "no-quote limit",
+   "quotes rule",
+   "formal bid limit",
+   "who approves",
+   "co-op rule",
+   "exceptions",
+   "local preference",
+   "federal money rule"
+  ],
+  "blocked": [
+   {
+    "link": "https://www.cityoflewisville.com/city-hall/city-departments/purchasing/how-to-do-business",
+    "reason": "Site returned an error. Save the page; its title suggests it explains quotes and bids to sellers."
+   },
+   {
+    "link": "https://www.cityoflewisville.com/city-hall/city-departments/purchasing",
+    "reason": "Site returned an error. Save the page and any policy it links to."
+   },
+   {
+    "link": "https://cityoflewisville.legistar.com/View.ashx?GUID=48BB9508-50A9-4B59-823D-E5CAE7F0BE73&ID=1192832&M=A",
+    "reason": "Agenda host returned an error. In a browser, search this calendar for \"purchasing policy\" from August 2025 on."
+   }
+  ],
+  "read": [
+   {
+    "title": "Lewisville City Council agenda",
+    "link": "https://swagit-attachments.granicus.com/uploads/video/agenda_file/322804/Agenda.pdf",
+    "date": "December 16, 2024"
+   }
+  ]
+ },
+ {
+  "agency": "City of Allen",
+  "found": false,
+  "elected_or_board_approval_above": 50000,
+  "approver": "City Council, for contracts that in most situations are $50,000 or greater, as a June 2022 city bid document put it. This may have changed since.",
+  "coops": "Yes, in practice: council minutes show purchases through the Houston-Galveston Area Council (H-GAC) and the Texas Department of Information Resources. The city also lets other governments use its bids, with the city's and the seller's permission, and names the Collin County Governmental Purchaser's Forum. The conditions for using another government's contract were not found.",
+  "doc_title": "City of Allen Solicitation #2022-5-86, Water Meters (a bid document, not the policy)",
+  "doc_url": "https://imlive.s3.amazonaws.com/City%20of%20Allen/ID108306853128226499581551034252759686192/FINAL%20Solicitation%202022-10-5.pdf",
+  "doc_date": "June 2022",
+  "doc_number": "2022-5-86",
+  "note": "The council figure comes from a 2022 bid document, not from the purchasing policy, and it is older than the September 1, 2025 state change, so check it. The dollar amount where a formal bid starts was not found. The city's 2021 Procurement Policy and 2023 vendor guide are posted, but the file host bars automated reading. Ordinance O-4195-12-25 (December 2025) still has to be opened by hand to see whether it changed the limits. Two council packets (October 22, 2024 and June 24, 2025) state no purchasing limits.",
+  "personal_info": true,
+  "quotes": [
+   {
+    "topic": "Who approves",
+    "section": "Section I, 1.7",
+    "page": "4",
+    "text": "This will apply to contracts that will require Council approval, in most situations will be $50,000 or greater.",
+    "link": "https://imlive.s3.amazonaws.com/City%20of%20Allen/ID108306853128226499581551034252759686192/FINAL%20Solicitation%202022-10-5.pdf"
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "Section 2.58",
+    "page": "13",
+    "text": "As permitted under Interlocal Cooperation Act C Texas Government Code, Chapter 791, other governmental entities may wish to also participate under the same terms and conditions contained in this contract. If this bid is not specifically for the Collin County Governmental Purchaser’s Forum, each entity wishing to participate must have prior authorization from the City of Allen and the vendor.",
+    "link": "https://imlive.s3.amazonaws.com/City%20of%20Allen/ID108306853128226499581551034252759686192/FINAL%20Solicitation%202022-10-5.pdf"
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "Council minutes in the October 22, 2024 packet",
+    "page": "7",
+    "text": "through the Houston-Galveston Area Council's (H-GAC) Cooperative Purchasing Program for $348,450.",
+    "link": "https://d3n9y02raazwpg.cloudfront.net/cityofallen/78ae61c3-bc65-11ee-8fe8-0050569183fa-fb5124fc-752c-4ab2-82c2-b94dbf49ecf3-1729288516.pdf"
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "Council minutes in the October 22, 2024 packet",
+    "page": "7",
+    "text": "through the Texas Department of Information Resources for $469,232.",
+    "link": "https://d3n9y02raazwpg.cloudfront.net/cityofallen/78ae61c3-bc65-11ee-8fe8-0050569183fa-fb5124fc-752c-4ab2-82c2-b94dbf49ecf3-1729288516.pdf"
+   }
+  ],
+  "not_found": [
+   "no-quote limit",
+   "quotes rule",
+   "formal bid limit",
+   "current council approval amount",
+   "exceptions",
+   "local preference",
+   "federal money rule"
+  ],
+  "blocked": [
+   {
+    "link": "https://cms3.revize.com/revize/allentx/Documents/Departments/Finance/Purchasing/Administrative%20Directive%20-%20Procurement%20Policy%202021.pdf",
+    "reason": "The Procurement Policy itself (2021). The file host bars automated reading. Save the PDF; this is the main document."
+   },
+   {
+    "link": "https://cms3.revize.com/revize/allentx/Documents/Departments/Finance/Purchasing/A%20Guide%20for%20Vendors%20-%20Doing%20Business%20with%20City%20of%20Allen%20-%20September%202023_202309280915592002.pdf",
+    "reason": "Vendor guide, September 27, 2023. Same host rule. Save the PDF."
+   },
+   {
+    "link": "https://publicrecords.cityofallen.org/WebLink/DocView.aspx?id=1100963&dbid=0&repo=Allen",
+    "reason": "Ordinance O-4195-12-25 (December 2025). Came up in purchasing searches; subject not confirmed. Save it to see whether it changes the limits."
+   }
+  ],
+  "read": [
+   {
+    "title": "City of Allen Solicitation #2022-5-86, Water Meters",
+    "link": "https://imlive.s3.amazonaws.com/City%20of%20Allen/ID108306853128226499581551034252759686192/FINAL%20Solicitation%202022-10-5.pdf",
+    "date": "June 2022"
+   },
+   {
+    "title": "Allen City Council packet",
+    "link": "https://d3n9y02raazwpg.cloudfront.net/cityofallen/3417403b-9af1-11ef-ab4b-005056a89546-09f2191d-301f-484f-9bf1-94971bd9fd80-1750455892.pdf",
+    "date": "June 24, 2025"
+   },
+   {
+    "title": "Allen City Council packet (first 100,000 characters)",
+    "link": "https://d3n9y02raazwpg.cloudfront.net/cityofallen/78ae61c3-bc65-11ee-8fe8-0050569183fa-fb5124fc-752c-4ab2-82c2-b94dbf49ecf3-1729288516.pdf",
+    "date": "October 22, 2024"
+   }
+  ]
+ },
+ {
+  "agency": "Kaufman County",
+  "found": false,
+  "coops": "In practice, yes: a February 2024 court agenda has a furniture purchase using a Tarrant County contract. The conditions were not found.",
+  "note": "The limits are still not found, but the document that should hold them now is: \"Kaufman County Purchasing Policy 121625\", which by its file name dates from December 16, 2025, after the state change. The county's site answers automated readers with a browser check, so a person has to save it. One court agenda (February 6, 2024) was read on another host and states no limits.",
+  "quotes": [
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "Item 9",
+    "page": "not numbered",
+    "text": "utilizing the Tarrant County Contract #2022-084.",
+    "link": "https://swagit-attachments.granicus.com/uploads/video/agenda_file/296552/2-6_KaufmanCC_1_.pdf"
+   }
+  ],
+  "not_found": [
+   "no-quote limit",
+   "quotes rule",
+   "formal bid limit",
+   "who approves",
+   "co-op conditions",
+   "exceptions",
+   "local preference",
+   "federal money rule"
+  ],
+  "blocked": [
+   {
+    "link": "https://kaufmancounty.net/DocumentCenter/View/9910/Kaufman-County-Purchasing-Policy---121625",
+    "reason": "The county's purchasing policy (file name dated December 16, 2025). The site shows a browser check. Save the whole PDF; this one file should fill the row."
+   },
+   {
+    "link": "https://kaufmancounty.net/287/Purchasing",
+    "reason": "Purchasing page, same check. Save it to confirm no newer policy is posted."
+   }
+  ],
+  "read": [
+   {
+    "title": "Kaufman County Commissioners Court agenda",
+    "link": "https://swagit-attachments.granicus.com/uploads/video/agenda_file/296552/2-6_KaufmanCC_1_.pdf",
+    "date": "February 6, 2024"
+   }
+  ]
+ },
+ {
+  "agency": "Parker County",
+  "found": true,
+  "formal_bid_starts_at": 100000,
+  "formal_rule": "$100,000 since September 1, 2025, up from $50,000, according to a news site's report of the August 25, 2025 Commissioners Court meeting. The county's own document was not read.",
+  "quotes_rule": "The same report says the county also changed the dollar bands for written quotes. The new bands were not found.",
+  "approver": "Commissioners Court votes on bid awards, on advertising a bid and on co-op purchases that the Purchasing Agent brings to it. No dollar limit found.",
+  "coops": "Yes, in practice: the court is asked to approve purchases on BuyBoard contracts, and a March 2025 packet cites a Sourcewell contract. The conditions were not found.",
+  "doc_title": "News report of the August 25, 2025 Commissioners Court meeting (not an official document); court packets for co-op use",
+  "doc_url": "https://citizenportal.ai/articles/8753682/texas/parker-county/commissioners-update-purchasing-policy-to-reflect-state-change-raising-bid-threshold-to-100000",
+  "doc_date": "August 25, 2025",
+  "note": "The $100,000 figure is from Citizen Portal, a news site that summarizes public meetings, not from the county, so confirm it against the county's purchasing policy before relying on it. It matches the state change. Three court packets were read (October 28, 2024; March 24, 2025; December 14, 2026) and none states a limit; two of them were read only to 100,000 of 120,000 characters. The county's own site shows a browser check.",
+  "personal_info": true,
+  "quotes": [
+   {
+    "topic": "Formal bid",
+    "section": "News report, not an official document",
+    "page": "web",
+    "text": "Senate Bill 1173 raises Parker County's purchasing threshold from $50,000 to $100,000 effective Sept. 1",
+    "link": "https://citizenportal.ai/articles/8753682/texas/parker-county/commissioners-update-purchasing-policy-to-reflect-state-change-raising-bid-threshold-to-100000"
+   },
+   {
+    "topic": "Formal bid",
+    "section": "News report, not an official document",
+    "page": "web",
+    "text": "commissioners approved the amendment to match the statute effective Sept. 1.",
+    "link": "https://citizenportal.ai/articles/8753682/texas/parker-county/commissioners-update-purchasing-policy-to-reflect-state-change-raising-bid-threshold-to-100000"
+   },
+   {
+    "topic": "Quotes",
+    "section": "News report, not an official document",
+    "page": "web",
+    "text": "requested corresponding updates to the county's written-quote bands for goods and services.",
+    "link": "https://citizenportal.ai/articles/8753682/texas/parker-county/commissioners-update-purchasing-policy-to-reflect-state-change-raising-bid-threshold-to-100000"
+   },
+   {
+    "topic": "Who approves",
+    "section": "March 24, 2025 packet, bid recommendation",
+    "page": "20",
+    "text": "It is recommended the Commissioners Court award the bid to GRod Construction, as the lowest bid.",
+    "link": "https://swagit-attachments.granicus.com/uploads/video/agenda_file/338162/PCCC_CivicClerk_FINAL_Agenda_PACKET_for_3.24.25_FM.pdf"
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "December 14, 2026 packet, BUY PC27-24",
+    "page": "30",
+    "text": "through the Buyboard Coop Contract #723-23 from Volvo & Mack Trucks of Waco.",
+    "link": "https://d3n9y02raazwpg.cloudfront.net/parker/809133b8-f7b9-11f0-bb28-005056a89546-63518a94-caf0-449d-b382-8912e6215d65-1797042221.pdf"
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "March 24, 2025 packet, change order",
+    "page": "42",
+    "text": "Sourcewell Coop #093020-TTI",
+    "link": "https://swagit-attachments.granicus.com/uploads/video/agenda_file/338162/PCCC_CivicClerk_FINAL_Agenda_PACKET_for_3.24.25_FM.pdf"
+   }
+  ],
+  "not_found": [
+   "the county's own purchasing policy",
+   "no-quote limit",
+   "written-quote bands",
+   "dollar limits for approval",
+   "exceptions",
+   "local preference",
+   "federal money rule"
+  ],
+  "blocked": [
+   {
+    "link": "https://www.parkercountytx.gov/133/Purchasing",
+    "reason": "Purchasing page; the site shows a browser check. Save it and any purchasing policy it links to, dated September 2025 or later."
+   },
+   {
+    "link": "https://parkercountytx.new.swagit.com/videos/353478",
+    "reason": "August 25, 2025 Commissioners Court video page; it returned an error. Open it and save the agenda packet, which should hold the policy change and the new quote bands."
+   }
+  ],
+  "read": [
+   {
+    "title": "Parker County Commissioners Court packet (first 100,000 characters)",
+    "link": "https://d3n9y02raazwpg.cloudfront.net/parker/809133b8-f7b9-11f0-bb28-005056a89546-63518a94-caf0-449d-b382-8912e6215d65-1797042221.pdf",
+    "date": "December 14, 2026"
+   },
+   {
+    "title": "Parker County Commissioners Court packet",
+    "link": "https://swagit-attachments.granicus.com/uploads/video/agenda_file/338162/PCCC_CivicClerk_FINAL_Agenda_PACKET_for_3.24.25_FM.pdf",
+    "date": "March 24, 2025"
+   },
+   {
+    "title": "Parker County Commissioners Court packet (first 100,000 characters)",
+    "link": "https://swagit-attachments.granicus.com/uploads/video/agenda_file/318771/10-28_ParkerCountyCC.pdf",
+    "date": "October 28, 2024"
+   },
+   {
+    "title": "Citizen Portal news report (visible part only)",
+    "link": "https://citizenportal.ai/articles/8753682/texas/parker-county/commissioners-update-purchasing-policy-to-reflect-state-change-raising-bid-threshold-to-100000",
+    "date": "August 25, 2025"
+   }
+  ]
+ },
+ {
+  "agency": "Frisco ISD",
+  "found": true,
+  "no_price_comparison_up_to": 4999,
+  "formal_bid_starts_at": 100000,
+  "elected_or_board_approval_above": 100000,
+  "no_quote_limit": "$0 to $4,999: no quote needed.",
+  "quotes_rule": "$5,000 to $49,999: 1 quote. $50,000 or more: 2 quotes and a Best Value Form. A purchase on one of the district's own competitive awards needs no extra quote; catalog awards and co-op contracts still do.",
+  "formal_rule": "$100,000 or more, added up over 12 months, must use a formal method listed in Texas Education Code 44.031.",
+  "approver": "Board of Trustees at $100,000 or more. Below that, requests go to the principal or department head, then Finance, then Purchasing.",
+  "coops": "Yes. The district uses agreements with other governments and many co-ops, including BuyBoard, Choice Partners, DIR, EPCNT, the Central Texas Purchasing Alliance, HGAC, Omnia, Sourcewell, the Tarrant County co-op and several education service centers. TXShare is not on the list as read. A co-op that meets the federal rules generally satisfies bidding law, but staff must still get quotes under the district's own table, and more quotes in some cases, including purchases of $100,000 or more and products new to the district.",
+  "exceptions": "Sole source under Texas Education Code 44.031 (patent, copyright, secret process or monopoly; films and manuscripts; utilities; captive replacement parts), with a check that nothing else serves the same purpose. The handbook also lists professional memberships, conference attendance, subscriptions, field trips, venues and travel, among others. It has no emergency exception to bidding, only a way to speed up a request.",
+  "local_preference": "None stated. For some contracts the handbook repeats the state's factor: whether the seller has its main place of business in Texas or employs at least 500 people there.",
+  "federal_rule": "One set of quote rules for all money: federal, state and local. The handbook gives no separate federal dollar limits; it treats purchases of $100,000 or less as below the simplified acquisition threshold. Sellers' sole-source affidavits are not accepted for federal money.",
+  "doc_title": "Frisco ISD Purchasing Department Handbook (FY27)",
+  "doc_url": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/5799/Fisd/c22ee1ff-4282-45d6-82a2-a36c063f6103/Purchasing-Department-Handbook-FY27-FINAL-09-15-2026.pdf?disposition=inline",
+  "doc_date": "Revised September 15, 2026",
+  "note": "This is the district's own current handbook, newer than the September 1, 2025 state change. It cites the board's CH (LOCAL) policy for the $100,000 board approval; that policy itself was not read. One inconsistency: page 12 points to Table 1 for co-op quotes, but the quote amounts are in Table 3 on page 6.",
+  "personal_info": true,
+  "quotes": [
+   {
+    "topic": "No quotes",
+    "section": "Purchasing Department Handbook, Table 3: FISD Quote Requirements",
+    "page": "6",
+    "text": "$0 to $4,999 | No quote | FISD policies & procedures",
+    "link": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/5799/Fisd/c22ee1ff-4282-45d6-82a2-a36c063f6103/Purchasing-Department-Handbook-FY27-FINAL-09-15-2026.pdf?disposition=inline"
+   },
+   {
+    "topic": "Quotes",
+    "section": "Purchasing Department Handbook, Table 3: FISD Quote Requirements",
+    "page": "6",
+    "text": "$5,000 to $49,999 | 1 quote | FISD policies & procedures",
+    "link": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/5799/Fisd/c22ee1ff-4282-45d6-82a2-a36c063f6103/Purchasing-Department-Handbook-FY27-FINAL-09-15-2026.pdf?disposition=inline"
+   },
+   {
+    "topic": "Quotes",
+    "section": "Purchasing Department Handbook, Table 3: FISD Quote Requirements",
+    "page": "6",
+    "text": "$50,000 or more | 2 quotes & Best Value Form | TEC §44.031",
+    "link": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/5799/Fisd/c22ee1ff-4282-45d6-82a2-a36c063f6103/Purchasing-Department-Handbook-FY27-FINAL-09-15-2026.pdf?disposition=inline"
+   },
+   {
+    "topic": "Quotes",
+    "section": "Purchasing Department Handbook, Small Purchases",
+    "page": "6",
+    "text": "We must have at least two quotes or estimates for a purchase of $50,000 or more.",
+    "link": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/5799/Fisd/c22ee1ff-4282-45d6-82a2-a36c063f6103/Purchasing-Department-Handbook-FY27-FINAL-09-15-2026.pdf?disposition=inline"
+   },
+   {
+    "topic": "Quotes",
+    "section": "Purchasing Department Handbook, Quote Terminology",
+    "page": "7",
+    "text": "A purchase from a vendor on a competitive RFP satisfies quote requirements: no additional quote is needed.",
+    "link": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/5799/Fisd/c22ee1ff-4282-45d6-82a2-a36c063f6103/Purchasing-Department-Handbook-FY27-FINAL-09-15-2026.pdf?disposition=inline"
+   },
+   {
+    "topic": "Formal bid",
+    "section": "Purchasing Department Handbook, Large Purchases",
+    "page": "6",
+    "text": "Except as provided by TEC 44, Subchapter B, all district purchases of goods and services, except for the purchase of produce or vehicle fuel, valued at $100,000 or more in the aggregate for each 12-month period, shall be made by a method stated in TEC 44.031.",
+    "link": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/5799/Fisd/c22ee1ff-4282-45d6-82a2-a36c063f6103/Purchasing-Department-Handbook-FY27-FINAL-09-15-2026.pdf?disposition=inline"
+   },
+   {
+    "topic": "Formal bid",
+    "section": "Purchasing Department Handbook, End User Responsibilities",
+    "page": "20",
+    "text": "At $100,000 or more, the purchase must use a formal competitive method and be approved by the Board.",
+    "link": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/5799/Fisd/c22ee1ff-4282-45d6-82a2-a36c063f6103/Purchasing-Department-Handbook-FY27-FINAL-09-15-2026.pdf?disposition=inline"
+   },
+   {
+    "topic": "Who approves",
+    "section": "Purchasing Department Handbook, Additional Considerations",
+    "page": "7",
+    "text": "Contracts of $100,000 or more must be approved by the FISD Board of Trustees.",
+    "link": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/5799/Fisd/c22ee1ff-4282-45d6-82a2-a36c063f6103/Purchasing-Department-Handbook-FY27-FINAL-09-15-2026.pdf?disposition=inline"
+   },
+   {
+    "topic": "Who approves",
+    "section": "Purchasing Department Handbook, Board of Trustees Approval",
+    "page": "22",
+    "text": "This is in addition to the CH(LOCAL) requirement that contracts of $100,000 or more be approved by the Board.",
+    "link": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/5799/Fisd/c22ee1ff-4282-45d6-82a2-a36c063f6103/Purchasing-Department-Handbook-FY27-FINAL-09-15-2026.pdf?disposition=inline"
+   },
+   {
+    "topic": "Who approves",
+    "section": "Purchasing Department Handbook, Requisitions",
+    "page": "23",
+    "text": "Requisitions are routed to the principal or department head in eFin for review.",
+    "link": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/5799/Fisd/c22ee1ff-4282-45d6-82a2-a36c063f6103/Purchasing-Department-Handbook-FY27-FINAL-09-15-2026.pdf?disposition=inline"
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "Purchasing Department Handbook, Interlocal Agreements",
+    "page": "12",
+    "text": "We execute interlocal agreements for the purchase of goods and services directly from government units,",
+    "link": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/5799/Fisd/c22ee1ff-4282-45d6-82a2-a36c063f6103/Purchasing-Department-Handbook-FY27-FINAL-09-15-2026.pdf?disposition=inline"
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "Purchasing Department Handbook, Competition in Cooperative Purchases",
+    "page": "12",
+    "text": "Purchases through an EDGAR-compliant cooperative generally meet competitive bidding laws.",
+    "link": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/5799/Fisd/c22ee1ff-4282-45d6-82a2-a36c063f6103/Purchasing-Department-Handbook-FY27-FINAL-09-15-2026.pdf?disposition=inline"
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "Purchasing Department Handbook, Quotes",
+    "page": "7",
+    "text": "For a purchase from a vendor on an EDGAR-compliant purchasing cooperative, end users must still gather quotes to comply with Frisco ISD policies.",
+    "link": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/5799/Fisd/c22ee1ff-4282-45d6-82a2-a36c063f6103/Purchasing-Department-Handbook-FY27-FINAL-09-15-2026.pdf?disposition=inline"
+   },
+   {
+    "topic": "Exceptions",
+    "section": "Purchasing Department Handbook, Sole Source",
+    "page": "9",
+    "text": "Sole source purchases are non-competitive procurements allowing a single supplier to provide products or services to FISD, exempt from competitive procurement requirements under TEC 44.031.",
+    "link": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/5799/Fisd/c22ee1ff-4282-45d6-82a2-a36c063f6103/Purchasing-Department-Handbook-FY27-FINAL-09-15-2026.pdf?disposition=inline"
+   },
+   {
+    "topic": "Exceptions",
+    "section": "Purchasing Department Handbook, Non-Competitive Purchases",
+    "page": "7",
+    "text": "Generally, non-competitive purchases under FASRG 5.10 are limited to less than $100,000 in total over a 12-month period.",
+    "link": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/5799/Fisd/c22ee1ff-4282-45d6-82a2-a36c063f6103/Purchasing-Department-Handbook-FY27-FINAL-09-15-2026.pdf?disposition=inline"
+   },
+   {
+    "topic": "Federal money",
+    "section": "Purchasing Department Handbook, Quotes",
+    "page": "7",
+    "text": "Federal agencies, including the Department of ED, require districts receiving federal funds to have one set of purchasing policies, regardless of the funding source—federal, state, or local. All purchases must adhere to the same quote rules as those for federal funds.",
+    "link": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/5799/Fisd/c22ee1ff-4282-45d6-82a2-a36c063f6103/Purchasing-Department-Handbook-FY27-FINAL-09-15-2026.pdf?disposition=inline"
+   },
+   {
+    "topic": "Federal money",
+    "section": "Purchasing Department Handbook, Sole Source Procedure",
+    "page": "10",
+    "text": "For federal funds, affidavits are not accepted.",
+    "link": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/5799/Fisd/c22ee1ff-4282-45d6-82a2-a36c063f6103/Purchasing-Department-Handbook-FY27-FINAL-09-15-2026.pdf?disposition=inline"
+   }
+  ],
+  "not_found": [
+   "text of board policy CH (LOCAL)"
+  ],
+  "blocked": [
+   {
+    "link": "https://pol.tasb.org (Frisco ISD, policy CH (LOCAL); exact link not confirmed)",
+    "reason": "Host refuses automated reading. Optional: save it to confirm the $100,000 board approval."
+   }
+  ],
+  "read": [
+   {
+    "title": "Frisco ISD Purchasing Department Handbook",
+    "link": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/5799/Fisd/c22ee1ff-4282-45d6-82a2-a36c063f6103/Purchasing-Department-Handbook-FY27-FINAL-09-15-2026.pdf?disposition=inline",
+    "date": "September 15, 2026"
+   }
+  ]
+ },
+ {
+  "agency": "DART (Dallas Area Rapid Transit)",
+  "found": false,
+  "coops": "Yes: the board's August 26, 2025 agenda has an agreement with the co-op that runs BuyBoard. The conditions were not found.",
+  "doc_title": "DART Board of Directors agenda, August 26, 2025, as filed with the Dallas County Clerk (not the regulations)",
+  "doc_url": "https://www.dallascounty.org/Assets/uploads/docs/county-clerk/official-and-legal-notices/08-26-2025%20DART%20Board%20of%20Directors%20Meeting.pdf",
+  "doc_date": "August 26, 2025",
+  "note": "The limits are still not found. DART's meeting notices filed with the Dallas County Clerk are open, but they list only item titles. They show that the board was asked to change Chapters 1, 2, 4, 6, 7 and 9 of the Procurement Regulations on August 26, 2025, so a saved copy must be newer than that. Searches of federal transit reviews found only a civil rights review for DART. A warning: a \"DART Procurement Policy Rev 2025.6.12\" that comes up in searches belongs to the Des Moines, Iowa transit agency, not Dallas.",
+  "quotes": [
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "Consent item 6",
+    "page": "not numbered",
+    "text": "for a Cooperative Purchasing Program",
+    "link": "https://www.dallascounty.org/Assets/uploads/docs/county-clerk/official-and-legal-notices/08-26-2025%20DART%20Board%20of%20Directors%20Meeting.pdf"
+   },
+   {
+    "topic": "Formal bid",
+    "section": "Individual item 13",
+    "page": "not numbered",
+    "text": "Approval of Modifications to the DART Procurement Regulations – Chapters 1, 2, 4, 6, 7 and 9",
+    "link": "https://www.dallascounty.org/Assets/uploads/docs/county-clerk/official-and-legal-notices/08-26-2025%20DART%20Board%20of%20Directors%20Meeting.pdf"
+   }
+  ],
+  "not_found": [
+   "no-quote limit",
+   "quotes rule",
+   "formal bid limit",
+   "who approves",
+   "co-op conditions",
+   "exceptions",
+   "local preference",
+   "federal money rule"
+  ],
+  "blocked": [
+   {
+    "link": "https://www.dart.org/docs/default-source/procurement/dartprocurementregulations.pdf",
+    "reason": "The regulations. The site's robots file bars automated reading of this folder. Save the whole PDF and check that it includes the August 26, 2025 changes."
+   },
+   {
+    "link": "https://dartorgcmsblob.dart.org/prod/docs/default-source/about-dart/(item-13)-mod-to-dart-procurement-reg-1-2-4-6-7-9_board-presentation.pdf?sfvrsn=4b5fd71a_1",
+    "reason": "Board presentation on those changes, from the same library. Save the PDF."
+   }
+  ],
+  "read": [
+   {
+    "title": "DART Board of Directors agenda",
+    "link": "https://www.dallascounty.org/Assets/uploads/docs/county-clerk/official-and-legal-notices/08-26-2025%20DART%20Board%20of%20Directors%20Meeting.pdf",
+    "date": "August 26, 2025"
+   },
+   {
+    "title": "DART Board of Directors agenda",
+    "link": "https://www.dallascounty.org/Assets/uploads/docs/county-clerk/official-legal-notices/11-10-2026%20DART%20Board%20of%20Directors%20Agenda.pdf",
+    "date": "November 10, 2026"
+   }
+  ]
+ }
+]

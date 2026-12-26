@@ -1,0 +1,1785 @@
+[
+ {
+  "metro": "Denver",
+  "agency": "Denver Public Schools",
+  "type": "school district",
+  "county": "Denver",
+  "doc_title": "Strategic Sourcing page (summarizes Board Policy DJ)",
+  "doc_url": "https://financialservices.dpsk12.org/strategic-sourcing/",
+  "doc_date": "No date shown; stored copy, date unknown",
+  "doc_number": "Refers to Board Policy DJ",
+  "read_date": "2026-12-25",
+  "no_quote_limit": "Not found",
+  "quotes_rule": "Not found",
+  "formal_rule": "$250,000 or more: solicitation issued by the Strategic Sourcing team; formal bids posted at least 10 days",
+  "approver": "Contracts are signed by the Director of Strategic Sourcing or a district designee. Board approval level not found.",
+  "coops": "Member of the Cooperative Educational Purchasing Council (25 Front Range school districts). The page does not state the conditions for using co-op contracts.",
+  "exceptions": "Not found",
+  "local_preference": "Not found",
+  "federal_rule": "Only a debarment check on federally funded purchases; no dollar limits stated.",
+  "note": "The policy itself (DJ and its regulation) was not reachable: the district's policies page carries no readable text or links, and its board site refused the request. The page read may be an older copy, since the current purchasing page (financialservices.dpsk12.org/o/financialservices/page/purchasing) shows no rules at all. Treat the $250,000 figure as needing confirmation.",
+  "personal_info": false,
+  "quotes": [
+   {
+    "topic": "Formal bid",
+    "section": "Solicitations",
+    "page": "web page",
+    "text": "In accordance with Board of Education policy, solicitations are issued by the Strategic Sourcing team for the purchase of items costing $250,000 or more."
+   },
+   {
+    "topic": "Formal bid",
+    "section": "Solicitations",
+    "page": "web page",
+    "text": "In an effort to allow maximum access to users, formal bids will be posted a minimum of 10 days on the supplier portal."
+   },
+   {
+    "topic": "Who approves",
+    "section": "Contracts",
+    "page": "web page",
+    "text": "No merchandise may be shipped or any services performed without a district purchase order or contract signed by the Director of Strategic Sourcing or appropriate district designee."
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "Memberships",
+    "page": "web page",
+    "text": "We are also members of the Cooperative Educational Purchasing Council (CEPC), which is made up of 25 school districts along the Front Range."
+   },
+   {
+    "topic": "Federal money",
+    "section": "Vendors",
+    "page": "web page",
+    "text": "Any purchases conducted on a federally funded contract or grant shall be checked against a federal debarment list."
+   }
+  ],
+  "not_found": [
+   "Board Policy DJ and regulation",
+   "no_quote_limit",
+   "quotes_rule",
+   "board approval level",
+   "exceptions",
+   "local preference",
+   "federal dollar limits"
+  ],
+  "blocked": [
+   {
+    "link": "https://go.boarddocs.com/co/dpsk12/Board.nsf/Public",
+    "reason": "board site refused the request; a person can open Policies, section D"
+   },
+   {
+    "link": "https://www.dpsk12.org/page/policies",
+    "reason": "page loads without its policy list"
+   }
+  ]
+ },
+ {
+  "metro": "Denver",
+  "agency": "Jeffco Public Schools",
+  "type": "school district",
+  "county": "Jefferson",
+  "doc_title": "Doing Business with Jeffco Public Schools (vendor guide; Purchasing Procedures table)",
+  "doc_url": "https://resources.finalsite.net/images/v1703954868/jeffcopublicschoolsorg/wrogg2kfpvgkvidb6chv/doing-business-with-jeffco-public-schools.pdf",
+  "doc_date": "No date shown; the file address suggests it was uploaded around the end of December 2023",
+  "doc_number": "Summarizes board policies DJ and DJE",
+  "read_date": "2026-12-25",
+  "no_quote_limit": "Under $10,000: no quotes stated; up to $3,500 staff may choose the vendor and pay by purchasing card",
+  "quotes_rule": "$10,000 up to $50,000: Purchasing gets quotes from two or more vendors",
+  "formal_rule": "$50,000 and above: formal bid or request for proposal through Purchasing",
+  "approver": "Cabinet-level executive or designee at $100,000; Board of Education signs as well at $500,000 or above. The table skips $250,000 to $500,000.",
+  "coops": "Not addressed in the guide. Policies DJ and DJE, which would hold the rule, could not be read.",
+  "exceptions": "Only one stated: principals may deal with fundraising vendors without Purchasing.",
+  "local_preference": "Not found",
+  "federal_rule": "Not in the guide. The district's July 18, 2025 federal contract supplement still gives a $250,000 simplified acquisition threshold, below the federal figure now in force.",
+  "note": "A vendor guide, not the board policy. The guide says purchasing is governed by Board policies. The policies are linked from the Strategic Sourcing page but their host could not be read. The comparison with the current federal figure is background knowledge, not from the documents.",
+  "personal_info": false,
+  "quotes": [
+   {
+    "topic": "No quotes",
+    "section": "Purchasing Procedures",
+    "page": "not numbered",
+    "text": "P-card preferred method up to the cardholder's single transaction limit."
+   },
+   {
+    "topic": "No quotes",
+    "section": "Purchasing Procedures",
+    "page": "not numbered",
+    "text": "If there are no contracts in place, staff can select vendors."
+   },
+   {
+    "topic": "No quotes",
+    "section": "Purchasing Procedures",
+    "page": "not numbered",
+    "text": "Up to $3,500"
+   },
+   {
+    "topic": "Quotes",
+    "section": "Purchasing Procedures",
+    "page": "not numbered",
+    "text": "Purchasing is required to get quotes from 2 or more vendors on transactions valued between $10,000 and up to $50,000."
+   },
+   {
+    "topic": "Formal bid",
+    "section": "Purchasing Procedures",
+    "page": "not numbered",
+    "text": "$50,000 and above formal bids or requests for proposal will be issued through Purchasing."
+   },
+   {
+    "topic": "Who approves",
+    "section": "Purchasing Procedures, $100,000 up to $250,000",
+    "page": "not numbered",
+    "text": "A PO/Contract must be executed by the Cabinet Level Executive or designee."
+   },
+   {
+    "topic": "Who approves",
+    "section": "Purchasing Procedures, $500,000 or above",
+    "page": "not numbered",
+    "text": "PO/Contract must be executed by the Cabinet Level Executive or designee and the Board of Education."
+   },
+   {
+    "topic": "Exceptions",
+    "section": "Sales Calls",
+    "page": "not numbered",
+    "text": "Principals may contact fundraising vendors without any involvement from Purchasing."
+   },
+   {
+    "topic": "Federal money",
+    "section": "Federal Funding Provisions supplement (2025.07.18), 4.A",
+    "page": "2",
+    "text": "The simplified acquisitions threshold is $250,000"
+   }
+  ],
+  "not_found": [
+   "co-op purchasing rule",
+   "local preference",
+   "board policies DJ, DJE, DJG text"
+  ],
+  "blocked": [
+   {
+    "link": "https://jeffcopublicschools.community.diligentoneplatform.com/home/policies/policydoc/84883dcf-f641-468c-9ae6-50248c0992da",
+    "reason": "Policy DJ Procurement Procedures: host's robots file could not be read (tried twice), so not opened"
+   },
+   {
+    "link": "https://jeffcopublicschools.community.diligentoneplatform.com/home/policydoc/7b8a9367-1b3f-43a5-adce-d1176e9d275e",
+    "reason": "Policy DJE Bidding Procedures: same reason"
+   },
+   {
+    "link": "https://go.boarddocs.com/co/jeffco/Board.nsf/goto?id=30F4B1268B2C960285257331005EF41A&open=",
+    "reason": "Policy DJB Federal Procurement (older board site): request refused"
+   }
+  ]
+ },
+ {
+  "metro": "Denver",
+  "agency": "Douglas County School District",
+  "type": "school district",
+  "county": "Douglas",
+  "doc_title": "Board File DJ: District Purchasing (read with DJA Purchasing Authority and DJ-R Purchasing Procedures)",
+  "doc_url": "https://douglaspublic.ic-board.com/attachments/5e382bbf-ed0d-4868-ab43-5065f5d05d7f.pdf",
+  "doc_date": "DJ version read: revised August 20, 2019. The district's policy list shows a newer DJ dated January 24, 2023, which was not found. DJA revised September 4, 2019; DJ-R revised January 23, 2006.",
+  "doc_number": "DJ",
+  "read_date": "2026-12-25",
+  "no_quote_limit": "Up to $5,000: no competitive process",
+  "quotes_rule": "$5,001 to $10,000: one written quote. $10,001 to $50,000: three written quotes ($10,001 to $100,000 for construction, operation and maintenance).",
+  "formal_rule": "$50,001 and up: RFQ or RFP ($100,001 and up for construction, operation and maintenance)",
+  "approver": "Board of Education approves single contracts of $500,000 or more and any vendor whose yearly total reaches $500,000. Below that, the Director of Purchasing and budget holders.",
+  "coops": "Yes. Buying with federal, state and local governments, other school districts or approved cooperative purchasing organizations is a listed ground for skipping competition, when the superintendent or designee finds it in the district's best economic interest. No co-op is named.",
+  "exceptions": "Sole source, emergencies regardless of amount, and other deviations authorized by the Strategic Sourcing (SSCM) Director with documentation.",
+  "local_preference": "Tie-breaker only: if price and other factors are equal, the firm inside district boundaries gets the order.",
+  "federal_rule": "When federal funds pay for construction or operation and maintenance, the lower general ranges (RFQ/RFP from $50,001) apply. No separate federal limits stated.",
+  "note": "Confirm against the January 24, 2023 version before using the dollar limits. The aggregate-by-vendor board trigger matters for multi-school vendors.",
+  "personal_info": false,
+  "quotes": [
+   {
+    "topic": "No quotes",
+    "section": "General Competitive purchasing",
+    "page": "1",
+    "text": "Small purchases up to $5,000 shall be made in a commercially prudent manner but do not require a competitive process."
+   },
+   {
+    "topic": "Quotes",
+    "section": "General Competitive purchasing",
+    "page": "1",
+    "text": "$5,001 to $10,000 - Purchases in which the estimated total of goods or services falls within this range shall require one written quote."
+   },
+   {
+    "topic": "Quotes",
+    "section": "General Competitive purchasing",
+    "page": "1",
+    "text": "$10,001 to $50,000 - Purchases in which the estimated total of goods or services falls within this range shall require three written quotes."
+   },
+   {
+    "topic": "Quotes",
+    "section": "Construction/Operation and Maintenance purchasing",
+    "page": "2",
+    "text": "$10,001 to $100,000 - Purchases in which the estimated total of goods or services falls within this range shall require three written quotes."
+   },
+   {
+    "topic": "Formal bid",
+    "section": "General Competitive purchasing",
+    "page": "1",
+    "text": "$50,001 to $500,000 - Purchases in which the estimated total cost of the goods or services falls within this range shall require a formal competitive process (RFQ or RFP)."
+   },
+   {
+    "topic": "Formal bid",
+    "section": "Construction/Operation and Maintenance purchasing",
+    "page": "2",
+    "text": "$100,001 to $500,000 - Purchases in which the estimated total cost of the goods or services falls within this range shall require a formal competitive process (RFQ or RFP)."
+   },
+   {
+    "topic": "Who approves",
+    "section": "General Competitive purchasing",
+    "page": "1",
+    "text": "$500,000 and greater - In addition to the formal competitive process (RFQ or RFP), the Board shall approve all single contractual purchase obligations of $500,000 or greater, and all purchases with an aggregated annual amount payable to a single vendor of $500,000 or greater."
+   },
+   {
+    "topic": "Who approves",
+    "section": "DJA Purchasing Authority",
+    "page": "1",
+    "text": "This delegation is limited to goods and service contracts, construction contracts, and professional services contracts up to five hundred thousand dollars ($500,000)."
+   },
+   {
+    "topic": "Who approves",
+    "section": "DJA Purchasing Authority",
+    "page": "1",
+    "text": "All requests for payment, purchase requisitions and contracted agreements up to $500,000, must be approved by budget holders and the Director of Purchasing or designee."
+   },
+   {
+    "topic": "Who approves",
+    "section": "DJA Purchasing Authority",
+    "page": "1",
+    "text": "The Board shall specifically authorize all contract awards that exceed this delegated dollar threshold."
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "Sole source guideline 5",
+    "page": "3",
+    "text": "If purchases are made in cooperation with federal, state, other local government units, other school districts or other approved cooperative purchasing organizations when it is in the best economic interest of the district as determined by the superintendent or designee."
+   },
+   {
+    "topic": "Exceptions",
+    "section": "Sole source",
+    "page": "2",
+    "text": "Any deviation from competitive purchasing requirements must be authorized by the SSCM Director."
+   },
+   {
+    "topic": "Exceptions",
+    "section": "Emergency purchases",
+    "page": "3",
+    "text": "In the case of an emergency requiring the immediate purchase of goods or services, the employee managing the emergency shall have the authority to authorize the purchase of necessary goods or services in the open market regardless of the amount of the expenditure."
+   },
+   {
+    "topic": "Local preference",
+    "section": "Award",
+    "page": "3-4",
+    "text": "If two or more bidding firms are equal in price and other factors and one firm is located within the boundaries of the district, the local firm will receive the order."
+   },
+   {
+    "topic": "Federal money",
+    "section": "Construction/Operation and Maintenance purchasing",
+    "page": "2",
+    "text": "In the event that construction or operation and maintenance purchases are made using Federal Funds the General Competitive Purchasing guideline ranges above will apply."
+   }
+  ],
+  "not_found": [
+   "DJ District Purchasing, version dated January 24, 2023 (listed at https://www.dcsdk12.org/about/board-of-education/policies-and-resolutions without a link)",
+   "federal micro-purchase and simplified-acquisition limits"
+  ],
+  "blocked": []
+ },
+ {
+  "metro": "Denver",
+  "agency": "Cherry Creek School District",
+  "type": "school district",
+  "county": "Arapahoe",
+  "doc_title": "Purchasing Guide (Strategic Sourcing and Supplier Management)",
+  "doc_url": "https://www.cherrycreekschools.org/programs-and-services/purchasingstrategic-sourcing-and-supplier-management/strategic-sourcing-and-supplier-management/purchasing-guide",
+  "doc_date": "No revision date shown; page data gives February 23, 2026",
+  "doc_number": "",
+  "read_date": "2026-12-25",
+  "no_quote_limit": "Under $5,000: procurement card, quotes optional",
+  "quotes_rule": "Over $5,000: at least three competitive quotations",
+  "formal_rule": "Over $25,000: public Request for Proposals",
+  "approver": "Not found (board policies are on a site whose policy list could not be read).",
+  "coops": "Yes. The District reserves the right to join local and national cooperative bids instead of running its own. Member of CEPC and MAPO; often buys from State of Colorado price agreements and other school district, city, county and GSA bids.",
+  "exceptions": "Not addressed in the guide.",
+  "local_preference": "Not addressed in the guide.",
+  "federal_rule": "Not addressed in the guide.",
+  "note": "This is the purchasing office's guide, not the board policy. The board's DJ-series policies sit on Simbli eBoard, whose list page returned no policy text.",
+  "personal_info": false,
+  "quotes": [
+   {
+    "topic": "No quotes",
+    "section": "Solicitations",
+    "page": "web page",
+    "text": "Purchases under $5,000 are processed through a procurement card."
+   },
+   {
+    "topic": "No quotes",
+    "section": "Solicitations",
+    "page": "web page",
+    "text": "While competitive quotes may be obtained, they are not required."
+   },
+   {
+    "topic": "Quotes",
+    "section": "Solicitations",
+    "page": "web page",
+    "text": "Informal purchases over $5,000 are processed by soliciting at least three competitive quotations."
+   },
+   {
+    "topic": "Formal bid",
+    "section": "Solicitations",
+    "page": "web page",
+    "text": "Formal bids for purchase over $25,000 are processed by issuing public Requests for Proposals (RFPs)."
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "Cooperative Purchasing",
+    "page": "web page",
+    "text": "In an effort to achieve better pricing through quantity purchasing, Cherry Creek School District reserves the right to participate in cooperative bids with other local and national entities in lieu of initiating its own bid solicitation."
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "Cooperative Purchasing",
+    "page": "web page",
+    "text": "The District is a participating member of two cooperative purchasing groups: the Cooperative Educational Purchasing Council (CEPC) and the Colorado Front Range Multiple Assembly of Procurement Officials (MAPO)."
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "Cooperative Purchasing",
+    "page": "web page",
+    "text": "Additionally, the District frequently purchases from State of Colorado pricing agreements, as well as other school district, cities, counties and General Services (GSA), bids."
+   }
+  ],
+  "not_found": [
+   "approver",
+   "exceptions",
+   "local preference",
+   "federal rule",
+   "board policies DJ, DJA, DJB, DJE, DJG"
+  ],
+  "blocked": [
+   {
+    "link": "https://simbli.eboardsolutions.com/Policy/PolicyListing.aspx?S=36031898&ptid=muNUlKiR2jsXcslsh28JpBkiw==",
+    "reason": "page loads without its policy list; a person can open it and save the DJ-series policies"
+   }
+  ]
+ },
+ {
+  "metro": "Denver",
+  "agency": "Aurora Public Schools",
+  "type": "school district",
+  "county": "Arapahoe / Adams",
+  "doc_title": "DJB Purchasing Guidelines, with regulations DJB-1-R (Purchasing Guidelines) and DJB-2-R (Solicitation Guidelines)",
+  "doc_url": "https://cdnsm5-ss20.sharpschool.com/UserFiles/Servers/Server_3217444/File/policies/DJB.pdf",
+  "doc_date": "DJB revised May 2024; DJB-1-R and DJB-2-R revised July 2022",
+  "doc_number": "DJB, DJB-1-R, DJB-2-R",
+  "read_date": "2026-12-25",
+  "no_quote_limit": "Under $20,000: Purchasing buyer's discretion",
+  "quotes_rule": "$20,000 to $100,000: at least three informal price quotes or proposals",
+  "formal_rule": "Over $100,000: formal bid or proposal",
+  "approver": "Department leaders sign contracts up to $24,999; Division Chief $25,000 to $749,999; Board of Education approves first at $750,000 and over.",
+  "coops": "Yes, encouraged. Buying with federal, state and local governments, other school districts or named co-ops is exempt from solicitation when the Director of Materials Management finds it in the District's best economic interest. Named: Cooperative Education Purchasing Council, U.S. Communities, Western States Contracting Alliance, Multiple Assembly of Procurement Officials.",
+  "exceptions": "Sole source with the Director of Materials Management's approval; emergencies regardless of amount; utilities, insurance and other listed items.",
+  "local_preference": "No local-vendor preference. Out-of-state bidders from states that prefer their own get the same percentage disadvantage; Colorado labor must do at least 80 percent of the work on public works.",
+  "federal_rule": "No federal micro-purchase or simplified-acquisition limits found in the document.",
+  "note": "Reached from the district's policy page; the district's own link redirects to its web host's file server. The co-op names are dated: U.S. Communities became part of OMNIA Partners and Western States Contracting Alliance became NASPO ValuePoint (background knowledge, not in the document). The district also publishes separate Purchasing Guidelines on Google Docs, which could not be read.",
+  "personal_info": false,
+  "quotes": [
+   {
+    "topic": "No quotes",
+    "section": "DJB-2-R",
+    "page": "1",
+    "text": "Less than $20,000: This would be considered a small-dollar purchase that may be awarded at the Purchasing Department buyer’s discretion."
+   },
+   {
+    "topic": "Quotes",
+    "section": "DJB-2-R",
+    "page": "1",
+    "text": "Any procurement of goods or services exceeding $20,000 but not exceeding $100,000 may be awarded in accordance with informal procurement procedures."
+   },
+   {
+    "topic": "Quotes",
+    "section": "DJB-2-R",
+    "page": "2",
+    "text": "When conducting an informal procurement, the purchaser shall seek at least three informally solicited competitive price quotes or competitive proposals from prospective contractors."
+   },
+   {
+    "topic": "Formal bid",
+    "section": "DJB-2-R",
+    "page": "1",
+    "text": "Greater than $100,000: Formal bid/proposal."
+   },
+   {
+    "topic": "Who approves",
+    "section": "DJB, Signing Authority",
+    "page": "not numbered",
+    "text": "Department leaders, including the principal, director, program manager, or designee, can sign contracts up to $24,999."
+   },
+   {
+    "topic": "Who approves",
+    "section": "DJB, Signing Authority",
+    "page": "not numbered",
+    "text": "The Division Chief must sign any contract equal to or more than $25,000 up to $749,999."
+   },
+   {
+    "topic": "Who approves",
+    "section": "DJB, Signing Authority",
+    "page": "not numbered",
+    "text": "Any contract equal to or more than $750,000 requires board approval first"
+   },
+   {
+    "topic": "Who approves",
+    "section": "DJB-1-R, Purchase Authorization",
+    "page": "2",
+    "text": "$750,000 and over Purchase Order Must be approved by the board."
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "DJB-1-R",
+    "page": "1",
+    "text": "Cooperative purchasing with other school districts or governmental agencies is encouraged."
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "DJB-1-R, item 5",
+    "page": "4",
+    "text": "Purchases are made in cooperation with federal, state, other local government units, other school districts, the Cooperative Education Purchasing Council, U.S. communities, Western States Contracting Alliance or the Multiple Assembly of Procurement Officials when it is in the best economic interest of the District as determined by the Director of Materials Management."
+   },
+   {
+    "topic": "Exceptions",
+    "section": "DJB-1-R",
+    "page": "3",
+    "text": "The Director of Materials Management or designee is responsible for approval of requests for sole source purchases."
+   },
+   {
+    "topic": "Exceptions",
+    "section": "DJB-1-R",
+    "page": "5",
+    "text": "In the case of an emergency requiring the immediate purchase of goods or services, the employee managing the emergency shall have the authority to authorize the purchase of necessary goods or services in the open market regardless of the amount of the purchase."
+   },
+   {
+    "topic": "Local preference",
+    "section": "DJB-2-R, Resident Bidder Reciprocity",
+    "page": "3",
+    "text": "If a non-resident bidder is from a state that gives a preference to its own resident bidders, a comparable percentage disadvantage shall be applied to the bid."
+   },
+   {
+    "topic": "Local preference",
+    "section": "DJB-2-R",
+    "page": "3",
+    "text": "Colorado labor shall perform at least 80 percent of the work of each separate construction phase for any public works contract."
+   }
+  ],
+  "not_found": [
+   "federal micro-purchase and simplified-acquisition limits"
+  ],
+  "blocked": [
+   {
+    "link": "https://docs.google.com/document/d/1I08ex4fE7ZiWKRUG7VisDLdQWjFqNiRo2YhxdnabPD4/",
+    "reason": "Aurora 'Purchasing Guidelines': host's robots rules bar automated reading"
+   }
+  ]
+ },
+ {
+  "metro": "Denver",
+  "agency": "Adams 12 Five Star Schools",
+  "type": "school district",
+  "county": "Adams / Broomfield",
+  "doc_title": "District Policy 3320: Procurement Competition Requirements (read with Policy 3300: Procurement Policies)",
+  "doc_url": "https://www.adams12.org/our-district/search-policies/policies/~board/3000-business/post/3320-procurement-competition-requirements",
+  "doc_date": "Most recent adoption March 13, 2026; effective July 1, 2026",
+  "doc_number": "3320",
+  "read_date": "2026-12-25",
+  "no_quote_limit": "$15,000 or less: purchaser's discretion, unless a District contract already exists",
+  "quotes_rule": "Over $15,000 up to $350,000: informal bids, at least two proposals by email or other written means",
+  "formal_rule": "Over $350,000: at least three written or electronic proposals through formal bids, RFPs or competitive negotiation, run by Purchasing staff",
+  "approver": "No board approval level appears in Policy 3320 or 3300. Purchasing staff approve the solicitation; the CFO or Director of Supply Chain Management may waive bidding in an emergency; the Superintendent may waive for any reason in the District's best interest.",
+  "coops": "Yes. Purchases made cooperatively with the State of Colorado, local governments and national cooperatives are exempt from competitive bidding, but the exemption does not apply when grant funds are used. No co-op is named.",
+  "exceptions": "18 exemptions (none apply to grant funds), including co-op buys, government-to-government purchases, single source, publications, utilities, professional services, proprietary maintenance and board-approved curriculum. Emergency waiver by CFO or Director; over $350,000 the CFO notifies the Superintendent. General waiver by the Superintendent.",
+  "local_preference": "None in the policy.",
+  "federal_rule": "No federal dollar limits in this policy; it says only that the bidding exemptions do not apply when grant funds are used.",
+  "note": "Newest policy in this set, in force since July 1, 2026. Section numbering skips 1.4. The formal-bid line ($350,000) equals the federal simplified acquisition threshold in effect since October 2025; the policy itself does not draw that link. The grant-fund carve-out means co-op buys with grant money need a competition of their own under this policy.",
+  "personal_info": false,
+  "quotes": [
+   {
+    "topic": "No quotes",
+    "section": "1.1",
+    "page": "web page",
+    "text": "Procurement of goods and services with a total amount of $15,000 or less is at the discretion of the purchaser to determine the best and appropriate method for purchase, unless a District contract has been established for the good or service."
+   },
+   {
+    "topic": "Quotes",
+    "section": "1.2",
+    "page": "web page",
+    "text": "For amounts exceeding $15,000 up to $350,000, an informal bid procedure may be followed and proposals may be received via email or other written means provided that at least two (2) proposals are obtained."
+   },
+   {
+    "topic": "Formal bid",
+    "section": "1.3",
+    "page": "web page",
+    "text": "Procurement of goods or services with a total amount greater than $350,000 requires:"
+   },
+   {
+    "topic": "Formal bid",
+    "section": "1.3.1",
+    "page": "web page",
+    "text": "A minimum of three (3) written or electronically submitted proposals that may be solicited by formal bids, multi-step formal bids, life-cycle cost bids, requests for proposal and competitive negotiations; and"
+   },
+   {
+    "topic": "Formal bid",
+    "section": "1.7",
+    "page": "web page",
+    "text": "Formal solicitation processes shall be conducted by Purchasing staff in cooperation with the requesting school or department(s)."
+   },
+   {
+    "topic": "Who approves",
+    "section": "1.3.2",
+    "page": "web page",
+    "text": "Development or approval of the request for proposals by an Assistant Buyer, Buyer(s), Senior Buyer(s), Bond Contract Administrator or Director of Supply Chain Management prior to submission of the request to the vendors."
+   },
+   {
+    "topic": "Who approves",
+    "section": "4.0",
+    "page": "web page",
+    "text": "If the total value of the transaction exceeds $350,000, the CFO shall notify the Superintendent as to the circumstances of the policy waiver as soon as reasonably possible."
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "3.0",
+    "page": "web page",
+    "text": "Exemptions. The following items are exempted from the District’s competitive bidding requirements (these exemptions do not apply if using grant funds):"
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "3.1",
+    "page": "web page",
+    "text": "Purchases made cooperatively with other units of government, including the State of Colorado and local governments, and National Cooperatives."
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "3.2",
+    "page": "web page",
+    "text": "Purchases and/or sales between the District and federal, state or other governmental agencies."
+   },
+   {
+    "topic": "Exceptions",
+    "section": "3.3",
+    "page": "web page",
+    "text": "Supplies, equipment or services which are necessary for District operations and which the CFO reasonably determines may be timely obtained only from a single source."
+   },
+   {
+    "topic": "Exceptions",
+    "section": "3.8",
+    "page": "web page",
+    "text": "Professional services per Colorado revised statute 22-32-109(1)(b)."
+   },
+   {
+    "topic": "Exceptions",
+    "section": "4.0",
+    "page": "web page",
+    "text": "Emergency Waiver. In the event of emergency, or to protect assets of the District, the CFO or Director of Supply Chain Management may waive the requirements of this policy."
+   },
+   {
+    "topic": "Exceptions",
+    "section": "5.0",
+    "page": "web page",
+    "text": "General Waiver. Subject to prior approval by the Superintendent, these bidding procedures may be waived for any reason which the Superintendent deems to be in the best interests of the District and consistent with law."
+   },
+   {
+    "topic": "Federal money",
+    "section": "3.0",
+    "page": "web page",
+    "text": "(these exemptions do not apply if using grant funds)"
+   }
+  ],
+  "not_found": [
+   "board approval level",
+   "local preference (none stated)",
+   "federal micro-purchase and simplified-acquisition limits"
+  ],
+  "blocked": []
+ },
+ {
+  "metro": "Denver",
+  "agency": "School District 27J",
+  "type": "school district",
+  "county": "Adams / Weld / Broomfield",
+  "doc_title": "Bidding Requirements: DJE (read with DJE-R Bidding Vendors, DJG-R Support of Local Community Businesses, DJ-DJA Purchasing Authority, DJB-R, FED-R, and governance Policy 3.E)",
+  "doc_url": "https://www.sd27j.org/policy-details/~board/district-policies/post/bidding-requirements-dje",
+  "doc_date": "DJE, DJE-R, DJG-R and DJB-R revised February 10, 2014; DJ-DJA revised May 29, 2014; Policy 3.E revised August 23, 2023",
+  "doc_number": "DJE",
+  "read_date": "2026-12-25",
+  "no_quote_limit": "$10,000 under DJE; the companion regulation DJE-R says $5,000 (the two do not match)",
+  "quotes_rule": "DJE: over $10,000 and under $20,000, at least three written, faxed or oral quotes whenever feasible. DJE-R: $5,000 to $10,000.",
+  "formal_rule": "DJE: written bids on single-item purchases over $20,000. DJE-R says over $5,000. Policy 3.E (2023) also uses $20,000 for a fair vendor bidding process.",
+  "approver": "Superintendent or designee. No board approval level for ordinary purchases was found; staff may award capital construction contracts within project budgets the Superintendent set.",
+  "coops": "Not addressed in DJE, DJE-R, DJ-DJA, DJB-R or DJG-R as read. No co-op is named.",
+  "exceptions": "Bidding may be waived when time is of the essence; single-source items may be negotiated.",
+  "local_preference": "Yes. Local community businesses get a 2% weight in formal acquisitions (over $20,000), ties go to the local vendor, and local vendors are the customary choice under $20,000.",
+  "federal_rule": "No federal dollar limits found; the district's policy list shows no federal procurement policy.",
+  "note": "The only explicit local price weight found in this set. DJE and DJE-R were revised the same day in 2014 but carry different dollar limits, so ask the district which one it applies. DJE-R still describes sealed envelopes, while the procurement page says solicitations run on BidNet Direct.",
+  "personal_info": false,
+  "quotes": [
+   {
+    "topic": "No quotes",
+    "section": "DJE",
+    "page": "web page",
+    "text": "Purchases valued at less than $20,000 but more than $10,000 shall be based upon at least three (3) written, faxed or oral quotations whenever feasible."
+   },
+   {
+    "topic": "Quotes",
+    "section": "DJE-R",
+    "page": "web page",
+    "text": "Purchases valued at less than $10,000 but more than $5,000 shall be based upon at least three (3) written, faxed or oral quotations whenever feasible."
+   },
+   {
+    "topic": "Formal bid",
+    "section": "DJE",
+    "page": "web page",
+    "text": "School and department administration as authorized by Superintendent policy shall secure written bids on all single item purchases exceeding $20,000 and on all other purchases of supplies, equipment and projects when in the best interests of the district."
+   },
+   {
+    "topic": "Formal bid",
+    "section": "DJE-R",
+    "page": "web page",
+    "text": "School and department administration as authorized by Superintendent and policy shall secure written bids on all single item purchases exceeding $5,000 and on all other purchases of supplies, equipment and projects when in the best interests of the district."
+   },
+   {
+    "topic": "Formal bid",
+    "section": "Policy 3.E, item 5",
+    "page": "web page",
+    "text": "Allow the purchase, disposal, or lease of real estate or personal property valued at more than $20,000 without having obtained comparative prices through a fair vendor bidding process with supporting documentation."
+   },
+   {
+    "topic": "Who approves",
+    "section": "DJ-DJA",
+    "page": "web page",
+    "text": "Design and/or construction contract awards shall be recommended to and then approved by the Superintendent or their designee."
+   },
+   {
+    "topic": "Who approves",
+    "section": "FED-R",
+    "page": "web page",
+    "text": "Staff is authorized to negotiate, execute and award contracts for expenditures for capital construction projects provided the funding for all such awards and or contracts are available within project budgets previously established by the Superintendent."
+   },
+   {
+    "topic": "Exceptions",
+    "section": "DJE",
+    "page": "web page",
+    "text": "When time is of the essence, bid procedures may be waived provided prudent measures are taken to obtain the best price available under the circumstances (phone, quotations, etc.)"
+   },
+   {
+    "topic": "Exceptions",
+    "section": "DJE",
+    "page": "web page",
+    "text": "In the case of items available only from one source, purchases may be made based on negotiations with that source."
+   },
+   {
+    "topic": "Local preference",
+    "section": "DJG-R",
+    "page": "web page",
+    "text": "Award of formal acquisitions will be made to the bidder which is most qualified, responsive and responsible at the lowest cost, and the District will give local community businesses a weight of 2%."
+   },
+   {
+    "topic": "Local preference",
+    "section": "DJG-R",
+    "page": "web page",
+    "text": "All factors considered, in the event of tie bids, award will be make to the local vendor."
+   },
+   {
+    "topic": "Local preference",
+    "section": "DJG-R",
+    "page": "web page",
+    "text": "Therefore, it will be the customary, but not exclusive, practice of the District to utilize local community vendors for simplified procurements as long as the vendor can provide goods and services of the designated type and quality at a fair and reasonable price."
+   }
+  ],
+  "not_found": [
+   "co-op purchasing rule",
+   "board approval level",
+   "federal micro-purchase and simplified-acquisition limits"
+  ],
+  "blocked": [
+   {
+    "link": "https://www.sd27j.org/departments/finances/procurement/sole-source",
+    "reason": "disallowed by the site's robots file"
+   }
+  ]
+ },
+ {
+  "metro": "Denver",
+  "agency": "Littleton Public Schools",
+  "type": "school district",
+  "county": "Arapahoe",
+  "doc_title": "Purchasing/Warehouse page",
+  "doc_url": "https://lpscom.littletonpublicschools.net/purchasing-warehouse",
+  "doc_date": "No date shown; stored copy, date unknown",
+  "doc_number": "",
+  "read_date": "2026-12-25",
+  "no_quote_limit": "Not found (purchasing cards are generally limited to $1,000 a purchase)",
+  "quotes_rule": "Not found",
+  "formal_rule": "No dollar limit found; the page says formal construction bids are advertised",
+  "approver": "Not found",
+  "coops": "Yes. Member of the Cooperative Educational Purchasing Council (CEPC); also buys from price agreements with MAPO and the State of Colorado. Conditions not stated.",
+  "exceptions": "Not found",
+  "local_preference": "Not found",
+  "federal_rule": "Not found",
+  "note": "A vendor information page, possibly from the district's older site, not the board policy. Two searches of the district's site did not find policies DJ, DJB or DJE.",
+  "personal_info": false,
+  "quotes": [
+   {
+    "topic": "No quotes",
+    "section": "Procurement card",
+    "page": "web page",
+    "text": "Generally, purchases on a card are limited to $1,000 for a single purchase."
+   },
+   {
+    "topic": "Formal bid",
+    "section": "Purchasing",
+    "page": "web page",
+    "text": "Formal construction bids are advertised, not solicited as a result of registration on our bidder's list."
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "Cooperative Purchasing",
+    "page": "web page",
+    "text": "Littleton Public Schools is a member of the Cooperative Educational Purchasing Council (CEPC) comprised of K–12 school districts along Colorado's front range."
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "Cooperative Purchasing",
+    "page": "web page",
+    "text": "We also purchase from other price agreements with Multiple Assembly of Procurement Officials (MAPO) and the  State of Colorado."
+   }
+  ],
+  "not_found": [
+   "board policies DJ, DJA, DJB, DJE, DJG",
+   "quotes_rule",
+   "formal bid dollar limit",
+   "approver",
+   "exceptions",
+   "local preference",
+   "federal rule"
+  ],
+  "blocked": []
+ },
+ {
+  "metro": "Denver",
+  "agency": "Regional Transportation District (RTD)",
+  "type": "transit",
+  "county": "Denver metro (8 counties)",
+  "doc_title": "Resolution No. 10, Series of 2022: Amended and Restated Delegation of Authority and Competitive Selection",
+  "doc_url": "https://cdn.rtd-denver.com/image/upload/v1727116932/2022-010_Amended_and_Restated_Delegation_of_Authority_and_Competative_Selection_kmwjh9.pdf",
+  "doc_date": "2022 (adoption line is blank; '25th October' appears on page 6). RTD's 2027 Fiscal Policy, effective January 1, 2027, still cites it.",
+  "doc_number": "Resolution No. 10, Series of 2022",
+  "read_date": "2026-12-25",
+  "no_quote_limit": "Not in this resolution; the detail is in RTD's Procurement Standards Manual, not found",
+  "quotes_rule": "$250,000 or less: may be bought competitively by contacting two or more qualified vendors and documenting their offers",
+  "formal_rule": "Over $250,000: must be competitively procured and, where appropriate, formally advertised",
+  "approver": "General Manager and CEO up to $2,000,000 within budget, and routine operating needs (fuel, utilities, parts, software and similar) at any amount. RTD Board above $2,000,000 and for listed exclusions such as lobbying, audit, transit security and major studies.",
+  "coops": "Not mentioned. Intergovernmental agreements count as contracts and follow the same $2,000,000 board line.",
+  "exceptions": "Sole source over $250,000 only on an exceptional, fully documented basis under the Procurement Standards Manual. Change orders up to 25% of the contract and not over $2,000,000 need no board vote.",
+  "local_preference": "Not mentioned.",
+  "federal_rule": "Not in this resolution. RTD is an FTA grantee and handles federal limits in its Procurement Standards Manual (not found).",
+  "note": "Key point for technology sellers: computer hardware, software and support count as routine procurement the General Manager can approve at any amount, and those routine items are also carved out of the limit on sole-source buys over $250,000. A 2015 board study session gave older limits ($3,000 micro-purchase, $100,000 sealed bid); those are out of date and are not used here.",
+  "personal_info": true,
+  "quotes": [
+   {
+    "topic": "Quotes",
+    "section": "Section D(2)",
+    "page": "4",
+    "text": "Purchase requisitions for goods and/or services cumulatively estimated to be less than or equal to $250,000 may be competitively procured by contacting a minimum of two or more qualified vendors or suppliers, and documenting and evaluating their offers prior to the award of a Contract; and"
+   },
+   {
+    "topic": "Formal bid",
+    "section": "Section D(1)",
+    "page": "3-4",
+    "text": "Purchase requisitions for goods and/or services cumulatively estimated to exceed $250,000 shall be competitively procured and, where appropriate, formally advertised, with bids and proposals submitted in writing or electronically."
+   },
+   {
+    "topic": "Who approves",
+    "section": "Section B(2)",
+    "page": "3",
+    "text": "Routine procurements, regardless of amount, for the following operational needs: electricity; water; natural gas; snow removal; vehicle fuel; engine oil and lubricants; tire leasing and maintenance; parts for buses, rail, and facilities; maintenance and repairs for public, administrative, and maintenance facilities; maintenance and repairs for rail infrastructure; custodial services; bridge inspections; street improvements to move bus stops and improve sidewalk connectivity; printing; insurance premiums; and computer hardware, software, and related support services;"
+   },
+   {
+    "topic": "Who approves",
+    "section": "Section B(4)",
+    "page": "3",
+    "text": "Contracts resulting from a formal request for proposals, provided the most responsive and responsible proposal does not exceed $2,000,000 and is within the amount budgeted;"
+   },
+   {
+    "topic": "Who approves",
+    "section": "Section B(5)",
+    "page": "3",
+    "text": "All other Contracts up to $2,000,000;"
+   },
+   {
+    "topic": "Who approves",
+    "section": "Section C",
+    "page": "3",
+    "text": "All Contracts, Contract amendments, and change orders in excess of the amounts set forth above and all Exclusions, shall be submitted to the Board for authorization."
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "Section A",
+    "page": "2",
+    "text": "“Contract” includes any legally binding agreement or purchase order between RTD and one or more other parties, including but not limited to contracts for goods and/or services; intergovernmental agreements; grant and subrecipient agreements for federal, state, or local funds; real property agreements; and revenue agreements including advertising, naming rights, and in-kind service exchanges."
+   },
+   {
+    "topic": "Exceptions",
+    "section": "Section D(3)",
+    "page": "4",
+    "text": "Sole-source procurements of more than $250,000 for goods and/or services other than those described in Section B. (2) shall be allowed only on an exceptional and fully documented basis, and all sole source procurements must meet the circumstances specified in RTD’s Procurement Standards Manual."
+   },
+   {
+    "topic": "Exceptions",
+    "section": "Section B(6)",
+    "page": "3",
+    "text": "Contract amendments and change orders, as may be necessary from time to time not to exceed a cumulative total of 25% of the original Contract amount, provided such amount does not exceed $2,000,000."
+   }
+  ],
+  "not_found": [
+   "RTD Procurement Standards Manual (co-op rules, micro-purchase limit, federal limits)",
+   "local preference"
+  ],
+  "blocked": []
+ },
+ {
+  "metro": "Denver",
+  "agency": "Denver Water",
+  "type": "water",
+  "county": "Denver",
+  "doc_title": "Bid & Contract Opportunities page",
+  "doc_url": "https://www.denverwater.org/contractors/bid-and-contract-opportunities",
+  "doc_date": "No date shown; page copy from December 23, 2026",
+  "doc_number": "",
+  "read_date": "2026-12-25",
+  "no_quote_limit": "Not found",
+  "quotes_rule": "Not found",
+  "formal_rule": "$250,000 or greater: formal competitive process",
+  "approver": "The Board of Water Commissioners approves contracts above a signing-authority limit that its agendas mention but do not state.",
+  "coops": "Not found",
+  "exceptions": "Not found",
+  "local_preference": "Not found",
+  "federal_rule": "Not found",
+  "note": "Denver Water does not appear to publish its procurement policy. Its Operating Rules (last amended October 28, 2026) are about water service and were found to hold no purchasing section in the parts read. Board agendas show contracts as small as $126,000 going to the Board (January 22, 2025 minutes), but the rule behind that is not stated.",
+  "personal_info": false,
+  "quotes": [
+   {
+    "topic": "Formal bid",
+    "section": "Purchasing",
+    "page": "web page",
+    "text": "Purchases valued at $250,000 or greater undergo a formal competitive process."
+   },
+   {
+    "topic": "Who approves",
+    "section": "Board agenda December 4, 2024, item II-A-6",
+    "page": "1 of item",
+    "text": "All contracts and amendments will be presented to the Board for approval per signing authority requirements."
+   },
+   {
+    "topic": "Who approves",
+    "section": "Board minutes January 22, 2025",
+    "page": "4",
+    "text": "for a total contract amount not to exceed $126,000."
+   }
+  ],
+  "not_found": [
+   "procurement policy",
+   "no_quote_limit",
+   "quotes_rule",
+   "CEO/Manager signing limit",
+   "co-op purchasing rule",
+   "exceptions",
+   "local preference",
+   "federal rule"
+  ],
+  "blocked": [
+   {
+    "link": "https://www.denverwater.org/sites/default/files/operating-rules-revisions-clean.pdf",
+    "reason": "file returned an error"
+   }
+  ]
+ },
+ {
+  "metro": "Denver",
+  "agency": "Metro Water Recovery",
+  "type": "water",
+  "county": "Denver metro (wastewater)",
+  "doc_title": "Board of Directors minutes, November 18, 2025 (cites the Purchasing and Contracts Policy, which is not published)",
+  "doc_url": "https://www.metrowaterrecovery.com/wp-content/uploads/2025/12/November-18-2025.pdf",
+  "doc_date": "November 18, 2025",
+  "doc_number": "",
+  "read_date": "2026-12-25",
+  "no_quote_limit": "Not found",
+  "quotes_rule": "Not found",
+  "formal_rule": "Not found",
+  "approver": "The minutes show the Chief Executive Officer's contracting authority at $500,000, raised to $1 million for amendments and change orders on one project only. Construction work authorizations go to the Board under the Purchasing and Contracts Policy.",
+  "coops": "Not found",
+  "exceptions": "Not found",
+  "local_preference": "Not found",
+  "federal_rule": "Not found",
+  "note": "The policy itself was not found after three searches of the site and a read of the 2027 budget (first 100,000 characters) and three sets of minutes. Ask the authority for its Purchasing and Contracts Policy.",
+  "personal_info": true,
+  "quotes": [
+   {
+    "topic": "Who approves",
+    "section": "Item 7.b",
+    "page": "4",
+    "text": "(5) increase the Chief Executive Officer’s contracting and expenditure authority from $500,000 to $1 million"
+   },
+   {
+    "topic": "Who approves",
+    "section": "Item 7.b",
+    "page": "4",
+    "text": "for amendments and change orders for this Project only"
+   },
+   {
+    "topic": "Who approves",
+    "section": "Minutes of April 21, 2026, item 6.a",
+    "page": "4",
+    "text": "Metro's Purchasing and Contracts Policy requires the Board of Directors to approve a Work Authorization"
+   }
+  ],
+  "not_found": [
+   "Purchasing and Contracts Policy",
+   "no_quote_limit",
+   "quotes_rule",
+   "formal_rule",
+   "co-op purchasing rule",
+   "exceptions",
+   "local preference",
+   "federal rule"
+  ],
+  "blocked": []
+ },
+ {
+  "metro": "Denver",
+  "agency": "Denver Regional Council of Governments (DRCOG)",
+  "type": "other",
+  "county": "Denver metro",
+  "doc_title": "DRCOG Fiscal Policy: Purchasing Policy and Bid Processes",
+  "doc_url": "https://cognizance.drcog.org/sites/default/files/resources/AAF-POLICY-FISCAL-23-02-27-V1.pdf",
+  "doc_date": "October 2022 (file dated February 27, 2023); limits confirmed by a January 15, 2025 procurement presentation to the board's finance committee",
+  "doc_number": "AAF-POLICY-FISCAL",
+  "read_date": "2026-12-25",
+  "no_quote_limit": "Up to $4,999: purchase request, no bids",
+  "quotes_rule": "$5,000 to $49,999: at least three informal bids",
+  "formal_rule": "$50,000 and up: RFB, RFQ or RFP posted on BidNet Direct",
+  "approver": "Executive Director for everything over $5,000. The board's Finance and Budget Committee must authorize anything over $75,000.",
+  "coops": "Vendors on the State of Colorado's approved vendor list may be used in place of bidding. The document names no other co-op and does not use the word 'cooperative'.",
+  "exceptions": "Sole source when one vendor can meet the need, approved by the finance director and Executive Director; not allowed where federal or state funding rules require competition.",
+  "local_preference": "Not found",
+  "federal_rule": "No federal micro-purchase or simplified-acquisition limits in the document; it only warns that grants and funding agencies may add rules.",
+  "note": "A regional council with a low committee line: $75,000 is far below the area's cities and RTD. Relevant if DRCOG were ever to act as lead agency for a regional contract.",
+  "personal_info": true,
+  "quotes": [
+   {
+    "topic": "Quotes",
+    "section": "Section I",
+    "page": "7",
+    "text": "Purchases $5,000 to $49,999 must be accompanied by a minimum of three informal bids (e.g., price comparisons)."
+   },
+   {
+    "topic": "No quotes",
+    "section": "Table of DRCOG Purchasing Guidelines",
+    "page": "4",
+    "text": "Up to $4,999"
+   },
+   {
+    "topic": "Formal bid",
+    "section": "Section I",
+    "page": "12",
+    "text": "Typically, all purchases of $50,000 and more must be open for competitive bidding and posted on www.bidnetdirect.com."
+   },
+   {
+    "topic": "Who approves",
+    "section": "Section I",
+    "page": "7",
+    "text": "All purchases over $ 5,000 require the approval of the ED even if they are in the approved budget."
+   },
+   {
+    "topic": "Who approves",
+    "section": "Section II",
+    "page": "16",
+    "text": "If a purchase is over $75,000, Finance and Budget Committee authorization is required."
+   },
+   {
+    "topic": "Who approves",
+    "section": "Procurement presentation, January 15, 2025 (drcog.org), Thresholds",
+    "page": "not numbered",
+    "text": "Purchases over $75,000 Finance & Budget Approval"
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "Section I",
+    "page": "13",
+    "text": "Vendors on the State of Colorado's approved vendor list may be utilized in lieu of bidding, since the State has already performed the bidding process"
+   },
+   {
+    "topic": "Exceptions",
+    "section": "Section I",
+    "page": "13",
+    "text": "Sole source procurements are allowed when only one vendor can provide a good/service which meets the needs of DRCOG."
+   },
+   {
+    "topic": "Exceptions",
+    "section": "Section I",
+    "page": "13",
+    "text": "The DDAF and ED must approve any sole source purchasing request."
+   },
+   {
+    "topic": "Federal money",
+    "section": "Section II",
+    "page": "14",
+    "text": "Each grant may stipulate other State or local regulations."
+   }
+  ],
+  "not_found": [
+   "local preference",
+   "emergency purchases",
+   "federal micro-purchase and simplified-acquisition limits"
+  ],
+  "blocked": []
+ },
+ {
+  "metro": "Denver",
+  "agency": "South Metro Fire Rescue",
+  "type": "special district",
+  "county": "Arapahoe / Douglas / Jefferson",
+  "doc_title": "Resolution No. 2025-13 Delegating Authority to the Fire Chief to Expend Funds and Execute Contracts (read with Restated Bylaws, Section 15)",
+  "doc_url": "https://www.southmetro.org/files/9c3fb7ea8/11:17:25+Special+Meeting+Packet.pdf",
+  "doc_date": "November 17, 2025 (on the approved consent agenda); bylaws version of November 10, 2025",
+  "doc_number": "Resolution No. 2025-13",
+  "read_date": "2026-12-25",
+  "no_quote_limit": "Not found",
+  "quotes_rule": "Not found",
+  "formal_rule": "Construction of $120,000 or more in District funds: published notice for bids (state law limit, adjusted every five years). Limit for goods and services not found.",
+  "approver": "Fire Chief up to $500,000 per transaction for budgeted spending and $100,000 for unbudgeted spending or any construction project. Board above that.",
+  "coops": "Not found",
+  "exceptions": "Integrated project delivery allowed for construction after a Board finding and a published RFQ or RFP.",
+  "local_preference": "Not found",
+  "federal_rule": "Not found",
+  "note": "The resolution replaced a 2018 version. The bylaws point to separate purchasing policies, which were not found on the site.",
+  "personal_info": true,
+  "quotes": [
+   {
+    "topic": "Formal bid",
+    "section": "Restated Bylaws, Section 15",
+    "page": "19-20",
+    "text": "Except in cases in which the District will receive aid from a government agency, a notice shall be published for bids on all construction contracts for work, materials, or both, involving an expense of one-hundred and twenty thousand dollars ($120,000) or more of District funds; such amount to be adjusted every five (5) years for inflation as prescribed by § 32-1-1001(1)(d), C.R.S."
+   },
+   {
+    "topic": "Who approves",
+    "section": "Resolution 2025-13, Section 1(a)",
+    "page": "not numbered",
+    "text": "$500,000 per transaction for expenditures that have been specifically budgeted and appropriated within the total expenditures that are budgeted and appropriated in the General Fund, Building Rental Fund, and Capital Improvement Fund, not including construction projects;"
+   },
+   {
+    "topic": "Who approves",
+    "section": "Resolution 2025-13, Section 1(b)",
+    "page": "not numbered",
+    "text": "$100,000 per transaction for expenditures that have not been specifically budgeted and appropriated, but which are within the total expenditures that are budgeted and appropriated in the General Fund, Building Rental Fund, and Capital Improvement Fund, not including construction projects;"
+   },
+   {
+    "topic": "Who approves",
+    "section": "Resolution 2025-13, Section 1(c)",
+    "page": "not numbered",
+    "text": "$100,000 per transaction for construction projects, whether specifically budgeted or not, but which are within the total expenditures that are budgeted and appropriated in the General Fund, Building Rental Fund, or the Capital improvement Fund."
+   },
+   {
+    "topic": "Exceptions",
+    "section": "Restated Bylaws, Section 15",
+    "page": "20",
+    "text": "Notwithstanding the foregoing, the District may award an integrated project delivery contract pursuant to § 32-1-1801, et seq., C.R.S. upon (i) the determination of the Board that integrated project delivery represents a timely or cost-effective alternative for a project; (ii) publication of a request for qualifications and/or request for proposals; and (iii) compliance with Part 18 of Article 1, Title 32, C.R.S."
+   }
+  ],
+  "not_found": [
+   "purchasing policy for goods and services",
+   "no_quote_limit",
+   "quotes_rule",
+   "co-op purchasing rule",
+   "local preference",
+   "federal rule"
+  ],
+  "blocked": []
+ },
+ {
+  "metro": "Denver",
+  "agency": "West Metro Fire Protection District",
+  "type": "special district",
+  "county": "Jefferson / Douglas",
+  "doc_title": "2027 Proposed Budget, Summary of Policies (names Procurement and Purchasing policy B-2502)",
+  "doc_url": "https://www.westmetrofire.org/files/22f573976/WMFR+2027+Proposed+Budget.pdf",
+  "doc_date": "2027 budget (2026)",
+  "doc_number": "Policy B-2502",
+  "read_date": "2026-12-25",
+  "no_quote_limit": "Not found",
+  "quotes_rule": "Not found",
+  "formal_rule": "Not found",
+  "approver": "Not found",
+  "coops": "Not found",
+  "exceptions": "Not found",
+  "local_preference": "Not found",
+  "federal_rule": "Not found",
+  "note": "Only a one-line summary of the policy is public. Three searches of the site and the governance page did not turn up B-2502 itself. Ask the district for it.",
+  "personal_info": true,
+  "quotes": [
+   {
+    "topic": "Formal bid",
+    "section": "Summary of Policies, B-2502",
+    "page": "8",
+    "text": "The District will follow regulations and established procedures for acquiring goods and services in a fair, transparent, and cost-effective manner."
+   }
+  ],
+  "not_found": [
+   "Policy B-2502 full text and every limit in it"
+  ],
+  "blocked": []
+ },
+ {
+  "metro": "Denver",
+  "agency": "Mile High Flood District (Urban Drainage)",
+  "type": "special district",
+  "county": "Denver metro (7 counties)",
+  "doc_title": "Prequalified Contractor Information Sheet",
+  "doc_url": "https://www.mhfd.org/files/92bff9bfa/Prequalified+Contractor+Information+Sheet.pdf",
+  "doc_date": "No issue date; 2026 cycle (submissions due April 9, 2026)",
+  "doc_number": "",
+  "read_date": "2026-12-25",
+  "no_quote_limit": "Not found",
+  "quotes_rule": "Not found",
+  "formal_rule": "No bid limit found. Stream construction is awarded from a prequalified list: under $1,200,000 to any Category I or II contractor; $1,200,000 to $3,500,000 to any Category I contractor; above that by best value selection.",
+  "approver": "Not found",
+  "coops": "Not found",
+  "exceptions": "Not found",
+  "local_preference": "No preference found; Denver work carries prevailing wage.",
+  "federal_rule": "Not found",
+  "note": "Covers construction contractors only, not goods, services or software. No general purchasing policy was found in two searches of the district's sites or on its governance and transparency pages.",
+  "personal_info": true,
+  "quotes": [
+   {
+    "topic": "Formal bid",
+    "section": "Selection",
+    "page": "2",
+    "text": "Projects under $1,200,000 in estimated construction cost can be awarded to any Category I or II contractors."
+   },
+   {
+    "topic": "Formal bid",
+    "section": "Selection",
+    "page": "2",
+    "text": "Projects between $1,200,000 and $3,500,000 in estimated construction cost can be awarded to any Category I contractor."
+   },
+   {
+    "topic": "Local preference",
+    "section": "Other requirements",
+    "page": "3",
+    "text": "Work done in Denver is regulated by prevailing wage."
+   }
+  ],
+  "not_found": [
+   "general purchasing policy",
+   "no_quote_limit",
+   "quotes_rule",
+   "approver",
+   "co-op purchasing rule",
+   "exceptions",
+   "federal rule"
+  ],
+  "blocked": []
+ },
+ {
+  "metro": "Denver",
+  "agency": "Denver Health and Hospital Authority",
+  "type": "hospital",
+  "county": "Denver",
+  "doc_title": "Methods of Purchasing (read with Contract Policy, PolicyStat 12074447)",
+  "doc_url": "https://www.denverhealth.org/-/media/files/about/for-vendors/2023/methods-of-purchasing",
+  "doc_date": "Last approved and revised November 2021; next review was due November 2024. Contract Policy revised August 2022.",
+  "doc_number": "PolicyStat 10700534",
+  "read_date": "2026-12-25",
+  "no_quote_limit": "Under $5,000: open market, no bidding",
+  "quotes_rule": "$5,000 to $25,000: informal, at least three qualified vendors",
+  "formal_rule": "$25,000 or more: formal; the Purchasing Manager may raise this to $100,000. Grant-funded work of $150,000 or more needs sealed bids (construction) or an RFP (other).",
+  "approver": "Executive staff $50,000 to $250,000; CEO $250,000 to $999,999; Board of Directors $1,000,000 and over, and for sole source over $1,000,000.",
+  "coops": "Not mentioned. The words cooperative, group purchasing, GPO and state contract do not appear in the document.",
+  "exceptions": "Single source, perishables, professional preference, documented sole source, emergencies, and purchases the Purchasing Manager finds bidding would not serve.",
+  "local_preference": "Not mentioned.",
+  "federal_rule": "Micro-purchase limit of $10,000 unless a sponsor says otherwise. $150,000 is used as the sealed-bid/RFP line for sponsored projects. Both are older federal figures.",
+  "note": "The published copy is past its own review date, so confirm before relying on it. That the federal figures are out of date is background knowledge, not from the document.",
+  "personal_info": true,
+  "quotes": [
+   {
+    "topic": "No quotes",
+    "section": "C.5",
+    "page": "7",
+    "text": "Open Market: Not subject to bidding procedures. Supplies or services less than $5,000.00."
+   },
+   {
+    "topic": "Quotes",
+    "section": "C.4.a",
+    "page": "7",
+    "text": "Any contract for supplies or services between $5,000.00 and $25,000.00 may be procured by an informal procedure in a manner that achieves maximum competition between bidders and maximum economy to the Authority."
+   },
+   {
+    "topic": "Quotes",
+    "section": "C.4.b",
+    "page": "7",
+    "text": "A minimum of three (3) qualified and responsive vendors must be contacted unless the Purchasing department approves a no substitute or sole source justification."
+   },
+   {
+    "topic": "Formal bid",
+    "section": "C.3.a",
+    "page": "6",
+    "text": "A formal contract is a contract for the purchase (or leasing) of goods and services estimated at $25,000.00 or more."
+   },
+   {
+    "topic": "Formal bid",
+    "section": "C.3.a.i",
+    "page": "6",
+    "text": "The Purchasing Manager has the discretion to increase this amount to $100,000.00 if he/she deems it to be in the best interest of DHHA."
+   },
+   {
+    "topic": "Who approves",
+    "section": "A.12.a",
+    "page": "4",
+    "text": "$1,000,000 and over – Level 6: Requestor – CEO – Board – Purchasing."
+   },
+   {
+    "topic": "Who approves",
+    "section": "A.12.a",
+    "page": "4",
+    "text": "$250,000 to $999,999.00 – Level 5: Requestor – CEO – Purchasing."
+   },
+   {
+    "topic": "Who approves",
+    "section": "A.12.a",
+    "page": "4",
+    "text": "$50,000 to $250,000 – Level 4: Requestor – Exec Staff – Purchasing."
+   },
+   {
+    "topic": "Who approves",
+    "section": "Contract Policy, A.1",
+    "page": "4",
+    "text": "The Board shall review and approve all expenditure requests in the amount of $1,000,000 or more."
+   },
+   {
+    "topic": "Exceptions",
+    "section": "C.7.a",
+    "page": "8",
+    "text": "Any purchase deemed not in the best interest of DHHA by the Purchasing Manager approval."
+   },
+   {
+    "topic": "Exceptions",
+    "section": "C.7.c.viii",
+    "page": "10",
+    "text": "The justification for the sole source procurement of a product or service in an amount greater than $1,000,000.00 must be presented to the Denver Health Board of Directors for approval."
+   },
+   {
+    "topic": "Federal money",
+    "section": "C.5.a.i",
+    "page": "7",
+    "text": "Per 2 CFR 200.67, the micro-purchase threshold is $10,000, unless otherwise stated by a sponsor."
+   },
+   {
+    "topic": "Federal money",
+    "section": "C.3.c",
+    "page": "7",
+    "text": "For construction projects costing $150,000.00 or more that will be charged to a sponsored project or program, DHHA Purchasing will utilize a sealed bids process."
+   }
+  ],
+  "not_found": [
+   "co-op or group purchasing rule",
+   "Contract Signature Authority Matrix (attachment not published)"
+  ],
+  "blocked": []
+ },
+ {
+  "metro": "Denver",
+  "agency": "Denver Housing Authority",
+  "type": "special district",
+  "county": "Denver",
+  "doc_title": "Procurement page (read with FAQs and the Supplier Diversification and Diversity Plan)",
+  "doc_url": "https://www.denverhousing.org/procurement/",
+  "doc_date": "Page undated; Supplier Plan revised July 8, 2025",
+  "doc_number": "",
+  "read_date": "2026-12-25",
+  "no_quote_limit": "$15,000 or below ($2,000 for maintenance and construction): micro-purchase procedure",
+  "quotes_rule": "Over $15,000 up to $350,000: at least three offerors, including at least one small or Section 3 business",
+  "formal_rule": "Over $350,000: formal purchasing by request for proposals",
+  "approver": "Not found. The Board of Commissioners sets participation goals; a contract approval level was not found.",
+  "coops": "Not addressed on the pages or plan read.",
+  "exceptions": "Chief Executive Officer approves exemptions from the supplier plan.",
+  "local_preference": "None. The authority says HUD does not allow local or in-state preference.",
+  "federal_rule": "Follows 2 CFR 200.317-327 and HUD Handbook 7460.8 REV 3. The $15,000 and $350,000 limits match the current federal micro-purchase and simplified acquisition figures.",
+  "note": "The July 2025 Supplier Plan still uses $250,000 as the advertising line and $10,000 for micro buying, so the page is newer than the plan. The full HUD and Non-HUD Procurement Policies are named but not published. That the limits match current federal figures is background knowledge.",
+  "personal_info": false,
+  "quotes": [
+   {
+    "topic": "No quotes",
+    "section": "Micro Purchases/Procurement Card",
+    "page": "web page",
+    "text": "Designated one time, infrequent purchases of $15,000 (or $2,000 for maintenance/construction) or below."
+   },
+   {
+    "topic": "Quotes",
+    "section": "Small Purchases",
+    "page": "web page",
+    "text": "Small purchase procedure over $15,000 but not exceeding $350,000:"
+   },
+   {
+    "topic": "Quotes",
+    "section": "Small Purchases",
+    "page": "web page",
+    "text": "No less than three offerors shall be solicited to submit price quotations."
+   },
+   {
+    "topic": "Formal bid",
+    "section": "Formal Purchasing Procedures",
+    "page": "web page",
+    "text": "Formal purchasing procedures are conducted for any purchases exceeding $350,000."
+   },
+   {
+    "topic": "Formal bid",
+    "section": "Supplier Plan",
+    "page": "5",
+    "text": "Procurement opportunities exceeding $250,000 in value are required to be publicly advertised"
+   },
+   {
+    "topic": "Quotes",
+    "section": "Supplier Plan",
+    "page": "4",
+    "text": "A minimum of three (3) quotes shall be solicited"
+   },
+   {
+    "topic": "No quotes",
+    "section": "Supplier Plan",
+    "page": "6",
+    "text": "micro buying (under $10,000) needs."
+   },
+   {
+    "topic": "Exceptions",
+    "section": "Supplier Plan",
+    "page": "4",
+    "text": "Exemptions must be approved by the Chief Executive Officer."
+   },
+   {
+    "topic": "Local preference",
+    "section": "FAQs (local or State of Colorado vendors)",
+    "page": "web page",
+    "text": "No, HUD does not allow for preference."
+   },
+   {
+    "topic": "Federal money",
+    "section": "Procurement",
+    "page": "web page",
+    "text": "(2 CFR 200.317-327 and the HUD Procurement Handbook 7460.8 REV 3)"
+   }
+  ],
+  "not_found": [
+   "DHA HUD and Non-HUD Procurement Policies",
+   "board approval level",
+   "co-op purchasing rule"
+  ],
+  "blocked": []
+ },
+ {
+  "metro": "Denver",
+  "agency": "E-470 Public Highway Authority",
+  "type": "toll road",
+  "county": "Adams / Arapahoe / Douglas",
+  "doc_title": "Working With Us page",
+  "doc_url": "https://e470.com/about-us/working-with-us/",
+  "doc_date": "No date shown; page copy from December 25, 2026",
+  "doc_number": "",
+  "read_date": "2026-12-25",
+  "no_quote_limit": "Not found",
+  "quotes_rule": "Not found",
+  "formal_rule": "Not found",
+  "approver": "No dollar limit found. Board minutes show the Board of Directors awarding contracts and authorizing the Executive Director to sign them.",
+  "coops": "Not found",
+  "exceptions": "Not found",
+  "local_preference": "Not found",
+  "federal_rule": "Not found",
+  "note": "No procurement policy is published. Three searches of the site, the vendor page and three board agendas or minutes gave no thresholds. All solicitations run through the Rocky Mountain E-Purchasing System.",
+  "personal_info": false,
+  "quotes": [
+   {
+    "topic": "Formal bid",
+    "section": "Working With Us",
+    "page": "web page",
+    "text": "E470 uses the Rocky Mountain E‑Purchasing System for all procurement and bid opportunities"
+   },
+   {
+    "topic": "Who approves",
+    "section": "Board minutes August 14, 2025, in September 11, 2025 agenda",
+    "page": "not numbered",
+    "text": "execute the contract subject to review and approval of General Counsel."
+   }
+  ],
+  "not_found": [
+   "procurement policy and every dollar limit"
+  ],
+  "blocked": []
+ },
+ {
+  "metro": "Denver",
+  "agency": "Centennial Water and Sanitation District (now Highlands Ranch Water)",
+  "type": "water",
+  "county": "Douglas",
+  "doc_title": "2025 Adopted Budget and Rates",
+  "doc_url": "https://www.highlandsranchwater.org/files/28d394740/HRWSD+2025+ADOPTED+BUDGET.pdf",
+  "doc_date": "2025 budget",
+  "doc_number": "",
+  "read_date": "2026-12-25",
+  "no_quote_limit": "Not found",
+  "quotes_rule": "Not found",
+  "formal_rule": "Not found",
+  "approver": "Not found",
+  "coops": "Not found",
+  "exceptions": "Not found",
+  "local_preference": "Not found",
+  "federal_rule": "Not found",
+  "note": "The district is now Highlands Ranch Water. Its Purchasing Policy is published, in Appendix 2 (Financial Policies, pages 86-88) of this budget, but that part lies past the point the reading tool could reach. A person can open the file and save those three pages.",
+  "personal_info": true,
+  "quotes": [
+   {
+    "topic": "Formal bid",
+    "section": "Budgetary Control",
+    "page": "43",
+    "text": "The District's Purchasing Policy sets forth the policies and procedures for the acquisition of supplies and services"
+   },
+   {
+    "topic": "Formal bid",
+    "section": "Budgetary Control",
+    "page": "43",
+    "text": "More details on this policy can be found in the Purchasing Policy section of Appendix 2."
+   }
+  ],
+  "not_found": [
+   "Purchasing Policy, Appendix 2 (Financial Policies), pages 86-88 of the 2025 Adopted Budget: beyond the 120,000-character reading limit"
+  ],
+  "blocked": []
+ },
+ {
+  "metro": "Denver",
+  "agency": "Apex Park and Recreation District",
+  "type": "special district",
+  "county": "Jefferson",
+  "doc_title": "Financial and Legal Notices page (no purchasing policy published)",
+  "doc_url": "https://apexprd.org/about/financial-legal-notices/",
+  "doc_date": "No date shown",
+  "doc_number": "",
+  "read_date": "2026-12-25",
+  "no_quote_limit": "Not found",
+  "quotes_rule": "Not found",
+  "formal_rule": "Not found",
+  "approver": "Not found",
+  "coops": "Not found",
+  "exceptions": "Not found",
+  "local_preference": "Not found",
+  "federal_rule": "Not found",
+  "note": "Two searches of the site gave no purchasing policy. The page says budget and financial statements are available on request. The site's robots rules also bar its PDF files, so any policy kept as a PDF would have been out of reach.",
+  "personal_info": true,
+  "quotes": [],
+  "not_found": [
+   "purchasing policy and every dollar limit"
+  ],
+  "blocked": [
+   {
+    "link": "https://apexprd.org/",
+    "reason": "site's robots rules bar all PDF files"
+   }
+  ]
+ },
+ {
+  "metro": "Denver",
+  "agency": "South Suburban Parks and Recreation",
+  "type": "special district",
+  "county": "Arapahoe / Douglas / Jefferson",
+  "doc_title": "2027 Budget: Authority to Contract and Procure; Bidding Requirements",
+  "doc_url": "https://www.ssprd.org/Portals/0/Accounting/2027-Budget.pdf",
+  "doc_date": "Bidding policy approved by the Board June 10, 2026",
+  "doc_number": "",
+  "read_date": "2026-12-25",
+  "no_quote_limit": "Under $10,000: no bidding step stated",
+  "quotes_rule": "$10,000 to $59,999: at least three verbal bids or price quotations",
+  "formal_rule": "$60,000 and above: at least three written bids and Department Director approval. Construction of $120,000 or more: formal bid procedure under state law.",
+  "approver": "Executive Director awards all contracts and gives final approval of purchases, under the Board's direction, and may delegate. No board dollar limit stated in these pages.",
+  "coops": "State contracts and intergovernmental agreements are accepted as no-bid purchases. The word 'cooperative' does not appear and no co-op is named.",
+  "exceptions": "Long no-bid list: state contracts, professional services, software subscriptions and proprietary systems, repairs for compatibility, emergencies, utilities, insurance, training, commodities in short supply and custom items.",
+  "local_preference": "None in these pages.",
+  "federal_rule": "Not in these pages.",
+  "note": "The 2026 policy replaced a July 2022 version that had the same $10,000 and $60,000 lines. Software subscriptions are on the no-bid list, which is unusual in this set.",
+  "personal_info": true,
+  "quotes": [
+   {
+    "topic": "Quotes",
+    "section": "Bidding Requirements",
+    "page": "51",
+    "text": "$10,000 - $59,999 At least three verbal bids or price quotations are required."
+   },
+   {
+    "topic": "No quotes",
+    "section": "Verbal Bid Record",
+    "page": "51-52",
+    "text": "A Verbal Bid Record form (VBR) must be completed for purchases or services of $10,000 or more."
+   },
+   {
+    "topic": "Formal bid",
+    "section": "Bidding Requirements",
+    "page": "51",
+    "text": "$60,000 & above A minimum of three written bids are required, along with Department Director approval."
+   },
+   {
+    "topic": "Formal bid",
+    "section": "Bidding Requirements, Construction Contracts",
+    "page": "51",
+    "text": "$120,000 & above Staff shall follow the formal bid procedure for construction contracts for work or material, or both, involving an expense of $120,000 or more as required by § 32-1-1001(d)(I) or § 32-1-1801 et seq., CRS."
+   },
+   {
+    "topic": "Who approves",
+    "section": "Authority to Contract and Procure",
+    "page": "50",
+    "text": "Under the direction of the Board of Directors, the Executive Director is responsible for awarding all contracts"
+   },
+   {
+    "topic": "Who approves",
+    "section": "Authority to Contract and Procure",
+    "page": "50",
+    "text": "The Executive Director may delegate this responsibility to District staff as deemed necessary and appropriate."
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "Sole Source or No Bid Exclusions",
+    "page": "52",
+    "text": "Examples of acceptable no-bid purchases include: State contracts or intergovernmental agreements."
+   },
+   {
+    "topic": "Exceptions",
+    "section": "Sole Source or No Bid Exclusions",
+    "page": "52",
+    "text": "Software subscriptions, proprietary systems, maintenance agreements, or equipment compatible with existing District infrastructure."
+   },
+   {
+    "topic": "Exceptions",
+    "section": "Sole Source or No Bid Exclusions",
+    "page": "52",
+    "text": "Emergency purchases necessary to protect public health, safety, property, or essential operations."
+   }
+  ],
+  "not_found": [
+   "board approval dollar limit",
+   "local preference",
+   "federal rule"
+  ],
+  "blocked": []
+ },
+ {
+  "metro": "Denver",
+  "agency": "Foothills Park and Recreation District",
+  "type": "special district",
+  "county": "Jefferson",
+  "doc_title": "Board of Directors minutes, April 28, 2026 (no purchasing policy published)",
+  "doc_url": "https://www.ifoothills.org/april-28-2026-board-of-directors-meeting-minutes/",
+  "doc_date": "April 28, 2026",
+  "doc_number": "",
+  "read_date": "2026-12-25",
+  "no_quote_limit": "Not found",
+  "quotes_rule": "Not found",
+  "formal_rule": "Not found",
+  "approver": "No limit found. The Board ratified a $994,400 paving contract and approved a $220,241.98 proposal at this meeting.",
+  "coops": "Not found",
+  "exceptions": "Not found",
+  "local_preference": "Not found",
+  "federal_rule": "Not found",
+  "note": "Two searches of the site and the 2026 budget gave no purchasing policy. In the paving item, staff had signed before the Board's vote, after the members had been contacted individually.",
+  "personal_info": true,
+  "quotes": [
+   {
+    "topic": "Who approves",
+    "section": "Decision Items, item 1",
+    "page": "web page",
+    "text": "staff have already entered into the contract."
+   },
+   {
+    "topic": "Who approves",
+    "section": "Decision Items, item 2",
+    "page": "web page",
+    "text": "direct the Executive Director to execute the contract documents."
+   },
+   {
+    "topic": "Who approves",
+    "section": "Decision Items, items 1 and 2 (amounts)",
+    "page": "web page",
+    "text": "$994,400.00"
+   },
+   {
+    "topic": "Who approves",
+    "section": "Decision Items, items 1 and 2 (amounts)",
+    "page": "web page",
+    "text": "$220,241.98"
+   }
+  ],
+  "not_found": [
+   "purchasing policy and every dollar limit"
+  ],
+  "blocked": []
+ },
+ {
+  "metro": "Denver",
+  "agency": "Jefferson County Public Library",
+  "type": "special district",
+  "county": "Jefferson",
+  "doc_title": "JCPL Procurement Manual",
+  "doc_url": "https://jeffcolibrary.org/wp-content/uploads/sites/46/2025/11/Procurement-Manual.pdf",
+  "doc_date": "Revised August 2024 (posted November 2025)",
+  "doc_number": "",
+  "read_date": "2026-12-25",
+  "no_quote_limit": "Up to $25,000: competition optional",
+  "quotes_rule": "$25,000 to $99,999: quotes from at least three suppliers",
+  "formal_rule": "$100,000 and above: a cooperative agreement, a formal RFP or RFQ, or an approved sole source",
+  "approver": "Executive Director for orders over $50,000 and signs contracts; Board of Trustees approves contracts of $100,000 or more.",
+  "coops": "Yes, broadly. A cooperative agreement, such as piggybacking on a county or state contract, is a listed method from $25,000 up and stands in for a formal solicitation at $100,000 and above. State contracts satisfy the library's bid and quote rules. Joint buying with other libraries and agencies needs the Chief Strategy & Operating Officer's approval. Only the Colorado State Purchasing Program is named.",
+  "exceptions": "Sole source with written justification and approval by the Chief Strategy & Operating Officer; emergencies by any acceptable form of solicitation, in limited quantity; other exceptions case by case in advance.",
+  "local_preference": "Not addressed.",
+  "federal_rule": "Not addressed.",
+  "note": "The clearest piggyback language in this set: a co-op contract is an equal alternative to an RFP. The manual states the board line two ways: 'in excess of $100,000' and '$100,000 or more'. County purchasing procedures fill any gaps.",
+  "personal_info": false,
+  "quotes": [
+   {
+    "topic": "No quotes",
+    "section": "Approvals, Dollar Limits and Requirements",
+    "page": "not numbered",
+    "text": "Competitive process discretionary. Informal documentation."
+   },
+   {
+    "topic": "No quotes",
+    "section": "Approvals, Dollar Limits and Requirements",
+    "page": "not numbered",
+    "text": "Up to $25,000"
+   },
+   {
+    "topic": "Quotes",
+    "section": "Approvals, Dollar Limits and Requirements ($25,000 to $99,999)",
+    "page": "not numbered",
+    "text": "Quotes from at least 3 suppliers; informal: such as emails from vendors with itemization."
+   },
+   {
+    "topic": "Formal bid",
+    "section": "Approvals, Dollar Limits and Requirements ($100,000 and above)",
+    "page": "not numbered",
+    "text": "Procurement will lead a formal competitive solicitation, either RFP or RFQ"
+   },
+   {
+    "topic": "Who approves",
+    "section": "General Procurement Guidelines, X",
+    "page": "not numbered",
+    "text": "Contracts of $100,000 or more require JCPL Board of Trustees (BOT) approval."
+   },
+   {
+    "topic": "Who approves",
+    "section": "Procurement Policy, II",
+    "page": "not numbered",
+    "text": "JCPL Board of Trustees is also responsible for approval of any contract in excess of $100,000."
+   },
+   {
+    "topic": "Who approves",
+    "section": "General Procurement Guidelines/Procedures, I",
+    "page": "not numbered",
+    "text": "Entered requisitions/purchase orders over $50,000 will flow to the JCPL Executive Director"
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "Purchasing Requirements, $25,000 to $100,000 and $100,000 and over",
+    "page": "not numbered",
+    "text": "Cooperative Agreement: such as piggybacking County or State Contract."
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "General Procurement Guidelines, V",
+    "page": "not numbered",
+    "text": "Contracts and price agreements that have been awarded by the state are acceptable as satisfying bid and quotation requirements of JCPL."
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "General Procurement Guidelines, V",
+    "page": "not numbered",
+    "text": "JCPL may also participate in joint bidding and/or other cooperative purchasing ventures with other library organizations and government agencies if it is deemed in the best interests of JCPL, and on approval by Chief Strategy & Operating Officer."
+   },
+   {
+    "topic": "Exceptions",
+    "section": "General Procurement Guidelines, II",
+    "page": "not numbered",
+    "text": "All sole source purchases must have written justification and approval by the Chief Strategy & Operating Officer or her/his designee."
+   },
+   {
+    "topic": "Exceptions",
+    "section": "General Procurement Guidelines, VI",
+    "page": "not numbered",
+    "text": "Emergency purchases are confined to a limited quantity of those supplies, services or construction items necessary to meet the emergency and not to meet long term requirements."
+   }
+  ],
+  "not_found": [
+   "local preference",
+   "federal rule"
+  ],
+  "blocked": []
+ },
+ {
+  "metro": "Denver",
+  "agency": "Arapahoe Libraries",
+  "type": "special district",
+  "county": "Arapahoe",
+  "doc_title": "Authorization of Expenditures policy",
+  "doc_url": "https://arapahoelibraries.org/library-policies/authorization-of-expenditures/",
+  "doc_date": "Revised May 2025",
+  "doc_number": "",
+  "read_date": "2026-12-25",
+  "no_quote_limit": "Not in the policy (left to management procedures)",
+  "quotes_rule": "Not in the policy",
+  "formal_rule": "Not in the policy; management sets the competitive bidding procedures",
+  "approver": "Executive Director within the approved budget, except spending with one vendor over $100,000 or 1% of the annual operating budget, whichever is lower; that, and most intergovernmental agreements, are limits on the Director's authority.",
+  "coops": "Not named. Intergovernmental agreements need the Board unless their value is below the library's purchase order threshold.",
+  "exceptions": "Intergovernmental agreements below the purchase order threshold follow standard purchasing procedures without separate Board approval.",
+  "local_preference": "Not addressed.",
+  "federal_rule": "Not addressed.",
+  "note": "Useful for any deal built on intergovernmental agreements: joining one can itself need a Board vote. The purchase order threshold and bidding procedures are not published.",
+  "personal_info": false,
+  "quotes": [
+   {
+    "topic": "Formal bid",
+    "section": "Policy",
+    "page": "web page",
+    "text": "Procedures for competitive bidding are developed and implemented by management to ensure the selection of the best vendors, products and services for the Library District."
+   },
+   {
+    "topic": "Who approves",
+    "section": "Policy",
+    "page": "web page",
+    "text": "The Executive Director, or designee, is authorized to expend the approved Budget with the following limitations:"
+   },
+   {
+    "topic": "Who approves",
+    "section": "Policy",
+    "page": "web page",
+    "text": "Expenditures with a single vendor which exceed $100,000 (or 1% of the annual operating budget, whichever is lower)"
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "Policy",
+    "page": "web page",
+    "text": "Intergovernmental agreements (financial and non-financial) with the exception of: Financial IGAs with a total dollar value less than the Library District’s current Purchase Order (PO) threshold may follow the Library District’s standard financial and purchasing procedures and do not require separate Board approval"
+   }
+  ],
+  "not_found": [
+   "no_quote_limit",
+   "quotes_rule",
+   "formal bid dollar limit",
+   "purchase order threshold",
+   "co-op purchasing rule",
+   "local preference",
+   "federal rule"
+  ],
+  "blocked": []
+ }
+]

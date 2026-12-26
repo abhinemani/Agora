@@ -9,6 +9,8 @@
     "start": "next start",
     "typecheck": "tsc --noEmit",
     "index:documents": "tsx scripts/document-index.ts",
+    "index:links": "tsx scripts/document-links.ts",
+    "store:research": "tsx scripts/store-research.ts",
     "rehearse": "node scripts/rehearse-demo.cjs",
     "smoke": "node scripts/smoke.cjs",
     "eval": "tsx scripts/eval.ts",

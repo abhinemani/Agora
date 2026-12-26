@@ -1,0 +1,91 @@
+{
+ "rows": [
+  [
+   "Kansas",
+   "Cities",
+   "No state dollar limit for goods was found. The city code decides. Public improvements above $2,000 need sealed proposals in first-class cities, unless a charter ordinance changes it.",
+   "K.S.A. 13-1017; read December 25, 2026",
+   "https://ksrevisor.gov/statutes/chapters/ch13/013_010_0017.html"
+  ],
+  [
+   "Kansas",
+   "Counties with a purchasing officer",
+   "Competitive bids start at $2,000. Three bids are needed when reasonably possible.",
+   "K.S.A. 19-260b; read December 25, 2026",
+   "https://ksrevisor.gov/statutes/chapters/ch19/019_002_0060b.html"
+  ],
+  [
+   "Kansas",
+   "School districts",
+   "Sealed proposals are required above $20,000 for goods and construction. Services are exempt at any price.",
+   "K.S.A. 72-1151; read December 26, 2026",
+   "https://ksrevisor.gov/statutes/chapters/ch72/072_011_0051.html"
+  ],
+  [
+   "Kansas",
+   "Counties",
+   "Buildings, bridges and similar work above $100,000 must be publicly bid.",
+   "K.S.A. 19-214, as changed July 1, 2026",
+   "https://ksrevisor.gov/statutes/chapters/ch19/019_002_0014.html"
+  ],
+  [
+   "Kansas",
+   "School districts",
+   "May buy goods under federal, national or other state contracts arranged by a government body if the vendor honors the prices. Board approval is needed above $20,000.",
+   "K.S.A. 72-1151(b)(9); read December 26, 2026",
+   "https://ksrevisor.gov/statutes/chapters/ch72/072_011_0051.html"
+  ],
+  [
+   "Kansas",
+   "To check in the state record",
+   "The $2,000 county limit is very low and old. Large counties may have replaced it by charter resolution, which was not checked.",
+   "Read December 26, 2026",
+   "https://agora.ethoslabs.us/rules/ks"
+  ],
+  [
+   "Kansas",
+   "To check in the state record",
+   "The rules page relies on a vendor flyer for the point that cities and counties may use the Interlocal Cooperation Act for joint buying.",
+   "Read December 26, 2026",
+   "https://agora.ethoslabs.us/rules/ks"
+  ],
+  [
+   "Kansas",
+   "To check in the state record",
+   "The $20,000 school limit was still in place on the rules page. A 2025 bill to raise it to $50,000 died.",
+   "Read December 26, 2026",
+   "https://agora.ethoslabs.us/rules/ks"
+  ]
+ ],
+ "types": {
+  "city": {
+   "text": "No Kansas dollar limit for city goods and services was found. The city code decides. Joint buying rests on the Interlocal Cooperation Act (K.S.A. 12-2901).",
+   "formal": null,
+   "nolimit": "No Kansas dollar limit for city goods and services was found. The city code decides."
+  },
+  "county": {
+   "text": "Counties with a purchasing officer must take competitive bids from $2,000. No limit was found for other counties. Joint buying rests on the Interlocal Cooperation Act (K.S.A. 12-2901).",
+   "formal": null,
+   "nolimit": "Counties with a purchasing officer take bids from $2,000. No limit was found for other counties."
+  },
+  "city and county": {
+   "text": "No single Kansas limit was found for a joined city and county. Counties with a purchasing officer take bids from $2,000, and a charter ordinance may change that. Local code decides.",
+   "formal": null,
+   "nolimit": "No single Kansas limit was found for a joined city and county. Local code decides."
+  },
+  "school district": {
+   "text": "Sealed proposals are required above $20,000 for goods and construction. Services are exempt. Districts may use national and other state contracts for goods, with board approval above $20,000 (72-1151).",
+   "formal": 20000
+  },
+  "default": {
+   "text": "The Kansas rules page does not cover this kind of agency, so its state bid limit was not checked.",
+   "formal": null,
+   "nolimit": "The Kansas limit for this kind of agency was not checked."
+  }
+ },
+ "flags": [
+  "The $2,000 county limit is very low and old. Large counties may have replaced it by charter resolution, which was not checked.",
+  "The rules page relies on a vendor flyer for the point that cities and counties may use the Interlocal Cooperation Act for joint buying.",
+  "The $20,000 school limit was still in place on the rules page. A 2025 bill to raise it to $50,000 died."
+ ]
+}

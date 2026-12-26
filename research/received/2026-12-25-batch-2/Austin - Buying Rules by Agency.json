@@ -1,0 +1,628 @@
+{
+ "metro": "Austin",
+ "read_date": "2026-12-26",
+ "federal_and_state": [
+  {
+   "layer": "Federal",
+   "covers": "No quotes needed",
+   "rule": "$15,000 or less. An agency may certify its own limit up to $50,000 each year, in writing, if it meets the rule's conditions and state or local law allows it.",
+   "citation": "2 CFR 200.320(a)(1); amount from FAR 2.101, effective October 1, 2025",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.320"
+  },
+  {
+   "layer": "Federal",
+   "covers": "Quotes",
+   "rule": "Above $15,000 to $350,000: price or rate quotes from an adequate number of qualified sources",
+   "citation": "2 CFR 200.320(a)(2); amount from FAR 2.101",
+   "link": "https://www.federalregister.gov/documents/2025/08/27/2025-16412/"
+  },
+  {
+   "layer": "Federal",
+   "covers": "Formal",
+   "rule": "Above $350,000: public notice and formal competition",
+   "citation": "2 CFR 200.320(b)",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.320"
+  },
+  {
+   "layer": "Federal",
+   "covers": "Contracts already in place",
+   "rule": "Agencies are encouraged to use intergovernmental and inter-entity agreements, and documented use of them meets the federal competition rules",
+   "citation": "2 CFR 200.318(e)",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.318"
+  },
+  {
+   "layer": "Federal",
+   "covers": "When it applies",
+   "rule": "Only when the purchase uses federal grant money, including money passed through a state. The agency follows its own written rules and the federal ones, so the stricter line decides.",
+   "citation": "2 CFR 200.318(a)",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.318"
+  },
+  {
+   "layer": "Texas",
+   "covers": "Cities",
+   "rule": "Competitive bids or proposals for spending above $100,000. From more than $3,000 to under $100,000, contact at least two historically underutilized businesses on a rotating basis. No quotes step under $3,000.",
+   "citation": "Local Gov't Code 252.021(a) and 252.0215, as amended by S.B. 1173, effective September 1, 2025",
+   "link": "https://tcss.legis.texas.gov/resources/LG/htm/LG.252.htm"
+  },
+  {
+   "layer": "Texas",
+   "covers": "Counties",
+   "rule": "Competitive bids or proposals for spending above $100,000. No state quotes step was found below that.",
+   "citation": "Local Gov't Code 262.023(a), limit raised by S.B. 1173, effective September 1, 2025",
+   "link": "https://tcss.legis.texas.gov/resources/LG/htm/LG.262.htm"
+  },
+  {
+   "layer": "Texas",
+   "covers": "School districts",
+   "rule": "A competitive method is required at $100,000 or more in total over 12 months. School buses need competitive bids at $20,000 or more. Local board policy often asks for quotes well below $100,000.",
+   "citation": "Educ. Code 44.031(a) and (l), limit raised by S.B. 1173, effective September 1, 2025",
+   "link": "https://tcss.legis.texas.gov/resources/ED/htm/ED.44.htm"
+  },
+  {
+   "layer": "Texas",
+   "covers": "Junior college districts",
+   "rule": "The school district purchasing law applies, so a competitive method is required at $100,000 or more in total over 12 months. Library goods and services are exempt.",
+   "citation": "Educ. Code 44.031(a) and 44.0311, limit effective September 1, 2025",
+   "link": "https://tcss.legis.texas.gov/resources/ED/htm/ED.44.htm"
+  },
+  {
+   "layer": "Texas",
+   "covers": "Cities, counties and school districts: co-ops",
+   "rule": "A purchase through a co-op or an interlocal contract satisfies state bid law. Each governing body approves the interlocal contract. No architect or engineer services through a co-op. Construction co-op buys above $50,000 need a written certification. Schools must report fees on co-op contracts of $25,000 or more.",
+   "citation": "Local Gov't Code 271.083 and 271.102; Gov't Code 791.011 and 791.025; Educ. Code 44.031(a)(4) and 44.0331",
+   "link": "https://tcss.legis.texas.gov/resources/GV/htm/GV.791.htm"
+  },
+  {
+   "layer": "To check in the state record",
+   "covers": "Texas",
+   "rule": "Many local policies still show the old $50,000 state limit. That is allowed, since a local rule can be stricter, but confirm it is still in force.",
+   "citation": "Checked December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/tx"
+  },
+  {
+   "layer": "To check in the state record",
+   "covers": "Texas",
+   "rule": "The page read the new $100,000 limits from the bill analysis. The state's own current text confirms them for cities, counties and school districts.",
+   "citation": "Checked December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/tx"
+  },
+  {
+   "layer": "To check in the state record",
+   "covers": "Texas",
+   "rule": "The page says nothing on transit, water, hospital or housing agencies, which have their own Texas bid laws.",
+   "citation": "Checked December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/tx"
+  }
+ ],
+ "agencies": [
+  {
+   "metro": "Austin",
+   "agency": "City of Austin",
+   "type": "city",
+   "county": "Travis",
+   "completeness": "Complete",
+   "contracts_it_can_use": "The page says the city uses cooperative contracts. It does not say what each needs.",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": 3000,
+   "no_quote_rule": "Up to 3,000 dollars on a single quote, by purchase order or purchasing card. No price comparison needed.",
+   "quote_rule": "At least three quotes from 3,000.01 to 50,000 dollars. Where possible, two should come from certified minority or women owned firms.",
+   "formal_bid_starts_at": 50000,
+   "formal_rule": "Formal solicitation at 50,000.01 dollars and above.",
+   "elected_or_board_approval_above": null,
+   "who_approves": "Buys at the formal level may need City Council approval. The page gives no council dollar line.",
+   "exceptions": "Not found",
+   "local_preference": "Not found",
+   "local_document_on_federal_money": "Not found",
+   "state_rule": "Texas cities must take bids or proposals above $100,000, raised from $50,000 on September 1, 2025. From $3,000 to $100,000 they must contact at least two historically underutilized businesses. Contracts from a co-op or another government satisfy state bid law (Local Gov't Code ch. 271, Gov't Code ch. 791).",
+   "which_rule_decides_local_money": "Local rule: its $50,000 formal limit is stricter than the state's $100,000.",
+   "with_federal_grant_money": "Quotes above $3,000: the local rule is stricter than the federal $15,000. Formal at about $50,000: stricter than the federal $350,000.",
+   "document_title": "How the City buys goods and services (web page)",
+   "document_number": "",
+   "effective_or_revision_date": "no date shown",
+   "source_link": "https://austintexas.gov/node/93467",
+   "read_date": "2026-12-26",
+   "pages_cited": "",
+   "not_confirmed": [
+    "council dollar line",
+    "federal grant rules",
+    "local preference"
+   ],
+   "notes": "This is a city web page, not the procurement manual. It prints the middle tier as $50,0000, an apparent typo. The policies and programs page and two older city documents were found but not opened.",
+   "document_has_personal_details": false,
+   "exact_quotes": [
+    {
+     "topic": "No-quote limit",
+     "section": "$0 to $3,000 tier",
+     "page": "",
+     "text": "Purchases made based on a single quote and may be authorized and/or paid using a purchasing order or purchasing card.",
+     "link": "https://austintexas.gov/node/93467"
+    },
+    {
+     "topic": "Quotes",
+     "section": "$3,000.01 tier",
+     "page": "",
+     "text": "a minimum of three quotes",
+     "link": "https://austintexas.gov/node/93467"
+    },
+    {
+     "topic": "Formal bid",
+     "section": "Formal tier",
+     "page": "",
+     "text": "$50,000.01 and above",
+     "link": "https://austintexas.gov/node/93467"
+    },
+    {
+     "topic": "Who approves",
+     "section": "Formal tier",
+     "page": "",
+     "text": "may require approval by the City Council",
+     "link": "https://austintexas.gov/node/93467"
+    }
+   ],
+   "save_by_hand": []
+  },
+  {
+   "metro": "Austin",
+   "agency": "Travis County",
+   "type": "county",
+   "county": "Travis",
+   "completeness": "Partial",
+   "contracts_it_can_use": "The Purchasing Agent may sign contracts under any interlocal purchasing agreement. The chapter also covers state DIR contracts, and federal supply schedules to the extent federal law permits.",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": null,
+   "no_quote_rule": "Not found",
+   "quote_rule": "The chapter sets no quote tiers. When a buy is not over 50,000 dollars the Purchasing Agent may select vendors.",
+   "formal_bid_starts_at": 50000,
+   "formal_rule": "Competitive purchasing procedures for goods and services costing over 50,000 dollars.",
+   "elected_or_board_approval_above": 50000,
+   "who_approves": "Commissioners Court approves the resulting contract if over 50,000 dollars.",
+   "exceptions": "Not found",
+   "local_preference": "Not found",
+   "local_document_on_federal_money": "Not found",
+   "state_rule": "Texas counties must take bids or proposals above $100,000, raised from $50,000 on September 1, 2025. The state sets no quotes step. Contracts from a co-op or another government satisfy state bid law (Local Gov't Code ch. 271, Gov't Code ch. 791).",
+   "which_rule_decides_local_money": "Local rule: its $50,000 formal limit is stricter than the state's $100,000.",
+   "with_federal_grant_money": "Quotes: local start not found; needed above $15,000 at the latest. Formal at about $50,000: stricter than the federal $350,000.",
+   "document_title": "Travis County Code, Chapter 32, Purchasing Rules",
+   "document_number": "Chapter 32",
+   "effective_or_revision_date": "2023-09-26",
+   "source_link": "https://www.traviscountytx.gov/images/commissioners_court/Doc/county-code/subtitle2/Ch_32_Purchasing_Rules.pdf",
+   "read_date": "2026-12-26",
+   "pages_cited": "19, 20-21, 20, 24",
+   "not_confirmed": [
+    "no-quote limit",
+    "federal grant rules",
+    "local preference"
+   ],
+   "notes": "Shows amendments through September 26, 2023, so check it against the current state bid limit. Quote rules may be in the Purchasing Procedures Guide, which was found but not opened.",
+   "document_has_personal_details": false,
+   "exact_quotes": [
+    {
+     "topic": "Quotes",
+     "section": "32.091(a)",
+     "page": "19",
+     "text": "when the purchase is not over $50,000",
+     "link": "https://www.traviscountytx.gov/images/commissioners_court/Doc/county-code/subtitle2/Ch_32_Purchasing_Rules.pdf"
+    },
+    {
+     "topic": "Formal bid",
+     "section": "32.093(b)(1)",
+     "page": "20-21",
+     "text": "Competitive Purchasing Procedures for Goods and services costing over $50,000.",
+     "link": "https://www.traviscountytx.gov/images/commissioners_court/Doc/county-code/subtitle2/Ch_32_Purchasing_Rules.pdf"
+    },
+    {
+     "topic": "Who approves",
+     "section": "32.093(a)(10)",
+     "page": "20",
+     "text": "Presenting the resulting contract to the Commissioners Court for approval if over $50,000.",
+     "link": "https://www.traviscountytx.gov/images/commissioners_court/Doc/county-code/subtitle2/Ch_32_Purchasing_Rules.pdf"
+    },
+    {
+     "topic": "Co-ops and other governments' contracts",
+     "section": "32.099(c)",
+     "page": "24",
+     "text": "sign all contracts for purchases under the terms of any interlocal purchasing agreement",
+     "link": "https://www.traviscountytx.gov/images/commissioners_court/Doc/county-code/subtitle2/Ch_32_Purchasing_Rules.pdf"
+    }
+   ],
+   "save_by_hand": []
+  },
+  {
+   "metro": "Austin",
+   "agency": "Williamson County",
+   "type": "county",
+   "county": "Williamson",
+   "completeness": "Rules not found",
+   "contracts_it_can_use": "Not found",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": null,
+   "no_quote_rule": "Not found",
+   "quote_rule": "Not found",
+   "formal_bid_starts_at": null,
+   "formal_rule": "Not found",
+   "elected_or_board_approval_above": null,
+   "who_approves": "Not found",
+   "exceptions": "Not found",
+   "local_preference": "Not found",
+   "local_document_on_federal_money": "Not found",
+   "state_rule": "Texas counties must take bids or proposals above $100,000, raised from $50,000 on September 1, 2025. The state sets no quotes step. Contracts from a co-op or another government satisfy state bid law (Local Gov't Code ch. 271, Gov't Code ch. 791).",
+   "which_rule_decides_local_money": "Not settled: the local formal limit was not found. State law sets the line at $100,000, and the agency may be stricter.",
+   "with_federal_grant_money": "Can't be worked out until the local limits are found. Federal lines: quotes above $15,000, formal above $350,000.",
+   "document_title": "Williamson County Purchasing Policy 2026 (not opened)",
+   "document_number": "",
+   "effective_or_revision_date": "2026-04-21 (from the link)",
+   "source_link": "https://public.destinyhosted.com/wilcodocs/2026/COM/20260421_1971/39533_Williamson_County_Purchasing_Policy_2026_CLEAN.pdf",
+   "read_date": "2026-12-26",
+   "pages_cited": "",
+   "not_confirmed": [
+    "no-quote limit",
+    "quote rules",
+    "formal bid limit",
+    "who approves",
+    "co-op rules"
+   ],
+   "notes": "The 2026 policy exists, but its host bars automated reading. Save it by hand. The date comes from the link and shows the meeting it was filed with. Whether it was adopted was not checked.",
+   "document_has_personal_details": false,
+   "exact_quotes": [],
+   "save_by_hand": [
+    {
+     "link": "https://public.destinyhosted.com/wilcodocs/2026/COM/20260421_1971/39533_Williamson_County_Purchasing_Policy_2026_CLEAN.pdf",
+     "reason": "the site bars automated reading (robots rules)"
+    },
+    {
+     "link": "https://public.destinyhosted.com/wilcodocs/2025/COM/20250826_1926/37786%5FPurchasing%5FManual%5FExisting%5F%285%29%2Epdf",
+     "reason": "the site bars automated reading (robots rules)"
+    },
+    {
+     "link": "https://public.destinyhosted.com/wilcodocs/2023/COM/20230502_1758/31549%5FPurchasing%5FManual%5FMay%5F2023%5Frevision%5Ffinal%2Epdf",
+     "reason": "the site bars automated reading (robots rules)"
+    },
+    {
+     "link": "https://public.destinyhosted.com/wilcodocs/2023/COM/20230613_1764/31841%5FCo%2Dop%5FPurchasing%5FPolicy%5FModification%5FDRAFT%5FGCO%5F052423%2Epdf",
+     "reason": "the site bars automated reading (robots rules)"
+    },
+    {
+     "link": "https://public.destinyhosted.com/wilcodocs/2022/COM/20220628_1692/29462%5FCo%2Dop%5FPurchasing%5FPolicy%5FModification%5F2022%5Fv2%2Epdf",
+     "reason": "the site bars automated reading (robots rules)"
+    },
+    {
+     "link": "https://public.destinyhosted.com/wilcodocs/2026/COM/20260728_1987/40206%5FP%2DCard%5FManual%5FRevision%5F7%2D6%2D26%5FFINAL%2Epdf",
+     "reason": "the site bars automated reading (robots rules)"
+    },
+    {
+     "link": "https://public.destinyhosted.com/wilcodocs/2018/COM/20180508_1386/19618_Purchasing%20Manual%202018.pdf",
+     "reason": "the site bars automated reading (robots rules)"
+    }
+   ]
+  },
+  {
+   "metro": "Austin",
+   "agency": "Austin Independent School District",
+   "type": "school district",
+   "county": "Travis",
+   "completeness": "Partial",
+   "contracts_it_can_use": "Uses the Central Texas Purchasing Alliance. Vendors on its bids can accept or decline to let other member districts use their contract.",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": null,
+   "no_quote_rule": "Not found",
+   "quote_rule": "Quotes from several vendors for goods valued between 3,500 and 50,000 dollars. Written, faxed or emailed quotes are preferred.",
+   "formal_bid_starts_at": 50000,
+   "formal_rule": "Contracts over 50,000 dollars in total within one year are put out for competition.",
+   "elected_or_board_approval_above": null,
+   "who_approves": "The Board of Trustees makes contract awards at its monthly meetings. The page gives no dollar line.",
+   "exceptions": "Not found",
+   "local_preference": "Not found",
+   "local_document_on_federal_money": "Not found",
+   "state_rule": "Texas school districts must use a competitive method at $100,000 or more in total over 12 months, raised from $50,000 on September 1, 2025. The state sets no quotes step, but board policy often does. Contracts from a co-op or another government satisfy state bid law (Local Gov't Code ch. 271, Gov't Code ch. 791).",
+   "which_rule_decides_local_money": "Local rule: its $50,000 formal limit is stricter than the state's $100,000.",
+   "with_federal_grant_money": "Quotes: local start not found; needed above $15,000 at the latest. Formal at about $50,000: stricter than the federal $350,000.",
+   "document_title": "Solicitation Process (Contract and Procurement Services web page)",
+   "document_number": "",
+   "effective_or_revision_date": "no date shown",
+   "source_link": "https://www.austinisd.org/cp/doing-business/process",
+   "read_date": "2026-12-26",
+   "pages_cited": "",
+   "not_confirmed": [
+    "no-quote limit",
+    "board dollar line",
+    "federal grant rules",
+    "local preference"
+   ],
+   "notes": "This is a district web page with no date, not board policy. It does not say what applies below 3,500 dollars. Board policy sits on a separate policy site that was not opened.",
+   "document_has_personal_details": false,
+   "exact_quotes": [
+    {
+     "topic": "Quotes",
+     "section": "Solicitation Process",
+     "page": "",
+     "text": "For the purchase of goods valued between $3,500 and $50,000, the District utilizes quotes received from several vendors.",
+     "link": "https://www.austinisd.org/cp/doing-business/process"
+    },
+    {
+     "topic": "Formal bid",
+     "section": "Solicitation Process",
+     "page": "",
+     "text": "All contracts that exceed $50,000 in the aggregate within a one-year period are released for competition.",
+     "link": "https://www.austinisd.org/cp/doing-business/process"
+    },
+    {
+     "topic": "Who approves",
+     "section": "Solicitation Process",
+     "page": "",
+     "text": "Contract awards are made by the Board of Trustees at their monthly meetings.",
+     "link": "https://www.austinisd.org/cp/doing-business/process"
+    },
+    {
+     "topic": "Co-ops and other governments' contracts",
+     "section": "Central Texas Purchasing Alliance",
+     "page": "",
+     "text": "allows vendors to accept or decline the authorization",
+     "link": "https://www.austinisd.org/cp/doing-business/process"
+    }
+   ],
+   "save_by_hand": []
+  },
+  {
+   "metro": "Austin",
+   "agency": "Capital Metropolitan Transportation Authority (CapMetro)",
+   "type": "transit",
+   "county": "Travis",
+   "completeness": "Rules not found",
+   "contracts_it_can_use": "Not found",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": null,
+   "no_quote_rule": "Not found",
+   "quote_rule": "Not found",
+   "formal_bid_starts_at": null,
+   "formal_rule": "Not found",
+   "elected_or_board_approval_above": null,
+   "who_approves": "Not found",
+   "exceptions": "Not found",
+   "local_preference": "Not found",
+   "local_document_on_federal_money": "Not found",
+   "state_rule": "Texas state law for this kind of agency was not checked. The page covers cities, counties and school districts. Transit, water, hospital and housing agencies have bid laws of their own. The interlocal law (Gov't Code ch. 791) covers local governments in general.",
+   "which_rule_decides_local_money": "Not settled: the local formal limit was not found, and it is the rule that decides.",
+   "with_federal_grant_money": "Can't be worked out until the local limits are found. Federal lines: quotes above $15,000, formal above $350,000.",
+   "document_title": "",
+   "document_number": "",
+   "effective_or_revision_date": "",
+   "source_link": "",
+   "read_date": "2026-12-26",
+   "pages_cited": "",
+   "not_confirmed": [
+    "no-quote limit",
+    "quote rules",
+    "formal bid limit",
+    "who approves",
+    "co-op rules"
+   ],
+   "notes": "No limits read. The robots file on both CapMetro addresses came back unreadable, so no page was opened. Open the vendor guide by hand. The search showed no procurement policy document.",
+   "document_has_personal_details": false,
+   "exact_quotes": [],
+   "save_by_hand": [
+    {
+     "link": "https://capmetro.org/vendors",
+     "reason": "its robots file could not be read, so the page was not opened"
+    },
+    {
+     "link": "https://www.capmetro.org/purchasing/",
+     "reason": "its robots file could not be read, so the page was not opened"
+    },
+    {
+     "link": "https://capmetro.org/surplus",
+     "reason": "its robots file could not be read, so the page was not opened"
+    }
+   ]
+  }
+ ],
+ "coop_memberships": [],
+ "documents": [
+  {
+   "agency": "City of Austin",
+   "document": "How the City buys goods and services (web page)",
+   "date": "no date shown",
+   "link": "https://austintexas.gov/node/93467",
+   "kind": "Web page",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Austin",
+   "document": "Procurement policies and programs page",
+   "date": "",
+   "link": "https://www.austintexas.gov/page/procurement-policies-and-programs",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Austin",
+   "document": "Doing Business with the City",
+   "date": "",
+   "link": "https://www.austintexas.gov/services/doing-business-city",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Austin",
+   "document": "Small Business Procurement Program",
+   "date": "",
+   "link": "https://www.austintexas.gov/financial-services/small-business-procurement-program",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Austin",
+   "document": "City document 465550",
+   "date": "",
+   "link": "https://services.austintexas.gov/edims/document.cfm?id=465550",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Found by search, not read. The site's reader rules were not checked",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Austin",
+   "document": "City document 472754",
+   "date": "",
+   "link": "https://services.austintexas.gov/edims/document.cfm?id=472754",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Found by search, not read. The site's reader rules were not checked",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Travis County",
+   "document": "Travis County Code, Chapter 32, Purchasing Rules",
+   "date": "2023-09-26",
+   "link": "https://www.traviscountytx.gov/images/commissioners_court/Doc/county-code/subtitle2/Ch_32_Purchasing_Rules.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Travis County",
+   "document": "Purchasing Procedures Guide",
+   "date": "",
+   "link": "https://www.traviscountytx.gov/images/purchasing/Doc/purchasing-procedures-guide.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Williamson County",
+   "document": "Williamson County Purchasing Policy 2026 (not opened)",
+   "date": "2026-04-21 (from the link)",
+   "link": "https://public.destinyhosted.com/wilcodocs/2026/COM/20260421_1971/39533_Williamson_County_Purchasing_Policy_2026_CLEAN.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Save by hand. The site bars automated reading (robots rules)",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Williamson County",
+   "document": "Purchasing Manual, existing",
+   "date": "2025-08-26",
+   "link": "https://public.destinyhosted.com/wilcodocs/2025/COM/20250826_1926/37786%5FPurchasing%5FManual%5FExisting%5F%285%29%2Epdf",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. The site bars automated reading (robots rules)",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Williamson County",
+   "document": "Purchasing Manual, May 2023 revision",
+   "date": "2023-05-02",
+   "link": "https://public.destinyhosted.com/wilcodocs/2023/COM/20230502_1758/31549%5FPurchasing%5FManual%5FMay%5F2023%5Frevision%5Ffinal%2Epdf",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. The site bars automated reading (robots rules)",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Williamson County",
+   "document": "Co-op Purchasing Policy Modification, draft",
+   "date": "2023-06-13",
+   "link": "https://public.destinyhosted.com/wilcodocs/2023/COM/20230613_1764/31841%5FCo%2Dop%5FPurchasing%5FPolicy%5FModification%5FDRAFT%5FGCO%5F052423%2Epdf",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. The site bars automated reading (robots rules)",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Williamson County",
+   "document": "Co-op Purchasing Policy Modification 2022",
+   "date": "2022-06-28",
+   "link": "https://public.destinyhosted.com/wilcodocs/2022/COM/20220628_1692/29462%5FCo%2Dop%5FPurchasing%5FPolicy%5FModification%5F2022%5Fv2%2Epdf",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. The site bars automated reading (robots rules)",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Williamson County",
+   "document": "P-Card Manual revision",
+   "date": "2026-07-28",
+   "link": "https://public.destinyhosted.com/wilcodocs/2026/COM/20260728_1987/40206%5FP%2DCard%5FManual%5FRevision%5F7%2D6%2D26%5FFINAL%2Epdf",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. The site bars automated reading (robots rules)",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Williamson County",
+   "document": "Purchasing Manual 2018",
+   "date": "2018-05-08",
+   "link": "https://public.destinyhosted.com/wilcodocs/2018/COM/20180508_1386/19618_Purchasing%20Manual%202018.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Save by hand. The site bars automated reading (robots rules)",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Williamson County",
+   "document": "Supplier Information page",
+   "date": "",
+   "link": "https://www.wilco.org/Departments/Purchasing/Supplier-Information",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Austin Independent School District",
+   "document": "Solicitation Process (Contract and Procurement Services web page)",
+   "date": "no date shown",
+   "link": "https://www.austinisd.org/cp/doing-business/process",
+   "kind": "Web page",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Austin Independent School District",
+   "document": "Contract and Procurement Services",
+   "date": "",
+   "link": "https://austinisd.org/cp",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Austin Independent School District",
+   "document": "Vendor Information",
+   "date": "",
+   "link": "https://austinisd.org/cp/doing-business",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Austin Independent School District",
+   "document": "EOO SOP summary",
+   "date": "2026-08-31",
+   "link": "https://www.austinisd.org/sites/default/files/dept/hub/docs/20260831_EOO_SOP_%20summary.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Capital Metropolitan Transportation Authority (CapMetro)",
+   "document": "Vendor Guide",
+   "date": "",
+   "link": "https://capmetro.org/vendors",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Its robots file could not be read, so the page was not opened",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Capital Metropolitan Transportation Authority (CapMetro)",
+   "document": "Purchasing and Procurement",
+   "date": "",
+   "link": "https://www.capmetro.org/purchasing/",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Its robots file could not be read, so the page was not opened",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Capital Metropolitan Transportation Authority (CapMetro)",
+   "document": "Purchasing and Procurement (surplus)",
+   "date": "",
+   "link": "https://capmetro.org/surplus",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Its robots file could not be read, so the page was not opened",
+   "personal_details": "None seen in the parts read"
+  }
+ ]
+}

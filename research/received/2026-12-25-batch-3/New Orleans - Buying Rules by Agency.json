@@ -1,0 +1,689 @@
+{
+ "metro": "New Orleans",
+ "read_date": "2026-12-26",
+ "federal_and_state": [
+  {
+   "layer": "Federal",
+   "covers": "No quotes needed",
+   "rule": "$15,000 or less. An agency may certify its own limit up to $50,000 each year, in writing, if it meets the rule's conditions and state or local law allows it.",
+   "citation": "2 CFR 200.320(a)(1); amount from FAR 2.101, effective October 1, 2025",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.320"
+  },
+  {
+   "layer": "Federal",
+   "covers": "Quotes",
+   "rule": "Above $15,000 to $350,000: price or rate quotes from an adequate number of qualified sources",
+   "citation": "2 CFR 200.320(a)(2); amount from FAR 2.101",
+   "link": "https://www.federalregister.gov/documents/2025/08/27/2025-16412/"
+  },
+  {
+   "layer": "Federal",
+   "covers": "Formal",
+   "rule": "Above $350,000: public notice and formal competition",
+   "citation": "2 CFR 200.320(b)",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.320"
+  },
+  {
+   "layer": "Federal",
+   "covers": "Contracts already in place",
+   "rule": "Agencies are encouraged to use intergovernmental and inter-entity agreements, and documented use of them meets the federal competition rules",
+   "citation": "2 CFR 200.318(e)",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.318"
+  },
+  {
+   "layer": "Federal",
+   "covers": "When it applies",
+   "rule": "Only when the purchase uses federal grant money, including money passed through a state. The agency follows its own written rules and the federal ones, so the stricter line decides.",
+   "citation": "2 CFR 200.318(a)",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.318"
+  },
+  {
+   "layer": "Louisiana",
+   "covers": "Cities and parishes",
+   "rule": "No quotes needed below $30,000. Three quotes from $30,000 to $60,000. Sealed bids above $60,000 for materials and supplies.",
+   "citation": "R.S. 38:2212.1(A)(1); read December 25, 2026",
+   "link": "https://legis.la.gov/legis/Law.aspx?d=94917"
+  },
+  {
+   "layer": "Louisiana",
+   "covers": "Cities and parishes",
+   "rule": "Public works above $260,000 must be bid from February 1, 2026.",
+   "citation": "R.S. 38:2212; Legislative Auditor, August 2026",
+   "link": "https://app.lla.state.la.us/llala.nsf/87BD5C74CB17E03686257AB8006F37DE/$FILE/Public%20Bid%20Law%20FAQ.pdf"
+  },
+  {
+   "layer": "Louisiana",
+   "covers": "Cities and parishes",
+   "rule": "May use another Louisiana government's bid within one year, for goods only, with its written consent and at the same price.",
+   "citation": "R.S. 38:321.1; read December 26, 2026",
+   "link": "https://legis.la.gov/legis/Law.aspx?d=762917"
+  },
+  {
+   "layer": "Louisiana",
+   "covers": "Cities and parishes",
+   "rule": "A national contract that no Louisiana public body bid may not be used.",
+   "citation": "Legislative Auditor, August 2026, citing attorney general opinions",
+   "link": "https://app.lla.state.la.us/llala.nsf/87BD5C74CB17E03686257AB8006F37DE/$FILE/Public%20Bid%20Law%20FAQ.pdf"
+  },
+  {
+   "layer": "Louisiana",
+   "covers": "Cities and parishes",
+   "rule": "GSA schedules may be used through a Louisiana licensed dealer, at no more than the state contract price.",
+   "citation": "R.S. 38:2212.1(E); read December 26, 2026",
+   "link": "https://legis.la.gov/legis/Law.aspx?d=94917"
+  },
+  {
+   "layer": "Louisiana",
+   "covers": "All political subdivisions",
+   "rule": "Three quotes from $30,000 to $60,000 for materials and supplies. Advertised bids above $60,000. The auditor suggests three written quotes from $1,000.",
+   "citation": "Legislative Auditor flow charts, revised August 2026",
+   "link": "https://app.lla.la.gov/llala.nsf/124B7252A7BF539186258485004DF3F6/$FILE/Public%20Bid%20Flow%20Charts.pdf"
+  },
+  {
+   "layer": "Louisiana",
+   "covers": "Public hospitals and school districts",
+   "rule": "May buy through qualified group purchasing organizations.",
+   "citation": "Legislative Auditor flow charts, revised August 2026",
+   "link": "https://app.lla.la.gov/llala.nsf/124B7252A7BF539186258485004DF3F6/$FILE/Public%20Bid%20Flow%20Charts.pdf"
+  },
+  {
+   "layer": "Louisiana",
+   "covers": "To check in the state record",
+   "rule": "The state auditor reports a new group purchasing rule in force August 1, 2026 (Act 665). The official statute text the rules page read did not show it yet.",
+   "citation": "Read December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/la"
+  },
+  {
+   "layer": "Louisiana",
+   "covers": "To check in the state record",
+   "rule": "The statute text shows $250,000 for public works, while the state auditor gives $260,000 from February 1, 2026.",
+   "citation": "Read December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/la"
+  },
+  {
+   "layer": "Louisiana",
+   "covers": "To check in the state record",
+   "rule": "The law also has a $25,000 limit for road equipment that conflicts with the general $60,000 limit.",
+   "citation": "Read December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/la"
+  },
+  {
+   "layer": "Louisiana",
+   "covers": "To check in the state record",
+   "rule": "The rules page lists no school limit. The $60,000 used here for schools, special districts and hospitals comes from the state auditor's charts, which speak of political subdivisions in general.",
+   "citation": "Read December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/la"
+  }
+ ],
+ "agencies": [
+  {
+   "metro": "New Orleans",
+   "agency": "City of New Orleans",
+   "type": "city",
+   "county": "Orleans Parish",
+   "completeness": "Partial",
+   "contracts_it_can_use": "Not found",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": null,
+   "no_quote_rule": "Not found",
+   "quote_rule": "Goods and services from $10,000.01 to $60,000 use an invitation to quote, advertised five days, awarded to the lowest bidder. Public works from $50,000 to $150,000 use one advertised fifteen days.",
+   "formal_bid_starts_at": 60000,
+   "formal_rule": "Goods and non-professional services over $60,000 and public works over $150,000 use an invitation to bid. Professional services over $15,000 use an RFP or RFQ.",
+   "elected_or_board_approval_above": null,
+   "who_approves": "Not found",
+   "exceptions": "Not found",
+   "local_preference": "Not found",
+   "local_document_on_federal_money": "Not found",
+   "state_rule": "Three quotes are needed from $30,000 to $60,000 for materials and supplies. Sealed bids are required above $60,000. Another Louisiana government's bid may be used within one year with its consent. A national contract that no Louisiana public body bid may not be used, by the state auditor's reading.",
+   "which_rule_decides_local_money": "State and local rules match: formal at about $60,000. Below that, the local quote and approval rules decide.",
+   "with_federal_grant_money": "Quotes: local start not found; needed above $15,000 at the latest. Formal at about $60,000: stricter than the federal $350,000.",
+   "document_title": "The Procurement Process (Bureau of Purchasing web page)",
+   "document_number": "",
+   "effective_or_revision_date": "2026-02-09",
+   "source_link": "https://nola.gov/next/purchasing/resources/procurement-process/",
+   "read_date": "2026-12-26",
+   "pages_cited": "",
+   "not_confirmed": [
+    "no-quote limit",
+    "who approves",
+    "co-op rules",
+    "federal limits",
+    "local preference"
+   ],
+   "notes": "The page does not say what happens at $10,000 and below. The city's federal purchasing procedures (version 10, March 2024) were found but not opened, so federal limits still need reading.",
+   "document_has_personal_details": false,
+   "exact_quotes": [
+    {
+     "topic": "Formal bid",
+     "section": "Procurement methods, item 3",
+     "page": "",
+     "text": "valued at more than $60,000.",
+     "link": "https://nola.gov/next/purchasing/resources/procurement-process/"
+    },
+    {
+     "topic": "Quotes",
+     "section": "Procurement methods, item 1",
+     "page": "",
+     "text": "valued between$10,000.01 and $60,000.",
+     "link": "https://nola.gov/next/purchasing/resources/procurement-process/"
+    },
+    {
+     "topic": "Formal bid",
+     "section": "Procurement methods, item 5",
+     "page": "",
+     "text": "costing more than $15,000.",
+     "link": "https://nola.gov/next/purchasing/resources/procurement-process/"
+    }
+   ],
+   "save_by_hand": []
+  },
+  {
+   "metro": "New Orleans",
+   "agency": "Jefferson Parish",
+   "type": "county",
+   "county": "Jefferson Parish",
+   "completeness": "Partial",
+   "contracts_it_can_use": "Not found",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": null,
+   "no_quote_rule": "Not found",
+   "quote_rule": "Small bids are under $60,000. Price quotations must come from an adequate number of qualified sources; no number is given.",
+   "formal_bid_starts_at": 60000,
+   "formal_rule": "Sealed bids are used over $60,000. RFPs may be used only for services or nonstandard items over $30,000.",
+   "elected_or_board_approval_above": 60000,
+   "who_approves": "The Parish Council awards sealed bids by resolution. Sole source purchases need General Advisory Board approval, and a council resolution over $60,000.",
+   "exceptions": "Not found",
+   "local_preference": "Not found",
+   "local_document_on_federal_money": "Federal procedures may be followed case by case after the council authorizes it by resolution. No dollar limits are given.",
+   "state_rule": "Three quotes are needed from $30,000 to $60,000 for materials and supplies. Sealed bids are required above $60,000. Another Louisiana government's bid may be used within one year with its consent. A national contract that no Louisiana public body bid may not be used, by the state auditor's reading.",
+   "which_rule_decides_local_money": "State and local rules match: formal at about $60,000. Below that, the local quote and approval rules decide.",
+   "with_federal_grant_money": "Quotes: local start not found; needed above $15,000 at the latest. Formal at about $60,000: stricter than the federal $350,000.",
+   "document_title": "Vendor Manual, Jefferson Parish Purchasing Department",
+   "document_number": "",
+   "effective_or_revision_date": "",
+   "source_link": "https://www.jeffparish.gov/DocumentCenter/View/4379/Vendor-Manual---842026-Final",
+   "read_date": "2026-12-26",
+   "pages_cited": "16, 8, 7, 15",
+   "not_confirmed": [
+    "no-quote limit",
+    "co-op rules",
+    "local preference: none stated",
+    "Code sections 2-902 to 2-905"
+   ],
+   "notes": "The text has no date; the file name suggests August 4, 2026. The $60,000 sealed bid line is on page 5 and was summarized, not copied word for word. The manual points to Code sections 2-902 to 2-905, which were not read.",
+   "document_has_personal_details": false,
+   "exact_quotes": [
+    {
+     "topic": "Formal bid",
+     "section": "RFP",
+     "page": "16",
+     "text": "may only be used to procure services or nonstandard items exceeding $30,000",
+     "link": "https://www.jeffparish.gov/DocumentCenter/View/4379/Vendor-Manual---842026-Final"
+    },
+    {
+     "topic": "Quotes",
+     "section": "Purchasing Definitions",
+     "page": "8",
+     "text": "must be obtained from an adequate number of qualified sources",
+     "link": "https://www.jeffparish.gov/DocumentCenter/View/4379/Vendor-Manual---842026-Final"
+    },
+    {
+     "topic": "Who approves",
+     "section": "Sealed Bid Awards",
+     "page": "7",
+     "text": "are made via Council Resolution",
+     "link": "https://www.jeffparish.gov/DocumentCenter/View/4379/Vendor-Manual---842026-Final"
+    },
+    {
+     "topic": "Who approves",
+     "section": "Purchases from a Sole Source",
+     "page": "15",
+     "text": "exceeds $60,000, then Council must approve a Resolution",
+     "link": "https://www.jeffparish.gov/DocumentCenter/View/4379/Vendor-Manual---842026-Final"
+    },
+    {
+     "topic": "Federal money",
+     "section": "Federal Funding Requirements",
+     "page": "16",
+     "text": "on a case-by-case basis following Council authorization by Resolution",
+     "link": "https://www.jeffparish.gov/DocumentCenter/View/4379/Vendor-Manual---842026-Final"
+    }
+   ],
+   "save_by_hand": []
+  },
+  {
+   "metro": "New Orleans",
+   "agency": "Orleans Parish School Board (NOLA Public Schools)",
+   "type": "school district",
+   "county": "Orleans Parish",
+   "completeness": "Partial",
+   "contracts_it_can_use": "The amended 2020 text does not cover other governments' contracts. The older 2017 text allowed state contracts and valid contracts of other political subdivisions. Check policy DJE.",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": null,
+   "no_quote_rule": "Not found",
+   "quote_rule": "Materials and supplies from $10,000 to $30,000 need at least three documented quotations.",
+   "formal_bid_starts_at": 30000,
+   "formal_rule": "Materials and supplies over $30,000 must be advertised and let by contract. Public works over $250,000 must be bid. Professional services of $50,000 or more need an RFP.",
+   "elected_or_board_approval_above": null,
+   "who_approves": "Staff report bids to the School Board with a recommendation, unless the Board lets staff award and report later. No separate board dollar line is given.",
+   "exceptions": "Cooperative endeavor agreements may be awarded without bidding.",
+   "local_preference": "Preference for materials or equipment offered by Louisiana citizens when cost and quality are equal.",
+   "local_document_on_federal_money": "Lists 2 CFR 200 only as a reference. No dollar limits.",
+   "state_rule": "Three quotes are needed from $30,000 to $60,000 for materials and supplies. Sealed bids are required above $60,000. Another Louisiana government's bid may be used within one year with its consent. A national contract that no Louisiana public body bid may not be used, by the state auditor's reading. Districts may also use qualified group purchasing organizations.",
+   "which_rule_decides_local_money": "Local rule: its $30,000 formal limit is stricter than the state's $60,000. The local document is old, so confirm it.",
+   "with_federal_grant_money": "Quotes: local start not found; needed above $15,000 at the latest. Formal at about $30,000: stricter than the federal $350,000.",
+   "document_title": "Policy DJED, Bids and Quotations",
+   "document_number": "DJED",
+   "effective_or_revision_date": "2020-12-17",
+   "source_link": "https://www.nolapublicschools.com/CAPS/Policies/DJED_-_Bids_and_Quotations_(Amended_12_17_20).htm",
+   "read_date": "2026-12-26",
+   "pages_cited": "",
+   "not_confirmed": [
+    "no-quote limit"
+   ],
+   "notes": "Two official versions are online. The newer one (December 2020) is used here. The 2017 one says $150,000 for public works. Policy DJE, amended November 2022, was not opened and may change these limits.",
+   "document_has_personal_details": false,
+   "exact_quotes": [
+    {
+     "topic": "Formal bid",
+     "section": "Services",
+     "page": "",
+     "text": "professional services of $50,000 or more are subject to competitive negotiation",
+     "link": "https://www.nolapublicschools.com/CAPS/Policies/DJED_-_Bids_and_Quotations_(Amended_12_17_20).htm"
+    },
+    {
+     "topic": "Formal bid",
+     "section": "Public Works",
+     "page": "",
+     "text": "all public work exceeding the contract limit of $250,000",
+     "link": "https://www.nolapublicschools.com/CAPS/Policies/DJED_-_Bids_and_Quotations_(Amended_12_17_20).htm"
+    },
+    {
+     "topic": "Formal bid",
+     "section": "Materials and Supplies (2017 version)",
+     "page": "",
+     "text": "advertised and let by contract",
+     "link": "https://nolapublicschools.com/CAPS/Policies/DJED.htm"
+    },
+    {
+     "topic": "Quotes",
+     "section": "Materials and Supplies",
+     "page": "",
+     "text": "shall be made by obtaining not less than three (3) documented quotations.",
+     "link": "https://www.nolapublicschools.com/CAPS/Policies/DJED_-_Bids_and_Quotations_(Amended_12_17_20).htm"
+    },
+    {
+     "topic": "Who approves",
+     "section": "Bid Award",
+     "page": "",
+     "text": "review, summarize and report bids to the School Board with recommendations for bid award",
+     "link": "https://www.nolapublicschools.com/CAPS/Policies/DJED_-_Bids_and_Quotations_(Amended_12_17_20).htm"
+    },
+    {
+     "topic": "Co-ops and other governments' contracts",
+     "section": "Use of State Contract (2017 version)",
+     "page": "",
+     "text": "purchase materials and supplies on valid contracts of other political subdivisions",
+     "link": "https://nolapublicschools.com/CAPS/Policies/DJED.htm"
+    },
+    {
+     "topic": "Local preference",
+     "section": "Materials and Supplies",
+     "page": "",
+     "text": "preference shall be given for purchase of materials or equipment offered by Louisiana citizens",
+     "link": "https://www.nolapublicschools.com/CAPS/Policies/DJED_-_Bids_and_Quotations_(Amended_12_17_20).htm"
+    }
+   ],
+   "save_by_hand": []
+  },
+  {
+   "metro": "New Orleans",
+   "agency": "New Orleans Regional Transit Authority",
+   "type": "transit",
+   "county": "Orleans Parish",
+   "completeness": "Rules not found",
+   "contracts_it_can_use": "Not found",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": null,
+   "no_quote_rule": "Not found",
+   "quote_rule": "Not found",
+   "formal_bid_starts_at": null,
+   "formal_rule": "Not found",
+   "elected_or_board_approval_above": null,
+   "who_approves": "Not found",
+   "exceptions": "Not found",
+   "local_preference": "Not found",
+   "local_document_on_federal_money": "Not found",
+   "state_rule": "The Louisiana rules page does not cover this kind of agency, so its state bid limit was not checked.",
+   "which_rule_decides_local_money": "Not settled: the local formal limit was not found, and it is the rule that decides.",
+   "with_federal_grant_money": "Can't be worked out until the local limits are found. Federal lines: quotes above $15,000, formal above $350,000.",
+   "document_title": "",
+   "document_number": "",
+   "effective_or_revision_date": "",
+   "source_link": "",
+   "read_date": "2026-12-26",
+   "pages_cited": "",
+   "not_confirmed": [
+    "no-quote limit",
+    "quote rules",
+    "formal bid limit",
+    "who approves",
+    "co-op rules",
+    "governing purchasing document",
+    "local preference",
+    "federal money rules"
+   ],
+   "notes": "No procurement policy found and no page opened. One search showed only bid packages, which may restate the rules.",
+   "document_has_personal_details": false,
+   "exact_quotes": [],
+   "save_by_hand": []
+  },
+  {
+   "metro": "New Orleans",
+   "agency": "Sewerage and Water Board of New Orleans",
+   "type": "water",
+   "county": "Orleans Parish",
+   "completeness": "Complete",
+   "contracts_it_can_use": "Allows joint buying with other political subdivisions, or using another Louisiana public entity's contract when the vendor agrees. Chapter 16 has the details and was not read.",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": 9999,
+   "no_quote_rule": "One-time supplies or services up to $9,999 in total can be bought without competitive quotes.",
+   "quote_rule": "Staff solicit at least three quotes for goods from $10,000 to $30,000, non-professional services to $50,000 and construction to $250,000, with at least one from a DBE firm. For professional services up to $15,000 three quotes are encouraged.",
+   "formal_bid_starts_at": 30000,
+   "formal_rule": "Sealed bids are required for goods over $30,000, non-professional services over $50,000 and construction over $250,000. Professional services over $15,000 use an RFP or RFQ.",
+   "elected_or_board_approval_above": 1000000,
+   "who_approves": "The Executive Director approves requisitions over $1 million, and the Board votes on awards over $1 million. Change orders over $249,999.99 or 20% of the contract also need the Board.",
+   "exceptions": "Not found",
+   "local_preference": "Not found",
+   "local_document_on_federal_money": "Purchases with federal money must follow federal rules, and need a cost analysis. No dollar limits were seen.",
+   "state_rule": "The Louisiana rules page does not cover this kind of agency, so its state bid limit was not checked.",
+   "which_rule_decides_local_money": "Local rule: formal at about $30,000. The Louisiana limit for this kind of agency was not checked.",
+   "with_federal_grant_money": "Quotes above $9,999: the local rule is stricter than the federal $15,000. Formal at about $30,000: stricter than the federal $350,000.",
+   "document_title": "Procurement Procedures Manual",
+   "document_number": "",
+   "effective_or_revision_date": "",
+   "source_link": "https://council.nola.gov/getattachment/Committees/Public-Works-Sanitation-and-Environment-Committee/Procurement-Procedures-Manual.pdf/?lang=en-US",
+   "read_date": "2026-12-26",
+   "pages_cited": "14, 16, 27, 4",
+   "not_confirmed": [
+    "local preference: none seen",
+    "adoption date"
+   ],
+   "notes": "The cover dates are blank, so this may be a draft. It is posted on the City Council site. The board's own 2022 manual would not open, so the two were not compared. The last part of the file, including chapters 16, 19 and 20, was not fully read. The formal limits were summarized from chapter 6, page 21, not copied word for word.",
+   "document_has_personal_details": false,
+   "exact_quotes": [
+    {
+     "topic": "No-quote limit",
+     "section": "Ch. 4",
+     "page": "14",
+     "text": "Nonrecurring supplies or services, aggregate dollar amount that does not exceed $9,999.00",
+     "link": "https://council.nola.gov/getattachment/Committees/Public-Works-Sanitation-and-Environment-Committee/Procurement-Procedures-Manual.pdf/?lang=en-US"
+    },
+    {
+     "topic": "Quotes",
+     "section": "Ch. 5",
+     "page": "16",
+     "text": "solicit at least three (3) quotes.",
+     "link": "https://council.nola.gov/getattachment/Committees/Public-Works-Sanitation-and-Environment-Committee/Procurement-Procedures-Manual.pdf/?lang=en-US"
+    },
+    {
+     "topic": "Who approves",
+     "section": "Ch. 6",
+     "page": "27",
+     "text": "the SWBNO Board will vote on whether to approve the award via ratification of the Superintendent's Report",
+     "link": "https://council.nola.gov/getattachment/Committees/Public-Works-Sanitation-and-Environment-Committee/Procurement-Procedures-Manual.pdf/?lang=en-US"
+    },
+    {
+     "topic": "Federal money",
+     "section": "",
+     "page": "4",
+     "text": "All procurements in which federal funds are used or contemplated must be conducted",
+     "link": "https://council.nola.gov/getattachment/Committees/Public-Works-Sanitation-and-Environment-Committee/Procurement-Procedures-Manual.pdf/?lang=en-US"
+    }
+   ],
+   "save_by_hand": [
+    {
+     "link": "https://swbno.org/Media/documents/Purchasing/Procurement Dept Policy Manual - 2022.pdf",
+     "reason": "page gave an error here; save by hand"
+    }
+   ]
+  }
+ ],
+ "coop_memberships": [],
+ "documents": [
+  {
+   "agency": "City of New Orleans",
+   "document": "The Procurement Process (Bureau of Purchasing web page)",
+   "date": "2026-02-09",
+   "link": "https://nola.gov/next/purchasing/resources/procurement-process/",
+   "kind": "Web page",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of New Orleans",
+   "document": "CNO Federal Purchasing Procedures v10",
+   "date": "2024-03-26",
+   "link": "https://www.nola.gov/getattachment/NEXT/Purchasing/Topics/Policies,-Procedures,-Forms-and-Templates/CNO-Federal-Purchasing-Procedures_v-10-3-26-24-FINAL.pdf/?lang=en-US",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of New Orleans",
+   "document": "Policies, Procedures, Forms and Templates",
+   "date": "",
+   "link": "https://nola.gov/next/purchasing/resources/policies,-procedures,-forms-and-templates/",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of New Orleans",
+   "document": "CAO Policy 122 (R), CEA, Contract and Grant Routing",
+   "date": "",
+   "link": "https://nola.gov/chief-administrative-office/policies/policies/no-122-(r)-cea,-contract,-and-grant-routing-policy",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of New Orleans",
+   "document": "CAO Policy 130, Procurement Protest",
+   "date": "",
+   "link": "https://www.nola.gov/getattachment/Purchasing/Forms/No-130-Procurement-Protest-Policy.pdf/",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of New Orleans",
+   "document": "CAO Policy 46 (R), Disadvantaged Business (archived)",
+   "date": "",
+   "link": "https://nola.gov/archived/chief-administrative-office/policies/policies/no-46-(r)-policies-and-procedures-for-disadvantage",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of New Orleans",
+   "document": "Policy Memo Table of Contents",
+   "date": "",
+   "link": "https://nola.gov/nola/media/CAO/Policy/00-Policy-Memo-Table-of-Contents-Updated.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of New Orleans",
+   "document": "Federal Procurement Checklist, HUD v4",
+   "date": "",
+   "link": "https://www.nola.gov/nola/media/Purchasing/Forms-Policies-Procedures/CNO-Federal-Procurement-Checklist_HUD-v-4-0.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of New Orleans",
+   "document": "Invitation to Bid template",
+   "date": "",
+   "link": "https://www.nola.gov/nola/media/Purchasing/Forms-Policies-Procedures/Invitation-to-Bid-Materials-and-Services-Template.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of New Orleans",
+   "document": "Bid authorization form",
+   "date": "",
+   "link": "https://www.nola.gov/nola/media/Purchasing/Forms-Policies-Procedures/BID-AUTH.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of New Orleans",
+   "document": "Micro purchases dashboard",
+   "date": "",
+   "link": "https://nola.gov/next/purchasing/topics/micro-purchases-dashboard/",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Jefferson Parish",
+   "document": "Vendor Manual, Jefferson Parish Purchasing Department",
+   "date": "",
+   "link": "https://www.jeffparish.gov/DocumentCenter/View/4379/Vendor-Manual---842026-Final",
+   "kind": "PDF",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Jefferson Parish",
+   "document": "Purchasing Brochure",
+   "date": "2022-08-01",
+   "link": "https://jeffparish.gov/DocumentCenter/View/1460/Purchasing-Brochure---August-1-2022-PDF",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Jefferson Parish",
+   "document": "Terms and Conditions, resolutions 136353 and 113646",
+   "date": "",
+   "link": "https://www.jeffparish.gov/DocumentCenter/View/984/Terms-and-Conditions-resolution-number-136353-amended-resolution-number-113646-PDF",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Jefferson Parish",
+   "document": "Purchasing FAQs",
+   "date": "",
+   "link": "https://www.jeffparish.gov/1331/Frequently-Asked-Questions",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Jefferson Parish",
+   "document": "Request for Proposal page",
+   "date": "",
+   "link": "https://www.jeffparish.gov/847/Request-for-Proposal-RFP",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Jefferson Parish",
+   "document": "Procurement Opportunities",
+   "date": "",
+   "link": "https://www.jeffparish.gov/35/Procurement-Opportunities",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Orleans Parish School Board (NOLA Public Schools)",
+   "document": "Policy DJED, Bids and Quotations",
+   "date": "2020-12-17",
+   "link": "https://www.nolapublicschools.com/CAPS/Policies/DJED_-_Bids_and_Quotations_(Amended_12_17_20).htm",
+   "kind": "Web page",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Orleans Parish School Board (NOLA Public Schools)",
+   "document": "DJED Bids and Quotations, older",
+   "date": "2017-01-19",
+   "link": "https://nolapublicschools.com/CAPS/Policies/DJED.htm",
+   "kind": "Web page",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Orleans Parish School Board (NOLA Public Schools)",
+   "document": "DJE Purchasing, amended",
+   "date": "2022-11-17",
+   "link": "https://nolapublicschools.com/CAPS/Policies/DJE_-_Purchasing_(Amended_11_17_22).htm",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "New Orleans Regional Transit Authority",
+   "document": "RFP 2026-003 Community Outreach",
+   "date": "2026",
+   "link": "https://www.norta.com/getattachment/41c19a02-e181-42a4-8c63-e34efde7586e/RFP-2026-003-Community-Outreach-Engagement.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Save by hand. Found by search, not read. The site's reader rules were not checked",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "New Orleans Regional Transit Authority",
+   "document": "IFB 2026-020 Managed IT Services",
+   "date": "2026",
+   "link": "https://www.norta.com/getattachment/233f2360-01b2-494a-92f6-c1ce40bca10d/IFB-2026-020-360%c2%b0-Managed-IT-Services.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Save by hand. Found by search, not read. The site's reader rules were not checked",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "New Orleans Regional Transit Authority",
+   "document": "IFB 2026-026 Portable Material Screener",
+   "date": "2026",
+   "link": "https://www.norta.com/getattachment/d64bef3d-cdae-4200-9537-dd805add61b7/IFB-2026-026-Portable-Material-Screener.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Save by hand. Found by search, not read. The site's reader rules were not checked",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Sewerage and Water Board of New Orleans",
+   "document": "Procurement Procedures Manual",
+   "date": "",
+   "link": "https://council.nola.gov/getattachment/Committees/Public-Works-Sanitation-and-Environment-Committee/Procurement-Procedures-Manual.pdf/?lang=en-US",
+   "kind": "PDF",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Sewerage and Water Board of New Orleans",
+   "document": "Procurement Dept Policy Manual 2022",
+   "date": "2022",
+   "link": "https://swbno.org/Media/documents/Purchasing/Procurement Dept Policy Manual - 2022.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Save by hand. Page gave an error here; save by hand",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Sewerage and Water Board of New Orleans",
+   "document": "Purchasing page",
+   "date": "",
+   "link": "https://www2.swbno.org/business_purchases.asp",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Found by search, not read. The site's reader rules were not checked",
+   "personal_details": "None seen in the parts read"
+  }
+ ]
+}

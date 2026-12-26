@@ -1,0 +1,598 @@
+{
+ "metro": "Virginia Beach-Norfolk",
+ "read_date": "2026-12-26",
+ "federal_and_state": [
+  {
+   "layer": "Federal",
+   "covers": "No quotes needed",
+   "rule": "$15,000 or less. An agency may certify its own limit up to $50,000 each year, in writing, if it meets the rule's conditions and state or local law allows it.",
+   "citation": "2 CFR 200.320(a)(1); amount from FAR 2.101, effective October 1, 2025",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.320"
+  },
+  {
+   "layer": "Federal",
+   "covers": "Quotes",
+   "rule": "Above $15,000 to $350,000: price or rate quotes from an adequate number of qualified sources",
+   "citation": "2 CFR 200.320(a)(2); amount from FAR 2.101",
+   "link": "https://www.federalregister.gov/documents/2025/08/27/2025-16412/"
+  },
+  {
+   "layer": "Federal",
+   "covers": "Formal",
+   "rule": "Above $350,000: public notice and formal competition",
+   "citation": "2 CFR 200.320(b)",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.320"
+  },
+  {
+   "layer": "Federal",
+   "covers": "Contracts already in place",
+   "rule": "Agencies are encouraged to use intergovernmental and inter-entity agreements, and documented use of them meets the federal competition rules",
+   "citation": "2 CFR 200.318(e)",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.318"
+  },
+  {
+   "layer": "Federal",
+   "covers": "When it applies",
+   "rule": "Only when the purchase uses federal grant money, including money passed through a state. The agency follows its own written rules and the federal ones, so the stricter line decides.",
+   "citation": "2 CFR 200.318(a)",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.318"
+  },
+  {
+   "layer": "Virginia",
+   "covers": "Cities, counties, towns and other public bodies",
+   "rule": "Formal bids or negotiation above $200,000 for goods and nonprofessional services, and above $80,000 for professional services. Below that, the buyer's own written small purchase procedures decide.",
+   "citation": "Va. Code 2.2-4303(G), last amended 2024",
+   "link": "https://law.lis.virginia.gov/vacode/title2.2/chapter43/section2.2-4303/"
+  },
+  {
+   "layer": "Virginia",
+   "covers": "The same buyers: construction",
+   "rule": "Formal process above $300,000 for construction that is not transportation work, and above $25,000 for transportation work.",
+   "citation": "Va. Code 2.2-4303(G), last amended 2024",
+   "link": "https://law.lis.virginia.gov/vacode/title2.2/chapter43/section2.2-4303/"
+  },
+  {
+   "layer": "Virginia",
+   "covers": "School districts, authorities and special districts",
+   "rule": "The same public body limits apply. The act covers authorities, boards and political subdivisions created by law. The page gives no separate figures.",
+   "citation": "Va. Code 2.2-4303(G)",
+   "link": "https://law.lis.virginia.gov/vacode/title2.2/chapter43/section2.2-4303/"
+  },
+  {
+   "layer": "Virginia",
+   "covers": "Towns under 3,500 people",
+   "rule": "Mostly outside the procurement act.",
+   "citation": "Va. Code 2.2-4343(A)(9)",
+   "link": "https://law.lis.virginia.gov/vacodefull/title2.2/chapter43/"
+  },
+  {
+   "layer": "Virginia",
+   "covers": "All public bodies: co-ops",
+   "rule": "Another public body's contract may be used if its solicitation said it was a cooperative procurement. Architect and engineer services and most construction are excluded. Federal contracts are open for goods and nonprofessional services when federal rules allow.",
+   "citation": "Va. Code 2.2-4304",
+   "link": "https://law.lis.virginia.gov/vacode/2.2-4304/"
+  },
+  {
+   "layer": "To check in the state record",
+   "covers": "Virginia",
+   "rule": "The page gives no school figures. The statute's limits apply to every public body.",
+   "citation": "Checked December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/va"
+  },
+  {
+   "layer": "To check in the state record",
+   "covers": "Virginia",
+   "rule": "The page's note and its listing disagree on whether co-op contracts can cover roofing or only roof repair from July 1, 2026.",
+   "citation": "Checked December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/va"
+  },
+  {
+   "layer": "To check in the state record",
+   "covers": "Virginia",
+   "rule": "A city or county with its own adopted purchasing policy follows that policy, which may be stricter.",
+   "citation": "Checked December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/va"
+  }
+ ],
+ "agencies": [
+  {
+   "metro": "Virginia Beach-Norfolk",
+   "agency": "City of Virginia Beach",
+   "type": "city",
+   "county": "",
+   "completeness": "Rules not found",
+   "contracts_it_can_use": "Not found",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": null,
+   "no_quote_rule": "Not found",
+   "quote_rule": "Not found",
+   "formal_bid_starts_at": null,
+   "formal_rule": "Not found",
+   "elected_or_board_approval_above": null,
+   "who_approves": "Not found",
+   "exceptions": "Not found",
+   "local_preference": "Not found",
+   "local_document_on_federal_money": "Not found",
+   "state_rule": "Virginia needs formal bids or negotiation above $200,000 for goods and nonprofessional services, and above $80,000 for professional services. The state sets no quotes step for local buyers; written local procedures do. Another public body's contract may be used if its solicitation said it was a cooperative procurement (Va. Code 2.2-4304).",
+   "which_rule_decides_local_money": "Not settled: the local formal limit was not found. State law sets the line at $200,000, and the agency may be stricter.",
+   "with_federal_grant_money": "Can't be worked out until the local limits are found. Federal lines: quotes above $15,000, formal above $350,000.",
+   "document_title": "",
+   "document_number": "",
+   "effective_or_revision_date": "",
+   "source_link": "",
+   "read_date": "2026-12-26",
+   "pages_cited": "",
+   "not_confirmed": [
+    "no-quote limit",
+    "quote rules",
+    "formal bid limit",
+    "who approves",
+    "co-op rules",
+    "governing document",
+    "local preference",
+    "federal money"
+   ],
+   "notes": "No limits found. Two searches did not show the city's procurement code or manual. The vendor information page was read and gives no amounts.",
+   "document_has_personal_details": false,
+   "exact_quotes": [],
+   "save_by_hand": []
+  },
+  {
+   "metro": "Virginia Beach-Norfolk",
+   "agency": "City of Norfolk",
+   "type": "city",
+   "county": "",
+   "completeness": "Complete, older document",
+   "contracts_it_can_use": "May use another public body's contract if that solicitation said it was run on behalf of other public bodies. Not for architects and engineers. May also buy goods and nonprofessional services from U.S. General Services Administration contracts.",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": null,
+   "no_quote_rule": "There is no level with no quote. Up to $1,000 needs one written or phone quote.",
+   "quote_rule": "$1,000 to $5,000: three documented quotes. $5,000 to $15,000: ask three sources for oral quotes. $15,000 to $50,000: ask at least three sources for written quotes.",
+   "formal_bid_starts_at": 50000,
+   "formal_rule": "Small purchase rules stop at $50,000. Above that, competitive sealed bidding applies unless the code says otherwise.",
+   "elected_or_board_approval_above": null,
+   "who_approves": "Department directors may buy up to $5,000 themselves. Contract increases above $5,000 need the city manager's written approval. No separate council amount is given in the part read.",
+   "exceptions": "Sole source buys that would otherwise need formal competition are reported to city council each month.",
+   "local_preference": "Tie bids favor Virginia sources, not Norfolk ones.",
+   "local_document_on_federal_money": "Buys with federal money follow any mandatory federal law and rules. No dollar amounts.",
+   "state_rule": "Virginia needs formal bids or negotiation above $200,000 for goods and nonprofessional services, and above $80,000 for professional services. The state sets no quotes step for local buyers; written local procedures do. Another public body's contract may be used if its solicitation said it was a cooperative procurement (Va. Code 2.2-4304).",
+   "which_rule_decides_local_money": "Local rule: its $50,000 formal limit is stricter than the state's $200,000. The local document is old, so confirm it.",
+   "with_federal_grant_money": "Quotes: local start not found; needed above $15,000 at the latest. Formal at about $50,000: stricter than the federal $350,000.",
+   "document_title": "Procurement Manual: City Code Chapter 33.1 With Regulations",
+   "document_number": "Chapter 33.1",
+   "effective_or_revision_date": "2009-07-01",
+   "source_link": "https://dhcd.ko.virginia.gov/sites/default/files/Docx/procurement/norfolks-procurement-policy-and-procedures.pdf",
+   "read_date": "2026-12-26",
+   "pages_cited": "23, 19, 17, 16, 24, 2, 3",
+   "not_confirmed": [],
+   "notes": "This copy is from 2009, on the state housing department's site. The limits may have changed since. Check the current Chapter 33.1.",
+   "document_has_personal_details": false,
+   "exact_quotes": [
+    {
+     "topic": "Formal bid",
+     "section": "33.1-39",
+     "page": "23",
+     "text": "not exceeding fifty thousand dollars ($50,000)",
+     "link": "https://dhcd.ko.virginia.gov/sites/default/files/Docx/procurement/norfolks-procurement-policy-and-procedures.pdf"
+    },
+    {
+     "topic": "Formal bid",
+     "section": "33.1-36(1)",
+     "page": "19",
+     "text": "All contracts of the city shall be awarded by competitive sealed bidding",
+     "link": "https://dhcd.ko.virginia.gov/sites/default/files/Docx/procurement/norfolks-procurement-policy-and-procedures.pdf"
+    },
+    {
+     "topic": "No-quote limit",
+     "section": "R 33.1-26.E",
+     "page": "17",
+     "text": "purchases may be made upon receipt of one written or telephone quotation",
+     "link": "https://dhcd.ko.virginia.gov/sites/default/files/Docx/procurement/norfolks-procurement-policy-and-procedures.pdf"
+    },
+    {
+     "topic": "Quotes",
+     "section": "R 33.1-26.D",
+     "page": "16",
+     "text": "three quotes must be obtained and documented",
+     "link": "https://dhcd.ko.virginia.gov/sites/default/files/Docx/procurement/norfolks-procurement-policy-and-procedures.pdf"
+    },
+    {
+     "topic": "Quotes",
+     "section": "R 33.1-39.C.3",
+     "page": "24",
+     "text": "at least three valid sources to submit written quotes",
+     "link": "https://dhcd.ko.virginia.gov/sites/default/files/Docx/procurement/norfolks-procurement-policy-and-procedures.pdf"
+    },
+    {
+     "topic": "Who approves",
+     "section": "33.1-26",
+     "page": "16",
+     "text": "do not exceed the amount of five thousand dollars ($5,000)",
+     "link": "https://dhcd.ko.virginia.gov/sites/default/files/Docx/procurement/norfolks-procurement-policy-and-procedures.pdf"
+    },
+    {
+     "topic": "Co-ops and other governments' contracts",
+     "section": "33.1-4(1)",
+     "page": "2",
+     "text": "specified that the procurement was being conducted on behalf of other public bodies",
+     "link": "https://dhcd.ko.virginia.gov/sites/default/files/Docx/procurement/norfolks-procurement-policy-and-procedures.pdf"
+    },
+    {
+     "topic": "Federal money",
+     "section": "33.1-5(1)",
+     "page": "3",
+     "text": "any applicable mandatory federal law and regulation",
+     "link": "https://dhcd.ko.virginia.gov/sites/default/files/Docx/procurement/norfolks-procurement-policy-and-procedures.pdf"
+    }
+   ],
+   "save_by_hand": []
+  },
+  {
+   "metro": "Virginia Beach-Norfolk",
+   "agency": "City of Chesapeake",
+   "type": "city",
+   "county": "",
+   "completeness": "Partial",
+   "contracts_it_can_use": "Not found",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": null,
+   "no_quote_rule": "Not found",
+   "quote_rule": "Not found",
+   "formal_bid_starts_at": 50000,
+   "formal_rule": "Requests for proposals are used above $50,000, and for certain consulting, IT and professional services. Sealed bidding is the main method for other services, with no amount given.",
+   "elected_or_board_approval_above": null,
+   "who_approves": "Departments handle buys under $5,000. The Purchasing Division handles $5,000 and up. No council line is given.",
+   "exceptions": "Not found",
+   "local_preference": "Not found",
+   "local_document_on_federal_money": "Not found",
+   "state_rule": "Virginia needs formal bids or negotiation above $200,000 for goods and nonprofessional services, and above $80,000 for professional services. The state sets no quotes step for local buyers; written local procedures do. Another public body's contract may be used if its solicitation said it was a cooperative procurement (Va. Code 2.2-4304).",
+   "which_rule_decides_local_money": "Local rule: its $50,000 formal limit is stricter than the state's $200,000. The local document is old, so confirm it.",
+   "with_federal_grant_money": "Quotes: local start not found; needed above $15,000 at the latest. Formal at about $50,000: stricter than the federal $350,000.",
+   "document_title": "A Guide to Procurement Information and Opportunities",
+   "document_number": "",
+   "effective_or_revision_date": "2010-09",
+   "source_link": "https://chesapeakeva.biz/wp-content/uploads/2024/12/Guide-to-Procurement-Opportunities.pdf",
+   "read_date": "2026-12-26",
+   "pages_cited": "3, 2",
+   "not_confirmed": [
+    "no-quote limit",
+    "quote rules",
+    "co-op rules",
+    "council dollar line",
+    "local preference",
+    "federal money"
+   ],
+   "notes": "This is a 2010 vendor guide, still posted by the city's business site, and may be out of date. Buys above $50,000 are posted in the Purchasing office and online; $5,000 to $50,000 are generally posted online. No quote tiers are given.",
+   "document_has_personal_details": false,
+   "exact_quotes": [
+    {
+     "topic": "Formal bid",
+     "section": "C",
+     "page": "3",
+     "text": "estimated at more than $50,000",
+     "link": "https://chesapeakeva.biz/wp-content/uploads/2024/12/Guide-to-Procurement-Opportunities.pdf"
+    },
+    {
+     "topic": "Who approves",
+     "section": "B.2",
+     "page": "2",
+     "text": "the Purchasing Division handles procurements estimated at $5,000 or more",
+     "link": "https://chesapeakeva.biz/wp-content/uploads/2024/12/Guide-to-Procurement-Opportunities.pdf"
+    }
+   ],
+   "save_by_hand": []
+  },
+  {
+   "metro": "Virginia Beach-Norfolk",
+   "agency": "Virginia Beach City Public Schools",
+   "type": "school district",
+   "county": "",
+   "completeness": "Partial",
+   "contracts_it_can_use": "Not found",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": null,
+   "no_quote_rule": "Not found",
+   "quote_rule": "$50,000 to $200,000: three informal solicitations or proposals when practicable.",
+   "formal_bid_starts_at": 200000,
+   "formal_rule": "Buys under $200,000 in total are exempt from sealed bidding and competitive negotiation, so the formal rules start at $200,000. Professional services up to $80,000 are also exempt from competitive negotiation.",
+   "elected_or_board_approval_above": null,
+   "who_approves": "The Director of Procurement or a designee approves sole source buys. No general board dollar line is given in this policy.",
+   "exceptions": "Emergencies: as much competition as practicable, with a written determination sent to the School Board. Sole source: written justification and documented research. A brand preference is not enough.",
+   "local_preference": "Not found",
+   "local_document_on_federal_money": "Not found",
+   "state_rule": "Virginia needs formal bids or negotiation above $200,000 for goods and nonprofessional services, and above $80,000 for professional services. The state sets no quotes step for local buyers; written local procedures do. Another public body's contract may be used if its solicitation said it was a cooperative procurement (Va. Code 2.2-4304).",
+   "which_rule_decides_local_money": "State and local rules match: formal at about $200,000. Below that, the local quote and approval rules decide.",
+   "with_federal_grant_money": "Quotes: local start not found; needed above $15,000 at the latest. Formal at about $200,000: stricter than the federal $350,000.",
+   "document_title": "Policy 3-32: Emergency/Small/Sole Source Purchases",
+   "document_number": "3-32",
+   "effective_or_revision_date": "2025-05-27",
+   "source_link": "https://schoolboard.vbschools.com/policies/section-3/3-32",
+   "read_date": "2026-12-26",
+   "pages_cited": "",
+   "not_confirmed": [
+    "no-quote limit",
+    "co-op rules",
+    "local preference",
+    "federal money"
+   ],
+   "notes": "The policy does not state a no-quote amount. Policy 3-90, amended September 10, 2024, covers capital projects only. It sends architect and engineer proposals above $50,000, and construction bids, cooperative agreements and energy contracts above $100,000, to the School Board.",
+   "document_has_personal_details": false,
+   "exact_quotes": [
+    {
+     "topic": "Formal bid",
+     "section": "2",
+     "page": "",
+     "text": "less than $200,000 in value",
+     "link": "https://schoolboard.vbschools.com/policies/section-3/3-32"
+    },
+    {
+     "topic": "Quotes",
+     "section": "2",
+     "page": "",
+     "text": "the purchasing authority will, when practicable, obtain three informal solicitations or proposals.",
+     "link": "https://schoolboard.vbschools.com/policies/section-3/3-32"
+    },
+    {
+     "topic": "Exceptions",
+     "section": "1",
+     "page": "",
+     "text": "such competition as is practicable under the circumstances",
+     "link": "https://schoolboard.vbschools.com/policies/section-3/3-32"
+    },
+    {
+     "topic": "Who approves",
+     "section": "3.5 (capital projects)",
+     "page": "",
+     "text": "all A/E proposals exceeding $50,000 and construction bids, cooperative agreements, and energy performance contracts exceeding $100,000",
+     "link": "https://schoolboard.vbschools.com/policies/section-3/3-90"
+    }
+   ],
+   "save_by_hand": []
+  },
+  {
+   "metro": "Virginia Beach-Norfolk",
+   "agency": "Hampton Roads Transit",
+   "type": "transit",
+   "county": "",
+   "completeness": "Partial",
+   "contracts_it_can_use": "Not found",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": null,
+   "no_quote_rule": "Not found",
+   "quote_rule": "Not found",
+   "formal_bid_starts_at": null,
+   "formal_rule": "Not found",
+   "elected_or_board_approval_above": null,
+   "who_approves": "The President and CEO is the contracting officer. The commission's dollar line is in Section XIV, page 129, not reached.",
+   "exceptions": "Not found",
+   "local_preference": "Not found",
+   "local_document_on_federal_money": "State and federal procurement law both apply as far as practical. 2 CFR Part 200 is the main federal rule. No amounts in the part read.",
+   "state_rule": "Virginia needs formal bids or negotiation above $200,000 for goods and nonprofessional services, and above $80,000 for professional services. The state sets no quotes step for local buyers; written local procedures do. The act covers authorities, boards and political subdivisions created by law. Another public body's contract may be used if its solicitation said it was a cooperative procurement (Va. Code 2.2-4304).",
+   "which_rule_decides_local_money": "Not settled: the local formal limit was not found. State law sets the line at $200,000, and the agency may be stricter.",
+   "with_federal_grant_money": "Can't be worked out until the local limits are found. Federal lines: quotes above $15,000, formal above $350,000.",
+   "document_title": "Procurement Policy and Procedures Manual, PRO-001 Rev. 16",
+   "document_number": "PRO-001 Rev. 16",
+   "effective_or_revision_date": "2025-05-01",
+   "source_link": "https://gohrt.com/wp-content/uploads/2021/10/PRO-001-Procurement-Policy-and-Procedures-Manual-Rev.-16.pdf",
+   "read_date": "2026-12-26",
+   "pages_cited": "42, 41, 33",
+   "not_confirmed": [
+    "no-quote limit",
+    "quote rules",
+    "formal bid limit",
+    "co-op rules",
+    "commission dollar line",
+    "local preference"
+   ],
+   "notes": "Only about the first 51 of 339 pages could be read here. Buys expected to exceed $100,000 need public notice, posted for at least ten days, but the formal bid line itself was not read. Limits and quote rules should be in Section VIII, co-op rules at VIII.N (pages 109 to 111), and local preference in Section XIX (page 135). Open the PDF by hand for these.",
+   "document_has_personal_details": false,
+   "exact_quotes": [
+    {
+     "topic": "Formal bid",
+     "section": "VI.B.1",
+     "page": "42",
+     "text": "Procurements expected to exceed $100,000 require public notice",
+     "link": "https://gohrt.com/wp-content/uploads/2021/10/PRO-001-Procurement-Policy-and-Procedures-Manual-Rev.-16.pdf"
+    },
+    {
+     "topic": "Who approves",
+     "section": "V",
+     "page": "41",
+     "text": "The Commission's President and CEO is the Commission's Contracting Officer.",
+     "link": "https://gohrt.com/wp-content/uploads/2021/10/PRO-001-Procurement-Policy-and-Procedures-Manual-Rev.-16.pdf"
+    },
+    {
+     "topic": "Federal money",
+     "section": "II.B",
+     "page": "33",
+     "text": "State and Federal procurement law shall both apply to the extent practical",
+     "link": "https://gohrt.com/wp-content/uploads/2021/10/PRO-001-Procurement-Policy-and-Procedures-Manual-Rev.-16.pdf"
+    }
+   ],
+   "save_by_hand": []
+  }
+ ],
+ "coop_memberships": [],
+ "documents": [
+  {
+   "agency": "City of Virginia Beach",
+   "document": "Vendor Information and Opportunities",
+   "date": "",
+   "link": "https://finance.virginiabeach.gov/swam-business/vendor-information-and-opportunities",
+   "kind": "Web page",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Virginia Beach",
+   "document": "Supplier Services",
+   "date": "",
+   "link": "https://finance.virginiabeach.gov/purchasing/supplier-services",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Virginia Beach",
+   "document": "Forecast Opportunities",
+   "date": "",
+   "link": "https://s3.us-east-1.amazonaws.com/virginia-beach-departments-docs/finance/Purchasing/SWam/Forecast-Opportunities.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Save by hand. Found by search, not read. The site's reader rules were not checked",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Norfolk",
+   "document": "Procurement Manual: City Code Chapter 33.1 With Regulations",
+   "date": "2009-07-01",
+   "link": "https://dhcd.ko.virginia.gov/sites/default/files/Docx/procurement/norfolks-procurement-policy-and-procedures.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Norfolk",
+   "document": "Norfolk Purchasing page",
+   "date": "",
+   "link": "https://norfolk.gov/4593/Purchasing",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Found by search, not read. The site's reader rules were not checked",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Chesapeake",
+   "document": "A Guide to Procurement Information and Opportunities",
+   "date": "2010-09",
+   "link": "https://chesapeakeva.biz/wp-content/uploads/2024/12/Guide-to-Procurement-Opportunities.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Virginia Beach City Public Schools",
+   "document": "Policy 3-32: Emergency/Small/Sole Source Purchases",
+   "date": "2025-05-27",
+   "link": "https://schoolboard.vbschools.com/policies/section-3/3-32",
+   "kind": "Web page",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Virginia Beach City Public Schools",
+   "document": "Policy 3-90, Contract Execution Policy For CIP Projects",
+   "date": "2024-09-10",
+   "link": "https://schoolboard.vbschools.com/policies/section-3/3-90",
+   "kind": "Web page",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Virginia Beach City Public Schools",
+   "document": "Procurement page",
+   "date": "2026-07-02",
+   "link": "https://www.vbschools.com/budget/procurement",
+   "kind": "Web page",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Virginia Beach City Public Schools",
+   "document": "Policy 3-30, Purchasing and Procurement of Goods and Services",
+   "date": "",
+   "link": "https://schoolboard.vbschools.com/policies/section-3/3-30",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Virginia Beach City Public Schools",
+   "document": "Policy 3-31, Cooperative Procurement",
+   "date": "",
+   "link": "https://www.vbschools.com/fs/pages/19413",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Found by search, not read. The site limits automated reading in places",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Virginia Beach City Public Schools",
+   "document": "Policy 3-33, Requisitions/Purchase Orders",
+   "date": "",
+   "link": "https://www.vbschools.com/fs/pages/19415",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Found by search, not read. The site limits automated reading in places",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Virginia Beach City Public Schools",
+   "document": "Policy 3-35, Competitive Sealed Bidding/Awards",
+   "date": "",
+   "link": "https://schoolboard.vbschools.com/policies/section-3/3-35",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Virginia Beach City Public Schools",
+   "document": "Policy 3-35.1, Competitive Sealed Bidding/Awards",
+   "date": "",
+   "link": "https://schoolboard.vbschools.com/policies/section-3/3-35-1",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Virginia Beach City Public Schools",
+   "document": "Policy 3-37, Vendors/Contractors/Sales Representatives",
+   "date": "",
+   "link": "https://www.vbschools.com/fs/pages/19420",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Found by search, not read. The site limits automated reading in places",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Virginia Beach City Public Schools",
+   "document": "Policy 3-39, Architectural and Engineering Services",
+   "date": "",
+   "link": "https://www.vbschools.com/fs/pages/19422",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Found by search, not read. The site limits automated reading in places",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Virginia Beach City Public Schools",
+   "document": "Policy 3-89, General Contract Execution Policy",
+   "date": "",
+   "link": "https://schoolboard.vbschools.com/fs/pages/19598",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Virginia Beach City Public Schools",
+   "document": "Supplier Guide",
+   "date": "",
+   "link": "https://www.vbschools.com/fs/resource-manager/view/496279b0-087b-42d0-89a5-c072ef6f517f",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Found by search, not read. The site limits automated reading in places",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Hampton Roads Transit",
+   "document": "Procurement Policy and Procedures Manual, PRO-001 Rev. 16",
+   "date": "2025-05-01",
+   "link": "https://gohrt.com/wp-content/uploads/2021/10/PRO-001-Procurement-Policy-and-Procedures-Manual-Rev.-16.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Hampton Roads Transit",
+   "document": "Procurement Policy and Procedures Manual Rev. 13",
+   "date": "",
+   "link": "https://gohrt.com/wp-content/uploads/2024/04/PRO-001-Procurement-Policy-and-Procedures-Manual-Rev.-13.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  }
+ ]
+}

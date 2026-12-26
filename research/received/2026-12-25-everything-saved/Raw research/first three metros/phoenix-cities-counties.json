@@ -1,0 +1,1653 @@
+[
+ {
+  "metro": "Phoenix",
+  "agency": "City of Phoenix",
+  "type": "city",
+  "county": "Maricopa",
+  "doc_title": "Rules pieced together from official city records: annual financial report, council minutes and the transit department's federal procurement policy. Administrative Regulation 3.10 itself was not found.",
+  "doc_url": "https://www.phoenix.gov/content/dam/phoenix/financesite/documents/acfr/2024PHXACFRFinalOnlineRS.pdf",
+  "doc_date": "Financial report for fiscal year 2024; threshold change adopted June 28, 2023",
+  "doc_number": "Ordinance G-7125 (City Code Chapter 43); Administrative Regulation 3.10",
+  "read_date": "2026-12-25",
+  "no_quote_limit": "not found",
+  "quotes_rule": "not found. The informal range must end at the $250,000 formal line, but where it begins and how many quotes it takes are in Administrative Regulation 3.10, which the city does not appear to post.",
+  "formal_rule": "$250,000: the formal competitive procurement threshold, raised from $100,000 by the City Council on June 28, 2023 (Ordinance G-7125). Whether the line is 'at' or 'over' $250,000 is not stated in what could be read.",
+  "approver": "The dollar level for City Council approval was not found stated as a rule. In practice council agendas carry contracts by ordinance, authorizing the City Manager or designee to sign. The council also raised a separate 'payment ordinance threshold' from $8,600 to $32,000 on the same day; the readable documents do not explain it.",
+  "coops": "Yes, regularly. The route shown in council items: city staff waive standard competition under Administrative Regulation 3.10 through an approved Determination Memo, for the reason 'Special Circumstances - Alternative Competition', and the item states that the original contract was awarded through a competitive process consistent with Chapter 43 of the City Code. The ones read all went to the City Council. Examples in the records read: State of Arizona contracts, Mohave Educational Services Cooperative (the city is a member) and NASPO ValuePoint. The purchasing co-op S.A.V.E. lists it as a member as of September 25, 2026 (list kept by the City of Mesa); membership shows access, not the rules for using it. The regulation's own conditions and any dollar limits on co-op use were not found.",
+  "exceptions": "From council items: sole source by approved Determination Memo; legal services are exempt from the Procurement Code; books, periodicals and subscriptions that are impractical to compete are exempt under section I(6)(B)(3) of the regulation. The full list was not found.",
+  "local_preference": "not found",
+  "federal_rule": "Transit money only. The transit department's policy (revised April 2025) uses $10,000 for micro-purchases and $250,000 for the simplified-acquisition threshold, with quotes from 'an adequate number' of sources between them. Its newer January 2026 form uses $15,000 for micro-purchases. No citywide federal rule was found.",
+  "note": "PARTIAL: the $250,000 formal line is confirmed from the city's own records, but the start of informal quotes is not. The city's code host may not be read by automated tools, and no copy of Administrative Regulation 3.10 turned up in more than two differently worded searches of phoenix.gov. A person should open City Code Chapter 43 and ask the Procurement Division for the regulation. The transit policy and the 2026 transit form disagree on the micro-purchase limit ($10,000 against $15,000); the form is newer.",
+  "personal_info": true,
+  "quotes": [
+   {
+    "topic": "Formal bid",
+    "section": "Council meeting results, June 28, 2023, item 49",
+    "page": "5",
+    "text": "Amend Chapter 43, Articles II and III, Phoenix City Code Relating to Formal Competitive Procurement Threshold"
+   },
+   {
+    "topic": "Formal bid",
+    "section": "Council meeting results, June 28, 2023, item 49",
+    "page": "5",
+    "text": "This item was adopted."
+   },
+   {
+    "topic": "Formal bid",
+    "section": "Annual Comprehensive Financial Report, fiscal year 2024",
+    "page": "vii",
+    "text": "the formal competitive procurement threshold was raised to $250,000 (from $100,000)."
+   },
+   {
+    "topic": "Who approves",
+    "section": "Annual Comprehensive Financial Report, fiscal year 2024",
+    "page": "vii",
+    "text": "The payment ordinance threshold was raised to $32,000 (from $8,600),"
+   },
+   {
+    "topic": "Who approves",
+    "section": "Council minutes, June 12, 2024, item 43 (Ordinance S-50952)",
+    "page": "33",
+    "text": "Request to authorize the City Manager, or his designee, to enter into contract with Cintas Corporation, to provide fire extinguisher inspection, testing and maintenance services throughout the City."
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "Council minutes, June 12, 2024, item 43",
+    "page": "33",
+    "text": "In accordance with Administrative Regulation 3.10, standard competition was waived as a result of an approved Determination Memo based on the following reason: Special Circumstances Alternative Competition."
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "Council minutes, June 12, 2024, item 43",
+    "page": "33",
+    "text": "The contract was awarded through a competitive process consistent with the City's procurement processes, as set forth in the Phoenix City Code, Chapter 43."
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "Council minutes, June 12, 2024, item 45",
+    "page": "34",
+    "text": "The State of Arizona Auctioneering Services contract was awarded using a competitive process consistent with the City's procurement processes set forth in the Phoenix City Code, Chapter 43."
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "Council minutes, March 20, 2024, item 36",
+    "page": "38",
+    "text": "The City is a member of Mohave Educational Services Cooperative (MESC)"
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "Council minutes, March 20, 2024, item 47",
+    "page": "48",
+    "text": "The National Association of State Procurement Officials ValuePoint Cooperative was adopted to obtain best value"
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "S.A.V.E. member agency list, as of September 25, 2026 (kept by the City of Mesa)",
+    "page": "PDF",
+    "text": "City of Phoenix"
+   },
+   {
+    "topic": "Exceptions",
+    "section": "Council agenda, October 7, 2026, item 27",
+    "page": "76",
+    "text": "In accordance with Administrative Regulation 3.10, standard competition was waived as a result of an approved Determination Memo based on the following reason: Sole Source."
+   },
+   {
+    "topic": "Exceptions",
+    "section": "Council agenda, October 7, 2026, item 38, citing AR 3.10 section I(6)(B)(3)",
+    "page": "96",
+    "text": "Books, periodicals, newspapers, and magazine subscriptions that are impractical to compete are exempt from all solicitation and determination processes."
+   },
+   {
+    "topic": "Exceptions",
+    "section": "Council minutes, March 20, 2024, item 49",
+    "page": "49",
+    "text": "Legal services are exempt from the Procurement Code."
+   },
+   {
+    "topic": "Federal money",
+    "section": "Public Transit Department, Third-Party Contracting Using FTA Funds (revised April 23, 2025), Ch. VI, 3(A)",
+    "page": "39",
+    "text": "FTA considers micro-purchases to be purchases of $10,000 or less."
+   },
+   {
+    "topic": "Federal money",
+    "section": "Public Transit Department, Third-Party Contracting Using FTA Funds (revised April 23, 2025), Ch. VI, 3(B)",
+    "page": "40",
+    "text": "securing services, supplies, or other properties that cost more than the micropurchase threshold, but do not cost more than the simplified acquisition threshold (i.e., $250,000)."
+   },
+   {
+    "topic": "Federal money",
+    "section": "Public Transit Department, Third-Party Contracting Using FTA Funds (revised April 23, 2025), Ch. VI, 3(B)",
+    "page": "40",
+    "text": "Recipient and Subrecipient should obtain price or rate quotations from an adequate number of qualified sources."
+   },
+   {
+    "topic": "Federal money",
+    "section": "Subrecipient Micropurchase Review Form (version 1/2026)",
+    "page": "form",
+    "text": "A \"micropurchase\" is the acquisition of supplies or services valued at $15,000 or less (the FTA's micropurchase threshold)."
+   }
+  ],
+  "not_found": [
+   "no_quote_limit",
+   "quotes_rule (where informal quotes begin, number of quotes)",
+   "approver (dollar level for City Council approval)",
+   "local_preference",
+   "Administrative Regulation 3.10 (text)",
+   "coops (the regulation's own conditions)"
+  ],
+  "blocked": [
+   {
+    "link": "https://phoenix.municipal.codes/CC/43",
+    "reason": "code host bars AI readers; City Code Chapter 43, Procurement. This is the main page to save by hand"
+   },
+   {
+    "link": "https://apps-secure.phoenix.gov/PublicRecordsSearch/Home/RenderPDF/?id=FLFUPYePeR98858NPQKPgSRU7ejYJAxbBHbqtE+ln+k%3D",
+    "reason": "host's robots file could not be read, so not opened; a City of Phoenix cooperative purchasing agreement"
+   },
+   {
+    "link": "https://apps-secure.phoenix.gov/PublicRecordsSearch/Home/RenderPDF/?id=3QSBqvbD3TlDYIdD1iCm%2FZlUUW44NKzGmW7NuH%2FJ1vM%3D",
+    "reason": "host's robots file could not be read, so not opened; came up in searches on informal limits and local preference, contents not seen"
+   }
+  ]
+ },
+ {
+  "metro": "Phoenix",
+  "agency": "City of Mesa",
+  "type": "city",
+  "county": "Maricopa",
+  "doc_title": "Management Policy 200, Procurement Policy and Procedures; read with the City of Mesa Procurement Rules",
+  "doc_url": "https://www.mesaaz.gov/files/assets/public/v/1/business-development/procurement/managementpolicy200.pdf",
+  "doc_date": "Effective 03/15/79; revised 7/1/2023",
+  "doc_number": "Management Policy 200",
+  "read_date": "2026-12-25",
+  "no_quote_limit": "Up to $10,000: multiple quotes are not required.",
+  "quotes_rule": "Over $10,000 and up to $50,000: the department should get at least three written quotes or proposals. Over $50,000 and up to $100,000: one-time purchases of goods and non-professional services may use three written quotes, three quotes from co-op contracts, sole source, or an informal solicitation; term contracts may use three quotes from co-op contracts, sole source, or competitive selection.",
+  "formal_rule": "Over $100,000: competitive selection under the Procurement Rules, unless excluded, sole source or an emergency. Dollar values are counted on a rolling annual basis.",
+  "approver": "Department head up to $10,000; Procurement Officer over $10,000 up to $50,000; Chief Procurement Officer over $50,000 up to $100,000 (reported to the Council quarterly). City Council must approve goods, non-professional services and capital improvements over $100,000 in advance. Professional services over $100,000 go to the City Manager or an Assistant/Deputy City Manager, not the Council.",
+  "coops": "Yes. (1) The city's own contracts come first where available and practical. (2) Another government's or co-op's contract may be used without the city running its own competition if six conditions in Rule 4.9 are met: it is advantageous; its terms meet the city's requirements; there is a written agreement with the agency or organization signed by the City Manager; the original procurement used similar procedures; that solicitation identified the potential for cooperative use; and it isn't used to get around the rules. Management Policy 200 also requires due diligence on best value. (3) Between $50,000 and $100,000, at least three quotes from co-op contracts satisfies the rule. Council approval over $100,000 still applies to goods and non-professional services; no co-op waiver of it was seen. Named on the city's pages: State of Arizona contracts, OMNIA Partners, Sourcewell, S.A.V.E. (which Mesa hosts) and Axia Cooperative (axiacoop.org).",
+  "exceptions": "Sole source (at least seven days' public notice before award when large-dollar); competition not practical, for professional services; emergency, ratified by the Council if over $100,000; and a list of excluded services such as attorneys, advertising, memberships, travel and utilities.",
+  "local_preference": "No percentage preference in Policy 200, which says departments should use Mesa businesses whenever possible and economical. In a tie, a Mesa respondent wins, then an Arizona respondent. The Rules point to a separate Management Policy 214, Local Business Consideration, which was not found.",
+  "federal_rule": "No dollar limits stated. The Rules say grant-funded purchases must meet the state and federal requirements in the grant agreement.",
+  "note": "CONFLICT WITHIN THE CITY'S OWN PAGES: the web page 'How to Do Business with Mesa' still says formal bids start above $50,000 and staff authority stops at $50,000. The policy as revised July 1, 2023 puts both at $100,000; the policy is used here. The city code (Title 1, Chapter 21) and charter section 609 sit on a host that may not be read, so the code itself was not checked.",
+  "personal_info": false,
+  "quotes": [
+   {
+    "topic": "No quotes",
+    "section": "V.B",
+    "page": "5",
+    "text": "Multiple quotes are not required for Procurements up to $10,000, but it is the Department's responsibility to ensure the Procurement is made in a manner consistent with sound business practices and that the City receives the best value for the price paid."
+   },
+   {
+    "topic": "Quotes",
+    "section": "V.C (over $10,000 up to $50,000)",
+    "page": "5",
+    "text": "The Department should obtain at least three (3) written quotes or proposals."
+   },
+   {
+    "topic": "Quotes",
+    "section": "V.D (over $50,000 up to $100,000), term contracts",
+    "page": "6",
+    "text": "The Department should obtain at least (3) quotes or proposals using Cooperative Contracts."
+   },
+   {
+    "topic": "Formal bid",
+    "section": "V.E (over $100,000)",
+    "page": "6",
+    "text": "Procurements shall be made by Competitive Selection as provided in the Procurement Rules except for those Procurements: (i) excluded from the Competitive Selection requirements by law or this Policy; (ii) deemed a Sole Source Procurement; or (iii) which are an Emergency Procurement."
+   },
+   {
+    "topic": "Formal bid",
+    "section": "V, introduction",
+    "page": "5",
+    "text": "The dollar values in this Section are applied on a rolling annual basis for term Contracts."
+   },
+   {
+    "topic": "Who approves",
+    "section": "VIII.A",
+    "page": "11",
+    "text": "Procurements up to $10,000 may be approved by the Department head or designee. Procurements greater than $10,000 up to $50,000 may be approved by the Procurement Officer. Procurements greater than $50,000 and up to $100,000 may be approved by the Chief Procurement Officer or designee."
+   },
+   {
+    "topic": "Who approves",
+    "section": "VIII.A",
+    "page": "11",
+    "text": "Procurements greater than $50,000 and up to $100,000 that were not approved by the City Council shall be reported to the Council quarterly."
+   },
+   {
+    "topic": "Who approves",
+    "section": "VIII.B",
+    "page": "11",
+    "text": "The Procurement of Materials, Non-Professional Contract Services, and Capital Improvements exceeding $100,000 must receive prior approval from the City Council."
+   },
+   {
+    "topic": "Who approves",
+    "section": "VIII.C",
+    "page": "11",
+    "text": "The Procurement of Professional Services exceeding $100,000 must receive prior approval by the City Manager or Assistant/Deputy City Manager"
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "V.M",
+    "page": "9",
+    "text": "Departments shall utilize existing City Contracts to satisfy their needs for those same Materials and Services covered by such Contracts where available and practical."
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "V.J",
+    "page": "8",
+    "text": "Where a Procurement process conducted by another Governmental Agency or Governmental Organization reasonably satisfies the Competitive Selection processes required by the City, the City may make a cooperative purchase utilizing the governmental Contract."
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "V.J",
+    "page": "8",
+    "text": "Due diligence must be performed to ensure the Contract provides the best value for the City, was conducted in a manner consistent with this policy's Competitive Selection requirements and was established with the intent to be used for cooperative Procurement."
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "Procurement Rules 4.9",
+    "page": "19",
+    "text": "The Procurement Officer is authorized to Procure Materials or Services through any Governmental Agency or Governmental Organization without performing a separate Competitive Selection, provided:"
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "Procurement Rules 4.9",
+    "page": "19",
+    "text": "1. It is advantageous to the City; 2. The terms of the Contract meet the City’s requirements and protect the City’s interests; 3. Such Procurement is made through a written agreement with the Governmental Agency or Governmental Organization executed by the City Manager; 4. Procedures were used in the applicable Procurement which are similar to the requirements of this Article; 5. The Competitive Selection used by the Governmental Agency or Governmental Organization identified the potential cooperative use; and 6. The use of the Cooperative Procurement is not for the purpose of circumventing the general intent of these Rules."
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "How to Do Business with Mesa",
+    "page": "web page",
+    "text": "We actively participate in these agreements, as well as agreements through Omnia Partners, and Sourcewell for many of its commonly used items."
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "How to Do Business with Mesa",
+    "page": "web page",
+    "text": "Where State or other cooperative contracts are used, we do not conduct separate bidding."
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "How to Do Business with Mesa",
+    "page": "web page",
+    "text": "We are a member of the Strategic Alliance for Volume Expenditures (SAVE), which includes local counties, cities and school districts, and we utilize SAVE contracts when appropriate."
+   },
+   {
+    "topic": "Exceptions",
+    "section": "V.L",
+    "page": "9",
+    "text": "Emergency Procurements exceeding $100,000 must be placed on a City Council agenda for ratification at the next reasonably available Council Meeting."
+   },
+   {
+    "topic": "Exceptions",
+    "section": "Procurement Rules 4.7(H)",
+    "page": "18",
+    "text": "For Sole Source procurements that are Large Dollar Procurements, publication on the City’s Vendor Self Service Portal notifying the public and inviting comments will be given not less than seven (7) Days before the Award."
+   },
+   {
+    "topic": "Local preference",
+    "section": "V.B and V.C",
+    "page": "5-6",
+    "text": "Departments should use Mesa businesses whenever possible and economical."
+   },
+   {
+    "topic": "Local preference",
+    "section": "Procurement Rules 4.21(B)",
+    "page": "23",
+    "text": "A Mesa Respondent will be given preference over a nonresident Respondent."
+   },
+   {
+    "topic": "Local preference",
+    "section": "Procurement Rules 4.2(H)",
+    "page": "9",
+    "text": "The amount of any applicable sales, transaction privilege, or use tax is not a factor in evaluating a Response, except as provided by Management Policy 214, Local Business Consideration."
+   },
+   {
+    "topic": "Federal money",
+    "section": "Procurement Rules 4.47",
+    "page": "31",
+    "text": "Such Procurements must meet the mandatory State and Federal requirements for compliance in the Grant agreement."
+   }
+  ],
+  "not_found": [
+   "federal_rule (dollar limits)",
+   "Management Policy 214, Local Business Consideration",
+   "Procurement Rules after section 5.4(E): beyond the readable length"
+  ],
+  "blocked": [
+   {
+    "link": "https://library.municode.com/az/mesa/codes/code_of_ordinances?nodeId=COOR_TIT1AD_CH21THPRMANOFCOSECAIM",
+    "reason": "code host may not be read by automated tools; Mesa City Code Title 1, Chapter 21"
+   },
+   {
+    "link": "https://library.municode.com/az/mesa/codes/code_of_ordinances?nodeId=MECH_ARTVIFITA_S609PR",
+    "reason": "code host may not be read by automated tools; Mesa City Charter section 609"
+   }
+  ]
+ },
+ {
+  "metro": "Phoenix",
+  "agency": "City of Chandler",
+  "type": "city",
+  "county": "Maricopa",
+  "doc_title": "Purchasing Procedures (city web page)",
+  "doc_url": "https://www.chandleraz.gov/business/vendor-services/purchasing/purchasing-procedures",
+  "doc_date": "not shown",
+  "doc_number": "City Code Chapter 3 (sections 3-10 to 3-13), not readable",
+  "read_date": "2026-12-25",
+  "no_quote_limit": "Not stated outright. The page's first tier starts at $10,000, which implies no set quote rule below that.",
+  "quotes_rule": "$10,000 to $99,999: three quotes.",
+  "formal_rule": "$100,000 and above: formal solicitation (invitation for bid or request for proposal).",
+  "approver": "City Council approval threshold: $100,000, for goods, services, construction and consulting contracts.",
+  "coops": "In practice yes; the rule itself was not found. Council minutes from July 2018 list purchases made on contracts of two national co-ops (TCPN and NIPA), Maricopa County and the City of Peoria. The conditions probably sit in City Code section 3-13, 'Special Circumstances', which could not be read. The purchasing co-op S.A.V.E. lists it as a member as of September 25, 2026 (list kept by the City of Mesa); membership shows access, not the rules for using it.",
+  "exceptions": "not found in detail. The code has a 'Special Circumstances' section (3-13), and sole source purchases go to the Council in practice.",
+  "local_preference": "not found",
+  "federal_rule": "not found",
+  "note": "The page lists tiers as headings, not sentences: '$10,000 - $99,999' and 'Three Quotes', then '$100,000 and above' and 'Formal Solicitation'. The pairing follows their order. Construction is bought by a separate division under state law (Title 34). The city code sits on a host that may not be read.",
+  "personal_info": true,
+  "quotes": [
+   {
+    "topic": "Quotes",
+    "section": "Solicitation Thresholds",
+    "page": "web page",
+    "text": "$10,000 - $99,999"
+   },
+   {
+    "topic": "Quotes",
+    "section": "Solicitation Thresholds",
+    "page": "web page",
+    "text": "Three Quotes"
+   },
+   {
+    "topic": "Formal bid",
+    "section": "Solicitation Thresholds",
+    "page": "web page",
+    "text": "$100,000 and above"
+   },
+   {
+    "topic": "Formal bid",
+    "section": "Solicitation Thresholds",
+    "page": "web page",
+    "text": "Formal Solicitation"
+   },
+   {
+    "topic": "Who approves",
+    "section": "City Council Approval Thresholds",
+    "page": "web page",
+    "text": "$100,000"
+   },
+   {
+    "topic": "Who approves",
+    "section": "City Council Approval Thresholds",
+    "page": "web page",
+    "text": "Contracts for materials, supplies, equipment, services and construction."
+   },
+   {
+    "topic": "Who approves",
+    "section": "City Council Approval Thresholds",
+    "page": "web page",
+    "text": "Contracts for consulting services."
+   },
+   {
+    "topic": "Who approves",
+    "section": "Council minutes, July 2018, item 6 background (Ordinance No. 4820)",
+    "page": "11",
+    "text": "The Central Procurement Office in the Management Services Department, Purchasing Division, conducts all procurements except procurements for construction and construction services."
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "Council minutes, July 12, 2018, item 24",
+    "page": "3",
+    "text": "utilizing The Cooperative Purchasing Network (TCPN) Contract No. R141801"
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "Council minutes, July 12, 2018, item 25",
+    "page": "3",
+    "text": "utilizing the Maricopa County Contract No. 16015"
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "Council minutes, July 12, 2018, item 26",
+    "page": "3",
+    "text": "utilizing City of Peoria Contract No. ACON29214C"
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "Council minutes, July 12, 2018, item 27",
+    "page": "4",
+    "text": "utilizing National Intergovernmental Purchasing Alliance NIPA) Contract No. 150063-SK"
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "S.A.V.E. member agency list, as of September 25, 2026 (kept by the City of Mesa)",
+    "page": "PDF",
+    "text": "City of Chandler"
+   },
+   {
+    "topic": "Exceptions",
+    "section": "Council minutes, July 12, 2018, item 28",
+    "page": "4",
+    "text": "SOLE SOURCE PURCHASE of sound system equipment"
+   }
+  ],
+  "not_found": [
+   "no_quote_limit (stated outright)",
+   "coops (conditions)",
+   "exceptions",
+   "local_preference",
+   "federal_rule"
+  ],
+  "blocked": [
+   {
+    "link": "https://library.municode.com/az/chandler/codes/code_of_ordinances",
+    "reason": "code host may not be read by automated tools; Chapter 3, sections 3-10 to 3-13, hold the full rules"
+   }
+  ]
+ },
+ {
+  "metro": "Phoenix",
+  "agency": "Town of Gilbert",
+  "type": "city",
+  "county": "Maricopa",
+  "doc_title": "Purchasing FAQs (town web page); purchasing rules not found",
+  "doc_url": "https://www.gilbertaz.gov/departments/finance-mgmt-services/purchasing-division/purchasing-faqs",
+  "doc_date": "No date shown; stored copy, date unknown",
+  "doc_number": "not shown",
+  "read_date": "2026-12-25",
+  "no_quote_limit": "not found",
+  "quotes_rule": "not found",
+  "formal_rule": "not found",
+  "approver": "not found",
+  "coops": "Rule not found. The town's FAQ asks 'Does the Town take advantage of any Cooperative Purchasing with other agencies?' but the answers did not come through. The purchasing co-op S.A.V.E. lists it as a member as of September 25, 2026 (list kept by the City of Mesa); membership shows access, not the rules for using it.",
+  "exceptions": "not found",
+  "local_preference": "not found",
+  "federal_rule": "not found",
+  "note": "CHECK BEFORE USE: the site's robots file could not be fetched, and the reader could not tell 'missing' from 'refused'. This one page came back as an undated stored copy, so nothing further on the site was read. If you prefer the strictest reading of the robots rule, drop this row and save the page by hand. The FAQ page has the right questions (quotes or bid, co-ops, who may sign contracts), but its answers open only on a click and were not in the text. A person can read them in a minute.",
+  "personal_info": false,
+  "quotes": [
+   {
+    "topic": "Quotes",
+    "section": "Purchasing FAQs (question only)",
+    "page": "web page",
+    "text": "How does Gilbert determine when to obtain quotes for items vs. posting a bid?"
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "Purchasing FAQs (question only)",
+    "page": "web page",
+    "text": "Does the Town take advantage of any Cooperative Purchasing with other agencies?"
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "S.A.V.E. member agency list, as of September 25, 2026 (kept by the City of Mesa)",
+    "page": "PDF",
+    "text": "Town of Gilbert"
+   }
+  ],
+  "not_found": [
+   "no_quote_limit",
+   "quotes_rule",
+   "formal_rule",
+   "approver",
+   "coops",
+   "exceptions",
+   "local_preference",
+   "federal_rule"
+  ],
+  "blocked": [
+   {
+    "link": "https://www.gilbertaz.gov/departments/finance-mgmt-services/purchasing-division/purchasing-faqs",
+    "reason": "answers are hidden until clicked and were not in the text; open by hand"
+   },
+   {
+    "link": "https://www.gilbertaz.gov/business/purchasing-division",
+    "reason": "site's robots file could not be fetched, so not opened; the town's purchasing page"
+   }
+  ]
+ },
+ {
+  "metro": "Phoenix",
+  "agency": "City of Glendale",
+  "type": "city",
+  "county": "Maricopa",
+  "doc_title": "Finance Administrative Policy No. 1: Procurement Policy & Procedures",
+  "doc_url": "https://www.glendaleaz.gov/files/assets/city/v/1/budget-amp-finance/documents/fap1-procurement-03425-final.pdf",
+  "doc_date": "Effective 10/06/2015; file name suggests a March 2025 edition, but no revision date was found in the text",
+  "doc_number": "No. 1",
+  "read_date": "2026-12-25",
+  "no_quote_limit": "Under $5,000: the department does its own due diligence, per the city's web page. The 2015 policy allows direct purchase up to $9,999.99 if the price is fair and reasonable, though its definitions ask for three verbal quotes in that range whenever practical.",
+  "quotes_rule": "$5,000 to $9,999: at least three quotes, verbal or written (web page). $10,000 to $99,999: at least three written quotes (web page and policy). Whenever practical, one of the three must come from a Minority Business Enterprise.",
+  "formal_rule": "$100,000 or more: formal methods, publicly advertised in a newspaper. The amount counts every extension term of the contract.",
+  "approver": "City Council approves formal purchases of $100,000 or more, and exempt purchases at or above the same amount. The Finance Director approves sole source, special and emergency requests up to $99,999.99.",
+  "coops": "Yes, with paperwork. (1) The city's own contracts and co-op contracts already in place take a purchase out of the quote tiers. (2) Contracts bid by another Arizona government, or by a national consortium the city belongs to, may be used 'under the same terms as the originating agency'. Each needs a signed 'Linking Agreement' between Glendale and the vendor. Up to $99,999.99 the department sends the Linking Agreement with its requisition; at $100,000 or more it needs the Procurement Administrator's approval before starting, then legal review. The policy says the Linking Agreement must be approved by Council; it lists this under the $100,000-and-up steps. Later amendments to the original contract can be adopted by the Finance Director without going back to Council. Named on the city's page: State of Arizona and Maricopa County contracts, with links to Mohave, S.A.V.E., OMNIA Partners (NIPA, NCPA), H-GAC and Sourcewell. 1GPA is not mentioned there. The purchasing co-op S.A.V.E. lists it as a member as of September 25, 2026 (list kept by the City of Mesa); membership shows access, not the rules for using it.",
+  "exceptions": "Fifteen exempt categories in section 201 (legal settlements, utilities, memberships, seminars, intergovernmental agreements, real estate and others), sole source, special procurement and emergency. An emergency of $100,000 or more needs the City Manager, then Council confirmation as soon as possible.",
+  "local_preference": "No percentage or price preference found. The Finance Director is to try to locate minority-owned businesses, 'including local vendors'. A local vendor is defined as one with an office in the city or its water and sewer service area.",
+  "federal_rule": "No micro-purchase or simplified-acquisition limit is stated. Federal awards follow the city's own procurement methods, with no state or local geographic preference unless a federal law calls for it.",
+  "note": "The policy and the city's web pages differ in detail. The web pages start quotes at $5,000; the policy's written tier starts at $10,000 and its section 702-1 says verbal quotes may be used up to $99,999.99. Read the web page's table as the working rule and check with Procurement.",
+  "personal_info": false,
+  "quotes": [
+   {
+    "topic": "No quotes",
+    "section": "Procurement Process page, table, $0 - $4,999",
+    "page": "web page",
+    "text": "Due diligence conducted by employees in Department"
+   },
+   {
+    "topic": "Quotes",
+    "section": "Procurement Process page, table, $5,000 - $9,999",
+    "page": "web page",
+    "text": "Minimum 3 quotes submitted verbally or in writing by vendor to the Department"
+   },
+   {
+    "topic": "Quotes",
+    "section": "Procurement Process page, table, $10,000 - $99,999",
+    "page": "web page",
+    "text": "Minimum 3 quotes submitted in writing by vendor to the Department"
+   },
+   {
+    "topic": "No quotes",
+    "section": "701",
+    "page": "14",
+    "text": "Procurement of supplies and services up to $9,999.99 are defined as Small Dollar purchases which may be made by seeking competition, such as calling for quotes and shopping around at different suppliers, or by direct purchase, provided it is determined that the price is fair and reasonable."
+   },
+   {
+    "topic": "No quotes",
+    "section": "300, definition of Informal Verbal Purchases",
+    "page": "6",
+    "text": "means purchases of $1.00 and up to $9,999.99 that are not covered under an existing cooperative or city contract which require a minimum of three verbal quotations whenever practical."
+   },
+   {
+    "topic": "Quotes",
+    "section": "300, definition of Informal Written Purchases",
+    "page": "6",
+    "text": "means purchases of $10,000 and up to $99,999.99 that are not covered under an existing cooperative or city contract which require a minimum of three written quotations whenever practical."
+   },
+   {
+    "topic": "Quotes",
+    "section": "702-1",
+    "page": "15",
+    "text": "Procurement of supplies and services, when the cost is $10,000.00 or more and up to $99,999.99 may be made using verbal quotations. Written quotations are optional and preferred."
+   },
+   {
+    "topic": "Quotes",
+    "section": "702-1",
+    "page": "15",
+    "text": "A reasonable number of vendors, and not less than three, shall be solicited to submit informal written quotations."
+   },
+   {
+    "topic": "Quotes",
+    "section": "602",
+    "page": "13-14",
+    "text": "Whenever practical, a purchaser of goods and services estimated to cost more than $9,999.99 and less than $99,999.99 shall obtain at least one of the three required price quotes from a Minority Business Enterprise."
+   },
+   {
+    "topic": "Quotes",
+    "section": "Procurement Policies page",
+    "page": "web page",
+    "text": "Quotations are used by buyers for purchases between $5,000 and $100,000."
+   },
+   {
+    "topic": "Formal bid",
+    "section": "703-1",
+    "page": "16",
+    "text": "Procurements of goods and services when the cost is $100,000 or more shall be made by Formal methods as described in Sections 703 through 708 this policy and any applicable federal and state laws, rules and regulations except as provided for herein."
+   },
+   {
+    "topic": "Formal bid",
+    "section": "703-1",
+    "page": "16",
+    "text": "The threshold shall be calculated using all goods and services and all initial and extension terms available under one contract (i.e., all amounts of compensation available for the life of the contract)."
+   },
+   {
+    "topic": "Who approves",
+    "section": "703-1",
+    "page": "16",
+    "text": "Formal procurements must be approved by the City Council that are valued at $100,000 or more after legal approval is provided."
+   },
+   {
+    "topic": "Who approves",
+    "section": "201",
+    "page": "3",
+    "text": "However, any procurements at or in excess of one hundred thousand dollars ($100,000.00) require formal Council approval."
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "708",
+    "page": "27",
+    "text": "Cooperative Purchasing allows the city to use other units of government \"agency\" procurements to make purchases under the same terms as the originating agency."
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "708",
+    "page": "27",
+    "text": "Although the originating agency will have signed a contract with a vendor, a formal acknowledgement or \"Linking Agreement\" is required to obligate both the City of Glendale and the Vendor to abide by the terms of the originating agency's contract."
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "708",
+    "page": "27",
+    "text": "For procurements up to $99,999.99, the city department initiating the purchase and using a cooperative purchase shall submit all required documentation including the Linking Agreement to Procurement with a purchase requisition."
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "708",
+    "page": "27",
+    "text": "For procurements of $100,000 or more, the city department shall obtain approval from the Procurement Administrator before initiating a cooperative purchase and legal review by submitting a written request including."
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "708",
+    "page": "28",
+    "text": "The linking agreement must be approved by Council."
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "Procurement Policies page",
+    "page": "web page",
+    "text": "The State of Arizona and Maricopa County institute and administer cooperative purchasing agreements with counties, cities and school districts. The City of Glendale actively participates in these agreements for many of its commonly used items."
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "S.A.V.E. member agency list, as of September 25, 2026 (kept by the City of Mesa)",
+    "page": "PDF",
+    "text": "City of Glendale"
+   },
+   {
+    "topic": "Exceptions",
+    "section": "704",
+    "page": "25",
+    "text": "Award of a Sole Source Procurement which is $100,000.00 or more requires the joint approval of the Finance Director and the City Council."
+   },
+   {
+    "topic": "Exceptions",
+    "section": "706",
+    "page": "26",
+    "text": "Emergency purchases of $100,000 or more, whether occurring during or after working hours, shall require the approval confirmation of the City Council at the earliest possible date."
+   },
+   {
+    "topic": "Local preference",
+    "section": "602",
+    "page": "13",
+    "text": "The Finance Director shall take steps to strive to locate Minority Business Enterprises (as defined in this policy) interested in doing business with the City of Glendale, including local vendors."
+   },
+   {
+    "topic": "Federal money",
+    "section": "710",
+    "page": "28",
+    "text": "and must be conducted in a manner that prohibits the use of statutorily or administratively imposed state, local, or tribal geographical preferences in the evaluation of bids or proposals, except in those cases where applicable Federal statutes expressly mandate or encourage geographic preference."
+   },
+   {
+    "topic": "Federal money",
+    "section": "710",
+    "page": "29",
+    "text": "When procuring goods or services under the Federal award, Departments must use the procurement methods outlined in section 701 through 709 of this policy."
+   }
+  ],
+  "not_found": [
+   "federal_rule (dollar limits)",
+   "revision date"
+  ],
+  "blocked": []
+ },
+ {
+  "metro": "Phoenix",
+  "agency": "City of Scottsdale",
+  "type": "city",
+  "county": "Maricopa",
+  "doc_title": "City of Scottsdale Procurement Code (code, rules and procedures)",
+  "doc_url": "https://www.scottsdaleaz.gov/docs/default-source/scottsdaleaz/purchasing/procurement-code.pdf?sfvrsn=15946287_2",
+  "doc_date": "Effective April 18, 2026",
+  "doc_number": "Scottsdale Revised Code, Chapter 2, sections 2-180 and following",
+  "read_date": "2026-12-25",
+  "no_quote_limit": "Up to $25,000 (Micro Purchase): the procurement agent may buy directly if the price is fair and reasonable. Tax is left out of the count; freight and installation are included.",
+  "quotes_rule": "Over $25,000 and up to $50,000: the procurement agent uses a fax quote or informal quote method. The fax quote method calls for at least three potential suppliers. Professional and city services in this range use an informal request for proposals.",
+  "formal_rule": "Over $50,000: formal procedures. Only the City Council can change these limits.",
+  "approver": "The purchasing director runs procurement and may delegate it in writing. Some formal awards go to the City Council, with the intent to award posted on the council agenda 10 days before the meeting, but the dollar line was not found in the readable part of the code. A December 2025 City Auditor report says, writing about construction, that contracts of $25,000 and over must be awarded by the Council.",
+  "coops": "Yes, but the conditions could not be read in full. (1) The code allows use of an 'existing contract' of another government or a national consortium, joint solicitations, and co-op contracts. (2) A co-op contract is defined as one bid by another Arizona government or by a national consortium of which Scottsdale is a member, and it must comply with section 2-191, including conforming with the 'purpose and spirit' of the city's code. (3) Purchases under another government's contract over $25,000 need a quote file. The approval, commitment, reporting and posting steps are in section 2-191 (pages 50-52), past the readable length. The parts read name no particular co-op. The purchasing co-op S.A.V.E. lists it as a member as of September 25, 2026 (list kept by the City of Mesa); membership shows access, not the rules for using it.",
+  "exceptions": "Sole source (2-189), emergency (2-190), other governments' contracts (2-191), professional services (2-192), one-vendor 'atypical' purchases up to $50,000 with the director's authorization, and contracts outside the code altogether: intergovernmental agreements, legal settlements and expert witnesses.",
+  "local_preference": "No percentage preference found. Scottsdale location only breaks ties, ahead of the Phoenix metro area and then the state. City sales tax is not counted against a local bidder when an outside bidder would not pay an equal rate.",
+  "federal_rule": "No dollar limits stated in the part read. The code says purchases with federal money must follow federal and state law, and the director decides what differs from the city's normal process.",
+  "note": "Current edition, effective April 18, 2026. The page numbers are the document's printed ones; two readings differed by one page. The code's table of contents still says 'not exceeding $25,000' for atypical purchases while the text says $50,000. The auditor's $25,000 council line does not appear in the part of the code that could be read, so check it before relying on it.",
+  "personal_info": false,
+  "quotes": [
+   {
+    "topic": "No quotes",
+    "section": "R2-187.5(A)",
+    "page": "17",
+    "text": "For purchases not exceeding $25,000 the procurement agent may seek competition or directly purchase any commodities/services requested provided it is determined that the price is fair and reasonable."
+   },
+   {
+    "topic": "No quotes",
+    "section": "R2-187.5(B)",
+    "page": "17",
+    "text": "When determining the value for a Micro Purchase threshold, the tax is to be excluded, but any cost for installation, freight or other miscellaneous costs are to be included as per R2-185.2 and R2-187.1."
+   },
+   {
+    "topic": "Quotes",
+    "section": "R2-187.6(A)",
+    "page": "18",
+    "text": "For purchases exceeding $25,000 and up to the formal bid limit the procurement agent may use either the fax quote method or the informal quote method as the procurement agent believes is fair and reasonable and in the best interests of the City."
+   },
+   {
+    "topic": "Quotes",
+    "section": "R2-187.6(B)(1)",
+    "page": "18",
+    "text": "The procurement agent should locate a minimum of three potential sources/suppliers and send a request for a fax quote listing all pertinent requirements and specifications which will enable the suppliers to give a proper quote based on the request."
+   },
+   {
+    "topic": "Quotes",
+    "section": "R2-187.11(C)",
+    "page": "22",
+    "text": "Selection of contractors to provide Professional Services exceeding $25,000 up to the formal bid limit shall be made using the informal request for proposal process."
+   },
+   {
+    "topic": "Formal bid",
+    "section": "2-185(a)",
+    "page": "14",
+    "text": "Procurements of fifty thousand dollars ($50,000) or less shall be made by informal procedures in accordance with the provisions of section 2-187 of this code"
+   },
+   {
+    "topic": "Formal bid",
+    "section": "2-185(b)",
+    "page": "14",
+    "text": "Procurements of over fifty thousand dollars ($50,000) shall be made by formal procedures in accordance with the provisions of section 2-188 of this code"
+   },
+   {
+    "topic": "Formal bid",
+    "section": "2-185(c)",
+    "page": "14",
+    "text": "The procurement limits set forth above shall be adjusted only through approval by city council."
+   },
+   {
+    "topic": "Who approves",
+    "section": "2-180(c)",
+    "page": "3",
+    "text": "The director may delegate the authority for procurement pursuant to the requirements of this code to a department of the city."
+   },
+   {
+    "topic": "Who approves",
+    "section": "R2-188.8(G)(2)",
+    "page": "35",
+    "text": "For City Council awarded solicitations the official notice of intent to award is accomplished via the City Council agenda publication 10 days prior to the City Council meeting."
+   },
+   {
+    "topic": "Who approves",
+    "section": "City Auditor report, Procurement of Construction Services, December 5, 2025",
+    "page": "2",
+    "text": "As established by the Council-approved Procurement Code, construction contracts over $50,000 follow formal procedures (e.g. sealed bids or proposals) and contracts $25,000 and over must be awarded by City Council."
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "2-184, definition",
+    "page": "8",
+    "text": "Cooperative purchasing contract means a written agreement with a business for the purchase of goods or services that was bid by another Arizona governmental entity or national consortium of which Scottsdale is a member."
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "2-184, definition",
+    "page": "8",
+    "text": "This contract must comply with section 2-191 including conforming \"with the purpose and spirit of this code.\""
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "2-184, definition",
+    "page": "9",
+    "text": "Existing contracts means, as related to section 2-191 of this code, a currently existing contract of another governmental agency or a national consortium that conforms to the purpose and spirit of this code."
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "P2-187.1(D)",
+    "page": "29",
+    "text": "The procurement agent shall set up Quote Files for all Atypical, Sole Source (SS) and Other Government Entity (GV) purchases that are over $25,000."
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "S.A.V.E. member agency list, as of September 25, 2026 (kept by the City of Mesa)",
+    "page": "PDF",
+    "text": "City of Scottsdale"
+   },
+   {
+    "topic": "Exceptions",
+    "section": "R2-187.10",
+    "page": "21",
+    "text": "Atypical Purchases Not Exceeding $50,000"
+   },
+   {
+    "topic": "Exceptions",
+    "section": "R2-187.10",
+    "page": "21",
+    "text": "Atypical purchases, as defined in Section 2-184, may be purchased by direct selection from one vendor upon authorization by the director."
+   },
+   {
+    "topic": "Local preference",
+    "section": "R2-188.8(E)",
+    "page": "35",
+    "text": "In the event two or more low responsive bids from responsible bidders are identical in price and meet all the requirements and criteria set forth in the Invitation for Bids, the tie shall be broken according to the following factors in order of priority:"
+   },
+   {
+    "topic": "Local preference",
+    "section": "R2-187.6(C)(12)(d)",
+    "page": "19-20",
+    "text": "1. Business location: a. Scottsdale b. Phoenix Metro area c. State of Arizona 2. Drawing lots."
+   },
+   {
+    "topic": "Local preference",
+    "section": "R2-187.6(C)(10)",
+    "page": "19",
+    "text": "In determining the lowest bidder, the amount of the applicable City Transaction Privilege or Use Tax is not a bid factor if a competing bidder located outside the City is not subject to an equal tax rate."
+   },
+   {
+    "topic": "Federal money",
+    "section": "2-181(B)",
+    "page": "4",
+    "text": "If the procurement involves the expenditure of federal assistance or contract monies or is subject to state law, the director shall comply with federal and state law and authorized regulations which are mandatory applicable and which may not be reflected in this procurement code."
+   }
+  ],
+  "not_found": [
+   "approver (dollar level for Council award, in the code itself)",
+   "coops: section 2-191, pages 50-52, beyond the readable length",
+   "exceptions: sections 2-189 and 2-190, pages 47-49, beyond the readable length",
+   "federal_rule (dollar limits)"
+  ],
+  "blocked": [
+   {
+    "link": "https://www.scottsdaleaz.gov/docs/default-source/scottsdaleaz/purchasing/procurement-code.pdf?sfvrsn=15946287_2",
+    "reason": "readable, but sections 2-189 to 2-192 (pages 47 on) lie beyond the length limit; save by hand to quote them"
+   }
+  ]
+ },
+ {
+  "metro": "Phoenix",
+  "agency": "City of Peoria",
+  "type": "city",
+  "county": "Maricopa",
+  "doc_title": "Materials Management (city web page); Procurement Guidelines exist but were not reached",
+  "doc_url": "https://www.peoriaaz.gov/government/departments/finance/materials-management",
+  "doc_date": "No date shown; stored copy, date unknown",
+  "doc_number": "not shown",
+  "read_date": "2026-12-25",
+  "no_quote_limit": "not found",
+  "quotes_rule": "not found",
+  "formal_rule": "not found",
+  "approver": "not found",
+  "coops": "Rule not found. The purchasing co-op S.A.V.E. lists it as a member as of September 25, 2026 (list kept by the City of Mesa); membership shows access, not the rules for using it. Other agencies buy off Peoria's contracts too: Chandler's Council used one in July 2018.",
+  "exceptions": "not found",
+  "local_preference": "not found",
+  "federal_rule": "not found",
+  "note": "The city posts a PDF called 'City of Peoria Procurement Guidelines' and a 'Procurement & Vendor Frequently Asked Questions' on this page, but the page text gave only their titles, not their addresses, and two searches of the site did not turn them up. A person can open both from the page. The robots file allows this page.",
+  "personal_info": false,
+  "quotes": [
+   {
+    "topic": "Formal bid",
+    "section": "Policy documents listed",
+    "page": "web page",
+    "text": "City of Peoria Procurement Guidelines"
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "S.A.V.E. member agency list, as of September 25, 2026 (kept by the City of Mesa)",
+    "page": "PDF",
+    "text": "City of Peoria"
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "Chandler Council minutes, July 12, 2018, item 26",
+    "page": "3",
+    "text": "utilizing City of Peoria Contract No. ACON29214C"
+   }
+  ],
+  "not_found": [
+   "no_quote_limit",
+   "quotes_rule",
+   "formal_rule",
+   "approver",
+   "coops",
+   "exceptions",
+   "local_preference",
+   "federal_rule"
+  ],
+  "blocked": [
+   {
+    "link": "https://www.peoriaaz.gov/government/departments/finance/materials-management",
+    "reason": "page opened, but the two PDFs it lists (Procurement Guidelines; Procurement & Vendor FAQ) came with no address; open them from here by hand"
+   },
+   {
+    "link": "https://www.peoriaaz.gov/business/bids-and-rfps",
+    "reason": "page refused (client error)"
+   }
+  ]
+ },
+ {
+  "metro": "Phoenix",
+  "agency": "City of Surprise",
+  "type": "city",
+  "county": "Maricopa",
+  "doc_title": "Procurement (city web page)",
+  "doc_url": "https://surpriseaz.gov/277/Procurement",
+  "doc_date": "not shown",
+  "doc_number": "Municipal Code Chapter 2, Article IX, Procurement Code (not readable)",
+  "read_date": "2026-12-25",
+  "no_quote_limit": "not found",
+  "quotes_rule": "not found. The page says the size of the purchase sets the level of competition, but gives no quote tiers.",
+  "formal_rule": "Over $50,000: formal bids or proposals required.",
+  "approver": "not found. The Procurement Code itself was approved by the City Council.",
+  "coops": "Rule not found. The page lists S.A.V.E., the State Procurement Office and Maricopa County's procurement office as resources. The purchasing co-op S.A.V.E. lists it as a member as of September 25, 2026 (list kept by the City of Mesa); membership shows access, not the rules for using it.",
+  "exceptions": "not found",
+  "local_preference": "not found",
+  "federal_rule": "not found",
+  "note": "The city's Procurement Code is linked from the page but sits on a host that may not be read. The robots file allows the city's own pages (20-second delay requested).",
+  "personal_info": false,
+  "quotes": [
+   {
+    "topic": "Formal bid",
+    "section": "Procurement",
+    "page": "web page",
+    "text": "Formal bids and proposal solicitations are required to be issued when the cost of procurement exceeds $50,000."
+   },
+   {
+    "topic": "Quotes",
+    "section": "Procurement",
+    "page": "web page",
+    "text": "The amount of an individual expenditure, for a specific commodity or service, determines the level of competition required."
+   },
+   {
+    "topic": "Who approves",
+    "section": "Procurement",
+    "page": "web page",
+    "text": "The City of Surprise’s procurement is based on the City Council-approved “Procurement Code.”"
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "S.A.V.E. member agency list, as of September 25, 2026 (kept by the City of Mesa)",
+    "page": "PDF",
+    "text": "City of Surprise"
+   }
+  ],
+  "not_found": [
+   "no_quote_limit",
+   "quotes_rule",
+   "approver",
+   "coops",
+   "exceptions",
+   "local_preference",
+   "federal_rule"
+  ],
+  "blocked": [
+   {
+    "link": "https://library.municode.com/az/surprise/codes/municipal_code?nodeId=PTIGEOR_CH2AD_ARTIXPRCO",
+    "reason": "code host may not be read by automated tools; the city's full Procurement Code"
+   }
+  ]
+ },
+ {
+  "metro": "Phoenix",
+  "agency": "City of Goodyear",
+  "type": "city",
+  "county": "Maricopa",
+  "doc_title": "Procurement Office (city web page)",
+  "doc_url": "https://www.goodyearaz.gov/government/departments/finance/procurement-office",
+  "doc_date": "No date shown; stored copy, date unknown",
+  "doc_number": "Goodyear Procurement Code (named on the page, not linked)",
+  "read_date": "2026-12-25",
+  "no_quote_limit": "$0 to $4,999: left to the department director or designee.",
+  "quotes_rule": "$5,000 to $99,999: informal solicitation, with quotes from three different sources.",
+  "formal_rule": "Over $100,000: formal solicitation. The page leaves exactly $100,000 unclear.",
+  "approver": "Department director or designee up to $4,999. City Council level not found.",
+  "coops": "Rule not found; the page does not mention co-ops. The purchasing co-op S.A.V.E. lists it as a member as of September 25, 2026 (list kept by the City of Mesa); membership shows access, not the rules for using it.",
+  "exceptions": "not found",
+  "local_preference": "not found; the page mentions the local business community's interest but states no preference.",
+  "federal_rule": "not found",
+  "note": "CHECK BEFORE USE: the site's robots file could not be fetched, and the reader could not tell 'missing' from 'refused'. This one page came back as an undated stored copy, so nothing further on the site was read. If you prefer the strictest reading of the robots rule, drop this row and save the page by hand. The page says a formal solicitation takes about 90 days from start to award.",
+  "personal_info": false,
+  "quotes": [
+   {
+    "topic": "No quotes",
+    "section": "Purchase levels, $0 to $4,999",
+    "page": "web page",
+    "text": "Department Director or Designee Authority"
+   },
+   {
+    "topic": "Quotes",
+    "section": "Purchase levels, $5,000 to $99,999",
+    "page": "web page",
+    "text": "Informal Solicitation Required:"
+   },
+   {
+    "topic": "Quotes",
+    "section": "Purchase levels",
+    "page": "web page",
+    "text": "Request for Quotes (RFQ) -Quotes from 3 different sources"
+   },
+   {
+    "topic": "Formal bid",
+    "section": "Formal purchases",
+    "page": "web page",
+    "text": "Formal purchases are those over $100,000."
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "S.A.V.E. member agency list, as of September 25, 2026 (kept by the City of Mesa)",
+    "page": "PDF",
+    "text": "City of Goodyear"
+   }
+  ],
+  "not_found": [
+   "approver (City Council level)",
+   "coops",
+   "exceptions",
+   "local_preference",
+   "federal_rule",
+   "Goodyear Procurement Code (text)"
+  ],
+  "blocked": [
+   {
+    "link": "https://www.goodyearaz.gov/government/departments/finance/procurement-office",
+    "reason": "site's robots file could not be fetched; confirm this page by hand and look there for the Procurement Code"
+   }
+  ]
+ },
+ {
+  "metro": "Phoenix",
+  "agency": "City of Buckeye",
+  "type": "city",
+  "county": "Maricopa",
+  "doc_title": "How to Do Business With Buckeye (city web page)",
+  "doc_url": "https://www.buckeyeaz.gov/government/finance/purchasing/how-to-do-business-with-buckeye",
+  "doc_date": "No date shown; stored copy, date unknown",
+  "doc_number": "not shown",
+  "read_date": "2026-12-25",
+  "no_quote_limit": "Under $10,000: no competitive quotes required.",
+  "quotes_rule": "$10,000 to $100,000: informal quotes from at least three sources when available. Quotes over $25,000 must be in writing.",
+  "formal_rule": "Over $100,000: sealed bids or proposals. Architecture and engineering services go to the formal qualifications process only above $500,000.",
+  "approver": "not found",
+  "coops": "Rule not found; the page does not mention co-ops. The purchasing co-op S.A.V.E. lists it as a member as of September 25, 2026 (list kept by the City of Mesa); membership shows access, not the rules for using it. (The list still calls it the Town of Buckeye.)",
+  "exceptions": "not found",
+  "local_preference": "not found",
+  "federal_rule": "not found",
+  "note": "CHECK BEFORE USE: the site's robots file could not be fetched, and the reader could not tell 'missing' from 'refused'. This one page came back as an undated stored copy, so nothing further on the site was read. If you prefer the strictest reading of the robots rule, drop this row and save the page by hand. The wording closely tracks Mesa's vendor guide, with higher limits.",
+  "personal_info": false,
+  "quotes": [
+   {
+    "topic": "No quotes",
+    "section": "How to Do Business With Buckeye",
+    "page": "web page",
+    "text": "Competitive quotations are not required for purchases of goods & services or repairs/maintenance under $10,000."
+   },
+   {
+    "topic": "Quotes",
+    "section": "How to Do Business With Buckeye",
+    "page": "web page",
+    "text": "Informal competitive quotes are obtained for the purchase of goods and services or repairs/maintenance [...] between $10,000 and $100,000 in value."
+   },
+   {
+    "topic": "Quotes",
+    "section": "How to Do Business With Buckeye",
+    "page": "web page",
+    "text": "Quotations will be solicited from at least three sources, when available."
+   },
+   {
+    "topic": "Quotes",
+    "section": "How to Do Business With Buckeye",
+    "page": "web page",
+    "text": "Responses to a quote request exceeding $25,000 must be in writing."
+   },
+   {
+    "topic": "Formal bid",
+    "section": "How to Do Business With Buckeye",
+    "page": "web page",
+    "text": "One option used for the purchase of goods and services or repair/maintenance exceeding $100,000."
+   },
+   {
+    "topic": "Formal bid",
+    "section": "How to Do Business With Buckeye",
+    "page": "web page",
+    "text": "(exceeding $100,000 for any professional service or exceeding $500,000 for Architectural and Engineering services)."
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "S.A.V.E. member agency list, as of September 25, 2026 (kept by the City of Mesa)",
+    "page": "PDF",
+    "text": "Town of Buckeye"
+   }
+  ],
+  "not_found": [
+   "approver",
+   "coops",
+   "exceptions",
+   "local_preference",
+   "federal_rule"
+  ],
+  "blocked": [
+   {
+    "link": "https://www.buckeyeaz.gov/business/construction-contracting/contracting-purchasing",
+    "reason": "site's robots file could not be fetched, so not opened; the city's procurement page"
+   }
+  ]
+ },
+ {
+  "metro": "Phoenix",
+  "agency": "City of Avondale",
+  "type": "city",
+  "county": "Maricopa",
+  "doc_title": "Procurement Code (city web page), not read",
+  "doc_url": "https://www.avondaleaz.gov/government/departments/finance-budget/procurement/procurement-code",
+  "doc_date": "not read",
+  "doc_number": "not read",
+  "read_date": "2026-12-25",
+  "no_quote_limit": "not found",
+  "quotes_rule": "not found",
+  "formal_rule": "not found",
+  "approver": "not found",
+  "coops": "Rule not found. The purchasing co-op S.A.V.E. lists it as a member as of September 25, 2026 (list kept by the City of Mesa); membership shows access, not the rules for using it.",
+  "exceptions": "not found",
+  "local_preference": "not found",
+  "federal_rule": "not found",
+  "note": "Not read. The city site's robots file names ClaudeBot, anthropic-ai and Claude-Web and bars them from the whole site. The city does post its Procurement Code and a page explaining solicitation types, so a person can save both.",
+  "personal_info": false,
+  "quotes": [
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "S.A.V.E. member agency list, as of September 25, 2026 (kept by the City of Mesa)",
+    "page": "PDF",
+    "text": "City of Avondale"
+   }
+  ],
+  "not_found": [
+   "no_quote_limit",
+   "quotes_rule",
+   "formal_rule",
+   "approver",
+   "coops",
+   "exceptions",
+   "local_preference",
+   "federal_rule"
+  ],
+  "blocked": [
+   {
+    "link": "https://www.avondaleaz.gov/government/departments/finance-budget/procurement/procurement-code",
+    "reason": "site's robots file bars Claude; the main page to save by hand"
+   },
+   {
+    "link": "https://www.avondaleaz.gov/government/departments/finance-budget/procurement/solicitation-types",
+    "reason": "site's robots file bars Claude; explains solicitation types"
+   }
+  ]
+ },
+ {
+  "metro": "Phoenix",
+  "agency": "City of Tempe",
+  "type": "city",
+  "county": "Maricopa",
+  "doc_title": "Procurement FAQ (city web page)",
+  "doc_url": "https://www.tempe.gov/government/financial-services/procurement/procurement-faq",
+  "doc_date": "No date shown; stored copy, date unknown",
+  "doc_number": "not shown",
+  "read_date": "2026-12-25",
+  "no_quote_limit": "not found",
+  "quotes_rule": "Under $100,000: the city chooses which vendors to invite, and some purchases need only three quotes. Where quotes begin was not found.",
+  "formal_rule": "Over $100,000: the formal limit, with notice to every interested party registered for the item.",
+  "approver": "not found",
+  "coops": "Rule not found. The city has a page titled 'Supplier Outreach & Cooperative Procurement', which was not opened. The purchasing co-op S.A.V.E. lists it as a member as of September 25, 2026 (list kept by the City of Mesa); membership shows access, not the rules for using it.",
+  "exceptions": "not found",
+  "local_preference": "No formal preference. The FAQ stresses involving local business, and its practice is to contact Arizona firms when only three quotes are needed; above $100,000 it cannot limit bidding to Arizona firms.",
+  "federal_rule": "not found",
+  "note": "CHECK BEFORE USE: the site's robots file could not be fetched, and the reader could not tell 'missing' from 'refused'. This one page came back as an undated stored copy, so nothing further on the site was read. If you prefer the strictest reading of the robots rule, drop this row and save the page by hand. Only one page was tried, as instructed, because this site has refused automated readers before.",
+  "personal_info": false,
+  "quotes": [
+   {
+    "topic": "Formal bid",
+    "section": "Procurement FAQ",
+    "page": "web page",
+    "text": "When conducting procurements that exceed the formal limit of $100,000,"
+   },
+   {
+    "topic": "Quotes",
+    "section": "Procurement FAQ",
+    "page": "web page",
+    "text": "For procurements that are valued under the formal limit of $100,000,"
+   },
+   {
+    "topic": "Quotes",
+    "section": "Procurement FAQ",
+    "page": "web page",
+    "text": "only three quotes are required."
+   },
+   {
+    "topic": "Local preference",
+    "section": "Procurement FAQ",
+    "page": "web page",
+    "text": "The City recognizes the importance of involving local businesses in the procurement process."
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "S.A.V.E. member agency list, as of September 25, 2026 (kept by the City of Mesa)",
+    "page": "PDF",
+    "text": "City of Tempe"
+   }
+  ],
+  "not_found": [
+   "no_quote_limit",
+   "approver",
+   "coops",
+   "exceptions",
+   "federal_rule"
+  ],
+  "blocked": [
+   {
+    "link": "https://www.tempe.gov/government/financial-services/procurement/supplier-outreach",
+    "reason": "site's robots file could not be fetched, so not opened; 'Supplier Outreach & Cooperative Procurement', likely holds the co-op rules"
+   },
+   {
+    "link": "https://www.tempe.gov/government/financial-services/procurement",
+    "reason": "site's robots file could not be fetched, so not opened; the city's main procurement page"
+   }
+  ]
+ },
+ {
+  "metro": "Phoenix",
+  "agency": "Town of Queen Creek",
+  "type": "city",
+  "county": "Maricopa and Pinal",
+  "doc_title": "Procurement Process (town web page)",
+  "doc_url": "https://www.queencreekaz.gov/government/finance/procurement/procurement-process",
+  "doc_date": "No date shown; stored copy, date unknown",
+  "doc_number": "not shown",
+  "read_date": "2026-12-25",
+  "no_quote_limit": "Up to $10,000: direct select.",
+  "quotes_rule": "$10,001 to $50,000: at least three written quotes. $50,001 to $100,000: a 'Procurement Competitive Quote', a separate step above plain quotes.",
+  "formal_rule": "$100,001 and above: formal solicitation.",
+  "approver": "not found",
+  "coops": "Rule not found; the page does not mention co-ops. The purchasing co-op S.A.V.E. lists it as a member as of September 25, 2026 (list kept by the City of Mesa); membership shows access, not the rules for using it.",
+  "exceptions": "not found",
+  "local_preference": "not found",
+  "federal_rule": "not found",
+  "note": "CHECK BEFORE USE: the site's robots file could not be fetched, and the reader could not tell 'missing' from 'refused'. This one page came back as an undated stored copy, so nothing further on the site was read. If you prefer the strictest reading of the robots rule, drop this row and save the page by hand. The tiers come from the page's threshold table. The page does not define 'Procurement Competitive Quote'.",
+  "personal_info": false,
+  "quotes": [
+   {
+    "topic": "No quotes",
+    "section": "Procurement Threshold Table, $0 - $10,000",
+    "page": "web page",
+    "text": "Direct Select"
+   },
+   {
+    "topic": "Quotes",
+    "section": "Procurement Threshold Table, $10,001 - $50,000",
+    "page": "web page",
+    "text": "Minimum Three Written Quotes"
+   },
+   {
+    "topic": "Quotes",
+    "section": "Procurement Threshold Table, $50,001 - $100,000",
+    "page": "web page",
+    "text": "Procurement Competitive Quote"
+   },
+   {
+    "topic": "Formal bid",
+    "section": "Procurement Threshold Table, $100,001 and above",
+    "page": "web page",
+    "text": "Formal Solicitation"
+   },
+   {
+    "topic": "Formal bid",
+    "section": "Procurement Process",
+    "page": "web page",
+    "text": "The amount of the individual expenditures for a specific commodity or service determines the level of competition required."
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "S.A.V.E. member agency list, as of September 25, 2026 (kept by the City of Mesa)",
+    "page": "PDF",
+    "text": "Town of Queen Creek"
+   }
+  ],
+  "not_found": [
+   "approver",
+   "coops",
+   "exceptions",
+   "local_preference",
+   "federal_rule"
+  ],
+  "blocked": [
+   {
+    "link": "https://www.queencreekaz.gov/government/finance/procurement",
+    "reason": "site's robots file could not be fetched, so not opened; the town's main procurement page"
+   }
+  ]
+ },
+ {
+  "metro": "Phoenix",
+  "agency": "City of Apache Junction",
+  "type": "city",
+  "county": "Pinal and Maricopa",
+  "doc_title": "Apache Junction City Code, Article 3-7: Procurement Procedure",
+  "doc_url": "https://www.apachejunctionaz.gov/829/Procurement-Code",
+  "doc_date": "Ord. 1462, passed 9-18-2018; section 3-7-19 added by Ord. 1522, passed 2-15-2022",
+  "doc_number": "Article 3-7",
+  "read_date": "2026-12-25",
+  "no_quote_limit": "Under $5,000: the City Manager or designee may buy directly without quotes.",
+  "quotes_rule": "$5,000 to under $10,000: at least three informal written quotes (an email or fax counts). $10,000 to under $50,000: at least three formal written quotes, on letterhead and signed by the vendor. Award goes to the lowest responsive and responsible quote.",
+  "formal_rule": "$50,000 or more: sealed bid, proposal or qualifications process, published at least 10 calendar days before opening, and a written contract.",
+  "approver": "City Manager or designee under $50,000. Mayor and City Council approve every contract of $50,000 or more. The City Manager may approve change orders up to 10% of the cumulative contract amount.",
+  "coops": "Yes, and such purchases are listed among the exemptions from the bidding article. (1) Contracts issued by other local, state or federal governments, the state's bid lists, school districts, special districts and similar bodies may be used when it is in the city's best interest, if that body's procurement procedures were equal to or stricter than the city's. (2) The city may join, sponsor or run a co-op agreement, or buy under existing contracts whose wording lets other governments take part ('piggyback'). (3) No dollar limit, comparison or separate approval for co-op purchases is stated. The code names no particular co-op. The purchasing co-op S.A.V.E. lists it as a member as of September 25, 2026 (list kept by the City of Mesa); membership shows access, not the rules for using it.",
+  "exceptions": "Professional services (a long list including engineering, legal, financial and technological), software licenses and maintenance, items under $5,000, library materials, some public works up to $100,000, sole source, emergency, job order contracts and development agreements.",
+  "local_preference": "Not found; the article has no local preference.",
+  "federal_rule": "Not found; the article has no federal grant limits.",
+  "note": "The city's 'Procurement Process' web page gives the same tiers ($5,000, $10,000, $50,000) and says formal solicitations need City Council approval. Professional services appear both in the dollar tiers and in the exemption list, so it is unclear which governs. The city's robots file asks for a 10-second delay and leaves these pages open.",
+  "personal_info": false,
+  "quotes": [
+   {
+    "topic": "No quotes",
+    "section": "3-7-3",
+    "page": "web page",
+    "text": "Purchases, leases, rentals and contracts for supplies, services, equipment, materials, professional services and the sale of personal property of an estimated value in the amount of less than $5,000, may be made directly by the City Manager or his or her designee without quotes."
+   },
+   {
+    "topic": "Quotes",
+    "section": "3-7-4",
+    "page": "web page",
+    "text": "Purchases, leases, rentals and contracts for supplies, services, equipment, materials, professional services and the sale of personal property of an estimated value of $5,000 but less than $10,000, may be made by the City Manager, or his or her designee, by soliciting at least 3 informal written quotes, and shall be awarded to the lowest responsive and responsible quote."
+   },
+   {
+    "topic": "Quotes",
+    "section": "3-7-5",
+    "page": "web page",
+    "text": "Purchases, leases, rentals and contracts for supplies, services, equipment, materials, professional services and the sale of personal property of an estimated value of $10,000, but less than $50,000, may be made by the City Manager, or his or her designee, by soliciting at least 3 formal written quotes, and shall be awarded to the lowest responsive and responsible quote."
+   },
+   {
+    "topic": "Quotes",
+    "section": "3-7-2, definition of formal written quote",
+    "page": "web page",
+    "text": "A hard copy, on official business letterhead and with the signature of the vendor, directed to city staff member."
+   },
+   {
+    "topic": "Formal bid",
+    "section": "3-7-6",
+    "page": "web page",
+    "text": "An IFB/RFP/SOQ shall be published at least 10 calendar days before the date of opening the bids."
+   },
+   {
+    "topic": "Who approves",
+    "section": "3-7-6",
+    "page": "web page",
+    "text": "Purchases, leases, rentals and contracts for supplies, services, equipment, materials, professional services and the sale of personal property of $50,000 or more in estimated value, shall be made by written contract, approved by the Mayor and City Council, pursuant to the following provisions:"
+   },
+   {
+    "topic": "Who approves",
+    "section": "3-7-11",
+    "page": "web page",
+    "text": "The City Manager or his or her designee may authorize change orders to any contract if the amount does not exceed 10% of the cumulative amount of the contract."
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "3-7-7(H)",
+    "page": "web page",
+    "text": "When deemed to be in the best interest of the city, supplies, materials and equipment and services not otherwise exempted herein, may be purchased pursuant to specifications, solicitation or contracts issued by other local, state or federal governmental entities, or through the state bid procurement lists, or by quasi-governmental units, school districts or special districts which have used procurement procedures that are equal to or stricter than the provisions set forth herein."
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "3-7-17(B)",
+    "page": "web page",
+    "text": "The city may either participate in, sponsor, conduct or administer a cooperative purchasing agreement for the procurement of any materials, services or construction with one or more eligible procurement units in accordance with an agreement entered into between the participants, or within existing participatory language contained in agreements and intended for use by other municipal, county, state, educational and special district entities."
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "3-7-17(D)",
+    "page": "web page",
+    "text": "PIGGYBACK PURCHASING is a form of intergovernmental, cooperative purchasing in which an entity will be extended the pricing and terms of a contract entered into by another entity."
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "S.A.V.E. member agency list, as of September 25, 2026 (kept by the City of Mesa)",
+    "page": "PDF",
+    "text": "City of Apache Junction"
+   },
+   {
+    "topic": "Exceptions",
+    "section": "3-7-7",
+    "page": "web page",
+    "text": "The following services, materials, contracts, and incidents are exempt from this article."
+   },
+   {
+    "topic": "Exceptions",
+    "section": "3-7-7(E)(1)",
+    "page": "web page",
+    "text": "constructed with the use of the city's regularly employed personnel or contractors in an amount up to and including $100,000, excluding materials and equipment previously acquired by bid."
+   }
+  ],
+  "not_found": [
+   "local_preference",
+   "federal_rule"
+  ],
+  "blocked": []
+ },
+ {
+  "metro": "Phoenix",
+  "agency": "City of Casa Grande",
+  "type": "city",
+  "county": "Pinal",
+  "doc_title": "Rules not found; read from two city solicitations (IFB 1054-26-CG and RFQ 1078-27-CG)",
+  "doc_url": "https://casagrandeaz.gov/DocumentCenter/View/5073/Firework-Display-IFB-1054-26-CG-Final?bidId=",
+  "doc_date": "not shown; solicitation numbers suggest fiscal years 2026 and 2027",
+  "doc_number": "City Code Chapter 3.04 (not read)",
+  "read_date": "2026-12-25",
+  "no_quote_limit": "not found",
+  "quotes_rule": "not found",
+  "formal_rule": "not found",
+  "approver": "Dollar level not found. A bid is accepted in writing by the City Council; for professional services the wording is 'if required by the City Code'.",
+  "coops": "Rule for buying from others' contracts not found. The city does open its own contracts to other municipalities. The purchasing co-op S.A.V.E. lists it as a member as of September 25, 2026 (list kept by the City of Mesa); membership shows access, not the rules for using it.",
+  "exceptions": "not found",
+  "local_preference": "not found; the bid packet states no preference.",
+  "federal_rule": "not found",
+  "note": "More than two searches of casagrandeaz.gov turned up no posted purchasing policy, only solicitations. They cite section 3.04.170 of the City Code for protests, so the dollar limits are most likely in Chapter 3.04. The city's Vendor Registration page has no thresholds. A person should look up Chapter 3.04 or ask the Finance Department.",
+  "personal_info": true,
+  "quotes": [
+   {
+    "topic": "Who approves",
+    "section": "IFB 1054-26-CG, section 14.C",
+    "page": "11",
+    "text": "A contract is not created until the submittal is accepted in writing by the Casa Grande City Council."
+   },
+   {
+    "topic": "Who approves",
+    "section": "RFQ 1078-27-CG, On-Call Professional Services",
+    "page": "8",
+    "text": "accepted by the Casa Grande City Council, if required by the City Code or Regulations"
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "RFQ 1078-27-CG, On-Call Professional Services",
+    "page": "6",
+    "text": "intends that the contracts resulting from this solicitation be extended for cooperative use by other municipalities"
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "S.A.V.E. member agency list, as of September 25, 2026 (kept by the City of Mesa)",
+    "page": "PDF",
+    "text": "City of Casa Grande"
+   }
+  ],
+  "not_found": [
+   "no_quote_limit",
+   "quotes_rule",
+   "formal_rule",
+   "approver (dollar level)",
+   "coops",
+   "exceptions",
+   "local_preference",
+   "federal_rule",
+   "City Code Chapter 3.04"
+  ],
+  "blocked": []
+ },
+ {
+  "metro": "Phoenix",
+  "agency": "Pinal County",
+  "type": "county",
+  "county": "Pinal",
+  "doc_title": "Pinal County Procurement Code; read with Article 10 (Intergovernmental Procurement) and the Cooperative Contracts FAQ",
+  "doc_url": "https://pinal.gov/DocumentCenter/View/359/Pinal-County-Procurement-Code-PDF",
+  "doc_date": "Revised 4/22/2026 (Article 1); Article 3 pages dated 2/28/18",
+  "doc_number": "Policy 9.10",
+  "read_date": "2026-12-25",
+  "no_quote_limit": "Under $5,000: one vendor may be chosen without quotes.",
+  "quotes_rule": "$5,000 to under $50,000: written quotes asked from at least three vendors, if possible. $50,000 up to $100,000: written quotes from at least five vendors, if possible.",
+  "formal_rule": "Above $100,000: sealed bids are the default method. The county's web page puts formal solicitation at '$100,000 plus'. Spending is added up over 12 months.",
+  "approver": "The County Manager or the Director may sign contracts up to $250,000 without prior Board approval. Above that the Board of Supervisors approves, unless the code says otherwise. Separately, the Board must award sole-source and no-competition contracts over $100,000.",
+  "coops": "Yes. (1) Vendors with a contract from Pinal County, or from another agency that allows cooperative purchasing, count as contracted vendors. (2) State contracts may be used, but Pinal must pay and enforce on its own and may not use a state contract to bargain for lower prices on similar goods. (3) Co-op agreements must be approved by the Board of Supervisors or the Finance Director under delegated authority. (4) Before use, the buyer checks that the contract was competitively bid, allows piggybacking and covers the item; then multiple quotes are not needed. Co-op purchases over $100,000 but under $250,000 are reported to the Board for information; over $250,000 the Board must approve before the purchase order. Named: 1GPA, Apexus PVP 340B, BuyBoard, Choice Partners, GSA, HGABUY, MMCAP, Mohave, NASPO, NCPA, NJPA, NPPGOV, OMNIA Partners, S.A.V.E., Sourcewell and TIPS-USA, plus agreements with Chandler, Mesa, Peoria, Phoenix, Scottsdale, Tempe, Maricopa County, the State of Arizona and others.",
+  "exceptions": "Sole source (Director up to $100,000, Board above), no-competition awards over $100,000 by the Board, emergency (County Manager approves over $100,000), used equipment up to $50,000, and a list of non-biddable items such as utilities, dues, training and travel.",
+  "local_preference": "Not found in the parts read (Articles 1 to 3 and 10).",
+  "federal_rule": "No micro-purchase or simplified-acquisition limit found in the code. The code applies to federal assistance money and yields to grant terms.",
+  "note": "The current combined code (revised April 22, 2026) is cut off after Article 3, so Article 10 is quoted from the county's older separate copy dated 2/28/18; check it against the current one. The FAQ is undated and still says 'NJPA', the old name of Sourcewell, alongside Sourcewell.",
+  "personal_info": true,
+  "quotes": [
+   {
+    "topic": "No quotes",
+    "section": "PC1-345.D.1",
+    "page": "34",
+    "text": "Purchases less than $5,000 may utilize a single selection process based on vendor contract, stock availability and delivery requirements."
+   },
+   {
+    "topic": "Quotes",
+    "section": "PC1-345.C",
+    "page": "34",
+    "text": "If practical, purchases estimated to cost $5,000 or more, but less than $50,000, shall be made in accordance with the following procedures: [...] The Procurement Officer shall solicit written quotations by issuing a Request for Quotations to at least three vendors, if possible."
+   },
+   {
+    "topic": "Quotes",
+    "section": "PC1-345.B",
+    "page": "33-34",
+    "text": "If practical, purchases estimated to cost $50,000 or more, not exceeding $100,000, shall be made in accordance with the following procedures: [...] The Procurement Officer shall solicit written quotations by issuing a Request for Quotation to at least five vendors, if possible."
+   },
+   {
+    "topic": "Formal bid",
+    "section": "PC1-345.A",
+    "page": "33",
+    "text": "Any procurement other than a Procurement under Article 5, which does not exceed an aggregate dollar amount of $100,000 may be made in accordance with the following procedures except that the procurement shall be made with such competition as is practicable under the circumstances."
+   },
+   {
+    "topic": "Formal bid",
+    "section": "PC1-314",
+    "page": "20",
+    "text": "Unless otherwise authorized by law, all Pinal County contracts shall be awarded by competitive sealed bidding as provided in PC1-315, except as provided in PC1-328 through 355, PC1-371 through 377, and PC1-504 or as otherwise provided in this Code."
+   },
+   {
+    "topic": "Formal bid",
+    "section": "Doing Business with Pinal County",
+    "page": "web page",
+    "text": "The following thresholds denote the procurement activity required based upon aggregate spend over the course of 12 months."
+   },
+   {
+    "topic": "Formal bid",
+    "section": "Doing Business with Pinal County, table",
+    "page": "web page",
+    "text": "$100,000 plus | Formal Solicitation"
+   },
+   {
+    "topic": "Who approves",
+    "section": "PC1-105.A",
+    "page": "11",
+    "text": "The County Manager, or the Director, are authorized to: [...] execute and sign binding contracts on behalf of the County without prior Board of Supervisor approval in amounts not to exceed $250,000"
+   },
+   {
+    "topic": "Who approves",
+    "section": "PC1-105.B",
+    "page": "11",
+    "text": "Except as provided in provision “A” above or specifically authorized elsewhere in this Code, all contracts must be approved by the Board of Supervisors."
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "Article 10 (separate PDF, dated 2/28/18), PC1-1003",
+    "page": "74",
+    "text": "The County may participate in, sponsor, conduct or administer a cooperative purchasing agreement for the procurement of any materials or services with one or more public procurement units in accordance with an agreement entered into between the participants."
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "Article 10 (separate PDF, dated 2/28/18), PC1-1002",
+    "page": "74",
+    "text": "All cooperative purchasing agreements entered into pursuant to this Article by Pinal County shall be approved by the Board of Supervisors or the Finance Director in accordance with delegated authority provisions."
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "Article 10 (separate PDF, dated 2/28/18), PC1-1004(D)",
+    "page": "75",
+    "text": "Pinal County shall not use a state contract as a method for obtaining additional concessions or reduced prices for similar material or services."
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "Cooperative Contracts FAQ",
+    "page": "PDF, undated",
+    "text": "If the vendor has been awarded through a competitive solicitation by another entity on behalf of a cooperative organization of which we are a member or another public agency with which we have an Intergovernmental Agreement (IGA), you may be able to \"piggyback\" on that contract and avoid obtaining multiple quotes."
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "Cooperative Contracts FAQ",
+    "page": "PDF, undated",
+    "text": "1GPA, APEXUS PVP 340B, BuyBoard, Choice Partners, GSA, HGABUY, MMCAP, Mohave, NASPO, NCPA, NJPA, NPPGOV OMNIA Partners, S.A.V.E., Sourcewell, TIPS-USA"
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "Cooperative Contracts FAQ",
+    "page": "PDF, undated",
+    "text": "When a vendor provides their cooperative contract information to you, contact your assigned Buyer or Procurement Officer so that they can research the contract to ensure that it was competitively solicited, allows \"piggybacking\" and covers the item(s) and/or service(s) that you are seeking to purchase."
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "Cooperative Contracts FAQ",
+    "page": "PDF, undated",
+    "text": "All cooperative purchases greater than $100,000 but less than $250,000 will be placed on the Purchasing Division Report as an informational item only."
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "Cooperative Contracts FAQ",
+    "page": "PDF, undated",
+    "text": "All cooperative purchases greater than $250,000 will be placed on the Purchasing Division Report for approval by the BOS prior to issuance of a PO."
+   },
+   {
+    "topic": "Exceptions",
+    "section": "PC1-346",
+    "page": "35",
+    "text": "The Director may make the determination that the sole source procedure set forth in PC1-348 shall be used if a commodity or service is available from only one vendor, and the purchase is estimated to cost not more than $100,000."
+   },
+   {
+    "topic": "Exceptions",
+    "section": "PC1-350 (competition impracticable over $100,000)",
+    "page": "36",
+    "text": "The Board of Supervisors may award a contract for a commodity or service that is available from more than one vendor without competition."
+   },
+   {
+    "topic": "Exceptions",
+    "section": "PC1-353.B",
+    "page": "37",
+    "text": "All emergency procurements in excess of $100,000 must be approved by the County Manager or designee."
+   },
+   {
+    "topic": "Exceptions",
+    "section": "PC1-354.B (used equipment)",
+    "page": "38",
+    "text": "Aggregate amount of the purchase does not exceed $50,000."
+   },
+   {
+    "topic": "Federal money",
+    "section": "PC1-102.A",
+    "page": "10",
+    "text": "Nothing in this Code or in regulations or policies and procedures adopted under this Code shall prevent any County governmental unit from complying with the terms and conditions of any grant, gift, bequest or cooperative agreement."
+   }
+  ],
+  "not_found": [
+   "local_preference",
+   "federal_rule (dollar limits)",
+   "current (4/22/2026) text of Article 10 and other articles after Article 3: beyond the readable length"
+  ],
+  "blocked": [
+   {
+    "link": "https://pinal.gov/DocumentCenter/View/359/Pinal-County-Procurement-Code-PDF",
+    "reason": "readable, but everything after Article 3, section PC1-371 (page 45) lies beyond the length limit; save by hand"
+   }
+  ]
+ }
+]

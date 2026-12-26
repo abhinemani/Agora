@@ -1,0 +1,77 @@
+{
+ "rows": [
+  [
+   "Delaware",
+   "Cities",
+   "No state bid law for cities was found. The city charter decides.",
+   "Rules page, researched November 13, 2026",
+   "https://agora.ethoslabs.us/rules/de"
+  ],
+  [
+   "Delaware",
+   "Counties",
+   "Open market below $50,000. Three written quotes from $50,000 to $99,999. Formal bids at $100,000 or more for goods and services.",
+   "9 Del. C. 314; 29 Del. C. 6913; state accounting manual, chapter 5",
+   "https://delcode.delaware.gov/title9/c003/sc01/index.html"
+  ],
+  [
+   "Delaware",
+   "Counties and schools",
+   "Public works need formal bids at $250,000 or more, with three letter bids from $150,000.",
+   "State accounting manual, chapter 5; read December 26, 2026",
+   "https://budget.delaware.gov/accounting-manual/documents/chapter05.pdf?ver=1105"
+  ],
+  [
+   "Delaware",
+   "School districts",
+   "Three written quotes from $50,000 to $99,999. Formal bids at $100,000 or more for goods and services.",
+   "29 Del. C. 6913 and 6922; read December 26, 2026",
+   "https://delcode.delaware.gov/title29/c069/sc03/index.html"
+  ],
+  [
+   "Delaware",
+   "Local governments",
+   "May buy from the state's central contracts.",
+   "29 Del. C. 6910(e); read December 26, 2026",
+   "https://delcode.delaware.gov/title29/c069/sc02.html"
+  ],
+  [
+   "Delaware",
+   "To check in the state record",
+   "The county and school limits follow a state council's current figures, which the rules page took from the accounting manual and an agency table.",
+   "Read December 26, 2026",
+   "https://agora.ethoslabs.us/rules/de"
+  ],
+  [
+   "Delaware",
+   "To check in the state record",
+   "The rules page says it is not fully clear that counties must get three quotes.",
+   "Read December 26, 2026",
+   "https://agora.ethoslabs.us/rules/de"
+  ]
+ ],
+ "types": {
+  "city": {
+   "text": "No Delaware bid law for cities was found. The city charter and code decide. Cities may buy from the state's central contracts (29 Del. C. 6910).",
+   "formal": null,
+   "nolimit": "No Delaware bid limit for cities was found. The city charter decides."
+  },
+  "county": {
+   "text": "Three written quotes are needed from $50,000 to $99,999. Formal bids are required at $100,000 or more for goods and services. Counties may buy from the state's central contracts (29 Del. C. 6910).",
+   "formal": 100000
+  },
+  "school district": {
+   "text": "Three written quotes are needed from $50,000 to $99,999. Formal bids are required at $100,000 or more for goods and services. Districts may buy from state contracts. Joining a national co-op directly likely needs state approval.",
+   "formal": 100000
+  },
+  "default": {
+   "text": "The Delaware rules page does not cover this kind of agency, so its state bid limit was not checked.",
+   "formal": null,
+   "nolimit": "The Delaware limit for this kind of agency was not checked."
+  }
+ },
+ "flags": [
+  "The county and school limits follow a state council's current figures, which the rules page took from the accounting manual and an agency table.",
+  "The rules page says it is not fully clear that counties must get three quotes."
+ ]
+}

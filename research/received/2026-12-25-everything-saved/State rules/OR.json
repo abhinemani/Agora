@@ -1,0 +1,69 @@
+{
+ "rows": [
+  [
+   "Oregon",
+   "Cities and counties",
+   "Any practical method up to $25,000. Three informal quotes above $25,000 to $250,000. Formal bids or proposals above $250,000.",
+   "ORS 279B.065 and 279B.070, 2025 edition",
+   "https://www.oregonlegislature.gov/bills_laws/ors/ors279B.html"
+  ],
+  [
+   "Oregon",
+   "Cities and counties: public improvements",
+   "No bids under $25,000. Quotes from $25,000 to $100,000. Formal bids above $100,000.",
+   "ORS 279C.335 and 279C.412, 2025 edition",
+   "https://www.oregonlegislature.gov/bills_laws/ors/ors279C.html"
+  ],
+  [
+   "Oregon",
+   "School districts",
+   "The page found no separate school law. It infers that the same code applies, but did not confirm it.",
+   "Page reading, December 26, 2026",
+   "https://agora.ethoslabs.us/rules/or"
+  ],
+  [
+   "Oregon",
+   "Cities and counties: co-ops",
+   "Joint, permissive and interstate co-op contracts are allowed if the original contract came from an open competition much like Oregon's. A permissive co-op buy above $250,000 needs public notice. An interstate one needs a listing in the bid or at least seven days' notice, plus a written finding.",
+   "ORS 279A.205 to 279A.220",
+   "https://www.oregonlegislature.gov/bills_laws/ors/ors279A.html"
+  ],
+  [
+   "To check in the state record",
+   "Oregon",
+   "The page infers that school districts follow the same code. The code covers local governments and special government bodies in general, and does not name school districts in the part read.",
+   "Checked December 26, 2026",
+   "https://agora.ethoslabs.us/rules/or"
+  ],
+  [
+   "To check in the state record",
+   "Oregon",
+   "The state's 2026 session report on business law lists no enacted change to these limits. The statute text read is the 2025 edition.",
+   "Checked December 26, 2026",
+   "https://agora.ethoslabs.us/rules/or"
+  ]
+ ],
+ "types": {
+  "city": {
+   "text": "Oregon allows direct purchase up to $25,000, asks for three informal quotes above $25,000 to $250,000, and needs formal bids or proposals above $250,000. Joint, permissive and interstate co-op contracts are allowed. A permissive co-op buy above $250,000 needs public notice (ORS 279A.200 to 279A.225).",
+   "formal": 250000
+  },
+  "county": {
+   "text": "Oregon allows direct purchase up to $25,000, asks for three informal quotes above $25,000 to $250,000, and needs formal bids or proposals above $250,000. Joint, permissive and interstate co-op contracts are allowed. A permissive co-op buy above $250,000 needs public notice (ORS 279A.200 to 279A.225).",
+   "formal": 250000
+  },
+  "school district": {
+   "text": "Oregon allows direct purchase up to $25,000, asks for three informal quotes above $25,000 to $250,000, and needs formal bids or proposals above $250,000. The page infers that school districts follow the same code. Joint, permissive and interstate co-op contracts are allowed. A permissive co-op buy above $250,000 needs public notice (ORS 279A.200 to 279A.225).",
+   "formal": 250000
+  },
+  "default": {
+   "text": "Oregon state law for this kind of agency was not checked. The page covers cities, counties and school districts. The public contracting code covers local contracting agencies in general, but this kind was not confirmed.",
+   "formal": null,
+   "nolimit": "No Oregon state dollar limit for this kind of agency was checked."
+  }
+ },
+ "flags": [
+  "The page infers that school districts follow the same code. The code covers local governments and special government bodies in general, and does not name school districts in the part read.",
+  "The state's 2026 session report on business law lists no enacted change to these limits. The statute text read is the 2025 edition."
+ ]
+}

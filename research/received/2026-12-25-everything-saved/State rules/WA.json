@@ -1,0 +1,100 @@
+{
+ "rows": [
+  [
+   "Washington",
+   "Counties",
+   "Goods under $10,000 can skip bids by county order. From $10,000 to $50,000, get phone or written quotes from at least three vendors when possible. Formal sealed bids from $50,000.",
+   "RCW 36.32.245 and 36.32.250, read December 25, 2026",
+   "https://agora.ethoslabs.us/rules/wa"
+  ],
+  [
+   "Washington",
+   "Smaller cities and towns (second class cities, towns, and code cities under 20,000 people)",
+   "Goods up to $40,000 need no formal bids. From $40,000 to $50,000 the page could not settle whether quotes are enough. Formal bids above that.",
+   "RCW 35.23.352(7), read December 25, 2026",
+   "https://agora.ethoslabs.us/rules/wa"
+  ],
+  [
+   "Washington",
+   "First class cities and code cities of 20,000 people or more",
+   "No state dollar limit for goods was found. The city charter and code decide.",
+   "Page reading, December 25, 2026",
+   "https://agora.ethoslabs.us/rules/wa"
+  ],
+  [
+   "Washington",
+   "School districts",
+   "Goods under $40,000 need no state process. From $40,000 to $75,000, get quotes from at least three sources. Sealed bids above $75,000. Books and Washington-grown food are exempt.",
+   "RCW 28A.335.190, read December 26, 2026",
+   "https://agora.ethoslabs.us/rules/wa"
+  ],
+  [
+   "Washington",
+   "Public works, small works roster",
+   "The roster can be used up to $350,000 through December 31, 2026, then up to $530,000 from January 1, 2027. The limit rises each July 1 after that, to $650,000 in 2030.",
+   "RCW 39.04.152, as amended by SHB 2420 (2026)",
+   "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bills/House%20Passed%20Legislature/2420-S.PL.htm"
+  ],
+  [
+   "Washington",
+   "Cities and counties: other governments' contracts",
+   "A contract awarded by another public agency, in Washington or elsewhere, may be used if that agency followed its own law and posted the bid online. The governing body approves an interlocal agreement first. State contracts are also open.",
+   "RCW 39.34.030(5)(b) and 39.26.050",
+   "https://agora.ethoslabs.us/rules/wa"
+  ],
+  [
+   "To check in the state record",
+   "Washington",
+   "The page cannot settle whether small cities may use quotes between $40,000 and $50,000 for goods.",
+   "Checked December 26, 2026",
+   "https://agora.ethoslabs.us/rules/wa"
+  ],
+  [
+   "To check in the state record",
+   "Washington",
+   "A 2026 bill to raise the school figures to $75,000 and $150,000 (SB 6263) had a committee hearing on January 28, 2026. The state's report shows no action after that.",
+   "Checked December 26, 2026",
+   "https://agora.ethoslabs.us/rules/wa"
+  ],
+  [
+   "To check in the state record",
+   "Washington",
+   "The page read the interlocal purchasing law through State Auditor guidance, not the statute text.",
+   "Checked December 26, 2026",
+   "https://agora.ethoslabs.us/rules/wa"
+  ],
+  [
+   "To check in the state record",
+   "Washington",
+   "Limits for transit, port, water, hospital and housing agencies are not on the page. Those agencies have their own bid laws in Washington.",
+   "Checked December 26, 2026",
+   "https://agora.ethoslabs.us/rules/wa"
+  ]
+ ],
+ "types": {
+  "city": {
+   "text": "Washington sets no goods limit for first class cities and code cities of 20,000 people or more. Smaller cities need formal bids above $40,000 to $50,000. A contract awarded by another public agency may be used if that agency followed its own law and posted the bid online, after an interlocal agreement (RCW 39.34.030).",
+   "formal": null,
+   "nolimit": "Washington sets no dollar limit for goods in larger cities. Smaller cities have a state line at $40,000 to $50,000."
+  },
+  "county": {
+   "text": "Washington counties need quotes from three vendors from $10,000 to $50,000 and formal sealed bids for goods from $50,000. A contract awarded by another public agency may be used if that agency followed its own law and posted the bid online, after an interlocal agreement (RCW 39.34.030).",
+   "formal": 50000
+  },
+  "school district": {
+   "text": "Washington school districts need three quotes from $40,000 to $75,000 and sealed bids above $75,000 for goods. Using another agency's contract is likely allowed under RCW 39.34.030, but the page calls that an inference.",
+   "formal": 75000
+  },
+  "default": {
+   "text": "Washington state law for this kind of agency was not checked. The page covers cities, counties and school districts. Ports, transit, water and hospital districts have bid laws of their own.",
+   "formal": null,
+   "nolimit": "No Washington state dollar limit for this kind of agency was checked."
+  }
+ },
+ "flags": [
+  "The page cannot settle whether small cities may use quotes between $40,000 and $50,000 for goods.",
+  "A 2026 bill to raise the school figures to $75,000 and $150,000 (SB 6263) had a committee hearing on January 28, 2026. The state's report shows no action after that.",
+  "The page read the interlocal purchasing law through State Auditor guidance, not the statute text.",
+  "Limits for transit, port, water, hospital and housing agencies are not on the page. Those agencies have their own bid laws in Washington."
+ ]
+}

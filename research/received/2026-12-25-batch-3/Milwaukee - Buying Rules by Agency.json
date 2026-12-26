@@ -1,0 +1,665 @@
+{
+ "metro": "Milwaukee",
+ "read_date": "2026-12-26",
+ "federal_and_state": [
+  {
+   "layer": "Federal",
+   "covers": "No quotes needed",
+   "rule": "$15,000 or less. An agency may certify its own limit up to $50,000 each year, in writing, if it meets the rule's conditions and state or local law allows it.",
+   "citation": "2 CFR 200.320(a)(1); amount from FAR 2.101, effective October 1, 2025",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.320"
+  },
+  {
+   "layer": "Federal",
+   "covers": "Quotes",
+   "rule": "Above $15,000 to $350,000: price or rate quotes from an adequate number of qualified sources",
+   "citation": "2 CFR 200.320(a)(2); amount from FAR 2.101",
+   "link": "https://www.federalregister.gov/documents/2025/08/27/2025-16412/"
+  },
+  {
+   "layer": "Federal",
+   "covers": "Formal",
+   "rule": "Above $350,000: public notice and formal competition",
+   "citation": "2 CFR 200.320(b)",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.320"
+  },
+  {
+   "layer": "Federal",
+   "covers": "Contracts already in place",
+   "rule": "Agencies are encouraged to use intergovernmental and inter-entity agreements, and documented use of them meets the federal competition rules",
+   "citation": "2 CFR 200.318(e)",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.318"
+  },
+  {
+   "layer": "Federal",
+   "covers": "When it applies",
+   "rule": "Only when the purchase uses federal grant money, including money passed through a state. The agency follows its own written rules and the federal ones, so the stricter line decides.",
+   "citation": "2 CFR 200.318(a)",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.318"
+  },
+  {
+   "layer": "Wisconsin",
+   "covers": "Cities and villages",
+   "rule": "No state limit for goods and services was found. The local ordinance decides. Public construction needs bids above $50,000, or $25,000 for road work.",
+   "citation": "Wis. Stat. 62.15 and 61.54, as amended by 2025 Act 188, effective April 5, 2026",
+   "link": "https://docs.legis.wisconsin.gov/statutes/statutes/62/i/15"
+  },
+  {
+   "layer": "Wisconsin",
+   "covers": "Towns",
+   "rule": "Materials, supplies and public construction need bids above $50,000. Public notice from $10,000 to $50,000.",
+   "citation": "Wis. Stat. 60.47, as amended by 2025 Act 188, effective April 5, 2026",
+   "link": "https://docs.legis.wisconsin.gov/statutes/statutes/60/vi/47"
+  },
+  {
+   "layer": "Wisconsin",
+   "covers": "Counties",
+   "rule": "Public work, including supplies and materials for it: no notice or bids up to $10,000, published notice or a prequalified bidder from $10,000 to $50,000, and formal bids above $50,000.",
+   "citation": "Wis. Stat. 59.52(29), as amended by 2025 Act 188, effective April 5, 2026",
+   "link": "https://docs.legis.wisconsin.gov/statutes/statutes/59/V/52/29/a"
+  },
+  {
+   "layer": "Wisconsin",
+   "covers": "Metropolitan sewerage districts",
+   "rule": "Commission work and purchases of supplies and materials need bids from $50,000, up from $20,000.",
+   "citation": "Wis. Stat. 200.47(2), as amended by 2025 Act 188, effective April 5, 2026",
+   "link": "https://content.govdelivery.com/attachments/WIGOV/2026/04/03/file_attachments/3606403/ab217.pdf"
+  },
+  {
+   "layer": "Wisconsin",
+   "covers": "School districts",
+   "rule": "No general state limit was found. Board policy decides. The page marks this as not confirmed.",
+   "citation": "Page reading, November 13, 2026",
+   "link": "https://agora.ethoslabs.us/rules/wi"
+  },
+  {
+   "layer": "Wisconsin",
+   "covers": "All local buyers: other governments",
+   "rule": "A local government may buy from another unit of government, including the state and federal governments, without bids. The law does not say whether that covers a vendor under another government's contract.",
+   "citation": "Wis. Stat. 66.0131(2)",
+   "link": "https://docs.legis.wisconsin.gov/statutes/statutes/66/i/0131"
+  },
+  {
+   "layer": "To check in the state record",
+   "covers": "Wisconsin",
+   "rule": "The $50,000 limits took effect April 5, 2026 (2025 Act 188). Local documents written before then may show the old $25,000, and road work stays at $25,000.",
+   "citation": "Checked December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/wi"
+  },
+  {
+   "layer": "To check in the state record",
+   "covers": "Wisconsin",
+   "rule": "The county limit is for public work, including supplies and materials for it. Whether it reaches everyday goods and services should be confirmed.",
+   "citation": "Checked December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/wi"
+  },
+  {
+   "layer": "To check in the state record",
+   "covers": "Wisconsin",
+   "rule": "The bill text raises the sewerage district limit to $50,000, but a law firm summary says sanitary districts did not get the change.",
+   "citation": "Checked December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/wi"
+  },
+  {
+   "layer": "To check in the state record",
+   "covers": "Wisconsin",
+   "rule": "The page could not open chapter 120, so school district rules are not confirmed.",
+   "citation": "Checked December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/wi"
+  }
+ ],
+ "agencies": [
+  {
+   "metro": "Milwaukee",
+   "agency": "City of Milwaukee",
+   "type": "city",
+   "county": "Milwaukee",
+   "completeness": "Partial",
+   "contracts_it_can_use": "Not found",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": null,
+   "no_quote_rule": "Not found",
+   "quote_rule": "Purchase orders under $10,000 are issued after at least three quotations. Informal bids, $10,000 to $50,000, are sealed but not advertised. City staff can use procurement cards up to $5,000 without the Purchasing Division.",
+   "formal_bid_starts_at": 50000,
+   "formal_rule": "Formal bids over $50,000 are advertised, sealed and opened in public. RFPs are used over $10,000 when price is not the only factor.",
+   "elected_or_board_approval_above": null,
+   "who_approves": "The City Purchasing Director awards informal bids. The page gives no council dollar line.",
+   "exceptions": "Not found",
+   "local_preference": "Not found",
+   "local_document_on_federal_money": "Not found",
+   "state_rule": "Wisconsin sets no dollar limit for city goods and services that the page could find. Only public construction has one, at $50,000. Local governments may buy from another government without bids (Wis. Stat. 66.0131(2)). Whether that covers a vendor under another government's contract is not settled.",
+   "which_rule_decides_local_money": "Local rule: formal at about $50,000. Wisconsin sets no dollar limit for city goods and services; its $50,000 line is for construction.",
+   "with_federal_grant_money": "Quotes: local start not found; needed above $15,000 at the latest. Formal at about $50,000: stricter than the federal $350,000.",
+   "document_title": "Tips on Doing Business (Purchasing Division web page)",
+   "document_number": "",
+   "effective_or_revision_date": "",
+   "source_link": "https://city.milwaukee.gov/Purchasing/PP/Tips",
+   "read_date": "2026-12-26",
+   "pages_cited": "",
+   "not_confirmed": [
+    "no-quote limit",
+    "co-op rules",
+    "local preference terms",
+    "federal money rules",
+    "the purchasing ordinance or policy itself"
+   ],
+   "notes": "This is a vendor web page with no date, not the purchasing ordinance. The page has no rule that says no quotes are needed. The site has a Local Business Enterprise program whose terms were not read.",
+   "document_has_personal_details": false,
+   "exact_quotes": [
+    {
+     "topic": "Formal bid",
+     "section": "Types of Solicitations",
+     "page": "",
+     "text": "Formal Bids (over $50,000) are advertised, sealed, and opened at a public bid opening.",
+     "link": "https://city.milwaukee.gov/Purchasing/PP/Tips"
+    },
+    {
+     "topic": "Quotes",
+     "section": "Types of Solicitations",
+     "page": "",
+     "text": "Procurement Cards (up to $5,000) can be used by City personnel.",
+     "link": "https://city.milwaukee.gov/Purchasing/PP/Tips"
+    },
+    {
+     "topic": "Who approves",
+     "section": "Types of Solicitations, Informal Bids",
+     "page": "",
+     "text": "awarded by the City Purchasing Director",
+     "link": "https://city.milwaukee.gov/Purchasing/PP/Tips"
+    }
+   ],
+   "save_by_hand": []
+  },
+  {
+   "metro": "Milwaukee",
+   "agency": "Milwaukee County",
+   "type": "county",
+   "county": "Milwaukee",
+   "completeness": "Rules not found",
+   "contracts_it_can_use": "Not found",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": null,
+   "no_quote_rule": "Not found",
+   "quote_rule": "Not found",
+   "formal_bid_starts_at": null,
+   "formal_rule": "Not found",
+   "elected_or_board_approval_above": null,
+   "who_approves": "Not found",
+   "exceptions": "Not found",
+   "local_preference": "Not found",
+   "local_document_on_federal_money": "Not found",
+   "state_rule": "Wisconsin counties need formal bids above $50,000 for public work, including its supplies and materials. Published notice is needed from $10,000. Local governments may buy from another government without bids (Wis. Stat. 66.0131(2)). Whether that covers a vendor under another government's contract is not settled.",
+   "which_rule_decides_local_money": "Not settled: the local formal limit was not found. State law sets the line at $50,000, and the agency may be stricter.",
+   "with_federal_grant_money": "Can't be worked out until the local limits are found. Federal lines: quotes above $15,000, formal above $350,000.",
+   "document_title": "",
+   "document_number": "",
+   "effective_or_revision_date": "",
+   "source_link": "",
+   "read_date": "2026-12-26",
+   "pages_cited": "",
+   "not_confirmed": [
+    "no-quote limit",
+    "quote rules",
+    "formal bid limit",
+    "who approves",
+    "co-op rules",
+    "governing purchasing document",
+    "local preference",
+    "federal money rules"
+   ],
+   "notes": "No limits found. The one page opened, First Steps in Doing Business with Milwaukee County, gives no dollar amounts. The procurement page and the AMOP contracting procedure were found but not opened.",
+   "document_has_personal_details": false,
+   "exact_quotes": [],
+   "save_by_hand": []
+  },
+  {
+   "metro": "Milwaukee",
+   "agency": "Waukesha County",
+   "type": "county",
+   "county": "Waukesha",
+   "completeness": "Partial",
+   "contracts_it_can_use": "The county may take part in, sponsor, conduct or run a cooperative purchasing agreement.",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": null,
+   "no_quote_rule": "Not found",
+   "quote_rule": "Purchases under $25,000 are Class B. They need a written bid and an award by the purchasing department.",
+   "formal_bid_starts_at": 25000,
+   "formal_rule": "Purchases of $25,000 and over are Class A and need published notice to bid or propose, where practicable and advantageous. The purchasing director may adjust the $25,000 each year for inflation.",
+   "elected_or_board_approval_above": null,
+   "who_approves": "The Department of Administration signs formal contracts. Professional service contracts of $50,000 or more go to the finance committee for a finding. No general board dollar line was found.",
+   "exceptions": "Not found",
+   "local_preference": "Not found",
+   "local_document_on_federal_money": "All purchasing must follow the County Code, state and federal law. No federal dollar limits are given.",
+   "state_rule": "Wisconsin counties need formal bids above $50,000 for public work, including its supplies and materials. Published notice is needed from $10,000. Local governments may buy from another government without bids (Wis. Stat. 66.0131(2)). Whether that covers a vendor under another government's contract is not settled.",
+   "which_rule_decides_local_money": "Local rule: its $25,000 formal limit is stricter than the state's $50,000.",
+   "with_federal_grant_money": "Quotes: local start not found; needed above $15,000 at the latest. Formal at about $25,000: stricter than the federal $350,000.",
+   "document_title": "Waukesha County Code, Chapter 7 Administration, Division 5 Purchasing Policy",
+   "document_number": "Secs. 7-80 to 7-87",
+   "effective_or_revision_date": "",
+   "source_link": "https://www.waukeshacounty.gov/media/bhyh5gc4/chapter-7-administration.pdf",
+   "read_date": "2026-12-26",
+   "pages_cited": "26, 31, 27",
+   "not_confirmed": [
+    "no-quote limit",
+    "local preference"
+   ],
+   "notes": "The code allows a yearly inflation change, so the figure in use may be higher than $25,000. The file shows no date. A second copy of the chapter is on the county site and was not compared.",
+   "document_has_personal_details": false,
+   "exact_quotes": [
+    {
+     "topic": "Formal bid",
+     "section": "7-81(a)",
+     "page": "26",
+     "text": "shall be designated class A purchases",
+     "link": "https://www.waukeshacounty.gov/media/bhyh5gc4/chapter-7-administration.pdf"
+    },
+    {
+     "topic": "Formal bid",
+     "section": "7-81(a)",
+     "page": "26",
+     "text": "may be adjusted by the purchasing director annually based on inflation factors",
+     "link": "https://www.waukeshacounty.gov/media/bhyh5gc4/chapter-7-administration.pdf"
+    },
+    {
+     "topic": "Quotes",
+     "section": "7-81(b)",
+     "page": "26",
+     "text": "written bid and award made by the purchasing department",
+     "link": "https://www.waukeshacounty.gov/media/bhyh5gc4/chapter-7-administration.pdf"
+    },
+    {
+     "topic": "Who approves",
+     "section": "7-87(c)(2)",
+     "page": "31",
+     "text": "shall be referred to the finance committee to make a finding",
+     "link": "https://www.waukeshacounty.gov/media/bhyh5gc4/chapter-7-administration.pdf"
+    },
+    {
+     "topic": "Co-ops and other governments' contracts",
+     "section": "7-82(a)",
+     "page": "27",
+     "text": "Waukesha County may participate in, sponsor, conduct, or administer a cooperative purchasing agreement",
+     "link": "https://www.waukeshacounty.gov/media/bhyh5gc4/chapter-7-administration.pdf"
+    }
+   ],
+   "save_by_hand": []
+  },
+  {
+   "metro": "Milwaukee",
+   "agency": "Milwaukee Public Schools",
+   "type": "school district",
+   "county": "Milwaukee",
+   "completeness": "Complete, older document",
+   "contracts_it_can_use": "Purchases through contracts or bids set up by another local, state or federal agency are exempt from bidding. Procurement and Risk Management keeps the paperwork.",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": 5000,
+   "no_quote_rule": "Goods and services under $5,000 have no competitive requirement.",
+   "quote_rule": "Goods, $5,000 to $49,999: at least three quotes. Services, $5,000 to $49,999: three quotes, a sealed proposal or a sealed bid. Construction and maintenance, $5,000 to $24,999: three quotes; $25,000 to $49,999: public posting.",
+   "formal_bid_starts_at": 50000,
+   "formal_rule": "From $50,000, goods and non-professional services need a competitive sealed bid, and professional services need an RFP. Construction from $50,000 needs public advertising and a 10% bid bond.",
+   "elected_or_board_approval_above": 50000,
+   "who_approves": "The Board approves single purchases of $50,000 or over, unless made under a blanket agreement it already approved.",
+   "exceptions": "Not found",
+   "local_preference": "Not found",
+   "local_document_on_federal_money": "Not found",
+   "state_rule": "No general Wisconsin bid limit for school districts was found, but this was not confirmed. Board policy decides. Local governments may buy from another government without bids (Wis. Stat. 66.0131(2)). Whether that covers a vendor under another government's contract is not settled.",
+   "which_rule_decides_local_money": "Local rule: formal at about $50,000. No general Wisconsin bid limit for school districts was found. The local document is old, so confirm it.",
+   "with_federal_grant_money": "Quotes above $5,000: the local rule is stricter than the federal $15,000. Formal at about $50,000: stricter than the federal $350,000.",
+   "document_title": "Administrative Policy 3.09, Purchasing and Bidding Requirements",
+   "document_number": "3.09",
+   "effective_or_revision_date": "2016-03-18",
+   "source_link": "https://milwaukeepublic.ic-board.com//Reference_Library/ESB_Policies_and_Regulations/Policies/Administrative_Policy_03_09.pdf",
+   "read_date": "2026-12-26",
+   "pages_cited": "3, 4",
+   "not_confirmed": [
+    "federal money rules"
+   ],
+   "notes": "The copy read is dated March 2016, so check for a newer version. It has a preference for locally grown food in school meals only.",
+   "document_has_personal_details": false,
+   "exact_quotes": [
+    {
+     "topic": "No-quote limit",
+     "section": "7(b)1",
+     "page": "3",
+     "text": "For purchase of goods and services valued under $5,000, there are no competitive procurement requirements.",
+     "link": "https://milwaukeepublic.ic-board.com//Reference_Library/ESB_Policies_and_Regulations/Policies/Administrative_Policy_03_09.pdf"
+    },
+    {
+     "topic": "Quotes",
+     "section": "7(b)2",
+     "page": "3",
+     "text": "provided that a minimum of three (3) competitive quotes are solicited.",
+     "link": "https://milwaukeepublic.ic-board.com//Reference_Library/ESB_Policies_and_Regulations/Policies/Administrative_Policy_03_09.pdf"
+    },
+    {
+     "topic": "Formal bid",
+     "section": "7(b)4",
+     "page": "3",
+     "text": "a competitive sealed bid",
+     "link": "https://milwaukeepublic.ic-board.com//Reference_Library/ESB_Policies_and_Regulations/Policies/Administrative_Policy_03_09.pdf"
+    },
+    {
+     "topic": "Who approves",
+     "section": "6(a)1",
+     "page": "3",
+     "text": "of $50,000 or over",
+     "link": "https://milwaukeepublic.ic-board.com//Reference_Library/ESB_Policies_and_Regulations/Policies/Administrative_Policy_03_09.pdf"
+    },
+    {
+     "topic": "Co-ops and other governments' contracts",
+     "section": "7(e)1a",
+     "page": "4",
+     "text": "purchases made through existing contracts or bids",
+     "link": "https://milwaukeepublic.ic-board.com//Reference_Library/ESB_Policies_and_Regulations/Policies/Administrative_Policy_03_09.pdf"
+    }
+   ],
+   "save_by_hand": []
+  },
+  {
+   "metro": "Milwaukee",
+   "agency": "Milwaukee Metropolitan Sewerage District",
+   "type": "special district",
+   "county": "Milwaukee",
+   "completeness": "Rules not found",
+   "contracts_it_can_use": "Not found",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": null,
+   "no_quote_rule": "Not found",
+   "quote_rule": "Not found",
+   "formal_bid_starts_at": null,
+   "formal_rule": "Not found",
+   "elected_or_board_approval_above": null,
+   "who_approves": "Not found",
+   "exceptions": "Not found",
+   "local_preference": "Not found",
+   "local_document_on_federal_money": "Not found",
+   "state_rule": "Wisconsin state law for this kind of agency was not checked. The page covers cities, villages, towns, counties and school districts.",
+   "which_rule_decides_local_money": "Not settled: the local formal limit was not found, and it is the rule that decides.",
+   "with_federal_grant_money": "Can't be worked out until the local limits are found. Federal lines: quotes above $15,000, formal above $350,000.",
+   "document_title": "",
+   "document_number": "",
+   "effective_or_revision_date": "",
+   "source_link": "",
+   "read_date": "2026-12-26",
+   "pages_cited": "",
+   "not_confirmed": [
+    "no-quote limit",
+    "quote rules",
+    "formal bid limit",
+    "who approves",
+    "co-op rules",
+    "governing purchasing document",
+    "local preference",
+    "federal money rules"
+   ],
+   "notes": "No limits found. The procurement page opened gives no dollar amounts and links to no purchasing policy. The state law for the district (Wis. Stat. 200.47 and 200.49) was found but not opened.",
+   "document_has_personal_details": false,
+   "exact_quotes": [],
+   "save_by_hand": []
+  }
+ ],
+ "coop_memberships": [],
+ "documents": [
+  {
+   "agency": "City of Milwaukee",
+   "document": "Tips on Doing Business (Purchasing Division web page)",
+   "date": "",
+   "link": "https://city.milwaukee.gov/Purchasing/PP/Tips",
+   "kind": "Web page",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Milwaukee",
+   "document": "Purchasing Division home",
+   "date": "",
+   "link": "https://city.milwaukee.gov/Purchasing",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Milwaukee",
+   "document": "Local Business Enterprise program",
+   "date": "",
+   "link": "https://city.milwaukee.gov/Purchasing/Programs/LBE",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Milwaukee",
+   "document": "Local Business Enterprise provisions",
+   "date": "",
+   "link": "https://city.milwaukee.gov/Purchasing/Programs/LBE/Provisions",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Milwaukee",
+   "document": "Milwaukee-Made / Buy American provisions",
+   "date": "",
+   "link": "https://city.milwaukee.gov/Purchasing/Programs/buymkeam/Provisions",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Milwaukee",
+   "document": "Apparel program",
+   "date": "",
+   "link": "https://city.milwaukee.gov/Purchasing/Programs/Apparel",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Milwaukee",
+   "document": "DCE Provisions",
+   "date": "2026-06-12",
+   "link": "https://city.milwaukee.gov/ImageLibrary/Groups/doaPurchasing/forms/DCE-Provisions-20260612.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Milwaukee",
+   "document": "About Us",
+   "date": "",
+   "link": "https://city.milwaukee.gov/Purchasing/About-Us.htm",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Milwaukee County",
+   "document": "First Steps in Doing Business with Milwaukee County",
+   "date": "",
+   "link": "https://county.milwaukee.gov/EN/Businesses/Doing-Business-with-the-County/First-Steps-in-Doing-Business-with-Milwaukee-County",
+   "kind": "Web page",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Milwaukee County",
+   "document": "Procurement Division page",
+   "date": "",
+   "link": "https://county.milwaukee.gov/EN/Administrative-Services/Procurement",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Milwaukee County",
+   "document": "Administrative Manual of Operating Procedures (AMOP)",
+   "date": "",
+   "link": "https://county.milwaukee.gov/EN/Administrative-Services/AMOP",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Milwaukee County",
+   "document": "AMOP 15.01 Contracting Administration Process",
+   "date": "",
+   "link": "https://county.milwaukee.gov/files/county/administrative-services/AMOP/Chapter-15--CBDP/15.01---Contracting-Administration-Process.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Waukesha County",
+   "document": "Waukesha County Code, Chapter 7 Administration, Division 5 Purchasing Policy",
+   "date": "",
+   "link": "https://www.waukeshacounty.gov/media/bhyh5gc4/chapter-7-administration.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Waukesha County",
+   "document": "County Code Chapter 7, Administration (second copy)",
+   "date": "",
+   "link": "https://waukeshacounty.gov/media/53oh5n2x/chapter-7-administration.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Waukesha County",
+   "document": "Purchasing overview",
+   "date": "",
+   "link": "https://www.waukeshacounty.gov/administration/purchasing/purchasing-overview/",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Waukesha County",
+   "document": "Purchasing page",
+   "date": "",
+   "link": "https://www.waukeshacounty.gov/administration/purchasing/",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Waukesha County",
+   "document": "Procurement page",
+   "date": "",
+   "link": "https://www.waukeshacounty.gov/administration/procurement/",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Waukesha County",
+   "document": "Purchasing buyers",
+   "date": "",
+   "link": "https://www.waukeshacounty.gov/purchasingbuyers",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Waukesha County",
+   "document": "Ordinance fact sheet",
+   "date": "",
+   "link": "https://www.waukeshacounty.gov/media/u3qaxrew/eo181-10.docx",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Milwaukee Public Schools",
+   "document": "Administrative Policy 3.09, Purchasing and Bidding Requirements",
+   "date": "2016-03-18",
+   "link": "https://milwaukeepublic.ic-board.com//Reference_Library/ESB_Policies_and_Regulations/Policies/Administrative_Policy_03_09.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Milwaukee Public Schools",
+   "document": "Milwaukee Public Schools board attachment",
+   "date": "",
+   "link": "https://milwaukeepublic.ic-board.com/attachments/a2ba3c94-7707-4834-b514-ddcc5a1277e8.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Milwaukee Metropolitan Sewerage District",
+   "document": "Procurement Opportunities with MMSD",
+   "date": "2026-08-18",
+   "link": "https://mmsd.com/procurement",
+   "kind": "Web page",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Milwaukee Metropolitan Sewerage District",
+   "document": "Doing Business with MMSD",
+   "date": "",
+   "link": "https://www.mmsd.com/procurement/how-to-do-business",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Milwaukee Metropolitan Sewerage District",
+   "document": "Purchase Order Terms and Conditions",
+   "date": "",
+   "link": "https://www.mmsd.com/download_file/view/77569c4b-69f9-45a3-b2ae-fbfdda589bfe/199",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Milwaukee Metropolitan Sewerage District",
+   "document": "Construction and CAD standard documents",
+   "date": "",
+   "link": "https://mmsd.com/procurement/construction-cad-standard-documents-special-bid",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Milwaukee Metropolitan Sewerage District",
+   "document": "Supplier Development",
+   "date": "",
+   "link": "https://www.mmsd.com/procurement/supplier-development",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Milwaukee Metropolitan Sewerage District",
+   "document": "2026 Annual Contractor Meeting",
+   "date": "2026",
+   "link": "https://www.mmsd.com/application/files/4717/7075/6476/2026_Annual_Contractor_Meeting_Final.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Milwaukee Metropolitan Sewerage District",
+   "document": "2026 Annual Consultant Meeting",
+   "date": "2026",
+   "link": "https://www.mmsd.com/application/files/5017/7075/6476/2026_Annual_Consultant_Meeting_Final.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Milwaukee Metropolitan Sewerage District",
+   "document": "Wisconsin Statutes 200.49",
+   "date": "",
+   "link": "https://docs.legis.wisconsin.gov/document/statutes/200.49(4)",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Found by search, not read. Site rules could not be read or bar it (unreachable)",
+   "personal_details": "None seen in the parts read"
+  }
+ ]
+}

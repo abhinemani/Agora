@@ -1,0 +1,1379 @@
+[
+ {
+  "metro": "Dallas-Fort Worth",
+  "agency": "Dallas ISD",
+  "type": "school district",
+  "county": "Dallas",
+  "doc_title": "Dallas ISD Purchasing Manual",
+  "doc_url": "https://resources.finalsite.net/images/v1790783638/dallasisdorg/pk0zcl7h9sa8pprgwghp/PurchasingManual_September2026_2.pdf",
+  "doc_date": "September 2026",
+  "doc_number": "not found",
+  "read_date": "2026-12-25",
+  "no_quote_limit": "None stated in the part read. The manual says quotes are received for all purchases.",
+  "quotes_rule": "Quotes are received for all purchases, and a buyer approves a requisition only with a valid quote attached. No number of quotes by dollar tier is stated in the part read.",
+  "formal_rule": "Formal solicitation (request for proposal, competitive sealed bid or competitive sealed proposal) through Procurement Services for purchases that total $100,000 or more in a 12-month period.",
+  "approver": "Board of Trustees: $150,000 or greater per fiscal year, alone or added up; $250,000 or greater when bought through an approved cooperative vendor. All interlocal agreements also go to the board.",
+  "coops": "Yes. Buying through a cooperative or another government meets the competition requirement. The board approves each interlocal agreement first, the vendor must hold the award for the specific goods, users must get quotes from the co-op vendors, and a single co-op purchase of $250,000 or greater needs proposals from at least three cooperatives. The manual names 29 programs, including BuyBoard, TIPS/TAPS, OMNIA Partners, Sourcewell, Choice Partners, HGACBuy, DIR, TXMAS, EPCNT, Equalis Group, E&I, 1GPA, PACE, Allied States and the Tarrant County program. The list is stated to be not all-inclusive. TXShare is not among the names read.",
+  "exceptions": "Professional services (request for qualifications instead of bids); sole source (Legal Services approval first, and board approval above $150,000); emergencies (board approves the emergency and the conditions).",
+  "local_preference": "Only as a tie-breaker: a District resident wins an identical bid. Out-of-state bidders must underbid Texas bidders by the margin their own state applies; that rule is off for federal funds. Small business (SBO) forms are scored.",
+  "federal_rule": "No micro-purchase or simplified-acquisition figure appears in the part read. Federal-fund purchases need an EDGAR compliant contract on file; sole source needs written TEA approval; a cost or price analysis is required at $250,000 or more.",
+  "note": "Newest version found, linked from the district page \"Doing Business with Dallas ISD\" (published October 29, 2026). It postdates the September 1, 2025 state change and uses $100,000. The district web page itself still uses $50,000, but only as the point where small-business (SBE) forms are required in bids. Reading stopped at about page 45 of the manual. The manual cites board policy CH (LOCAL) for its board limits; the policy itself could not be opened.",
+  "personal_info": true,
+  "quotes": [
+   {
+    "topic": "No quotes",
+    "section": "Purchasing Manual, Section 7, item 1(a)(4)",
+    "page": "30",
+    "text": "Procurement Services ensures quotes are received for all purchases."
+   },
+   {
+    "topic": "Quotes",
+    "section": "Purchasing Manual, Section 9, item 2(d)",
+    "page": "39",
+    "text": "Buyer will only approve a requisition once the Buyer reviews and confirms that there is a valid quote attached"
+   },
+   {
+    "topic": "Formal bid",
+    "section": "Purchasing Manual, Section 6",
+    "page": "16",
+    "text": "A formal procurement is initiated through the Procurement Services Department for purchases that will total $100,000 or more in the aggregate during a 12-month period."
+   },
+   {
+    "topic": "Formal bid",
+    "section": "Purchasing Manual, Section 6",
+    "page": "16",
+    "text": "Formal procurements are generally solicited either through a request for proposal (RFP), a competitive sealed bid (CSB), or a competitive sealed proposal (CSP)."
+   },
+   {
+    "topic": "Who approves",
+    "section": "Purchasing Manual, Section 3(c)",
+    "page": "8",
+    "text": "Unless made via an approved cooperative vendor, all purchasing transactions, agreements, and/or contracts that have a value of $150,000 or greater, singularly or in the aggregate per fiscal year, must be approved by the board."
+   },
+   {
+    "topic": "Who approves",
+    "section": "Purchasing Manual, Section 3(c)",
+    "page": "8",
+    "text": "All purchasing transactions, agreements, and/or contracts with an approved cooperative vendor that have a value of $250,000 or greater, singularly or in the aggregate per fiscal year, must be approved by the board."
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "Purchasing Manual, Section 3(c)",
+    "page": "8",
+    "text": "For any single purchase through a cooperative of $250,000 or greater, the District will solicit multiple proposals from at least three cooperatives, per CH (LOCAL)."
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "Purchasing Manual, Section 3(b)",
+    "page": "8",
+    "text": "All interlocal agreements require board approval and must be approved by the Dallas ISD Board of Trustees, per CH (LOCAL)."
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "Purchasing Manual, Section 6",
+    "page": "16",
+    "text": "If a purchase is made through a purchasing cooperative or another governmental entity, the 'competitive' portion of the procurement process has been met."
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "Purchasing Manual, Section 6(5)(d)",
+    "page": "19",
+    "text": "It is imperative that the vendor be an awarded provider of the specific goods or services being purchased from the cooperative."
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "Purchasing Manual, Section 6(5)(e)",
+    "page": "19",
+    "text": "End users are required to seek quotes from the cooperative vendors prior to submitting requisitions for the purchase."
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "Purchasing Manual, Section 6(5)(f)",
+    "page": "20",
+    "text": "Note: The above list is not all-inclusive and may change; therefore, consult with Procurement Services before attempting to use any cooperative."
+   },
+   {
+    "topic": "Exceptions",
+    "section": "Purchasing Manual, Section 6(7)(a)(2)",
+    "page": "20-21",
+    "text": "For professional services, the competitive bid process will not be used. Instead, these services will be solicited by a request for qualifications (RFQ)."
+   },
+   {
+    "topic": "Exceptions",
+    "section": "Purchasing Manual, Section 6(7)(b)(4)",
+    "page": "21",
+    "text": "Sole source purchases require approval from Legal Services before making the purchase. Additionally, sole source purchases that exceed $150,000 require board approval prior to the transaction taking place."
+   },
+   {
+    "topic": "Exceptions",
+    "section": "Purchasing Manual, Section 6(7)(d)(1)",
+    "page": "22",
+    "text": "The board shall approve an emergency and conditions of purchases in such approval."
+   },
+   {
+    "topic": "Local preference",
+    "section": "Purchasing Manual, Section 6(1)(g)(2)",
+    "page": "17",
+    "text": "If only one of the bidding vendors submitting identical bids is a resident of the District, that vendor shall be selected."
+   },
+   {
+    "topic": "Local preference",
+    "section": "Purchasing Manual, Section 6(11)(a)",
+    "page": "24",
+    "text": "The board shall not award a contract for general construction, improvements, services, or public works projects or for the purchase of supplies, materials, or equipment to a bidding vendor whose principal place of business is not in Texas unless the nonresident underbids the lowest bid submitted by a responsible resident bidding vendor by an amount that is not less than the amount by which a resident bidding vendor would be required to underbid a nonresident bidding vendor to obtain a comparable contract in the state in which the nonresident's principal place of business is located."
+   },
+   {
+    "topic": "Local preference",
+    "section": "Purchasing Manual, Section 6(11)(b)",
+    "page": "24",
+    "text": "This requirement shall not apply to a contract involving federal funds."
+   },
+   {
+    "topic": "Local preference",
+    "section": "Purchasing Manual, Section 6(8)(c)",
+    "page": "22",
+    "text": "Vendors who fail to return the SBO Compliance Guidelines and Forms by the procurement deadline will be awarded 0 numerical SBO points."
+   },
+   {
+    "topic": "Federal money",
+    "section": "Purchasing Manual, Section 6(4)(a)(1)",
+    "page": "18",
+    "text": "All purchases with federal grant funds (2xx Fund Code) MUST have an EDGAR compliant contract on file."
+   },
+   {
+    "topic": "Federal money",
+    "section": "Purchasing Manual, Section 6(4)(a)(1)",
+    "page": "18",
+    "text": "Federal funds may not be used for sole source without written approval from the Texas Education Agency (TEA)."
+   },
+   {
+    "topic": "Federal money",
+    "section": "Purchasing Manual, Section 6(4)(a)(1)",
+    "page": "18",
+    "text": "For competitive procurements equal to or exceeding $250,000 using federal funds, EDGAR compliance requires either a cost analysis or price analysis."
+   }
+  ],
+  "not_found": [
+   "number of quotes required under $100,000",
+   "federal micro-purchase and simplified-acquisition limits",
+   "manual Sections 10-12 (Delivery and Receipt; Board of Trustees Approval; Emergency Purchases), glossary and appendices, about page 45 onward: beyond the reading limit",
+   "CH (LOCAL) policy text"
+  ],
+  "blocked": [
+   {
+    "link": "https://pol.tasb.org/Policy/Download/361?filename=CH%28LOCAL%29.html&title=PURCHASING+AND+ACQUISITION",
+    "reason": "The policy host pol.tasb.org refused the page. A person can open and save it."
+   },
+   {
+    "link": "https://www.dallasisd.org/departments/procurement/contracts-forms-ead-login/procurement-faq",
+    "reason": "Staff log-in required."
+   }
+  ]
+ },
+ {
+  "metro": "Dallas-Fort Worth",
+  "agency": "Fort Worth ISD",
+  "type": "school district",
+  "county": "Tarrant",
+  "doc_title": "Procurement Training for Administrators (with companion decks: Procurement & Grants Collaborative Training; Procurement Training for Secretaries)",
+  "doc_url": "https://resources.finalsite.net/images/v1789579029/fwisdorg/mu8er0fss5csgexc89qx/POFirst_AdministratorTraining_9-14-2026_1.pdf",
+  "doc_date": "September 15, 2026",
+  "doc_number": "not found",
+  "read_date": "2026-12-25",
+  "no_quote_limit": "None stated for local money. The grants deck says federal purchases below $15,000 can be made without competitive bidding if the price is reasonable and documented.",
+  "quotes_rule": "Request for quote (informal process) for purchases less than $100,000. Through a co-op: at least one quote from an awarded vendor under $100,000, three quotes from approved co-op vendors above $100,000. The number of quotes outside co-ops is in a table that did not come through as text.",
+  "formal_rule": "Formal, competitive process through the e-bidding platform at $100,000 or more in the aggregate for each 12-month period.",
+  "approver": "Board approval, under Board Policy CH (Local), for any purchase order or contract that exceeds $250,000, before the purchase order is issued.",
+  "coops": "Yes, after checking for a District contract first. The district keeps a list of approved cooperatives, but a co-op award does not by itself make a vendor approved. Grant-funded purchases must still be competed. At $250,000 and over, Procurement Services decides between a co-op and an RFP. No co-op is named in the decks; the list is in a spreadsheet for staff.",
+  "exceptions": "Single or sole source needs a documented justification/waiver; listed reasons include emergency or urgent needs and compatibility with existing equipment. Produce and vehicle fuel are outside the $100,000 rule.",
+  "local_preference": "not found",
+  "federal_rule": "Micro-purchase threshold $15,000; simplified acquisition threshold $350,000; quotes in between. The same slide also says formal methods apply at $150,000 for most federal awards, which conflicts with $350,000. The administrators deck uses $15,000 and $350,000 as tier lines.",
+  "note": "These are official staff training decks, not the policy. They summarise it. The decks refer to a Procurement Manual that was not found on the public site. They postdate the September 1, 2025 state change and use $100,000. A source typo writes $250,000 as \"$250,00.00\".",
+  "personal_info": true,
+  "quotes": [
+   {
+    "topic": "No quotes",
+    "section": "Procurement & Grants Collaborative Training, slide 7",
+    "page": "7",
+    "text": "Micro-purchase threshold (MPT): $15,000 (federal-wide open market)."
+   },
+   {
+    "topic": "No quotes",
+    "section": "Procurement & Grants Collaborative Training, slide 7",
+    "page": "7",
+    "text": "Below this, purchases can be made via micro-purchases without competitive bidding, provided the price is reasonable and documented."
+   },
+   {
+    "topic": "Quotes",
+    "section": "Procurement Training for Administrators, slide 9",
+    "page": "9",
+    "text": "Request for Quote for Purchases less than $100,000.00"
+   },
+   {
+    "topic": "Quotes",
+    "section": "Procurement & Grants Collaborative Training, slide 11",
+    "page": "11",
+    "text": "Purchases Under $100,000 must obtain at least a quote from one of those awarded vendors."
+   },
+   {
+    "topic": "Quotes",
+    "section": "Procurement & Grants Collaborative Training, slide 11",
+    "page": "11",
+    "text": "Purchases Above $100,000 must obtain three (3) quotes from approved coop vendors in order to assure we are getting the best possible price and/or value."
+   },
+   {
+    "topic": "Formal bid",
+    "section": "Procurement Training for Administrators, slide 9",
+    "page": "9",
+    "text": "Except as provided by this subchapter, all school district contracts, except contracts for the purchase of produce or vehicle fuel, valued at $100,000 or more in the aggregate for each 12-month period shall be made by the method, of the following methods, that provides the best value for the district:"
+   },
+   {
+    "topic": "Formal bid",
+    "section": "Procurement & Grants Collaborative Training, slide 11",
+    "page": "11",
+    "text": "Purchases Above $100,000 must be Solicited through the District's e-Bidding Platform (IonWave) in order to Facilitate and properly Document the process"
+   },
+   {
+    "topic": "Who approves",
+    "section": "Procurement Training for Administrators, slide 22",
+    "page": "22",
+    "text": "In accordance with Board Policy CH (Local), any purchase order or contract that exceeds the sum of $250,000 shall require Board approval before a purchase order is issued so that a transaction may take place."
+   },
+   {
+    "topic": "Who approves",
+    "section": "Procurement Training for Secretaries, slide 19",
+    "page": "19",
+    "text": "If the expenditure exceeds $250,000, Board Ratification will be required."
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "Procurement & Grants Collaborative Training, slide 10",
+    "page": "10",
+    "text": "Procurement Services Maintains a list of Approved Cooperatives for District Administrator to utilize for the Purpose of Obtaining Quotes for certain items from Vendors approved through those Cooperatives."
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "Procurement & Grants Collaborative Training, slide 10",
+    "page": "10",
+    "text": "Simply holding a Cooperative Agreement does not automatically qualify a vendor as an Approved Vendor with FWISD for the purchase of Goods & Services."
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "Procurement & Grants Collaborative Training, slide 10",
+    "page": "10",
+    "text": "Purchases using Federal and State Grant monies Must be Competed, even using the Cooperative method."
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "Procurement & Grants Collaborative Training, slide 11",
+    "page": "11",
+    "text": "In cases where the needed products or services are not available from a District awarded contract we will utilize cooperative agreements when possible."
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "Procurement & Grants Collaborative Training, slide 11",
+    "page": "11",
+    "text": "Any purchase $250,000 and over will be evaluated by Procurement Services to determine if best to utilize a Cooperative Agreement or issue an RFP."
+   },
+   {
+    "topic": "Exceptions",
+    "section": "Procurement & Grants Collaborative Training, slide 12",
+    "page": "12",
+    "text": "If the Department is requesting a Sole Source or Single Proposal purchase Award, a Documented Justification/Waiver for Single/Sole Source procurement will be required."
+   },
+   {
+    "topic": "Exceptions",
+    "section": "Procurement & Grants Collaborative Training, slide 12",
+    "page": "12",
+    "text": "Emergency Needs/Urgent Needs"
+   },
+   {
+    "topic": "Exceptions",
+    "section": "Procurement & Grants Collaborative Training, slide 12",
+    "page": "12",
+    "text": "Product Brand Required – Compatible with Existing Equipment"
+   },
+   {
+    "topic": "Federal money",
+    "section": "Procurement & Grants Collaborative Training, slide 7",
+    "page": "7",
+    "text": "Simplified Acquisition Threshold (SAT): $350,000."
+   },
+   {
+    "topic": "Federal money",
+    "section": "Procurement & Grants Collaborative Training, slide 7",
+    "page": "7",
+    "text": "Between MPT and SAT, purchases use small purchase procedures (informal, with competitive quotes)."
+   },
+   {
+    "topic": "Federal money",
+    "section": "Procurement & Grants Collaborative Training, slide 7",
+    "page": "7",
+    "text": "Formal procurement methods (sealed bids or competitive proposals) apply at $150,000 for most federal awards"
+   },
+   {
+    "topic": "Federal money",
+    "section": "Procurement & Grants Collaborative Training, slide 10",
+    "page": "10",
+    "text": "To qualify for a District Purchase using Federal Funds (Grants), the Vendor and the Cooperative RFP Contract must be EDGAR Compliant"
+   }
+  ],
+  "not_found": [
+   "number of quotes under $100,000 outside co-ops (table image, administrators deck slides 11-14, secretaries deck slides 8-9)",
+   "names of approved cooperatives",
+   "local preference",
+   "Procurement Manual",
+   "CH (LOCAL) policy text"
+  ],
+  "blocked": [
+   {
+    "link": "https://pol.tasb.org/PolicyOnline/PolicyDetails?key=1101&code=CH",
+    "reason": "The policy host pol.tasb.org refused the page. A person can open and save it."
+   },
+   {
+    "link": "https://docs.google.com/spreadsheets/d/1YtbTEnGowrzquUeN5CGBvW9uUMfxppYj/edit?gid=1170203750#gid=1170203750",
+    "reason": "Not opened: co-op list that the district page places in a staff-only section."
+   }
+  ]
+ },
+ {
+  "metro": "Dallas-Fort Worth",
+  "agency": "Parkland Health (Dallas County Hospital District)",
+  "type": "hospital",
+  "county": "Dallas",
+  "doc_title": "Dallas County Hospital District (Parkland Health) Purchasing Practices and Procedures Manual, Revision 2",
+  "doc_url": "https://www.parklandhealth.org/Uploads/public/documents/PDFs/Dallas%20County%20Hospital%20District%20Purchasing%20Practices%20Manual%20V2%202023.pdf",
+  "doc_date": "May 17, 2023",
+  "doc_number": "Revision 2",
+  "read_date": "2026-12-25",
+  "no_quote_limit": "not found",
+  "quotes_rule": "not found",
+  "formal_rule": "Full and open competition by competitive sealed bids or competitive sealed proposals is the rule for all contracts, except listed exceptions such as small purchases. The dollar limit for small purchases sits in § 3-204, which could not be read.",
+  "approver": "Contracts over $200,000 go to the Board of Managers (its Budget, Finance & Infrastructure Committee agenda of November 17, 2026 carries them under that heading). The manual mentions a board award threshold without giving the figure in the part read.",
+  "coops": "Yes. The manual lists group purchasing, TXMAS, DIR, shared government services, interlocal agreements and federal GSA schedule contracts as exceptions to sealed bidding, and does not apply to interlocal contracts with other public agencies. No co-op such as BuyBoard is named in the part read. The November 2026 packet shows purchases made by \"GPO Purchase\".",
+  "exceptions": "Small purchases, sole source, emergencies, statutory professional services, architect-engineer and land surveying services, group purchasing, interlocal agreements and federal schedules.",
+  "local_preference": "Only for ties: an award may go to a business producing in Texas or with a place of business in Dallas County. A nonresident bidder must underbid a Texas bidder by the margin its own state applies; bids only, and not with federal funds.",
+  "federal_rule": "The manual covers federal assistance money and lets grant terms control. No micro-purchase or simplified-acquisition figure in the part read.",
+  "note": "Newest manual found; an October 1, 2012 version is still online with older figures and was not used. The manual predates the September 1, 2025 state change. Reading stopped at § 3-203.15 on page 37, just before § 3-204 Small Purchases, which holds the quote limits. The $200,000 board figure comes from the packet at https://www.parklandhealth.org/Uploads/Public/Documents/PDFs/BOM/2026/2026-11-17%20Budget%20Packet.pdf, not the manual; that packet contains names. Manual page numbers can be off by one.",
+  "personal_info": true,
+  "quotes": [
+   {
+    "topic": "Formal bid",
+    "section": "Purchasing Practices and Procedures Manual, § 3-201(1)",
+    "page": "16",
+    "text": "Except as otherwise provided by this section, all contracts for construction, services, and property, other than real property, shall be awarded after full and open competition based on solicitations for competitive sealed bids or competitive sealed proposals."
+   },
+   {
+    "topic": "Formal bid",
+    "section": "Purchasing Practices and Procedures Manual, § 3-201(3)",
+    "page": "16",
+    "text": "All contracts of the District shall be awarded by competitive sealed bidding pursuant to Competitive Sealed Bidding, except as provided in: (a) Competitive Sealed Proposals; (b) Small Purchases;"
+   },
+   {
+    "topic": "Who approves",
+    "section": "Budget, Finance & Infrastructure Committee packet, November 17, 2026, item III.A",
+    "page": "4",
+    "text": "Consideration and Appropriate Action Regarding Contracts over $200,000"
+   },
+   {
+    "topic": "Who approves",
+    "section": "Purchasing Practices and Procedures Manual, § 3-203.14(4)",
+    "page": "36-37",
+    "text": "the Parkland new contract award threshold for the Parkland Board of Managers approval"
+   },
+   {
+    "topic": "Who approves",
+    "section": "Purchasing Practices and Procedures Manual, § 2-201(1)",
+    "page": "9",
+    "text": "With the approval of the Board, the Chief Executive Officer may delegate authority for actions under this Manual, and to purchase certain property, services, or construction, to persons designated, and within budgeted amounts approved, by the Board."
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "Purchasing Practices and Procedures Manual, § 3-201(3)",
+    "page": "17",
+    "text": "(g) Group Purchasing, TXMAS, DIR; (h) Shared Government Services; (i) Interlocal Agreements; or"
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "Purchasing Practices and Procedures Manual, § 3-201(3)",
+    "page": "17",
+    "text": "(j) Federal Supply Schedule contracts under the General Services Administration."
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "Budget, Finance & Infrastructure Committee packet, November 17, 2026, contract table",
+    "page": "6-7",
+    "text": "GPO Purchase"
+   },
+   {
+    "topic": "Exceptions",
+    "section": "Purchasing Practices and Procedures Manual, § 3-201(3)",
+    "page": "17",
+    "text": "(c) Sole Source Procurement; (d) Emergency Procurements; (e) Statutory Professional Services; (f) Architect-Engineer and Land Surveying Services;"
+   },
+   {
+    "topic": "Local preference",
+    "section": "Purchasing Practices and Procedures Manual, § 3-202.14(3)(a)",
+    "page": "24",
+    "text": "(a) awarding the contract to a business providing property produced or manufactured in Texas or to a business that otherwise maintains a place of business in Dallas County;"
+   },
+   {
+    "topic": "Local preference",
+    "section": "Purchasing Practices and Procedures Manual, § 3-202.13(7)",
+    "page": "24",
+    "text": "Pursuant to Section 2252.002 of the Texas Government Code Annotated, the District may not award a contract to a nonresident bidder unless the nonresident's bid is lower than the lowest bid submitted by a responsible Texas resident bidder by the same amount that a Texas resident bidder would be required to underbid a nonresident bidder to obtain a comparable contract in the state in which the nonresident's principal place of business is located."
+   },
+   {
+    "topic": "Local preference",
+    "section": "Purchasing Practices and Procedures Manual, § 3-202.13(7)(d)",
+    "page": "24",
+    "text": "(d) This subsection (7) does not apply to a contract involving federal funds."
+   },
+   {
+    "topic": "Federal money",
+    "section": "Purchasing Practices and Procedures Manual, § 1-106(2)",
+    "page": "3",
+    "text": "(2) This Manual shall apply to every expenditure of District funds for the procurement of goods and services irrespective of their source, including federal assistance monies, by the District under any contract, except that these practices and procedures shall not apply to (a) contracts between the District and other public agencies under Article 4413(32c) (Interlocal Cooperation Act) or Article 4413(32b) (Intergovernmental Cooperation Act) of the Texas Revised Civil Statutes, as amended, (b) any transaction for, or related to, the borrowing of money, or (c) contracts related to employment or personal services."
+   },
+   {
+    "topic": "Federal money",
+    "section": "Purchasing Practices and Procedures Manual, § 1-106(4)",
+    "page": "3",
+    "text": "(4) Nothing in this Manual shall prevent the District from complying with the terms and conditions of any grant, gift, bequest, or cooperative agreement."
+   }
+  ],
+  "not_found": [
+   "no_quote_limit",
+   "quotes_rule",
+   "small-purchase dollar limit: § 3-204 Small Purchases, page 37, beyond the reading limit",
+   "§ 3-205 Sole Source, page 38; § 3-206 Emergency, page 40; § 3-208 Group Purchasing, page 46: beyond the reading limit",
+   "federal micro-purchase and simplified-acquisition limits",
+   "names of group purchasing organizations"
+  ],
+  "blocked": [
+   {
+    "link": "https://www.parklandhealth.org/Uploads/public/documents/PDFs/Dallas%20County%20Hospital%20District%20Purchasing%20Practices%20Manual%20V2%202023.pdf",
+    "reason": "Opens fine, but is longer than the reading tool allows. A person should save pages 37-48 (§ 3-204 to § 3-208)."
+   }
+  ]
+ },
+ {
+  "metro": "Dallas-Fort Worth",
+  "agency": "Dallas College",
+  "type": "college district",
+  "county": "Dallas",
+  "doc_title": "Frequently Asked Questions About Purchasing (web page), with the purchasing pages of the FY2025-2026 Approved Budget Book",
+  "doc_url": "https://www.dallascollege.edu/business-industry/purchasing/faq/",
+  "doc_date": "December 15, 2026",
+  "doc_number": "not found",
+  "read_date": "2026-12-25",
+  "no_quote_limit": "None. A single quote is needed below $49,999.99.",
+  "quotes_rule": "One quote below $49,999.99; three quotes from $50,000 to $99,000, or a cooperative contract or sole source justification instead.",
+  "formal_rule": "Formal advertised bids or proposals at $100,000 or more.",
+  "approver": "Chancellor, Chief Financial Officer or designee: $250,000 or less. Board of Trustees: more than $250,000, unless the board already approved a budget line listing the purchase. Campuses may issue orders up to $49,999.99 on collegewide price agreements.",
+  "coops": "Yes. The board has authorised cooperative programs under the interlocal law: Allied States, BuyBoard, Choice Partners, E&I, TCPN, TCCCPN, TIPS/TAPS and U.S. Communities, plus state Comptroller and DIR contracts. These meet the bid requirement, but the college may still advertise a bid for better terms.",
+  "exceptions": "Cooperative contract or sole source justification in place of three quotes. Other exceptions not found.",
+  "local_preference": "not found",
+  "federal_rule": "not found",
+  "note": "The rules come from a web page and from the budget book, which restates board policy CF (Local); the policy itself could not be opened. The page postdates the September 1, 2025 state change and uses $100,000. It leaves a small gap between $99,000 and $100,000 as written. An older training video on the college site still says $50,000. Budget book: https://www.dallascollege.edu/media/dallas-college/content-assets/documents/about-dallas-college/financial/reports/approved-budget/Budget-Book-FY2026_Approved_8.12.2025-Revised_2.5.2026.pdf",
+  "personal_info": true,
+  "quotes": [
+   {
+    "topic": "No quotes",
+    "section": "Web page: Frequently Asked Questions About Purchasing",
+    "page": "web",
+    "text": "Purchases of less than $49,999.99 can be processed by obtaining a single quote."
+   },
+   {
+    "topic": "Quotes",
+    "section": "Web page: Frequently Asked Questions About Purchasing",
+    "page": "web",
+    "text": "Purchases between $50,000 - $99,000 require three (3) quotes, the use of a cooperative contract or a sole source justification."
+   },
+   {
+    "topic": "Quotes",
+    "section": "Web page: Frequently Asked Questions About Purchasing",
+    "page": "web",
+    "text": "Informal quotes are for purchases of less than $100,000."
+   },
+   {
+    "topic": "Formal bid",
+    "section": "Web page: Frequently Asked Questions About Purchasing",
+    "page": "web",
+    "text": "Formal advertised bids or proposals are required for goods or services valued at $100,000 or more."
+   },
+   {
+    "topic": "Who approves",
+    "section": "FY2025-2026 Approved Budget Book (revised February 5, 2026), Purchasing and Acquisition",
+    "page": "78",
+    "text": "According to the Board policy CF (Local) Purchasing and Acquisition: The Board delegates to the Chancellor, Chief Financial Officer, or designee the authority to approve any purchase or contract of $250,000 or less."
+   },
+   {
+    "topic": "Who approves",
+    "section": "FY2025-2026 Approved Budget Book (revised February 5, 2026), Purchasing and Acquisition",
+    "page": "78",
+    "text": "The Board shall approve all purchases or contracts of more than $250,000, unless the Board has previously approved a budget line item listing the purchase expenditure."
+   },
+   {
+    "topic": "Who approves",
+    "section": "FY2025-2026 Approved Budget Book (revised February 5, 2026), Collegewide pricing agreements",
+    "page": "93",
+    "text": "Campuses may issue purchase orders up to $49,999.99 for these selected contracted goods and services, including inventoriable items as applicable, or blanket purchase orders up to $49,999.99, excluding inventoriable items."
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "FY2025-2026 Approved Budget Book (revised February 5, 2026), Cooperative Purchasing Agreements",
+    "page": "79",
+    "text": "In accordance with the provisions of Chapter 791 of the Texas Government Code, which is known as the Inter-Local Cooperation Contracts Act, the Board of Trustees has previously authorized the College to participate in cooperative purchasing programs with Allied States Cooperative, Texas Local Government State-wide Purchasing Cooperative (Buy Board), Choice Partners, Educational & Institutional Cooperative Services, Inc. (E & I), The Cooperative Purchasing Network (TCPN), The Texas Community College Cooperative Purchasing Network (TCCCPN), TIPS/TAPS, and The U.S. Communities Government Purchasing Alliance (U.S. Communities)."
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "FY2025-2026 Approved Budget Book (revised February 5, 2026), State Contracts",
+    "page": "79",
+    "text": "In accordance with Local Government Code Chapter 271, Subchapter D, the College has a cooperative agreement with the State of Texas, which permits it to take advantage of contracts established by the State Comptroller's Office and the Department of Informational Resources."
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "FY2025-2026 Approved Budget Book (revised February 5, 2026), State Contracts",
+    "page": "79",
+    "text": "Purchases via this cooperative agreement meet competitive bid requirements but do not preclude the use of the advertised bid process when more favorable terms or pricing can be identified."
+   },
+   {
+    "topic": "Exceptions",
+    "section": "Web page: Frequently Asked Questions About Purchasing",
+    "page": "web",
+    "text": "Purchases between $50,000 - $99,000 require three (3) quotes, the use of a cooperative contract or a sole source justification."
+   }
+  ],
+  "not_found": [
+   "local_preference",
+   "federal_rule",
+   "emergency and professional services exceptions",
+   "CF (LOCAL) policy text",
+   "purchasing manual"
+  ],
+  "blocked": [
+   {
+    "link": "https://pol.tasb.org/Policy/Download/358?filename=CF%28LOCAL%29.html&title=PURCHASING+AND+ACQUISITION",
+    "reason": "The policy host pol.tasb.org refused the page. A person can open and save it."
+   }
+  ]
+ },
+ {
+  "metro": "Dallas-Fort Worth",
+  "agency": "JPS Health Network (Tarrant County Hospital District)",
+  "type": "hospital",
+  "county": "Tarrant",
+  "doc_title": "No purchasing policy found. Evidence read: Board of Managers meeting agenda, May 8, 2025",
+  "doc_url": "https://www.jpshealthnet.org/sites/default/files/2025-05/Board-of-Managers-meeting-agenda-May-8-2025.pdf",
+  "doc_date": "May 8, 2025",
+  "doc_number": "not found",
+  "read_date": "2026-12-25",
+  "no_quote_limit": "not found",
+  "quotes_rule": "not found",
+  "formal_rule": "not found",
+  "approver": "Dollar limit not found. Consent-agenda contracts require Board of Managers approval; the smallest amount seen on the April 10, 2025 agenda was $675,000.",
+  "coops": "In practice, yes: the board approved purchases on Texas DIR contracts. The rule and conditions were not found.",
+  "exceptions": "The board votes on an \"Exemption to Bid\" alongside some contracts. The grounds were not found.",
+  "local_preference": "not found",
+  "federal_rule": "not found",
+  "note": "No public purchasing policy, manual or dollar limits were found on the JPS site after five differently worded searches. The \"Doing Business with JPS\" leaflet, a May 2025 RFP and three sets of 2025 board papers were read; none states a bid or approval limit. Contract amounts on agendas are examples, not limits. The papers read are from April to August 2025, before the September 1, 2025 state change. April minutes: https://www.jpshealthnet.org/sites/default/files/2026-01/Board-of-Managers-meeting-minutes-April-10-2025.pdf. Personal details in these papers were not checked. A public records request or a call to the purchasing office is the likely way to get the policy.",
+  "personal_info": false,
+  "quotes": [
+   {
+    "topic": "Who approves",
+    "section": "Board of Managers agenda, May 8, 2025, Section XI",
+    "page": "not numbered",
+    "text": "MAY REQUIRE LITTLE OR NO DELIBERATION BY THE BOARD OF MANAGERS BUT REQUIRE BOARD APPROVAL."
+   },
+   {
+    "topic": "Who approves",
+    "section": "Board of Managers minutes, April 10, 2025, consent item C",
+    "page": "not numbered",
+    "text": "$675,000.00 total spend for remaining 3-year term."
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "Board of Managers agenda, May 8, 2025, consent item G",
+    "page": "not numbered",
+    "text": "Approval of Addendum to DIR Contract #DIR-CPO-5347 between Tarrant County Hospital District and General Datatech, LP"
+   },
+   {
+    "topic": "Exceptions",
+    "section": "Board of Managers agenda, May 8, 2025, consent item C",
+    "page": "not numbered",
+    "text": "Approval of (1) Exemption to Bid and (2) Pricing Agreement"
+   }
+  ],
+  "not_found": [
+   "purchasing policy document",
+   "no_quote_limit",
+   "quotes_rule",
+   "formal_rule",
+   "dollar limit for board approval",
+   "cooperative rules",
+   "local_preference",
+   "federal_rule"
+  ],
+  "blocked": [
+   {
+    "link": "https://acclaim.jpshealthnet.org/vendors",
+    "reason": "The site's robots file could not be read, so the page was not opened."
+   }
+  ]
+ },
+ {
+  "metro": "Dallas-Fort Worth",
+  "agency": "Tarrant County College District",
+  "type": "college district",
+  "county": "Tarrant",
+  "doc_title": "Procurement Procedures Manual (with the web page Purchasing Requirements and Conditions)",
+  "doc_url": "https://www.tccd.edu/documents/community/business/procurement-documents/tcc-procurement-procedures-manual.pdf",
+  "doc_date": "Updated September 1, 2025",
+  "doc_number": "not found",
+  "read_date": "2026-12-25",
+  "no_quote_limit": "None. One written quote is needed from $0 to $10,000.",
+  "quotes_rule": "One written quote up to $10,000; at least two written quotes from $10,000 to $100,000, unless sole source or through a cooperative or interlocal agreement.",
+  "formal_rule": "Formal, sealed RFP or RFQ above $100,000, alone or added up over 12 months, unless sole source or through a cooperative or interlocal agreement.",
+  "approver": "Board of Trustees at $250,000 or greater per fiscal year, amendments included. Requisitions: director or dean level under $25,000, cabinet member $25,000 to $50,000, Chief Financial Officer $50,000 to $500,000, Chancellor above $500,000.",
+  "coops": "Yes. A co-op or interlocal agreement replaces quotes or a bid; the web page gives TXMAS, DIR and BuyBoard as examples. All interlocal agreements require board approval. The manual's own co-op section (Section 6) could not be read.",
+  "exceptions": "Sole source (approval by dollar level, form required); emergencies, where the board or designee finds that normal methods would impair classes or operations.",
+  "local_preference": "No local preference found in the part read. HUB participation is encouraged.",
+  "federal_rule": "not found",
+  "note": "Updated for the September 1, 2025 state change and uses $100,000. The contents table still shows older tier headings for § 4.6 (up to $10,000, $10,000 to $50,000, above $50,000), so parts of the manual may not have been updated. Reading stopped at § 3.7.1, page 34. The sole source approval table in § 1.7.34.4 skips $100,000 to $150,000.",
+  "personal_info": true,
+  "quotes": [
+   {
+    "topic": "No quotes",
+    "section": "Web page: Purchasing Requirements and Conditions (updated August 20, 2026)",
+    "page": "web",
+    "text": "Purchase transactions valued at under $10,000 require a single written quotation."
+   },
+   {
+    "topic": "Quotes",
+    "section": "Procurement Procedures Manual, § 1.5.2",
+    "page": "3",
+    "text": "Obtaining all written quotes for purchases $0 to $100,000 (one quote is required for purchases $0 to $10,000 and two or more written quotes are required, (at a minimum) for purchases $10,000 to $100,000."
+   },
+   {
+    "topic": "Quotes",
+    "section": "Web page: Purchasing Requirements and Conditions (updated August 20, 2026)",
+    "page": "web",
+    "text": "Purchase transactions valued between $10,000 and $100,000 require written quotations from at least two suppliers unless the transaction is justified as sole source, or the products/services are available through a cooperative or interlocal agreement (e.g., TXMAS, DIR, BuyBoard)."
+   },
+   {
+    "topic": "Formal bid",
+    "section": "Web page: Purchasing Requirements and Conditions (updated August 20, 2026)",
+    "page": "web",
+    "text": "Purchase transactions greater than $100,000 in value, either singularly or in aggregate over any given 12-month period are competitively bid through a formal, sealed Request for Proposal (RFP) or Request for Quote (RFQ) unless the transaction is justified as sole source or the products/services are available through a cooperative or interlocal agreement (e.g., TXMAS, DIR, BuyBoard)."
+   },
+   {
+    "topic": "Who approves",
+    "section": "Procurement Procedures Manual, § 1.4",
+    "page": "1-2",
+    "text": "requires that all transactions and/or contracts that have a value of $250,000 or greater, singly or in the aggregate per fiscal year, be approved by the Board. This shall include any contract/purchase order amendments that cause or may cause the total expenditure to exceed $250,000."
+   },
+   {
+    "topic": "Who approves",
+    "section": "Procurement Procedures Manual, § 1.7.34.1, Academia/Operations table",
+    "page": "about 11",
+    "text": "< $25,000 Associate VC, VP, Director, Dean"
+   },
+   {
+    "topic": "Who approves",
+    "section": "Procurement Procedures Manual, § 1.7.34.1, Academia/Operations table",
+    "page": "about 11",
+    "text": "> $25,000 < $50,000 Cabinet Member"
+   },
+   {
+    "topic": "Who approves",
+    "section": "Procurement Procedures Manual, § 1.7.34.1, Academia/Operations table",
+    "page": "about 11",
+    "text": "> $50,000 < $500,000 Chief Financial Officer"
+   },
+   {
+    "topic": "Who approves",
+    "section": "Procurement Procedures Manual, § 1.7.34.1, Academia/Operations table",
+    "page": "about 11",
+    "text": "> $500,000 Chancellor"
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "Procurement Procedures Manual, § 1.4",
+    "page": "2",
+    "text": "All inter-local agreements require Board approval."
+   },
+   {
+    "topic": "Exceptions",
+    "section": "Procurement Procedures Manual, § 1.7.93",
+    "page": "21-22",
+    "text": "Sole Source procurement must be approved per the Delegation of Authority depicted in section 15,"
+   },
+   {
+    "topic": "Exceptions",
+    "section": "Procurement Procedures Manual, § 1.7.41",
+    "page": "12",
+    "text": "A sudden and unexpected occurrence which requires immediate action by TCCD because of an imminent threat to public health or safety or a reasonably unforeseeable situation, including but not limited to, a circumstance where TCCD property, equipment, a college Facility, or portion of a college Facility is destroyed, severely damaged, or experiences a major unforeseen operational or structural failure, and the TCCD's Board, or designee, determines that the delay posed by using one of the applicable Purchasing Methods would prevent or substantially impair the conduct of classes or other essential college activities."
+   },
+   {
+    "topic": "Local preference",
+    "section": "Procurement Procedures Manual, § 1.5.2",
+    "page": "3-4",
+    "text": "Ensuring the participation and consideration of HUBs (section 1.7.61) in all Purchase Solicitations"
+   }
+  ],
+  "not_found": [
+   "federal_rule",
+   "manual text beyond page 34, unread for length: § 4.6 (thresholds), Section 5 Competitive Solicitation, § 5.4.6 (emergency), Section 6 Cooperative Procurement, Section 12 HUB, Section 15 Delegation of Authority",
+   "names of cooperatives beyond TXMAS, DIR and BuyBoard"
+  ],
+  "blocked": [
+   {
+    "link": "https://pol.tasb.org/Policy/Code/1097?filter=CF",
+    "reason": "Not attempted: the host pol.tasb.org refused every policy page tried for other districts in this list. A person can open and save it."
+   }
+  ]
+ },
+ {
+  "metro": "Dallas-Fort Worth",
+  "agency": "Arlington ISD",
+  "type": "school district",
+  "county": "Tarrant",
+  "doc_title": "Board of Trustees 2025-26 Handbook (consent agenda list), with the purchasing web page. No purchasing manual found.",
+  "doc_url": "https://www.aisd.net/wp-content/files/Arlington-ISD-Board-Trustees-Handbook-2025-26.pdf",
+  "doc_date": "2025-26",
+  "doc_number": "not found",
+  "read_date": "2026-12-25",
+  "no_quote_limit": "not found",
+  "quotes_rule": "not found",
+  "formal_rule": "not found",
+  "approver": "The board votes on purchases greater than $50,000 (agenda heading, February 2025; the 2025-26 handbook lists purchases greater than $50K exempt from bid as a consent item). The exact rule was not found.",
+  "coops": "In practice, yes: an interlocal agreement with the City of Arlington, and a board item for the Region 10 Multi-Region Purchasing Cooperative. Conditions were not found.",
+  "exceptions": "not found",
+  "local_preference": "No scoring preference found. The district says it encourages local, small and HUB businesses to bid.",
+  "federal_rule": "not found",
+  "note": "The rules sit in CH (LOCAL), which could not be opened. The $50,000 figure is from board papers, one of them older than the September 1, 2025 state change, and may have moved to $100,000 since. Agenda: https://www.aisd.net/wp-content/files/02.20.25-Regular-Meeting-Agenda.pdf",
+  "personal_info": true,
+  "quotes": [
+   {
+    "topic": "Who approves",
+    "section": "Regular Meeting Agenda, February 20, 2025, consent item B",
+    "page": "3",
+    "text": "Approval of Purchases Greater Than $50,000"
+   },
+   {
+    "topic": "Who approves",
+    "section": "Board of Trustees 2025-26 Handbook, Section 3B, consent agenda list",
+    "page": "10",
+    "text": "Purchases greater than $50K exempt from bid."
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "Web page: Purchasing (last modified September 17, 2026)",
+    "page": "web",
+    "text": "The Arlington Independent School District and the City of Arlington have an inter-local agreement in place for the purchase of goods and services."
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "Regular Meeting Agenda, February 20, 2025, item H",
+    "page": "3",
+    "text": "Approval of Interlocal Agreement with Region X ESC Multi-Region Purchasing Cooperative"
+   },
+   {
+    "topic": "Local preference",
+    "section": "Web page: Purchasing (last modified September 17, 2026)",
+    "page": "web",
+    "text": "The AISD encourages local, small and HUB businesses to bid for district projects."
+   }
+  ],
+  "not_found": [
+   "purchasing manual",
+   "no_quote_limit",
+   "quotes_rule",
+   "formal_rule",
+   "exceptions",
+   "federal_rule",
+   "CH (LOCAL) policy text"
+  ],
+  "blocked": [
+   {
+    "link": "https://pol.tasb.org (Arlington ISD, policy CH (LOCAL); exact link not confirmed)",
+    "reason": "Not attempted: the host pol.tasb.org refused every policy page tried for other districts in this list. A person can open and save it."
+   }
+  ]
+ },
+ {
+  "metro": "Dallas-Fort Worth",
+  "agency": "Plano ISD",
+  "type": "school district",
+  "county": "Collin",
+  "doc_title": "Plano ISD Purchasing Manual",
+  "doc_url": "https://resources.finalsite.net/images/v1748037525/pisdedu/pehfra6obhbtdxv5tdky/planoisdpurchasingmanual.pdf",
+  "doc_date": "June 2024",
+  "doc_number": "not found",
+  "read_date": "2026-12-25",
+  "no_quote_limit": "None, except that a sole source vendor needs no quote. One quote is needed under $3,499.",
+  "quotes_rule": "Local money: one quote under $3,499; two or three quotes recommended from $3,500 to $9,999; three written quotes over $10,000.",
+  "formal_rule": "Formal bid by the Purchasing Department over $50,000; the manual cites the state rule at $50,000 or more in 12 months.",
+  "approver": "Superintendent or designee for budgeted purchases; the board above $50,000 or where state law requires it.",
+  "coops": "Yes. Taking part in a co-op satisfies the bid law; the co-op name and contract number must be on the quote. The manual names BuyBoard, TCPN/US Communities, DIR, Choice Partners, TIPS, Goodbuy, Equalis, Sourcewell, TXMAS, NCPA, Allied States, EPCNT, PACE, PSA and E&I. A newer district page (June 23, 2026) lists 20, adding among others 1GPA, CTPA, HGAC, EPIC6, OMNIA Partners, the Collin County Governmental Purchaser's Forum and the Tarrant County co-op.",
+  "exceptions": "Sole source (board approval over $50,000); emergencies only with a formal board action; professional services.",
+  "local_preference": "No local preference. HUB participation is encouraged.",
+  "federal_rule": "No micro-purchase figure. Federal-fund tiers are up to $49,999, $50,000 to $249,999, and $250,000 and over, with three quotes needed even from awarded or co-op vendors, and an independent estimate and price/cost analysis in the top tier.",
+  "note": "Out of date on the state limit: it predates the September 1, 2025 rise from $50,000 to $100,000. It is still the version linked from the district's procurement transparency page (June 23, 2026), and no newer one was found. Whether the $50,000 board and bid limits still apply needs checking against CH (LOCAL). The federal table on page 21 is garbled in the text, so its mapping is approximate.",
+  "personal_info": true,
+  "quotes": [
+   {
+    "topic": "No quotes",
+    "section": "Purchasing Manual, Price Quotes",
+    "page": "17",
+    "text": "A quote is not required from a Sole Source vendor."
+   },
+   {
+    "topic": "No quotes",
+    "section": "Purchasing Manual, Price Quotes",
+    "page": "17",
+    "text": "Purchases under $3,499 will be made from any District approved vendor (1 quote)"
+   },
+   {
+    "topic": "Quotes",
+    "section": "Purchasing Manual, Price Quotes",
+    "page": "17",
+    "text": "Purchases over $3,500 to $9,999 recommend two or three price quotes (may be documented telephone quotes, website, ads)"
+   },
+   {
+    "topic": "Quotes",
+    "section": "Purchasing Manual, Price Quotes",
+    "page": "17",
+    "text": "Purchases over $10,000 require three written quotes"
+   },
+   {
+    "topic": "Formal bid",
+    "section": "Purchasing Manual, Price Quotes",
+    "page": "17",
+    "text": "Purchases over $50,000 will be formally bid by the Purchasing Department"
+   },
+   {
+    "topic": "Who approves",
+    "section": "Purchasing Manual, Purchasing Authority",
+    "page": "7",
+    "text": "The Board delegates to the Superintendent or designee the authority to make budgeted purchases unless: 1. State law requires the Board to make or approve a purchase; or 2. The purchase costs exceed $50,000, an amount that shall require Board approval."
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "Purchasing Manual, Cooperative purchasing",
+    "page": "11",
+    "text": "If the district participates in a cooperative purchasing program, it satisfies any law requiring it to seek competitive bids."
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "Purchasing Manual, Cooperative purchasing",
+    "page": "11",
+    "text": "Plano ISD participates in several cooperatives such as TASB's Buyboard, The Cooperative Purchasing Network (TCPN) US Communities, Department of Information Resource (DIR), Harris County Department of Education (HCDE) Choice Partners, The Interlocal Purchasing System (TIPS), Goodbuy, Equalis, Sourcewell, Texas Multiple Awards Schedule (TXMAS), National Cooperative Purchasing Alliance (NCPA), Allied States, Educational Purchasing Cooperative of North Texas (EPCNT), Purchasing Association of Cooperative Entities (PACE), Purchasing Solutions Alliance (PSA), E&I Cooperative Services."
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "Purchasing Manual, Price Quotes",
+    "page": "17",
+    "text": "NOTE: If using a cooperative, cooperative name and contract number MUST be on quote."
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "Web page: Purchasing Cooperatives (June 23, 2026)",
+    "page": "web",
+    "text": "Plano ISD may opt for the use of a cooperative purchasing organization to reduce administrative costs and to leverage the bulk buying power of multiple organizations."
+   },
+   {
+    "topic": "Exceptions",
+    "section": "Purchasing Manual, Sole Source",
+    "page": "12",
+    "text": "Sole source purchases over $50,000 will require School Board approval prior to the transaction."
+   },
+   {
+    "topic": "Exceptions",
+    "section": "Purchasing Manual, Emergency Procurement",
+    "page": "14",
+    "text": "Use of the exception to competitive procurement is only available with prior Board of Trustees approval."
+   },
+   {
+    "topic": "Exceptions",
+    "section": "Purchasing Manual, Professional services",
+    "page": "13",
+    "text": "competitive procurement statutes do not apply to a contract for professional services rendered."
+   },
+   {
+    "topic": "Local preference",
+    "section": "Purchasing Manual, HUB",
+    "page": "20",
+    "text": "The purchasing office does encourage the participation by historically underutilized businesses (HUB)"
+   },
+   {
+    "topic": "Federal money",
+    "section": "Purchasing Manual, Purchasing Thresholds Involving Federal Funds",
+    "page": "21",
+    "text": "PLANO ISD PURCHASING LEVELS AND REQUIREMENTS FEDERAL FUNDS UP TO $49,999 BETWEEN $50,000 TO $249,999 [...] $250,000 and OVER"
+   },
+   {
+    "topic": "Federal money",
+    "section": "Purchasing Manual, Purchasing Thresholds Involving Federal Funds",
+    "page": "21",
+    "text": "Awarded Cooperative Vendor (example-Buyboard, TIPS, area school district, etc.) 3 Quotes"
+   }
+  ],
+  "not_found": [
+   "federal micro-purchase and simplified-acquisition limits",
+   "any version newer than June 2024",
+   "CH (LOCAL) policy text"
+  ],
+  "blocked": [
+   {
+    "link": "https://pol.tasb.org (Plano ISD, policy CH (LOCAL); exact link not confirmed)",
+    "reason": "Not attempted: the host pol.tasb.org refused every policy page tried for other districts in this list. A person can open and save it."
+   }
+  ]
+ },
+ {
+  "metro": "Dallas-Fort Worth",
+  "agency": "Garland ISD",
+  "type": "school district",
+  "county": "Dallas",
+  "doc_title": "Purchasing Procedure Manual (Sections 8-10 of the Campus and Department Accounting Procedures manual)",
+  "doc_url": "https://garlandisd.net/media/17868/download",
+  "doc_date": "Revised July 13, 2023",
+  "doc_number": "not found",
+  "read_date": "2026-12-25",
+  "no_quote_limit": "None stated. For federal money the district chose to obtain quotes instead of using the micro-purchase method.",
+  "quotes_rule": "Local money: no number of quotes stated. To use a non-approved supplier, staff must first search two approved suppliers (under $20,000) or three (over $20,000, with a bid submission form). Federal money over $10,000: enough requests to get at least three quotes.",
+  "formal_rule": "No dollar limit stated. Contracts are set up by the methods in Texas Education Code § 44.031, based on past spending per category.",
+  "approver": "Administration under $75,000; Board of Trustees over $75,000. Newer bid documents (February 2026 and May 2026) say $150,000, so the board limit appears to have risen.",
+  "coops": "Yes, in place of bids, if authorised by the board and best value. Architects and engineers may not be bought this way. A request form and ten business days are needed; contracts over $75,000 go to the board. No co-op is named in the manual; a 2026 RFP offers the contract to members of EPCNT and CTPA.",
+  "exceptions": "Sole source, decided by the Purchasing Department on a form; a supplier letter is not enough, and federal money needs TEA approval.",
+  "local_preference": "No local preference. HUB status counts only when all other factors are equal.",
+  "federal_rule": "Micro-purchase threshold $10,000, but the district obtains quotes instead of using it; at least three quotes above it; simplified acquisition threshold $250,000, above which a price analysis is required.",
+  "note": "This is the version the district's procurement page links to today, but it predates the September 1, 2025 state change, and its $75,000 board limit conflicts with 2026 bid documents. The district also posts a \"CH Regulation\", which is a scan with no readable text; a person should open it, as it may hold the current limits. RFP cited: https://garlandisd.net/sites/default/files/2026-03/hardcopy_for_distribution.pdf",
+  "personal_info": true,
+  "quotes": [
+   {
+    "topic": "No quotes",
+    "section": "Purchasing Procedure Manual, Section 10.20.2",
+    "page": "16 of 19",
+    "text": "Micro-purchase: Garland ISD has elected to obtain quotes in lieu of utilizing this method."
+   },
+   {
+    "topic": "Quotes",
+    "section": "Purchasing Procedure Manual, Section 10.3.1 Selecting Non-Approved Supplier for Purchases under $20,000",
+    "page": "3 of 19",
+    "text": "After searching at least two approved suppliers without finding the appropriate item or service, submit a non-catalog request in lieu of a telephone call or e-mail requesting approval."
+   },
+   {
+    "topic": "Quotes",
+    "section": "Purchasing Procedure Manual, Section 10.3.2 Selecting Non-Approved Supplier for Purchases over $20,000",
+    "page": "4 of 19",
+    "text": "After searching at least three approved suppliers without finding the appropriate item or service, submit a Bid Submission Form in lieu of a telephone call or e-mail requesting approval."
+   },
+   {
+    "topic": "Formal bid",
+    "section": "Purchasing Procedure Manual, Section 10.1",
+    "page": "1 of 19",
+    "text": "Contracts are established using one of the methods identified in Texas Education Code (TEC) §44.031 based on aggregated historical spend data for each purchasing category contained in the Oracle ERP system."
+   },
+   {
+    "topic": "Who approves",
+    "section": "Purchasing Procedure Manual, Section 10.8",
+    "page": "8 of 19",
+    "text": "The Board of Trustees has delegated the authority to award contracts valued under $75,000 to the administration of the district. All contracts over $75,000 must be approved by the Board of Trustees."
+   },
+   {
+    "topic": "Who approves",
+    "section": "Request for proposal revised 02.05.26, § 2.1.20",
+    "page": "12",
+    "text": "(if total amount awarded exceeds $150,000)"
+   },
+   {
+    "topic": "Who approves",
+    "section": "Proposal #420-27, revised 05.15.26, § 2.1.20",
+    "page": "10",
+    "text": "goes to the Board of Trustees (if total amount awarded exceeds $150,000)"
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "Purchasing Procedure Manual, Section 10.11",
+    "page": "9 of 19",
+    "text": "Texas and federal law authorize public entities to utilize the contract of another governmental entity or purchasing cooperative in lieu of receiving proposals or bids if authorized by the Board of Trustees and provide best value for the district."
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "Purchasing Procedure Manual, Section 10.11",
+    "page": "9 of 19",
+    "text": "Allow the Purchasing Department ten business days after locating the contract to process the award. Contracts over $75,000 will require Board of Trustee approval and will be processed according to timelines established by the buyer to meet the deadline set by the Executive Director of Purchasing."
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "Purchasing Procedure Manual, Section 10.11",
+    "page": "9 of 19",
+    "text": "An interlocal contract between a governmental entity and a purchasing cooperative may not be used to purchase engineering or architectural services."
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "Request for proposal revised 02.05.26, bid form",
+    "page": "2 of 47",
+    "text": "The Garland ISD has entered into Inter-Local Agreements for cooperative purchasing with the following public entities"
+   },
+   {
+    "topic": "Exceptions",
+    "section": "Purchasing Procedure Manual, Section 10.14",
+    "page": "10 of 19",
+    "text": "The Purchasing Department is responsible for determining if a supplier qualifies as a sole source provider. A letter from the supplier in itself is insufficient."
+   },
+   {
+    "topic": "Exceptions",
+    "section": "Purchasing Procedure Manual, Section 10.14",
+    "page": "10 of 19",
+    "text": "Requests for sole source determination shall be submitted to the Texas Education Agency (TEA) for approval as permitted by CFR 200.320 (C)(2)."
+   },
+   {
+    "topic": "Local preference",
+    "section": "Purchasing Procedure Manual, Section 10.7",
+    "page": "7 of 19",
+    "text": "Receives a weight of zero unless all other factors are equal. If all factors are equal, an HUB certified company may receive the award"
+   },
+   {
+    "topic": "Federal money",
+    "section": "Purchasing Procedure Manual, Section 10.20.1",
+    "page": "14 of 19",
+    "text": "When making a purchase which exceeds the micro purchase threshold- $10,000, the district must comply with §200.319 of the Code of Federal Regulations stated below."
+   },
+   {
+    "topic": "Federal money",
+    "section": "Purchasing Procedure Manual, Section 10.20.1",
+    "page": "15 of 19",
+    "text": "Request solicitations from sufficient suppliers to ensure at least three quotes are received"
+   },
+   {
+    "topic": "Federal money",
+    "section": "Purchasing Procedure Manual, Section 10.20.1",
+    "page": "15-16 of 19",
+    "text": "The Purchasing Department must perform a price analysis in connection with every procurement action in excess of the Simplified Acquisition Threshold $250,000."
+   }
+  ],
+  "not_found": [
+   "number of quotes for local money",
+   "dollar limit for formal bids",
+   "emergency and professional services rules",
+   "CH (LOCAL) policy text"
+  ],
+  "blocked": [
+   {
+    "link": "https://www.garlandisd.net/media/10851/download?inline",
+    "reason": "CH Regulation: the file has no machine-readable text (scan). A person should open it."
+   },
+   {
+    "link": "https://pol.tasb.org (Garland ISD, policy CH (LOCAL); exact link not confirmed)",
+    "reason": "Not attempted: the host pol.tasb.org refused every policy page tried for other districts in this list. A person can open and save it."
+   }
+  ]
+ },
+ {
+  "metro": "Dallas-Fort Worth",
+  "agency": "Frisco ISD",
+  "type": "school district",
+  "county": "Collin",
+  "doc_title": "No purchasing policy could be read. Evidence: web page, Grants and Compliance - Vendor Information",
+  "doc_url": "https://www.friscoisd.org/departments/grants-compliance/vendor-information",
+  "doc_date": "not found",
+  "doc_number": "not found",
+  "read_date": "2026-12-25",
+  "no_quote_limit": "not found",
+  "quotes_rule": "not found",
+  "formal_rule": "not found",
+  "approver": "No dollar limit found. The district says all purchases must be from a vendor approved by the Board of Trustees.",
+  "coops": "not found",
+  "exceptions": "not found",
+  "local_preference": "not found",
+  "federal_rule": "not found",
+  "note": "The procurement pages \"Rules and Regulations\" and \"Doing Business with FISD\" open but return only menus. The State and Federal Grants Manual (July 2025, revised February 2026) exists and probably holds the quote and federal limits, but the site refused it. The one quote comes from a stored copy of an undated page.",
+  "personal_info": true,
+  "quotes": [
+   {
+    "topic": "Who approves",
+    "section": "Web page: Vendor Information",
+    "page": "web",
+    "text": "All purchases made with District funds need to be made from a vendor that has been approve by the District's Board of Trustees."
+   }
+  ],
+  "not_found": [
+   "purchasing manual",
+   "no_quote_limit",
+   "quotes_rule",
+   "formal_rule",
+   "board dollar limit",
+   "coops",
+   "exceptions",
+   "local_preference",
+   "federal_rule",
+   "CH (LOCAL) policy text"
+  ],
+  "blocked": [
+   {
+    "link": "https://www.friscoisd.org/docs/default-source/grants-compliance/state-and-federal-grant-operating-guidelines.pdf?sfvrsn=458678d7_4",
+    "reason": "State and Federal Grants Manual, July 2025 (revision 2.2026): the site refused the file."
+   },
+   {
+    "link": "https://www.friscoisd.org/docs/default-source/procurement/intent-to-award-document.pdf?sfvrsn=782c7cd7_4",
+    "reason": "Procurement board item document: the site refused the file."
+   },
+   {
+    "link": "https://www.friscoisd.org/page/rules-and-regulations",
+    "reason": "Opens, but the body text does not reach the reading tool. A person should open it."
+   },
+   {
+    "link": "https://www.friscoisd.org/page/doing-business-with-fisd",
+    "reason": "Opens, but the body text does not reach the reading tool. A person should open it."
+   },
+   {
+    "link": "https://pol.tasb.org (Frisco ISD, policy CH (LOCAL); exact link not confirmed)",
+    "reason": "Not attempted: the host pol.tasb.org refused every policy page tried for other districts in this list. A person can open and save it."
+   }
+  ]
+ },
+ {
+  "metro": "Dallas-Fort Worth",
+  "agency": "Denton ISD",
+  "type": "school district",
+  "county": "Denton",
+  "doc_title": "Denton ISD Purchasing Manual 2022-2023 (with the web page Doing Business with DISD)",
+  "doc_url": "https://resources.finalsite.net/images/v1753909914/dentonisdorg/owa65zvd6kmmsxnkdvkg/102822PurchasingManual2022-2023.pdf",
+  "doc_date": "2022-2023 (file name dated October 28, 2022)",
+  "doc_number": "not found",
+  "read_date": "2026-12-25",
+  "no_quote_limit": "Federal money: micro-purchases without quotes under $3,500 on one page and under $10,000 on another. Local money: not stated.",
+  "quotes_rule": "Federal money: quotes from an adequate number of qualified sources, up to $150,000. Local money: no number of quotes stated.",
+  "formal_rule": "State best-value methods at $50,000 or more in the aggregate for each 12-month period.",
+  "approver": "Board of Trustees for any single budgeted purchase of $150,000 or more, competitive or not. Below that, some purchases, including co-op purchases, are only reported to the board afterwards. The web page says all contracts based on bids or proposals go to the board.",
+  "coops": "Yes, and preferred: the district gives preference to cooperative or state contracts at competitive prices, and co-op use satisfies the bid law. The manual names 30, including BuyBoard, TIPS, Sourcewell, OMNIA Partners, Choice Partners, HGAC, DIR, TXMAS, TPASS, EPCNT, Equalis, 1GPA, PACE, the Denton County co-op, the City of Denton and the Tarrant County co-op.",
+  "exceptions": "Sole source (board approval above $150,000), emergencies found by the board, professional services, produce and vehicle fuel.",
+  "local_preference": "Only as a tie-breaker: a District resident wins an identical bid.",
+  "federal_rule": "Micro-purchase under $3,500 (page 15) or under $10,000 (page 28): the manual contradicts itself. Small purchases up to $150,000. The simplified acquisition threshold is named without a figure.",
+  "note": "Out of date: the manual predates the September 1, 2025 state change, and the district web page, updated August 21, 2026, still says $50,000. No newer manual was found; staff documents have moved to a log-in site.",
+  "personal_info": true,
+  "quotes": [
+   {
+    "topic": "No quotes",
+    "section": "Purchasing Manual 2022-2023, Section 6",
+    "page": "15",
+    "text": "Micro-purchases, of like-type commodities, totaling less than $3,500, across all federal grant funds, in the aggregate across the fiscal year may be awarded without soliciting competitive quotations if the non-Federal entity considers the price to be reasonable."
+   },
+   {
+    "topic": "No quotes",
+    "section": "Purchasing Manual 2022-2023, Section 14, Micro-Purchase Procurement",
+    "page": "28",
+    "text": "Micro-purchases, of like-type commodities, totaling less than $10,000, across all federal grant funds, in the aggregate across the fiscal year may be awarded without soliciting competitive quotations if the non-Federal entity considers the price to be reasonable."
+   },
+   {
+    "topic": "Quotes",
+    "section": "Purchasing Manual 2022-2023, Section 14, Small Purchase Procurement",
+    "page": "29",
+    "text": "If small purchase procedures are used, price or rate quotations must be obtained from an adequate number of qualified sources."
+   },
+   {
+    "topic": "Formal bid",
+    "section": "Purchasing Manual 2022-2023, Section 6",
+    "page": "15",
+    "text": "Except as provided by this subchapter, all school district contracts, except contracts for the purchase of produce or vehicle fuel, valued at $50,000 or more in the aggregate for each 12-month period shall be made by the method, of the following methods, that provides the best value for the district."
+   },
+   {
+    "topic": "Formal bid",
+    "section": "Web page: Doing Business with DISD (August 21, 2026)",
+    "page": "web",
+    "text": "Except for contracts for the purchase of produce or vehicle fuel, all contracts for goods and non-professional services valued at $50,000 or more in the aggregate, for each 12-month period, are made by the procurement method that provides the best value to the District, in accordance with Texas Education Code 44.031(a)."
+   },
+   {
+    "topic": "Who approves",
+    "section": "Purchasing Manual 2022-2023, Section 14, Purchases over $150,000",
+    "page": "26",
+    "text": "Any single, budgeted purchase of goods or services that costs $150,000 or more, regardless of whether the goods or services are competitively purchased, shall require Board approval before a transaction may take place, except as otherwise provided in Board policy. The Superintendent is not required to obtain Board approval for the following types of budgeted purchases costing less than $150,000 but shall subsequently report them to the Board:"
+   },
+   {
+    "topic": "Who approves",
+    "section": "Web page: Doing Business with DISD (August 21, 2026)",
+    "page": "web",
+    "text": "All contracts based on bids or proposals are presented to the Board of Trustees prior to the issuance of a contract by the Purchasing Department."
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "Web page: Doing Business with DISD (August 21, 2026)",
+    "page": "web",
+    "text": "Denton ISD gives preference to the use of cooperative or state contracts where goods and services can be purchased at competitive prices. This is done to reduce administrative costs."
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "Purchasing Manual 2022-2023, Section 14",
+    "page": "30",
+    "text": "If the district participates in a cooperative purchasing program, it satisfies any law requiring it to seek competitive bids."
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "Purchasing Manual 2022-2023, Section 14, Purchases over $150,000",
+    "page": "26",
+    "text": "A purchase made through a cooperative purchasing program or state purchasing program that satisfies the District’s obligation for competitive purchasing [see CH(LEGAL)]"
+   },
+   {
+    "topic": "Exceptions",
+    "section": "Purchasing Manual 2022-2023, Section 14, Sole Source Purchases",
+    "page": "28",
+    "text": "Additionally, sole source purchases that exceed $150,000 require Board approval prior to the transaction taking place."
+   },
+   {
+    "topic": "Exceptions",
+    "section": "Purchasing Manual 2022-2023, Section 14, Emergency Purchases",
+    "page": "27",
+    "text": "Under Texas Education Code 44.031, if school equipment, a school facility, or a portion of a school facility is destroyed, severely damaged, or experiences a major unforeseen operational or structural failure, and the board of trustees determines that the delay posed by the contract methods required by this section would prevent or substantially impair the conduct of classes or other essential school activities, then contracts for the replacement or repair of the equipment, school facility, or portion of the school facility may be made by a method other than the methods required by this section."
+   },
+   {
+    "topic": "Exceptions",
+    "section": "Purchasing Manual 2022-2023, Section 14",
+    "page": "27",
+    "text": "this section (Competitive Bidding) does not apply to a contract for professional services rendered"
+   },
+   {
+    "topic": "Local preference",
+    "section": "Purchasing Manual 2022-2023, Section 14, tie bids",
+    "page": "29",
+    "text": "If only one of the bidders submitting identical bids is a resident of the District, that bidder shall be selected."
+   },
+   {
+    "topic": "Federal money",
+    "section": "Purchasing Manual 2022-2023, Section 14, Micro-Purchase Procurement",
+    "page": "28",
+    "text": "Purchases less than $3,500 in the aggregate across the fiscal year are considered micro-purchases."
+   },
+   {
+    "topic": "Federal money",
+    "section": "Purchasing Manual 2022-2023, Section 14, Small Purchase Procurement",
+    "page": "29",
+    "text": "Purchases up to $150,000 in the aggregate across the fiscal year are considered small purchases."
+   }
+  ],
+  "not_found": [
+   "number of quotes for local money under $50,000",
+   "any manual newer than 2022-23",
+   "CH (LOCAL) policy text"
+  ],
+  "blocked": [
+   {
+    "link": "https://dentonstudent.sharepoint.com/sites/BusinessOffice_Intranet/SitePages/Purchasing.aspx",
+    "reason": "Not attempted: staff intranet."
+   },
+   {
+    "link": "https://meetings.boardbook.org/Public/Organization/949",
+    "reason": "Denton ISD board agendas. The site's robots file bars ClaudeBot from the whole site, so it was skipped. A person can look there for current CH (LOCAL) changes and the purchase list."
+   },
+   {
+    "link": "https://pol.tasb.org (Denton ISD, policy CH (LOCAL); exact link not confirmed)",
+    "reason": "Not attempted: the host pol.tasb.org refused every policy page tried for other districts in this list. A person can open and save it."
+   }
+  ]
+ },
+ {
+  "metro": "Dallas-Fort Worth",
+  "agency": "Collin College",
+  "type": "college district",
+  "county": "Collin",
+  "doc_title": "Board Policy CF (LOCAL), Purchasing and Acquisition (with the web page Procurement)",
+  "doc_url": "https://www.collin.edu/hr/boardpolicies/september-2025/cflocal-approved-9-23-25.pdf",
+  "doc_date": "Approved September 23, 2025",
+  "doc_number": "CF (LOCAL), LDU 2025.01",
+  "read_date": "2026-12-25",
+  "no_quote_limit": "None. One current price quote is needed below $50,000.",
+  "quotes_rule": "One quote below $50,000; three written quotes from $50,000 to $99,999. The requesting department obtains them.",
+  "formal_rule": "Formal solicitation by Procurement Services at $100,000 and over.",
+  "approver": "District President or designee for budgeted purchases; Board of Trustees at $100,000 or more in the aggregate. Purchases between $50,000 and $100,000 are reported to the board each quarter. The President may approve changes up to ten percent, not to exceed $100,000.",
+  "coops": "Yes. The web page says the college often uses co-op contracts to satisfy the competitive requirement. It lists 20, including TXShare, BuyBoard, TIPS, Sourcewell, OMNIA Partners, Choice Partners, H-GAC, DIR, E&I, Equalis, PACE, GSA, the Tarrant County program and the Collin County Governmental Purchasers Forum. The board policy does not mention co-ops.",
+  "exceptions": "Emergency replacement, construction or repair for health and safety: the President may contract without prior board approval.",
+  "local_preference": "None found. The college encourages small, minority, veteran and women's businesses and labor surplus area firms.",
+  "federal_rule": "not found",
+  "note": "Replaces the February 25, 2025 version (the lead supplied). Adopted three weeks after the state change: the audit-review line rose from $50,000 to $100,000 and the President's change-order cap from $50,000 to $100,000, while the $100,000 board limit was already in place. Quote tiers come from https://www.collin.edu/purchasing/, not the policy.",
+  "personal_info": true,
+  "quotes": [
+   {
+    "topic": "No quotes",
+    "section": "Web page: Procurement",
+    "page": "web",
+    "text": "Less than $50,000, requesting department obtains one current price quote"
+   },
+   {
+    "topic": "Quotes",
+    "section": "Web page: Procurement",
+    "page": "web",
+    "text": "$50,000 - $99,999, requesting department obtains three written price quotes"
+   },
+   {
+    "topic": "Formal bid",
+    "section": "Web page: Procurement",
+    "page": "web",
+    "text": "$100,000 and over, Procurement Services solicits formal solicitation and must be approved by the Board of Trustees prior to an order being placed"
+   },
+   {
+    "topic": "Who approves",
+    "section": "Board Policy CF (LOCAL), Purchasing Authority",
+    "page": "1",
+    "text": "The Board delegates to the District President or designee the authority to make budgeted purchases for goods and services."
+   },
+   {
+    "topic": "Who approves",
+    "section": "Board Policy CF (LOCAL), Purchasing Authority",
+    "page": "1",
+    "text": "All purchases valued at $100,000 or more in the aggregate will be taken to the Board for approval. As a part of the annual fiscal audit, the audit firm will have a plan for reviewing purchases above $100,000. In addition, a quarterly information report identifying purchases between $50,000 and $100,000 will be provided to the Board."
+   },
+   {
+    "topic": "Who approves",
+    "section": "Board Policy CF (LOCAL), Purchasing Authority",
+    "page": "1",
+    "text": "The Board grants the District President the authority to approve amendments to contracts and purchase requests up to ten percent of the approved amount, not to exceed $100,000, and to accelerate the timing of spending within the contract when needed to conduct College District business and accomplish strategic priorities in a timely manner."
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "Web page: Procurement",
+    "page": "web",
+    "text": "In addition to bids for goods and services solicited directly by the college, Collin often uses the following cooperative contracts to satisfy their competitive solicitation requirements for various goods and services."
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "Web page: Procurement",
+    "page": "web",
+    "text": "TXShare Cooperative Purchasing Program"
+   },
+   {
+    "topic": "Exceptions",
+    "section": "Board Policy CF (LOCAL), Purchasing Authority",
+    "page": "1",
+    "text": "The Board delegates to the District President or designee the authority to contract without prior Board approval for the replacement, construction, or repair of College District equipment or facilities if emergency replacement, construction, or repair is necessary for the health and safety of College District students and staff in the event of a catastrophe, emergency, or natural disaster."
+   },
+   {
+    "topic": "Local preference",
+    "section": "Web page: Procurement",
+    "page": "web",
+    "text": "Collin College encourages participation in the solicitation process by small, minority, veteran, and women's businesses and labor surplus area firms."
+   }
+  ],
+  "not_found": [
+   "federal_rule",
+   "sole source rule",
+   "local_preference"
+  ],
+  "blocked": [
+   {
+    "link": "https://inside.collin.edu/purchasing/general_procedures.html",
+    "reason": "The site's robots file could not be read, so no page on this host was opened."
+   },
+   {
+    "link": "https://inside.collin.edu/purchasing/pdfs/Frequently_Asked_Questions_3.pdf",
+    "reason": "Same host: robots file could not be read."
+   },
+   {
+    "link": "https://inside.collin.edu/businessoffice/pdfs/Collin%20College%20Business%20Procedures%20Manual%202024%20FINAL.pdf",
+    "reason": "Same host, not attempted. Business Procedures Manual 2024; may hold sole source and federal rules."
+   }
+  ]
+ }
+]

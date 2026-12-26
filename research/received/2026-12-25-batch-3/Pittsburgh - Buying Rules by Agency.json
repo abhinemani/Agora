@@ -1,0 +1,524 @@
+{
+ "metro": "Pittsburgh",
+ "read_date": "2026-12-26",
+ "federal_and_state": [
+  {
+   "layer": "Federal",
+   "covers": "No quotes needed",
+   "rule": "$15,000 or less. An agency may certify its own limit up to $50,000 each year, in writing, if it meets the rule's conditions and state or local law allows it.",
+   "citation": "2 CFR 200.320(a)(1); amount from FAR 2.101, effective October 1, 2025",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.320"
+  },
+  {
+   "layer": "Federal",
+   "covers": "Quotes",
+   "rule": "Above $15,000 to $350,000: price or rate quotes from an adequate number of qualified sources",
+   "citation": "2 CFR 200.320(a)(2); amount from FAR 2.101",
+   "link": "https://www.federalregister.gov/documents/2025/08/27/2025-16412/"
+  },
+  {
+   "layer": "Federal",
+   "covers": "Formal",
+   "rule": "Above $350,000: public notice and formal competition",
+   "citation": "2 CFR 200.320(b)",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.320"
+  },
+  {
+   "layer": "Federal",
+   "covers": "Contracts already in place",
+   "rule": "Agencies are encouraged to use intergovernmental and inter-entity agreements, and documented use of them meets the federal competition rules",
+   "citation": "2 CFR 200.318(e)",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.318"
+  },
+  {
+   "layer": "Federal",
+   "covers": "When it applies",
+   "rule": "Only when the purchase uses federal grant money, including money passed through a state. The agency follows its own written rules and the federal ones, so the stricter line decides.",
+   "citation": "2 CFR 200.318(a)",
+   "link": "https://www.law.cornell.edu/cfr/text/2/200.318"
+  },
+  {
+   "layer": "Pennsylvania",
+   "covers": "Third class cities",
+   "rule": "Formal bids above $24,500 in 2026 and $25,200 from January 1, 2027. No quotes step.",
+   "citation": "11 Pa.C.S. 11901.4(a); base of $18,500, adjusted each January",
+   "link": "https://agora.ethoslabs.us/rules/pa"
+  },
+  {
+   "layer": "Pennsylvania",
+   "covers": "Boroughs",
+   "rule": "No quotes under $13,200. Three written or phone quotes from $13,200 to $24,500. Formal bids above $24,500. From January 1, 2027 the figures are $13,600 and $25,200.",
+   "citation": "8 Pa.C.S. 1402; 2026 amounts effective January 1, 2026",
+   "link": "https://www.boroughs.org/fullnotice.php?id=979"
+  },
+  {
+   "layer": "Pennsylvania",
+   "covers": "Counties, third to eighth class",
+   "rule": "No quotes under $13,200. Three quotes from $13,200 to $24,500. Formal bids above $24,500. From January 1, 2027 the figures are $13,600 and $25,200.",
+   "citation": "16 Pa.C.S. 15101; base of $18,500, adjusted each January",
+   "link": "https://agora.ethoslabs.us/rules/pa"
+  },
+  {
+   "layer": "Pennsylvania",
+   "covers": "School districts",
+   "rule": "Three quotes from $13,200. Formal bids from about $24,500 in 2026 (the state notice gives $24,494.80 before rounding). The amounts rise to $13,600 and $25,200 on January 1, 2027.",
+   "citation": "24 P.S. 7-751 and 8-807.1; 56 Pa.B. 7974",
+   "link": "https://www.pacodeandbulletin.gov/secure/pabulletin/data/vol56/56-50/1830.html"
+  },
+  {
+   "layer": "Pennsylvania",
+   "covers": "Local governments: 2027 amounts",
+   "rule": "From January 1, 2027, bids are needed at $25,200 and phone quotes at $13,600.",
+   "citation": "State notice of December 12, 2026, as reported by the state townships association",
+   "link": "https://www.psats.org/2027-bid-thresholds-announced/"
+  },
+  {
+   "layer": "Pennsylvania",
+   "covers": "Cities, boroughs, townships and counties: co-ops",
+   "rule": "A co-op purchase counts as meeting the buyer's own bid rules, under an agreement between the members. State contracts are open through COSTARS sign-up. A co-op can't be set up to dodge bid law.",
+   "citation": "62 Pa.C.S. 1902 and 1908",
+   "link": "https://agora.ethoslabs.us/rules/pa"
+  },
+  {
+   "layer": "To check in the state record",
+   "covers": "Pennsylvania",
+   "rule": "The amounts change on January 1, 2027 to $25,200 for bids and $13,600 for quotes. The state townships association confirms both.",
+   "citation": "Checked December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/pa"
+  },
+  {
+   "layer": "To check in the state record",
+   "covers": "Pennsylvania",
+   "rule": "The state notice behind the 2027 change (56 Pa.B. 7974) could not be opened, because the site bars automated reading.",
+   "citation": "Checked December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/pa"
+  },
+  {
+   "layer": "To check in the state record",
+   "covers": "Pennsylvania",
+   "rule": "The page gives the 2026 school figure as $24,494.80, which is the amount before rounding. The associations give $24,500.",
+   "citation": "Checked December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/pa"
+  },
+  {
+   "layer": "To check in the state record",
+   "covers": "Pennsylvania",
+   "rule": "Philadelphia, Pittsburgh, Scranton, Allegheny County, townships and authorities were not checked on the page.",
+   "citation": "Checked December 26, 2026",
+   "link": "https://agora.ethoslabs.us/rules/pa"
+  }
+ ],
+ "agencies": [
+  {
+   "metro": "Pittsburgh",
+   "agency": "City of Pittsburgh",
+   "type": "city",
+   "county": "Allegheny County",
+   "completeness": "Rules not found",
+   "contracts_it_can_use": "Not found",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": null,
+   "no_quote_rule": "Not found",
+   "quote_rule": "Not found",
+   "formal_bid_starts_at": null,
+   "formal_rule": "Not found",
+   "elected_or_board_approval_above": null,
+   "who_approves": "Not found",
+   "exceptions": "Not found",
+   "local_preference": "Not found",
+   "local_document_on_federal_money": "Not found",
+   "state_rule": "Third class cities must bid above $24,500 in 2026 and $25,200 from January 1, 2027, with no quotes step. First and second class cities (Philadelphia, Pittsburgh, Scranton) follow other laws that were not checked. Local governments may use co-op and state (COSTARS) contracts without their own bids (62 Pa.C.S. 1902 and 1908).",
+   "which_rule_decides_local_money": "Not settled: the local formal limit was not found, and it is the rule that decides.",
+   "with_federal_grant_money": "Can't be worked out until the local limits are found. Federal lines: quotes above $15,000, formal above $350,000.",
+   "document_title": "Procurement (department page)",
+   "document_number": "",
+   "effective_or_revision_date": "2025-04-24",
+   "source_link": "https://www.pittsburghpa.gov/Business-Development/Procurement",
+   "read_date": "2026-12-26",
+   "pages_cited": "",
+   "not_confirmed": [
+    "no-quote limit",
+    "quote rules",
+    "formal bid limit",
+    "who approves",
+    "co-op rules",
+    "federal money",
+    "local preference"
+   ],
+   "notes": "The Procurement and Procurement Resources pages opened but give no dollar limits and link to no policy or code. The search showed no city document with limits.",
+   "document_has_personal_details": false,
+   "exact_quotes": [],
+   "save_by_hand": []
+  },
+  {
+   "metro": "Pittsburgh",
+   "agency": "Allegheny County",
+   "type": "county",
+   "county": "Allegheny County",
+   "completeness": "Partial",
+   "contracts_it_can_use": "Not found",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": null,
+   "no_quote_rule": "Not found",
+   "quote_rule": "Under $10,000 a year: verbal or written quotes by an informal process. $10,000 to $30,000 a year: a Request for Quotation, with at least three written or electronic quotes when possible.",
+   "formal_bid_starts_at": 30000,
+   "formal_rule": "$30,000 or more a year: a competitive solicitation is required.",
+   "elected_or_board_approval_above": null,
+   "who_approves": "The Chief Purchasing Officer decides the form of award on bids. The County Manager approves the evaluation committee for RFPs. No Council dollar line is given.",
+   "exceptions": "Not found",
+   "local_preference": "Not found",
+   "local_document_on_federal_money": "Not found",
+   "state_rule": "Counties of the third to eighth class need three quotes from $13,200 and formal bids above $24,500 in 2026. The figures are $13,600 and $25,200 from January 1, 2027. The largest counties (first and second class) were not checked. Local governments may use co-op and state (COSTARS) contracts without their own bids (62 Pa.C.S. 1902 and 1908).",
+   "which_rule_decides_local_money": "Local rule: formal at about $30,000. For third to eighth class counties the state line is $24,500 in 2026 and $25,200 in 2027. First and second class counties were not checked. The local document is old, so confirm it.",
+   "with_federal_grant_money": "Quotes: local start not found; needed above $15,000 at the latest. Formal at about $30,000: stricter than the federal $350,000.",
+   "document_title": "Supplier's Guide to Doing Business with Allegheny County",
+   "document_number": "",
+   "effective_or_revision_date": "Revised 2020-05-12",
+   "source_link": "https://alleghenycounty.us/files/assets/county/v/2/projects-and-initiatives/bids-and-solicitations/documents/suppliers-guide.pdf",
+   "read_date": "2026-12-26",
+   "pages_cited": "2, 3",
+   "not_confirmed": [
+    "no-quote limit",
+    "co-op rules",
+    "federal money",
+    "local preference"
+   ],
+   "notes": "The guide is from 2020 and is written for suppliers, so the limits may have changed. The county code is on eCode360 and must be opened by hand.",
+   "document_has_personal_details": false,
+   "exact_quotes": [
+    {
+     "topic": "Quotes",
+     "section": "II.C.5",
+     "page": "2",
+     "text": "verbal or written quotations obtained through an informal process",
+     "link": "https://alleghenycounty.us/files/assets/county/v/2/projects-and-initiatives/bids-and-solicitations/documents/suppliers-guide.pdf"
+    },
+    {
+     "topic": "Quotes",
+     "section": "III.B",
+     "page": "3",
+     "text": "Goods and services with a projected annual cost between $10,000 and $30,000 require an informal solicitation",
+     "link": "https://alleghenycounty.us/files/assets/county/v/2/projects-and-initiatives/bids-and-solicitations/documents/suppliers-guide.pdf"
+    },
+    {
+     "topic": "Formal bid",
+     "section": "III.B",
+     "page": "3",
+     "text": "competitive solicitation",
+     "link": "https://alleghenycounty.us/files/assets/county/v/2/projects-and-initiatives/bids-and-solicitations/documents/suppliers-guide.pdf"
+    },
+    {
+     "topic": "Who approves",
+     "section": "III.E",
+     "page": "3",
+     "text": "Chief Purchasing Officer reserves the right to award on a 'multiple-vendor' or 'best-value' basis",
+     "link": "https://alleghenycounty.us/files/assets/county/v/2/projects-and-initiatives/bids-and-solicitations/documents/suppliers-guide.pdf"
+    }
+   ],
+   "save_by_hand": [
+    {
+     "link": "https://ecode360.com/8717478",
+     "reason": "code host that is not opened by machine"
+    },
+    {
+     "link": "https://ecode360.com/8717505",
+     "reason": "code host that is not opened by machine"
+    },
+    {
+     "link": "https://ecode360.com/8717558",
+     "reason": "code host that is not opened by machine"
+    },
+    {
+     "link": "https://ecode360.com/8717561",
+     "reason": "code host that is not opened by machine"
+    },
+    {
+     "link": "https://ecode360.com/13704800",
+     "reason": "code host that is not opened by machine"
+    }
+   ]
+  },
+  {
+   "metro": "Pittsburgh",
+   "agency": "Pittsburgh Public Schools",
+   "type": "school district",
+   "county": "Allegheny County",
+   "completeness": "Rules not found",
+   "contracts_it_can_use": "Not found",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": null,
+   "no_quote_rule": "Not found",
+   "quote_rule": "Not found",
+   "formal_bid_starts_at": null,
+   "formal_rule": "Not found",
+   "elected_or_board_approval_above": null,
+   "who_approves": "Not found",
+   "exceptions": "Not found",
+   "local_preference": "Not found",
+   "local_document_on_federal_money": "Not found",
+   "state_rule": "School districts need three quotes from $13,200 and formal bids from about $24,500 in 2026. The amounts rise to $13,600 and $25,200 on January 1, 2027.",
+   "which_rule_decides_local_money": "Not settled: the local formal limit was not found. State law sets the line at $24,500, and the agency may be stricter.",
+   "with_federal_grant_money": "Can't be worked out until the local limits are found. Federal lines: quotes above $15,000, formal above $350,000.",
+   "document_title": "",
+   "document_number": "",
+   "effective_or_revision_date": "",
+   "source_link": "",
+   "read_date": "2026-12-26",
+   "pages_cited": "",
+   "not_confirmed": [
+    "no-quote limit",
+    "quote rules",
+    "formal bid limit",
+    "who approves",
+    "co-op rules",
+    "governing document",
+    "federal money",
+    "local preference"
+   ],
+   "notes": "One search found no purchasing policy of this district, only those of other Pennsylvania districts. Nothing was opened.",
+   "document_has_personal_details": false,
+   "exact_quotes": [],
+   "save_by_hand": []
+  },
+  {
+   "metro": "Pittsburgh",
+   "agency": "Pittsburgh Regional Transit",
+   "type": "transit",
+   "county": "Allegheny County",
+   "completeness": "Rules not found",
+   "contracts_it_can_use": "Not found",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": null,
+   "no_quote_rule": "Not found",
+   "quote_rule": "Not found",
+   "formal_bid_starts_at": null,
+   "formal_rule": "Not found",
+   "elected_or_board_approval_above": null,
+   "who_approves": "Not found",
+   "exceptions": "Not found",
+   "local_preference": "Not found",
+   "local_document_on_federal_money": "Not found",
+   "state_rule": "Pennsylvania state law for this kind of agency was not checked. The page covers third class cities, boroughs, most counties and school districts. Many Pennsylvania authorities follow the same yearly notice, but that was not confirmed.",
+   "which_rule_decides_local_money": "Not settled: the local formal limit was not found, and it is the rule that decides.",
+   "with_federal_grant_money": "Can't be worked out until the local limits are found. Federal lines: quotes above $15,000, formal above $350,000.",
+   "document_title": "",
+   "document_number": "",
+   "effective_or_revision_date": "",
+   "source_link": "https://www.rideprt.org/link/42b0694b36d64af692c60ca012d9b726.aspx",
+   "read_date": "2026-12-26",
+   "pages_cited": "",
+   "not_confirmed": [
+    "no-quote limit",
+    "quote rules",
+    "formal bid limit",
+    "who approves",
+    "co-op rules",
+    "governing document",
+    "federal money",
+    "local preference"
+   ],
+   "notes": "The one agency link the search showed opens the home page, not a policy. The Business Resources page was not opened.",
+   "document_has_personal_details": false,
+   "exact_quotes": [],
+   "save_by_hand": []
+  },
+  {
+   "metro": "Pittsburgh",
+   "agency": "Allegheny County Airport Authority",
+   "type": "airport",
+   "county": "Allegheny County",
+   "completeness": "Rules not found",
+   "contracts_it_can_use": "Not found",
+   "coop_lists_it_appears_on": "",
+   "no_price_comparison_up_to": null,
+   "no_quote_rule": "Not found",
+   "quote_rule": "Not found",
+   "formal_bid_starts_at": null,
+   "formal_rule": "Not found",
+   "elected_or_board_approval_above": null,
+   "who_approves": "Not found",
+   "exceptions": "Not found",
+   "local_preference": "Not found",
+   "local_document_on_federal_money": "Not found",
+   "state_rule": "Pennsylvania state law for this kind of agency was not checked. The page covers third class cities, boroughs, most counties and school districts. Many Pennsylvania authorities follow the same yearly notice, but that was not confirmed.",
+   "which_rule_decides_local_money": "Not settled: the local formal limit was not found, and it is the rule that decides.",
+   "with_federal_grant_money": "Can't be worked out until the local limits are found. Federal lines: quotes above $15,000, formal above $350,000.",
+   "document_title": "",
+   "document_number": "",
+   "effective_or_revision_date": "",
+   "source_link": "",
+   "read_date": "2026-12-26",
+   "pages_cited": "",
+   "not_confirmed": [
+    "no-quote limit",
+    "quote rules",
+    "formal bid limit",
+    "who approves",
+    "co-op rules",
+    "governing document",
+    "federal money",
+    "local preference"
+   ],
+   "notes": "One search for this authority and Westmoreland County found no purchasing policy of either. Westmoreland's results were the community college's, not the county's. Nothing was opened.",
+   "document_has_personal_details": false,
+   "exact_quotes": [],
+   "save_by_hand": []
+  }
+ ],
+ "coop_memberships": [],
+ "documents": [
+  {
+   "agency": "City of Pittsburgh",
+   "document": "Procurement (department page)",
+   "date": "2025-04-24",
+   "link": "https://www.pittsburghpa.gov/Business-Development/Procurement",
+   "kind": "Web page",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Pittsburgh",
+   "document": "Procurement Resources",
+   "date": "2025-04-24",
+   "link": "https://www.pittsburghpa.gov/Business-Development/Procurement/Procurement-Resources",
+   "kind": "Web page",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Pittsburgh",
+   "document": "Beacon FAQs",
+   "date": "",
+   "link": "https://www.pittsburghpa.gov/Business-Development/Procurement/Beacon-FAQs",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Pittsburgh",
+   "document": "City Buying Plan",
+   "date": "",
+   "link": "https://www.pittsburghpa.gov/Business-Development/Procurement/City-Buying-Plan",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Pittsburgh",
+   "document": "Management and Budget: Procurement",
+   "date": "",
+   "link": "https://www.pittsburghpa.gov/City-Government/Finance-Budget/Management-Budget/Procurement",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "City of Pittsburgh",
+   "document": "NIGP report summary",
+   "date": "",
+   "link": "https://www.pittsburghpa.gov/files/assets/city/v/1/mayor/documents/executive-orders/nigp_report_summary.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Allegheny County",
+   "document": "Supplier's Guide to Doing Business with Allegheny County",
+   "date": "Revised 2020-05-12",
+   "link": "https://alleghenycounty.us/files/assets/county/v/2/projects-and-initiatives/bids-and-solicitations/documents/suppliers-guide.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Allegheny County",
+   "document": "Supplier's Guide (version 1)",
+   "date": "",
+   "link": "https://www.alleghenycounty.us/files/assets/county/v/1/projects-and-initiatives/bids-and-solicitations/documents/suppliersguide.pdf",
+   "kind": "PDF",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Allegheny County",
+   "document": "Purchasing and Supplies",
+   "date": "",
+   "link": "https://www.alleghenycounty.us/Projects-and-Initiatives/Doing-Business-with-Allegheny-County-Bids-and-Solicitations/Purchasing-and-Supplies",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Allegheny County",
+   "document": "eCode360 page the search showed for the county code (not checked)",
+   "date": "",
+   "link": "https://ecode360.com/8717478",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Code host that is not opened by machine",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Allegheny County",
+   "document": "eCode360 page the search showed for the county code (not checked)",
+   "date": "",
+   "link": "https://ecode360.com/8717505",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Code host that is not opened by machine",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Allegheny County",
+   "document": "eCode360 page the search showed for the county code (not checked)",
+   "date": "",
+   "link": "https://ecode360.com/8717558",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Code host that is not opened by machine",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Allegheny County",
+   "document": "eCode360 page the search showed for the county code (not checked)",
+   "date": "",
+   "link": "https://ecode360.com/8717561",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Code host that is not opened by machine",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Allegheny County",
+   "document": "eCode360 page the search showed for the county code (not checked)",
+   "date": "",
+   "link": "https://ecode360.com/13704800",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Code host that is not opened by machine",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Pittsburgh Regional Transit",
+   "document": "",
+   "date": "",
+   "link": "https://www.rideprt.org/link/42b0694b36d64af692c60ca012d9b726.aspx",
+   "kind": "Web page",
+   "how_to_get_it": "Read here; opens for anyone",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Pittsburgh Regional Transit",
+   "document": "Business Resources",
+   "date": "",
+   "link": "https://www.rideprt.org/business-resources/",
+   "kind": "Web page",
+   "how_to_get_it": "Linked, not read. Found by search; the site allows automated reading",
+   "personal_details": "None seen in the parts read"
+  },
+  {
+   "agency": "Allegheny County Airport Authority",
+   "document": "Capital programs submission page",
+   "date": "",
+   "link": "https://acaacapitalprograms.submittable.com/",
+   "kind": "Web page",
+   "how_to_get_it": "Save by hand. Found by search, not read. The site's reader rules were not checked",
+   "personal_details": "None seen in the parts read"
+  }
+ ]
+}

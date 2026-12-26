@@ -1,0 +1,74 @@
+{
+ "rows": [
+  [
+   "South Dakota",
+   "Cities, counties, school districts and other governmental bodies",
+   "Advertised bids for supplies and services from $50,000, and for public improvements from $100,000. Local procedures apply below that.",
+   "SDCL 5-18A-14, last amended 2023",
+   "https://sdlegislature.gov/api/Statutes/5-18A.html?all=true"
+  ],
+  [
+   "South Dakota",
+   "Cities and counties: fuel",
+   "Quotes from at least three suppliers, with no bids.",
+   "SDCL 5-18C-6",
+   "https://agora.ethoslabs.us/rules/sd"
+  ],
+  [
+   "South Dakota",
+   "All local buyers: other governments' contracts",
+   "An active contract of any government may be used for supplies and services if it was awarded by sealed bids or proposals, or competitively solicited in the last 12 months. Joint purchasing agreements are allowed.",
+   "SDCL 5-18A-22(4) and 5-18A-37",
+   "https://sdlegislature.gov/api/Statutes/5-18A-22.html"
+  ],
+  [
+   "To check in the state record",
+   "South Dakota",
+   "An attorney general opinion (26-03) is reported to say that school construction of $100,000 or more still needs local bids even through a co-op. The page saw only a second-hand copy.",
+   "Checked December 26, 2026",
+   "https://agora.ethoslabs.us/rules/sd"
+  ]
+ ],
+ "types": {
+  "city": {
+   "text": "South Dakota needs advertised bids for supplies and services from $50,000 and for public improvements from $100,000. Below that, local procedures decide. Another government's active contract may be used if it was competitively awarded (SDCL 5-18A-22(4)).",
+   "formal": 50000
+  },
+  "county": {
+   "text": "South Dakota needs advertised bids for supplies and services from $50,000 and for public improvements from $100,000. Below that, local procedures decide. Another government's active contract may be used if it was competitively awarded (SDCL 5-18A-22(4)).",
+   "formal": 50000
+  },
+  "school district": {
+   "text": "South Dakota needs advertised bids for supplies and services from $50,000 and for public improvements from $100,000. Below that, local procedures decide. Another government's active contract may be used if it was competitively awarded (SDCL 5-18A-22(4)).",
+   "formal": 50000
+  },
+  "special district": {
+   "text": "South Dakota needs advertised bids for supplies and services from $50,000 and for public improvements from $100,000. Below that, local procedures decide. The chapter covers any governmental body with power to contract. Another government's active contract may be used if it was competitively awarded (SDCL 5-18A-22(4)).",
+   "formal": 50000
+  },
+  "water": {
+   "text": "South Dakota needs advertised bids for supplies and services from $50,000 and for public improvements from $100,000. Below that, local procedures decide. The chapter covers any governmental body with power to contract. Another government's active contract may be used if it was competitively awarded (SDCL 5-18A-22(4)).",
+   "formal": 50000
+  },
+  "transit": {
+   "text": "South Dakota needs advertised bids for supplies and services from $50,000 and for public improvements from $100,000. Below that, local procedures decide. The chapter covers any governmental body with power to contract. Another government's active contract may be used if it was competitively awarded (SDCL 5-18A-22(4)).",
+   "formal": 50000
+  },
+  "airport": {
+   "text": "South Dakota needs advertised bids for supplies and services from $50,000 and for public improvements from $100,000. Below that, local procedures decide. The chapter covers any governmental body with power to contract. Another government's active contract may be used if it was competitively awarded (SDCL 5-18A-22(4)).",
+   "formal": 50000
+  },
+  "housing": {
+   "text": "South Dakota needs advertised bids for supplies and services from $50,000 and for public improvements from $100,000. Below that, local procedures decide. The chapter covers any governmental body with power to contract. Another government's active contract may be used if it was competitively awarded (SDCL 5-18A-22(4)).",
+   "formal": 50000
+  },
+  "default": {
+   "text": "South Dakota's chapter covers any governmental body with power to contract, so $50,000 is likely, but this kind of agency was not confirmed.",
+   "formal": null,
+   "nolimit": "No South Dakota state dollar limit for this kind of agency was checked."
+  }
+ },
+ "flags": [
+  "An attorney general opinion (26-03) is reported to say that school construction of $100,000 or more still needs local bids even through a co-op. The page saw only a second-hand copy."
+ ]
+}

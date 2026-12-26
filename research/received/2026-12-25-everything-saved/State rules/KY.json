@@ -1,0 +1,87 @@
+{
+ "rows": [
+  [
+   "Kentucky",
+   "Cities and counties without the model code",
+   "Bids must be advertised above $50,000 for goods, equipment and services.",
+   "KRS 424.260(1), in force July 15, 2026",
+   "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=57560"
+  ],
+  [
+   "Kentucky",
+   "Cities and counties with the model code",
+   "Small purchase steps may be used up to $50,000 for the whole contract.",
+   "KRS 45A.385(1), in force July 15, 2026",
+   "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=57307"
+  ],
+  [
+   "Kentucky",
+   "School districts",
+   "The same $50,000 limit is given.",
+   "KRS 424.260; read December 26, 2026",
+   "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=57560"
+  ],
+  [
+   "Kentucky",
+   "All of these",
+   "The limit rises by $10,000 every five years from 2030.",
+   "2026 Ky. Acts chapter 39",
+   "https://apps.legislature.ky.gov/law/acts/26RS/documents/0039.pdf"
+  ],
+  [
+   "Kentucky",
+   "Any public buyer",
+   "May join a cooperative purchase with other public units by agreement.",
+   "KRS 45A.300; read December 26, 2026",
+   "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=57792"
+  ],
+  [
+   "Kentucky",
+   "School districts",
+   "May skip advertising when a state, federal, local or cooperative contract has the same item at a lower price and the finance officer certifies it first.",
+   "KRS 424.260(3); read December 26, 2026",
+   "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=57560"
+  ],
+  [
+   "Kentucky",
+   "To check in the state record",
+   "The limit rose from $40,000 to $50,000 on July 15, 2026, so many local policies may still show the older figure.",
+   "Read December 26, 2026",
+   "https://agora.ethoslabs.us/rules/ky"
+  ],
+  [
+   "Kentucky",
+   "To check in the state record",
+   "The rules page applies the $50,000 limit to school districts from the statute text and did not confirm it separately.",
+   "Read December 26, 2026",
+   "https://agora.ethoslabs.us/rules/ky"
+  ]
+ ],
+ "types": {
+  "city": {
+   "text": "Bids must be advertised above $50,000. The limit was $40,000 before July 15, 2026. State law sets no quote tier. Governments may join cooperative purchases by agreement (KRS 45A.300) and may use state price contracts for goods.",
+   "formal": 50000
+  },
+  "county": {
+   "text": "Bids must be advertised above $50,000. The limit was $40,000 before July 15, 2026. State law sets no quote tier. Governments may join cooperative purchases by agreement (KRS 45A.300) and may use state price contracts for goods.",
+   "formal": 50000
+  },
+  "city and county": {
+   "text": "Bids must be advertised above $50,000. The limit was $40,000 before July 15, 2026. State law sets no quote tier. Governments may join cooperative purchases by agreement (KRS 45A.300) and may use state price contracts for goods.",
+   "formal": 50000
+  },
+  "school district": {
+   "text": "Bids must be advertised above $50,000. The limit was $40,000 before July 15, 2026. State law sets no quote tier. A district may use a state, federal, local or co-op contract without advertising if the price is lower and the finance officer certifies it first (KRS 424.260).",
+   "formal": 50000
+  },
+  "default": {
+   "text": "The Kentucky rules page does not cover this kind of agency, so its state bid limit was not checked.",
+   "formal": null,
+   "nolimit": "The Kentucky limit for this kind of agency was not checked."
+  }
+ },
+ "flags": [
+  "The limit rose from $40,000 to $50,000 on July 15, 2026, so many local policies may still show the older figure.",
+  "The rules page applies the $50,000 limit to school districts from the statute text and did not confirm it separately."
+ ]
+}

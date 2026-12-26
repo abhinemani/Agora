@@ -1,0 +1,93 @@
+{
+ "rows": [
+  [
+   "Maryland",
+   "Commission counties",
+   "Bids are required above $15,000 for services and supplies. St. Mary's County has a $50,000 limit.",
+   "Local Gov't 12-301(c) and (e); 2025 chapter 781, in force October 1, 2025",
+   "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=glg&section=12-301"
+  ],
+  [
+   "Maryland",
+   "Charter and code counties",
+   "The county sets its own limit. Seventeen counties are in this group, including Montgomery and Baltimore County.",
+   "Rules page, researched November 13, 2026",
+   "https://agora.ethoslabs.us/rules/md"
+  ],
+  [
+   "Maryland",
+   "Cities and towns",
+   "No statewide limit was found. Local rules decide.",
+   "Rules page, researched November 13, 2026",
+   "https://agora.ethoslabs.us/rules/md"
+  ],
+  [
+   "Maryland",
+   "School districts",
+   "Bids are required above $100,000 for supplies, equipment and building work, advertised at least two weeks ahead.",
+   "Educ. 5-112(b); read December 26, 2026",
+   "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=ged&section=5-112"
+  ],
+  [
+   "Maryland",
+   "Cities and counties",
+   "May join an existing state or local contract if they find it saves cost or work.",
+   "State Fin. and Proc. 13-110(e); read December 25, 2026",
+   "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gsf&section=13-110"
+  ],
+  [
+   "Maryland",
+   "School districts",
+   "May join another agency's contract for goods only, if it was publicly bid.",
+   "Educ. 5-112(a)(3); read December 26, 2026",
+   "https://agora.ethoslabs.us/rules/md"
+  ],
+  [
+   "Maryland",
+   "To check in the state record",
+   "The rules page took the $15,000 commission county figure from an unofficial mirror dated January 1, 2025.",
+   "Read December 26, 2026",
+   "https://agora.ethoslabs.us/rules/md"
+  ],
+  [
+   "Maryland",
+   "To check in the state record",
+   "The date the school limit rose from $25,000 to $100,000 is not confirmed.",
+   "Read December 26, 2026",
+   "https://agora.ethoslabs.us/rules/md"
+  ],
+  [
+   "Maryland",
+   "To check in the state record",
+   "Baltimore City's rules were not read.",
+   "Read December 26, 2026",
+   "https://agora.ethoslabs.us/rules/md"
+  ]
+ ],
+ "types": {
+  "city": {
+   "text": "No statewide limit for city goods and services was found. The local charter and code decide, and Baltimore City has its own rules. A city may join an existing state or local contract if it finds that saves cost or work (State Finance and Procurement 13-110).",
+   "formal": null,
+   "nolimit": "No Maryland dollar limit for city goods and services was found. The local code decides."
+  },
+  "county": {
+   "text": "Charter and code counties set their own limits. Commission counties must bid above $15,000, or $50,000 in St. Mary's County. A county may join an existing state or local contract if it finds that saves cost or work (State Finance and Procurement 13-110).",
+   "formal": null,
+   "nolimit": "Charter and code counties set their own limits. Commission counties must bid above $15,000."
+  },
+  "school district": {
+   "text": "Bids are required above $100,000 for supplies, equipment and building work. State law sets no quote tier. A district may join another agency's publicly bid contract for goods only (Education 5-112).",
+   "formal": 100000
+  },
+  "default": {
+   "text": "The Maryland rules page does not cover this kind of agency, so its state bid limit was not checked.",
+   "formal": null,
+   "nolimit": "The Maryland limit for this kind of agency was not checked."
+  }
+ },
+ "flags": [
+  "The rules page took the $15,000 commission county figure from an unofficial mirror dated January 1, 2025.",
+  "The date the school limit rose from $25,000 to $100,000 is not confirmed.",
+  "Baltimore City's rules were not read."
+ ]
+}

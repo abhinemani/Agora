@@ -1,0 +1,281 @@
+[
+ {
+  "agency": "Englewood",
+  "found": true,
+  "no_price_comparison_up_to": 10000,
+  "formal_bid_starts_at": 125000,
+  "elected_or_board_approval_above": 125000,
+  "no_quote_limit": "$10,000 or less: the code asks for no quotes",
+  "quotes_rule": "Over $10,000 and under $125,000: two written quotes, or a written reason for choosing one best source, or the best bid available in the city manager's opinion, or a co-op or other government's contract",
+  "formal_rule": "$125,000: below it no sealed bids are needed. From $125,000 to $250,000 on a budgeted purchase: sealed bids, a one-source reason, or a co-op contract. Over $125,000 unbudgeted or $250,000 budgeted: sealed bid, then council approval, with exceptions. The charter's own lower limits ($25,000 for goods, $50,000 for public works) apply 'or as prescribed by ordinance', and this code section is that ordinance.",
+  "approver": "City manager: under $125,000, and up to $250,000 if budgeted and within budget. City council: over $125,000 if not budgeted, over $250,000 if budgeted, and contract increases of 25% or more in total that end up above those amounts.",
+  "coops": "May use another government's bid or contract, or a government or nonprofit purchasing co-op's contract, at its prices and terms, in place of quotes or sealed bids. Council must still approve above its limits ($125,000 unbudgeted, $250,000 budgeted) but can do so without a bid. No co-op is named.",
+  "exceptions": "Professional or technical services, the city's regulated utilities, one best source (council resolution must state the benefits), co-op contracts, and emergencies",
+  "local_preference": "Charter: for items not subject to bidding, buy locally when the item is available in the city at a comparable price",
+  "doc_title": "Council Bill No. 12, Series of 2026 (ordinance amending the Englewood Municipal Code on emergency response), which prints code section 4-1-3-1, Contracts for Services, Materials, Equipment",
+  "doc_url": "https://www.englewoodco.gov/home/showpublisheddocument/35312/639057185460570000",
+  "doc_date": "2026-02-03 (notice of first-reading approval on 2026-02-02)",
+  "doc_number": "Council Bill No. 12, Series of 2026; code section 4-1-3-1",
+  "note": "The limits come from a city ordinance notice that prints the whole purchasing section of the city code, plus the city charter (amended through November 4, 2025). The bill is about emergency powers and passed first reading on February 2, 2026; its final passage was not seen, and the readable text does not show which words in the section are new, so check the current code before relying on it. The city manager's detailed purchasing policy was not found.",
+  "personal_info": true,
+  "quotes": [
+   {
+    "topic": "Formal bid",
+    "section": "4-1-3-1(A)",
+    "page": "3",
+    "text": "The City Manager is authorized to purchase, and execute contracts for, commodities, equipment, devices, machinery, materials and parts, supplies, and services, including capital purchases of equipment and services less than $125,000 without sealed, competitive bids.",
+    "link": "https://www.englewoodco.gov/home/showpublisheddocument/35312/639057185460570000"
+   },
+   {
+    "topic": "Quotes",
+    "section": "4-1-3-1(A)(1)",
+    "page": "3",
+    "text": "In amounts over ten thousand dollars ($10,000.00), the City Manager shall obtain two written quotes, an optimal source justification, or, if the lowest and best bid available to the City in the City Manager's opinion,",
+    "link": "https://www.englewoodco.gov/home/showpublisheddocument/35312/639057185460570000"
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "4-1-3-1(A)(2)",
+    "page": "3",
+    "text": "A general bid or purchase contract of a governmental jurisdiction, or governmental/not-for-profit cooperative purchasing organization, at the prices, terms and conditions contained therein (hereafter \"Cooperative Purchase Agreement\").",
+    "link": "https://www.englewoodco.gov/home/showpublisheddocument/35312/639057185460570000"
+   },
+   {
+    "topic": "Who approves",
+    "section": "4-1-3-1(B)",
+    "page": "3",
+    "text": "If the project and/or contract has been budgeted by City Council and the contract amount is equal to or less than the budgeted authority, the City Manager is authorized to purchase and execute such contracts over $125,000 but less than $250,000 with sealed competitive bids, an optimal source justification, or a Cooperative Purchase Agreement.",
+    "link": "https://www.englewoodco.gov/home/showpublisheddocument/35312/639057185460570000"
+   },
+   {
+    "topic": "Who approves",
+    "section": "4-1-3-1(C)",
+    "page": "3",
+    "text": "City Council shall approve all such contracts over $125,000 if unbudgeted, or over $250,000 if budgeted, after a sealed, competitive bid, except City Council may:",
+    "link": "https://www.englewoodco.gov/home/showpublisheddocument/35312/639057185460570000"
+   },
+   {
+    "topic": "Exceptions",
+    "section": "4-1-3-1(C)(1)",
+    "page": "3",
+    "text": "Approve such contracts by motion without competitive bid for professional or technical services, a Cooperative Purchase Agreement, or services of/on behalf of the City's regulated public utilities if in the best interests of the City; and",
+    "link": "https://www.englewoodco.gov/home/showpublisheddocument/35312/639057185460570000"
+   },
+   {
+    "topic": "Exceptions",
+    "section": "4-1-3-1(C)(2)",
+    "page": "3",
+    "text": "By Resolution, approve such contracts with an optimal source, if the Resolution describes the specific benefits to the City for utilizing the optimal source.",
+    "link": "https://www.englewoodco.gov/home/showpublisheddocument/35312/639057185460570000"
+   },
+   {
+    "topic": "Who approves",
+    "section": "4-1-3-1(D)(2)",
+    "page": "3",
+    "text": "City Council shall approve all contract amendments increasing the total contract amount by twenty-five (25) percent, if the total amended amount exceeds the thresholds requiring City Council approval under (C) above.",
+    "link": "https://www.englewoodco.gov/home/showpublisheddocument/35312/639057185460570000"
+   },
+   {
+    "topic": "Formal bid",
+    "section": "Charter Section 113",
+    "page": "34",
+    "text": "Before the purchasing officer makes any purchase of supplies, materials or equipment, in excess of $25,000 or as prescribed by ordinance, the purchasing officer shall give ample opportunity for sealed competitive bidding, with such general exceptions as the Council may prescribe by ordinance.",
+    "link": "https://www.englewoodco.gov/home/showpublisheddocument/35174/639035687293470000"
+   },
+   {
+    "topic": "Formal bid",
+    "section": "Charter Section 116",
+    "page": "35",
+    "text": "Bids in excess of $50,000.00 or as prescribed by ordinance except work performed directly by the City using City employees, shall be contracted for as follows:",
+    "link": "https://www.englewoodco.gov/home/showpublisheddocument/35174/639035687293470000"
+   },
+   {
+    "topic": "Local preference",
+    "section": "Charter Section 114",
+    "page": "35",
+    "text": "Whenever a product not subject to competitive bidding is available by specification, quantity and quality within the City, and the price is comparable with outside suppliers, the purchase shall be made from local sources.",
+    "link": "https://www.englewoodco.gov/home/showpublisheddocument/35174/639035687293470000"
+   }
+  ],
+  "not_found": [
+   "final passage of the 2026 bill",
+   "city manager's purchasing policy",
+   "federal grant limits"
+  ],
+  "blocked": [],
+  "read": [
+   {
+    "title": "Council Bill No. 12, Series of 2026 (emergency response ordinance, notice of approval)",
+    "link": "https://www.englewoodco.gov/home/showpublisheddocument/35312/639057185460570000",
+    "date": "2026-02-03"
+   },
+   {
+    "title": "City of Englewood Home Rule Charter",
+    "link": "https://www.englewoodco.gov/home/showpublisheddocument/35174/639035687293470000",
+    "date": "amended through 2025-11-04"
+   }
+  ]
+ },
+ {
+  "agency": "Centennial Water and Sanitation District (now Highlands Ranch Water)",
+  "found": true,
+  "no_price_comparison_up_to": 10000,
+  "formal_bid_starts_at": null,
+  "elected_or_board_approval_above": 120000,
+  "no_quote_limit": "Under $10,000: no quotes",
+  "quotes_rule": "$10,001 to $20,000: three verbal quotes. $20,001 and over: three written quotes, with no upper limit stated",
+  "formal_rule": "No formal bid amount for goods and services: three written quotes is the top step. For construction, the district follows the state-law limit for advertised bids but the guidelines give no figure for it. A capital construction contract form is required over $120,000.",
+  "approver": "Set by the board: treasurer up to $120,000; general manager up to $80,000. The manager may delegate up to: directors $40,000; managers, superintendents and project managers $20,000; supervisors $10,000; leads $5,000; other employees $2,500. Above the treasurer's limit it falls to the board. Change orders go to the board above 10% of the contract or $120,000, whichever is less.",
+  "coops": "May use awards from the Colorado Division of Local Government purchasing program without more quotes, up to $40,000 or for items specifically named in the budget. No other co-op or other government's contract is mentioned.",
+  "exceptions": "Emergencies; single or limited sources (must be documented); professional services (audit, legal, IT, capital project consulting) are chosen by qualifications or proposals, not by bid",
+  "doc_title": "Purchasing Practices and General Guidelines",
+  "doc_url": "https://www.highlandsranchwater.org/files/ef3bdbee8/PurchasingGuidelines+Aug+2.pdf",
+  "doc_date": "no date in the text (file name ends 'Aug 2')",
+  "note": "This is the district's own purchasing guideline, posted on its Policies page. It has no date. The district's 2025 budget and 2027 proposed budget both say a Purchasing Policy is printed in their Appendix 2, which lies past the readable length, so check that the two match. That the board approves above $120,000 is read from its limits on the treasurer and general manager; the document does not say it in one sentence.",
+  "personal_info": false,
+  "quotes": [
+   {
+    "topic": "No quotes",
+    "section": "B.3",
+    "page": "4",
+    "text": "Under $10,000 None",
+    "link": "https://www.highlandsranchwater.org/files/ef3bdbee8/PurchasingGuidelines+Aug+2.pdf"
+   },
+   {
+    "topic": "Quotes",
+    "section": "B.3",
+    "page": "4",
+    "text": "$ 10,001-$20,000 Three Verbal",
+    "link": "https://www.highlandsranchwater.org/files/ef3bdbee8/PurchasingGuidelines+Aug+2.pdf"
+   },
+   {
+    "topic": "Quotes",
+    "section": "B.3",
+    "page": "4",
+    "text": "$ 20,001 and over Three Written*",
+    "link": "https://www.highlandsranchwater.org/files/ef3bdbee8/PurchasingGuidelines+Aug+2.pdf"
+   },
+   {
+    "topic": "Formal bid",
+    "section": "B.3 note",
+    "page": "4",
+    "text": "*Note: The District follows State Statutes threshold for specific formal bid advertisements for 'construction contracts for work or materials, or both'.",
+    "link": "https://www.highlandsranchwater.org/files/ef3bdbee8/PurchasingGuidelines+Aug+2.pdf"
+   },
+   {
+    "topic": "Formal bid",
+    "section": "D.1",
+    "page": "5",
+    "text": "A Capital Construction Contract is required for contracts in excess of $120,000 but may also be used for other contracts less than $120,000 if staff determines that this form of agreement is necessary to complete a specific capital improvement project.",
+    "link": "https://www.highlandsranchwater.org/files/ef3bdbee8/PurchasingGuidelines+Aug+2.pdf"
+   },
+   {
+    "topic": "Who approves",
+    "section": "F",
+    "page": "8",
+    "text": "The Board hereby delegates authority to commit the District for purchases made within approved budgetary authority (except as noted in B.3) as follows:",
+    "link": "https://www.highlandsranchwater.org/files/ef3bdbee8/PurchasingGuidelines+Aug+2.pdf"
+   },
+   {
+    "topic": "Who approves",
+    "section": "F",
+    "page": "8-9",
+    "text": "Treasurer Up to $120,000",
+    "link": "https://www.highlandsranchwater.org/files/ef3bdbee8/PurchasingGuidelines+Aug+2.pdf"
+   },
+   {
+    "topic": "Who approves",
+    "section": "F",
+    "page": "8-9",
+    "text": "General Manager Up to $80,000",
+    "link": "https://www.highlandsranchwater.org/files/ef3bdbee8/PurchasingGuidelines+Aug+2.pdf"
+   },
+   {
+    "topic": "Who approves",
+    "section": "F",
+    "page": "8-9",
+    "text": "Directors (Department Heads) Up to $ 40,000",
+    "link": "https://www.highlandsranchwater.org/files/ef3bdbee8/PurchasingGuidelines+Aug+2.pdf"
+   },
+   {
+    "topic": "Who approves",
+    "section": "F",
+    "page": "8-9",
+    "text": "Managers/Superintendents/Project Managers Up to $ 20,000",
+    "link": "https://www.highlandsranchwater.org/files/ef3bdbee8/PurchasingGuidelines+Aug+2.pdf"
+   },
+   {
+    "topic": "Who approves",
+    "section": "F",
+    "page": "8-9",
+    "text": "Supervisors Up to $10,000",
+    "link": "https://www.highlandsranchwater.org/files/ef3bdbee8/PurchasingGuidelines+Aug+2.pdf"
+   },
+   {
+    "topic": "Who approves",
+    "section": "F",
+    "page": "8-9",
+    "text": "Leads Up to $5,000",
+    "link": "https://www.highlandsranchwater.org/files/ef3bdbee8/PurchasingGuidelines+Aug+2.pdf"
+   },
+   {
+    "topic": "Who approves",
+    "section": "F",
+    "page": "8-9",
+    "text": "Other Employees Up to $2,500",
+    "link": "https://www.highlandsranchwater.org/files/ef3bdbee8/PurchasingGuidelines+Aug+2.pdf"
+   },
+   {
+    "topic": "Who approves",
+    "section": "G",
+    "page": "9",
+    "text": "Staff does not have the authority to approve change orders or amendments that materially* alter the scope of the project or exceed the lesser of 10% of the original contract amount (with previous amendments) or $120,000.",
+    "link": "https://www.highlandsranchwater.org/files/ef3bdbee8/PurchasingGuidelines+Aug+2.pdf"
+   },
+   {
+    "topic": "Co-ops and other governments' contracts",
+    "section": "B.5",
+    "page": "4",
+    "text": "Staff may use the Colorado Division of Local Government purchasing program awards without obtaining any additional quotations for purchases up to $40,000 or for items specifically identified in the budget such as miscellaneous capital items.",
+    "link": "https://www.highlandsranchwater.org/files/ef3bdbee8/PurchasingGuidelines+Aug+2.pdf"
+   },
+   {
+    "topic": "Exceptions",
+    "section": "A",
+    "page": "3",
+    "text": "Therefore, bidding requirements and the limits on the delegated authority are waived under emergency conditions.",
+    "link": "https://www.highlandsranchwater.org/files/ef3bdbee8/PurchasingGuidelines+Aug+2.pdf"
+   },
+   {
+    "topic": "Exceptions",
+    "section": "C",
+    "page": "4",
+    "text": "Professional Services such as audit, legal, information technology, and Capital Project consulting shall not be awarded based on competitive bid.",
+    "link": "https://www.highlandsranchwater.org/files/ef3bdbee8/PurchasingGuidelines+Aug+2.pdf"
+   }
+  ],
+  "not_found": [
+   "local preference",
+   "federal grant limits",
+   "document date"
+  ],
+  "blocked": [],
+  "read": [
+   {
+    "title": "Purchasing Practices and General Guidelines",
+    "link": "https://www.highlandsranchwater.org/files/ef3bdbee8/PurchasingGuidelines+Aug+2.pdf",
+    "date": "undated"
+   },
+   {
+    "title": "Policies page",
+    "link": "https://www.highlandsranchwater.org/policies",
+    "date": ""
+   },
+   {
+    "title": "2027 Proposed Budget & Rates (part)",
+    "link": "https://www.highlandsranchwater.org/files/455254be4/2027+HRW+Proposed+Budget+(1)_q.pdf",
+    "date": "2026"
+   }
+  ]
+ }
+]

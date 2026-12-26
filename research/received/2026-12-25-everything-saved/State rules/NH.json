@@ -1,0 +1,71 @@
+{
+ "rows": [
+  [
+   "New Hampshire",
+   "Counties",
+   "Equipment or materials above $10,000 need competitive bids. The commissioners can waive this by a unanimous recorded vote. The law does not mention services.",
+   "RSA 28:8, II, last amended August 29, 2023",
+   "https://gc.nh.gov/rsa/html/ii/28/28-mrg.htm"
+  ],
+  [
+   "New Hampshire",
+   "Cities and towns",
+   "No state dollar limit was found. The charter, ordinance or local policy decides.",
+   "Page reading, November 13, 2026",
+   "https://agora.ethoslabs.us/rules/nh"
+  ],
+  [
+   "New Hampshire",
+   "School districts",
+   "No state limit was found, but the page could not confirm that none exists.",
+   "Page reading, December 26, 2026",
+   "https://agora.ethoslabs.us/rules/nh"
+  ],
+  [
+   "New Hampshire",
+   "All local buyers: other governments' contracts",
+   "No law expressly allows using another government's contract. Joint agreements need governing body action and attorney general approval, and don't excuse local rules. Hillsborough County may buy through the state.",
+   "RSA 53-A:3 and 28:8-e",
+   "https://gc.nh.gov/rsa/html/III/53-A/53-A-mrg.htm"
+  ],
+  [
+   "To check in the state record",
+   "New Hampshire",
+   "The page could not confirm that New Hampshire has no school bid law.",
+   "Checked December 26, 2026",
+   "https://agora.ethoslabs.us/rules/nh"
+  ],
+  [
+   "To check in the state record",
+   "New Hampshire",
+   "RSA 95:1, which may require bids above $200 when an official is the seller, was not read at the source.",
+   "Checked December 26, 2026",
+   "https://agora.ethoslabs.us/rules/nh"
+  ]
+ ],
+ "types": {
+  "city": {
+   "text": "New Hampshire sets no dollar limit for city or town purchases that the page could find. Local policy decides. No law expressly allows using another government's contract.",
+   "formal": null,
+   "nolimit": "New Hampshire sets no dollar limit for city and town purchases."
+  },
+  "county": {
+   "text": "New Hampshire counties need competitive bids for equipment or materials above $10,000, unless the commissioners waive it by unanimous vote. The law does not mention services. No state quotes step.",
+   "formal": 10000
+  },
+  "school district": {
+   "text": "No state bid limit for school goods was found, but this was not confirmed. District policy decides. A 2026 bill for a school purchasing co-op (SB 580) failed.",
+   "formal": null,
+   "nolimit": "No New Hampshire limit for school goods was found, but this was not confirmed."
+  },
+  "default": {
+   "text": "New Hampshire state law for this kind of agency was not checked. The page covers cities, counties and school districts.",
+   "formal": null,
+   "nolimit": "No New Hampshire state dollar limit for this kind of agency was checked."
+  }
+ },
+ "flags": [
+  "The page could not confirm that New Hampshire has no school bid law.",
+  "RSA 95:1, which may require bids above $200 when an official is the seller, was not read at the source."
+ ]
+}

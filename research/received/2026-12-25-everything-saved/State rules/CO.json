@@ -1,0 +1,97 @@
+{
+ "rows": [
+  [
+   "Colorado",
+   "Cities",
+   "No state dollar limit for goods and services. City improvement construction of $5,000 or more must be bid, unless a home rule charter says otherwise.",
+   "C.R.S. 31-15-712, 2024 edition",
+   "https://agora.ethoslabs.us/rules/co"
+  ],
+  [
+   "Colorado",
+   "Counties",
+   "No state dollar limit for goods and services was found. Supplies must go to the lowest responsible bidder, with no figure given.",
+   "C.R.S. 30-35-201(8), 2024 edition",
+   "https://agora.ethoslabs.us/rules/co"
+  ],
+  [
+   "Colorado",
+   "School districts",
+   "No state dollar limit. The board must adopt its own competitive bidding procedures.",
+   "C.R.S. 22-32-109(1)(b), 2024 edition",
+   "https://agora.ethoslabs.us/rules/co"
+  ],
+  [
+   "Colorado",
+   "Special districts",
+   "Construction of $120,000 or more needs published notice. No limit for goods was found.",
+   "C.R.S. 32-1-1001, seen on a mirror site",
+   "https://colorado.public.law/statutes/crs_32-1-1001"
+  ],
+  [
+   "Colorado",
+   "Local governments",
+   "May join cooperative agreements and use open state price agreements if local rules allow it.",
+   "C.R.S. 24-110-201 and 24-110-207; read December 26, 2026",
+   "https://agora.ethoslabs.us/rules/co"
+  ],
+  [
+   "Colorado",
+   "To check in the state record",
+   "The rules page reads the 2024 statutes. Changes made in 2025 and 2026 were not reviewed.",
+   "Read December 26, 2026",
+   "https://agora.ethoslabs.us/rules/co"
+  ],
+  [
+   "Colorado",
+   "To check in the state record",
+   "The $120,000 special district figure comes from a mirror site, not the official text.",
+   "Read December 26, 2026",
+   "https://agora.ethoslabs.us/rules/co"
+  ],
+  [
+   "Colorado",
+   "To check in the state record",
+   "The rules page could not settle whether counties must bid supplies under 30-35-201(8).",
+   "Read December 26, 2026",
+   "https://agora.ethoslabs.us/rules/co"
+  ]
+ ],
+ "types": {
+  "city": {
+   "text": "Colorado sets no dollar limit for city goods and services. The charter or code decides. Local governments may join cooperative agreements and use open state price agreements as far as their own rules permit (C.R.S. 24-110-201).",
+   "formal": null,
+   "nolimit": "Colorado sets no dollar limit for city goods and services. The charter or code decides."
+  },
+  "county": {
+   "text": "No state dollar limit for county goods and services was found. The county's own code decides. Local governments may join cooperative agreements and use open state price agreements as far as their own rules permit (C.R.S. 24-110-201).",
+   "formal": null,
+   "nolimit": "No Colorado dollar limit for county goods and services was found. The county's own code decides."
+  },
+  "city and county": {
+   "text": "Colorado sets no dollar limit for goods and services here. The home rule charter and code decide. Local governments may join cooperative agreements and use open state price agreements as far as their own rules permit (C.R.S. 24-110-201).",
+   "formal": null,
+   "nolimit": "Colorado sets no dollar limit for goods and services here. The charter and code decide."
+  },
+  "school district": {
+   "text": "Colorado sets no dollar limit for school goods and services. The board must adopt its own bidding procedures (C.R.S. 22-32-109). Local governments may join cooperative agreements and use open state price agreements as far as their own rules permit (C.R.S. 24-110-201).",
+   "formal": null,
+   "nolimit": "Colorado sets no dollar limit for school goods and services. Board policy decides."
+  },
+  "special district": {
+   "text": "Construction of $120,000 or more needs published notice. No state limit for special district goods was found, so board policy decides. Local governments may join cooperative agreements and use open state price agreements as far as their own rules permit (C.R.S. 24-110-201).",
+   "formal": null,
+   "nolimit": "No Colorado dollar limit for special district goods was found. Board policy decides."
+  },
+  "default": {
+   "text": "The Colorado rules page does not cover this kind of agency, so its state bid limit was not checked.",
+   "formal": null,
+   "nolimit": "The Colorado limit for this kind of agency was not checked."
+  }
+ },
+ "flags": [
+  "The rules page reads the 2024 statutes. Changes made in 2025 and 2026 were not reviewed.",
+  "The $120,000 special district figure comes from a mirror site, not the official text.",
+  "The rules page could not settle whether counties must bid supplies under 30-35-201(8)."
+ ]
+}

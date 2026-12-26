@@ -1,0 +1,79 @@
+{
+ "rows": [
+  [
+   "Iowa",
+   "Cities",
+   "No state dollar limit for goods and services. The city sets its own procedure.",
+   "Iowa Code 364.6; read December 25, 2026",
+   "https://www.legis.iowa.gov/docs/code/364.6.pdf"
+  ],
+  [
+   "Iowa",
+   "Counties",
+   "No state dollar limit for goods and services. The county sets its own procedure.",
+   "Iowa Code 331.301(5); read December 25, 2026",
+   "https://www.legis.iowa.gov/docs/code/331.301.pdf"
+  ],
+  [
+   "Iowa",
+   "School districts",
+   "No state dollar limit for goods and services was found. Board policy decides.",
+   "Iowa Code chapters 73, 73A and 279; read December 26, 2026",
+   "https://agora.ethoslabs.us/rules/ia"
+  ],
+  [
+   "Iowa",
+   "Cities",
+   "Building work needs quotes above $82,000 and bids above $206,000. In cities of 50,000 or more, quotes start above $114,000.",
+   "Iowa Code chapter 26; League of Cities 2026 figures, second-hand",
+   "https://iowaleague.org/resource/construction-bidding-procedures/"
+  ],
+  [
+   "Iowa",
+   "Local governments",
+   "Buying from a state master contract counts as meeting bid rules.",
+   "Iowa Code 8A.311A; read December 25, 2026",
+   "https://www.legis.iowa.gov/docs/code/8A.311A.pdf"
+  ],
+  [
+   "Iowa",
+   "To check in the state record",
+   "Construction limits for Iowa cities are due to rise on January 1, 2027. The new figures were not confirmed.",
+   "Read December 26, 2026",
+   "https://agora.ethoslabs.us/rules/ia"
+  ],
+  [
+   "Iowa",
+   "To check in the state record",
+   "The 2026 construction limits for counties and schools were not confirmed.",
+   "Read December 26, 2026",
+   "https://agora.ethoslabs.us/rules/ia"
+  ]
+ ],
+ "types": {
+  "city": {
+   "text": "Iowa sets no dollar limit for local goods and services. Local policy decides. Local governments may buy from state master contracts, which counts as meeting bid rules (Iowa Code 8A.311A). No state law on national co-ops was found, so local policy must allow them.",
+   "formal": null,
+   "nolimit": "Iowa sets no dollar limit for local goods and services. Local policy decides."
+  },
+  "county": {
+   "text": "Iowa sets no dollar limit for local goods and services. Local policy decides. Local governments may buy from state master contracts, which counts as meeting bid rules (Iowa Code 8A.311A). No state law on national co-ops was found, so local policy must allow them.",
+   "formal": null,
+   "nolimit": "Iowa sets no dollar limit for local goods and services. Local policy decides."
+  },
+  "school district": {
+   "text": "Iowa sets no dollar limit for local goods and services. Local policy decides. Local governments may buy from state master contracts, which counts as meeting bid rules (Iowa Code 8A.311A). No state law on national co-ops was found, so local policy must allow them.",
+   "formal": null,
+   "nolimit": "Iowa sets no dollar limit for local goods and services. Local policy decides."
+  },
+  "default": {
+   "text": "The Iowa rules page does not cover this kind of agency, so its state bid limit was not checked.",
+   "formal": null,
+   "nolimit": "The Iowa limit for this kind of agency was not checked."
+  }
+ },
+ "flags": [
+  "Construction limits for Iowa cities are due to rise on January 1, 2027. The new figures were not confirmed.",
+  "The 2026 construction limits for counties and schools were not confirmed."
+ ]
+}

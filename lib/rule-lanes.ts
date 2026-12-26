@@ -3,7 +3,7 @@
 // and decide(), and this only lays their inputs side by side. Server only, for the state's limits. Not legal advice.
 
 import { govSlug, limitsFor } from "./buy-routes";
-import { bandFor, federalMicro, reaches, ruleAt, rulesAt, rulesFor, rulesOwner, stepAt, type ItemLimits, type RuleSet } from "./buying-rules";
+import { bandFor, federalMicro, reaches, ruleAt, rulesAt, rulesFor, rulesOwner, stepAt, type ItemLimits, type RuleSet, ceilingOf, pastSmall } from "./buying-rules";
 import { answerOf, type Answer } from "./answers";
 import { lawRead } from "./can-buy";
 import { findGovernment, getGovernment, peopleIn } from "./directory";
@@ -221,9 +221,11 @@ function localLane(asker: Asker, rules: RuleSet, total: number): Lane {
   const own = rules.limits?.whose === "own" ? rules.limits : null;
   if (own?.closed) return { ...base, spans: [], need: null, asks: own.closed.why, why: own.closed.text, doubt: null, source: { label: `${own.closed.label}, ${own.closed.cite}`, url: own.closed.url, quote: own.closed.quote } };
   const { steps } = ruleSteps(rules);
-  const spans: Span[] = own?.steps.length ? spansOf(own) : steps.map((s) => ({ from: s.from, above: s.above, need: s.kind, label: s.kind === "quotes" && s.assumed ? "Quotes, typical" : s.label }));
+  // A small limit of its own for this thing adds to the general rule: the general one draws the row and speaks above it.
+  const small = Boolean(own?.steps.length && ceilingOf(own).from < rules.bid_threshold);
+  const spans: Span[] = own?.steps.length && !small ? spansOf(own) : steps.map((s) => ({ from: s.from, above: s.above, need: s.kind, label: s.kind === "quotes" && s.assumed ? "Quotes, typical" : s.label }));
   const now = at(spans, total);
-  const step = own?.steps.length ? (stepAt(rules, total) ?? own.steps.at(-1)!) : null;
+  const step = own?.steps.length && !pastSmall(rules, total) ? (stepAt(rules, total) ?? own.steps.at(-1)!) : null;
   const rule = step ? null : ruleAt(rules.policy, now.need === "formal" ? "formal" : now.need === "quotes" ? "quotes" : "discretion", total) ?? (now.need === "none" ? (rules.policy.rules.find((r) => r.kind === "quotes" && r.from === spans[1].from) ?? null) : null);
   const guess = !step && ((rules.assumed?.includes("quotes") && now.need !== "formal") || (rules.assumed?.includes("bid") && now.need === "formal"));
   const text = step?.text ?? (now.need === "none" && rule?.kind === "quotes" ? undefined : rule?.text) ?? (now.need === "none" ? `Quotes start ${spans[1].above ? "above" : "at"} ${usd(spans[1].from)}.` : bandFor(total, rules, false).text);
@@ -245,15 +247,16 @@ function winnerOf(q: { lanes: Lane[]; decides: LaneId[]; asker: Asker; state: st
     return `The grant decides. Without it, ${local.status === "unread" ? "nothing Agora has read" : `${asker.said}`} would ask for ${local.status === "unread" ? "" : "no "}quotes at ${price}.`;
   }
   if (local.status === "unread") {
-    if (decides.includes("state")) return `${state} law decides, as far as Agora has read. The ${kind}'s own rules can still ask for more.${terms}`;
+    if (decides.includes("state")) return `${state} law asks for ${need(st.need ?? settled)} at ${price}. Agora hasn't read the ${kind}'s own rules, and they can ask for more.${terms}`;
     return settled === "none" ? `Nothing read so far asks for quotes at ${price}. The ${kind}'s own rules might.` : `${st.need === "none" ? `${state} law asks for no bid at ${price}` : `Agora found no amount in ${state} law`}, so the ${kind}'s own rules decide. The answer above follows a typical ${kind}.${terms}`;
   }
-  if (decides.length === 2) return `${state} law and ${asker.said} ask for the same thing at ${price}.${terms}`;
+  if (decides.length === 2) return `${state} law and ${asker.said} both ask for ${need(settled)} at ${price}.${terms}`;
   if (decides[0] === "local" && RANK[st.need ?? "none"] > RANK[local.need!]) return `${me}'s own rule is used here. ${state}'s is stricter on paper, so see the note below.${terms}`;
-  if (decides[0] === "local") return `${me} decides. ${st.need === null ? `Agora found no amount in ${state} law.` : `It asks for more than ${state} law does at ${price}, and the stricter rule wins.`}${terms}`;
-  if (decides[0] === "state") return `${state} law decides. It asks for more than ${asker.said} does at ${price}.${terms}`;
+  if (decides[0] === "local") return `${me}'s own rule asks for ${need(local.need!)} at ${price}. ${st.need === null ? `Agora found no amount in ${state} law.` : `${state} law asks for ${need(st.need)}. Both apply, so it takes the stricter of the two.`}${terms}`;
+  if (decides[0] === "state") return `${state} law asks for ${need(st.need!)} at ${price}. ${me} asks for ${need(local.need ?? "none")}. Both apply, so it takes the stricter of the two.${terms}`;
   return `At ${price}, no rule asks for quotes.`;
 }
+const need = (n: Need) => ({ none: "no bid", quotes: "quotes", formal: "a formal bid" })[n];
 const whose = (s: string) => (/ under /.test(s) ? "its" : /s$/i.test(s) ? `${s}'` : `${s}'s`);
 const cap = (s: string) => s.charAt(0).toUpperCase() + s.slice(1);
 
@@ -318,12 +321,12 @@ export interface GridCell {
   span: number;
 }
 export interface Grid {
-  columns: { short: string; full: string }[];
+  columns: { short: string; full: string; from: number; above: boolean; to: number | null; through: boolean }[];
   rows: { id: LaneId | "approver"; name: string; cells: GridCell[] }[];
   /** Steps that come on top of whatever the rows ask for, with the amounts they start and stop at. */
   added: { id: string; layer: "Federal" | "State" | "Local" | "Contract"; label: string; amount: string | null; from: number; to: number | null }[];
   /** All of it, for each stretch: what to do, who says yes, and the added steps that reach some of it. */
-  sum: { amount: string; title: string; approver: string | null; steps: string[] }[];
+  sum: { amount: string; from: number; above: boolean; to: number | null; through: boolean; title: string; approver: string | null; steps: string[] }[];
 }
 /** A line that adds a step to a purchase, whatever the amounts say. Every one is shown: rules pile up, and none drops out
  * because another is stricter. */
@@ -358,7 +361,7 @@ function gridOf(seen: { rung: Rung; lanes: Lane[] }[], coop: boolean, quotesUnre
     return r.from === r.to ? brief(r.from) : `${brief(r.from)} to ${brief(r.to)}`;
   };
   return {
-    columns: seen.map(({ rung }) => ({ full: rungAmount(rung), short: short(rung) })),
+    columns: seen.map(({ rung }) => ({ full: rungAmount(rung), short: short(rung), from: rung.from, above: rung.above, to: rung.to, through: rung.through })),
     rows: [
       { id: "federal", name: "Federal rules", cells: join(seen.map((s) => cell(s, "federal"))) },
       { id: "state", name: seen[0].lanes[1].name, cells: join(seen.map((s) => cell(s, "state"))) },
@@ -368,6 +371,7 @@ function gridOf(seen: { rung: Rung; lanes: Lane[] }[], coop: boolean, quotesUnre
     added,
     sum: rungs.map((r) => ({
       amount: rungAmount(r),
+      from: r.from, above: r.above, to: r.to, through: r.through,
       title: r.title,
       approver: r.approver ? `${r.approver.who}${r.approver.vote ? " votes" : " approves"}` : null,
       steps: added.filter((x) => (r.to === null || x.from < r.to) && (x.to === null || r.from < x.to)).map((x) => x.label),
@@ -377,11 +381,11 @@ function gridOf(seen: { rung: Rung; lanes: Lane[] }[], coop: boolean, quotesUnre
 
 /** What a government can buy at every amount, with nothing in particular in mind: stackOf() at each stretch between the
  * amounts the rules name. A typical figure never appears here. Where a rule isn't read, the stretch says so. */
-export function ladderOf(q: { asker: Asker; grant: boolean; coop: boolean }): Ladder {
-  const { asker, grant, coop } = q;
+export function ladderOf(q: { asker: Asker; grant: boolean; coop: boolean; /** One thing to buy, whose own limits then shape every row. */ item?: string }): Ladder {
+  const { asker, grant, coop, item = "" } = q;
   const row = stateRule(asker.state)!;
   const state = row.state;
-  const see = (total: number) => stackOf({ asker, item: "", total, grant, coop });
+  const see = (total: number) => stackOf({ asker, item, total, grant, coop });
   const first = see(1);
   const policy = heldPolicy({ name: asker.name, state: asker.state });
   const quotesUnread = Boolean(policy && !policy.rules.some((r) => r.kind === "quotes" && r.from !== null));
@@ -407,7 +411,7 @@ export function ladderOf(q: { asker: Asker; grant: boolean; coop: boolean }): La
   });
   // Every added step, looked for in each stretch and just past each amount one of them names.
   const papers = [...(policy?.rules ?? []), ...(STATE_LAW[asker.state] ?? [])].filter((r) => r.kind === "paperwork");
-  const extras = limitsFor({ state: asker.state, name: asker.name, entity: asker.entity, population: asker.population ?? null }, "")?.also ?? [];
+  const extras = limitsFor({ state: asker.state, name: asker.name, entity: asker.entity, population: asker.population ?? null }, item)?.also ?? [];
   const looks = [...rungs.map((r) => (r.to === null ? r.from * 2 || 1 : (r.from + r.to) / 2)), ...papers.map((r) => (r.from ?? 0) + 1), ...extras.map((x) => (x.amount?.from ?? 0) + 1)];
   const steps = new Map<string, Grid["added"][number]>();
   for (const total of new Set(looks)) {
@@ -430,6 +434,9 @@ export function ladderOf(q: { asker: Asker; grant: boolean; coop: boolean }): La
   const silent = !asker.read && first.lanes[1].status === "silent";
   return { asker, state, rungs, doubt: shared, lanes: first.lanes, grid: gridOf(seen, coop, quotesUnread, [...steps.values()], rungs), research: silent ? { quotes: plainFlags(row.quotes), formal_bid: plainFlags(row.formal_bid), source: plainFlags(row.threshold_source) } : null, coop: coop ? see(1_000_000).map.lines.filter((l) => /coop/.test(l.id) && (l.layer === "agency" || l.layer === "state")) : [], ...head, missing: [...(policy ? policy.missing : [`${cap(whose(asker.said))} own purchasing rules: where quotes and bids start, and who approves.`]), ...(policy && gap && !coop ? [gap.to === null ? "Who approves a purchase, at any amount." : `Who approves a purchase ${gap.through ? "of" : "under"} ${usd(gap.to)}${gap.through ? " or less" : ""}.`] : [])] };
 }
+
+/** Whether an amount falls inside a stretch. */
+export const holds = (r: Pick<Rung, "from" | "above" | "to" | "through">, n: number) => (r.above ? n > r.from : n >= r.from) && (r.to === null || (r.through ? n <= r.to : n < r.to));
 
 /** "Up to $3,000", "Over $3,000, up to $100,000", "$50,000 or more". */
 export function rungAmount(r: Pick<Rung, "from" | "above" | "to" | "through">): string {

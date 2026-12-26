@@ -187,6 +187,9 @@ function withLimits(rules: RuleSet, limits: ItemLimits | null): RuleSet {
   if (!limits || rules.basis === "agency" || rules.basis === "demo" || (rules.basis === "read") !== (limits.whose === "own")) return rules;
   if (!limits.steps.length) return { ...rules, limits };
   const bid = ceilingOf(limits);
+  // An agency's own limit that stops at or before its line for quotes only says what needs none. Above it the general rule
+  // carries on, so Dallas's $3,000 service order for repairs doesn't send a $60,000 repair to a formal bid.
+  if (limits.whose === "own" && bid.from <= rules.quote_threshold) return { ...rules, limits };
   const free = edge(freeUpTo(limits.steps));
   const quotes = limits.whose === "law" && free.from > TYPICAL.quote_threshold ? { from: Math.min(TYPICAL.quote_threshold, bid.from), above: false } : free.from >= bid.from ? bid : free;
   return { ...rules, limits, quick_buy_limit: quotes.from, quote_threshold: quotes.from, bid_threshold: bid.from, above: { quotes: quotes.above, bid: bid.above }, assumed: [] };
@@ -265,6 +268,9 @@ export function stepAt(rules: RuleSet, total: number | null): LimitStep | null {
 /** Whether nobody has read how many quotes this amount takes, so a typical number stands in. */
 export const countUnread = (rules: RuleSet, total: number | null) => (rules.limits?.steps.length ? stepAt(rules, total)?.quotes === "some" : Boolean(rules.policy && rules.assumed?.includes("count")));
 
+/** Past an agency's own small limit for this thing, where its general rule carries on (see withLimits). */
+export const pastSmall = (rules: RuleSet, total: number | null) => Boolean(rules.limits?.whose === "own" && rules.limits.steps.length && ceilingOf(rules.limits).from < rules.bid_threshold && !stepAt(rules, total));
+
 /** The band by the limits on file for this thing. */
 function stepBand(total: number, rules: RuleSet): BandRule {
   const { above, approvers } = rules;
@@ -296,7 +302,7 @@ function writtenBand(total: number, rules: RuleSet, onContract: boolean): BandRu
 export function bandFor(total: number | null, given: RuleSet, onContract: boolean): BandRule {
   // A contract someone has bid already meets the state's bidding rule, so an order under one keeps the typical bands.
   const rules: RuleSet = onContract && given.basis === "typical" && given.limits ? { ...given, ...TYPICAL, above: undefined, limits: undefined } : given;
-  if (rules.limits?.steps.length && total !== null && !onContract) return stepBand(total, rules);
+  if (rules.limits?.steps.length && total !== null && !onContract && !pastSmall(rules, total)) return stepBand(total, rules);
   if (rules.limits?.steps.length && total === null && rules.basis === "typical")
     return { band: "quote_first", text: `The total decides. ${rules.limits.name} takes a formal bid at ${fromPhrase(rules.bid_threshold, rules.above?.bid)}, and the government's own rules may ask for quotes or a bid sooner.`, approver: rules.approvers.quotes };
   if (rules.policy && total !== null) return writtenBand(total, rules, onContract);

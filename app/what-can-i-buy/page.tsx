@@ -6,14 +6,20 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { AgencyShared } from "@/components/AgencyShared";
 import { AgencyBox, KeepAgency } from "@/components/AgencyBox";
+import { AskBox, ReadOnce } from "@/components/AskBox";
 import { BuyLadder } from "@/components/BuyLadder";
 import { RuleStack } from "@/components/RuleStack";
-import { govSlug, routesOf } from "@/lib/buy-routes";
+import { ByAmount, NextStep, Understood, WaysToGet, type Choice } from "@/components/WaysToGet";
+import { askOnFile, asTyped, canRead, itemFor } from "@/lib/ask-read";
+import { govSlug, routesOf, waysFor } from "@/lib/buy-routes";
+import { canBuy } from "@/lib/can-buy";
+import { getDb } from "@/lib/db";
 import { agenciesIn, METROS, metroOf, readIn } from "@/lib/metros";
 import { askerFor, askerOf, askersIn, ladderOf, stackOf, type Asker } from "@/lib/rule-lanes";
 import { savedAgency } from "@/lib/session";
 import { allStateRules, stateRule } from "@/lib/state-rules";
 import { dollars } from "@/lib/state-words";
+import { bracketsOf, nextStep, waysToGet, type Bracket } from "@/lib/ways-to-get";
 
 export const metadata: Metadata = {
   title: "What can I buy? · Agora",
@@ -52,19 +58,36 @@ export default async function BuyPage({ searchParams }: { searchParams: Search }
   const looked = askerOf(one(q.who));
   const asker = looked ?? mine;
   const own = Boolean(asker && (!looked || looked.key === mine?.key));
-  const item = one(q.item).trim().slice(0, 80);
-  const total = dollars(one(q.cost).slice(0, 14)) || null;
-  const grant = one(q.grant) === "1";
+  // A request in the person's own words, or an item named outright. The reading comes from file: this page never calls the model.
+  const said = one(q.ask).trim().slice(0, 300);
+  const ask = said ? ((await askOnFile(said)) ?? asTyped(said)) : null;
+  const at = Math.min(Math.max(Math.trunc(Number(one(q.pick))) || 0, 0), Math.max(0, (ask?.readings.length ?? 1) - 1));
+  const reading = ask?.readings[at] ?? null;
+  const item = reading ? itemFor(reading) : one(q.item).trim().slice(0, 80);
+  const total = dollars(one(q.cost).slice(0, 14)) || (ask?.amount ?? null);
+  const grant = q.grant === undefined ? Boolean(ask?.grant) : one(q.grant) === "1";
   const coop = one(q.coop) === "1";
   const via = coop ? one(q.via).slice(0, 40) : "";
   const who = own ? undefined : asker?.key;
-  const flags = { ...(grant ? { grant: "1" } : {}), ...(coop ? { coop: "1" } : {}) };
-  const here = { who, ...(item && total ? { item, cost: String(total) } : {}), ...flags };
+  // Said to be a grant in the request itself, so taking it away has to be said too.
+  const flags = { ...(grant ? { grant: "1" } : ask?.grant ? { grant: "0" } : {}), ...(coop ? { coop: "1" } : {}) };
+  const what: Record<string, string> = ask ? { ask: said, ...(at ? { pick: String(at) } : {}) } : item ? { item } : {};
+  const here = { who, ...(item && total ? { ...what, cost: String(total) } : {}), ...flags };
   const viaHref = (id: string | null) => href({ ...here, via: id ?? undefined });
-  const swap = { grantHref: href({ ...here, grant: grant ? undefined : "1" }), coopHref: href({ ...here, coop: coop ? undefined : "1" }) };
+  const swap = { grantHref: href({ ...here, grant: grant ? (ask?.grant ? "0" : undefined) : "1" }), coopHref: href({ ...here, coop: coop ? undefined : "1" }) };
   const metro = METROS.find((m) => m.id === one(q.metro)) ?? (asker ? metroOf(asker.state, asker.name) : null) ?? METROS[0];
   const savedAs = saved ? `${saved.name}, ${saved.state}` : null;
   const one_purchase = asker && item && total ? { item, total } : null;
+  const open = asker && item ? asker : null;
+  const ways = open ? await waysToGet(getDb(), { asker: open, item, words: reading ? [reading.item, ...reading.words] : [], total, grant }) : null;
+  const stack = open && total ? stackOf({ asker: open, item, total, grant, coop, via }) : null;
+  const emergency = open && ask?.urgent ? canBuy({ who: { state: open.state, name: open.name, entity: open.entity, population: open.population ?? null }, item, amount: total ? { amount: total } : null, money: grant ? "federal" : "local", by: "open", claim: "emergency" }).answer : null;
+  const law = open && emergency ? (waysFor({ state: open.state, name: open.name, entity: open.entity, population: open.population ?? null }, item, total).fits.find((f) => f.path === "emergency" && f.quote) ?? null) : null;
+  const rulesHref = `${PATH}/rules${who ? `?who=${encodeURIComponent(who)}` : ""}`;
+  // Each reading worked out by the same rules. The page asks which one is meant only when they end differently.
+  const seen = open && ask ? ask.readings.map((r) => ({ r, ends: total ? endsAt(open, itemFor(r), total, grant) : bracketsOf(open, itemFor(r), grant) })) : [];
+  const differ = new Set(seen.map((s) => JSON.stringify(s.ends.map((b) => [b.amount, b.word, b.title])))).size > 1;
+  const choices: Choice[] = seen.map(({ r, ends }, i) => ({ label: r.label, href: href({ who, ask: said, pick: i ? String(i) : undefined, cost: one(q.cost) || undefined, ...flags }), on: i === at, ends: inShort(ends) }));
 
   return (
     <div className="mx-auto max-w-4xl space-y-9 pb-12">
@@ -94,27 +117,56 @@ export default async function BuyPage({ searchParams }: { searchParams: Search }
         )}
       </header>
 
-      {asker && one_purchase && (
+      {asker && <AskBox text={said} keep={{ ...(who ? { who } : {}) }} examples={!item} />}
+      {ask && canRead() && !ask.read && <ReadOnce text={said} />}
+      {ask && open && <Understood ask={ask} choices={choices} differ={differ} />}
+
+      {open && ways && !total && (
+        <>
+          {emergency && emergency.word !== "No" && (
+            <section data-urgent className="border-l-4 border-primary bg-white px-4 py-4 sm:px-5">
+              <h2 className="text-body-md font-bold text-ink">If it can&apos;t wait, call purchasing today</h2>
+              <p className="mt-1 max-w-[62ch] text-body-sm text-ink">The law has a route for real emergencies. It takes these steps:</p>
+              <ol className="mt-2 max-w-[62ch] list-decimal space-y-1 pl-5 text-ui-xs leading-relaxed text-ink">
+                {emergency.needs.map((n) => (
+                  <li key={n}>{n}</li>
+                ))}
+              </ol>
+              {law && (
+                <p className="mt-3 max-w-[62ch] text-ui-xs leading-relaxed text-ink">
+                  The law&apos;s words: &ldquo;{law.quote}&rdquo;{" "}
+                  <a href={law.source.url} target="_blank" rel="noreferrer" className={link}>
+                    {law.cite}
+                  </a>
+                </p>
+              )}
+            </section>
+          )}
+          <ByAmount said={open.said} item={reading ? reading.item : item} keep={Object.fromEntries(Object.entries({ who, ...what, ...flags }).filter((e): e is [string, string] => Boolean(e[1])))} rows={bracketsOf(open, item, grant).map((b) => ({ ...b, href: href({ who, ...what, cost: String(b.at), ...flags }) }))} />
+          <WaysToGet ways={ways} said={open.said} named={open.named} />
+        </>
+      )}
+
+      {asker && one_purchase && stack && ways && (
         <>
           <p className="text-ui-xs">
             <Link href={href({ who, ...flags })} className={link}>
               See everything {asker.said} can buy
             </Link>
           </p>
-          <RuleStack stack={stackOf({ asker, ...one_purchase, grant, coop, via })} {...one_purchase} grant={grant} coop={coop} {...swap} viaHref={viaHref} />
+          <RuleStack stack={stack} grid={ladderOf({ asker, item, grant, coop }).grid} rulesHref={rulesHref} next={coop ? undefined : <NextStep step={nextStep(stack, ways, { urgent: ask?.urgent, emergency })} />} ways={<WaysToGet ways={ways} said={asker.said} named={asker.named} />} {...one_purchase} grant={grant} coop={coop} {...swap} viaHref={viaHref} />
         </>
       )}
-      {asker && !one_purchase && (
-        <BuyLadder ladder={ladderOf({ asker, grant, coop })} grant={grant} coop={coop} {...swap} rulesHref={`${PATH}/rules${who ? `?who=${encodeURIComponent(who)}` : ""}`} keep={!own && asker.named ? <KeepAgency buyer={{ name: asker.name, state: asker.state, entity_type: asker.entity, population: null, ...(asker.key.startsWith("gov_") ? { directory_id: asker.key } : {}) }} /> : undefined} />
+      {asker && !item && (
+        <BuyLadder ladder={ladderOf({ asker, grant, coop })} grant={grant} coop={coop} {...swap} rulesHref={rulesHref} keep={!own && asker.named ? <KeepAgency buyer={{ name: asker.name, state: asker.state, entity_type: asker.entity, population: null, ...(asker.key.startsWith("gov_") ? { directory_id: asker.key } : {}) }} /> : undefined} />
       )}
 
-      {asker?.named && !one_purchase && <AgencyShared who={{ name: asker.name, state: asker.state, entity: asker.entity }} said={asker.said} />}
+      {asker?.named && !item && <AgencyShared who={{ name: asker.name, state: asker.state, entity: asker.entity }} said={asker.said} />}
 
       {asker && (
-        <section id="check" className="scroll-mt-20">
-          <h2 className={h2}>Check one purchase</h2>
-          <p className="mt-1 max-w-[62ch] text-body-sm text-base-darker">What it is can change the answer, not only what it costs.</p>
-          <form action={PATH} data-buy-form className="mt-3 grid gap-4 border border-base-light bg-white p-4 sm:grid-cols-2 sm:p-6">
+        <details id="check" className="scroll-mt-20 border border-base-light bg-white px-4 sm:px-5">
+          <summary className="flex min-h-[52px] cursor-pointer items-center text-body-sm font-bold text-ink">Enter the item, the amount and who pays yourself</summary>
+          <form action={PATH} data-buy-form className="grid gap-4 pb-5 sm:grid-cols-2">
             {who && <input type="hidden" name="who" value={who} />}
             <div>
               <label htmlFor="buy-item" className={label}>
@@ -138,10 +190,10 @@ export default async function BuyPage({ searchParams }: { searchParams: Search }
               Can we buy it?
             </button>
           </form>
-        </section>
+        </details>
       )}
 
-      {asker && !one_purchase && <ByName asker={asker} />}
+      {asker && !item && <ByName asker={asker} />}
 
       <section id="browse" className="scroll-mt-20">
         <h2 className={h2}>{asker ? "Other agencies" : "Or look around"}</h2>
@@ -208,6 +260,20 @@ export default async function BuyPage({ searchParams }: { searchParams: Search }
       </p>
     </div>
   );
+}
+
+/** "Three quotes", or with no price yet "One fair price up to $3,000, then three quotes, then a formal bid". */
+function inShort(ends: Bracket[]): string {
+  const titles = ends.map((b) => b.title).filter((t, i, all) => t !== all[i - 1]);
+  if (ends.length === 1) return `${ends[0].word}. ${titles[0]}`;
+  const [first, ...rest] = titles;
+  return [`${first} ${ends[titles.length === ends.length ? 0 : ends.findLastIndex((b, i) => ends.slice(0, i + 1).every((x) => x.title === first))].amount.replace(/^U/, "u")}`, ...rest.map((t) => t.charAt(0).toLowerCase() + t.slice(1))].join(", then ");
+}
+
+/** One amount, in the same shape as bracketsOf(). */
+function endsAt(asker: Asker, item: string, total: number, grant: boolean): Bracket[] {
+  const s = stackOf({ asker, item, total, grant, coop: false });
+  return [{ amount: "", at: total, title: s.answer.guess ? "Ask whether quotes are needed" : s.takes.title, word: s.answer.word, approver: s.map.approver }];
 }
 
 /** A metro's agencies: the ones whose own rules are read, the largest that aren't, and all of them in a list. */

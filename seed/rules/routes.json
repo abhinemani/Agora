@@ -15865,6 +15865,105 @@
    "asks": null
   },
   {
+   "id": "pasad-emergency",
+   "state": "CA",
+   "gov": "City of Pasadena",
+   "entity": null,
+   "use": "rule",
+   "path": "emergency",
+   "name": "Emergencies, City of Pasadena",
+   "covers": "Pasadena can buy without bids at any price in an actual emergency.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "File a full report with the city manager, and with the City Council over $250,000.",
+     "quote": "where the expenditure exceeds $250,000, with the city council",
+     "cite": "Municipal Code § 4.08.150"
+    }
+   ],
+   "limits": [],
+   "approver": {
+    "text": "The finance director, with the city manager’s approval.",
+    "quote": "the director of finance or his authorized representative with the approval of the",
+    "cite": "Municipal Code § 4.08.150"
+   },
+   "papers": [],
+   "quote": "may secure without competitive bidding, at the lowest obtainable price",
+   "cite": "Municipal Code § 4.08.150",
+   "source": {
+    "label": "Pasadena Ordinance 7428",
+    "url": "https://www.cityofpasadena.net/public-notices/wp-content/uploads/sites/16/2024-07-15-ORDINANCE-7428.pdf",
+    "dated": null
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "pasad-government",
+   "state": "CA",
+   "gov": "City of Pasadena",
+   "entity": null,
+   "use": "rule",
+   "path": "interlocal",
+   "name": "From another government, City of Pasadena",
+   "covers": "Pasadena doesn’t need a competition for a contract with another government.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "The finance director or purchasing administrator finds that it fits.",
+    "quote": "upon a determination by the director of finance or purchasing administrator that the facts",
+    "cite": "Municipal Code § 4.08.049(A)"
+   },
+   "papers": [],
+   "quote": "Contracts with other governmental entities.",
+   "cite": "Municipal Code § 4.08.049(A)(3)",
+   "source": {
+    "label": "Pasadena Ordinance 7428",
+    "url": "https://www.cityofpasadena.net/public-notices/wp-content/uploads/sites/16/2024-07-15-ORDINANCE-7428.pdf",
+    "dated": null
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "pasad-direct",
+   "state": "CA",
+   "gov": "City of Pasadena",
+   "entity": null,
+   "use": "rule",
+   "path": "special",
+   "name": "A direct award in the city’s best interest, City of Pasadena",
+   "covers": "Pasadena can award a contract directly when that serves the city best.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": "Only where the city finds that a direct award serves it best",
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "The City Council or the city manager, by whose contract it is.",
+    "quote": "and the city manager shall have the authority for all contracts authorized by",
+    "cite": "Municipal Code § 4.08.049(B)"
+   },
+   "papers": [],
+   "quote": "determination is made that the best interests of the city are served by a direct award of a",
+   "cite": "Municipal Code § 4.08.049(B)",
+   "source": {
+    "label": "Pasadena Ordinance 7428",
+    "url": "https://www.cityofpasadena.net/public-notices/wp-content/uploads/sites/16/2024-07-15-ORDINANCE-7428.pdf",
+    "dated": null
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
    "id": "den-g-pcard",
    "state": "CO",
    "gov": "City and County of Denver",
@@ -26406,6 +26505,190 @@
    "asks": null
   },
   {
+   "id": "sosub-contract",
+   "state": "CO",
+   "gov": "South Suburban Park and Recreation District",
+   "entity": null,
+   "use": "rule",
+   "path": "state",
+   "name": "State contracts and government agreements, South Suburban Park and Recreation District",
+   "covers": "The district doesn’t need bids for state contracts or agreements with other governments.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Write the reason on the payment request.",
+     "quote": "justifications must be documented on the Request to Pay (RTP)",
+     "cite": "Budget 2027, Sole Source or No Bid Exclusions"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "State contracts or intergovernmental agreements.",
+   "cite": "Budget 2027, Sole Source or No Bid Exclusions",
+   "source": {
+    "label": "South Suburban Parks and Recreation 2027 budget, purchasing rules",
+    "url": "https://www.ssprd.org/Portals/0/Accounting/2027-Budget.pdf",
+    "dated": "2027"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "sosub-professional",
+   "state": "CO",
+   "gov": "South Suburban Park and Recreation District",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Professional services, South Suburban Park and Recreation District",
+   "covers": "The district doesn’t need bids for professionals such as lawyers, auditors, engineers and architects.",
+   "things": [
+    "attorney",
+    "auditor",
+    "engineer",
+    "architect",
+    "planner",
+    "consultant",
+    "financial advisor"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Write the reason on the payment request.",
+     "quote": "justifications must be documented on the Request to Pay (RTP)",
+     "cite": "Budget 2027, Sole Source or No Bid Exclusions"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Professional services requiring specialized expertise, judgment, or licensure, such as legal, audit, engineering, architectural, planning, consulting, or financial advisory services.",
+   "cite": "Budget 2027, Sole Source or No Bid Exclusions",
+   "source": {
+    "label": "South Suburban Parks and Recreation 2027 budget, purchasing rules",
+    "url": "https://www.ssprd.org/Portals/0/Accounting/2027-Budget.pdf",
+    "dated": "2027"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "sosub-software",
+   "state": "CO",
+   "gov": "South Suburban Park and Recreation District",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Software subscriptions and matching systems, South Suburban Park and Recreation District",
+   "covers": "The district doesn’t need bids for software subscriptions, proprietary systems or upkeep that fits what it has.",
+   "things": [
+    "software subscription",
+    "software license renewal",
+    "software maintenance"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Write the reason on the payment request.",
+     "quote": "justifications must be documented on the Request to Pay (RTP)",
+     "cite": "Budget 2027, Sole Source or No Bid Exclusions"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Software subscriptions, proprietary systems, maintenance agreements, or equipment compatible with existing District infrastructure.",
+   "cite": "Budget 2027, Sole Source or No Bid Exclusions",
+   "source": {
+    "label": "South Suburban Parks and Recreation 2027 budget, purchasing rules",
+    "url": "https://www.ssprd.org/Portals/0/Accounting/2027-Budget.pdf",
+    "dated": "2027"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "sosub-insurance",
+   "state": "CO",
+   "gov": "South Suburban Park and Recreation District",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Insurance, South Suburban Park and Recreation District",
+   "covers": "The district doesn’t need bids for insurance and employee benefits.",
+   "things": [
+    "insurance",
+    "employee benefits"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Write the reason on the payment request.",
+     "quote": "justifications must be documented on the Request to Pay (RTP)",
+     "cite": "Budget 2027, Sole Source or No Bid Exclusions"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Insurance coverage, employee benefits, and related brokerage services.",
+   "cite": "Budget 2027, Sole Source or No Bid Exclusions",
+   "source": {
+    "label": "South Suburban Parks and Recreation 2027 budget, purchasing rules",
+    "url": "https://www.ssprd.org/Portals/0/Accounting/2027-Budget.pdf",
+    "dated": "2027"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "sosub-emergency",
+   "state": "CO",
+   "gov": "South Suburban Park and Recreation District",
+   "entity": null,
+   "use": "rule",
+   "path": "emergency",
+   "name": "Emergencies, South Suburban Park and Recreation District",
+   "covers": "The district can buy without bids to protect health, safety, property or essential operations.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Write the reason on the payment request.",
+     "quote": "justifications must be documented on the Request to Pay (RTP)",
+     "cite": "Budget 2027, Sole Source or No Bid Exclusions"
+    }
+   ],
+   "limits": [],
+   "approver": {
+    "text": "The executive director or a designee decides it is an emergency.",
+    "quote": "If the Executive Director, or his designee, determines that an emergency exists",
+    "cite": "Budget 2027, Emergency Purchasing Procedures"
+   },
+   "papers": [],
+   "quote": "Emergency purchases necessary to protect public health, safety, property, or essential operations.",
+   "cite": "Budget 2027, Sole Source or No Bid Exclusions",
+   "source": {
+    "label": "South Suburban Parks and Recreation 2027 budget, purchasing rules",
+    "url": "https://www.ssprd.org/Portals/0/Accounting/2027-Budget.pdf",
+    "dated": "2027"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
    "id": "ct-small",
    "state": "CT",
    "gov": null,
@@ -32620,6 +32903,37 @@
    },
    "how": "official",
    "asks": "Did the co-op buy by the federal rules in 2 CFR part 200?"
+  },
+  {
+   "id": "pbsch-piggyback",
+   "state": "FL",
+   "gov": "School District of Palm Beach County",
+   "entity": null,
+   "use": "rule",
+   "path": "piggyback",
+   "name": "Another agency’s contract, School District of Palm Beach County",
+   "covers": "The district can use another agency’s contract instead of its own solicitation.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "Purchasing staff decide.",
+    "quote": "Purchasing staff may determine availability of an alternate source contract (piggyback)",
+    "cite": "Purchasing Manual, chapter 3"
+   },
+   "papers": [],
+   "quote": "to utilize in lieu of performing the competitive solicitation by the District if in the best interest of the District",
+   "cite": "Purchasing Manual, chapter 3",
+   "source": {
+    "label": "School District of Palm Beach County Purchasing Manual, chapter 3",
+    "url": "https://resources.finalsite.net/images/v1782902760/palmbeachschoolsorg/ur5iuclqusjvxnzsyeph/Chapter3requirementsthresholds.pdf",
+    "dated": "June 29, 2026"
+   },
+   "how": "official",
+   "asks": null
   },
   {
    "id": "ga-change",
@@ -94945,6 +95259,338 @@
     "label": "San Jacinto College Procedure III.3007.D.a, Bidding",
     "url": "https://accessibilityapp.sanjac.edu/about/policies-procedures/III-3007-D-a-Bidding.pdf",
     "dated": "November 12, 2025"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "sjrap-sole",
+   "state": "TX",
+   "gov": "San Jacinto River Authority",
+   "entity": null,
+   "use": "rule",
+   "path": "sole_source",
+   "name": "Only one supplier, San Jacinto River Authority",
+   "covers": "The authority doesn’t have to compete something with one source, or that must match equipment it has.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Follow the general manager’s review steps.",
+     "quote": "The General Manager shall develop and implement a procedure for reviewing and approving any justification for sole source or single source procurement",
+     "cite": "Procurement Policy, Exemptions from Competitive Procurement"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "purchases for which a specific single source is required to maintain compatibility or standardization with existing equipment or systems",
+   "cite": "Procurement Policy, Exemptions from Competitive Procurement",
+   "source": {
+    "label": "San Jacinto River Authority Procurement Policy",
+    "url": "https://www.sjra.net/wp-content/uploads/2026/06/Procurement-Policy-Resolution-2026-R-02.pdf",
+    "dated": "February 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "sjrap-coop",
+   "state": "TX",
+   "gov": "San Jacinto River Authority",
+   "entity": null,
+   "use": "rule",
+   "path": "coop",
+   "name": "Co-op contracts, San Jacinto River Authority",
+   "covers": "The authority can use an approved co-op or agreement with another government to meet its bidding rule.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The agreement or co-op is approved.",
+     "quote": "under an approved interlocal agreement or cooperative purchasing program",
+     "cite": "Procurement Policy, Exemptions from Competitive Procurement"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Purchases of goods or services under an approved interlocal agreement or cooperative purchasing program",
+   "cite": "Procurement Policy, Exemptions from Competitive Procurement",
+   "source": {
+    "label": "San Jacinto River Authority Procurement Policy",
+    "url": "https://www.sjra.net/wp-content/uploads/2026/06/Procurement-Policy-Resolution-2026-R-02.pdf",
+    "dated": "February 26, 2026"
+   },
+   "how": "official",
+   "asks": "Has the authority approved this co-op?"
+  },
+  {
+   "id": "sjrap-security",
+   "state": "TX",
+   "gov": "San Jacinto River Authority",
+   "entity": null,
+   "use": "rule",
+   "path": "exempt",
+   "name": "Security and surveillance, San Jacinto River Authority",
+   "covers": "The authority can buy security or surveillance systems for its facilities without competing them.",
+   "things": [
+    "security cameras",
+    "security system",
+    "surveillance"
+   ],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The general manager finds that competing it would put safety at risk.",
+     "quote": "if the General Manager finds that doing so would compromise the safety and security of Authority facilities or residents",
+     "cite": "Procurement Policy, Exemptions from Competitive Procurement"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "is exempt from competitive solicitation, if the General Manager finds that doing so would compromise the safety and security of Authority facilities or residents",
+   "cite": "Procurement Policy, Exemptions from Competitive Procurement",
+   "source": {
+    "label": "San Jacinto River Authority Procurement Policy",
+    "url": "https://www.sjra.net/wp-content/uploads/2026/06/Procurement-Policy-Resolution-2026-R-02.pdf",
+    "dated": "February 26, 2026"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "garli-sole",
+   "state": "TX",
+   "gov": "Garland Independent School District",
+   "entity": null,
+   "use": "rule",
+   "path": "sole_source",
+   "name": "Only one supplier, Garland ISD",
+   "covers": "Garland ISD can skip the usual methods for a patented item, a book, a utility or a captive part.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Send purchasing the sole source form and wait for its answer.",
+     "quote": "Submit a completed Sole Source Determination Form to the Purchasing Department",
+     "cite": "Section 10, Sole Source"
+    },
+    {
+     "text": "With federal money, the Texas Education Agency approves.",
+     "quote": "Requests for sole source determination shall be submitted to the Texas Education Agency (TEA) for approval",
+     "cite": "Section 10, Sole Source"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "an item for which competition is precluded because of a patent, copyright, secret process, or monopoly",
+   "cite": "Section 10, Sole Source",
+   "source": {
+    "label": "Garland ISD Accounting Procedures, section 10",
+    "url": "https://garlandisd.net/media/17868/download",
+    "dated": "July 13, 2023"
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "camer-sole",
+   "state": "TX",
+   "gov": "Cameron County",
+   "entity": null,
+   "use": "rule",
+   "path": "sole_source",
+   "name": "Only one supplier, with federal money, Cameron County",
+   "covers": "Cameron County can buy from a sole source with signed letters from the department, the vendor and purchasing.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": "Written for purchases with federal money",
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "From $15,000, commissioners court approves.",
+    "quote": "Commissioners Court approval required",
+    "cite": "Purchasing Manual § 12"
+   },
+   "papers": [],
+   "quote": "under $15,000 Sole Source letter Department Head, Vendor, Purchasing Agent.",
+   "cite": "Purchasing Manual § 12",
+   "source": {
+    "label": "Cameron County Purchasing Manual, section XII, federal funding",
+    "url": "https://cameroncountytx.gov/wp-content/uploads/2022/10/12-Procurement-Subject-to-Federal-Funding-Revised.pdf",
+    "dated": null
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "camer-emergency",
+   "state": "TX",
+   "gov": "Cameron County",
+   "entity": null,
+   "use": "rule",
+   "path": "emergency",
+   "name": "Emergencies, with federal money, Cameron County",
+   "covers": "Cameron County can buy fast to stop a health or safety problem from growing.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": "Written for purchases with federal money",
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "Over $15,000, commissioners court approves or ratifies it.",
+    "quote": "Emergency Purchases over $15,000 requires Commissioners Court approval/ratification",
+    "cite": "Purchasing Manual § 12"
+   },
+   "papers": [],
+   "quote": "whenever time is crucial in preventing an escalating health and safety concern",
+   "cite": "Purchasing Manual § 12",
+   "source": {
+    "label": "Cameron County Purchasing Manual, section XII, federal funding",
+    "url": "https://cameroncountytx.gov/wp-content/uploads/2022/10/12-Procurement-Subject-to-Federal-Funding-Revised.pdf",
+    "dated": null
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "collg-emergency",
+   "state": "TX",
+   "gov": "City of College Station",
+   "entity": null,
+   "use": "rule",
+   "path": "emergency",
+   "name": "Emergencies, City of College Station",
+   "covers": "College Station’s emergency purchases are exempt from its standard steps if they fit the state’s exemption.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Emergency purchases are exempt from standard purchasing procedures",
+   "cite": "Purchasing Manual, Definitions",
+   "source": {
+    "label": "City of College Station Purchasing Manual",
+    "url": "https://www.cstx.gov/media/g24eth3y/purchasing-manual.pdf",
+    "dated": null
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "collg-coop",
+   "state": "TX",
+   "gov": "City of College Station",
+   "entity": null,
+   "use": "rule",
+   "path": "coop",
+   "name": "Co-op contracts, City of College Station",
+   "covers": "College Station can use co-ops such as OMNIA Partners, BuyBoard, H-GAC and the state’s contracts.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The City Council approved the agreement with that co-op.",
+     "quote": "The City Council must approve the interlocal agreement authorizing the City’s use of these contracts",
+     "cite": "Purchasing Manual, chapter 18"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "The City Council must approve the interlocal agreement authorizing the City’s use of these contracts",
+   "cite": "Purchasing Manual, chapter 18",
+   "source": {
+    "label": "City of College Station Purchasing Manual",
+    "url": "https://www.cstx.gov/media/g24eth3y/purchasing-manual.pdf",
+    "dated": null
+   },
+   "how": "official",
+   "asks": "Has the City Council approved this co-op?"
+  },
+  {
+   "id": "collg-sole",
+   "state": "TX",
+   "gov": "City of College Station",
+   "entity": null,
+   "use": "rule",
+   "path": "sole_source",
+   "name": "Only one supplier, City of College Station",
+   "covers": "College Station can buy from the only source when that is well documented.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": {
+    "text": "The department director, then the purchasing manager.",
+    "quote": "approved by the Department’s Director, and forwarded to the Purchasing Manager for review and approval",
+    "cite": "Purchasing Manual, Sole Source"
+   },
+   "papers": [],
+   "quote": "approved by the Department’s Director, and forwarded to the Purchasing Manager for review and approval",
+   "cite": "Purchasing Manual, Sole Source",
+   "source": {
+    "label": "City of College Station Purchasing Manual",
+    "url": "https://www.cstx.gov/media/g24eth3y/purchasing-manual.pdf",
+    "dated": null
+   },
+   "how": "official",
+   "asks": null
+  },
+  {
+   "id": "fbctm-emergency",
+   "state": "TX",
+   "gov": "Fort Bend County",
+   "entity": null,
+   "use": "rule",
+   "path": "emergency",
+   "name": "Rush and emergency orders, Fort Bend County",
+   "covers": "Fort Bend County can use an expedited order when equipment is down or public health, safety or welfare is at extreme risk.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Tell purchasing why it is urgent and ask for an order number.",
+     "quote": "using Office will notify Purchasing of the nature of the urgency",
+     "cite": "Purchasing Manual § 5.3.2"
+    },
+    {
+     "text": "If purchasing is closed, contact it the next working day.",
+     "quote": "Contact Purchasing the next working day to obtain a",
+     "cite": "Purchasing Manual § 5.3.3"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "also be used for extreme emergency cases involving public health, safety,",
+   "cite": "Purchasing Manual § 5.3.1",
+   "source": {
+    "label": "Fort Bend County Purchasing Manual",
+    "url": "https://agendalink.fortbendcountytx.gov/docs/2021/CCTR/20210706_3518/46148%5Fpurchasing%5Fmanual%2E7%2E6%2E21%2Epdf",
+    "dated": "July 6, 2021"
    },
    "how": "official",
    "asks": null

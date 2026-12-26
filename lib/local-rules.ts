@@ -227,12 +227,14 @@ export const LOCAL_POLICIES: LocalPolicy[] = [
 /** A state rule, for the governments it covers. */
 export interface StateLaw extends PolicyRule {
   entities: EntityType[] | null;
+  /** The figure in force until a date, for a purchase made before it. */
+  before?: { until: string; from: number; text: string };
 }
 
 export const STATE_LAW: Record<string, StateLaw[]> = {
   TX: [
-    { id: "tx-formal-city", kind: "formal", entities: ["municipality"], from: 100_000, above: true, text: "Texas requires a city to take competitive bids above $100,000. It was $50,000 until September 1, 2025.", quote: "Before a municipality may enter into a contract that requires an expenditure of more than $100,000 from one or more municipal funds", source: TX_252 },
-    { id: "tx-formal-county", kind: "formal", entities: ["county"], from: 100_000, above: true, text: "Texas requires a county to take competitive bids above $100,000. It was $50,000 until September 1, 2025.", quote: "Before a county may purchase one or more items under a contract that will require an expenditure exceeding $100,000", source: TX_262 },
+    { id: "tx-formal-city", kind: "formal", entities: ["municipality"], from: 100_000, above: true, text: "Texas requires a city to take competitive bids above $100,000. It was $50,000 until September 1, 2025.", before: { until: "2025-08-31", from: 50_000, text: "Texas required a city to take competitive bids above $50,000 until September 1, 2025." }, quote: "Before a municipality may enter into a contract that requires an expenditure of more than $100,000 from one or more municipal funds", source: TX_252 },
+    { id: "tx-formal-county", kind: "formal", entities: ["county"], from: 100_000, above: true, text: "Texas requires a county to take competitive bids above $100,000. It was $50,000 until September 1, 2025.", before: { until: "2025-08-31", from: 50_000, text: "Texas required a county to take competitive bids above $50,000 until September 1, 2025." }, quote: "Before a county may purchase one or more items under a contract that will require an expenditure exceeding $100,000", source: TX_262 },
     { id: "tx-coop", kind: "coop", entities: ["municipality", "county"], route: "coop", from: null, above: false, text: "Buying through a co-op meets the state's bidding rule.", quote: "A local government that purchases goods or services under this subchapter satisfies any state law requiring the local government to seek competitive bids", source: TX_271 },
     { id: "tx-1295", kind: "paperwork", entities: ["municipality", "county"], from: 1_000_000, above: false, text: "The supplier files Form 1295 with the state ethics commission. It is needed at $1 million, and at any amount the governing body votes on.", quote: "regardless of the dollar amount) or that has a value of at least $1 million will require the on-line completion of Form 1295", source: doc("Texas Government Code § 2252.908, as described in Dallas County's manual", DALLAS_COUNTY.url!, "2022 printing") },
   ],
@@ -262,4 +264,6 @@ export function heldPolicy(b: Partial<Pick<Buyer, "name" | "state">> | null | un
 /** What Agora tried for a government whose rules it hasn't read, or null where nobody has looked. */
 export const localGap = (state: string, name: string): LocalGap | null => DFW_GAPS.find((g) => g.state === state && plain(g.agency) === plain(name)) ?? null;
 
-export const stateLaw = (state: string | null | undefined, entity: EntityType): StateLaw[] => (STATE_LAW[state ?? ""] ?? []).filter((r) => !r.entities || r.entities.includes(entity));
+/** One state's lines for one kind of government, as they stood on a day when one is given. */
+export const stateLaw = (state: string | null | undefined, entity: EntityType, on?: string): StateLaw[] =>
+  (STATE_LAW[state ?? ""] ?? []).filter((r) => !r.entities || r.entities.includes(entity)).map((r) => (on && r.before && on <= r.before.until ? { ...r, from: r.before.from, text: r.before.text } : r));

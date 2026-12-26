@@ -1,0 +1,1319 @@
+{
+ "about": "Real Dallas-Fort Worth purchases, read once from public agendas, with the answer the owner's method gives. No agency has confirmed an answer. `item`, `by` and `claim` are how a person put each purchase to the rules; `law` names the law an agency says it follows when it isn't its own kind's. Read by evals/combine.ts.",
+ "purchases": [
+  {
+   "id": "P01",
+   "agency": "City of Arlington",
+   "entity": "municipality",
+   "date": "2025-10-14",
+   "what": "Water meters",
+   "item": "water meters",
+   "amount": {
+    "amount": 983875.63
+   },
+   "money": "local",
+   "by": {
+    "programs": [
+     "hgacbuy"
+    ]
+   },
+   "claim": null,
+   "method": "Yes, if",
+   "source": "Arlington City Council evening agenda, 14 Oct 2025",
+   "url": "https://www.arlingtontx.gov/files/2e8fe3d1-cbac-4c3d-a70d-2700af113a35/2025%E2%80%9410%E2%80%9414-Evening.pdf"
+  },
+  {
+   "id": "P02",
+   "agency": "City of Arlington",
+   "entity": "municipality",
+   "date": "2026-02-10",
+   "what": "TeamSideline sports scheduling software",
+   "item": "software",
+   "amount": {
+    "amount": 9000
+   },
+   "money": "local",
+   "by": "open",
+   "claim": "sole_source",
+   "method": "Yes, if",
+   "source": "Arlington City Council evening agenda, 10 Feb 2026",
+   "url": "https://www.arlingtontx.gov/files/154c7eac-9260-4842-b52a-e51f80a4eda3/2026%E2%80%9402%E2%80%9410-Evening.pdf"
+  },
+  {
+   "id": "P03",
+   "agency": "City of Arlington",
+   "entity": "municipality",
+   "date": "2026-02-10",
+   "what": "Traffic Management Center construction",
+   "item": "building construction",
+   "amount": {
+    "amount": 2500000
+   },
+   "money": "local",
+   "by": {
+    "programs": [
+     "buyboard"
+    ]
+   },
+   "claim": null,
+   "method": "Yes, if",
+   "source": "Arlington City Council evening agenda, 10 Feb 2026",
+   "url": "https://www.arlingtontx.gov/files/154c7eac-9260-4842-b52a-e51f80a4eda3/2026%E2%80%9402%E2%80%9410-Evening.pdf"
+  },
+  {
+   "id": "P04",
+   "agency": "City of Arlington",
+   "entity": "municipality",
+   "date": "2026-02-10",
+   "what": "Water meters",
+   "item": "water meters",
+   "amount": {
+    "amount": 3607441
+   },
+   "money": "local",
+   "by": "open",
+   "claim": "sole_source",
+   "method": "Yes, if",
+   "source": "Arlington City Council evening agenda, 10 Feb 2026",
+   "url": "https://www.arlingtontx.gov/files/154c7eac-9260-4842-b52a-e51f80a4eda3/2026%E2%80%9402%E2%80%9410-Evening.pdf"
+  },
+  {
+   "id": "P05",
+   "agency": "City of Bedford",
+   "entity": "municipality",
+   "date": "2024-09-24",
+   "what": "Street milling services",
+   "item": "street paving",
+   "amount": {
+    "amount": 36000,
+    "renewals": 2
+   },
+   "money": null,
+   "by": {
+    "programs": [
+     "tarrant-county"
+    ],
+    "facts": {
+     "public_bid": true
+    }
+   },
+   "claim": null,
+   "method": "Yes, if",
+   "source": "Bedford City Council minutes, 24 Sept 2024",
+   "url": "https://bedfordtx.gov/AgendaCenter/ViewFile/Minutes/_09242024-1421"
+  },
+  {
+   "id": "P06",
+   "agency": "City of Bedford",
+   "entity": "municipality",
+   "date": "2024-10-22",
+   "what": "Aerial ladder truck",
+   "item": "fire truck",
+   "amount": {
+    "amount": 2357239
+   },
+   "money": "federal",
+   "by": {
+    "programs": [
+     "sourcewell"
+    ]
+   },
+   "claim": null,
+   "method": "Can't tell yet",
+   "source": "Bedford City Council agenda packet, 22 Oct 2024",
+   "url": "https://swagit-attachments.granicus.com/uploads/video/agenda_file/318396/10-22_BedfordCC.pdf"
+  },
+  {
+   "id": "P07",
+   "agency": "City of Bedford",
+   "entity": "municipality",
+   "date": "2024-10-22",
+   "what": "Dump trailer for Parks",
+   "item": "trailer",
+   "amount": {
+    "amount": 11960
+   },
+   "money": "federal",
+   "by": "open",
+   "claim": null,
+   "method": "Yes, if",
+   "source": "Bedford City Council agenda packet, 22 Oct 2024",
+   "url": "https://swagit-attachments.granicus.com/uploads/video/agenda_file/318396/10-22_BedfordCC.pdf"
+  },
+  {
+   "id": "P08",
+   "agency": "City of Bedford",
+   "entity": "municipality",
+   "date": "2024-10-22",
+   "what": "Library entryway awning construction",
+   "item": "building construction",
+   "amount": {
+    "amount": 64151
+   },
+   "money": "federal",
+   "by": {
+    "programs": [
+     "tips"
+    ]
+   },
+   "claim": null,
+   "method": "Can't tell yet",
+   "source": "Bedford City Council agenda packet, 22 Oct 2024",
+   "url": "https://swagit-attachments.granicus.com/uploads/video/agenda_file/318396/10-22_BedfordCC.pdf"
+  },
+  {
+   "id": "P09",
+   "agency": "City of Bedford",
+   "entity": "municipality",
+   "date": "2024-10-22",
+   "what": "Police and fire uniforms",
+   "item": "uniforms",
+   "amount": {
+    "amount": 120000,
+    "years": 2
+   },
+   "money": "local",
+   "by": {
+    "programs": [
+     "txshare"
+    ]
+   },
+   "claim": null,
+   "method": "Yes, if",
+   "source": "Bedford City Council agenda packet, 22 Oct 2024",
+   "url": "https://swagit-attachments.granicus.com/uploads/video/agenda_file/318396/10-22_BedfordCC.pdf"
+  },
+  {
+   "id": "P10",
+   "agency": "City of Bedford",
+   "entity": "municipality",
+   "date": "2024-10-22",
+   "what": "Street asphalt work",
+   "item": "street paving",
+   "amount": {
+    "amount": 4800000
+   },
+   "money": null,
+   "by": {
+    "programs": [
+     "local-contract"
+    ]
+   },
+   "claim": null,
+   "method": "Yes, if",
+   "source": "Bedford City Council agenda packet, 22 Oct 2024",
+   "url": "https://swagit-attachments.granicus.com/uploads/video/agenda_file/318396/10-22_BedfordCC.pdf"
+  },
+  {
+   "id": "P11",
+   "agency": "City of Burleson",
+   "entity": "municipality",
+   "date": "2026-01-20",
+   "what": "EMS medical supplies",
+   "item": "medical supplies",
+   "amount": {
+    "amount": 578721
+   },
+   "money": "local",
+   "by": {
+    "programs": [
+     "local-contract"
+    ]
+   },
+   "claim": null,
+   "method": "Yes, if",
+   "source": "Burleson City Council department memo, 20 Jan 2026",
+   "url": "https://mccmeetingspublic.blob.core.usgovcloudapi.net/burlesontx-meet-786b312229dd4faca42731b919780043/ITEM-Attachment-004-7525fc329125429da46fc00b42246912.pdf"
+  },
+  {
+   "id": "P12",
+   "agency": "City of Burleson",
+   "entity": "municipality",
+   "date": "2026-02-16",
+   "what": "Additional public safety radios (contract amendment)",
+   "item": "radios",
+   "amount": {
+    "amount": 100893.89
+   },
+   "money": "local",
+   "by": {
+    "programs": [
+     "hgacbuy",
+     "local-contract"
+    ]
+   },
+   "claim": null,
+   "method": "Yes, if",
+   "source": "Burleson City Council department memo, 16 Feb 2026",
+   "url": "https://mccmeetingspublic.blob.core.usgovcloudapi.net/burlesontx-meet-b6187bf768ab4a83a4eb8de2eddb0b5a/ITEM-Attachment-004-cd0f8d1549ea48c583f4bcf411580119.pdf"
+  },
+  {
+   "id": "P13",
+   "agency": "City of Burleson",
+   "entity": "municipality",
+   "date": "2026-06-15",
+   "what": "Miscellaneous concrete services for streets",
+   "item": "street paving",
+   "amount": {
+    "amount": 949460
+   },
+   "money": "local",
+   "by": {
+    "programs": [
+     "tarrant-county"
+    ],
+    "facts": {
+     "public_bid": true
+    }
+   },
+   "claim": null,
+   "method": "Yes, if",
+   "source": "Burleson City Council department memo, 15 June 2026",
+   "url": "https://mccmeetingspublic.blob.core.usgovcloudapi.net/burlesontx-meet-931cea8f182d4320b35b36d0f1b8ea80/ITEM-Attachment-003-f97a156573cd41c684cb81cc2082ed79.pdf"
+  },
+  {
+   "id": "P14",
+   "agency": "City of Dallas",
+   "entity": "municipality",
+   "date": "2025-12-10",
+   "what": "Concealable and entry vests for Dallas Police",
+   "item": "body armor",
+   "amount": {
+    "amount": 2982958.55
+   },
+   "money": "federal",
+   "by": {
+    "programs": [
+     "buyboard"
+    ]
+   },
+   "claim": null,
+   "method": "Can't tell yet",
+   "source": "Dallas City Council agenda, 10 Dec 2025",
+   "url": "https://citysecretary2.dallascityhall.com/pdf/CC2025/121025AN.pdf"
+  },
+  {
+   "id": "P15",
+   "agency": "City of Dallas",
+   "entity": "municipality",
+   "date": "2025-12-10",
+   "what": "Vendor-hosted computer aided dispatch and records management system",
+   "item": "software",
+   "amount": {
+    "amount": 47190426.23
+   },
+   "money": "federal",
+   "by": {
+    "programs": [
+     "dir"
+    ]
+   },
+   "claim": null,
+   "method": "Can't tell yet",
+   "source": "Dallas City Council agenda, 10 Dec 2025",
+   "url": "https://citysecretary2.dallascityhall.com/pdf/CC2025/121025AN.pdf"
+  },
+  {
+   "id": "P16",
+   "agency": "City of Dallas",
+   "entity": "municipality",
+   "date": "2026-01-14",
+   "what": "Intelligence management software for police",
+   "item": "software",
+   "amount": {
+    "amount": 453294.88
+   },
+   "money": "federal",
+   "by": "open",
+   "claim": "sole_source",
+   "method": "Yes, if",
+   "source": "Dallas City Council agenda, 14 Jan 2026",
+   "url": "https://citysecretary2.dallascityhall.com/pdf/CC2026/011426AN.pdf"
+  },
+  {
+   "id": "P17",
+   "agency": "City of Dallas",
+   "entity": "municipality",
+   "date": "2026-01-14",
+   "what": "Rooftop solar system, Beckley Saner Recreation Center",
+   "item": "building construction",
+   "amount": {
+    "amount": 488418
+   },
+   "money": "federal",
+   "by": "open",
+   "claim": "own_bid",
+   "method": "Yes, if",
+   "source": "Dallas City Council agenda, 14 Jan 2026",
+   "url": "https://citysecretary2.dallascityhall.com/pdf/CC2026/011426AN.pdf"
+  },
+  {
+   "id": "P18",
+   "agency": "City of Dallas",
+   "entity": "municipality",
+   "date": "2026-04-22",
+   "what": "Emergency water mitigation after January 2026 storm",
+   "item": "water cleanup services",
+   "amount": {
+    "amount": 456940.99
+   },
+   "money": null,
+   "by": "open",
+   "claim": "emergency",
+   "method": "Yes, if",
+   "source": "Dallas memo to Finance Committee on item 26-1180A",
+   "url": "https://dallascityhall.com/government/citymanager/Documents/Council%20Materials/M.%2026-1180A.pdf"
+  },
+  {
+   "id": "P19",
+   "agency": "City of Dallas",
+   "entity": "municipality",
+   "date": "2026-05-13",
+   "what": "Counter-drone detection and mitigation technology (Supplemental Agreement No. 2)",
+   "item": "drone detection equipment",
+   "amount": {
+    "amount": 10382400
+   },
+   "money": "federal",
+   "by": {
+    "programs": [
+     "sourcewell"
+    ]
+   },
+   "claim": null,
+   "method": "Can't tell yet",
+   "source": "Dallas City Council agenda, 13 May 2026",
+   "url": "https://citysecretary2.dallascityhall.com/pdf/CC2026/051326AN.pdf"
+  },
+  {
+   "id": "P20",
+   "agency": "City of Denton",
+   "entity": "municipality",
+   "date": "2024-12-03",
+   "what": "Digital orthophotography (aerial imagery)",
+   "item": "aerial imagery",
+   "amount": {
+    "amount": 650000
+   },
+   "money": null,
+   "by": {
+    "programs": [
+     "local-contract"
+    ],
+    "facts": {
+     "public_bid": false
+    }
+   },
+   "claim": null,
+   "method": "Yes, if",
+   "source": "Denton City Council agenda item ID 24-2353",
+   "url": "https://denton-tx.granicusideas.com/meetings/3964-city-council-on-2024-12-03-2-00-pm/agenda_items/67474099442538933e005be7-n-id-24-2353-consider-adoption-of-an-ordinance-of"
+  },
+  {
+   "id": "P21",
+   "agency": "City of Denton",
+   "entity": "municipality",
+   "date": "2025-06-03",
+   "what": "Fire apparatus and equipment, purchase and repair",
+   "item": "fire trucks",
+   "amount": {
+    "amount": 28003500
+   },
+   "money": null,
+   "by": {
+    "programs": [
+     "buyboard",
+     "hgacbuy"
+    ]
+   },
+   "claim": null,
+   "method": "Yes, if",
+   "source": "Denton City Council agenda item ID 25-997",
+   "url": "https://denton-tx.granicusideas.com/meetings/4129-city-council-on-2025-06-03-3-00-pm/agenda_items/683a2b447d7965ca0e00523e-a-id-25-997-consider-adoption-of-an-ordinance-of"
+  },
+  {
+   "id": "P22",
+   "agency": "City of Denton",
+   "entity": "municipality",
+   "date": "2026-02-03",
+   "what": "EMS supplies for Fire Department",
+   "item": "medical supplies",
+   "amount": {
+    "amount": 2130278
+   },
+   "money": null,
+   "by": {
+    "programs": [
+     "local-contract"
+    ]
+   },
+   "claim": null,
+   "method": "Yes, if",
+   "source": "Denton City Council agenda item ID 26-0010",
+   "url": "https://denton-tx.granicusideas.com/meetings/4336-city-council-on-2026-02-03-2-00-pm/agenda_items/697a732d7d796540a2003bb1-o-id-26-0010-consider-adoption-of-an-ordinance-of"
+  },
+  {
+   "id": "P23",
+   "agency": "City of Denton",
+   "entity": "municipality",
+   "date": "2026-02-17",
+   "what": "Irrigation systems, parts and supplies for city warehouse",
+   "item": "irrigation parts",
+   "amount": {
+    "amount": 500000
+   },
+   "money": null,
+   "by": "open",
+   "claim": "own_bid",
+   "method": "Yes, if",
+   "source": "Denton City Council agenda item ID 26-0118",
+   "url": "https://denton-tx.granicusideas.com/meetings/4349-city-council-on-2026-02-17-2-00-pm/agenda_items/698d0f3a4425383097000ef5-m-id-26-0118-consider-adoption-of-an-ordinance-of"
+  },
+  {
+   "id": "P24",
+   "agency": "City of Denton",
+   "entity": "municipality",
+   "date": "2026-05-19",
+   "what": "Pecan Creek storm water master plan update",
+   "item": "engineering services",
+   "amount": {
+    "amount": 1057370
+   },
+   "money": null,
+   "by": "open",
+   "claim": "qualifications",
+   "method": "Yes, if",
+   "source": "Denton City Council agenda items, 19 May 2026",
+   "url": "https://denton-tx.granicusideas.com/meetings/4431-city-council-on-2026-05-19-4-00-pm/agenda_items?page=4"
+  },
+  {
+   "id": "P25",
+   "agency": "City of Ennis",
+   "entity": "municipality",
+   "date": "2026-12-15",
+   "what": "Citywide pavement condition and right-of-way data collection",
+   "item": "pavement data collection services",
+   "amount": {
+    "amount": 142435
+   },
+   "money": null,
+   "by": {
+    "programs": [
+     "txshare"
+    ]
+   },
+   "claim": null,
+   "method": "Yes, if",
+   "source": "Ennis City Commission agenda, 15 Dec 2026",
+   "url": "https://www.ennistx.gov/meetingfiles/103420/agendas/d9454400035045039bd7ff02d69fcfca.pdf"
+  },
+  {
+   "id": "P26",
+   "agency": "City of Ennis",
+   "entity": "municipality",
+   "date": "2026-12-15",
+   "what": "Seasonal landscaping services",
+   "item": "landscaping services",
+   "amount": {
+    "amount": 83368.53
+   },
+   "money": null,
+   "by": {
+    "programs": [
+     "local-contract"
+    ]
+   },
+   "claim": null,
+   "method": "Yes, if",
+   "source": "Ennis City Commission agenda, 15 Dec 2026",
+   "url": "https://www.ennistx.gov/meetingfiles/103420/agendas/d9454400035045039bd7ff02d69fcfca.pdf"
+  },
+  {
+   "id": "P27",
+   "agency": "City of Ennis",
+   "entity": "municipality",
+   "date": "2026-12-15",
+   "what": "Solid waste cost of service study",
+   "item": "rate study services",
+   "amount": {
+    "amount": 62700
+   },
+   "money": null,
+   "by": {
+    "programs": [
+     "hgacbuy"
+    ]
+   },
+   "claim": null,
+   "method": "Yes, if",
+   "source": "Ennis City Commission agenda, 15 Dec 2026",
+   "url": "https://www.ennistx.gov/meetingfiles/103420/agendas/d9454400035045039bd7ff02d69fcfca.pdf"
+  },
+  {
+   "id": "P28",
+   "agency": "City of Fort Worth",
+   "entity": "municipality",
+   "date": "2025-01-28",
+   "what": "Fire department supplies and equipment (increase)",
+   "item": "fire department supplies",
+   "amount": {
+    "amount": 3700000
+   },
+   "money": null,
+   "by": {
+    "programs": [
+     "buyboard"
+    ]
+   },
+   "claim": null,
+   "method": "Yes, if",
+   "source": "Fort Worth City Council agenda, 28 Jan 2025",
+   "url": "https://fortworthtexas.gov/files/assets/public/v/2/city-secretary/documents/calendar/2025-agendas/city-council/day-meeting/1-28-2025-city-council-day-meeting-agenda.pdf"
+  },
+  {
+   "id": "P29",
+   "agency": "City of Fort Worth",
+   "entity": "municipality",
+   "date": "2025-01-28",
+   "what": "Skilled custodial services for Public Events",
+   "item": "custodial services",
+   "amount": {
+    "amount": 1200000
+   },
+   "money": null,
+   "by": {
+    "programs": [
+     "local-contract"
+    ],
+    "facts": {
+     "named": false
+    }
+   },
+   "claim": null,
+   "method": "Can't tell yet",
+   "source": "Fort Worth City Council agenda, 28 Jan 2025",
+   "url": "https://fortworthtexas.gov/files/assets/public/v/2/city-secretary/documents/calendar/2025-agendas/city-council/day-meeting/1-28-2025-city-council-day-meeting-agenda.pdf"
+  },
+  {
+   "id": "P30",
+   "agency": "City of Fort Worth",
+   "entity": "municipality",
+   "date": "2025-09-16",
+   "what": "Award jackets, apparel, uniforms and printing",
+   "item": "uniforms",
+   "amount": {
+    "amount": 150000,
+    "renewals": 3
+   },
+   "money": null,
+   "by": {
+    "programs": [
+     "choice-partners"
+    ]
+   },
+   "claim": null,
+   "method": "Yes, if",
+   "source": "Fort Worth City Council agenda, 16 Sept 2025",
+   "url": "https://www.fortworthtexas.gov/files/assets/public/v/3/city-secretary/documents/calendar/2025-agendas/city-council/evening-meetings/09-16-2025-city-council-agenda.pdf"
+  },
+  {
+   "id": "P31",
+   "agency": "Collin County",
+   "entity": "county",
+   "date": "2026-02-02",
+   "what": "On-call environmental services",
+   "item": "environmental services",
+   "amount": null,
+   "money": null,
+   "by": "open",
+   "claim": "qualifications",
+   "method": "Yes, if",
+   "source": "Collin County Commissioners Court minutes, 2 Feb 2026",
+   "url": "https://eagenda.collincountytx.gov/docs/2026/CC/20260109_3166/3206%5FCommissioners%20Court%20Minutes%2002%2D02%2D2026%20Supplemental%2Epdf"
+  },
+  {
+   "id": "P32",
+   "agency": "Collin County",
+   "entity": "county",
+   "date": "2026-02-02",
+   "what": "Terradyne armored vehicle for Sheriff",
+   "item": "armored vehicle",
+   "amount": {
+    "amount": 374837
+   },
+   "money": "local",
+   "by": {
+    "programs": [
+     "sourcewell"
+    ],
+    "facts": {
+     "programs": [
+      "Florida Sheriffs Association"
+     ],
+     "lead": "FL",
+     "fee": null,
+     "legal": [
+      "B"
+     ]
+    }
+   },
+   "claim": null,
+   "method": "Yes, if",
+   "source": "Collin County Commissioners Court minutes, 2 Feb 2026",
+   "url": "https://eagenda.collincountytx.gov/docs/2026/CC/20260109_3166/3206%5FCommissioners%20Court%20Minutes%2002%2D02%2D2026%20Supplemental%2Epdf"
+  },
+  {
+   "id": "P33",
+   "agency": "Collin County",
+   "entity": "county",
+   "date": "2026-02-23",
+   "what": "Cisco switch hardware replacement",
+   "item": "computers",
+   "amount": null,
+   "money": null,
+   "by": {
+    "programs": [
+     "dir"
+    ]
+   },
+   "claim": null,
+   "method": "Yes, if",
+   "source": "Collin County Commissioners Court order 2026-214-02-23",
+   "url": "https://eagenda.collincountytx.gov/docs/2026/CC/20260223_3179/59613%5F214%20%2D%2059613%2Epdf"
+  },
+  {
+   "id": "P34",
+   "agency": "Dallas Area Rapid Transit (DART)",
+   "entity": "special_district",
+   "date": "2025-09-30",
+   "what": "Bus tire leasing and services",
+   "item": "bus tire services",
+   "amount": {
+    "amount": 10606000
+   },
+   "money": "local",
+   "by": "open",
+   "claim": "own_bid",
+   "method": "Can't tell yet",
+   "source": "DART Board agenda packet, 30 Sept 2025",
+   "url": "https://dartorgcmsblob.dart.org/prod/docs/default-source/about-dart/2025-09-30-dart-board-of-directors-agenda-packet.pdf?sfvrsn=3e09d47b_1"
+  },
+  {
+   "id": "P35",
+   "agency": "Dallas Area Rapid Transit (DART)",
+   "entity": "special_district",
+   "date": "2025-10-28",
+   "what": "Enterprise camera replacement (buses, trains, platforms)",
+   "item": "cameras",
+   "amount": {
+    "amount": 16825000
+   },
+   "money": "local",
+   "by": {
+    "programs": [
+     "dir"
+    ]
+   },
+   "claim": null,
+   "method": "Can't tell yet",
+   "source": "DART Committee-of-the-Whole packet, 28 Oct 2025",
+   "url": "https://dartorgcmsblob.dart.org/prod/docs/default-source/about-dart/2025-10-28-committee-of-the-whole-agenda-packet36b1431b-4179-48d1-b240-0a278491058d.pdf?sfvrsn=32151899_1"
+  },
+  {
+   "id": "P36",
+   "agency": "Dallas Area Rapid Transit (DART)",
+   "entity": "special_district",
+   "date": "2026-06-16",
+   "what": "Tire kits for light rail vehicles",
+   "item": "tire kits",
+   "amount": {
+    "amount": 3288600
+   },
+   "money": "local",
+   "by": "open",
+   "claim": "sole_source",
+   "method": "Can't tell yet",
+   "source": "DART Board agenda packet, 16 June 2026",
+   "url": "https://dartorgcmsblob.dart.org/prod/docs/default-source/about-dart/2026-06-16-dart-board-of-directors-agenda-packetb5afbb93-fe5b-4c7d-a42e-af88ebeadaf5.pdf?sfvrsn=69d4d49c_1"
+  },
+  {
+   "id": "P37",
+   "agency": "Dallas County",
+   "entity": "county",
+   "date": "2026-02-17",
+   "what": "Road and Bridge 3 replacement heavy equipment, nine vendors",
+   "item": "heavy equipment",
+   "amount": {
+    "amount": 4594339.61
+   },
+   "money": null,
+   "by": {
+    "programs": [
+     "sourcewell",
+     "buyboard",
+     "hgacbuy"
+    ]
+   },
+   "claim": null,
+   "method": "Yes, if",
+   "source": "Dallas County Commissioners Court agenda, 17 Feb 2026",
+   "url": "https://www.dallascounty.org/Assets/uploads/docs/county-clerk/official-and-legal-notices/02-17-2026%20Dallas%20County%20Commissioners%20Court%20Agenda.pdf"
+  },
+  {
+   "id": "P38",
+   "agency": "Dallas County",
+   "entity": "county",
+   "date": "2026-06-16",
+   "what": "Constable weapons",
+   "item": "weapons",
+   "amount": {
+    "amount": 54510
+   },
+   "money": null,
+   "by": {
+    "programs": [
+     "buyboard"
+    ]
+   },
+   "claim": null,
+   "method": "Yes, if",
+   "source": "Dallas County Commissioners Court agenda and addendums, 16 June 2026",
+   "url": "https://www.dallascounty.org/Assets/uploads/docs/county-clerk/official-legal-notices/06-16-2026%20Dallas%20County%20Commissioners%20Court%20Agenda%20and%20Addendums--2.pdf"
+  },
+  {
+   "id": "P39",
+   "agency": "Dallas County",
+   "entity": "county",
+   "date": "2026-06-16",
+   "what": "FisherBrand Smart Vue monitoring system",
+   "item": "monitoring equipment",
+   "amount": {
+    "amount": 93219.67
+   },
+   "money": null,
+   "by": {
+    "programs": [
+     "omnia"
+    ]
+   },
+   "claim": null,
+   "method": "Yes, if",
+   "source": "Dallas County Commissioners Court agenda and addendums, 16 June 2026",
+   "url": "https://www.dallascounty.org/Assets/uploads/docs/county-clerk/official-legal-notices/06-16-2026%20Dallas%20County%20Commissioners%20Court%20Agenda%20and%20Addendums--2.pdf"
+  },
+  {
+   "id": "P40",
+   "agency": "Dallas County",
+   "entity": "county",
+   "date": "2026-06-16",
+   "what": "Hyland OnBase (document management software)",
+   "item": "software",
+   "amount": {
+    "amount": 1664613.07
+   },
+   "money": null,
+   "by": {
+    "programs": [
+     "gsa"
+    ]
+   },
+   "claim": null,
+   "method": "Yes, if",
+   "source": "Dallas County Commissioners Court agenda and addendums, 16 June 2026",
+   "url": "https://www.dallascounty.org/Assets/uploads/docs/county-clerk/official-legal-notices/06-16-2026%20Dallas%20County%20Commissioners%20Court%20Agenda%20and%20Addendums--2.pdf"
+  },
+  {
+   "id": "P41",
+   "agency": "Dallas County",
+   "entity": "county",
+   "date": "2026-06-16",
+   "what": "SWIFS laboratory information system (LIMS) support",
+   "item": "software",
+   "amount": {
+    "amount": 325740
+   },
+   "money": null,
+   "by": "open",
+   "claim": "sole_source",
+   "method": "Yes, if",
+   "source": "Dallas County Commissioners Court agenda and addendums, 16 June 2026",
+   "url": "https://www.dallascounty.org/Assets/uploads/docs/county-clerk/official-legal-notices/06-16-2026%20Dallas%20County%20Commissioners%20Court%20Agenda%20and%20Addendums--2.pdf"
+  },
+  {
+   "id": "P42",
+   "agency": "Dallas Fort Worth International Airport",
+   "entity": "special_district",
+   "date": "2025-10-02",
+   "what": "Propane gas",
+   "item": "propane",
+   "amount": {
+    "amount": 2250000
+   },
+   "money": "local",
+   "by": {
+    "programs": [
+     "local-contract"
+    ],
+    "facts": {
+     "public_bid": false,
+     "programs": [
+      "Region 19 Allied States Cooperative"
+     ]
+    }
+   },
+   "claim": null,
+   "method": "Yes, if",
+   "source": "DFW Airport Board agenda, 2 Oct 2025",
+   "url": "https://apps.dfwairport.com/board/doc.php?docid=148117&date=Oct+2%2C+2025",
+   "law": "municipality"
+  },
+  {
+   "id": "P43",
+   "agency": "Dallas Fort Worth International Airport",
+   "entity": "special_district",
+   "date": "2025-10-02",
+   "what": "Wide area view cameras",
+   "item": "cameras",
+   "amount": {
+    "amount": 905294.56
+   },
+   "money": null,
+   "by": "open",
+   "claim": "sole_source",
+   "method": "Yes, if",
+   "source": "DFW Airport Board agenda, 2 Oct 2025",
+   "url": "https://apps.dfwairport.com/board/doc.php?docid=148117&date=Oct+2%2C+2025",
+   "law": "municipality"
+  },
+  {
+   "id": "P44",
+   "agency": "Denton County Transportation Authority (DCTA)",
+   "entity": "special_district",
+   "date": "2025-10-23",
+   "what": "Three 35-foot transit buses",
+   "item": "buses",
+   "amount": {
+    "amount": 2395900
+   },
+   "money": "transit",
+   "by": {
+    "programs": [
+     "local-contract"
+    ],
+    "facts": {
+     "lead": "WA",
+     "legal": [
+      "B"
+     ]
+    }
+   },
+   "claim": null,
+   "method": "Can't tell yet",
+   "source": "DCTA Board agenda packet, 23 Oct 2025",
+   "url": "https://www.dcta.net/sites/default/files/2025-10/2025-10-23%20DCTA%20FINAL%20Agenda%20Packet%20309pm.pdf"
+  },
+  {
+   "id": "P45",
+   "agency": "Denton County Transportation Authority (DCTA)",
+   "entity": "special_district",
+   "date": "2026-05-28",
+   "what": "Bus operations facility engineering, Task Order 2",
+   "item": "engineering services",
+   "amount": {
+    "amount": 49680
+   },
+   "money": "local",
+   "by": "open",
+   "claim": "qualifications",
+   "method": "Can't tell yet",
+   "source": "DCTA Board agenda packet, 28 May 2026",
+   "url": "https://www.dcta.net/sites/default/files/2026-05/2026-05-28%20FINAL%20Board%20Meeting%20Agenda%20Packet%20604pm.pdf"
+  },
+  {
+   "id": "P46",
+   "agency": "Denton County Transportation Authority (DCTA)",
+   "entity": "special_district",
+   "date": "2026-05-28",
+   "what": "Cloud phone and contact center system",
+   "item": "phone system",
+   "amount": {
+    "amount": 238277.94
+   },
+   "money": "local",
+   "by": {
+    "programs": [
+     "dir",
+     "tips"
+    ]
+   },
+   "claim": null,
+   "method": "Can't tell yet",
+   "source": "DCTA Board agenda packet, 28 May 2026",
+   "url": "https://www.dcta.net/sites/default/files/2026-05/2026-05-28%20FINAL%20Board%20Meeting%20Agenda%20Packet%20604pm.pdf"
+  },
+  {
+   "id": "P47",
+   "agency": "Denton ISD",
+   "entity": "school_district",
+   "date": "2026-06-09",
+   "what": "Auditorium audiovisual refresh, Guyer High School",
+   "item": "audiovisual equipment",
+   "amount": {
+    "amount": 284066.12
+   },
+   "money": "local",
+   "by": {
+    "programs": [
+     "tips"
+    ]
+   },
+   "claim": null,
+   "method": "Yes, if",
+   "source": "Board meeting purchase list, 9 June 2026 (BoardBook org 949)",
+   "url": "https://meetings.boardbook.org/Documents/DownloadPDF/9f9b320c-9457-47e4-b636-b5a3ab83e747?org=949"
+  },
+  {
+   "id": "P48",
+   "agency": "Denton ISD",
+   "entity": "school_district",
+   "date": "2026-06-09",
+   "what": "District insurance coverage",
+   "item": "insurance",
+   "amount": {
+    "amount": 628437
+   },
+   "money": "local",
+   "by": {
+    "programs": [
+     "local-contract"
+    ],
+    "facts": {
+     "public_bid": false,
+     "programs": [
+      "TASB Risk Management Fund"
+     ]
+    }
+   },
+   "claim": null,
+   "method": "Yes, if",
+   "source": "Board meeting purchase list, 9 June 2026 (BoardBook org 949)",
+   "url": "https://meetings.boardbook.org/Documents/DownloadPDF/9f9b320c-9457-47e4-b636-b5a3ab83e747?org=949"
+  },
+  {
+   "id": "P49",
+   "agency": "Denton ISD",
+   "entity": "school_district",
+   "date": "2026-06-09",
+   "what": "Grounds services, Ryan High School zone, 2026-27",
+   "item": "grounds services",
+   "amount": {
+    "amount": 471300
+   },
+   "money": "local",
+   "by": {
+    "programs": [
+     "epcnt"
+    ]
+   },
+   "claim": null,
+   "method": "Yes, if",
+   "source": "Board meeting purchase list, 9 June 2026 (BoardBook org 949)",
+   "url": "https://meetings.boardbook.org/Documents/DownloadPDF/9f9b320c-9457-47e4-b636-b5a3ab83e747?org=949"
+  },
+  {
+   "id": "P50",
+   "agency": "North Central Texas Council of Governments (NCTCOG)",
+   "entity": "special_district",
+   "date": "2025-09-25",
+   "what": "Carma mobile app software changes",
+   "item": "software",
+   "amount": {
+    "amount": 1250000
+   },
+   "money": "local",
+   "by": "open",
+   "claim": "sole_source",
+   "method": "Can't tell yet",
+   "source": "NCTCOG Executive Board agenda, 25 Sept 2025",
+   "url": "https://www.nctcog.org/getmedia/bb8298de-e3b4-406a-8601-ebc7a23714ab/2025-09-COMPLETE-Agenda.pdf?ext=.pdf"
+  },
+  {
+   "id": "P51",
+   "agency": "North Central Texas Council of Governments (NCTCOG)",
+   "entity": "special_district",
+   "date": "2025-09-25",
+   "what": "NEPA environmental review help for the Community Noise Mitigation Program",
+   "item": "environmental services",
+   "amount": {
+    "amount": 80000
+   },
+   "money": "federal",
+   "by": {
+    "programs": [
+     "gsa"
+    ]
+   },
+   "claim": null,
+   "method": "Can't tell yet",
+   "source": "NCTCOG Executive Board agenda, 25 Sept 2025",
+   "url": "https://www.nctcog.org/getmedia/bb8298de-e3b4-406a-8601-ebc7a23714ab/2025-09-COMPLETE-Agenda.pdf?ext=.pdf"
+  },
+  {
+   "id": "P52",
+   "agency": "North Central Texas Council of Governments (NCTCOG)",
+   "entity": "special_district",
+   "date": "2025-09-25",
+   "what": "Predictive crash analysis software",
+   "item": "software",
+   "amount": {
+    "amount": 3100000
+   },
+   "money": "federal",
+   "by": "open",
+   "claim": "own_bid",
+   "method": "Can't tell yet",
+   "source": "NCTCOG Executive Board packet, October 2025 (contains September minutes)",
+   "url": "https://www.nctcog.org/getmedia/dc3a2ed0-4fd8-4b38-af35-aae057b59e62/2025-10-COMPLETE-Agenda.pdf?ext=.pdf"
+  },
+  {
+   "id": "P53",
+   "agency": "North Central Texas Emergency Communications District (NCT9-1-1)",
+   "entity": "special_district",
+   "date": "2026-09-09",
+   "what": "Microwave tower infrastructure support",
+   "item": "tower services",
+   "amount": {
+    "amount": 2000000
+   },
+   "money": null,
+   "by": {
+    "programs": [
+     "dir"
+    ]
+   },
+   "claim": null,
+   "method": "Can't tell yet",
+   "source": "NCT9-1-1 Board resolutions, September 2026",
+   "url": "https://nct911.org/wp-content/uploads/2026/09/2026_09_Board_Resolutions.pdf"
+  },
+  {
+   "id": "P54",
+   "agency": "North Central Texas Emergency Communications District (NCT9-1-1)",
+   "entity": "special_district",
+   "date": "2026-09-09",
+   "what": "Next-generation 9-1-1 call handling equipment services",
+   "item": "phone equipment",
+   "amount": {
+    "amount": 500000
+   },
+   "money": null,
+   "by": {
+    "programs": [
+     "txshare"
+    ]
+   },
+   "claim": null,
+   "method": "Can't tell yet",
+   "source": "NCT9-1-1 Board resolutions, September 2026",
+   "url": "https://nct911.org/wp-content/uploads/2026/09/2026_09_Board_Resolutions.pdf"
+  },
+  {
+   "id": "P55",
+   "agency": "Tarrant County Hospital District (JPS)",
+   "entity": "special_district",
+   "date": "2026-04-09",
+   "what": "IV tubing and BD rebate program",
+   "item": "IV tubing",
+   "amount": {
+    "amount": 7000000
+   },
+   "money": null,
+   "by": {
+    "programs": [
+     "local-contract"
+    ],
+    "facts": {
+     "public_bid": false,
+     "programs": [
+      "Vizient"
+     ],
+     "legal": [
+      "H"
+     ],
+     "fee": null,
+     "lead": null
+    }
+   },
+   "claim": null,
+   "method": "Can't tell yet",
+   "source": "JPS Board of Managers agenda, 9 April 2026",
+   "url": "https://jpshealthnet.org/sites/default/files/2026-04/Board-of-Managers-Meeting-agenda-April-9-2026.pdf"
+  },
+  {
+   "id": "P56",
+   "agency": "Tarrant County Hospital District (JPS)",
+   "entity": "special_district",
+   "date": "2026-04-09",
+   "what": "SIEM cybersecurity platform",
+   "item": "software",
+   "amount": {
+    "amount": 212618.06
+   },
+   "money": null,
+   "by": {
+    "programs": [
+     "dir"
+    ]
+   },
+   "claim": null,
+   "method": "Can't tell yet",
+   "source": "JPS Board of Managers agenda, 9 April 2026",
+   "url": "https://jpshealthnet.org/sites/default/files/2026-04/Board-of-Managers-Meeting-agenda-April-9-2026.pdf"
+  },
+  {
+   "id": "P57",
+   "agency": "Tarrant Regional Water District",
+   "entity": "special_district",
+   "date": "2025-11-18",
+   "what": "31 fleet vehicles",
+   "item": "vehicles",
+   "amount": {
+    "amount": 1741743
+   },
+   "money": "local",
+   "by": {
+    "programs": [
+     "buyboard"
+    ]
+   },
+   "claim": null,
+   "method": "Can't tell yet",
+   "source": "TRWD Board agenda packet, November 2025",
+   "url": "https://www.trwd.com/wp-content/uploads/2025/11/TRWD-November-2025-Board-Agenda-Packet.pdf"
+  },
+  {
+   "id": "P58",
+   "agency": "Tarrant Regional Water District",
+   "entity": "special_district",
+   "date": "2025-11-18",
+   "what": "Law enforcement upfitting of three trucks",
+   "item": "truck equipment",
+   "amount": {
+    "amount": 69198.33
+   },
+   "money": "local",
+   "by": {
+    "programs": [
+     "tarrant-county"
+    ],
+    "facts": {
+     "public_bid": true
+    }
+   },
+   "claim": null,
+   "method": "Can't tell yet",
+   "source": "TRWD Board agenda packet, November 2025",
+   "url": "https://www.trwd.com/wp-content/uploads/2025/11/TRWD-November-2025-Board-Agenda-Packet.pdf"
+  },
+  {
+   "id": "P59",
+   "agency": "Tarrant Regional Water District",
+   "entity": "special_district",
+   "date": "2026-03-27",
+   "what": "Two hydraulic valve actuators, Joe B. Hogsett Dam",
+   "item": "valve actuators",
+   "amount": {
+    "amount": 333024
+   },
+   "money": "local",
+   "by": "open",
+   "claim": "own_bid",
+   "method": "Can't tell yet",
+   "source": "TRWD Board agenda packet, March 2026",
+   "url": "https://www.trwd.com/wp-content/uploads/2026/03/TRWD-March-2026-Board-Agenda-Packet-WEBSITE.pdf"
+  },
+  {
+   "id": "P60",
+   "agency": "Town of Bartonville",
+   "entity": "municipality",
+   "date": "2026-03-17",
+   "what": "2025 Chevrolet Tahoe demo police vehicle",
+   "item": "police vehicle",
+   "amount": {
+    "amount": 48000
+   },
+   "money": "local",
+   "by": "open",
+   "claim": null,
+   "method": "Yes, if",
+   "source": "Bartonville Town Council packet, 17 March 2026",
+   "url": "https://mccmeetings.blob.core.usgovcloudapi.net/brtnvlletx-pubu/MEET-Packet-fe91808f0f8f47fc9a6c4b901fa119bc.pdf"
+  },
+  {
+   "id": "P61",
+   "agency": "Town of Bartonville",
+   "entity": "municipality",
+   "date": "2026-03-17",
+   "what": "Building inspection services agreement",
+   "item": "building inspection services",
+   "amount": {
+    "amount": 72000
+   },
+   "money": null,
+   "by": "open",
+   "claim": null,
+   "method": "Can't tell yet",
+   "source": "Bartonville Town Council packet, 17 March 2026",
+   "url": "https://mccmeetings.blob.core.usgovcloudapi.net/brtnvlletx-pubu/MEET-Packet-fe91808f0f8f47fc9a6c4b901fa119bc.pdf"
+  },
+  {
+   "id": "P62",
+   "agency": "Town of Bartonville",
+   "entity": "municipality",
+   "date": "2026-03-17",
+   "what": "E. Jeter Road Phase 3 reconstruction",
+   "item": "street construction",
+   "amount": {
+    "amount": 1000145.36
+   },
+   "money": null,
+   "by": "open",
+   "claim": "own_bid",
+   "method": "Yes, if",
+   "source": "Bartonville Town Council packet, 17 March 2026",
+   "url": "https://mccmeetings.blob.core.usgovcloudapi.net/brtnvlletx-pubu/MEET-Packet-fe91808f0f8f47fc9a6c4b901fa119bc.pdf"
+  },
+  {
+   "id": "P63",
+   "agency": "Trinity Metro (Fort Worth Transportation Authority)",
+   "entity": "special_district",
+   "date": "2025-10-20",
+   "what": "HRP HVAC equipment project (HRP not spelled out in record)",
+   "item": "building construction",
+   "amount": {
+    "amount": 405897
+   },
+   "money": "transit",
+   "by": "open",
+   "claim": "own_bid",
+   "method": "Can't tell yet",
+   "source": "Trinity Metro Board packet, 20 Oct 2025",
+   "url": "https://ridetrinitymetro.org/wp-content/uploads/2025/10/Board-Packet-October-20-2025_FINAL.pdf"
+  },
+  {
+   "id": "P64",
+   "agency": "Trinity Metro (Fort Worth Transportation Authority)",
+   "entity": "special_district",
+   "date": "2026-06-15",
+   "what": "Section 5310 paratransit service",
+   "item": "paratransit services",
+   "amount": null,
+   "money": "transit",
+   "by": "open",
+   "claim": "own_bid",
+   "method": "Can't tell yet",
+   "source": "Trinity Metro Board packet, 15 June 2026",
+   "url": "https://ridetrinitymetro.org/wp-content/uploads/2026/06/Board-Packet-June-15-2026-FINAL.pdf"
+  }
+ ]
+}

@@ -24,6 +24,7 @@ const h2 = "font-heading text-heading-lg font-bold text-ink";
 const link = "font-bold text-primary underline underline-offset-2 hover:text-primary-dark";
 const pick = (on: boolean) => `flex min-h-[44px] items-center border px-3 py-1 text-ui-2xs font-bold no-underline ${on ? "border-primary bg-primary text-white" : "border-base-light bg-white text-ink hover:border-primary"}`;
 const tag = "bg-base-lighter px-1.5 py-0.5 text-ui-4xs font-bold text-ink";
+const day = (iso: string) => new Date(`${iso}T12:00:00Z`).toLocaleDateString("en-US", { year: "numeric", month: "long", day: "numeric", timeZone: "UTC" });
 const cap = (s: string) => s.charAt(0).toUpperCase() + s.slice(1);
 
 const FIT: Partial<Record<Fit, string>> = { if_adopted: "Only if the agency adopted it", example: "Not a rule to rely on" };
@@ -154,8 +155,21 @@ function Row({ rule: r }: { rule: StackedRule }) {
             </div>
           ) : null,
         )}
+        {r.counts && (
+          <p>
+            <span className="font-bold">What the amount counts: </span>
+            {r.counts}
+          </p>
+        )}
+        {r.proof && (
+          <p>
+            <span className="font-bold">For the file: </span>
+            {r.proof}
+          </p>
+        )}
+        {r.since && <p>In effect since {day(r.since)}.</p>}
         {r.check && <p>{r.check}</p>}
-        {r.how === "excerpt" && <p className="font-bold">Agora saw this only in a search result, so check it.</p>}
+        {r.how === "excerpt" && <p className="font-bold">{r.key.startsWith("extra:") ? "A lead: Agora couldn't open the document it comes from, so check it." : "Agora saw this only in a search result, so check it."}</p>}
         {r.how === "once" && <p>{READ_ONCE}</p>}
         <Words source={{ label: [r.cite, r.source.label, r.source.dated].filter((x, i, all) => x && all.indexOf(x) === i).join(", "), url: r.source.url, quote: r.quote }} />
         {extra.map((x) => (

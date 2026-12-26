@@ -1,0 +1,421 @@
+{
+ "about": "The laws that let an agency use a contract somebody else bid, by state. Each is a legal route with its own words, and the route decides which steps and bans in extra.json apply. `programs` says which routes each co-op rests on: from the arrangements the owner's research read, once each, so `settled` false means nobody has shown which one applies. `fee` says whether a member or a vendor pays the program one, which matters to Government Code 791.011(j). `records` says which route each record in routes.json opens. `lead` is the state of the body that runs the bid, or null where it changes by contract. scripts/import-routes.ts checks the quotes. Read by lib/shared-routes.ts.",
+ "read_on": "2026-12-26",
+ "records": {
+  "tx-coop": "B",
+  "tx-coopstates": "B",
+  "tx-interlocal": "A",
+  "txc-cog": "C",
+  "tx-state": "D",
+  "tx-txmas": "D",
+  "tx-gsa": "E",
+  "tx-dir": "F",
+  "tx-dir2": "F",
+  "tx-sch-interlocal": "G",
+  "tx-sch-dir": "F"
+ },
+ "states": {
+  "TX": {
+   "routes": [
+    {
+     "id": "A",
+     "name": "An agreement with another government",
+     "law": "Government Code 791.025",
+     "use": "Goods and services through another local government, a council of governments, the state or a state agency",
+     "needs": "An agreement approved by each side's governing body",
+     "satisfies": "The state's bidding rule. It says nothing about the agency's own approvals or a grant's rules.",
+     "quote": "A local government that purchases goods and services under this section satisfies the requirement of the local government to seek competitive bids for the purchase of the goods and services",
+     "cite": "Government Code 791.025(c)",
+     "source": {
+      "label": "Texas Government Code, chapter 791, as published by the state",
+      "url": "https://tcss.legis.texas.gov/resources/GV/htm/GV.791.htm",
+      "dated": "Read December 26, 2026",
+      "file": "tx-gov-code-791.pdf"
+     },
+     "buys": null,
+     "entities": null,
+     "things": [],
+     "status": "confirmed",
+     "open": null
+    },
+    {
+     "id": "B",
+     "name": "A cooperative purchasing program",
+     "law": "Local Government Code 271.101 and 271.102",
+     "use": "Goods and services through another local government or an organization of governments, in Texas or another state",
+     "needs": "Taking part in the program. The law says a member may sign an agreement",
+     "satisfies": "The state's bidding rule. It says nothing about the agency's own approvals or a grant's rules.",
+     "quote": "A local government that purchases goods or services under this subchapter satisfies any state law requiring the local government to seek competitive bids for the purchase of the goods or services",
+     "cite": "Local Government Code 271.102(c)",
+     "source": {
+      "label": "Texas Local Government Code, chapter 271, as published by the state",
+      "url": "https://tcss.legis.texas.gov/resources/LG/htm/LG.271.htm",
+      "dated": "Read December 26, 2026",
+      "file": "tx-local-gov-code-271.pdf"
+     },
+     "buys": null,
+     "entities": null,
+     "things": [],
+     "status": "confirmed",
+     "open": "Whether a privately run co-op counts as an organization of governments is a question for a lawyer."
+    },
+    {
+     "id": "C",
+     "name": "A regional council's contract, for cities",
+     "law": "Local Government Code 252.022(a)(12)(D)",
+     "use": "Goods sold under a contract run by a regional planning commission",
+     "needs": "An agreement with the council",
+     "satisfies": "The state's bidding rule. It says nothing about the agency's own approvals or a grant's rules.",
+     "quote": "under an interlocal contract for cooperative purchasing administered by a regional planning commission established under Chapter 391",
+     "cite": "Local Government Code 252.022(a)(12)(D)",
+     "source": {
+      "label": "Texas Local Government Code, chapter 252, as published by the state",
+      "url": "https://tcss.legis.texas.gov/resources/LG/htm/LG.252.htm",
+      "dated": "Read December 26, 2026",
+      "file": "tx-local-gov-code-252.pdf"
+     },
+     "buys": "goods",
+     "entities": [
+      "municipality"
+     ],
+     "things": [],
+     "status": "confirmed",
+     "open": null
+    },
+    {
+     "id": "D",
+     "name": "The state's own contracts",
+     "law": "Local Government Code 271.082 and 271.083",
+     "use": "Items on a contract the state bid",
+     "needs": "A resolution of the governing body, filed with the state",
+     "satisfies": "The state's bidding rule, for an item bought this way.",
+     "quote": "satisfies any state law requiring the local government to seek competitive bids for the purchase of the item",
+     "cite": "Local Government Code 271.083(b)",
+     "source": {
+      "label": "Texas Local Government Code, chapter 271, as published by the state",
+      "url": "https://tcss.legis.texas.gov/resources/LG/htm/LG.271.htm",
+      "dated": "Read December 26, 2026",
+      "file": "tx-local-gov-code-271.pdf"
+     },
+     "buys": null,
+     "entities": null,
+     "things": [],
+     "status": "confirmed",
+     "open": "The law says “item”. Whether that covers a service on its own is a question for a lawyer."
+    },
+    {
+     "id": "E",
+     "name": "Federal supply schedules",
+     "law": "Local Government Code 271.103",
+     "use": "What federal law lets local governments buy from GSA schedules",
+     "needs": "No membership",
+     "satisfies": "The state's bidding rule. It says nothing about the agency's own approvals or a grant's rules.",
+     "quote": "A local government may purchase goods or services available under Federal supply schedules of the United States General Services Administration to the extent permitted by federal law",
+     "cite": "Local Government Code 271.103(a)",
+     "source": {
+      "label": "Texas Local Government Code, chapter 271, as published by the state",
+      "url": "https://tcss.legis.texas.gov/resources/LG/htm/LG.271.htm",
+      "dated": "Read December 26, 2026",
+      "file": "tx-local-gov-code-271.pdf"
+     },
+     "buys": null,
+     "entities": null,
+     "things": [],
+     "status": "confirmed",
+     "open": "Outside an emergency, federal law is reported to open only the technology and security schedules. Agora hasn't read that first-hand."
+    },
+    {
+     "id": "F",
+     "name": "The state's technology contracts",
+     "law": "Government Code 2157.006 and 2157.068",
+     "use": "Technology through the Department of Information Resources (DIR)",
+     "needs": "No membership found",
+     "satisfies": "The state's bidding rule, for an item bought this way.",
+     "quote": "satisfies any state law requiring the local government to seek competitive bids for the purchase of the item",
+     "cite": "Government Code 2157.006(b)",
+     "source": {
+      "label": "Texas Government Code, chapter 2157, as published by the state",
+      "url": "https://statutes.capitol.texas.gov/Docs/GV/htm/GV.2157.htm",
+      "dated": "Read December 26, 2026",
+      "file": "tx-gov-code-2157.pdf"
+     },
+     "buys": null,
+     "entities": null,
+     "things": [
+      "technology",
+      "software",
+      "computers",
+      "information systems"
+     ],
+     "status": "confirmed",
+     "open": "A second law, Government Code 2054.0565, says much the same. Agora hasn't read its official text."
+    },
+    {
+     "id": "G",
+     "name": "A method named for school districts",
+     "law": "Education Code 44.031",
+     "use": "An agreement between governments, for a school district",
+     "needs": "The agreement itself",
+     "satisfies": "The school purchasing law. It is one of the methods the law lists.",
+     "quote": "an interlocal contract",
+     "cite": "Education Code 44.031(a)(4)",
+     "source": {
+      "label": "Texas Education Code, chapter 44, as published by the state",
+      "url": "https://statutes.capitol.texas.gov/Docs/ED/htm/ED.44.htm",
+      "dated": "Read December 26, 2026",
+      "file": "tx-ed-code-44.pdf"
+     },
+     "buys": null,
+     "entities": [
+      "school_district"
+     ],
+     "things": [],
+     "status": "confirmed",
+     "open": null
+    },
+    {
+     "id": "H",
+     "name": "The agency's own law",
+     "law": "Not read",
+     "use": "Transit, hospital, airport and other special bodies",
+     "needs": "Whatever its own law asks",
+     "satisfies": "Not known until its law is read.",
+     "quote": null,
+     "cite": null,
+     "source": null,
+     "buys": null,
+     "entities": [
+      "special_district"
+     ],
+     "things": [],
+     "status": "lead",
+     "open": "Never assume a city's or county's route applies. The agency's own law hasn't been read."
+    }
+   ],
+   "programs": {
+    "buyboard": {
+     "name": "BuyBoard",
+     "routes": [
+      "A",
+      "B"
+     ],
+     "lead": "TX",
+     "fee": true,
+     "settled": true,
+     "note": null,
+     "coop": "coop_buyboard"
+    },
+    "hgacbuy": {
+     "name": "HGACBuy",
+     "routes": [
+      "A",
+      "C"
+     ],
+     "lead": "TX",
+     "fee": true,
+     "settled": true,
+     "note": null,
+     "coop": "coop_hgacbuy"
+    },
+    "txshare": {
+     "name": "TXShare",
+     "routes": [
+      "A",
+      "C"
+     ],
+     "lead": "TX",
+     "fee": true,
+     "settled": true,
+     "note": "Belonging to the North Central Texas Council of Governments isn't the same as joining TXShare, which has its own agreement.",
+     "coop": null
+    },
+    "tips": {
+     "name": "TIPS",
+     "routes": [
+      "A"
+     ],
+     "lead": "TX",
+     "fee": true,
+     "settled": true,
+     "note": null,
+     "coop": "coop_tips"
+    },
+    "choice-partners": {
+     "name": "Choice Partners",
+     "routes": [
+      "A",
+      "B"
+     ],
+     "lead": "TX",
+     "fee": true,
+     "settled": true,
+     "note": null,
+     "coop": "coop_choice"
+    },
+    "goodbuy": {
+     "name": "GoodBuy",
+     "routes": [
+      "A"
+     ],
+     "lead": "TX",
+     "fee": null,
+     "settled": true,
+     "note": null,
+     "coop": null
+    },
+    "sourcewell": {
+     "name": "Sourcewell",
+     "routes": [
+      "B"
+     ],
+     "lead": "MN",
+     "fee": true,
+     "settled": true,
+     "note": null,
+     "coop": "coop_sourcewell"
+    },
+    "omnia": {
+     "name": "OMNIA Partners",
+     "routes": [
+      "B"
+     ],
+     "lead": null,
+     "fee": null,
+     "settled": false,
+     "note": "A private company runs it, and a public agency bids each contract. Name that agency for each one.",
+     "coop": "coop_omnia"
+    },
+    "1gpa": {
+     "name": "1GPA",
+     "routes": [
+      "B"
+     ],
+     "lead": null,
+     "fee": null,
+     "settled": false,
+     "note": "A private group runs it, and a public agency bids each contract. Name that agency for each one.",
+     "coop": "coop_1gpa"
+    },
+    "equalis": {
+     "name": "Equalis Group",
+     "routes": [
+      "A",
+      "B"
+     ],
+     "lead": null,
+     "fee": true,
+     "settled": false,
+     "note": "A private group runs it, and a public agency bids each contract. Name that agency for each one.",
+     "coop": "coop_equalis"
+    },
+    "pca": {
+     "name": "Purchasing Cooperative of America",
+     "routes": [
+      "A",
+      "B"
+     ],
+     "lead": null,
+     "fee": true,
+     "settled": false,
+     "note": null,
+     "coop": "coop_pca"
+    },
+    "naspo": {
+     "name": "NASPO ValuePoint",
+     "routes": [],
+     "lead": null,
+     "fee": true,
+     "settled": false,
+     "note": "It depends on whether Texas signed on to that contract.",
+     "coop": "coop_naspo"
+    },
+    "eandi": {
+     "name": "E&I Cooperative Services",
+     "routes": [],
+     "lead": null,
+     "fee": null,
+     "settled": false,
+     "note": "It serves schools and colleges. Nothing read says a city or county can join.",
+     "coop": "coop_eandi"
+    },
+    "tarrant-county": {
+     "name": "Tarrant County's program",
+     "routes": [
+      "A"
+     ],
+     "lead": "TX",
+     "fee": false,
+     "settled": true,
+     "note": null,
+     "coop": null
+    },
+    "collin-forum": {
+     "name": "Collin County purchasers' forum",
+     "routes": [],
+     "lead": "TX",
+     "fee": false,
+     "settled": false,
+     "note": "It publishes a member list, but no agreement was found.",
+     "coop": null
+    },
+    "epcnt": {
+     "name": "EPCNT, for schools",
+     "routes": [
+      "A",
+      "B"
+     ],
+     "lead": "TX",
+     "fee": null,
+     "settled": true,
+     "note": null,
+     "coop": null
+    },
+    "local-contract": {
+     "name": "Another local government's contract",
+     "routes": [
+      "A",
+      "B"
+     ],
+     "lead": "TX",
+     "fee": false,
+     "settled": true,
+     "note": null,
+     "coop": null
+    },
+    "state-contract": {
+     "name": "A state contract (SmartBuy or TXMAS)",
+     "routes": [
+      "D"
+     ],
+     "lead": "TX",
+     "fee": null,
+     "settled": true,
+     "note": null,
+     "coop": null
+    },
+    "dir": {
+     "name": "Texas DIR",
+     "routes": [
+      "F"
+     ],
+     "lead": "TX",
+     "fee": null,
+     "settled": true,
+     "note": null,
+     "coop": null
+    },
+    "gsa": {
+     "name": "A GSA schedule",
+     "routes": [
+      "E"
+     ],
+     "lead": null,
+     "fee": null,
+     "settled": true,
+     "note": null,
+     "coop": null
+    }
+   }
+  }
+ }
+}

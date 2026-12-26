@@ -6,11 +6,13 @@
 
 import home from "@/seed/rules/home-rule.json";
 import same from "@/seed/rules/same.json";
+import legal from "@/seed/rules/shared-routes.json";
 import { allRoutes, routesOf, type BuyRoute, type RouteLine, type RoutePath } from "./buy-routes";
 import { FEDERAL_MICRO_PURCHASE, FEDERAL_NOTE, fromPhrase } from "./buying-rules";
+import { EXTRA_RULES, type ExtraRule } from "./extra-rules";
 import { homeRuleIn, homeRuleOf, type HomeRule } from "./home-rule";
 import { heldPolicy, LOCAL_POLICIES, STATE_LAW, stateLaw, type StateLaw } from "./local-rules";
-import { endedOn, onDay, reaches, today, type Who } from "./route-facts";
+import { endedOn, factsOf, onDay, reaches, today, type Who } from "./route-facts";
 import { capText, floorText, plainFlags } from "./route-words";
 import { SCHOOL_LAWS } from "./school-reach";
 import { allStateRules, STATE_RULES_RESEARCHED } from "./state-rules";
@@ -78,11 +80,26 @@ export interface Rule {
   /** The document itself, a passage a search returned, or a line of the 50-state research. */
   how: "official" | "excerpt" | "once" | "research";
   fit: Fit;
+  /** What it does to a purchase. Null for a past purchase or a research note, which do nothing. */
+  does: "requires" | "adds" | "exempts" | "replaces" | "forbids" | "conflict" | null;
+  /** What its amount is a total of, where the text or a reader says. */
+  counts: string | null;
+  /** The legal route behind a shared contract (seed/rules/shared-routes.json). */
+  legal: string | null;
+  /** What goes in the file to show it was done, and the day it took effect. */
+  proof: string | null;
+  since: string | null;
+  /** Read in its own document, seen only in part, or something nobody has read. */
+  status: "confirmed" | "partly" | "lead";
 }
 
-const NOTHING = { things: [], conditions: [], limits: [], papers: [], approver: null, asks: null, amount: null, path: null, money: null, check: null, cite: null };
+const NOTHING = { things: [], conditions: [], limits: [], papers: [], approver: null, asks: null, amount: null, path: null, money: null, check: null, cite: null, does: null, counts: null, legal: null, proof: null, since: null, status: "confirmed" as const };
 
 // ------------------------------------------------------------------ each source, in the one shape
+
+const DOES_PATH: Record<RoutePath, Rule["does"]> = { small: "exempts", coop: "replaces", piggyback: "replaces", state: "replaces", federal: "replaces", interlocal: "replaces", exempt: "exempts", professional: "requires", preference: "exempts", sole_source: "exempts", emergency: "exempts", special: "exempts", change: "exempts" };
+/** Which legal route each of these records opens. */
+const LEGAL: Record<string, string> = legal.records;
 
 const TOPIC_OF: Record<RoutePath, Topic> = { small: "amount", coop: "contract", piggyback: "contract", state: "contract", federal: "contract", interlocal: "contract", exempt: "exempt", professional: "exempt", preference: "exempt", sole_source: "special", emergency: "special", special: "special", change: "special" };
 /** A limit written as 9999.99 stops short of $10,000, and a floor of 25000.01 starts above $25,000. */
@@ -99,6 +116,7 @@ export function ruleOfRoute(r: BuyRoute): Rule {
     money: r.use !== "money" ? null : /\bfederal\b|\bFTA\b/i.test(`${r.name} ${r.covers}`) ? "federal" : "named",
     conditions: r.conditions, limits: r.limits, papers: r.papers, check: r.asks,
     quote: r.quote, cite: r.cite, source: r.source, how: r.how,
+    does: r.use === "precedent" ? null : r.use === "term" ? "adds" : DOES_PATH[r.path], counts: factsOf(r).counts ?? null, legal: LEGAL[r.id] ?? null, status: r.how === "official" ? "confirmed" : "lead",
     fit: r.use === "precedent" ? "example" : r.use === "adopted" ? "if_adopted" : r.use === "term" || r.use === "money" || r.gov ? "adds" : r.path === "small" ? "floor" : "allows",
   };
 }
@@ -118,7 +136,8 @@ export function ruleOfLine(r: PolicyRule, at: { state: string; gov: string | nul
     asks: need ? { need, quotes: r.quotes ?? null } : null,
     approver: r.kind === "approval" && r.who ? { who: r.who, vote: Boolean(r.elected), quote: r.quote, cite: r.source.label } : null,
     money: r.kind === "federal" ? "federal" : null,
-    quote: r.quote, source: { label: r.source.label, url: r.source.url, dated: r.source.dated }, how: r.source.how === "excerpt" || r.source.how === "once" ? r.source.how : "official",
+    quote: r.quote, source: { label: r.source.label, url: r.source.url, dated: r.source.dated }, how: r.source.how === "excerpt" || r.source.how === "once" ? r.source.how : "official", status: r.source.how === "excerpt" ? "lead" : r.source.how === "once" ? "partly" : "confirmed",
+    does: r.kind === "discretion" ? "exempts" : r.kind === "coop" ? "replaces" : r.kind === "approval" || r.kind === "paperwork" ? "adds" : "requires",
     fit: at.gov ? "adds" : r.kind === "coop" ? "allows" : r.kind === "paperwork" ? "adds" : "floor",
   };
 }
@@ -126,16 +145,16 @@ export function ruleOfLine(r: PolicyRule, at: { state: string; gov: string | nul
 const CFR = { label: "2 CFR 200.320", url: "https://www.ecfr.gov/current/title-2/part-200/section-200.320", dated: null };
 const everyone = { state: null, gov: null, entity: null, only: null };
 const FEDERAL: Rule[] = [
-  { ...NOTHING, id: "fed-micro", key: "federal:fed-micro", layer: "federal", reach: everyone, topic: "amount", name: "One fair price", text: FEDERAL_NOTE, amount: { from: null, above: false, to: FEDERAL_MICRO_PURCHASE, through: true }, asks: { need: "none", quotes: null }, money: "federal", quote: "Micro-purchases may be awarded without soliciting competitive price or rate quotations if the recipient or subrecipient considers the price reasonable", cite: "2 CFR 200.320(a)(1)", source: CFR, how: "official", fit: "adds" },
-  { ...NOTHING, id: "fed-quotes", key: "federal:fed-quotes", layer: "federal", reach: everyone, topic: "amount", name: "Quotes from several suppliers", text: "Above the micro-purchase threshold, a purchase takes quotes from enough qualified suppliers, and a bid for the largest ones. The rule gives no number of quotes.", amount: { from: FEDERAL_MICRO_PURCHASE, above: true, to: null, through: false }, asks: { need: "quotes", quotes: null }, money: "federal", quote: "price or rate quotations must be obtained from an adequate number of qualified sources", cite: "2 CFR 200.320(a)(2)", source: CFR, how: "official", fit: "adds" },
-  { ...NOTHING, id: "fed-clauses", key: "federal:fed-clauses", layer: "federal", reach: everyone, topic: "paper", name: "Federal contract terms", text: "A contract counts for federal money only when its own text carries the federal terms.", money: "federal", quote: null, cite: "2 CFR Part 200, Appendix II", source: { label: "2 CFR Part 200, Appendix II", url: "https://www.ecfr.gov/current/title-2/part-200/appendix-Appendix%20II%20to%20Part%20200", dated: null }, how: "official", fit: "adds" },
+  { ...NOTHING, id: "fed-micro", key: "federal:fed-micro", layer: "federal", reach: everyone, topic: "amount", name: "One fair price", text: FEDERAL_NOTE, amount: { from: null, above: false, to: FEDERAL_MICRO_PURCHASE, through: true }, asks: { need: "none", quotes: null }, does: "exempts", money: "federal", quote: "Micro-purchases may be awarded without soliciting competitive price or rate quotations if the recipient or subrecipient considers the price reasonable", cite: "2 CFR 200.320(a)(1)", source: CFR, how: "official", fit: "adds" },
+  { ...NOTHING, id: "fed-quotes", key: "federal:fed-quotes", layer: "federal", reach: everyone, topic: "amount", name: "Quotes from several suppliers", text: "Above the micro-purchase threshold, a purchase takes quotes from enough qualified suppliers, and a bid for the largest ones. The rule gives no number of quotes.", amount: { from: FEDERAL_MICRO_PURCHASE, above: true, to: null, through: false }, asks: { need: "quotes", quotes: null }, does: "requires", money: "federal", quote: "price or rate quotations must be obtained from an adequate number of qualified sources", cite: "2 CFR 200.320(a)(2)", source: CFR, how: "official", fit: "adds" },
+  { ...NOTHING, id: "fed-clauses", key: "federal:fed-clauses", layer: "federal", reach: everyone, topic: "paper", name: "Federal contract terms", text: "A contract counts for federal money only when its own text carries the federal terms.", does: "adds", money: "federal", quote: null, cite: "2 CFR Part 200, Appendix II", source: { label: "2 CFR Part 200, Appendix II", url: "https://www.ecfr.gov/current/title-2/part-200/appendix-Appendix%20II%20to%20Part%20200", dated: null }, how: "official", fit: "adds" },
 ];
 
 const CITY: EntityType[] = ["municipality"], COUNTY: EntityType[] = ["county"], SCHOOL: EntityType[] = ["school_district"];
 
 function researched(): Rule[] {
   return allStateRules().flatMap((s) => {
-    const base = { ...NOTHING, layer: "state" as const, how: "research" as const, quote: null, source: { label: `${plainFlags(s.threshold_source)}, from Agora's 50-state research`, url: "/data", dated: STATE_RULES_RESEARCHED } };
+    const base = { ...NOTHING, layer: "state" as const, how: "research" as const, status: "lead" as const, quote: null, source: { label: `${plainFlags(s.threshold_source)}, from Agora's 50-state research`, url: "/data", dated: STATE_RULES_RESEARCHED } };
     const at = (entity: EntityType[] | null) => ({ state: s.code, gov: null, entity, only: null });
     const one = (id: string, topic: Topic, name: string, text: string, entity: EntityType[] | null, fit: Fit): Rule => ({ ...base, id: `${s.code}-${id}`, key: `research:${s.code}-${id}`, reach: at(entity), topic, name, text: plainFlags(text), fit });
     return [
@@ -151,13 +170,22 @@ function homeRules(): Rule[] {
     ([["city", CITY], ["county", COUNTY]] as const).map(([k, entity]): Rule => {
       const h = both[k];
       const s = h.sources[0] as HomeRule["sources"][number] | undefined;
-      return { ...NOTHING, id: `${state}-home-${k}`, key: `home:${state}-home-${k}`, layer: "state", reach: { state, gov: null, entity, only: null }, topic: "fit", name: "Local rules against the state's", text: h.says, check: h.inferred, quote: s?.quote ?? null, cite: s?.cite ?? null, source: { label: s?.cite ?? "No source found", url: s?.url ?? null, dated: home.read_on }, how: s?.how === "read" ? "official" : "excerpt", fit: fitOf(h.effect) };
+      return { ...NOTHING, id: `${state}-home-${k}`, key: `home:${state}-home-${k}`, layer: "state", reach: { state, gov: null, entity, only: null }, topic: "fit", does: "conflict", status: s?.how === "read" ? "confirmed" : "lead", name: "Local rules against the state's", text: h.says, check: h.inferred, quote: s?.quote ?? null, cite: s?.cite ?? null, source: { label: s?.cite ?? "No source found", url: s?.url ?? null, dated: home.read_on }, how: s?.how === "read" ? "official" : "excerpt", fit: fitOf(h.effect) };
     }),
   );
 }
 const fitOf = (e: HomeRule["effect"]): Fit => (e === "replaces" ? "gives_way" : e === "binds" ? "floor" : "unsettled");
 
-const schoolRules = (): Rule[] => SCHOOL_LAWS.map((l, i) => ({ ...NOTHING, id: `${l.state}-school-${i}`, key: `school:${l.state}-school-${i}`, layer: "state", reach: { state: l.state, gov: null, entity: SCHOOL, only: null }, topic: "fit", name: "A law that also binds schools", text: `${l.text} It covers ${l.cites.join(", ")}.`, quote: l.quote, cite: l.cite, source: l.source, how: "official", fit: "adds" }));
+const schoolRules = (): Rule[] => SCHOOL_LAWS.map((l, i) => ({ ...NOTHING, id: `${l.state}-school-${i}`, key: `school:${l.state}-school-${i}`, layer: "state", reach: { state: l.state, gov: null, entity: SCHOOL, only: null }, topic: "fit", does: "requires", name: "A law that also binds schools", text: `${l.text} It covers ${l.cites.join(", ")}.`, quote: l.quote, cite: l.cite, source: l.source, how: "official", fit: "adds" }));
+
+const EXTRA_TOPIC: Record<ExtraRule["does"], Topic> = { requires: "amount", adds: "paper", forbids: "contract", replaces: "contract", exempts: "exempt", conflict: "fit" };
+const ruleOfExtra = (r: ExtraRule): Rule => ({
+  ...NOTHING,
+  id: r.id, key: `extra:${r.id}`, layer: r.state ? "state" : "federal", reach: { state: r.state, gov: null, entity: r.entity, only: null },
+  topic: r.route ? "contract" : EXTRA_TOPIC[r.does], name: r.name, text: r.text, things: r.things, amount: r.amount, money: r.money === "transit" ? "federal" : r.money, check: r.check,
+  quote: r.quote, cite: r.cite, source: r.source, how: r.status === "lead" ? "excerpt" : "official", fit: r.does === "exempts" || r.does === "replaces" ? "allows" : "adds",
+  does: r.does, counts: r.counts, proof: r.proof, since: r.since, status: r.status,
+});
 
 let BOOK: Rule[] | null = null;
 /** Everything on file, for every state. */
@@ -170,6 +198,7 @@ export const rulebook = (): Rule[] =>
     ...researched(),
     ...homeRules(),
     ...schoolRules(),
+    ...EXTRA_RULES.map(ruleOfExtra),
   ]);
 
 // ------------------------------------------------------------------ one agency's rules
@@ -218,8 +247,8 @@ export function rulesReaching(who: Who, on = today()): RuleStackOf {
     ...stateLaw(who.state, who.entity).map((r: StateLaw) => ruleOfLine(r, { state: who.state, gov: null, entity: r.entities })),
     ...(held?.rules ?? []).map((r) => ruleOfLine(r, { state: who.state, gov: held!.agency, entity: [held!.entity] })),
   ].map((r): StackedRule => ({ ...r, reaches: "yes", also: (SAME[r.id] ?? []).flatMap((id) => byKey.get(`route:${id}`) ?? []) }));
-  const paired = new Set(lines.flatMap((l) => l.also.map((r) => r.key)));
-  const rest = rulebook().filter((r) => /^(federal|research|home|school):/.test(r.key) && mine(r)).map((r): StackedRule => ({ ...r, reaches: "yes", also: [] }));
+  const rest = rulebook().filter((r) => /^(federal|research|home|school|extra):/.test(r.key) && mine(r)).map((r): StackedRule => ({ ...r, reaches: "yes", also: (SAME[r.id] ?? []).flatMap((id) => byKey.get(`route:${id}`) ?? []) }));
+  const paired = new Set([...lines, ...rest].flatMap((l) => l.also.map((r) => r.key)));
   const order: Layer[] = ["federal", "state", "local"];
   const rules = [...rest.filter((r) => r.how !== "research"), ...lines, ...routes.filter((r) => !paired.has(r.key)), ...rest.filter((r) => r.how === "research")]
     .map((r) => (r.layer === "state" && r.fit === "floor" ? { ...r, fit: state } : r))

@@ -2,7 +2,7 @@
 
 The laws, codes, manuals, policies and contract papers Agora has collected, and the research done on them. Written by `npm run index:documents` from the README beside each set, so change those and run it again.
 
-**603 documents**, 512 of them read for a rule or a contract, and **218 research files**.
+**603 documents**, 512 of them read for a rule or a contract, and **220 research files**. **49 more** were saved from the research's links and [nobody has read them yet](#saved-and-not-read-yet).
 
 What couldn't be stored, with its link and the reason, is under [Not kept here](seed/rules/source/README.md#not-kept-here).
 
@@ -76,6 +76,7 @@ What each file is, who made it and how far to trust it: [research/README.md](res
 - [agora-notes/state-files-compared.md](research/agora-notes/state-files-compared.md)
 - [agora-notes/txshare-pages.md](research/agora-notes/txshare-pages.md)
 - [document-links.csv](research/document-links.csv)
+- [download-results/2026-12-26-states-and-coops.csv](research/download-results/2026-12-26-states-and-coops.csv)
 - [handoff-2026-12-26/agencies.csv](research/handoff-2026-12-26/agencies.csv)
 - [handoff-2026-12-26/claude-code-to-do-list.md](research/handoff-2026-12-26/claude-code-to-do-list.md)
 - [handoff-2026-12-26/co-op-memberships.csv](research/handoff-2026-12-26/co-op-memberships.csv)
@@ -284,6 +285,7 @@ What each file is, who made it and how far to trust it: [research/README.md](res
 - [received/files.csv](research/received/files.csv)
 - [received/metro-research-loose-files/denver-buying-rules-by-agency.json](research/received/metro-research-loose-files/denver-buying-rules-by-agency.json)
 - [received/metro-research-loose-files/phoenix-buying-rules-by-agency.json](research/received/metro-research-loose-files/phoenix-buying-rules-by-agency.json)
+- [save-by-hand.md](research/save-by-hand.md)
 - [What each agency's documents were found to say](seed/rules/found/): 127 agencies, waiting for a person to check
 - [The 50-state cooperative purchasing research](seed/states/source/)
 - [The co-op directory's sources and member lists](seed/coops/source/)
@@ -1260,3 +1262,122 @@ What each file is, who made it and how far to trust it: [research/README.md](res
 ### City of Cheyenne
 
 - [Wyoming, Cheyenne: City of Cheyenne, Purchasing Policy (no date seen)](seed/rules/source/wy-cheyenne-purchasing-policy.pdf) ([official source](https://www.cheyennecity.org/files/sharedassets/public/v/1/departments/city-treasurer/purchasing/city-of-cheyenne-purchasing-policy.pdf))
+
+## Saved and not read yet
+
+Documents and web pages the research links to, kept as they were on the day. No rule in Agora rests on these copies.
+
+### California
+
+- [California Department of Education: School Bidding Quick Reference](research/documents/california/california-department-of-education-school-bidding-quick-reference.html) ([where it came from](https://www.cde.ca.gov/ls/fa/biddingquickref.asp))
+
+### Colorado
+
+- [State Purchasing and Contracts Office: Colorado Procurement Code and Rules combined, unofficial copy updated August 2026](research/documents/colorado/state-purchasing-and-contracts-office-colorado-procurement-code-and-rules-combined-unofficial-copy-updated-a.pdf) ([where it came from](https://osc.colorado.gov/sites/osc/files/documents/Unofficial%20Code%20&%20Rules%20Updated%2008-01-2026.pdf))
+
+### Connecticut
+
+- [General Statutes Chapter 58: State purchasing law including cooperative purchasing 4a-53](research/documents/connecticut/general-statutes-chapter-58-state-purchasing-law-including-cooperative-purchasing-4a-53.html) ([where it came from](https://www.cga.ct.gov/current/pub/chap_058.htm))
+
+### Delaware
+
+- [Government Support Services: Small purchase thresholds and procedures](research/documents/delaware/government-support-services-small-purchase-thresholds-and-procedures.html) ([where it came from](https://mymarketplace.delaware.gov/agencies/spp.shtml))
+- [Title 29 Ch 69: State procurement code chapter](research/documents/delaware/title-29-ch-69-state-procurement-code-chapter.html) ([where it came from](https://delcode.delaware.gov/title29/c069/))
+
+### Federal
+
+- [Acquisition.gov: Table of effective dates for micro-purchase and simplified acquisition thresholds](research/documents/federal/acquisition-gov-table-of-effective-dates-for-micro-purchase-and-simplified-acquisition.html) ([where it came from](https://www.acquisition.gov/tableofeffectivedatesforMPTandSAT))
+- [GSA Multiple Award Schedule: Cooperative Purchasing, Disaste: GSAM subpart 538.70](research/documents/federal/gsa-multiple-award-schedule-cooperative-purchasing-gsam-subpart-538-70.html) ([where it came from](https://www.acquisition.gov/gsam/subpart-538.70))
+- [GSA Multiple Award Schedule: Cooperative Purchasing, Disaste: GSAR 552.238-80 Industrial Funding Fee](research/documents/federal/gsa-multiple-award-schedule-cooperative-purchasing-gsar-552-238-80-industrial-funding-fee.pdf) ([where it came from](https://www.acquisition.gov/node/58496/printable/pdf))
+
+### Florida
+
+- [Florida Statutes 255.20: Local public construction bidding law](research/documents/florida/florida-statutes-255-20-local-public-construction-bidding-law.html) ([where it came from](https://www.flsenate.gov/Laws/Statutes/2026/0255.20))
+- [Florida Statutes Chapter 163: Interlocal cooperation law section 163.01](research/documents/florida/florida-statutes-chapter-163-interlocal-cooperation-law-section-163-01.html) ([where it came from](https://www.flsenate.gov/Laws/Statutes/2026/Chapter163/All))
+- [Florida Statutes Chapter 287: Procurement of personal property and services](research/documents/florida/florida-statutes-chapter-287-procurement-of-personal-property-and-services.html) ([where it came from](https://www.flsenate.gov/Laws/Statutes/2026/Chapter287/All))
+
+### Hawaii
+
+- [HRS Chapter 103D: Hawaii Public Procurement Code, covers state and counties, current web version](research/documents/hawaii/hrs-chapter-103d-hawaii-public-procurement-code-covers-state-and-counties-current-web-v.html) ([where it came from](https://data.capitol.hawaii.gov/hrscurrent/Vol02_Ch0046-0115/HRS0103D/HRS_0103D-.htm))
+
+### Indiana
+
+- [Title 36 Article 1: Local government law including interlocal cooperation and public works bidding](research/documents/indiana/title-36-article-1-local-government-law-including-interlocal-cooperation-and-public-works.pdf) ([where it came from](https://iga.in.gov/ic/2026/Title_36/Article_1.pdf))
+
+### Kentucky
+
+- [KRS Chapter 45A: Kentucky Model Procurement Code section index](research/documents/kentucky/krs-chapter-45a-kentucky-model-procurement-code-section-index.html) ([where it came from](https://apps.legislature.ky.gov/law/statutes/chapter.aspx?id=37250))
+
+### Maryland
+
+- [State Finance and Procurement 13-102: Procurement methods law](research/documents/maryland/state-finance-and-procurement-13-102-procurement-methods-law.html) ([where it came from](https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gsf&section=13-102&enactments=false))
+
+### Massachusetts
+
+- [General Laws Ch 30B: Uniform Procurement Act for local governments section 1](research/documents/massachusetts/general-laws-ch-30b-uniform-procurement-act-for-local-governments-section-1.html) ([where it came from](https://malegislature.gov/Laws/GeneralLaws/PartI/TitleIII/Chapter30b/section1))
+- [General Laws Ch 40 s 4A: Intermunicipal agreements law](research/documents/massachusetts/general-laws-ch-40-s-4a-intermunicipal-agreements-law.html) ([where it came from](https://malegislature.gov/Laws/GeneralLaws/PartI/TitleVII/Chapter40/Section4A))
+
+### Missouri
+
+- [Section 34.046: State cooperative purchasing authority](research/documents/missouri/section-34-046-state-cooperative-purchasing-authority.html) ([where it came from](https://revisor.mo.gov/main/OneSection.aspx?bid=900&hl=&section=34.046))
+- [Section 50.660: County contract and bidding rules](research/documents/missouri/section-50-660-county-contract-and-bidding-rules.html) ([where it came from](https://revisor.mo.gov/main/OneSection.aspx?bid=1784&hl=&section=50.660))
+
+### Montana
+
+- [MCA 18-4 Part 3: Montana Procurement Act source selection](research/documents/montana/mca-18-4-part-3-montana-procurement-act-source-selection.html) ([where it came from](https://mca.legmt.gov/bills/mca/title_0180/chapter_0040/part_0030/sections_index.html))
+- [MCA 7-5-4302: City bidding law](research/documents/montana/mca-7-5-4302-city-bidding-law.html) ([where it came from](https://mca.legmt.gov/bills/mca/title_0070/chapter_0050/part_0430/section_0020/0070-0050-0430-0020.html))
+
+### National
+
+- [NASPO ValuePoint: Data Communications portfolio](research/documents/national/naspo-valuepoint-data-communications-portfolio.html) ([where it came from](https://www.naspovaluepoint.org/portfolios/data-communications-2019-2026/))
+- [NASPO ValuePoint: Equipment Rental portfolio](research/documents/national/naspo-valuepoint-equipment-rental-portfolio.html) ([where it came from](https://www.naspovaluepoint.org/portfolios/equipment-rental-services-standard-emergency/))
+- [NASPO ValuePoint: Facilities Maintenance and Industrial Supplies portfolio](research/documents/national/naspo-valuepoint-facilities-maintenance-and-industrial-supplies-portfolio.html) ([where it came from](https://www.naspovaluepoint.org/portfolios/facilities-mro-industrial-supplies/))
+- [NASPO ValuePoint: FAQs for Suppliers](research/documents/national/naspo-valuepoint-faqs-for-suppliers.html) ([where it came from](https://www.naspovaluepoint.org/faqs-for-suppliers/))
+- [NASPO ValuePoint: NASPO PA Process](research/documents/national/naspo-valuepoint-naspo-pa-process.pdf) ([where it came from](https://www.naspovaluepoint.org/wp-content/uploads/2026/07/NVP_PA_Process.pdf))
+- [NASPO ValuePoint: Who can use NASPO ValuePoint contracts](research/documents/national/naspo-valuepoint-who-can-use-naspo-valuepoint-contracts.html) ([where it came from](https://www.naspovaluepoint.org/faq/who-can-use-naspo-valuepoint-contracts/))
+
+### Nebraska
+
+- [Chapter 13: City and county law including Interlocal Cooperation Act](research/documents/nebraska/chapter-13-city-and-county-law-including-interlocal-cooperation-act.html) ([where it came from](https://nebraskalegislature.gov/laws/laws-index/chap13-full.html))
+- [Chapter 73: Public lettings and contracts including State Procurement Act](research/documents/nebraska/chapter-73-public-lettings-and-contracts-including-state-procurement-act.html) ([where it came from](https://nebraskalegislature.gov/laws/laws-index/chap73-full.html))
+
+### Nevada
+
+- [NAC Chapter 333: State Purchasing Regulations](research/documents/nevada/nac-chapter-333-state-purchasing-regulations.html) ([where it came from](https://www.leg.state.nv.us/nac/NAC-333.html))
+- [NRS Chapter 332: Local Government Purchasing, includes joinder and cooperative buying](research/documents/nevada/nrs-chapter-332-local-government-purchasing-includes-joinder-and-cooperative-buying.html) ([where it came from](https://www.leg.state.nv.us/Division/Legal/LawLibrary/NRS/NRS-332.html))
+- [NRS Chapter 333: State Purchasing Act](research/documents/nevada/nrs-chapter-333-state-purchasing-act.html) ([where it came from](https://www.leg.state.nv.us/nrs/NRS-333.html))
+
+### New jersey
+
+- [Division of Local Government Services: Local agency procurement laws page](research/documents/new-jersey/division-of-local-government-services-local-agency-procurement-laws-page.html) ([where it came from](https://www.nj.gov/dca/dlgs/programs/NJ_LAPL.shtml))
+
+### Oregon
+
+- [Department of Administrative Services: Oregon Procurement Manual](research/documents/oregon/department-of-administrative-services-oregon-procurement-manual.html) ([where it came from](https://www.oregon.gov/das/OPM/Pages/intro.aspx))
+- [ORS Chapter 190: Cooperation of Governmental Units, current edition web page](research/documents/oregon/ors-chapter-190-cooperation-of-governmental-units-current-edition-web-page.html) ([where it came from](https://www.oregonlegislature.gov/bills_laws/ors/ors190.html))
+- [ORS Chapter 279A: Public Contracting General Provisions, current edition web page](research/documents/oregon/ors-chapter-279a-public-contracting-general-provisions-current-edition-web-page.html) ([where it came from](https://www.oregonlegislature.gov/bills_laws/ors/ors279a.html))
+- [ORS Chapter 279B: Public Procurements of Goods and Services, current edition web page](research/documents/oregon/ors-chapter-279b-public-procurements-of-goods-and-services-current-edition-web-page.html) ([where it came from](https://www.oregonlegislature.gov/bills_laws/ors/ors279b.html))
+- [ORS Chapter 279C: Public Improvements and Related Contracts, current edition web page](research/documents/oregon/ors-chapter-279c-public-improvements-and-related-contracts-current-edition-web-page.html) ([where it came from](https://www.oregonlegislature.gov/bills_laws/ors/ors279c.html))
+
+### Pennsylvania
+
+- [Department of Community and Economic Development: Purchasing Handbook for local governments landing page](research/documents/pennsylvania/department-of-community-and-economic-development-purchasing-handbook-for-local-governments-landing-page.html) ([where it came from](https://dced.pa.gov/download/purchasing-handbook/))
+- [Title 53 Municipalities Generally: Municipalities title including Ch 23 intergovernmental cooperation](research/documents/pennsylvania/title-53-municipalities-generally-municipalities-title-including-ch-23-intergovernmental-cooperation.pdf) ([where it came from](https://www.legis.state.pa.us/WU01/LI/LI/CT/PDF/53/53.PDF))
+
+### Rhode island
+
+- [General Laws Ch 37-2: State Purchases Act](research/documents/rhode-island/general-laws-ch-37-2-state-purchases-act.html) ([where it came from](https://webserver.rilegislature.gov/Statutes/TITLE37/37-2/INDEX.htm))
+- [General Laws Ch 45-55: Award of municipal contracts law](research/documents/rhode-island/general-laws-ch-45-55-award-of-municipal-contracts-law.html) ([where it came from](https://webserver.rilegislature.gov/Statutes/TITLE45/45-55/INDEX.htm))
+
+### Texas
+
+- [BuyBoard (The Local Government Purchasing Cooperative): BuyBoard advisory: Purchasing with Federal Funds](research/documents/texas/buyboard-the-local-government-purchasing-cooperati-buyboard-advisory-purchasing-with-federal-funds.pdf) ([where it came from](https://assets-us-01.kc-usercontent.com:443/37044744-256f-009a-8039-e00bdaabaf39/77344d0f-0969-4ad9-8fce-fafdf5fd9ad3/BuyBoard%20Advisory-Purchasing%20with%20Federal%20Funds.%20v.1.05.2026.pdf))
+- [BuyBoard (The Local Government Purchasing Cooperative): BuyBoard Interlocal Participation Agreement (Texas)](research/documents/texas/buyboard-the-local-government-purchasing-cooperati-buyboard-interlocal-participation-agreement-texas.pdf) ([where it came from](https://assets-us-01.kc-usercontent.com:443/37044744-256f-009a-8039-e00bdaabaf39/e06a3b0a-2f78-412f-9139-cd8fe3745bb7/Interlocal%20Participation%20Agreement.pdf))
+- [BuyBoard (The Local Government Purchasing Cooperative): City of Dallas Procurement Accountability Report](research/documents/texas/buyboard-the-local-government-purchasing-cooperati-city-of-dallas-procurement-accountability-report.pdf) ([where it came from](https://dallascityhall.com/government/citymanager/Documents/Council%20Materials/Procurement%20Accountability%20Report%20April%202026.pdf))
+- [Local governments (statewide): Dallas City Council annotated agenda, October 22, 2025](research/documents/texas/local-governments-statewide-dallas-city-council-annotated-agenda-october-22-2025.pdf) ([where it came from](https://citysecretary2.dallascityhall.com/pdf/CC2025/102225AN.pdf))
+- [Texas DIR Cooperative Contracts (technology): City of Dallas annotated council agenda](research/documents/texas/texas-dir-cooperative-contracts-technology-city-of-dallas-annotated-council-agenda.pdf) ([where it came from](https://citysecretary2.dallascityhall.com/pdf/CC2025/121025AN.pdf))
+
+### Vermont
+
+- [16 VSA 559: School public bids law](research/documents/vermont/16-vsa-559-school-public-bids-law.html) ([where it came from](https://legislature.vermont.gov/statutes/section/16/009/00559))
+- [24 VSA Ch 121: Intermunicipal cooperation and services law](research/documents/vermont/24-vsa-ch-121-intermunicipal-cooperation-and-services-law.html) ([where it came from](https://legislature.vermont.gov/statutes/fullchapter/24/121))

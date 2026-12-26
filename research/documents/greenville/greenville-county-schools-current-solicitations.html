@@ -1,0 +1,654 @@
+
+<!DOCTYPE HTML>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Google tag (gtag.js) -->
+
+
+<!-- End Google Tag Manager -->
+
+<link href="/_css/lightbox.min.css" rel="stylesheet" />
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-GLhlTQ8iRABdZLl6O3oVMWSktQOp6b7In1Zl3/Jr59b6EGGoI1aFkw7cmDA6j6gD" crossorigin="anonymous">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css"> <link rel="stylesheet" href="/_css/custom23.css?v=18">
+<meta name="keywords" content="Current Solicitations" />
+<meta name="description" content="Current Solicitations" />
+<meta property="og:title" content="Current Solicitations" />
+<meta property="og:description" content="Current Solicitations" />
+<meta property="og:image" content="https://www.greenville.k12.sc.us/images/GCSLogo.jpg">
+<meta property="og:url" content="https://www.greenville.k12.sc.us/Departments/main.asp?titleid=solicitations">
+<meta property="fb:app_id" content="276382206676335"/>
+<meta property="og:type" content="website">
+
+<style>
+/* Side Menu */
+
+.nav-side {
+	position: fixed;
+	right: 0;
+	top: 110px;
+	width: 100%;
+	max-width: 250px;
+	background-color: #C75000;
+    background: rgba(199,80,0,0.9);
+	box-sizing: border-box;
+	padding: 20px;
+	color: white;
+	margin-right: -250px;
+	transition: margin 200ms ease-in-out;
+	z-index: 1;
+    border-bottom-right-radius: .5em;
+}
+.nav-side a {
+	text-decoration: none!important;
+		}
+.nav-side.nav-open {
+  margin-right: 0;
+  box-shadow: 1px 1px 3px rgba(0, 0, 0, 0.1);
+}
+.nav-toggle1, .nav-toggle2, .nav-toggle3, .nav-toggle4, .nav-toggle5, .nav-toggle6, .nav-toggle7, .nav-toggle8, .nav-toggle9, .nav-toggle10, .nav-toggle11 {
+  position: absolute;
+  left: -200px;
+  top: -25px;
+  width: 200px;
+  height: 40px;
+  background-color: #C75000;
+  background: rgba(199,80,0,0.9);
+  text-decoration: none;
+  text-align: center;
+  border-top-left-radius: .5em;
+  border-bottom-left-radius: .5em;
+  box-shadow: 1px 0 3px rgba(0, 0, 0, 0.1);
+}
+.nav-toggle3:before, .nav-toggle4:before, .nav-toggle5:before, .nav-toggle6:before, .nav-toggle7:before, .nav-toggle8:before, .nav-toggle9:before, .nav-toggle10:before, .nav-toggle11:before {
+  font-weight: 600;
+  color: white;
+  line-height: 40px;
+}
+.nav-toggle3:before {
+	content: "\25B7 " " Academics" ;
+}
+.nav-toggle4:before {
+	content: "\25B7 " " Academics" ;
+}
+.nav-toggle5:before {
+	content: "\25B7 " " Communications" ;
+}
+.nav-toggle6:before {
+	content: "\25B7 " " Education Technology" ;
+}
+.nav-toggle7:before {
+	content: "\25B7 " " Energy Management" ;
+}
+.nav-toggle8:before {
+	content: "\25B7 " " Finance" ;
+}
+.nav-toggle9:before {
+	content: "\25B7 " " Operations" ;
+}
+.nav-toggle10:before {
+	content: "\25B7 " " Student Services" ;
+}
+.nav-toggle11:before {
+	content: "\25B7 " " Transportation" ;
+}
+.nav-side.nav-open .nav-toggle3:before, .nav-side.nav-open .nav-toggle4:before, .nav-side.nav-open .nav-toggle5:before, .nav-side.nav-open .nav-toggle6:before, .nav-side.nav-open .nav-toggle7:before, .nav-side.nav-open .nav-toggle8:before, .nav-side.nav-open .nav-toggle9:before, .nav-side.nav-open .nav-toggle10:before, .nav-side.nav-open .nav-toggle11:before {
+	content: "\2573";
+	font-weight: bold;
+	width:100px;
+}
+.nav-side.nav-open .nav-toggle3, .nav-side.nav-open .nav-toggle4, .nav-side.nav-open .nav-toggle5, .nav-side.nav-open .nav-toggle6, .nav-side.nav-open .nav-toggle7, .nav-side.nav-open .nav-toggle8, .nav-side.nav-open .nav-toggle9, .nav-side.nav-open .nav-toggle10, .nav-side.nav-open .nav-toggle11 {
+	width:100px;
+	left:-100px;
+}
+.nav-side.nav-open .dot {
+	display:none;
+}
+.dot {
+  position: relative;
+  height: 16px;
+  width: 16px;
+  /*background: #34FF4A;*/
+  background:#ffffff;
+  border-radius: 50%;
+  float:left;
+  margin-top:10px;
+  margin-left:10px;
+}
+.dot:after {
+  content: "";
+  position: absolute;
+  top: 3px;
+  left: 3px;
+  height: 10px;
+  width: 10px;
+  border-radius: 50%;
+ /* background: #34FF4A;*/
+  background:#ffffff;
+  animation: pulse 2s infinite;
+  transform-origin: center center;
+}
+
+@keyframes pulse {
+  0% {
+    transform: scale(1);
+    opacity: 1;
+  }
+  25% {
+    transform: scale(1);
+    opacity: 1;
+  }
+  100% {
+    transform: scale(4.5);
+    opacity: 0;
+  }
+}
+</style>
+
+<title>Current Solicitations</title>
+<meta name="viewport" content="width=device-width">
+</head>
+<body>
+<div class="container-fluid" style="position:relative;">
+  <nav class="navbar navbar-expand-xl fixed-top">
+ <a id="skip" href="#deepcontent">Skip to main content</a>
+<!-- <button id="pauseButton1" class="pauseButton pause btn btn-sm btn-secondary"><span class="fa fa-pause" aria-hidden="true"></span> Pause Scrolling Images</button>	-->
+  <div class="container" id="navcont">
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarTogglerDemo03" aria-controls="navbarTogglerDemo03" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <a class="navbar-brand" href="/" itemscope itemtype="http://schema.org/Organization"><img itemprop="logo" class="gcslogo" src="/images/GCSLogo2021.svg" alt="Greenville County Schools Logo - navigate to home page" /></a>
+    <div class="collapse navbar-collapse" id="navbarTogglerDemo03">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+          <li class="nav-item">
+          <a data-bs-toggle="offcanvas" href="#leftOffcanvas" role="button" aria-controls="leftOffcanvas" class="nav-link btn btn-light float-start"><span class="bi-list" aria-hidden="true"></span> Quicklinks</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link btn btn-light float-start" href="/"><span class="bi-house-fill" aria-hidden="true"></span> Home</a>
+        </li>
+          <li class="nav-item">
+          <a href="/Schools/main.asp?titleid=schoolshome" class="nav-link btn btn-light float-start" data-bs-toggle="modal" data-bs-target="#schoolDrop">Schools <span style="font-size:.75em;" class="bi-caret-down-fill" aria-hidden="true"></span></a>
+          </li>
+          <li class="nav-item">
+          <a href="/Parents/main.asp?titleid=parentshome" class="nav-link btn btn-light float-start" data-bs-toggle="modal" data-bs-target="#parentDrop">Students & Parents <span style="font-size:.75em;" class="bi-caret-down-fill" aria-hidden="true"></span></a>
+        </li>
+          <li class="nav-item">
+          <a href="/About/main.asp?titleid=aboutus" class="nav-link btn btn-light float-start" data-bs-toggle="modal" data-bs-target="#aboutDrop">About <span style="font-size:.75em;" class="bi-caret-down-fill" aria-hidden="true"></span></a>
+        </li>
+          <li class="nav-item">
+          <a href="/Employment/main.asp?titleid=careers" class="nav-link btn btn-light float-start">Jobs</a>
+        </li>
+          <li class="nav-item">
+          <a href="https://sites.google.com/greenvilleschools.us/employees/home" target="_blank" class="nav-link btn btn-light float-start">Employees</a>
+        </li>
+      </ul>
+      
+        
+        <button class="btn btn-success" type="submit" title="search"><span class="bi-search" aria-hidden="true"></span></button>
+      </form>
+    </div>
+  </div>
+</nav><!-- Modal for schools -->
+<div class="modal fade" id="schoolDrop" tabindex="-1" aria-labelledby="schoolDrop" aria-hidden="true">
+  <div class="modal-dialog modal-xl">
+    <div class="modal-content">
+      <div class="modal-header">
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+<div class="container-fluid" id="schoolsdrop">
+  <div class="row">
+    <div class="col-lg-4">
+    <div class="card">
+  <div class="card-header text-bg-success"><h3 class="fs-5">Schools</h3></div>
+        <div class="list-group list-group-flush">
+          <a class="list-group-item list-group-item-action lh-1" href="/Schools/main.asp?titleid=schoolshome">Schools HOME</a>
+          <a class="list-group-item list-group-item-action lh-1" rel="noopener" href="https://fys.greenville.k12.sc.us/" target="_blank">Find Your School</a>
+          <a class="list-group-item list-group-item-action lh-1" href="/Schools/main.asp?titleid=choice">School Choice</a>
+          <a class="list-group-item list-group-item-action lh-1" href="/Schools/Child">Child Development Centers</a>
+          <a class="list-group-item list-group-item-action lh-1" href="/Schools/Elementary/">Elementary Schools</a>
+          <a class="list-group-item list-group-item-action lh-1" href="/Schools/Middle/">Middle Schools</a>
+          <a class="list-group-item list-group-item-action lh-1" href="/Schools/High/">High Schools</a>
+          <a class="list-group-item list-group-item-action lh-1" href="/Schools/Special/">Special Centers</a>
+          <a class="list-group-item list-group-item-action lh-1" href="/Schools/main.asp?titleid=profiles">School / Center Profiles</a>
+          <a class="list-group-item list-group-item-action lh-1" href="/Schools/main.asp?titleid=directions">Maps and Directions</a>
+        </div>
+</div>    
+</div>
+    <div class="col-lg-4">
+   <div class="card">
+  <div class="card-header text-bg-success"><h3 class="fs-5">Special Focus</h3></div>
+         <div class="list-group list-group-flush">
+          <a class="list-group-item list-group-item-action lh-1" href="https://sites.google.com/greenvilleschools.us/armes/home" target="_blank" rel="noopener">ARMES Program</a>
+          <a class="list-group-item list-group-item-action lh-1" href="/Schools/special/">Career Centers</a>
+          <a class="list-group-item list-group-item-action lh-1" rel="noopener" href="https://www.fineartscenter.net" target="_blank">Fine Arts Center</a>
+          <a class="list-group-item list-group-item-action lh-1" rel="noopener" href="/innovation/" target="_blank">CTE Innovation Center</a>
+          <a class="list-group-item list-group-item-action lh-1" href="/Schools/main.asp?titleid=ib">International Baccalaureate</a>
+          <a class="list-group-item list-group-item-action lh-1" href="/Schools/main.asp?titleid=newtech">New Tech Schools</a>
+          <a class="list-group-item list-group-item-action lh-1" rel="noopener" href="https://ropermountain.org/" target="_blank">Roper Mountain Science Center</a>
+          <a class="list-group-item list-group-item-action lh-1" href="/Parents/main.asp?titleid=magnet">Magnet Academies</a>
+          <a class="list-group-item list-group-item-action lh-1" href="/Parents/main.asp?titleid=counselhb">Medical Homebound Program</a>
+          <a class="list-group-item list-group-item-action lh-1" rel="noopener" href="/sterling/" target="_blank">Sterling School Charles Townes Gifted Center</a>
+          <a class="list-group-item list-group-item-action lh-1" rel="noopener" href="/washctr/" target="_blank">Washington Center</a>
+    </div>
+</div>        
+    </div>
+    <div class="col-lg-4">
+   <div class="card">
+  <div class="card-header text-bg-success"><h3 class="fs-5">Non-Traditional Schools</h3></div>
+           <div class="list-group list-group-flush">
+          <a class="list-group-item list-group-item-action lh-1" href="/Schools/main.asp?titleid=alted">Alternative School Programs</a>
+          <a class="list-group-item list-group-item-action lh-1" rel="noopener" href="/Parents/main.asp?titleid=virtualprogram">GCS Virtual Programs</a>
+          <a class="list-group-item list-group-item-action lh-1" rel="noopener" href="/grouphomes/" target="_blank">Group Homes</a>
+          <a class="list-group-item list-group-item-action lh-1" href="/Parents/main.asp?titleid=counselhs">Home School</a>
+          <a class="list-group-item list-group-item-action lh-1" rel="noopener" href="/lifelong/" target="_blank">Lifelong Learning (Adult Education)</a>
+          <a class="list-group-item list-group-item-action lh-1" rel="noopener" href="/sdp/" target="_blank">Satellite Diploma Program</a>
+        </div>
+</div>     
+        </div>
+      </div>
+    </div>
+     </div>
+      <div class="modal-footer">
+        <a href="/" type="button" class="btn btn-success"><span class="bi-house-fill" aria-hidden="true"></span> HOME</a>
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal"><span class="bi-x-lg" aria-hidden="true"></span> Close</button>
+      </div>
+    </div>
+  </div>
+</div> <!-- Modal for Students & Parents -->
+<div class="modal fade" id="parentDrop" tabindex="-1" aria-labelledby="parentDrop" aria-hidden="true">
+  <div class="modal-dialog modal-xl modal-dialog-scrollable">
+    <div class="modal-content">
+      <div class="modal-header">
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+<div class="container-fluid" id="parentdrop">
+    <div class="row">  
+    <div class="col-lg-3">
+<div class="card">
+  <div class="card-header text-bg-success"><h3 class="fs-5">Enrollment</h3></div>
+
+    <div class="list-group list-group-flush">
+      <a class="list-group-item list-group-item-action lh-1" href="/Parents/main.asp?titleid=enrollment">Enroll in School</a>
+     <a class="list-group-item list-group-item-action lh-1" href="/Parents/main.asp?titleid=forms">Forms</a>
+      <a class="list-group-item list-group-item-action lh-1" href="/Parents/main.asp?titleid=faq">FAQs</a>
+      <a class="list-group-item list-group-item-action lh-1" href="https://fys.greenville.k12.sc.us/" target="_blank" rel="noopener">Find Your School</a>
+      <a class="list-group-item list-group-item-action lh-1" href="/Parents/main.asp?titleid=progreg">Registration Information</a>
+      <a class="list-group-item list-group-item-action lh-1" href="/Parents/main.asp?titleid=backpack">Setting Up a Backpack Account</a>
+     
+</div>
+</div>
+<div class="d-grid">
+<a class="btn btn-success m-1 text-start" href="/Parents/main.asp?titleid=parentshome" rel="noopener"><span class="bi-house" aria-hidden="true"></span> Parent HOME</a>
+<a class="btn btn-success m-1 text-start" target="_blank" href="https://gcsbackpack.com/" rel="noopener"><span class="bi-backpack2" aria-hidden="true"></span> Student Backpack</a>
+<a class="btn btn-success m-1 text-start" target="_blank" href="https://parents.gcsbackpack.com/signin.aspx" rel="noopener"><span class="bi-backpack2-fill" aria-hidden="true"></span> Backpack for Parents</a>
+<a class="btn btn-success m-1 text-start" href="/Parents/main.asp?titleid=virtualprogram" rel="noopener"><span class="bi-globe-americas" aria-hidden="true"></span> GCS Virtual Programs</a>
+<a class="btn btn-success m-1 text-start" href="/Parents/main.asp?titleid=volunteers"><span class="bi-star" aria-hidden="true"></span> Volunteer Application</a>
+    <a href="/Parents/main.asp?titleid=bullying" class="toggleopacity"><img src="/images/front/seesomethingsaysomething3.png" class="img-fluid imgzoom" alt="See Something. Say Something. Report threats and bullying" /></a> 
+</div>
+        </div>
+      <div class="col-lg-3">
+ <div class="card">
+  <div class="card-header text-bg-success"><h3 class="fs-5">Academics</h3></div>
+
+    <div class="list-group list-group-flush">
+      <a class="list-group-item list-group-item-action lh-1" href="/Parents/main.asp?titleid=kreg">4-Year-old Kindergarten</a>
+      <a class="list-group-item list-group-item-action lh-1" href="/Parents/main.asp?titleid=academics">Academics/Curriculum</a>
+      <a class="list-group-item list-group-item-action  lh-1" href="https://sites.google.com/greenvilleschools.us/gcs-advanced-academic-programs/home" target="_blank" rel="noopener">Advanced Academic Programs</a>
+      <a class="list-group-item list-group-item-action  lh-1" href="/Parents/main.asp?titleid=America250" rel="noopener">America 250 Student Celebration</a>
+      <a class="list-group-item list-group-item-action lh-1" href="https://drive.google.com/a/greenvilleschools.us/uc?export=open&id=1Q1rLnOP6Gb46hxztHdN4txKE-qgr8Ba4" target="_blank">Content & Credit Recovery Guidelines</a>
+      <a class="list-group-item list-group-item-action lh-1" href="/Parents/main.asp?titleid=elearning">eLearning</a>
+     <a class="list-group-item list-group-item-action lh-1" href="/Parents/main.asp?titleid=elevate">Elevate: School Transformation Model</a>
+     <a class="list-group-item list-group-item-action lh-1" href="/Parents/main.asp?titleid=expressway">Expressway to Tiger Town</a>
+      <a class="list-group-item list-group-item-action lh-1" href="https://sites.google.com/greenvilleschools.us/rrturner/home" target="_blank">Future Teacher Academy</a>
+      <a class="list-group-item list-group-item-action lh-1" href="https://drive.google.com/file/d/1QVkf348CVQLKDJn63C0yvi7NlHhIdyCD/view?usp=sharing" target="_blank" rel="noopener">Foreign Exchange Student Guidelines</a>
+      <a class="list-group-item list-group-item-action lh-1" href="/Parents/main.asp?titleid=virtualprogram">GCS Virtual Programs</a>
+      <a class="list-group-item list-group-item-action lh-1" href="/Parents/main.asp?titleid=gearup">Gear UP SC</a>
+      <a class="list-group-item list-group-item-action lh-1" href="/Parents/main.asp?titleid=graduation">Graduation</a>
+      <a class="list-group-item list-group-item-action lh-1" href="/Parents/main.asp?titleid=gradplus">Graduation Plus</a>
+      <a class="list-group-item list-group-item-action lh-1" href="/Parents/main.asp?titleid=gradschedule">Graduation Schedules</a>
+      <a class="list-group-item list-group-item-action lh-1" href="/Parents/main.asp?titleid=k5first">Kindergarten & 1st Grade</a>
+      <a class="list-group-item list-group-item-action lh-1" href="/Parents/main.asp?titleid=magnet">Magnet Academies</a>
+      <a class="list-group-item list-group-item-action lh-1" href="/Parents/main.asp?titleid=collegeschol">Scholarships/Financial Aid</a>
+      <a class="list-group-item list-group-item-action lh-1" href="/Schools/main.asp?titleid=schoolshome">Schools</a>
+      <a class="list-group-item list-group-item-action lh-1" href="/Schools/main.asp?titleid=choice">School Choice</a>
+      <a class="list-group-item list-group-item-action lh-1" href="/Parents/main.asp?titleid=hours">School Closings</a>
+      <a class="list-group-item list-group-item-action lh-1" href="/Parents/main.asp?titleid=catalogs">School Master Catalogs</a>
+      <a class="list-group-item list-group-item-action lh-1" href="/Parents/main.asp?titleid=summer">Summer Programs</a>
+      </div>
+
+</div>         
+</div>
+    <div class="col-lg-3">
+        <div class="card">
+  <div class="card-header text-bg-success"><h3 class="fs-5">Resources</h3></div>
+   <div class="list-group list-group-flush">
+      <a class="list-group-item list-group-item-action  lh-1" href="/athletics/" target="_blank">Athletics</a>
+      <a class="list-group-item list-group-item-action  lh-1" href="/Parents/main.asp?titleid=bullying">Report Threats & Bullying</a>
+      <a class="list-group-item list-group-item-action  lh-1" href="/Parents/main.asp?titleid=calendar">Calendars</a>
+      <a class="list-group-item list-group-item-action  lh-1" href="/Parents/main.asp?titleid=coppa2">Children's Online Privacy Protection Act</a>
+      <a class="list-group-item list-group-item-action  lh-1" href="https://sites.google.com/a/greenvilleschools.us/gcs-health-physical-education/home" target="_blank">Comprehensive Health & Physical Education</a>
+      <a class="list-group-item list-group-item-action  lh-1" href="/Parents/main.asp?titleid=connected">CONNECTED Back-to-School Newsletter</a>
+      <a class="list-group-item list-group-item-action  lh-1" href="/Parents/main.asp?titleid=ombudsman">District Ombudsman</a>
+      <a class="list-group-item list-group-item-action  lh-1" href="/Parents/main.asp?titleid=faq">FAQs</a>
+      <a class="list-group-item list-group-item-action  lh-1" href="/gcsf/" target="_blank">GCS Foundation</a>
+      <a class="list-group-item list-group-item-action  lh-1" href="/Parents/main.asp?titleid=weather" rel="noopener">Inclement Weather</a>
+      <a class="list-group-item list-group-item-action  lh-1" href="https://sites.google.com/a/greenvilleschools.us/rlfloyd/" target="_blank" rel="noopener">Internet Safety Information</a>
+      <a class="list-group-item list-group-item-action  lh-1" href="/Departments/main.asp?titleid=fans" rel="noopener">Meals and More</a>
+      <a class="list-group-item list-group-item-action  lh-1" href="/Parents/main.asp?titleid=gcspolicies">Policies</a>
+      <a class="list-group-item list-group-item-action  lh-1" href="/Parents/main.asp?titleid=privacy">Protecting Student Privacy - Know Your Rights</a>
+      <a class="list-group-item list-group-item-action  lh-1" href="/Parents/main.asp?titleid=ptahome">PTA</a>
+      <a class="list-group-item list-group-item-action  lh-1" href="/Parents/main.asp?titleid=safety">Safety & Security</a>
+      <a class="list-group-item list-group-item-action  lh-1" href="/Parents/main.asp?titleid=sor">Sex Offenders Registry</a>
+      <a class="list-group-item list-group-item-action  lh-1" href="/Parents/main.asp?titleid=hours">School Hours/Schedules</a>
+      <a class="list-group-item list-group-item-action  lh-1" href="/About/main.asp?titleid=shared">Shared Ownership Strategic Review</a>
+      <a class="list-group-item list-group-item-action  lh-1" href="/Parents/main.asp?titleid=sped">Special Education</a>
+      <a class="list-group-item list-group-item-action  lh-1" href="/Parents/main.asp?titleid=titleix">Title IX</a>
+      <a class="list-group-item list-group-item-action  lh-1" href="/Departments/main.asp?titleid=transp">Transportation</a>
+     <a class="list-group-item list-group-item-action  lh-1" href="/Parents/main.asp?titleid=weatherdelays">Weather Delays</a>
+        </div>
+
+</div>
+</div>
+    <div class="col-lg-3">
+  <div class="card">
+  <div class="card-header text-bg-success"><h3 class="fs-5">Services</h3></div>
+
+    <div class="list-group list-group-flush">
+      <a class="list-group-item list-group-item-action  lh-1" href="https://sites.google.com/greenvilleschools.us/armes/home" target="_blank" rel="noopener">ARMES Program</a>
+      <a class="list-group-item list-group-item-action  lh-1" href="https://goo.gl/xZrYpj" target="_blank" rel="noopener">Bus Delays</a>
+      <a class="list-group-item list-group-item-action  lh-1" href="/Parents/main.asp?titleid=counseling">Counseling Services</a>
+      <a class="list-group-item list-group-item-action  lh-1" href="https://public.greenville.k12.sc.us/" target="_blank" rel="noopener">Find Your School</a>
+      <a class="list-group-item list-group-item-action  lh-1" href="/Parents/main.asp?titleid=forms">Forms</a>
+      <a class="list-group-item list-group-item-action  lh-1" href="https://sites.google.com/greenvilleschools.us/gcs-advanced-academic-programs/home" target="_blank" rel="noopener">Gifted & Talented</a>
+      <a class="list-group-item list-group-item-action  lh-1" href="/Parents/main.asp?titleid=goldencircle">Golden Circle</a>
+      <a class="list-group-item list-group-item-action  lh-1" href="/Departments/main.asp?titleid=pershealth">Health Services</a>
+      <a class="list-group-item list-group-item-action  lh-1" href="/Parents/main.asp?titleid=counselhb">Homebound</a>
+      <a class="list-group-item list-group-item-action  lh-1" href="/Parents/main.asp?titleid=counselhs">Home School</a>
+      <a class="list-group-item list-group-item-action  lh-1" href="/Parents/main.asp?titleid=accommodation">Request Accommodation</a>
+      <a class="list-group-item list-group-item-action  lh-1" href="https://drive.google.com/file/d/1wSxnD8k-EDFy_iCiW3_OdT47noOaz-81/view?usp=sharing" target="_blank" rel="noopener">School District Governance and Support</a>
+      <a class="list-group-item list-group-item-action  lh-1" href="/About/main.asp?titleid=shared">Shared Ownership - Serving Students with Disabilities</a>
+     <a class="list-group-item list-group-item-action  lh-1" href="/Parents/main.asp?titleid=letstalk">Social Emotional Learning</a>
+      <a class="list-group-item list-group-item-action  lh-1" href="/Departments/main.asp?titleid=acad_sped">Special Education Services</a>
+      <a class="list-group-item list-group-item-action  lh-1" href="/Departments/main.asp?titleid=pershome">Student Services</a>
+      <a class="list-group-item list-group-item-action  lh-1" href="/Departments/main.asp?titleid=perssws">Social Work Services</a>
+      <a class="list-group-item list-group-item-action  lh-1" href="/Departments/main.asp?titleid=acad_techt1">Title I</a>
+     <a class="list-group-item list-group-item-action  lh-1" href="/Parents/main.asp?titleid=transcripts">Transcripts</a>
+          
+  </div>
+</div>      
+    </div>
+  </div>
+</div>
+     </div>
+      <div class="modal-footer">
+        <a href="/" type="button" class="btn btn-success"><span class="bi-house-fill" aria-hidden="true"></span> HOME</a>
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal"><span class="bi-x-lg" aria-hidden="true"></span> Close</button>
+      </div>
+    </div>
+  </div>
+</div> <!-- Modal for about -->
+<div class="modal fade" id="aboutDrop" tabindex="-1" aria-labelledby="aboutDrop" aria-hidden="true">
+  <div class="modal-dialog modal-xl modal-dialog-scrollable">
+    <div class="modal-content">
+      <div class="modal-header">
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+<div class="container-fluid" id="aboutdrop">
+  <div class="row">
+    <div class="col-lg-4">
+    <div class="card">
+  <div class="card-header text-bg-success"><h3 class="fs-5">School Board</h3></div>
+
+   <div class="list-group list-group-flush">
+      <a class="list-group-item list-group-item-action  lh-1" href="https://greenville-sc.community.highbond.com/Portal/" target="_blank">Board of Trustees Page</a>
+      <a class="list-group-item list-group-item-action  lh-1" href="https://greenville-sc.community.highbond.com/Portal/MeetingSchedule.aspx" target="_blank">Board Calendar</a>
+      <a class="list-group-item list-group-item-action  lh-1" href="/About/main.asp?titleid=bdlegis">Legislative Information</a>
+      <a class="list-group-item list-group-item-action  lh-1" rel="noopener" href="https://greenville-sc.community.highbond.com/Portal/Policy.aspx" target="_blank">Board Policies</a>
+   </div>
+
+     <div class="card-header text-bg-success"><h3 class="fs-5">Current News</h3></div>
+  <div class="card-body">
+ <div class="d-grid"><a href="/News/" class="btn btn-outline-success text-start"><span class="bi-flag" aria-hidden="true"></span> Current News Releases</a></div>
+  </div>
+<div class="card-header text-bg-success"><h3 class="fs-5">Administration</h3></div>   
+
+     <div class="list-group list-group-flush">
+            <a class="list-group-item list-group-item-action  lh-1" href="/About/main.asp?titleid=adminmain">Administration Page</a>
+        </div>
+    
+     <div class="card-header text-bg-success"><h3 class="fs-5">Structure</h3></div>   
+
+            <div class="list-group list-group-flush">
+            <a class="list-group-item list-group-item-action  lh-1" href="https://drive.google.com/file/d/1wSxnD8k-EDFy_iCiW3_OdT47noOaz-81/view?usp=sharing" target="_blank">School District Governance and Support</a>
+    </div>
+  
+    </div>
+    <a href="/gcsf/" class="btn btn-outline-success mt-2" target="_blank"><span class="bi-info-circle" aria-hidden="true"></span> Greenville County Schools Foundation</a>
+    </div>
+    <div class="col-lg-4">
+     <div class="card">
+  <div class="card-header text-bg-success"><h3 class="fs-5">Departments</h3></div>
+
+    <div class="list-group list-group-flush"> 
+        <a class="list-group-item list-group-item-action  lh-1" href="/Departments/main.asp?titleid=deptshome">All Departments</a>
+        <a class="list-group-item list-group-item-action  lh-1" href="/Departments/main.asp?titleid=academics"> Academics</a>
+        <a class="list-group-item list-group-item-action  lh-1" href="/About/main.asp?titleid=adminmain">Administration</a>
+        <a class="list-group-item list-group-item-action  lh-1" rel="noopener" href="/athletics/" target="_blank">Athletics</a>
+        <a class="list-group-item list-group-item-action  lh-1" href="/Departments/main.asp?titleid=etshome">Ed Technology Services (ETS)</a>
+        <a class="list-group-item list-group-item-action  lh-1" href="/Departments/main.asp?titleid=facilities">Facilities</a>
+        <a class="list-group-item list-group-item-action  lh-1" href="/Departments/main.asp?titleid=finance">Finance</a>
+        <a class="list-group-item list-group-item-action  lh-1" href="/Departments/main.asp?titleid=fans">Food and Nutrition</a>
+        <a class="list-group-item list-group-item-action  lh-1" href="/Departments/main.asp?titleid=counsel">General Counsel</a>
+        <a class="list-group-item list-group-item-action  lh-1" href="/Employment/main.asp?titleid=hrmain">Human Resources</a>
+        <a class="list-group-item list-group-item-action  lh-1" href="/Departments/main.asp?titleid=infoassure">Information Assurance</a>
+        <a class="list-group-item list-group-item-action  lh-1" href="/Departments/main.asp?titleid=acad_tech">Instructional Technology (IT)</a>
+        <a class="list-group-item list-group-item-action  lh-1" href="/Departments/main.asp?titleid=operations">Operations</a>
+        <a class="list-group-item list-group-item-action  lh-1" href="/Departments/main.asp?titleid=planning">Planning and Demographics</a>
+        <a class="list-group-item list-group-item-action  lh-1" href="/Departments/main.asp?titleid=pershome">Student Services</a>
+        <a class="list-group-item list-group-item-action  lh-1" href="/Departments/main.asp?titleid=commain">Strategic Communications and Engagement</a>
+        <a class="list-group-item list-group-item-action  lh-1" href="/Departments/main.asp?titleid=transp">Transportation</a>
+    </div>
+
+</div>
+    </div>
+    <div class="col-lg-4">
+   <div class="card">
+  <div class="card-header text-bg-success"><h3 class="fs-5">Contact Us</h3></div>
+  <div class="card-body" itemscope itemtype="http://schema.org/Organization">
+    <p><span itemprop="name">Greenville County Schools</span><br /><span itemprop="address" itemscope itemtype="https://schema.org/PostalAddress"><span itemprop="streetAddress">301 E. Camperdown Way</span><br /><span itemprop="addressLocality">Greenville, South Carolina</span> <span itemprop="postalCode">29601</span></span><br />Phone: <span itemprop="telephone"><a href="tel:8643553100" style="color: #666;text-decoration:underline;">864-355-3100</a></span><br /><a href="mailto:infoline@greenville.k12.sc.us" class="hidden-xs hidden-sm" style="text-decoration: underline; display:inline;">infoline@greenville.k12.sc.us</a><br /><strong>Hours</strong>: M-F 8am-5pm<br />(Summer M-W 7:30-5:30, Th 7:30-5)</p>
+            <div class="d-grid"><a class="btn btn-outline-success text-start" href="/Parents/main.asp?titleid=contact"><span class="bi-people" aria-hidden="true"></span> Contacts</a></div>
+  </div>
+    <div class="card-header text-bg-success"><h3 class="fs-5">Calendars</h3></div>   
+
+           <div class="list-group list-group-flush">
+            <a class="list-group-item list-group-item-action  lh-1" href="/Parents/main.asp?titleid=calendar">District Calendars</a>
+            <a class="list-group-item list-group-item-action  lh-1" href="https://drive.google.com/file/d/1x5Yr_i-o2dc4CmlzUU2FlHgkBc1wMcQn/view?usp=sharing" target="_blank">School Closing Options</a>
+            <a class="list-group-item list-group-item-action  lh-1" href="/Parents/main.asp?titleid=weather">Inclement Weather Process</a>
+        </div>
+ 
+ <div class="card-header text-bg-success"><h3 class="fs-5">Essentials</h3></div>  
+
+    <div class="list-group list-group-flush">
+            <a class="list-group-item lh-1" href="/About/main.asp?titleid=aboutus">About Us</a>
+            <a class="list-group-item lh-1" href="/About/main.asp?titleid=statistics">Stats, Plans and Reports</a>
+            <a class="list-group-item lh-1" href="https://screportcards.com/" target="_blank">South Carolina Report Cards</a>
+        </div>
+    
+</div>     
+        </div>
+        </div>
+      </div>
+    </div>
+      <div class="modal-footer">
+        <a href="/" type="button" class="btn btn-success"><span class="bi-house" aria-hidden="true"></span> HOME</a>
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal"><span class="bi-x-lg" aria-hidden="true"></span> Close</button>
+      </div>
+    </div>
+  </div>
+</div> 
+</div>
+  <div class="offcanvas offcanvas-start" tabindex="-1" id="leftOffcanvas" aria-labelledby="leftOffcanvasLabel">
+  <div class="offcanvas-header">
+    <h3 class="offcanvas-title h5" id="leftOffcanvasLabel">Quicklinks</h5>
+    <button type="button" class="btn-close text-reset" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+  </div>
+  <div class="offcanvas-body">
+    <div class="list-group">
+      <a class="list-group-item list-group-item-action" href="/Parents/main.asp?titleid=calendar">District Calendars</a>
+      <a class="list-group-item list-group-item-action" href="https://goo.gl/xZrYpj" target="_blank">Bus Delays</a>
+      <a class="list-group-item list-group-item-action" href="/Employment/main.asp?titleid=careers">Employment</a>
+      <a class="list-group-item list-group-item-action" href="https://drive.google.com/file/d/1rlTSLAB5C74R1Fg2H60PanTUzcSaRbjS/view" target="_blank">State of the District</a>
+      <a class="list-group-item list-group-item-action" href="/About/main.asp?titleid=edplan">Strategic Education Plan</a>
+      <a class="list-group-item list-group-item-action" href="/About/main.asp?titleid=shared">Shared Ownership Strategic Review</a>
+      <a class="list-group-item list-group-item-action" href="https://greenville-sc.community.highbond.com/Portal/" target="_blank">Board of Trustees</a>
+      <a class="list-group-item list-group-item-action" href="/Schools/main.asp?titleid=schoolshome">Schools</a>
+      <a class="list-group-item list-group-item-action" href="https://fys.greenville.k12.sc.us/" target="_blank">Find Your School</a>
+      <a class="list-group-item list-group-item-action" href="/Departments/main.asp?titleid=deptshome">Departments</a>
+      <a class="list-group-item list-group-item-action" href="/Schools/main.asp?titleid=choice">School Choice</a>
+      <a class="list-group-item list-group-item-action" href="/gcsf/" target="_blank">Greenville County Schools Foundation</a>
+      <a class="list-group-item list-group-item-action" href="/Parents/main.asp?titleid=volunteers">Volunteer Guidelines</a>
+    </div>
+	<a class="toggleopacity" href="/Parents/main.asp?titleid=bullying"><img class="img-fluid" src="/images/seesomething22.png" alt="See something say something" /></a>	
+	<a class="toggleopacity" href="/Parents/main.asp?titleid=bullying#veralgo"><img class="img-fluid" src="/images/seesomething22sp.png" alt="Ver Algo. Di Algo." /></a>
+  </div>
+</div>
+ <div class="container" id="deepcontent" role="main"> 
+  <nav id="crumbs" aria-label="Breadcrumb">
+  
+  </nav><!--end of crumbs div-->
+	<a data-bs-toggle="offcanvas" href="#RightOffcanvas" role="button" aria-controls="RightOffcanvas" class="btn btn-gcsd p-1 position-absolute end-0" style="margin-top:-15px;"><span class="sr-only">Operations  Menu </span>Facilities  <span class="bi bi-list" aria-hidden="true"></span></a>     
+<div class="offcanvas offcanvas-end" tabindex="-1" id="RightOffcanvas" aria-labelledby="RightOffcanvasLabel">
+  <div class="offcanvas-header">
+    <h5 class="offcanvas-title" id="RightOffcanvasLabel">Facilities</h5>
+    <button type="button" class="btn-close text-reset" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+  </div>
+  <div class="offcanvas-body bg-success">
+    <div class="list-group">
+<a href="/Departments/main.asp?titleid=facilities" class="list-group-item list-group-item-action">Facilities HOME</a> 
+<a href="/Departments/main.asp?titleid=engineering" class="list-group-item list-group-item-action">Engineering & Construction</a> 
+<a href="/Departments/main.asp?titleid=operations" class="list-group-item list-group-item-action">Maintenance Operations</a>
+    </div>
+  </div>
+</div><h1>Current Solicitations</h1>
+<div class="panel panel-primary pull-right card float-end" style="clear: right; margin-left: 10px; width: 260px;">
+<div class="panel-heading card-header text-light bg-success">
+<h2 class="panel-title">Resources</h2>
+</div>
+<div class="list-group"><a rel="noopener" href="/Departments/main.asp?titleid=procure" class="list-group-item list-group-item-action">Procurement HOME</a> <a rel="noopener" href="/Departments/main.asp?titleid=solicitations" class="list-group-item list-group-item-action">Current Solicitations</a> <a rel="noopener" href="https://drive.google.com/open?id=1H9dx1Wzx4MRUQf6mVHZfKgUuiW2U6dK4" class="list-group-item list-group-item-action" target="_blank">Procurement Code and Regulations</a> <a rel="noopener" href="/Departments/main.asp?titleid=procuresurplus" class="list-group-item list-group-item-action">Surplus Inventory</a> <a rel="noopener" href="https://drive.google.com/open?id=1r_8VMppayoTdnuuzIrH28Ezayea_d3G0" class="list-group-item list-group-item-action" target="_blank">General Terms and Conditions</a> <a rel="noopener" href="https://drive.google.com/a/greenvilleschools.us/uc?export=open&amp;id=1gPAvpPkt1ehYhV9ayLwgDS-WOTioDm-3" class="list-group-item list-group-item-action" target="_blank">W-9 Form</a> <a rel="noopener" href="https://drive.google.com/file/d/1crUgf5SoALub-F-bsw4b4s-MWN4-0cLF/view?usp=share_link" class="list-group-item list-group-item-action" target="_blank">Procurement Organization Chart</a></div>
+</div>
+<p>Greenville County School District has partnered with OpenGov and is excited to announce our transition from a paper-based bid solicitation process to a fully automated, web-based electronic bidding and vendor management system. Below are the bids and proposals currently being solicited and the corresponding closing dates for each. Our new e-Procurement Portal will allow interested parties to do the following:</p>
+<ul>
+<li>Register to bid and receive notifications of future opportunities in the e-Procurement Portal by selecting Subscribe to create an account.</li>
+<li>Follow updates to existing solicitations by finding the solicitation and clicking the Follow button. This will allow all interested parties to receive amendments and addenda automatically.</li>
+<li>Submit questions and receive answers for open solicitations.</li>
+<li>Guide vendors through the process of responding electronically to RFPs, bids, etc. to ensure submissions have been accurately completed.</li>
+<li>Ultimately, be your one location for all bid opportunities issued by the type.</li>
+</ul>
+<p>To get started, click here the <em>Register Your Account</em> button above. You&rsquo;ll receive an email to activate your account. For more information about how to register, please&nbsp;<a rel="noopener" href="https://opengov.my.site.com/support/s/topic/0TO8X000000Mhi0WAC/vendor-guides" target="_blank">see our help file</a>.</p>
+<p><a onclick="return warning(this)" rel="noopener" href="https://procurement.opengov.com/portal/greenvillek12sc?status=all" class="btn btn-success btn-lg" target="_blank"><span class="fa fa-info-circle" aria-hidden="true"></span> Current Solicitations at OpenGov</a></p>
+<p><strong>Disclaimer</strong><br />The School District of Greenville County shall not be liable for any incidental or consequential damages arising from or as a result of the electronic transmission of this document, acknowledgement, or other data contained herein. In the event of a receipt of an electronic document that is garbled in transmission or improperly formatted a Procurement Official must be notified immediately for issuance of a hard copy. Failure to comply with the above conditions could result in being declared non-responsive and may cause your response to not be subject to an award.</p>
+<p>PRE-BID/PRE-PROPOSAL SIGN-IN SHEET DISCLAIMER: The pre-bid/pre-proposal sign-in sheets are provided to the public with the understanding that any person or entity that views and/or uses the information shall save and hold harmless The School District of Greenville County, its personnel, the Board of Trustees and all District related entities and representatives from any liability due to any loss, harm, damage, injury, misunderstanding and/or loss of business as a result of viewing and using/not using the information. Pre-bid/pre-proposal sign-in sheets may be contained within an addendum or in some cases posted as a separate document. The District shall not search an addendum or posting for information on behalf of any entity. Pre-bid/pre-proposal sign-in sheets are not employed for every solicitation. The District does not guarantee or imply that the list is complete or that all attendees or potential bidders/proposers have signed the form or will participate in the complete solicitation process. The District shall not guarantee the accuracy of the information provided or the "responsibility" of any entity listed. The District shall not confirm or imply that any entity listed is properly licensed to perform any work. The District does not endorse or have a preference for any entity listed. It is incumbent upon private entities to confirm the accuracy of the information and at no time shall the District alter, correct, add or delete the information or clarify/seek further information with regard to the contents of the information on behalf of any entity.</p>
+</div>
+  <footer class="footer pt-2">
+<div class="container-fluid" style="max-width:1800px;">
+<div class="row">
+<div class="col-lg-3">
+<h2>Contacts</h2>
+<ul>
+<li><strong>InfoLine - 355-3100</strong></li>
+<li><a href="https://greenville-sc.community.highbond.com/Portal/" target="_blank">Board of Trustees</a></li>
+<li><a href="/About/main.asp?titleid=adminmain">Administration</a></li>
+<li><a href="/Parents/main.asp?titleid=contact">Contact Information</a></li>
+<li><a href="/Schools/main.asp?titleid=schoolshome">Schools<span class="visually-hidden"> - Contacts</span></a></li>
+<li><a href="/Departments/main.asp?titleid=deptshome">Departments</a></li>
+</ul>
+</div>
+<div class="col-lg-3">
+<h2>Resources</h2>
+<ul>
+<li><a href="/Parents/main.asp?titleid=bullying">Report Threats and Bullying</a></li>
+<li><a href="/Parents/main.asp?titleid=calendar">District Calendars</a></li>
+<li><a href="/Departments/main.asp?titleid=accessibility">Trouble accessing this page?</a></li>
+<li><a href="/Parents/main.asp?titleid=accommodation">Request Accommodation</a></li>
+<li><a href="/Parents/main.asp?titleid=volunteers">Volunteer Guidelines/Application</a></li>
+</ul>
+<button class="btn btn-light d-none d-md-inline-block" id="translateBtn">🌐 Translate Page</button>
+<div id="google_translate_element" style="display: none; margin-top: 8px;" class="bg-white p-1 rounded"></div>
+</div>
+<div class="col-lg-2">
+<h2>Employees</h2>
+<div class="btn btn-light btn-lg"><a rel="noopener" href="https://sites.google.com/greenvilleschools.us/employees" target="_blank" style="text-decoration: none; color: #222;">Employee Website</a></div>
+<hr />
+<p>To Report Suspected Fraud<br />Call 864-355-2789</p>
+</div>
+<div class="col-lg-4">
+	<div class="row">
+<div class="col-md-6" style="overflow:hidden;">
+<h2>Connections</h2>
+<div class="fblogo"><a onclick="return warning(this)" rel="noopener" href="https://www.facebook.com/gcschools" target="_blank"><span class="visually-hidden">Greenville County Schools Facebook Page</span></a></div>
+<div class="xlogo"><a onclick="return warning(this)" rel="noopener" href="https://www.twitter.com/gcschools" target="_blank"><span class="visually-hidden">Greenville County Schools Twitter Page</span></a></div>
+<div class="ytlogo"><a onclick="return warning(this)" rel="noopener" href="https://www.youtube.com/user/GCSVideoProduction/videos" target="_blank"><span class="visually-hidden">Greenville County Schools YouTube Page</span></a></div>
+<div class="iglogo"><a onclick="return warning(this)" rel="noopener" href="https://www.instagram.com/gcschools" target="_blank"><span class="visually-hidden">Greenville County Schools Instagram Page</span></a></div>
+<div class="emlogo"><a rel="noopener" href="https://email.greenville.k12.sc.us" target="_blank"><span class="visually-hidden">Greenville County Schools Email Login</span></a></div>
+<div class="plogo"><a rel="noopener" href="/Departments/main.asp?titleid=portal"><span class="visually-hidden">Greenville County Portals</span></a></div>
+<div class="lnlogo"><a onclick="return warning(this)" rel="noopener" href="https://www.linkedin.com/company/14786/" target="_blank"><span class="visually-hidden">Greenville County LinkedIn Page</span></a></div>
+</div>
+<div class="col-md-6">
+<a class="toggleopacity" href="/Parents/main.asp?titleid=bullying"><img class="img-fluid imgzoom" src="/images/seesomething22.png" alt="See something say something" /></a>
+<a class="toggleopacity" href="/Parents/main.asp?titleid=bullying#veralgo"><img class="img-fluid imgzoom" src="/images/seesomething22sp.png" alt="Ver Algo. Di Algo" /></a>
+</div>
+</div>
+</div>
+</div>
+<hr />
+    </div>
+<div id="bottomfooter" class="container-fluid"> 
+© Greenville County Schools | <span style="font-size:12px;" class="bi-telephone" aria-hidden="true"></span>  864-355-3100 | <span style="font-size:12px;" class="bi-envelope" aria-hidden="true"></span> 
+<a href="mailto:infoline@greenville.k12.sc.us">InfoLine@greenville.k12.sc.us</a>
+<span class="float-start float-lg-end"><a href="/Departments/main.asp?titleid=etscopyright">Copyright Policy</a> | 
+<a href="/Departments/main.asp?titleid=etsprivacy">Privacy Policy</a> | 
+<a href="/Departments/main.asp?titleid=etsaup">Acceptable Use</a> | 
+<a href="#" target="_blank" data-bs-toggle="modal" data-bs-target="#certModal">Certificate</a>
+    
+<!-- Modal -->
+<div class="modal fade" id="certModal" tabindex="-1" aria-labelledby="certModal" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        <div class="card">
+<div class="card-header text-bg-success text-center"><h3 class="fs-5">Certificate</h3></div>
+    <div class="btn-group-vertical">
+        <a class="btn btn-outline-success" href="https://drive.google.com/file/d/1OdUNGJ3EVLCmgiurjdGqh56c0qYcqUbT/view?usp=drive_link" target="_blank">Windows Instructions</a>
+        <a class="btn btn-outline-success" href="https://drive.google.com/file/d/1I2BgZOWdhj1PVnqOxFG14JplHbX5fD1a/view?usp=drive_link" target="_blank">Android Instructions</a>
+        <a class="btn btn-outline-success" href="https://support.apple.com/guide/keychain-access/kyca2431/mac" target="_blank">macOS Instructions</a>
+        <a class="btn btn-outline-success" href="https://support.apple.com/102390" target="_blank">iPhone/iPad Instructions</a>
+          <a class="btn btn-lg btn-outline-success" href="https://www.greenville.k12.sc.us/gcsdca.der" target="_blank"><span class="bi bi-download" aria-hidden="true"></span> Download Certificate</a>
+      </div>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+
+      </div>
+    </div>
+  </div>
+</div>
+</span>
+	</div>
+    </footer>
+
+
+
+
+
+ 
+
+</body>
+</html>

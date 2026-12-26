@@ -68,7 +68,7 @@ export default async function GovPage({ params, searchParams }: Props) {
       )}
       <Ladder rules={rulesFor({ agency_settings: [] }, { name: g.agency, state: g.state })} sum={total} coop={false} grant={false} />
       <p className="text-ui-xs">
-        <Link href={`/rules/how?${new URLSearchParams({ who: `${state.toLowerCase()}.${gov}`, ...(item ? { item } : {}), ...(total !== null ? { cost: String(total) } : {}) })}`} className={link}>
+        <Link href={`/what-can-i-buy?${new URLSearchParams({ who: `${state.toLowerCase()}.${gov}`, ...(item ? { item } : {}), ...(total !== null ? { cost: String(total) } : {}) })}`} className={link}>
           See how these add up with federal and state rules
         </Link>
       </p>

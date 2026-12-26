@@ -33,10 +33,10 @@ export default async function RulesPage({ searchParams }: { searchParams: Search
       </header>
       <AskRules action="/rules" who="we" item="" cost="" kind="city" states={states} />
       <p>
-        <Link href="/rules/how" data-how-link className="flex min-h-[64px] items-center justify-between gap-3 border border-base-light bg-white px-4 py-3 no-underline hover:border-primary sm:px-5">
+        <Link href="/what-can-i-buy" data-how-link className="flex min-h-[64px] items-center justify-between gap-3 border border-base-light bg-white px-4 py-3 no-underline hover:border-primary sm:px-5">
           <span>
-            <span className="block text-body-sm font-bold text-ink">How the rules add up</span>
-            <span className="block text-ui-xs text-base-darker">See federal, state and local rules side by side on one purchase, and which one decides.</span>
+            <span className="block text-body-sm font-bold text-ink">What can I buy?</span>
+            <span className="block text-ui-xs text-base-darker">Pick your agency. See what it can buy, up to what amount, who approves and which rule says so.</span>
           </span>
           <span aria-hidden className="shrink-0 text-body-md font-bold text-primary">→</span>
         </Link>

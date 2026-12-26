@@ -146,7 +146,7 @@ export default async function StatePage({ params, searchParams }: Props) {
       <HomeRuleSection state={r.state} code={code} />
 
       <p className="text-ui-xs">
-        <Link href={`/rules/how?${new URLSearchParams({ who: `${state.toLowerCase()}.${kind}`, ...(item ? { item } : {}), ...(total !== null ? { cost: String(total) } : {}) })}`} className={link}>
+        <Link href={`/what-can-i-buy?${new URLSearchParams({ who: `${state.toLowerCase()}.${kind}`, ...(item ? { item } : {}), ...(total !== null ? { cost: String(total) } : {}) })}`} className={link}>
           See how {r.state}&apos;s law stacks up with federal and local rules
         </Link>
       </p>

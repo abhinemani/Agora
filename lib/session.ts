@@ -11,6 +11,7 @@
 // (lib/persist.ts). Server-only.
 
 import { randomBytes } from "node:crypto";
+import { cookies } from "next/headers";
 import { NextResponse } from "next/server";
 import { setBuyer } from "./actions";
 import { saveAgency, SESSION_COOKIE, userForToken } from "./auth";
@@ -30,7 +31,9 @@ export function cookie(req: Request, name: string): string | null {
 
 /** The agency in the request's cookie, if it's there and well formed. It's a claim, as it is when typed into the picker. */
 function agencyFromCookie(req: Request): Buyer | null {
-  const raw = cookie(req, AGENCY);
+  return agencyIn(cookie(req, AGENCY));
+}
+function agencyIn(raw: string | null): Buyer | null {
   if (!raw) return null;
   try {
     const b = JSON.parse(decodeURIComponent(raw));
@@ -47,6 +50,16 @@ function agencyFromCookie(req: Request): Buyer | null {
   } catch {
     return null;
   }
+}
+
+/** The agency this browser or account already named, for a page drawn on the server. It is only what a person typed, so it
+ * picks which public rules to show and proves nothing about where they work. */
+export async function savedAgency(): Promise<Buyer | null> {
+  const jar = await cookies();
+  const named = agencyIn(jar.get(AGENCY)?.value ?? null);
+  if (named) return named;
+  await ready();
+  return (await userForToken(jar.get(SESSION_COOKIE)?.value ?? null).catch(() => null))?.agency ?? null;
 }
 
 const serialize = (b: Buyer | null) => (b ? JSON.stringify({ name: b.name, state: b.state, entity_type: b.entity_type, population: b.population, domain: b.domain, directory_id: b.directory_id }) : "");

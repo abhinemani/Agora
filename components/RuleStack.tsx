@@ -12,7 +12,7 @@ import type { CheckSource } from "@/lib/types";
 const usd = (n: number) => `$${n.toLocaleString("en-US", { maximumFractionDigits: 0 })}`;
 const short = (n: number) => (n >= 1_000_000 ? `$${+(n / 1_000_000).toFixed(1)}M` : n >= 1_000 ? `$${+(n / 1_000).toFixed(1)}K` : `$${n}`);
 const link = "font-bold text-primary underline underline-offset-2 hover:text-primary-dark";
-const LEVEL: Record<LaneId, string> = { federal: "Federal", state: "State", local: "Local" };
+export const LEVEL: Record<LaneId, string> = { federal: "Federal", state: "State", local: "Local" };
 const FILL: Record<Need, string> = { none: "bg-primary-lighter text-ink", quotes: "bg-primary-light text-ink", formal: "bg-primary text-white" };
 
 /** $1,000 to $1 million, each tenfold step the same width: the limits crowd together on an even scale. */
@@ -87,7 +87,8 @@ export function RuleStack({ stack, item, total, grant, coop, grantHref, coopHref
 
 function LaneRow({ lane, total, decides }: { lane: Lane; total: number; decides: boolean }) {
   return (
-    <li data-lane={lane.id} data-decides={decides || undefined} className={`border-l-8 px-3 py-4 sm:px-4 ${decides ? "border-l-primary bg-primary-lighter/40" : "border-l-transparent"}`}>
+    <li data-lane={lane.id} data-decides={decides || undefined} className={`relative px-4 py-4 sm:px-6 ${decides ? "bg-primary-lighter/40" : ""}`}>
+      {decides && <span aria-hidden className="absolute inset-y-0 left-0 w-2 bg-primary" />}
       <div className="flex items-start justify-between gap-3">
         <h3 className="min-w-0">
           <span className="eyebrow block text-base-darker">{LEVEL[lane.id]}</span>
@@ -103,25 +104,47 @@ function LaneRow({ lane, total, decides }: { lane: Lane; total: number; decides:
   );
 }
 
-function Bar({ lane, total }: { lane: Lane; total: number }) {
+/** The three lanes on their own, with no purchase marked: where each level of rules asks for more. */
+export function LaneBars({ lanes }: { lanes: Lane[] }) {
+  return (
+    <ol className="divide-y divide-base-lighter border border-base-light bg-white">
+      {lanes.map((l) => (
+        <li key={l.id} data-lane={l.id} className="px-4 pb-1 pt-4 sm:px-6">
+          <h3 className="text-body-sm font-bold text-ink">
+            <span className="eyebrow block text-base-darker">{LEVEL[l.id]}</span>
+            {l.name}
+          </h3>
+          <Bar lane={l} total={null} />
+        </li>
+      ))}
+    </ol>
+  );
+}
+
+function Bar({ lane, total }: { lane: Lane; total: number | null }) {
   const { spans } = lane;
   if (!spans.length) {
-    const text = lane.status === "off" ? "Not part of this purchase" : lane.status === "unread" ? "Not read yet. Ask purchasing." : lane.status === "silent" ? "No amount found in the law" : lane.asks;
+    const text = lane.status === "off" ? "Only when a federal grant pays" : lane.status === "unread" ? "Not read yet. Ask purchasing." : lane.status === "silent" ? "No amount found in the law" : lane.asks;
     return <p className={`my-3 flex min-h-[36px] items-center px-3 text-ui-2xs font-bold text-ink ${lane.status === "applies" ? "bg-primary-light" : "border border-dashed border-base-dark"}`}>{text}</p>;
   }
   const parts = spans.map((s, i) => ({ ...s, left: i ? x(s.from) : 0, right: spans[i + 1] ? x(spans[i + 1].from) : 100 })).filter((s) => s.right > s.left);
+  // The label moves to the far end of its stretch when the mark would cross it, or goes if there is no room there.
+  const mark = total === null ? -1 : x(total);
+  const wide = (s: Span) => s.label.length * 2.1 + 3;
+  const near = (s: (typeof parts)[number]) => mark >= 0 && mark >= s.left - 1 && mark <= s.left + wide(s);
+  const fits = (s: (typeof parts)[number]) => s.right - (near(s) ? mark + 2 : s.left) > wide(s);
   const ticks = parts.slice(1).filter((s, i, all) => i === 0 || s.left - all[i - 1].left > 11);
   return (
-    <div className="my-3" role="img" aria-label={`${lane.name}: ${spans.map(sayOf).join("; ")}. At ${usd(total)}: ${lane.asks}.`}>
+    <div className="my-3" role="img" aria-label={`${lane.name}: ${spans.map(sayOf).join("; ")}.${total === null ? "" : ` At ${usd(total)}: ${lane.asks}.`}`}>
       <div className="relative">
         <div className="flex h-9">
           {parts.map((s) => (
-            <span key={s.from} className={`flex items-center overflow-hidden whitespace-nowrap border-r border-white px-1.5 text-ui-4xs font-bold last:border-r-0 ${FILL[s.need]}`} style={{ width: `${s.right - s.left}%` }}>
-              {s.right - s.left > s.label.length * 2.1 + 3 ? s.label : ""}
+            <span key={s.from} className={`flex items-center ${near(s) ? "justify-end" : ""} overflow-hidden whitespace-nowrap border-r border-white px-1.5 text-ui-4xs font-bold last:border-r-0 ${FILL[s.need]}`} style={{ width: `${s.right - s.left}%` }}>
+              {fits(s) ? s.label : ""}
             </span>
           ))}
         </div>
-        <span className="absolute -bottom-1 -top-1 w-1 -translate-x-1/2 bg-ink ring-2 ring-white" style={{ left: `${Math.min(99, Math.max(1, x(total)))}%` }} />
+        {total !== null && <span className="absolute -bottom-1 -top-1 w-1 -translate-x-1/2 bg-ink ring-2 ring-white" style={{ left: `${Math.min(99, Math.max(1, mark))}%` }} />}
       </div>
       <div className="relative mt-1.5 h-4 text-ui-4xs tabular-nums text-base-darker">
         {ticks.map((s) => (
@@ -179,7 +202,7 @@ function Takes({ stack, coop }: { stack: Stack; coop: boolean }) {
 const ADDS = /coop|contract-ask|money-clauses|thing-exempt|^(dc-pricing|tx-1295|az-cancel|az-everify|az-israel)$/;
 const ADD_TITLE: Record<string, string> = { "contract-ask": "Check the contract", "coop-unread": "Ask about co-ops" };
 
-function Words({ source }: { source: CheckSource | null }) {
+export function Words({ source }: { source: CheckSource | null }) {
   if (!source) return null;
   return (
     <details className="text-ui-2xs">

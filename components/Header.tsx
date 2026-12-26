@@ -24,7 +24,7 @@ const NAV: Record<Role, { href: string; label: string }[]> = {
     { href: "/requests", label: "My requests" },
     { href: "/contracts", label: "Contracts" },
     { href: "/browse", label: "Browse" },
-    { href: "/rules", label: "Rules" },
+    { href: "/what-can-i-buy", label: "What can I buy?" },
   ],
   procurement: [
     { href: "/procurement", label: "Approvals" },

@@ -426,6 +426,10 @@ require('fs').mkdirSync(OUT, { recursive: true });
     await p.locator('h2:has-text("Yes, if it costs under $25,000")').first().waitFor({ timeout: 60000 }); await p.locator('[data-ways]:has-text("Under $25,000, department buys")').waitFor({ timeout: 30000 });
     await p.goto(B + '/rules/co'); await p.locator('main a:has-text("City of Aurora")').first().click(); await p.waitForURL(/\/rules\/co\/city-of-aurora/, { timeout: 30000 });
     await p.locator('input[name=item]').fill('catering'); await p.locator('input[name=cost]').fill('30000'); await p.locator('[data-ask-rules] button').click(); await p.locator('[data-route-answer]:has-text("Yes")').waitFor({ timeout: 30000 });
+    // What can I buy? One purchase by address, then the agency this browser named is the one it opens on.
+    await p.goto(B + '/what-can-i-buy?who=co.city-of-aurora&item=office%20chairs&cost=20000&grant=1'); await p.locator('[data-lane=federal][data-decides]').waitFor({ timeout: 30000 });
+    await p.goto(B + '/what-can-i-buy?who=tx.city-of-dallas'); await p.locator('[data-buy-ladder] li:has-text("Over $300,000"):has-text("City council")').waitFor({ timeout: 30000 });
+    await p.locator('[data-keep-agency]').click(); await p.waitForURL(/what-can-i-buy$/, { timeout: 30000 }); await p.locator('[data-buy-head]:has-text("The City of Dallas can buy up to $3,000")').waitFor({ timeout: 30000 });
     await p.goto(B + '/examples'); if (await p.locator('[data-example]').count() !== 6) throw new Error('six examples expected');
     await p.locator('[data-example=dallas-county]').click(); await p.locator('[data-example-note]:has-text("not a real request")').waitFor({ timeout: 30000 });
     if (!/by vote/.test(await p.locator('[data-memo]').first().innerText())) throw new Error('the Dallas County memo names no vote');

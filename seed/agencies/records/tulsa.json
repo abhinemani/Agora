@@ -1,0 +1,657 @@
+{
+ "metro": "Tulsa",
+ "agencies": [
+  {
+   "id": "gov_ok_tulsa-county",
+   "name": "Tulsa County",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "OK",
+    "kind": "county",
+    "county": "Tulsa",
+    "metro": "Tulsa",
+    "people": 693514
+   },
+   "local": {
+    "status": "not_found",
+    "read_on": null,
+    "looked_on": "2026-12-26",
+    "found": "Three searches found bid memos and commission packets, and no county purchasing policy."
+   },
+   "limits": [
+    {
+     "amount": "Up to $25,000",
+     "from": 0,
+     "needs": "No state bid",
+     "set_by": [
+      "state"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $25,000",
+     "from": 25000,
+     "needs": "A formal bid",
+     "set_by": [
+      "state"
+     ],
+     "approver": null
+    }
+   ],
+   "local_rules": [],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 34257",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "BuyBoard National",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the BuyBoard National member list",
+       "url": "https://app.buyboard.com/Reports/CurrentCustomers_National.pdf",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "HGACBuy",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the HGACBuy member list",
+       "url": "https://www.hgacbuy.org",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "TXShare",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the TXShare list of participating organizations as \"Tulsa\"",
+       "url": "https://www.txshare.org/participating-organizations",
+       "as_of": "2026-12-26"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [],
+   "waiting": null,
+   "notes": [],
+   "missing": [
+    "Tulsa County's purchasing page. Three searches found bid memos and commission packets, and no county purchasing policy.",
+    "Purchasing policy or manual",
+    "Court or board orders on purchasing",
+    "Who can sign and approve, by amount",
+    "The vote or agreement to use each co-op",
+    "Rules for spending federal grants",
+    "Purchasing card policy"
+   ],
+   "law": {
+    "as": "OK county",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_ok_tulsa",
+   "name": "City of Tulsa",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "OK",
+    "kind": "municipality",
+    "county": "Tulsa",
+    "metro": "Tulsa",
+    "people": 415154
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Under $2,500",
+     "from": 0,
+     "needs": "No quotes needed",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "From $2,500, under $25,000",
+     "from": 2500,
+     "needs": "Four quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "From $25,000, under $100,000",
+     "from": 25000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "$100,000 or more",
+     "from": 100000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": "Mayor"
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:tul-four",
+     "topic": "amount",
+     "text": "From $2,500 to $25,000, buyers get at least four quotes by email.",
+     "from": 2500,
+     "above": false,
+     "quotes": 4,
+     "approver": null,
+     "quote": "at least four price quotes over email",
+     "cite": null,
+     "url": "https://cityoftulsa.org/government/departments/finance/selling-to-the-city/vendor-faqs/",
+     "read": "once"
+    },
+    {
+     "id": "policy:tul-formal",
+     "topic": "amount",
+     "text": "At $25,000 or more, the city runs a formal competition with sealed bids or proposals.",
+     "from": 25000,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "$25,000 or Above - Formal Competitive Process",
+     "cite": null,
+     "url": "https://cityoftulsa.org/government/departments/finance/selling-to-the-city/vendor-faqs/",
+     "read": "once"
+    },
+    {
+     "id": "policy:tul-mayor",
+     "topic": "approve",
+     "text": "At $100,000 or more, a purchase needs a contract signed by the mayor.",
+     "from": 100000,
+     "above": false,
+     "quotes": null,
+     "approver": "Mayor",
+     "quote": "ANY purchase equal or above $100,000 requires a contract signed by the Mayor.",
+     "cite": null,
+     "url": "https://cityoftulsa.org/government/departments/finance/selling-to-the-city/vendor-faqs/",
+     "read": "once"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 18615",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "BuyBoard National",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the BuyBoard National member list",
+       "url": "https://app.buyboard.com/Reports/CurrentCustomers_National.pdf",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "HGACBuy",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the HGACBuy member list",
+       "url": "https://www.hgacbuy.org",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "Choice Partners",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Choice Partners member table",
+       "url": "https://www.choicepartners.org/view-members/",
+       "as_of": "2026-11-14"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "City of Tulsa Vendor FAQs page",
+     "url": "https://cityoftulsa.org/government/departments/finance/selling-to-the-city/vendor-faqs/",
+     "dated": "May 29, 2024",
+     "saved_as": "research/documents/tulsa/city-of-tulsa-vendor-faqs-city-of-tulsa-finance-selling-to-the-city.html",
+     "read": "once"
+    }
+   ],
+   "waiting": null,
+   "notes": [],
+   "missing": [
+    "Whether a purchase under $2,500 needs a quote. The page says staff use a purchasing card.",
+    "The city's purchasing ordinance, title 6, chapter 4, which governs. Check the amounts against it.",
+    "Whether the city can use co-ops."
+   ],
+   "law": {
+    "as": "OK municipality",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_ok_broken-arrow",
+   "name": "City of Broken Arrow",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "OK",
+    "kind": "municipality",
+    "county": "Tulsa",
+    "metro": "Tulsa",
+    "people": 122756
+   },
+   "local": {
+    "status": "not_found",
+    "read_on": null,
+    "looked_on": "2026-12-26",
+    "found": "The city's purchasing page says it follows its ordinances and state law, and gives no dollar limits."
+   },
+   "limits": [
+    {
+     "amount": "Any amount",
+     "from": 0,
+     "needs": "Not on file: ask purchasing",
+     "set_by": [],
+     "approver": null
+    }
+   ],
+   "local_rules": [],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 67325",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "BuyBoard National",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the BuyBoard National member list",
+       "url": "https://app.buyboard.com/Reports/CurrentCustomers_National.pdf",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "HGACBuy",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the HGACBuy member list",
+       "url": "https://www.hgacbuy.org",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Its purchasing page",
+     "url": "https://brokenarrowok.gov/business/purchasing-division",
+     "dated": null,
+     "saved_as": "research/documents/tulsa/city-of-broken-arrow-logistics-division-page-no-limits-on-it.html",
+     "read": "not_opened"
+    }
+   ],
+   "waiting": null,
+   "notes": [],
+   "missing": [
+    "City of Broken Arrow's purchasing page. The city's purchasing page says it follows its ordinances and state law, and gives no dollar limits.",
+    "Purchasing policy or manual",
+    "City code and charter on purchasing",
+    "Who can sign and approve, by amount",
+    "The vote or agreement to use each co-op",
+    "Rules for spending federal grants",
+    "Purchasing card policy"
+   ],
+   "law": {
+    "as": "OK municipality",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_ok_tulsa-isd-1",
+   "name": "Tulsa Public Schools",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "OK",
+    "kind": "school_district",
+    "county": "Tulsa",
+    "metro": "Tulsa",
+    "people": 33562
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Under $3,000",
+     "from": 0,
+     "needs": "Quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "From $3,000, up to $50,000",
+     "from": 3000,
+     "needs": "Quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $50,000",
+     "from": 50000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": "Board of Education"
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:tps-verbal",
+     "topic": "amount",
+     "text": "Under $3,000, spoken quotes are allowed.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Under $3,000: verbal quotes are allowed.",
+     "cite": null,
+     "url": "https://www.tulsaschools.org/about/teams/finance/purchasing",
+     "read": "once"
+    },
+    {
+     "id": "policy:tps-written",
+     "topic": "amount",
+     "text": "From $3,000 to $50,000, the district gets written quotes.",
+     "from": 3000,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Where the total cost of goods or services is less than $50,000.",
+     "cite": null,
+     "url": "https://www.tulsaschools.org/about/teams/finance/purchasing",
+     "read": "once"
+    },
+    {
+     "id": "policy:tps-formal",
+     "topic": "amount",
+     "text": "Over $50,000, the district takes sealed bids.",
+     "from": 50000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "Where the estimated total cost of goods and services is more than $50,000",
+     "cite": null,
+     "url": "https://www.tulsaschools.org/about/teams/finance/purchasing",
+     "read": "once"
+    },
+    {
+     "id": "policy:tps-board",
+     "topic": "approve",
+     "text": "The Board of Education approves purchases over $50,000.",
+     "from": 50000,
+     "above": true,
+     "quotes": null,
+     "approver": "Board of Education",
+     "quote": "All purchases in excess of $50,000 must be approved by the district's board of education.",
+     "cite": null,
+     "url": "https://www.tulsaschools.org/about/teams/finance/purchasing",
+     "read": "once"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 140578",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "BuyBoard National",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the BuyBoard National member list",
+       "url": "https://app.buyboard.com/Reports/CurrentCustomers_National.pdf",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "Choice Partners",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Choice Partners member table",
+       "url": "https://www.choicepartners.org/view-members/",
+       "as_of": "2026-11-14"
+      }
+     }
+    },
+    {
+     "name": "E&I Cooperative Services",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the E&I member directory",
+       "url": "https://www.eandi.org/member-center/member-locator/",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Tulsa Public Schools Purchasing page",
+     "url": "https://www.tulsaschools.org/about/teams/finance/purchasing",
+     "dated": null,
+     "saved_as": null,
+     "read": "once"
+    }
+   ],
+   "waiting": null,
+   "notes": [
+    "The page shows no date."
+   ],
+   "missing": [
+    "How many quotes the district wants.",
+    "Whether the district can use co-ops."
+   ],
+   "law": {
+    "as": "OK school_district",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_ok_metropolitan-tulsa-transit-authority",
+   "name": "Metropolitan Tulsa Transit Authority",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "OK",
+    "kind": "special_district",
+    "county": "Out of State",
+    "metro": "Tulsa",
+    "people": null
+   },
+   "local": {
+    "status": "not_found",
+    "read_on": null,
+    "looked_on": "2026-12-26",
+    "found": "The link to the authority's procedures now opens its home page, so they weren't read."
+   },
+   "limits": null,
+   "local_rules": [],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 244504",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "HGACBuy",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the HGACBuy member list",
+       "url": "https://www.hgacbuy.org",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Its purchasing page",
+     "url": "https://www.metrolinkok.org/wp-content/uploads/2022/03/Procedures.pdf",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    }
+   ],
+   "waiting": null,
+   "notes": [],
+   "missing": [
+    "Metropolitan Tulsa Transit Authority's purchasing page. The link to the authority's procedures now opens its home page, so they weren't read.",
+    "Purchasing policy or manual",
+    "The law that set it up, and its board's rules",
+    "Who can sign and approve, by amount",
+    "The vote or agreement to use each co-op",
+    "Rules for spending federal grants",
+    "Purchasing card policy"
+   ],
+   "law": {
+    "as": "OK special_district",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  }
+ ]
+}

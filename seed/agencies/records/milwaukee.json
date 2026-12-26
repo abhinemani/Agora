@@ -1,0 +1,751 @@
+{
+ "metro": "Milwaukee",
+ "agencies": [
+  {
+   "id": "gov_wi_milwaukee-county",
+   "name": "Milwaukee County",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "WI",
+    "kind": "county",
+    "county": "Out of State",
+    "metro": "Milwaukee",
+    "people": 924740
+   },
+   "local": {
+    "status": "not_found",
+    "read_on": null,
+    "looked_on": "2026-12-25",
+    "found": "No purchasing rules with dollar limits were found for the county."
+   },
+   "limits": [
+    {
+     "amount": "Up to $50,000",
+     "from": 0,
+     "needs": "No state bid",
+     "set_by": [
+      "state"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $50,000",
+     "from": 50000,
+     "needs": "A formal bid",
+     "set_by": [
+      "state"
+     ],
+     "approver": null
+    }
+   ],
+   "local_rules": [],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 5503",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "BuyBoard National",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the BuyBoard National member list",
+       "url": "https://app.buyboard.com/Reports/CurrentCustomers_National.pdf",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "HGACBuy",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the HGACBuy member list",
+       "url": "https://www.hgacbuy.org",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "E&I Cooperative Services",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the E&I member directory",
+       "url": "https://www.eandi.org/member-center/member-locator/",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Its purchasing page",
+     "url": "https://county.milwaukee.gov/EN/Businesses/Doing-Business-with-the-County/First-Steps-in-Doing-Business-with-Milwaukee-County",
+     "dated": null,
+     "saved_as": "research/documents/milwaukee/milwaukee-county-first-steps-in-doing-business-with-milwaukee-county.html",
+     "read": "not_opened"
+    }
+   ],
+   "waiting": null,
+   "notes": [],
+   "missing": [
+    "Milwaukee County's purchasing page. No purchasing rules with dollar limits were found for the county.",
+    "Purchasing policy or manual",
+    "Court or board orders on purchasing",
+    "Who can sign and approve, by amount",
+    "The vote or agreement to use each co-op",
+    "Rules for spending federal grants",
+    "Purchasing card policy"
+   ],
+   "law": {
+    "as": "WI county",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_wi_milwaukee",
+   "name": "City of Milwaukee",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "WI",
+    "kind": "municipality",
+    "county": "Out of State",
+    "metro": "Milwaukee",
+    "people": 563531
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Under $10,000",
+     "from": 0,
+     "needs": "Three quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "From $10,000, up to $50,000",
+     "from": 10000,
+     "needs": "Quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $50,000",
+     "from": 50000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:mke-card",
+     "topic": "paper",
+     "text": "Staff can pay for purchases of up to $5,000 with a purchasing card, without the purchasing division.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Procurement Cards (up to $5,000) can be used by City personnel",
+     "cite": null,
+     "url": "https://city.milwaukee.gov/Purchasing/PP/Tips",
+     "read": "checked"
+    },
+    {
+     "id": "policy:mke-quotes",
+     "topic": "amount",
+     "text": "Under $10,000, the purchasing division gets at least three quotes for a purchase order.",
+     "from": null,
+     "above": false,
+     "quotes": 3,
+     "approver": null,
+     "quote": "Purchase Orders (under $10,000) can also be issued by the Purchasing Division after the department receives at least three quotations.",
+     "cite": null,
+     "url": "https://city.milwaukee.gov/Purchasing/PP/Tips",
+     "read": "checked"
+    },
+    {
+     "id": "policy:mke-informal",
+     "topic": "amount",
+     "text": "From $10,000 to $50,000, Milwaukee takes informal sealed bids, which it doesn't advertise.",
+     "from": 10000,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Informal Bids (between $10,000 and $50,000), which are unadvertised and sealed, are awarded by the City Purchasing Director",
+     "cite": null,
+     "url": "https://city.milwaukee.gov/Purchasing/PP/Tips",
+     "read": "checked"
+    },
+    {
+     "id": "policy:mke-formal",
+     "topic": "amount",
+     "text": "Over $50,000, Milwaukee advertises for sealed bids.",
+     "from": 50000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "Formal Bids (over $50,000) are advertised, sealed, and opened at a public bid opening.",
+     "cite": null,
+     "url": "https://city.milwaukee.gov/Purchasing/PP/Tips",
+     "read": "checked"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 18517",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "BuyBoard National",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the BuyBoard National member list",
+       "url": "https://app.buyboard.com/Reports/CurrentCustomers_National.pdf",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "HGACBuy",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the HGACBuy member list",
+       "url": "https://www.hgacbuy.org",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "City of Milwaukee, Tips on Doing Business",
+     "url": "https://city.milwaukee.gov/Purchasing/PP/Tips",
+     "dated": null,
+     "saved_as": "research/documents/milwaukee/city-of-milwaukee-tips-on-doing-business-purchasing-division-web-page.html",
+     "read": "checked"
+    }
+   ],
+   "waiting": null,
+   "notes": [],
+   "missing": [
+    "The common council's approval line, and whether the city can use co-ops."
+   ],
+   "law": {
+    "as": "WI municipality",
+    "state": {
+     "more": [],
+     "not": [
+      "route:wi-t-small-1",
+      "route:wi-t-small-2"
+     ]
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_wi_waukesha-county",
+   "name": "Waukesha County",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "WI",
+    "kind": "county",
+    "county": "Out of State",
+    "metro": "Milwaukee",
+    "people": 417029
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Under $25,000",
+     "from": 0,
+     "needs": "One quote",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "From $25,000, under $50,000",
+     "from": 25000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Exactly $50,000",
+     "from": 50000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": "Finance committee"
+    },
+    {
+     "amount": "Over $50,000",
+     "from": 50000,
+     "needs": "A formal bid",
+     "set_by": [
+      "state",
+      "local"
+     ],
+     "approver": "Finance committee"
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:wks-small",
+     "topic": "amount",
+     "text": "Under $25,000, the purchasing department takes a written bid and makes the award.",
+     "from": null,
+     "above": false,
+     "quotes": 1,
+     "approver": null,
+     "quote": "written bid and award made by the purchasing department.",
+     "cite": null,
+     "url": "https://www.waukeshacounty.gov/media/bhyh5gc4/chapter-7-administration.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:wks-coop",
+     "topic": "contract",
+     "text": "The county can take part in, sponsor or run a co-op agreement.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Waukesha County may participate in, sponsor, conduct, or administer a cooperative purchasing agreement",
+     "cite": null,
+     "url": "https://www.waukeshacounty.gov/media/bhyh5gc4/chapter-7-administration.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:wks-formal",
+     "topic": "amount",
+     "text": "At $25,000 or more, the county publishes a notice for bids or proposals where that is practicable.",
+     "from": 25000,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "and over (amount in 1990 dollars may be adjusted by the purchasing director annually based on inflation factors) shall be designated class A purchases which shall require, whenever practicable and advantageous to the county, published notification to bid or pr",
+     "cite": null,
+     "url": "https://www.waukeshacounty.gov/media/bhyh5gc4/chapter-7-administration.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:wks-finance",
+     "topic": "approve",
+     "text": "The county board's finance committee reviews professional service contracts of $50,000 or more.",
+     "from": 50000,
+     "above": false,
+     "quotes": null,
+     "approver": "Finance committee",
+     "quote": "All professional services contracts for county commitment of fifty thousand dollars ($50,000) or greater prior to commitment shall be referred to the finance committee to make a finding",
+     "cite": null,
+     "url": "https://www.waukeshacounty.gov/media/bhyh5gc4/chapter-7-administration.pdf",
+     "read": "checked"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 25163",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "BuyBoard National",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the BuyBoard National member list",
+       "url": "https://app.buyboard.com/Reports/CurrentCustomers_National.pdf",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "HGACBuy",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the HGACBuy member list",
+       "url": "https://www.hgacbuy.org",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Waukesha County Code, chapter 7, Purchasing Policy",
+     "url": "https://www.waukeshacounty.gov/media/bhyh5gc4/chapter-7-administration.pdf",
+     "dated": null,
+     "saved_as": "research/documents/milwaukee/waukesha-county-waukesha-county-code-chapter-7-administration-division-5-purchasing-po.pdf",
+     "read": "checked"
+    }
+   ],
+   "waiting": null,
+   "notes": [
+    "The $25,000 is in 1990 dollars, and the purchasing director can raise it each year. Ask for the amount in use.",
+    "The finance committee's review is for professional services only."
+   ],
+   "missing": [
+    "The county board's approval line for other purchases."
+   ],
+   "law": {
+    "as": "WI county",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_wi_milwaukee-public-schools",
+   "name": "Milwaukee Public Schools",
+   "also_called": [
+    "Milwaukee School District"
+   ],
+   "jurisdiction": {
+    "state": "WI",
+    "kind": "school_district",
+    "county": "Milwaukee",
+    "metro": "Milwaukee",
+    "people": 66864
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-25",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Under $5,000",
+     "from": 0,
+     "needs": "No quotes needed",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "From $5,000, under $50,000",
+     "from": 5000,
+     "needs": "Three quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "$50,000 or more",
+     "from": 50000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": "Board of School Directors"
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:mps-small",
+     "topic": "amount",
+     "text": "Under $5,000, goods and services need no competition.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "For purchase of goods and services valued under $5,000, there are no competitive procurement requirements.",
+     "cite": null,
+     "url": "https://milwaukeepublic.ic-board.com//Reference_Library/ESB_Policies_and_Regulations/Policies/Administrative_Policy_03_09.pdf",
+     "read": "once"
+    },
+    {
+     "id": "policy:mps-coop",
+     "topic": "contract",
+     "text": "The district needs no bid of its own to buy through a contract set up by another government.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "purchases made through existing contracts or bids",
+     "cite": null,
+     "url": "https://milwaukeepublic.ic-board.com//Reference_Library/ESB_Policies_and_Regulations/Policies/Administrative_Policy_03_09.pdf",
+     "read": "once"
+    },
+    {
+     "id": "policy:mps-quotes",
+     "topic": "amount",
+     "text": "From $5,000 to $50,000, the district gets at least three quotes.",
+     "from": 5000,
+     "above": false,
+     "quotes": 3,
+     "approver": null,
+     "quote": "provided that a minimum of three (3) competitive quotes are solicited.",
+     "cite": null,
+     "url": "https://milwaukeepublic.ic-board.com//Reference_Library/ESB_Policies_and_Regulations/Policies/Administrative_Policy_03_09.pdf",
+     "read": "once"
+    },
+    {
+     "id": "policy:mps-formal",
+     "topic": "amount",
+     "text": "At $50,000 or more, the district takes sealed bids, or proposals for professional services.",
+     "from": 50000,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "a competitive sealed bid",
+     "cite": null,
+     "url": "https://milwaukeepublic.ic-board.com//Reference_Library/ESB_Policies_and_Regulations/Policies/Administrative_Policy_03_09.pdf",
+     "read": "once"
+    },
+    {
+     "id": "policy:mps-board",
+     "topic": "approve",
+     "text": "The Board approves single purchases of $50,000 or more, unless they fall under an agreement it already approved.",
+     "from": 50000,
+     "above": false,
+     "quotes": null,
+     "approver": "Board of School Directors",
+     "quote": "of $50,000 or over",
+     "cite": null,
+     "url": "https://milwaukeepublic.ic-board.com//Reference_Library/ESB_Policies_and_Regulations/Policies/Administrative_Policy_03_09.pdf",
+     "read": "once"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 2735",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "BuyBoard National",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the BuyBoard National member list",
+       "url": "https://app.buyboard.com/Reports/CurrentCustomers_National.pdf",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "Choice Partners",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Choice Partners member table",
+       "url": "https://www.choicepartners.org/view-members/",
+       "as_of": "2026-11-14"
+      }
+     }
+    },
+    {
+     "name": "E&I Cooperative Services",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the E&I member directory",
+       "url": "https://www.eandi.org/member-center/member-locator/",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Milwaukee Public Schools Administrative Policy 3.09",
+     "url": "https://milwaukeepublic.ic-board.com//Reference_Library/ESB_Policies_and_Regulations/Policies/Administrative_Policy_03_09.pdf",
+     "dated": "March 18, 2016",
+     "saved_as": null,
+     "read": "once"
+    }
+   ],
+   "waiting": null,
+   "notes": [
+    "The copy read is from March 2016. Ask whether its amounts have changed."
+   ],
+   "missing": [],
+   "law": {
+    "as": "WI school_district",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_wi_milwaukee-metropolitan-sewerage-district",
+   "name": "Milwaukee Metropolitan Sewerage District",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "WI",
+    "kind": "special_district",
+    "county": "Out of State",
+    "metro": "Milwaukee",
+    "people": null
+   },
+   "local": {
+    "status": "not_found",
+    "read_on": null,
+    "looked_on": "2026-12-25",
+    "found": "No purchasing rules with dollar limits were found for the district."
+   },
+   "limits": null,
+   "local_rules": [],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 19074",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "HGACBuy",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the HGACBuy member list",
+       "url": "https://www.hgacbuy.org",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Its purchasing page",
+     "url": "https://mmsd.com/procurement",
+     "dated": null,
+     "saved_as": "research/documents/milwaukee/milwaukee-metropolitan-sewerage-district-procurement-opportunities-with-mmsd.html",
+     "read": "not_opened"
+    }
+   ],
+   "waiting": null,
+   "notes": [],
+   "missing": [
+    "Milwaukee Metropolitan Sewerage District's purchasing page. No purchasing rules with dollar limits were found for the district.",
+    "Purchasing policy or manual",
+    "The law that set it up, and its board's rules",
+    "Who can sign and approve, by amount",
+    "The vote or agreement to use each co-op",
+    "Rules for spending federal grants",
+    "Purchasing card policy"
+   ],
+   "law": {
+    "as": "WI special_district",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  }
+ ]
+}

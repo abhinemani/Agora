@@ -1,0 +1,736 @@
+{
+ "metro": "Orlando",
+ "agencies": [
+  {
+   "id": "gov_fl_orange-county",
+   "name": "Orange County",
+   "also_called": [
+    "Orange County FL",
+    "Orange County Board of County Commissioners"
+   ],
+   "jurisdiction": {
+    "state": "FL",
+    "kind": "county",
+    "county": "Orange",
+    "metro": "Orlando",
+    "people": 1533646
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-25",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Any amount",
+     "from": 0,
+     "needs": "Three quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:ocf-quotes",
+     "topic": "amount",
+     "text": "Up to $100,000, departments can get quotes from at least three vendors, one of them a minority- or women-owned business.",
+     "from": null,
+     "above": false,
+     "quotes": 3,
+     "approver": null,
+     "quote": "up to $100,000, from at least three (3) vendors",
+     "cite": null,
+     "url": "https://www.ocfl.net/Portals/0/resource%20library/vendor%20services/ProceduresManualwExhibitsREV1120-Final-CERT.pdf",
+     "read": "once"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 42060",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "BuyBoard National",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the BuyBoard National member list",
+       "url": "https://app.buyboard.com/Reports/CurrentCustomers_National.pdf",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "HGACBuy",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the HGACBuy member list",
+       "url": "https://www.hgacbuy.org",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Orange County Procurement Procedures Manual",
+     "url": "https://www.ocfl.net/Portals/0/resource%20library/vendor%20services/ProceduresManualwExhibitsREV1120-Final-CERT.pdf",
+     "dated": "January 27, 2022",
+     "saved_as": null,
+     "read": "once"
+    }
+   ],
+   "waiting": null,
+   "notes": [
+    "The $100,000 comes from the 2022 manual. The December 2026 manual still asks for three quotes, now with one from a certified small business, and leaves the amounts to an exhibit nobody has read."
+   ],
+   "missing": [
+    "The amount above which formal bids are required, and the Board of County Commissioners' approval line. The manual points to its exhibits and the county's procurement ordinance.",
+    "Whether the county can use co-ops."
+   ],
+   "law": {
+    "as": "FL county",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_fl_osceola-county",
+   "name": "Osceola County",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "FL",
+    "kind": "county",
+    "county": "Osceola",
+    "metro": "Orlando",
+    "people": 468058
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-25",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Up to $10,000",
+     "from": 0,
+     "needs": "One quote",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $10,000, up to $75,000",
+     "from": 10000,
+     "needs": "Quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $75,000, up to $100,000",
+     "from": 75000,
+     "needs": "Quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": "County manager"
+    },
+    {
+     "amount": "Over $100,000, up to $150,000",
+     "from": 100000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": "County manager"
+    },
+    {
+     "amount": "Over $150,000",
+     "from": 150000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": "Board of County Commissioners"
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:osc-one",
+     "topic": "amount",
+     "text": "Up to $10,000, one quote is enough. It can be spoken up to $1,000.",
+     "from": null,
+     "above": false,
+     "quotes": 1,
+     "approver": null,
+     "quote": "one verbal quote",
+     "cite": null,
+     "url": "https://osceola.org/files/assets/county/v/1/doing-business/bids-amp-solicitations/documents/092623_procurement-authority-thresholds-and-guidelines-signed-09-26-2023.pdf",
+     "read": "once"
+    },
+    {
+     "id": "policy:osc-quotes",
+     "topic": "amount",
+     "text": "Over $10,000 and up to $100,000, the county advertises a request for quotes for at least two weeks.",
+     "from": 10000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "with an advertised period of at least 2 weeks.",
+     "cite": null,
+     "url": "https://osceola.org/files/assets/county/v/1/doing-business/bids-amp-solicitations/documents/092623_procurement-authority-thresholds-and-guidelines-signed-09-26-2023.pdf",
+     "read": "once"
+    },
+    {
+     "id": "policy:osc-manager",
+     "topic": "approve",
+     "text": "The county manager approves purchases up to $150,000. Other staff approve up to $75,000.",
+     "from": 75000,
+     "above": true,
+     "quotes": null,
+     "approver": "County manager",
+     "quote": "The County Manager has authority for all thresholds less than $150,000.",
+     "cite": null,
+     "url": "https://osceola.org/files/assets/county/v/1/doing-business/bids-amp-solicitations/documents/092623_procurement-authority-thresholds-and-guidelines-signed-09-26-2023.pdf",
+     "read": "once"
+    },
+    {
+     "id": "policy:osc-formal",
+     "topic": "amount",
+     "text": "Over $100,000, the county takes sealed bids or proposals.",
+     "from": 100000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "submittal of sealed bids/proposals",
+     "cite": null,
+     "url": "https://osceola.org/files/assets/county/v/1/doing-business/bids-amp-solicitations/documents/092623_procurement-authority-thresholds-and-guidelines-signed-09-26-2023.pdf",
+     "read": "once"
+    },
+    {
+     "id": "policy:osc-board",
+     "topic": "approve",
+     "text": "The Board of County Commissioners approves purchases over $150,000.",
+     "from": 150000,
+     "above": true,
+     "quotes": null,
+     "approver": "Board of County Commissioners",
+     "quote": "Must be approved by BOCC.",
+     "cite": null,
+     "url": "https://osceola.org/files/assets/county/v/1/doing-business/bids-amp-solicitations/documents/092623_procurement-authority-thresholds-and-guidelines-signed-09-26-2023.pdf",
+     "read": "once"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 34570",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "BuyBoard National",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the BuyBoard National member list",
+       "url": "https://app.buyboard.com/Reports/CurrentCustomers_National.pdf",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Osceola County Procurement Authority Thresholds",
+     "url": "https://osceola.org/files/assets/county/v/1/doing-business/bids-amp-solicitations/documents/092623_procurement-authority-thresholds-and-guidelines-signed-09-26-2023.pdf",
+     "dated": "September 26, 2023",
+     "saved_as": "research/documents/orlando/osceola-county-procurement-authority-thresholds-and-guidelines.pdf",
+     "read": "once"
+    }
+   ],
+   "waiting": null,
+   "notes": [],
+   "missing": [
+    "Whether the county can use co-ops. Its procurement code hasn't been read."
+   ],
+   "law": {
+    "as": "FL county",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_fl_orlando",
+   "name": "City of Orlando",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "FL",
+    "kind": "municipality",
+    "county": "Out of State",
+    "metro": "Orlando",
+    "people": 334854
+   },
+   "local": {
+    "status": "not_found",
+    "read_on": null,
+    "looked_on": "2026-12-25",
+    "found": "No purchasing policy or code page with limits turned up. The city's procurement page is here."
+   },
+   "limits": [
+    {
+     "amount": "Any amount",
+     "from": 0,
+     "needs": "Not on file: ask purchasing",
+     "set_by": [],
+     "approver": null
+    }
+   ],
+   "local_rules": [],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 2372",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "BuyBoard National",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the BuyBoard National member list",
+       "url": "https://app.buyboard.com/Reports/CurrentCustomers_National.pdf",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "HGACBuy",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the HGACBuy member list",
+       "url": "https://www.hgacbuy.org",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "1GPA",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the 1GPA member list, an old copy",
+       "url": "https://1gpa.org/about-us/faq/",
+       "as_of": "2023-08-28"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Its purchasing page",
+     "url": "https://www.orlando.gov/Our-Government/Departments-Offices/OBFS/Procurement",
+     "dated": null,
+     "saved_as": "research/documents/orlando/city-of-orlando-procurement-and-contracts-division-page-not-opened.html",
+     "read": "not_opened"
+    }
+   ],
+   "waiting": null,
+   "notes": [],
+   "missing": [
+    "City of Orlando's purchasing page. No purchasing policy or code page with limits turned up. The city's procurement page is here.",
+    "Purchasing policy or manual",
+    "City code and charter on purchasing",
+    "Who can sign and approve, by amount",
+    "The vote or agreement to use each co-op",
+    "Rules for spending federal grants",
+    "Purchasing card policy"
+   ],
+   "law": {
+    "as": "FL municipality",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_fl_orange-county-public-schools",
+   "name": "Orange County Public Schools",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "FL",
+    "kind": "school_district",
+    "county": "Orange",
+    "metro": "Orlando",
+    "people": 206815
+   },
+   "local": {
+    "status": "not_found",
+    "read_on": null,
+    "looked_on": "2026-12-25",
+    "found": "The district's 2021 procedures manual no longer opens at its address."
+   },
+   "limits": [
+    {
+     "amount": "Up to $50,000",
+     "from": 0,
+     "needs": "No state bid",
+     "set_by": [
+      "state"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $50,000",
+     "from": 50000,
+     "needs": "A formal bid",
+     "set_by": [
+      "state"
+     ],
+     "approver": null
+    }
+   ],
+   "local_rules": [],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 112197",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "BuyBoard National",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the BuyBoard National member list",
+       "url": "https://app.buyboard.com/Reports/CurrentCustomers_National.pdf",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "HGACBuy",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the HGACBuy member list",
+       "url": "https://www.hgacbuy.org",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "Choice Partners",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Choice Partners member table",
+       "url": "https://www.choicepartners.org/view-members/",
+       "as_of": "2026-11-14"
+      }
+     }
+    },
+    {
+     "name": "E&I Cooperative Services",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the E&I member directory",
+       "url": "https://www.eandi.org/member-center/member-locator/",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Its purchasing page",
+     "url": "https://apopkaes.ocps.net/UserFiles/Servers/Server_54619/Image/Departments/Procurement%20Services/Procurement%20&%20Contracting/Procurement%20Services%20Procedures%20Manual%20(5-13-2021).pdf",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    }
+   ],
+   "waiting": null,
+   "notes": [],
+   "missing": [
+    "Orange County Public Schools's purchasing page. The district's 2021 procedures manual no longer opens at its address.",
+    "Board policy on purchasing",
+    "Purchasing policy or manual",
+    "Who can sign and approve, by amount",
+    "The vote or agreement to use each co-op",
+    "Rules for spending federal grants",
+    "Purchasing card policy"
+   ],
+   "law": {
+    "as": "FL school_district",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_fl_central-florida-regional-transportation-authority-dba-lynx",
+   "name": "Central Florida Regional Transportation Authority",
+   "also_called": [
+    "LYNX (Central Florida Regional Transportation Authority)",
+    "Central Florida Regional Transportation Authority - DBA Lynx",
+    "LYNX"
+   ],
+   "jurisdiction": {
+    "state": "FL",
+    "kind": "special_district",
+    "county": "Orange",
+    "metro": "Orlando",
+    "people": null
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Up to $3,000",
+     "from": 0,
+     "needs": "No quotes needed",
+     "set_by": [
+      "local"
+     ],
+     "approver": "Chief executive officer"
+    },
+    {
+     "amount": "Over $3,000, under $50,000",
+     "from": 3000,
+     "needs": "Two quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": "Chief executive officer"
+    },
+    {
+     "amount": "From $50,000, up to $150,000",
+     "from": 50000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": "Chief executive officer"
+    },
+    {
+     "amount": "Over $150,000",
+     "from": 150000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": "Governing Board"
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:lnx-small",
+     "topic": "amount",
+     "text": "At $3,000 or less, LYNX needs no quotes, but the price must be fair.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Purchases of $3,000 or less need no quotes, but the price must be fair and buys should be spread across vendors.",
+     "cite": null,
+     "url": "https://www.golynx.com/core/fileparse.php/150273/urlt/AdminRule4_ProcurementContractAministration.pdf",
+     "read": "once"
+    },
+    {
+     "id": "policy:lnx-ceo",
+     "topic": "approve",
+     "text": "The chief executive approves contracts of $150,000 or less.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "Chief executive officer",
+     "quote": "the CEO shall have the authority to approve and execute all Minor Contracts.",
+     "cite": null,
+     "url": "https://www.golynx.com/core/fileparse.php/150273/urlt/AdminRule4_ProcurementContractAministration.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:lnx-coop",
+     "topic": "contract",
+     "text": "Buying through another government's competitive contract needs no bid, but still needs approval.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Purchases of goods and/or services through joint utilization of existing governmental competitive contracts",
+     "cite": null,
+     "url": "https://www.golynx.com/core/fileparse.php/150273/urlt/AdminRule4_ProcurementContractAministration.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:lnx-two",
+     "topic": "amount",
+     "text": "Over $3,000 and up to $50,000, LYNX gets two or more written quotes.",
+     "from": 3000,
+     "above": true,
+     "quotes": 2,
+     "approver": null,
+     "quote": "Generally a Request for Quotation which would require two or more quotes",
+     "cite": null,
+     "url": "https://www.golynx.com/core/fileparse.php/150273/urlt/AdminRule4_ProcurementContractAministration.pdf",
+     "read": "once"
+    },
+    {
+     "id": "policy:lnx-formal",
+     "topic": "amount",
+     "text": "At $50,000 or more, LYNX takes sealed bids or proposals.",
+     "from": 50000,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "equal to or in excess of $50,000.00 shall be competitively bid and awarded based on the submission of sealed Bids or Proposals",
+     "cite": null,
+     "url": "https://www.golynx.com/core/fileparse.php/150273/urlt/AdminRule4_ProcurementContractAministration.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:lnx-board",
+     "topic": "approve",
+     "text": "The Governing Board approves contracts over $150,000.",
+     "from": 150000,
+     "above": true,
+     "quotes": null,
+     "approver": "Governing Board",
+     "quote": "The CEO approves contracts of $150,000 or less. The Governing Board approves contracts above that.",
+     "cite": null,
+     "url": "https://www.golynx.com/core/fileparse.php/150273/urlt/AdminRule4_ProcurementContractAministration.pdf",
+     "read": "once"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 19452",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "LYNX Administrative Rule 4, Procurement and Contract Administration",
+     "url": "https://www.golynx.com/core/fileparse.php/150273/urlt/AdminRule4_ProcurementContractAministration.pdf",
+     "dated": "May 22, 2014",
+     "saved_as": "research/documents/orlando/lynx-central-florida-regional-transportation-autho-administrative-rule-4-procurement-and-contract-administration.pdf",
+     "read": "once"
+    }
+   ],
+   "waiting": null,
+   "notes": [
+    "This copy is from 2014. A second copy on the same site hasn't been read and may be newer."
+   ],
+   "missing": [],
+   "law": {
+    "as": "FL special_district",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  }
+ ]
+}

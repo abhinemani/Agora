@@ -1,0 +1,444 @@
+{
+ "metro": "Beaumont–Port Arthur",
+ "agencies": [
+  {
+   "id": "gov_tx_jefferson-county",
+   "name": "Jefferson County",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "TX",
+    "kind": "county",
+    "county": "Jefferson",
+    "metro": "Beaumont–Port Arthur",
+    "people": 253948
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Under $500",
+     "from": 0,
+     "needs": "No quotes needed",
+     "set_by": [
+      "local"
+     ],
+     "approver": "Purchasing agent"
+    },
+    {
+     "amount": "From $500, under $5,000",
+     "from": 500,
+     "needs": "One quote",
+     "set_by": [
+      "local"
+     ],
+     "approver": "Purchasing agent"
+    },
+    {
+     "amount": "From $5,000, under $25,000",
+     "from": 5000,
+     "needs": "Two quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": "Purchasing agent"
+    },
+    {
+     "amount": "From $25,000, up to $100,000",
+     "from": 25000,
+     "needs": "Three quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": "Purchasing agent"
+    },
+    {
+     "amount": "Over $100,000",
+     "from": 100000,
+     "needs": "A formal bid",
+     "set_by": [
+      "state",
+      "local"
+     ],
+     "approver": "Commissioners Court"
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:jfx-agent",
+     "topic": "approve",
+     "text": "Up to $100,000, the purchasing agent can choose the vendor and sign.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "Purchasing agent",
+     "quote": "Below that, the Purchasing Agent may pick the vendor and sign.",
+     "cite": null,
+     "url": "https://jeffersoncountytx.gov/Purchasing/Documents/Policies_and_Procdures_Manual_(October_2025).pdf",
+     "read": "once"
+    },
+    {
+     "id": "policy:jfx-coop",
+     "topic": "contract",
+     "text": "A co-op purchase needs a quote from the vendor that names the co-op contract.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "require a quote from the vendor referencing the cooperative contract utilized",
+     "cite": null,
+     "url": "https://jeffersoncountytx.gov/Purchasing/Documents/Policies_and_Procdures_Manual_(October_2025).pdf",
+     "read": "once"
+    },
+    {
+     "id": "policy:jfx-one",
+     "topic": "amount",
+     "text": "From $500 to $5,000, the county gets at least one informal quote.",
+     "from": 500,
+     "above": false,
+     "quotes": 1,
+     "approver": null,
+     "quote": "Minimum of 1 informal quote is required.",
+     "cite": null,
+     "url": "https://jeffersoncountytx.gov/Purchasing/Documents/Policies_and_Procdures_Manual_(October_2025).pdf",
+     "read": "once"
+    },
+    {
+     "id": "policy:jfx-two",
+     "topic": "amount",
+     "text": "From $5,000 to $25,000, the county gets at least two formal quotes.",
+     "from": 5000,
+     "above": false,
+     "quotes": 2,
+     "approver": null,
+     "quote": "Minimum of 2 formal quotes required",
+     "cite": null,
+     "url": "https://jeffersoncountytx.gov/Purchasing/Documents/Policies_and_Procdures_Manual_(October_2025).pdf",
+     "read": "once"
+    },
+    {
+     "id": "policy:jfx-three",
+     "topic": "amount",
+     "text": "From $25,000 to $100,000, the county gets at least three formal quotes.",
+     "from": 25000,
+     "above": false,
+     "quotes": 3,
+     "approver": null,
+     "quote": "Minimum of 3 formal quotes required.",
+     "cite": null,
+     "url": "https://jeffersoncountytx.gov/Purchasing/Documents/Policies_and_Procdures_Manual_(October_2025).pdf",
+     "read": "once"
+    },
+    {
+     "id": "policy:jfx-formal",
+     "topic": "amount",
+     "text": "Over $100,000, the county takes formal bids. A department's purchases from one vendor in a year count together.",
+     "from": 100000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "exceeding $100,000",
+     "cite": null,
+     "url": "https://jeffersoncountytx.gov/Purchasing/Documents/Policies_and_Procdures_Manual_(October_2025).pdf",
+     "read": "once"
+    },
+    {
+     "id": "policy:jfx-court",
+     "topic": "approve",
+     "text": "The Commissioners Court approves contracts over $100,000.",
+     "from": 100000,
+     "above": true,
+     "quotes": null,
+     "approver": "Commissioners Court",
+     "quote": "rests with the Commissioners' Court",
+     "cite": null,
+     "url": "https://jeffersoncountytx.gov/Purchasing/Documents/Policies_and_Procdures_Manual_(October_2025).pdf",
+     "read": "once"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 41431",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "BuyBoard",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the BuyBoard Texas member list",
+       "url": "https://app.buyboard.com/Reports/CurrentCustomers_TX.pdf",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "HGACBuy",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the HGACBuy member list",
+       "url": "https://www.hgacbuy.org",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "Choice Partners",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Choice Partners member table",
+       "url": "https://www.choicepartners.org/view-members/",
+       "as_of": "2026-11-14"
+      }
+     }
+    },
+    {
+     "name": "Tarrant County Cooperative Purchasing Program",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Tarrant County list of participating entities as \"Jefferson County\"",
+       "url": "https://www.tarrantcountytx.gov/content/dam/main/purchasing/Cooperative_Purchasing/ParticipatingEntities.pdf",
+       "as_of": "2026-11"
+      }
+     }
+    },
+    {
+     "name": "Texas DIR contracts",
+     "facts": {
+      "bought": {
+       "status": "yes",
+       "proof": "Suppliers reported $1,097,532 of sales to it, September 2025 to September 2026",
+       "url": "https://data.texas.gov/resource/a743-wj72.json",
+       "as_of": "2026-09"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Jefferson County Purchasing Department Policies and Procedures Manual",
+     "url": "https://jeffersoncountytx.gov/Purchasing/Documents/Policies_and_Procdures_Manual_(October_2025).pdf",
+     "dated": "October 14, 2025",
+     "saved_as": null,
+     "read": "once"
+    }
+   ],
+   "waiting": null,
+   "notes": [],
+   "missing": [
+    "Whether a purchase under $500 needs a quote."
+   ],
+   "law": {
+    "as": "TX county",
+    "state": {
+     "more": [],
+     "not": [
+      "route:txk-golf"
+     ]
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_tx_beaumont",
+   "name": "City of Beaumont",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "TX",
+    "kind": "municipality",
+    "county": "Jefferson",
+    "metro": "Beaumont–Port Arthur",
+    "people": 112893
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Up to $3,000",
+     "from": 0,
+     "needs": "No quotes needed",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $3,000, up to $50,000",
+     "from": 3000,
+     "needs": "Quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $50,000, up to $100,000",
+     "from": 50000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": "City council"
+    },
+    {
+     "amount": "Over $100,000",
+     "from": 100000,
+     "needs": "A formal bid",
+     "set_by": [
+      "state",
+      "local"
+     ],
+     "approver": "City council"
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:bmt-informal",
+     "topic": "amount",
+     "text": "Over $3,000 and up to $50,000, the city takes informal bids on its bidding site.",
+     "from": 3000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "under $50,000 but over $3,000",
+     "cite": null,
+     "url": "https://www.beaumonttexas.gov/m/faq?cat=48#question-265",
+     "read": "once"
+    },
+    {
+     "id": "policy:bmt-formal",
+     "topic": "amount",
+     "text": "Over $50,000, the city takes formal bids.",
+     "from": 50000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "A Formal Bid is for products or services that are estimated to cost over $50,000",
+     "cite": null,
+     "url": "https://www.beaumonttexas.gov/m/faq?cat=48#question-265",
+     "read": "once"
+    },
+    {
+     "id": "policy:bmt-council",
+     "topic": "approve",
+     "text": "The city council approves the award of a formal bid.",
+     "from": 50000,
+     "above": true,
+     "quotes": null,
+     "approver": "City council",
+     "quote": "will require City Council approval for award",
+     "cite": null,
+     "url": "https://www.beaumonttexas.gov/m/faq?cat=48#question-265",
+     "read": "once"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 30931",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "BuyBoard",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the BuyBoard Texas member list",
+       "url": "https://app.buyboard.com/Reports/CurrentCustomers_TX.pdf",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "HGACBuy",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the HGACBuy member list",
+       "url": "https://www.hgacbuy.org",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "Texas DIR contracts",
+     "facts": {
+      "bought": {
+       "status": "yes",
+       "proof": "Suppliers reported $1,925,470 of sales to it, September 2025 to September 2026",
+       "url": "https://data.texas.gov/resource/a743-wj72.json",
+       "as_of": "2026-09"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "City of Beaumont Purchasing FAQs page",
+     "url": "https://www.beaumonttexas.gov/m/faq?cat=48#question-265",
+     "dated": null,
+     "saved_as": null,
+     "read": "once"
+    }
+   ],
+   "waiting": null,
+   "notes": [
+    "The page shows no date.",
+    "The state's own bidding line rose to $100,000 on September 1, 2025. Ask whether this one has."
+   ],
+   "missing": [
+    "Whether a purchase of $3,000 or less needs a quote.",
+    "Whether the city can use co-ops."
+   ],
+   "law": {
+    "as": "TX municipality",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  }
+ ]
+}

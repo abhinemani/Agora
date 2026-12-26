@@ -1,0 +1,712 @@
+{
+ "metro": "Las Vegas",
+ "agencies": [
+  {
+   "id": "gov_nv_clark-county",
+   "name": "Clark County",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "NV",
+    "kind": "county",
+    "county": "Clark",
+    "metro": "Las Vegas",
+    "people": 2398871
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-25",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Up to $50,000",
+     "from": 0,
+     "needs": "Quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $50,000, up to $100,000",
+     "from": 50000,
+     "needs": "Quotes",
+     "set_by": [
+      "state",
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $100,000",
+     "from": 100000,
+     "needs": "A formal bid",
+     "set_by": [
+      "state",
+      "local"
+     ],
+     "approver": null
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:clk-quotes",
+     "topic": "amount",
+     "text": "Goods worth $100,000 a year or less are bought on informal quotes. The county gives no number.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Informal quotes are used below the formal bid amount.",
+     "cite": null,
+     "url": "https://www.clarkcountynv.gov/assets/documents/business/business_opportunities/r-doing-business-with-clark-county-presentation-1-22-25-3.pdf",
+     "read": "once"
+    },
+    {
+     "id": "policy:clk-formal",
+     "topic": "amount",
+     "text": "Over $100,000 a year, the county takes formal bids.",
+     "from": 100000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "Goods valued at an annual usage greater than $100,000 are solicited using a formal bid process.",
+     "cite": null,
+     "url": "https://www.clarkcountynv.gov/assets/documents/business/business_opportunities/r-doing-business-with-clark-county-presentation-1-22-25-3.pdf",
+     "read": "once"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 166188",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "HGACBuy",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the HGACBuy member list",
+       "url": "https://www.hgacbuy.org",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "1GPA",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the 1GPA member list, an old copy",
+       "url": "https://1gpa.org/about-us/faq/",
+       "as_of": "2023-08-28"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Doing Business with Clark County",
+     "url": "https://www.clarkcountynv.gov/assets/documents/business/business_opportunities/r-doing-business-with-clark-county-presentation-1-22-25-3.pdf",
+     "dated": "January 22, 2025",
+     "saved_as": "research/documents/las-vegas/clark-county-doing-business-with-clark-county-purchasing-and-contracts-division.pdf",
+     "read": "once"
+    }
+   ],
+   "waiting": null,
+   "notes": [
+    "The Water Reclamation District, the airport and the University Medical Center buy for themselves."
+   ],
+   "missing": [
+    "The county's own rule, Fiscal Directive 6.",
+    "The county commission's approval line, and whether the county can use co-ops."
+   ],
+   "law": {
+    "as": "NV county",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_nv_las-vegas",
+   "name": "City of Las Vegas",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "NV",
+    "kind": "municipality",
+    "county": "Out of State",
+    "metro": "Las Vegas",
+    "people": 678922
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Up to $50,000",
+     "from": 0,
+     "needs": "Quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $50,000, up to $100,000",
+     "from": 50000,
+     "needs": "Quotes",
+     "set_by": [
+      "state",
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $100,000",
+     "from": 100000,
+     "needs": "A formal bid",
+     "set_by": [
+      "state"
+     ],
+     "approver": null
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:lvc-quotes",
+     "topic": "amount",
+     "text": "The city takes quotes for small purchases of $100,000 or less.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "provide quotes for small purchases of $100,000 and under",
+     "cite": null,
+     "url": "https://www.lasvegasnevada.gov/Business/Purchasing/Purchasing-Resources",
+     "read": "once"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 4373",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "HGACBuy",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the HGACBuy member list",
+       "url": "https://www.hgacbuy.org",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "1GPA",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the 1GPA member list, an old copy",
+       "url": "https://1gpa.org/about-us/faq/",
+       "as_of": "2023-08-28"
+      }
+     }
+    },
+    {
+     "name": "E&I Cooperative Services",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the E&I member directory",
+       "url": "https://www.eandi.org/member-center/member-locator/",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "City of Las Vegas Purchasing & Contracts page",
+     "url": "https://www.lasvegasnevada.gov/Business/Purchasing/Purchasing-Resources",
+     "dated": null,
+     "saved_as": "research/documents/las-vegas/city-of-las-vegas-purchasing-and-contracts.html",
+     "read": "once"
+    }
+   ],
+   "waiting": null,
+   "notes": [
+    "The page shows no date."
+   ],
+   "missing": [
+    "What the city does over $100,000. Its guide for vendors points to state law, chapters 332 and 338.",
+    "How many quotes the city wants, who approves, and whether it can use co-ops."
+   ],
+   "law": {
+    "as": "NV municipality",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_nv_henderson",
+   "name": "City of Henderson",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "NV",
+    "kind": "municipality",
+    "county": "Out of State",
+    "metro": "Las Vegas",
+    "people": 350039
+   },
+   "local": {
+    "status": "not_found",
+    "read_on": null,
+    "looked_on": "2026-12-25",
+    "found": "The city's purchasing page gives no dollar limits. It points to state law and city policies without linking to them."
+   },
+   "limits": [
+    {
+     "amount": "Up to $50,000",
+     "from": 0,
+     "needs": "No state bid",
+     "set_by": [
+      "state"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $50,000, up to $100,000",
+     "from": 50000,
+     "needs": "2 quotes",
+     "set_by": [
+      "state"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $100,000",
+     "from": 100000,
+     "needs": "A formal bid",
+     "set_by": [
+      "state"
+     ],
+     "approver": null
+    }
+   ],
+   "local_rules": [],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 62081",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "BuyBoard National",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the BuyBoard National member list",
+       "url": "https://app.buyboard.com/Reports/CurrentCustomers_National.pdf",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "HGACBuy",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the HGACBuy member list",
+       "url": "https://www.hgacbuy.org",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "Choice Partners",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Choice Partners member table",
+       "url": "https://www.choicepartners.org/view-members/",
+       "as_of": "2026-11-14"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Its purchasing page",
+     "url": "https://www.cityofhenderson.com/government/departments/finance/purchasing",
+     "dated": null,
+     "saved_as": "research/documents/las-vegas/city-of-henderson-purchasing-department-page.html",
+     "read": "not_opened"
+    }
+   ],
+   "waiting": null,
+   "notes": [],
+   "missing": [
+    "City of Henderson's purchasing page. The city's purchasing page gives no dollar limits. It points to state law and city policies without linking to them.",
+    "Purchasing policy or manual",
+    "City code and charter on purchasing",
+    "Who can sign and approve, by amount",
+    "The vote or agreement to use each co-op",
+    "Rules for spending federal grants",
+    "Purchasing card policy"
+   ],
+   "law": {
+    "as": "NV municipality",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_nv_clark-county-school-district",
+   "name": "Clark County School District",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "NV",
+    "kind": "school_district",
+    "county": "Clark",
+    "metro": "Las Vegas",
+    "people": 304565
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Up to $3,000",
+     "from": 0,
+     "needs": "No quotes needed",
+     "set_by": [
+      "local"
+     ],
+     "approver": "Purchasing Department"
+    },
+    {
+     "amount": "Over $3,000, up to $50,000",
+     "from": 3000,
+     "needs": "Quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": "Purchasing Department"
+    },
+    {
+     "amount": "Over $50,000, under $100,000",
+     "from": 50000,
+     "needs": "Quotes",
+     "set_by": [
+      "state",
+      "local"
+     ],
+     "approver": "Purchasing Department"
+    },
+    {
+     "amount": "Exactly $100,000",
+     "from": 100000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": "Board of School Trustees"
+    },
+    {
+     "amount": "Over $100,000",
+     "from": 100000,
+     "needs": "A formal bid",
+     "set_by": [
+      "state",
+      "local"
+     ],
+     "approver": "Board of School Trustees"
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:ccsd-approve",
+     "topic": "approve",
+     "text": "The Purchasing Department approves under $100,000.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "Purchasing Department",
+     "quote": "processed and approved by the Purchasing Department",
+     "cite": null,
+     "url": "https://ccsd.net:443/district/policies-regulations/pdf/3312_R.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:ccsd-office",
+     "topic": "paper",
+     "text": "Over $3,000, the request goes to the Purchasing Department.",
+     "from": 3000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "All requests for purchases over $3,000 for goods and services including professional and technical services must be submitted to the Purchasing Department",
+     "cite": null,
+     "url": "https://ccsd.net:443/district/policies-regulations/pdf/3312_R.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:ccsd-quotes",
+     "topic": "amount",
+     "text": "Under $100,000, the Purchasing Department uses quotes, informal bids or formal ones. The rule sets no number.",
+     "from": 3000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "processed and approved by the Purchasing Department using quotes, informal bids, or formal bids/proposals",
+     "cite": null,
+     "url": "https://ccsd.net:443/district/policies-regulations/pdf/3312_R.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:ccsd-formal",
+     "topic": "amount",
+     "text": "At $100,000 or more, it uses a formal bid.",
+     "from": 100000,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "for $100,000 or more will be processed by the Purchasing Department using a formal bid",
+     "cite": null,
+     "url": "https://ccsd.net:443/district/policies-regulations/pdf/3312_R.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:ccsd-board",
+     "topic": "approve",
+     "text": "At $100,000 or more, the Board of School Trustees votes.",
+     "from": 100000,
+     "above": false,
+     "quotes": null,
+     "approver": "Board of School Trustees",
+     "quote": "Board approval will be obtained for all purchases of $100,000 or more.",
+     "cite": null,
+     "url": "https://ccsd.net:443/district/policies-regulations/pdf/3312_R.pdf",
+     "read": "checked"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 46537",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "BuyBoard National",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the BuyBoard National member list",
+       "url": "https://app.buyboard.com/Reports/CurrentCustomers_National.pdf",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "Choice Partners",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Choice Partners member table",
+       "url": "https://www.choicepartners.org/view-members/",
+       "as_of": "2026-11-14"
+      }
+     }
+    },
+    {
+     "name": "E&I Cooperative Services",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the E&I member directory",
+       "url": "https://www.eandi.org/member-center/member-locator/",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Clark County School District Regulation 3312",
+     "url": "https://ccsd.net:443/district/policies-regulations/pdf/3312_R.pdf",
+     "dated": "August 14, 2025",
+     "saved_as": "seed/rules/source/nv-clark-county-school-district-regulation-3312-purchasing-authorization.pdf",
+     "read": "checked"
+    }
+   ],
+   "waiting": null,
+   "notes": [
+    "Buying from a close relative of a school board member takes a unanimous vote of the board.",
+    "The district spells out that a purchase can't be split to stay under $3,000."
+   ],
+   "missing": [
+    "Any rule on co-ops."
+   ],
+   "law": {
+    "as": "NV school_district",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_nv_regional-transportation-commission-of-southern-nevada",
+   "name": "Regional Transportation Commission of Southern Nevada",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "NV",
+    "kind": "special_district",
+    "county": "Out of State",
+    "metro": "Las Vegas",
+    "people": null
+   },
+   "local": {
+    "status": "not_found",
+    "read_on": null,
+    "looked_on": "2026-12-25",
+    "found": "No purchasing rules with dollar limits were found for the commission."
+   },
+   "limits": null,
+   "local_rules": [],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 64403",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "HGACBuy",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the HGACBuy member list",
+       "url": "https://www.hgacbuy.org",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [],
+   "waiting": null,
+   "notes": [],
+   "missing": [
+    "Regional Transportation Commission of Southern Nevada's purchasing page. No purchasing rules with dollar limits were found for the commission.",
+    "Purchasing policy or manual",
+    "The law that set it up, and its board's rules",
+    "Who can sign and approve, by amount",
+    "The vote or agreement to use each co-op",
+    "Rules for spending federal grants",
+    "Purchasing card policy"
+   ],
+   "law": {
+    "as": "NV special_district",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  }
+ ]
+}

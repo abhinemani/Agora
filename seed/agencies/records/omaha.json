@@ -1,0 +1,585 @@
+{
+ "metro": "Omaha",
+ "agencies": [
+  {
+   "id": "gov_ne_douglas-county",
+   "name": "Douglas County",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "NE",
+    "kind": "county",
+    "county": "Douglas",
+    "metro": "Omaha",
+    "people": 601158
+   },
+   "local": {
+    "status": "not_found",
+    "read_on": null,
+    "looked_on": "2026-12-26",
+    "found": "The county's purchasing site refused the page, and no policy turned up in searches."
+   },
+   "limits": [
+    {
+     "amount": "Under $15,000",
+     "from": 0,
+     "needs": "No state bid",
+     "set_by": [
+      "state"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "From $15,000, under $70,000",
+     "from": 15000,
+     "needs": "3 quotes",
+     "set_by": [
+      "state"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "$70,000 or more",
+     "from": 70000,
+     "needs": "A formal bid",
+     "set_by": [
+      "state"
+     ],
+     "approver": null
+    }
+   ],
+   "local_rules": [],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 46651",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "BuyBoard National",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the BuyBoard National member list",
+       "url": "https://app.buyboard.com/Reports/CurrentCustomers_National.pdf",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "1GPA",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the 1GPA member list, an old copy",
+       "url": "https://1gpa.org/about-us/faq/",
+       "as_of": "2023-08-28"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Its purchasing page",
+     "url": "https://www.douglascountypurchasing.org/frequently-asked-questions/70-q-what-is-the-purchasing-process-for-the-douglas-county-purchasing-department",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    }
+   ],
+   "waiting": null,
+   "notes": [],
+   "missing": [
+    "Douglas County's purchasing page. The county's purchasing site refused the page, and no policy turned up in searches.",
+    "Purchasing policy or manual",
+    "Court or board orders on purchasing",
+    "Who can sign and approve, by amount",
+    "The vote or agreement to use each co-op",
+    "Rules for spending federal grants",
+    "Purchasing card policy"
+   ],
+   "law": {
+    "as": "NE county",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_ne_omaha",
+   "name": "City of Omaha",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "NE",
+    "kind": "municipality",
+    "county": "Douglas",
+    "metro": "Omaha",
+    "people": 489265
+   },
+   "local": {
+    "status": "not_found",
+    "read_on": null,
+    "looked_on": "2026-12-26",
+    "found": "Five searches found no city purchasing policy. Douglas County Purchasing also buys for the city, and its site refused the page."
+   },
+   "limits": [
+    {
+     "amount": "Up to $100",
+     "from": 0,
+     "needs": "No state bid",
+     "set_by": [
+      "state"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $100",
+     "from": 100,
+     "needs": "A formal bid",
+     "set_by": [
+      "state"
+     ],
+     "approver": null
+    }
+   ],
+   "local_rules": [],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 16540",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Its purchasing page",
+     "url": "https://www.douglascountypurchasing.org/",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    }
+   ],
+   "waiting": null,
+   "notes": [],
+   "missing": [
+    "City of Omaha's purchasing page. Five searches found no city purchasing policy. Douglas County Purchasing also buys for the city, and its site refused the page.",
+    "Purchasing policy or manual",
+    "City code and charter on purchasing",
+    "Who can sign and approve, by amount",
+    "The vote or agreement to use each co-op",
+    "Rules for spending federal grants",
+    "Purchasing card policy"
+   ],
+   "law": {
+    "as": "NE municipality",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_ne_sarpy-county",
+   "name": "Sarpy County",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "NE",
+    "kind": "county",
+    "county": "Sarpy",
+    "metro": "Omaha",
+    "people": 204828
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Under $15,000",
+     "from": 0,
+     "needs": "No quotes needed",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "From $15,000, under $70,000",
+     "from": 15000,
+     "needs": "Three quotes",
+     "set_by": [
+      "state",
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Exactly $70,000",
+     "from": 70000,
+     "needs": "Three quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $70,000",
+     "from": 70000,
+     "needs": "A formal bid",
+     "set_by": [
+      "state",
+      "local"
+     ],
+     "approver": null
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:sar-small",
+     "topic": "amount",
+     "text": "Under $15,000, the county buys on the open market.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Purchases under $15,000 can be made in the open market.",
+     "cite": null,
+     "url": "https://www.sarpy.gov/270/Purchasing",
+     "read": "once"
+    },
+    {
+     "id": "policy:sar-coop",
+     "topic": "contract",
+     "text": "No bid is needed when a co-op, a federal GSA contract or the state has already set the price.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "the price has been set by a cooperative agreement",
+     "cite": null,
+     "url": "https://www.sarpy.gov/270/Purchasing",
+     "read": "once"
+    },
+    {
+     "id": "policy:sar-three",
+     "topic": "amount",
+     "text": "From $15,000 to $70,000, the department gets three informal quotes.",
+     "from": 15000,
+     "above": false,
+     "quotes": 3,
+     "approver": null,
+     "quote": "Purchases between $15,000 - $70,000 require the requesting department to seek 3 informal quotes.",
+     "cite": null,
+     "url": "https://www.sarpy.gov/270/Purchasing",
+     "read": "once"
+    },
+    {
+     "id": "policy:sar-formal",
+     "topic": "amount",
+     "text": "Over $70,000 across the county, purchases take sealed bids.",
+     "from": 70000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "Cumulative County purchases over $70,000 require sealed bids.",
+     "cite": null,
+     "url": "https://www.sarpy.gov/270/Purchasing",
+     "read": "once"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 7093",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "HGACBuy",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the HGACBuy member list",
+       "url": "https://www.hgacbuy.org",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "1GPA",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the 1GPA member list, an old copy",
+       "url": "https://1gpa.org/about-us/faq/",
+       "as_of": "2023-08-28"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Sarpy County Purchasing page",
+     "url": "https://www.sarpy.gov/270/Purchasing",
+     "dated": null,
+     "saved_as": "research/documents/omaha/sarpy-county-purchasing-page.html",
+     "read": "once"
+    }
+   ],
+   "waiting": null,
+   "notes": [
+    "The page shows no date."
+   ],
+   "missing": [
+    "Who approves by amount."
+   ],
+   "law": {
+    "as": "NE county",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_ne_omaha-public-schools",
+   "name": "Omaha Public Schools",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "NE",
+    "kind": "school_district",
+    "county": "Douglas",
+    "metro": "Omaha",
+    "people": 51693
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Under $10,000",
+     "from": 0,
+     "needs": "Two quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": "Superintendent"
+    },
+    {
+     "amount": "From $10,000, under $50,000",
+     "from": 10000,
+     "needs": "Quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": "Superintendent"
+    },
+    {
+     "amount": "Exactly $50,000",
+     "from": 50000,
+     "needs": "Quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": "School board"
+    },
+    {
+     "amount": "Over $50,000",
+     "from": 50000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": "School board"
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:ops-two",
+     "topic": "amount",
+     "text": "Under $10,000, the district gets at least two spoken quotes where practical.",
+     "from": null,
+     "above": false,
+     "quotes": 2,
+     "approver": null,
+     "quote": "at least two (2) verbal competitive quotes from qualified vendors",
+     "cite": null,
+     "url": "https://www.ops.org/board/policies/details-page/~board/series-7000/post/7000-purchasing-and-contracting-policies",
+     "read": "once"
+    },
+    {
+     "id": "policy:ops-super",
+     "topic": "approve",
+     "text": "The superintendent signs contracts under $50,000.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "Superintendent",
+     "quote": "The Superintendent or a designee signs contracts under $50,000.",
+     "cite": null,
+     "url": "https://www.ops.org/board/policies/details-page/~board/series-7000/post/7000-purchasing-and-contracting-policies",
+     "read": "once"
+    },
+    {
+     "id": "policy:ops-coop",
+     "topic": "contract",
+     "text": "A co-op or state contract needs no bid when its price came from proper bidding renewed in the past four years.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "renewed within the past four years",
+     "cite": null,
+     "url": "https://www.ops.org/board/policies/details-page/~board/series-7000/post/7000-purchasing-and-contracting-policies",
+     "read": "once"
+    },
+    {
+     "id": "policy:ops-several",
+     "topic": "amount",
+     "text": "From $10,000 to $50,000, the district gets several quotes by email, phone or fax.",
+     "from": 10000,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "multiple competitive quotes from qualified vendors in the form of e-mail, phone or fax quotes",
+     "cite": null,
+     "url": "https://www.ops.org/board/policies/details-page/~board/series-7000/post/7000-purchasing-and-contracting-policies",
+     "read": "once"
+    },
+    {
+     "id": "policy:ops-formal",
+     "topic": "amount",
+     "text": "Over $50,000, the district takes competitive bids.",
+     "from": 50000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "greater than $50,000",
+     "cite": null,
+     "url": "https://www.ops.org/board/policies/details-page/~board/series-7000/post/7000-purchasing-and-contracting-policies",
+     "read": "once"
+    },
+    {
+     "id": "policy:ops-board",
+     "topic": "approve",
+     "text": "The school board approves contracts of $50,000 or more.",
+     "from": 50000,
+     "above": false,
+     "quotes": null,
+     "approver": "School board",
+     "quote": "$50,000 or more",
+     "cite": null,
+     "url": "https://www.ops.org/board/policies/details-page/~board/series-7000/post/7000-purchasing-and-contracting-policies",
+     "read": "once"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 78256",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "E&I Cooperative Services",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the E&I member directory",
+       "url": "https://www.eandi.org/member-center/member-locator/",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Omaha Public Schools Policy 7000, Purchasing and Contracting",
+     "url": "https://www.ops.org/board/policies/details-page/~board/series-7000/post/7000-purchasing-and-contracting-policies",
+     "dated": "May 18, 2026",
+     "saved_as": null,
+     "read": "once"
+    }
+   ],
+   "waiting": null,
+   "notes": [
+    "One section puts the board's line at more than $50,000, and another at $50,000 or more."
+   ],
+   "missing": [],
+   "law": {
+    "as": "NE school_district",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  }
+ ]
+}

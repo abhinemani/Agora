@@ -1,0 +1,443 @@
+{
+ "metro": "Amarillo",
+ "agencies": [
+  {
+   "id": "gov_tx_amarillo",
+   "name": "City of Amarillo",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "TX",
+    "kind": "municipality",
+    "county": "Potter/Randall",
+    "metro": "Amarillo",
+    "people": 203729
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Under $3,000",
+     "from": 0,
+     "needs": "Two quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "From $3,000, under $50,000",
+     "from": 3000,
+     "needs": "Quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Exactly $50,000",
+     "from": 50000,
+     "needs": "Quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": "City council"
+    },
+    {
+     "amount": "Over $50,000, up to $100,000",
+     "from": 50000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": "City council"
+    },
+    {
+     "amount": "Over $100,000",
+     "from": 100000,
+     "needs": "A formal bid",
+     "set_by": [
+      "state",
+      "local"
+     ],
+     "approver": "City council"
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:ama-two",
+     "topic": "amount",
+     "text": "Under $3,000, the city gets at least two quotes less than 30 days old.",
+     "from": null,
+     "above": false,
+     "quotes": 2,
+     "approver": null,
+     "quote": "Below $3,000.00: At least two (2) valid quotes less than 30 days old.",
+     "cite": null,
+     "url": "https://amarillo.gov/home/showpublisheddocument/25525/637262772369170000",
+     "read": "once"
+    },
+    {
+     "id": "policy:ama-bids",
+     "topic": "amount",
+     "text": "From $3,000 to $50,000, the city takes bids without advertising.",
+     "from": 3000,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Unadvertised bids with terms and conditions included in the bid documents.",
+     "cite": null,
+     "url": "https://amarillo.gov/home/showpublisheddocument/25525/637262772369170000",
+     "read": "once"
+    },
+    {
+     "id": "policy:ama-formal",
+     "topic": "amount",
+     "text": "Over $50,000, the city takes formal sealed bids.",
+     "from": 50000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "Purchases over $50,000 must be by formal sealed bids.",
+     "cite": null,
+     "url": "https://amarillo.gov/home/showpublisheddocument/25525/637262772369170000",
+     "read": "once"
+    },
+    {
+     "id": "policy:ama-council",
+     "topic": "approve",
+     "text": "The city council approves at $50,000 or more.",
+     "from": 50000,
+     "above": false,
+     "quotes": null,
+     "approver": "City council",
+     "quote": "Requires City Council approval.",
+     "cite": null,
+     "url": "https://amarillo.gov/home/showpublisheddocument/25525/637262772369170000",
+     "read": "once"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 30661",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "BuyBoard",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the BuyBoard Texas member list",
+       "url": "https://app.buyboard.com/Reports/CurrentCustomers_TX.pdf",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "HGACBuy",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the HGACBuy member list",
+       "url": "https://www.hgacbuy.org",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "Tarrant County Cooperative Purchasing Program",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Tarrant County list of participating entities as \"City of Amarillo\"",
+       "url": "https://www.tarrantcountytx.gov/content/dam/main/purchasing/Cooperative_Purchasing/ParticipatingEntities.pdf",
+       "as_of": "2026-11"
+      }
+     }
+    },
+    {
+     "name": "E&I Cooperative Services",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the E&I member directory",
+       "url": "https://www.eandi.org/member-center/member-locator/",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "Texas DIR contracts",
+     "facts": {
+      "bought": {
+       "status": "yes",
+       "proof": "Suppliers reported $3,206,798 of sales to it, September 2025 to September 2026",
+       "url": "https://data.texas.gov/resource/a743-wj72.json",
+       "as_of": "2026-09"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "City of Amarillo Purchasing, chapter 2, Frequently Asked Questions",
+     "url": "https://amarillo.gov/home/showpublisheddocument/25525/637262772369170000",
+     "dated": "April 2020",
+     "saved_as": null,
+     "read": "once"
+    }
+   ],
+   "waiting": null,
+   "notes": [
+    "The chapter was last revised in April 2020. One section says bids start over $50,000, and another says at $50,000.",
+    "The state's own bidding line rose to $100,000 on September 1, 2025. Ask whether this one has."
+   ],
+   "missing": [
+    "Whether the city can use co-ops."
+   ],
+   "law": {
+    "as": "TX municipality",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_tx_potter-county",
+   "name": "Potter County",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "TX",
+    "kind": "county",
+    "county": "Potter",
+    "metro": "Amarillo",
+    "people": 114649
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Under $50,000",
+     "from": 0,
+     "needs": "Three quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Exactly $50,000",
+     "from": 50000,
+     "needs": "Three quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": "Commissioners Court"
+    },
+    {
+     "amount": "Over $50,000, up to $100,000",
+     "from": 50000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": "Commissioners Court"
+    },
+    {
+     "amount": "Over $100,000",
+     "from": 100000,
+     "needs": "A formal bid",
+     "set_by": [
+      "state",
+      "local"
+     ],
+     "approver": "Commissioners Court"
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:pot-three",
+     "topic": "amount",
+     "text": "Under $50,000, the county tries to get at least three quotes.",
+     "from": null,
+     "above": false,
+     "quotes": 3,
+     "approver": null,
+     "quote": "Attempts to obtain at least three quotations",
+     "cite": null,
+     "url": "https://newtools.cira.state.tx.us/upload/page/7483/docs/Purchasing/PU-policy.pdf",
+     "read": "once"
+    },
+    {
+     "id": "policy:pot-coop",
+     "topic": "contract",
+     "text": "The court lets the purchasing agent sign purchases on state contracts.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "The Commissioners Court authorizes the Purchasing Agent to execute all contracts for state contract purchases",
+     "cite": null,
+     "url": "https://newtools.cira.state.tx.us/upload/page/7483/docs/Purchasing/PU-policy.pdf",
+     "read": "once"
+    },
+    {
+     "id": "policy:pot-formal",
+     "topic": "amount",
+     "text": "Over $50,000, the county takes sealed bids. Purchases of one kind across a year count together.",
+     "from": 50000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "'Sealed' bids are solicited through a Request for Bid (RFB) for contracts expecting to exceed $50,000",
+     "cite": null,
+     "url": "https://newtools.cira.state.tx.us/upload/page/7483/docs/Purchasing/PU-policy.pdf",
+     "read": "once"
+    },
+    {
+     "id": "policy:pot-court",
+     "topic": "approve",
+     "text": "The purchasing agent buys under $50,000 without a vote. From there, the Commissioners Court approves.",
+     "from": 50000,
+     "above": false,
+     "quotes": null,
+     "approver": "Commissioners Court",
+     "quote": "without specific approval of the Commissioners Court",
+     "cite": null,
+     "url": "https://newtools.cira.state.tx.us/upload/page/7483/docs/Purchasing/PU-policy.pdf",
+     "read": "once"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 25999",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "BuyBoard",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the BuyBoard Texas member list",
+       "url": "https://app.buyboard.com/Reports/CurrentCustomers_TX.pdf",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "HGACBuy",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the HGACBuy member list",
+       "url": "https://www.hgacbuy.org",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "TXShare",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the TXShare list of participating organizations as \"Potter\"",
+       "url": "https://www.txshare.org/participating-organizations",
+       "as_of": "2026-12-26"
+      }
+     }
+    },
+    {
+     "name": "Tarrant County Cooperative Purchasing Program",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Tarrant County list of participating entities as \"Potter County\"",
+       "url": "https://www.tarrantcountytx.gov/content/dam/main/purchasing/Cooperative_Purchasing/ParticipatingEntities.pdf",
+       "as_of": "2026-11"
+      }
+     }
+    },
+    {
+     "name": "Texas DIR contracts",
+     "facts": {
+      "bought": {
+       "status": "yes",
+       "proof": "Suppliers reported $624,841 of sales to it, September 2025 to September 2026",
+       "url": "https://data.texas.gov/resource/a743-wj72.json",
+       "as_of": "2026-09"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Potter County Purchasing Policy and Procedures Manual",
+     "url": "https://newtools.cira.state.tx.us/upload/page/7483/docs/Purchasing/PU-policy.pdf",
+     "dated": "April 2014",
+     "saved_as": "research/documents/amarillo/potter-county-potter-county-purchasing-policy-and-procedures-manual.pdf",
+     "read": "once"
+    }
+   ],
+   "waiting": null,
+   "notes": [
+    "The manual is from April 2014, so its amounts may be out of date.",
+    "The state's own bidding line rose to $100,000 on September 1, 2025. Ask whether this one has."
+   ],
+   "missing": [
+    "The manual's chapter 12, on co-ops.",
+    "Whether any purchase needs no quotes."
+   ],
+   "law": {
+    "as": "TX county",
+    "state": {
+     "more": [],
+     "not": [
+      "route:txk-golf"
+     ]
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  }
+ ]
+}

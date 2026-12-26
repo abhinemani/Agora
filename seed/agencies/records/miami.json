@@ -1,0 +1,6263 @@
+{
+ "metro": "Miami",
+ "agencies": [
+  {
+   "id": "gov_fl_miami-dade-county",
+   "name": "Miami-Dade County",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "FL",
+    "kind": "county",
+    "county": "Miami-Dade",
+    "metro": "Miami",
+    "people": 2838461
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Up to $25,000",
+     "from": 0,
+     "needs": "No quotes needed",
+     "set_by": [
+      "local"
+     ],
+     "approver": "County mayor, or the purchasing director"
+    },
+    {
+     "amount": "Over $25,000, up to $250,000",
+     "from": 25000,
+     "needs": "Quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": "County mayor, or the purchasing director"
+    },
+    {
+     "amount": "Over $250,000, up to $5,000,000",
+     "from": 250000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": "County mayor, or the purchasing director"
+    },
+    {
+     "amount": "Over $5,000,000",
+     "from": 5000000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": "Board of County Commissioners"
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:mdc-small",
+     "topic": "amount",
+     "text": "Up to $25,000, the department issues a small purchase order itself.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Small purchase orders represent the decentralized delegation of purchase authority to authorized personnel in County departments.",
+     "cite": null,
+     "url": "https://documents.miamidade.gov/ao-io/IO/IO-03-38.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:mdc-mayor",
+     "topic": "approve",
+     "text": "The county mayor, or the purchasing director for the mayor, awards up to $5,000,000.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "County mayor, or the purchasing director",
+     "quote": "Award contracts and/or reject bids/proposals up to $5,000,000.",
+     "cite": null,
+     "url": "https://documents.miamidade.gov/ao-io/IO/IO-03-38.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:mdc-coop",
+     "topic": "contract",
+     "text": "The purchasing director may use another government's bid contract when the county has none at the same price or lower.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "may award a contract by accessing the competitively solicited contract of any other governmental or quasi-governmental entity or not-for-profit organization",
+     "cite": null,
+     "url": "https://documents.miamidade.gov/ao-io/IO/IO-03-38.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:mdc-informal",
+     "topic": "amount",
+     "text": "Over $25,000 and up to $250,000, the county follows its purchasing office's guidelines, which allow informal bids.",
+     "from": 25000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "Purchases over $25,000 and up to $250,000 shall be in accordance with the SPD Procurement Guidelines.",
+     "cite": null,
+     "url": "https://documents.miamidade.gov/ao-io/IO/IO-03-38.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:mdc-formal",
+     "topic": "amount",
+     "text": "Over $250,000, the county takes formal sealed bids.",
+     "from": 250000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "Formal sealed written bids shall be solicited from vendors for purchases over $250,000",
+     "cite": null,
+     "url": "https://documents.miamidade.gov/ao-io/IO/IO-03-38.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:mdc-board",
+     "topic": "approve",
+     "text": "Over $5,000,000, the Board of County Commissioners awards.",
+     "from": 5000000,
+     "above": true,
+     "quotes": null,
+     "approver": "Board of County Commissioners",
+     "quote": "the Board of County Commissioners shall award all contracts greater than $5,000,000",
+     "cite": null,
+     "url": "https://documents.miamidade.gov/ao-io/IO/IO-03-38.pdf",
+     "read": "checked"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 17668",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "BuyBoard National",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the BuyBoard National member list",
+       "url": "https://app.buyboard.com/Reports/CurrentCustomers_National.pdf",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "Choice Partners",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Choice Partners member table",
+       "url": "https://www.choicepartners.org/view-members/",
+       "as_of": "2026-11-14"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Miami-Dade County Implementing Order 3-38",
+     "url": "https://documents.miamidade.gov/ao-io/IO/IO-03-38.pdf",
+     "dated": "April 11, 2025",
+     "saved_as": "seed/rules/source/fl-miami-dade-county-implementing-order-3-38-procurement-procedures.pdf",
+     "read": "checked"
+    },
+    {
+     "label": "Procurement Guidance Document and Best Practices Manual",
+     "url": "https://miamidade.gov/procurement/library/procurement-guidance-and-best-practices-manual.pdf",
+     "dated": "2025-07-02",
+     "saved_as": null,
+     "read": "once"
+    },
+    {
+     "label": "Court or board orders on purchasing",
+     "url": "https://library.municode.com/fl/miami_-_dade_county/codes/code_of_ordinances",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    },
+    {
+     "label": "Another page to save by hand",
+     "url": "https://www.municode.com/library/fl/miami_-_dade_county/codes/code_of_ordinances?nodeId=PTIIICOOR_CH2AD_ARTIINGE_S2-8.1COPUGE",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    },
+    {
+     "label": "Another page to save by hand",
+     "url": "https://www.municode.com/library/fl/miami_-_dade_county/codes/code_of_ordinances?nodeId=PTIIICOOR_CH2AD_ARTIINGE_S2-8.5PRPRPRLOBUCOCO",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    },
+    {
+     "label": "Another page to save by hand",
+     "url": "https://www.municode.com/library/fl/miami_-_dade_county/codes/code_of_ordinances?nodeId=PTIIICOOR_CH2AD_ARTIINGE_S2-8.1.6PREXPU",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    },
+    {
+     "label": "Another page to save by hand",
+     "url": "https://www.municode.com/library/fl/miami_-_dade_county/codes/code_of_ordinances?nodeId=PTIIICOOR_CH2AD_ARTIINGE_S2-8.4PRPR",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    },
+    {
+     "label": "Another page to save by hand",
+     "url": "https://library.municode.com/fl/miami_-_dade_county/codes/code_of_ordinances?nodeId=PTIIICOOR_CH2AD_ARTIINGE_S2-8.10USACPRCOPU",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    }
+   ],
+   "waiting": {
+    "passages": 11,
+    "file": "seed/rules/found/gov_fl_miami-dade-county.json"
+   },
+   "notes": [
+    "The county's guidance manual has the purchasing director award up to $500,000, and the mayor from there to $5,000,000."
+   ],
+   "missing": [
+    "How many quotes staff get from $25,000 to $250,000.",
+    "Court or board orders on purchasing. code host bars AI readers",
+    "Another page to save by hand. Save by hand. The code host bars AI readers",
+    "Another page to save by hand. Save by hand. The code host bars AI readers",
+    "Another page to save by hand. Save by hand. The code host bars AI readers",
+    "Another page to save by hand. Save by hand. The code host bars AI readers",
+    "Another page to save by hand. Save by hand. The code host bars AI readers"
+   ],
+   "law": {
+    "as": "FL county",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_fl_broward-county",
+   "name": "Broward County",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "FL",
+    "kind": "county",
+    "county": "Broward",
+    "metro": "Miami",
+    "people": 2037472
+   },
+   "local": {
+    "status": "not_found",
+    "read_on": null,
+    "looked_on": "2026-12-25",
+    "found": "The county's site and its agenda site both bar automated readers, so nothing was opened."
+   },
+   "limits": [
+    {
+     "amount": "Any amount",
+     "from": 0,
+     "needs": "Not on file: ask purchasing",
+     "set_by": [],
+     "approver": null
+    }
+   ],
+   "local_rules": [],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 21260",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "Southeast Florida Governmental Purchasing Cooperative Group",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "On the group's own list of 56 agencies in good standing, based on taking part in 2024",
+       "url": "https://www.nigpsefl.org/content.aspx?page_id=22&club_id=510383&module_id=567509",
+       "as_of": "2024"
+      }
+     }
+    },
+    {
+     "name": "Miami-Dade County User Access Program",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Miami-Dade County User Access Program member list as \"Broward County of BOCC\"",
+       "url": "https://www.miamidade.gov/resources/strategic-procurement/documents/uap-members-list.pdf",
+       "as_of": "2026-05-14"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Its purchasing page",
+     "url": "https://www.broward.org",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    },
+    {
+     "label": "Court or board orders on purchasing",
+     "url": "https://cragenda.broward.org/docs/2018/CCCM/20180605_565/27034%5FExhibit%202%20%2D%20Procurement%20Administrative%20Code%20Resolution%2Epdf",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    },
+    {
+     "label": "The vote or agreement to use each co-op",
+     "url": "https://cragenda.broward.org/docs/2019/CCCM/20190604_591/29017%5FExhibit%203%20%2D%20User%20Request%20Memorandum%20dated%20April%203%2C%202019%2Epdf",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    },
+    {
+     "label": "Another page to save by hand",
+     "url": "https://cragenda.broward.org",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    },
+    {
+     "label": "Another page to save by hand",
+     "url": "https://www.broward.org/Purchasing/Pages/default.aspx",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    },
+    {
+     "label": "Another page to save by hand",
+     "url": "https://cragenda.broward.org/docs/2018/CCCM/20180612_566/27061%5FAdditional%20Material%20Item%20%2369%20061218%20Public%20Hearing%2Epdf",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    },
+    {
+     "label": "Another page to save by hand",
+     "url": "https://www.broward.org/Budget/Archives/Documents/ProcurementProcessImprovementOptions.pdf",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    },
+    {
+     "label": "Another page to save by hand",
+     "url": "https://www.broward.org/PURCHASING/Documents/ConeOfSilence.pdf",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    },
+    {
+     "label": "Another page to save by hand",
+     "url": "https://www.broward.org/purchasing/StandardTerms",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    },
+    {
+     "label": "Another page to save by hand",
+     "url": "https://www.broward.org/airport/Business/DoingBusinesswithFLL",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    },
+    {
+     "label": "Another page to save by hand",
+     "url": "https://www.porteverglades.net/business/business-opportunties/",
+     "dated": null,
+     "saved_as": "research/documents/miami/port-everglades-broward-county-business-opportunities.html",
+     "read": "not_opened"
+    }
+   ],
+   "waiting": null,
+   "notes": [],
+   "missing": [
+    "Broward County's purchasing page. The county's site and its agenda site both bar automated readers, so nothing was opened.",
+    "Court or board orders on purchasing. Save by hand. The site bars AI readers",
+    "Who can sign and approve, by amount. Nothing turned up on the agency's own site or in its published code.",
+    "The vote or agreement to use each co-op. Save by hand. The site bars AI readers",
+    "Rules for spending federal grants. Nothing turned up on the agency's own site or in its published code.",
+    "Purchasing card policy. Nothing turned up on the agency's own site or in its published code.",
+    "Another page to save by hand. robots.txt names ClaudeBot as barred",
+    "Another page to save by hand. Save by hand. The site bars AI readers",
+    "Another page to save by hand. Save by hand. The site bars AI readers",
+    "Another page to save by hand. Save by hand. The site bars AI readers",
+    "Another page to save by hand. Save by hand. The site bars AI readers",
+    "Another page to save by hand. Save by hand. The site bars AI readers",
+    "Another page to save by hand. Save by hand. The site bars AI readers",
+    "Another page to save by hand. Save by hand. Found by search, not read. The site's reader rules were not checked"
+   ],
+   "law": {
+    "as": "FL county",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_fl_palm-beach-county",
+   "name": "Palm Beach County",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "FL",
+    "kind": "county",
+    "county": "Palm Beach",
+    "metro": "Miami",
+    "people": 1582055
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Under $150,000",
+     "from": 0,
+     "needs": "Not on file: ask purchasing",
+     "set_by": [],
+     "approver": null
+    },
+    {
+     "amount": "From $150,000, under $300,000",
+     "from": 150000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "$300,000 or more",
+     "from": 300000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": "Board of county commissioners"
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:pbc-small",
+     "topic": "amount",
+     "text": "Under $10,000, a county department can buy for itself.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "County Departments have the authority to procure goods and services valued less than $10,000",
+     "cite": null,
+     "url": "https://discover.pbc.gov/procurement/Pages/default.aspx",
+     "read": "checked"
+    },
+    {
+     "id": "policy:pbc-coop",
+     "topic": "contract",
+     "text": "The county can use another government's contract. The 2024 changes made the conditions simpler.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "simplified the requirements for Piggyback Contracts",
+     "cite": null,
+     "url": "https://discover.pbc.gov/onecountyonepenny/PDF/FDO_Purchasing_Ordinance_Revisions-February_2024.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:pbc-formal",
+     "topic": "amount",
+     "text": "At $150,000 or more, the county takes bids or proposals. The line rose from $100,000 in 2024.",
+     "from": 150000,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Mandatory Bid or Proposal Amount to raise amount from $100,000 to $150,000.",
+     "cite": null,
+     "url": "https://discover.pbc.gov/onecountyonepenny/PDF/FDO_Purchasing_Ordinance_Revisions-February_2024.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:pbc-board",
+     "topic": "approve",
+     "text": "The board of county commissioners approves contracts of $300,000 or more.",
+     "from": 300000,
+     "above": false,
+     "quotes": null,
+     "approver": "Board of county commissioners",
+     "quote": "the BCC will approve contracts $300,000 and over (currently it is $200,000 and over)",
+     "cite": null,
+     "url": "https://discover.pbc.gov/onecountyonepenny/PDF/FDO_Purchasing_Ordinance_Revisions-February_2024.pdf",
+     "read": "checked"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 6357",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Palm Beach County Procurement Department page",
+     "url": "https://discover.pbc.gov/procurement/Pages/default.aspx",
+     "dated": null,
+     "saved_as": "research/documents/miami/palm-beach-county-procurement-department-page.html",
+     "read": "checked"
+    },
+    {
+     "label": "Palm Beach County, Revisions to the County's Purchasing Code",
+     "url": "https://discover.pbc.gov/onecountyonepenny/PDF/FDO_Purchasing_Ordinance_Revisions-February_2024.pdf",
+     "dated": "February 15, 2024",
+     "saved_as": "research/documents/miami/palm-beach-county-revisions-to-the-county-s-purchasing-code-presentation.pdf",
+     "read": "checked"
+    },
+    {
+     "label": "Board agenda, April 21, 2026",
+     "url": "https://discover.pbc.gov/countycommissioners/Agenda_Master/20260421.pdf",
+     "dated": "2026-04-21",
+     "saved_as": "research/documents/miami/palm-beach-county-board-agenda-april-21-2026.pdf",
+     "read": "once"
+    },
+    {
+     "label": "County Administrative Code",
+     "url": "https://discover.pbc.gov/PDF/CodeManual/ADMNCODE.pdf",
+     "dated": "2026-03-10",
+     "saved_as": "research/documents/miami/palm-beach-county-county-administrative-code.pdf",
+     "read": "once"
+    }
+   ],
+   "waiting": {
+    "passages": 8,
+    "file": "seed/rules/found/gov_fl_palm-beach-county.json"
+   },
+   "notes": [
+    "These figures come from a presentation of the changes. A September 2024 agenda says they took effect on November 16, 2024, and an April 2026 agenda uses the same ones."
+   ],
+   "missing": [
+    "The text of the code as adopted, on a site closed to automated readers.",
+    "How many quotes a purchase from $10,000 to $150,000 needs."
+   ],
+   "law": {
+    "as": "FL county",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_fl_miami",
+   "name": "City of Miami",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "FL",
+    "kind": "municipality",
+    "county": "Out of State",
+    "metro": "Miami",
+    "people": 487014
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-25",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Up to $25,000",
+     "from": 0,
+     "needs": "Quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $25,000",
+     "from": 25000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:mia-small",
+     "topic": "amount",
+     "text": "Up to $25,000, Miami asks for informal offers. The guide gives no number.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Responses to Informal solicitations (up to $25,000)",
+     "cite": null,
+     "url": "https://www.miami.gov/Business-Licenses/Doing-Business-with-the-City/Guide-to-Doing-Business-With-the-City-of-Miami",
+     "read": "once"
+    },
+    {
+     "id": "policy:mia-formal",
+     "topic": "amount",
+     "text": "Over $25,000, Miami takes competitive sealed bids. It uses requests for proposals over $50,000.",
+     "from": 25000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "Over $25,000 - Competitive sealed bids, public notice and public opening.",
+     "cite": null,
+     "url": "https://www.miami.gov/Business-Licenses/Doing-Business-with-the-City/Guide-to-Doing-Business-With-the-City-of-Miami",
+     "read": "once"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 87752",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "BuyBoard National",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the BuyBoard National member list",
+       "url": "https://app.buyboard.com/Reports/CurrentCustomers_National.pdf",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "HGACBuy",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the HGACBuy member list",
+       "url": "https://www.hgacbuy.org",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "1GPA",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the 1GPA member list, an old copy",
+       "url": "https://1gpa.org/about-us/faq/",
+       "as_of": "2023-08-28"
+      }
+     }
+    },
+    {
+     "name": "Miami-Dade County User Access Program",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Miami-Dade County User Access Program member list as \"City of Miami\"",
+       "url": "https://www.miamidade.gov/resources/strategic-procurement/documents/uap-members-list.pdf",
+       "as_of": "2026-05-14"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Guide to Doing Business With the City of Miami",
+     "url": "https://www.miami.gov/Business-Licenses/Doing-Business-with-the-City/Guide-to-Doing-Business-With-the-City-of-Miami",
+     "dated": null,
+     "saved_as": "research/documents/miami/city-of-miami-guide-to-doing-business-with-the-city-of-miami.html",
+     "read": "once"
+    },
+    {
+     "label": "City code and charter on purchasing",
+     "url": "https://library.municode.com/fl/miami/codes/code_of_ordinances?nodeId=PTIITHCO_CH18FI_ARTIIICIMIPROR_S18-88SMPU",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    }
+   ],
+   "waiting": {
+    "passages": 3,
+    "file": "seed/rules/found/gov_fl_miami.json"
+   },
+   "notes": [
+    "The research reads the city manager approving up to $50,000, and the city commission above that."
+   ],
+   "missing": [
+    "The current purchasing code, on a site closed to automated readers. This guide has no date, and its newest figure is from 2019.",
+    "Whether the city can use co-ops.",
+    "City code and charter on purchasing. code host bars AI readers"
+   ],
+   "law": {
+    "as": "FL municipality",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_fl_miami-dade-county-public-school-district",
+   "name": "Miami Dade County Public School District",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "FL",
+    "kind": "school_district",
+    "county": "Miami-Dade",
+    "metro": "Miami",
+    "people": 335500
+   },
+   "local": {
+    "status": "not_found",
+    "read_on": null,
+    "looked_on": "2026-12-25",
+    "found": "The board's documents and the procurement site couldn't be opened. Board policy 6320 and a 2019 procedures manual hold the rules."
+   },
+   "limits": [
+    {
+     "amount": "Up to $50,000",
+     "from": 0,
+     "needs": "No state bid",
+     "set_by": [
+      "state"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $50,000",
+     "from": 50000,
+     "needs": "A formal bid",
+     "set_by": [
+      "state"
+     ],
+     "approver": null
+    }
+   ],
+   "local_rules": [],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 41191",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "BuyBoard National",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the BuyBoard National member list",
+       "url": "https://app.buyboard.com/Reports/CurrentCustomers_National.pdf",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "E&I Cooperative Services",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the E&I member directory",
+       "url": "https://www.eandi.org/member-center/member-locator/",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "Miami-Dade County User Access Program",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Miami-Dade County User Access Program member list as \"Miami-Dade County Public Schools\"",
+       "url": "https://www.miamidade.gov/resources/strategic-procurement/documents/uap-members-list.pdf",
+       "as_of": "2026-05-14"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Its purchasing page",
+     "url": "https://pdfs.dadeschools.net",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    },
+    {
+     "label": "Purchasing card policy",
+     "url": "https://ehandbooks.dadeschools.net/policies/72.pdf",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    },
+    {
+     "label": "Another page to save by hand",
+     "url": "http://procurement.dadeschools.net",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    },
+    {
+     "label": "Another page to save by hand",
+     "url": "http://procurement.dadeschools.net/PDF/procurement_procedure_manual.pdf",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    },
+    {
+     "label": "Another page to save by hand",
+     "url": "http://procurement.dadeschools.net/pdf/howto.pdf",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    },
+    {
+     "label": "Another page to save by hand",
+     "url": "https://pdfs.dadeschools.net/Bdarch/2026/Bd090926/agenda/g5.pdf",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    },
+    {
+     "label": "Another page to save by hand",
+     "url": "https://pdfs.dadeschools.net/Bdarch/2026/Bd031126/agenda/g1rev2-old.pdf",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    },
+    {
+     "label": "Another page to save by hand",
+     "url": "https://pdfs.dadeschools.net/Bdarch/2023/Bd101123/agenda/g6.pdf",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    },
+    {
+     "label": "Another page to save by hand",
+     "url": "https://pdfs.dadeschools.net/Bdarch/2023/Bd041923/agenda/g3.pdf",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    },
+    {
+     "label": "Another page to save by hand",
+     "url": "https://pdfs.dadeschools.net/Bdarch/2023/Bd031523/agenda/g1.pdf",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    },
+    {
+     "label": "Another page to save by hand",
+     "url": "https://api.dadeschools.net/WMSFiles/17/24-25%20Procedures/C/C-24%20%20USDA%20COMPLIANCE%20REGULATIONS%20FOR%20OBTAINING%20PRICE%20QUOTES.pdf",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    }
+   ],
+   "waiting": null,
+   "notes": [],
+   "missing": [
+    "Miami Dade County Public School District's purchasing page. The board's documents and the procurement site couldn't be opened. Board policy 6320 and a 2019 procedures manual hold the rules.",
+    "Board policy on purchasing. Nothing turned up on the agency's own site or in its published code.",
+    "Who can sign and approve, by amount. Nothing turned up on the agency's own site or in its published code.",
+    "The vote or agreement to use each co-op. Nothing turned up on the agency's own site or in its published code.",
+    "Rules for spending federal grants. Nothing turned up on the agency's own site or in its published code.",
+    "Purchasing card policy. Save by hand. Found by search, not read. The site's reader rules were not checked",
+    "Another page to save by hand. robots.txt could not be read",
+    "Another page to save by hand. Save by hand. The site could not be reached by the reader",
+    "Another page to save by hand. Save by hand. The site could not be reached by the reader",
+    "Another page to save by hand. Save by hand. The site refuses automated reading",
+    "Another page to save by hand. Save by hand. The site refuses automated reading",
+    "Another page to save by hand. Save by hand. The site refuses automated reading",
+    "Another page to save by hand. Save by hand. The site refuses automated reading",
+    "Another page to save by hand. Save by hand. The site refuses automated reading",
+    "Another page to save by hand. Save by hand. Found by search, not read. The site's reader rules were not checked"
+   ],
+   "law": {
+    "as": "FL school_district",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_fl_broward-county-public-schools",
+   "name": "Broward County Public Schools",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "FL",
+    "kind": "school_district",
+    "county": "Broward",
+    "metro": "Miami",
+    "people": 251408
+   },
+   "local": {
+    "status": "not_found",
+    "read_on": null,
+    "looked_on": "2026-12-25",
+    "found": "The policy files, 3800 and 3320, couldn't be opened."
+   },
+   "limits": [
+    {
+     "amount": "Up to $50,000",
+     "from": 0,
+     "needs": "No state bid",
+     "set_by": [
+      "state"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $50,000",
+     "from": 50000,
+     "needs": "A formal bid",
+     "set_by": [
+      "state"
+     ],
+     "approver": null
+    }
+   ],
+   "local_rules": [],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 11446",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "E&I Cooperative Services",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the E&I member directory",
+       "url": "https://www.eandi.org/member-center/member-locator/",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "Miami-Dade County User Access Program",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Miami-Dade County User Access Program member list as \"Broward County Schools\"",
+       "url": "https://www.miamidade.gov/resources/strategic-procurement/documents/uap-members-list.pdf",
+       "as_of": "2026-05-14"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Its purchasing page",
+     "url": "https://www.browardschools.com/cms/lib/FL01803656/Centricity/Domain/12708/Policy 3800 Purchasing.pdf",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    },
+    {
+     "label": "Purchasing card policy",
+     "url": "https://www.browardschools.com/cms/lib/FL01803656/Centricity/Domain/12708/POLICY 3810 PCARD PROGRAM.pdf",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    },
+    {
+     "label": "Another page to save by hand",
+     "url": "http://bcpsagenda.browardschools.com",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    },
+    {
+     "label": "Another page to save by hand",
+     "url": "https://www.browardschools.com/cms/lib/FL01803656/Centricity/domain/19315/compliance/Purchasing Policies 3320.pdf",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    },
+    {
+     "label": "Another page to save by hand",
+     "url": "https://www.browardschools.com/cms/lib/FL01803656/Centricity/domain/13449/standard practice bulletins/I-314 INTERNAL FUNDS PURCHASES .pdf",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    },
+    {
+     "label": "Another page to save by hand",
+     "url": "https://www.browardschools.com/cms/lib/FL01803656/Centricity/Domain/13472/BPB%20O-100.pdf",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    },
+    {
+     "label": "Another page to save by hand",
+     "url": "http://bcpsagenda.browardschools.com/agenda/2024H/57371/index.html",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    },
+    {
+     "label": "Another page to save by hand",
+     "url": "http://bcpsagenda.browardschools.com/agenda/2021h/57225/files/040114cc0801_rev2_policy_3320_marked_copy.pdf",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    }
+   ],
+   "waiting": null,
+   "notes": [],
+   "missing": [
+    "Broward County Public Schools's purchasing page. The policy files, 3800 and 3320, couldn't be opened.",
+    "Board policy on purchasing. Nothing turned up on the agency's own site or in its published code.",
+    "Who can sign and approve, by amount. Nothing turned up on the agency's own site or in its published code.",
+    "The vote or agreement to use each co-op. Nothing turned up on the agency's own site or in its published code.",
+    "Rules for spending federal grants. Nothing turned up on the agency's own site or in its published code.",
+    "Purchasing card policy. Save by hand. Same file host failed to open",
+    "Another page to save by hand. robots.txt could not be read",
+    "Another page to save by hand. Save by hand. Same file host failed to open",
+    "Another page to save by hand. Save by hand. Same file host failed to open",
+    "Another page to save by hand. Save by hand. Same file host failed to open",
+    "Another page to save by hand. Save by hand. The site could not be reached by the reader",
+    "Another page to save by hand. Save by hand. The site could not be reached by the reader"
+   ],
+   "law": {
+    "as": "FL school_district",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_fl_hialeah",
+   "name": "City of Hialeah",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "FL",
+    "kind": "municipality",
+    "county": "Out of State",
+    "metro": "Miami",
+    "people": 235388
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Under $65,000",
+     "from": 0,
+     "needs": "Three quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "$65,000 or more",
+     "from": 65000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:hia-quotes",
+     "topic": "amount",
+     "text": "Where there is no bid, the city gets at least three price quotes.",
+     "from": null,
+     "above": false,
+     "quotes": 3,
+     "approver": null,
+     "quote": "the mayor or the purchasing director, at the request of the mayor, shall provide a minimum of three price quotations in the absence of competitive bidding and advertisement",
+     "cite": null,
+     "url": "https://www.hialeahfl.gov/310/Bidding-Guidelines",
+     "read": "checked"
+    },
+    {
+     "id": "policy:hia-formal",
+     "topic": "amount",
+     "text": "At $65,000, Hialeah takes competitive bids. For construction the line is $100,000.",
+     "from": 65000,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "City threshold amounts for competitive bidding or competitive solicitations, as applicable, are established at $65,000.00 for goods, supplies, equipment, materials, and/or services",
+     "cite": null,
+     "url": "https://www.hialeahfl.gov/310/Bidding-Guidelines",
+     "read": "checked"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 134122",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "BuyBoard National",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the BuyBoard National member list",
+       "url": "https://app.buyboard.com/Reports/CurrentCustomers_National.pdf",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "HGACBuy",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the HGACBuy member list",
+       "url": "https://www.hgacbuy.org",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "Southeast Florida Governmental Purchasing Cooperative Group",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "On the group's own list of 56 agencies in good standing, based on taking part in 2024",
+       "url": "https://www.nigpsefl.org/content.aspx?page_id=22&club_id=510383&module_id=567509",
+       "as_of": "2024"
+      }
+     }
+    },
+    {
+     "name": "Miami-Dade County User Access Program",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Miami-Dade County User Access Program member list as \"City of Hialeah\"",
+       "url": "https://www.miamidade.gov/resources/strategic-procurement/documents/uap-members-list.pdf",
+       "as_of": "2026-05-14"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "City of Hialeah Bidding Guidelines",
+     "url": "https://www.hialeahfl.gov/310/Bidding-Guidelines",
+     "dated": null,
+     "saved_as": "research/documents/miami/city-of-hialeah-bidding-guidelines.html",
+     "read": "checked"
+    },
+    {
+     "label": "City code and charter on purchasing",
+     "url": "https://library.municode.com/fl/hialeah/codes/code_of_ordinances?nodeId=PTIICOOR_CH2AD_ARTIVPUCOBI_DIV2COBIPR_S2-812COBIRE",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    },
+    {
+     "label": "Another page to save by hand",
+     "url": "https://www.hialeahfl.gov/960/Doing-Business-With-The-City",
+     "dated": null,
+     "saved_as": "research/documents/miami/city-of-hialeah-doing-business-with-the-city.html",
+     "read": "not_opened"
+    },
+    {
+     "label": "Another page to save by hand",
+     "url": "https://www.hialeahfl.gov/818/Contracts",
+     "dated": null,
+     "saved_as": "research/documents/miami/city-of-hialeah-contracts.html",
+     "read": "not_opened"
+    },
+    {
+     "label": "Another page to save by hand",
+     "url": "https://www.hialeahfl.gov/DocumentCenter/View/9138/Vendor-Application",
+     "dated": null,
+     "saved_as": "research/documents/miami/city-of-hialeah-vendor-application.pdf",
+     "read": "not_opened"
+    },
+    {
+     "label": "Another page to save by hand",
+     "url": "https://library.municode.com/fl/hialeah/codes/code_of_ordinances?nodeId=PTICH_ARTICOEXFOGOBOPO_S1.04POCI",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    },
+    {
+     "label": "Another page to save by hand",
+     "url": "https://library.municode.com/fl/hialeah/codes/code_of_ordinances?nodeId=PTIICOOR_CH2AD_ARTIVPUCOBI_DIV2COBIPR_S2-812.1SMPU",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    }
+   ],
+   "waiting": {
+    "passages": 4,
+    "file": "seed/rules/found/gov_fl_hialeah.json"
+   },
+   "notes": [],
+   "missing": [
+    "The city council's approval line, which is in the city charter.",
+    "Whether the city can use co-ops.",
+    "City code and charter on purchasing. code host bars AI readers",
+    "Another page to save by hand. Save by hand. Found by search, not read. The site limits automated reading in places",
+    "Another page to save by hand. Save by hand. Found by search, not read. The site limits automated reading in places",
+    "Another page to save by hand. Save by hand. Found by search, not read. The site limits automated reading in places",
+    "Another page to save by hand. Save by hand. The code host bars AI readers",
+    "Another page to save by hand. Save by hand. The code host bars AI readers"
+   ],
+   "law": {
+    "as": "FL municipality",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_fl_ft-lauderdale",
+   "name": "City of Fort Lauderdale",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "FL",
+    "kind": "municipality",
+    "county": "Out of State",
+    "metro": "Miami",
+    "people": 190641
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-25",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Up to $5,000",
+     "from": 0,
+     "needs": "No quotes needed",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $5,000, under $100,000",
+     "from": 5000,
+     "needs": "Three quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "$100,000 or more",
+     "from": 100000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": "City commission"
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:ftl-small",
+     "topic": "amount",
+     "text": "Up to $5,000, a department can buy with its card or a request, without quotes.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "small purchases up to $5,000.00 by use of the City's Procurement Card (P-Card) or requisition",
+     "cite": null,
+     "url": "https://fortlauderdale.gov/home/showpublisheddocument/85960/638677760880770000",
+     "read": "once"
+    },
+    {
+     "id": "policy:ftl-coop",
+     "topic": "contract",
+     "text": "Staff look first for a state or co-op contract they can use.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Perform due diligence to determine if there is a State or Co-op contract that can be utilized.",
+     "cite": null,
+     "url": "https://fortlauderdale.gov/home/showpublisheddocument/85960/638677760880770000",
+     "read": "once"
+    },
+    {
+     "id": "policy:ftl-quotes",
+     "topic": "amount",
+     "text": "Over $5,000, the city asks for written quotes. Quotes by phone aren't accepted.",
+     "from": 5000,
+     "above": true,
+     "quotes": 3,
+     "approver": null,
+     "quote": "Telephone (verbal) quotes are NOT acceptable for purchases $5,000 and above.",
+     "cite": null,
+     "url": "https://fortlauderdale.gov/home/showpublisheddocument/85960/638677760880770000",
+     "read": "once"
+    },
+    {
+     "id": "policy:ftl-formal",
+     "topic": "amount",
+     "text": "At $100,000 or more, Fort Lauderdale takes sealed bids or proposals.",
+     "from": 100000,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Competitive sealed bids or proposals, or other competitive method, as determined by the CPO.",
+     "cite": null,
+     "url": "https://fortlauderdale.gov/home/showpublisheddocument/85960/638677760880770000",
+     "read": "once"
+    },
+    {
+     "id": "policy:ftl-commission",
+     "topic": "approve",
+     "text": "The city commission approves awards of $100,000 or more.",
+     "from": 100000,
+     "above": false,
+     "quotes": null,
+     "approver": "City commission",
+     "quote": "Awards $100,000.00 and above must be approved by the City Commission",
+     "cite": null,
+     "url": "https://fortlauderdale.gov/home/showpublisheddocument/85960/638677760880770000",
+     "read": "once"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 29416",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "BuyBoard National",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the BuyBoard National member list",
+       "url": "https://app.buyboard.com/Reports/CurrentCustomers_National.pdf",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "HGACBuy",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the HGACBuy member list",
+       "url": "https://www.hgacbuy.org",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "Choice Partners",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Choice Partners member table",
+       "url": "https://www.choicepartners.org/view-members/",
+       "as_of": "2026-11-14"
+      }
+     }
+    },
+    {
+     "name": "Southeast Florida Governmental Purchasing Cooperative Group",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "On the group's own list of 56 agencies in good standing, based on taking part in 2024",
+       "url": "https://www.nigpsefl.org/content.aspx?page_id=22&club_id=510383&module_id=567509",
+       "as_of": "2024"
+      }
+     }
+    },
+    {
+     "name": "Miami-Dade County User Access Program",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Miami-Dade County User Access Program member list as \"City of Fort Lauderdale\"",
+       "url": "https://www.miamidade.gov/resources/strategic-procurement/documents/uap-members-list.pdf",
+       "as_of": "2026-05-14"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "City of Fort Lauderdale Procurement Manual, revision 13",
+     "url": "https://fortlauderdale.gov/home/showpublisheddocument/85960/638677760880770000",
+     "dated": "August 13, 2024",
+     "saved_as": null,
+     "read": "once"
+    }
+   ],
+   "waiting": {
+    "passages": 7,
+    "file": "seed/rules/found/gov_fl_ft-lauderdale.json"
+   },
+   "notes": [
+    "The research reads three written quotes up to $50,000. Section S, with the detailed rule on other governments' contracts, wasn't read."
+   ],
+   "missing": [],
+   "law": {
+    "as": "FL municipality",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_fl_palm-beach-county-school-district",
+   "name": "School District of Palm Beach County",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "FL",
+    "kind": "school_district",
+    "county": "Palm Beach",
+    "metro": "Miami",
+    "people": 189777
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Under $5,000",
+     "from": 0,
+     "needs": "No quotes needed",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "From $5,000, up to $50,000",
+     "from": 5000,
+     "needs": "Three quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $50,000",
+     "from": 50000,
+     "needs": "A formal bid",
+     "set_by": [
+      "state",
+      "local"
+     ],
+     "approver": null
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:pbs-small",
+     "topic": "amount",
+     "text": "Under $5,000, no quote is needed. Over $2,500, a request goes to the purchasing office.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "A purchase for services, supplies, and equipment for any item or group of similar items over $2,500 but less than $5,000 does not require a quote",
+     "cite": null,
+     "url": "https://resources.finalsite.net/images/v1782902760/palmbeachschoolsorg/ur5iuclqusjvxnzsyeph/Chapter3requirementsthresholds.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:pbs-coop",
+     "topic": "contract",
+     "text": "The purchasing office can use another government's contract in place of its own solicitation when that is in the district's interest.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Purchasing staff may determine availability of an alternate source contract (piggyback) to utilize in lieu of performing the competitive solicitation by the District if in the best interest of the District.",
+     "cite": null,
+     "url": "https://resources.finalsite.net/images/v1782902760/palmbeachschoolsorg/ur5iuclqusjvxnzsyeph/Chapter3requirementsthresholds.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:pbs-three",
+     "topic": "amount",
+     "text": "From $5,000 to $50,000, the district gets three quotes. From $10,000 the purchasing office asks for them online.",
+     "from": 5000,
+     "above": false,
+     "quotes": 3,
+     "approver": null,
+     "quote": "between $5,000 and $10,000 that are not exempt from competition must have three (3) competitive quotes secured, and attached to the Purchase Order.",
+     "cite": null,
+     "url": "https://resources.finalsite.net/images/v1782902760/palmbeachschoolsorg/ur5iuclqusjvxnzsyeph/Chapter3requirementsthresholds.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:pbs-formal",
+     "topic": "amount",
+     "text": "Over $50,000, the district takes sealed competitive offers.",
+     "from": 50000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "for any item or group of similar items over $50,000 that are not exempt from competition require a sealed competitive solicitation to be released by the Purchasing Department.",
+     "cite": null,
+     "url": "https://resources.finalsite.net/images/v1782902760/palmbeachschoolsorg/ur5iuclqusjvxnzsyeph/Chapter3requirementsthresholds.pdf",
+     "read": "checked"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 11522",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "BuyBoard National",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the BuyBoard National member list",
+       "url": "https://app.buyboard.com/Reports/CurrentCustomers_National.pdf",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "HGACBuy",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the HGACBuy member list",
+       "url": "https://www.hgacbuy.org",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "Choice Partners",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Choice Partners member table",
+       "url": "https://www.choicepartners.org/view-members/",
+       "as_of": "2026-11-14"
+      }
+     }
+    },
+    {
+     "name": "E&I Cooperative Services",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the E&I member directory",
+       "url": "https://www.eandi.org/member-center/member-locator/",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "Florida state term contracts",
+     "facts": {
+      "agreed": {
+       "status": "lead",
+       "proof": "Its own purchasing document names this program. That shows the program is known there, not that an agreement is signed",
+       "url": "https://resources.finalsite.net/images/v1726077901/palmbeachschoolsorg/uyhbuwpz9ssrsttnzpu9/chapter-cooperativepurchasing.pdf",
+       "as_of": "2013-06"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "School District of Palm Beach County Purchasing Manual, chapter 3",
+     "url": "https://resources.finalsite.net/images/v1782902760/palmbeachschoolsorg/ur5iuclqusjvxnzsyeph/Chapter3requirementsthresholds.pdf",
+     "dated": "June 29, 2026",
+     "saved_as": "research/documents/miami/school-district-of-palm-beach-county-purchasing-manual-chapter-3-purchasing-requirements-and-thresholds.pdf",
+     "read": "checked"
+    },
+    {
+     "label": "Chapter 20, Cooperative Purchasing",
+     "url": "https://resources.finalsite.net/images/v1726077901/palmbeachschoolsorg/uyhbuwpz9ssrsttnzpu9/chapter-cooperativepurchasing.pdf",
+     "dated": "2013-06",
+     "saved_as": "research/documents/miami/school-district-of-palm-beach-county-chapter-20-cooperative-purchasing.pdf",
+     "read": "once"
+    },
+    {
+     "label": "Chapter 4, Exempt Purchases",
+     "url": "https://resources.finalsite.net/images/v1747422537/palmbeachschoolsorg/umrdjdsylw7l66tpbdmx/chapter4-exemptpurchases-51625.pdf",
+     "dated": "2025-05-16",
+     "saved_as": "research/documents/miami/school-district-of-palm-beach-county-chapter-4-exempt-purchases.pdf",
+     "read": "once"
+    }
+   ],
+   "waiting": {
+    "passages": 7,
+    "file": "seed/rules/found/gov_fl_palm-beach-county-school-district.json"
+   },
+   "notes": [],
+   "missing": [
+    "The school board's approval line."
+   ],
+   "law": {
+    "as": "FL school_district",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_fl_pembroke-pines",
+   "name": "City of Pembroke Pines",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "FL",
+    "kind": "municipality",
+    "county": "Broward",
+    "metro": "Miami",
+    "people": 179326
+   },
+   "local": {
+    "status": "not_found",
+    "read_on": null,
+    "looked_on": "2026-12-25",
+    "found": "The city's site turned Agora's reader away, and its code is on a site closed to automated readers."
+   },
+   "limits": [
+    {
+     "amount": "Any amount",
+     "from": 0,
+     "needs": "Not on file: ask purchasing",
+     "set_by": [],
+     "approver": null
+    }
+   ],
+   "local_rules": [],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 115183",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "BuyBoard National",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the BuyBoard National member list",
+       "url": "https://app.buyboard.com/Reports/CurrentCustomers_National.pdf",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "Southeast Florida Governmental Purchasing Cooperative Group",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "On the group's own list of 56 agencies in good standing, based on taking part in 2024",
+       "url": "https://www.nigpsefl.org/content.aspx?page_id=22&club_id=510383&module_id=567509",
+       "as_of": "2024"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Its purchasing page",
+     "url": "https://www.ppines.com",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    },
+    {
+     "label": "City code and charter on purchasing",
+     "url": "https://codelibrary.amlegal.com/codes/pembrokepines/latest/pembrokepines_fl/0-0-0-64845",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    },
+    {
+     "label": "Another page to save by hand",
+     "url": "https://ppines.com/DocumentCenter/View/342",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    },
+    {
+     "label": "Another page to save by hand",
+     "url": "https://www.ppines.com/index.aspx?nid=784",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    },
+    {
+     "label": "Another page to save by hand",
+     "url": "https://www.ppines.com/DocumentCenter/View/10761/PO-General-Terms-and-Conditions-2024-12-10",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    },
+    {
+     "label": "Another page to save by hand",
+     "url": "https://fl-pembrokepines2.civicplus.com/783/Vendor-Preference",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    },
+    {
+     "label": "Another page to save by hand",
+     "url": "https://codelibrary.amlegal.com/codes/pembrokepines/latest/pembrokepines_fl/0-0-0-64699",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    },
+    {
+     "label": "Another page to save by hand",
+     "url": "https://codelibrary.amlegal.com/codes/pembrokepines/latest/pembrokepines_fl/0-0-0-64866",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    },
+    {
+     "label": "Another page to save by hand",
+     "url": "https://codelibrary.amlegal.com/codes/pembrokepines/latest/pembrokepines_fl/0-0-0-64905",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    },
+    {
+     "label": "Another page to save by hand",
+     "url": "https://codelibrary.amlegal.com/codes/pembrokepines/latest/pembrokepines_fl/0-0-0-64724",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    }
+   ],
+   "waiting": null,
+   "notes": [],
+   "missing": [
+    "City of Pembroke Pines's purchasing page. The city's site turned Agora's reader away, and its code is on a site closed to automated readers.",
+    "City code and charter on purchasing. Save by hand. Code host bars AI readers",
+    "Who can sign and approve, by amount. Nothing turned up on the agency's own site or in its published code.",
+    "The vote or agreement to use each co-op. Nothing turned up on the agency's own site or in its published code.",
+    "Rules for spending federal grants. Nothing turned up on the agency's own site or in its published code.",
+    "Purchasing card policy. Nothing turned up on the agency's own site or in its published code.",
+    "Another page to save by hand. Save by hand. The site turned the reader away",
+    "Another page to save by hand. Save by hand. The site turned the reader away",
+    "Another page to save by hand. Save by hand. The site turned the reader away",
+    "Another page to save by hand. Save by hand. Found by search, not read. The site's reader rules were not checked",
+    "Another page to save by hand. Save by hand. The code host bars AI readers",
+    "Another page to save by hand. Save by hand. The code host bars AI readers",
+    "Another page to save by hand. Save by hand. The code host bars AI readers",
+    "Another page to save by hand. Save by hand. The code host bars AI readers"
+   ],
+   "law": {
+    "as": "FL municipality",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_fl_hollywood",
+   "name": "City of Hollywood",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "FL",
+    "kind": "municipality",
+    "county": "Out of State",
+    "metro": "Miami",
+    "people": 159073
+   },
+   "local": {
+    "status": "not_found",
+    "read_on": null,
+    "looked_on": "2026-12-25",
+    "found": "A 2026 procurement manual is posted, and the city's site turned Agora's reader away."
+   },
+   "limits": [
+    {
+     "amount": "Any amount",
+     "from": 0,
+     "needs": "Not on file: ask purchasing",
+     "set_by": [],
+     "approver": null
+    }
+   ],
+   "local_rules": [],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 39548",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "BuyBoard National",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the BuyBoard National member list",
+       "url": "https://app.buyboard.com/Reports/CurrentCustomers_National.pdf",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "HGACBuy",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the HGACBuy member list",
+       "url": "https://www.hgacbuy.org",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "Southeast Florida Governmental Purchasing Cooperative Group",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "On the group's own list of 56 agencies in good standing, based on taking part in 2024",
+       "url": "https://www.nigpsefl.org/content.aspx?page_id=22&club_id=510383&module_id=567509",
+       "as_of": "2024"
+      }
+     }
+    },
+    {
+     "name": "Miami-Dade County User Access Program",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Miami-Dade County User Access Program member list as \"City of Hollywood\"",
+       "url": "https://www.miamidade.gov/resources/strategic-procurement/documents/uap-members-list.pdf",
+       "as_of": "2026-05-14"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Its purchasing page",
+     "url": "https://hollywoodfl.org/",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    },
+    {
+     "label": "City code and charter on purchasing",
+     "url": "https://codelibrary.amlegal.com/codes/hollywood/latest/hollywood_fl/0-0-0-48481",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    },
+    {
+     "label": "Another page to save by hand",
+     "url": "https://hollywoodfl.org/DocumentCenter/View/18539/2026-Procurement-Manual?bidId=",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    },
+    {
+     "label": "Another page to save by hand",
+     "url": "https://www.hollywoodfl.org/1306/Procurement-Manual",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    },
+    {
+     "label": "Another page to save by hand",
+     "url": "https://www.hollywoodfl.org/231/Vendor-Handbook",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    },
+    {
+     "label": "Another page to save by hand",
+     "url": "https://hollywoodfl.org/DocumentCenter/View/6612/Terms-and-Conditions?bidId=",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    }
+   ],
+   "waiting": null,
+   "notes": [],
+   "missing": [
+    "City of Hollywood's purchasing page. A 2026 procurement manual is posted, and the city's site turned Agora's reader away.",
+    "City code and charter on purchasing. Save by hand. Code host bars AI readers",
+    "Who can sign and approve, by amount. Nothing turned up on the agency's own site or in its published code.",
+    "The vote or agreement to use each co-op. Nothing turned up on the agency's own site or in its published code.",
+    "Rules for spending federal grants. Nothing turned up on the agency's own site or in its published code.",
+    "Purchasing card policy. Nothing turned up on the agency's own site or in its published code.",
+    "Another page to save by hand. Save by hand. The site turned the reader away",
+    "Another page to save by hand. Save by hand. The site turned the reader away",
+    "Another page to save by hand. Save by hand. The site turned the reader away",
+    "Another page to save by hand. Save by hand. The site turned the reader away"
+   ],
+   "law": {
+    "as": "FL municipality",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_fl_miramar",
+   "name": "City of Miramar",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "FL",
+    "kind": "municipality",
+    "county": "Out of State",
+    "metro": "Miami",
+    "people": 143242
+   },
+   "local": {
+    "status": "not_found",
+    "read_on": null,
+    "looked_on": "2026-12-25",
+    "found": "The city's pages give no figures. They are in its code, on a site closed to automated readers."
+   },
+   "limits": [
+    {
+     "amount": "Any amount",
+     "from": 0,
+     "needs": "Not on file: ask purchasing",
+     "set_by": [],
+     "approver": null
+    }
+   ],
+   "local_rules": [],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 20858",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "BuyBoard National",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the BuyBoard National member list",
+       "url": "https://app.buyboard.com/Reports/CurrentCustomers_National.pdf",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "HGACBuy",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the HGACBuy member list",
+       "url": "https://www.hgacbuy.org",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "Choice Partners",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Choice Partners member table",
+       "url": "https://www.choicepartners.org/view-members/",
+       "as_of": "2026-11-14"
+      }
+     }
+    },
+    {
+     "name": "Southeast Florida Governmental Purchasing Cooperative Group",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "On the group's own list of 56 agencies in good standing, based on taking part in 2024",
+       "url": "https://www.nigpsefl.org/content.aspx?page_id=22&club_id=510383&module_id=567509",
+       "as_of": "2024"
+      }
+     }
+    },
+    {
+     "name": "Miami-Dade County User Access Program",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Miami-Dade County User Access Program member list as \"City of Miramar\"",
+       "url": "https://www.miamidade.gov/resources/strategic-procurement/documents/uap-members-list.pdf",
+       "as_of": "2026-05-14"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Its purchasing page",
+     "url": "https://library.municode.com/fl/miramar/codes/code_of_ordinances?nodeId=SPAADRE_CH2AD_ARTXIIPR",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    }
+   ],
+   "waiting": null,
+   "notes": [],
+   "missing": [
+    "City of Miramar's purchasing page. The city's pages give no figures. They are in its code, on a site closed to automated readers.",
+    "Purchasing policy or manual. Nothing turned up on the agency's own site or in its published code.",
+    "Who can sign and approve, by amount. Nothing turned up on the agency's own site or in its published code.",
+    "The vote or agreement to use each co-op. Nothing turned up on the agency's own site or in its published code.",
+    "Rules for spending federal grants. Nothing turned up on the agency's own site or in its published code.",
+    "Purchasing card policy. Nothing turned up on the agency's own site or in its published code."
+   ],
+   "law": {
+    "as": "FL municipality",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_fl_coral-springs",
+   "name": "City of Coral Springs",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "FL",
+    "kind": "municipality",
+    "county": "Broward",
+    "metro": "Miami",
+    "people": 140808
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-25",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Under $1,000",
+     "from": 0,
+     "needs": "No quotes needed",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "From $1,000, up to $75,000",
+     "from": 1000,
+     "needs": "Quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $75,000",
+     "from": 75000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": "City commission"
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:csp-small",
+     "topic": "amount",
+     "text": "Under $1,000, staff buy with a purchasing card.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Procurements of less than $1,000 are made through Visa Procurement Cards issued to individual City employees.",
+     "cite": null,
+     "url": "https://www.coralsprings.gov/Government/Departments/Purchasing/Vendor-Handbook",
+     "read": "once"
+    },
+    {
+     "id": "policy:csp-quotes",
+     "topic": "amount",
+     "text": "From $1,000 to $5,000, the city gets quotes by email.",
+     "from": 1000,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "In Informal Quotation situations, the Purchasing Division obtains quotes by email for small purchases below $5,000.",
+     "cite": null,
+     "url": "https://www.coralsprings.gov/Government/Departments/Purchasing/Vendor-Handbook",
+     "read": "once"
+    },
+    {
+     "id": "policy:csp-formal",
+     "topic": "amount",
+     "text": "Over $75,000, Coral Springs takes competitive sealed bids or proposals.",
+     "from": 75000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "For purchases over $75,000, the competitive sealed bidding or competitive sealed proposals method is used.",
+     "cite": null,
+     "url": "https://www.coralsprings.gov/Government/Departments/Purchasing/Vendor-Handbook",
+     "read": "once"
+    },
+    {
+     "id": "policy:csp-commission",
+     "topic": "approve",
+     "text": "The city commission approves every award over $75,000.",
+     "from": 75000,
+     "above": true,
+     "quotes": null,
+     "approver": "City commission",
+     "quote": "Award of all bids or proposals over $75,000 must be approved by the City Commission.",
+     "cite": null,
+     "url": "https://www.coralsprings.gov/Government/Departments/Purchasing/Vendor-Handbook",
+     "read": "once"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 73523",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "BuyBoard National",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the BuyBoard National member list",
+       "url": "https://app.buyboard.com/Reports/CurrentCustomers_National.pdf",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "HGACBuy",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the HGACBuy member list",
+       "url": "https://www.hgacbuy.org",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "Southeast Florida Governmental Purchasing Cooperative Group",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "On the group's own list of 56 agencies in good standing, based on taking part in 2024",
+       "url": "https://www.nigpsefl.org/content.aspx?page_id=22&club_id=510383&module_id=567509",
+       "as_of": "2024"
+      }
+     }
+    },
+    {
+     "name": "Miami-Dade County User Access Program",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Miami-Dade County User Access Program member list as \"City of Coral Springs\"",
+       "url": "https://www.miamidade.gov/resources/strategic-procurement/documents/uap-members-list.pdf",
+       "as_of": "2026-05-14"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "City of Coral Springs Vendor Handbook",
+     "url": "https://www.coralsprings.gov/Government/Departments/Purchasing/Vendor-Handbook",
+     "dated": null,
+     "saved_as": "research/documents/miami/city-of-coral-springs-vendor-handbook.html",
+     "read": "once"
+    }
+   ],
+   "waiting": {
+    "passages": 4,
+    "file": "seed/rules/found/gov_fl_coral-springs.json"
+   },
+   "notes": [],
+   "missing": [
+    "The exact words for $5,000 to $75,000. The research reads at least three informal quotes up to $30,000 and nothing above that.",
+    "Whether the city can use co-ops."
+   ],
+   "law": {
+    "as": "FL municipality",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_fl_west-palm-beach",
+   "name": "City of West Palm Beach",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "FL",
+    "kind": "municipality",
+    "county": "Out of State",
+    "metro": "Miami",
+    "people": 127744
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-25",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Under $50,000",
+     "from": 0,
+     "needs": "Not on file: ask purchasing",
+     "set_by": [],
+     "approver": null
+    },
+    {
+     "amount": "$50,000 or more",
+     "from": 50000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:wpb-formal",
+     "topic": "amount",
+     "text": "At $50,000 or more, West Palm Beach takes formal bids. For construction the line is $100,000. Below that it uses several quotes.",
+     "from": 50000,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "$50,000 for goods and services and $100,000 for construction.",
+     "cite": null,
+     "url": "https://www.wpb.org/Departments/Procurement/Procurement-FAQs",
+     "read": "once"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 19284",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "HGACBuy",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the HGACBuy member list",
+       "url": "https://www.hgacbuy.org",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "Miami-Dade County User Access Program",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Miami-Dade County User Access Program member list as \"City of West Palm Beach\"",
+       "url": "https://www.miamidade.gov/resources/strategic-procurement/documents/uap-members-list.pdf",
+       "as_of": "2026-05-14"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "City of West Palm Beach Procurement FAQs",
+     "url": "https://www.wpb.org/Departments/Procurement/Procurement-FAQs",
+     "dated": null,
+     "saved_as": "research/documents/miami/city-of-west-palm-beach-procurement-faqs.html",
+     "read": "once"
+    },
+    {
+     "label": "City code and charter on purchasing",
+     "url": "https://library.municode.com/fl/west_palm_beach/codes/code_of_ordinances?nodeId=PTIICOOR_CH66PR",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    },
+    {
+     "label": "Another page to save by hand",
+     "url": "https://library.municode.com/fl/west_palm_beach/codes/code_of_ordinances?nodeId=PTIICOOR_CH66PR_ARTIVPRME_S66-71SEREBEVA",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    },
+    {
+     "label": "Another page to save by hand",
+     "url": "https://library.municode.com/fl/west_palm_beach/codes/code_of_ordinances?nodeId=PTIICOOR_CH66PR_ARTVIIPRPR",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    }
+   ],
+   "waiting": {
+    "passages": 2,
+    "file": "seed/rules/found/gov_fl_west-palm-beach.json"
+   },
+   "notes": [],
+   "missing": [
+    "How many quotes a smaller purchase needs, and the city commission's approval line.",
+    "Whether the city can use co-ops.",
+    "City code and charter on purchasing. code host bars AI readers",
+    "Another page to save by hand. Save by hand. The code host bars AI readers",
+    "Another page to save by hand. Save by hand. The code host bars AI readers"
+   ],
+   "law": {
+    "as": "FL municipality",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_fl_miami-gardens",
+   "name": "City of Miami Gardens",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "FL",
+    "kind": "municipality",
+    "county": "Out of State",
+    "metro": "Miami",
+    "people": 116173
+   },
+   "local": {
+    "status": "not_found",
+    "read_on": null,
+    "looked_on": "2026-12-25",
+    "found": "A search of the city's site found solicitations and memos, and no purchasing rule."
+   },
+   "limits": [
+    {
+     "amount": "Any amount",
+     "from": 0,
+     "needs": "Not on file: ask purchasing",
+     "set_by": [],
+     "approver": null
+    }
+   ],
+   "local_rules": [],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 100112",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "HGACBuy",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the HGACBuy member list",
+       "url": "https://www.hgacbuy.org",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "Southeast Florida Governmental Purchasing Cooperative Group",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "On the group's own list of 56 agencies in good standing, based on taking part in 2024",
+       "url": "https://www.nigpsefl.org/content.aspx?page_id=22&club_id=510383&module_id=567509",
+       "as_of": "2024"
+      }
+     }
+    },
+    {
+     "name": "Miami-Dade County User Access Program",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Miami-Dade County User Access Program member list as \"City of Miami Gardens\"",
+       "url": "https://www.miamidade.gov/resources/strategic-procurement/documents/uap-members-list.pdf",
+       "as_of": "2026-05-14"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Its purchasing page",
+     "url": "https://miamigardens-fl.gov/",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    },
+    {
+     "label": "Purchasing policy or manual",
+     "url": "https://edocs.miamigardens-fl.gov/WebLink/ElectronicFile.aspx?docid=189444&dbid=0&repo=Laserfiche",
+     "dated": null,
+     "saved_as": "research/documents/miami/city-of-miami-gardens-agenda-cover-memo.pdf",
+     "read": "not_opened"
+    },
+    {
+     "label": "Another page to save by hand",
+     "url": "https://miamigardens-fl.gov/DocumentCenter/View/81/Business-Incentive-Program-Policies-PDF?bidId=",
+     "dated": null,
+     "saved_as": "research/documents/miami/city-of-miami-gardens-business-incentive-program-policies.pdf",
+     "read": "not_opened"
+    },
+    {
+     "label": "Another page to save by hand",
+     "url": "https://miamigardens-fl.gov/DocumentCenter/View/85/Section-3-Plan-PDF?bidId=",
+     "dated": null,
+     "saved_as": "research/documents/miami/city-of-miami-gardens-section-3-plan.pdf",
+     "read": "not_opened"
+    }
+   ],
+   "waiting": null,
+   "notes": [],
+   "missing": [
+    "City of Miami Gardens's purchasing page. A search of the city's site found solicitations and memos, and no purchasing rule.",
+    "Purchasing policy or manual. Save by hand. Found by search, not read. The site's reader rules were not checked",
+    "City code and charter on purchasing. Nothing turned up on the agency's own site or in its published code.",
+    "Who can sign and approve, by amount. Nothing turned up on the agency's own site or in its published code.",
+    "The vote or agreement to use each co-op. Nothing turned up on the agency's own site or in its published code.",
+    "Rules for spending federal grants. Nothing turned up on the agency's own site or in its published code.",
+    "Purchasing card policy. Nothing turned up on the agency's own site or in its published code.",
+    "Another page to save by hand. Save by hand. Found by search, not read. The site's reader rules were not checked",
+    "Another page to save by hand. Save by hand. Found by search, not read. The site's reader rules were not checked"
+   ],
+   "law": {
+    "as": "FL municipality",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_fl_davie",
+   "name": "Town of Davie",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "FL",
+    "kind": "municipality",
+    "county": "Out of State",
+    "metro": "Miami",
+    "people": 112052
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-25",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Up to $35,000",
+     "from": 0,
+     "needs": "One quote",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $35,000, up to $65,000",
+     "from": 35000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $65,000",
+     "from": 65000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": "Town council"
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:dav-one",
+     "topic": "amount",
+     "text": "Up to $5,000, at least one quote is needed.",
+     "from": null,
+     "above": false,
+     "quotes": 1,
+     "approver": null,
+     "quote": "$0 - 5,000 Minimum of One (1) Quote Required",
+     "cite": null,
+     "url": "https://www.davie-fl.gov/DocumentCenter/View/19226/Town-of-Davie-Procurement-Policies-and-Procedures-Manual",
+     "read": "once"
+    },
+    {
+     "id": "policy:dav-formal",
+     "topic": "amount",
+     "text": "Over $35,000, Davie uses a formal solicitation, which the town administrator approves up to $65,000.",
+     "from": 35000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "$35,000.01 - $65,000 Formal solicitation w/Town Administrator Approval",
+     "cite": null,
+     "url": "https://www.davie-fl.gov/DocumentCenter/View/19226/Town-of-Davie-Procurement-Policies-and-Procedures-Manual",
+     "read": "once"
+    },
+    {
+     "id": "policy:dav-council",
+     "topic": "approve",
+     "text": "The town council approves a formal purchase over $65,000.",
+     "from": 65000,
+     "above": true,
+     "quotes": null,
+     "approver": "Town council",
+     "quote": "Formal solicitation requires Town Council Approval",
+     "cite": null,
+     "url": "https://www.davie-fl.gov/DocumentCenter/View/19226/Town-of-Davie-Procurement-Policies-and-Procedures-Manual",
+     "read": "once"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 58121",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "BuyBoard National",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the BuyBoard National member list",
+       "url": "https://app.buyboard.com/Reports/CurrentCustomers_National.pdf",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "HGACBuy",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the HGACBuy member list",
+       "url": "https://www.hgacbuy.org",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "Southeast Florida Governmental Purchasing Cooperative Group",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "On the group's own list of 56 agencies in good standing, based on taking part in 2024",
+       "url": "https://www.nigpsefl.org/content.aspx?page_id=22&club_id=510383&module_id=567509",
+       "as_of": "2024"
+      }
+     }
+    },
+    {
+     "name": "Miami-Dade County User Access Program",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Miami-Dade County User Access Program member list as \"Town of Davie\"",
+       "url": "https://www.miamidade.gov/resources/strategic-procurement/documents/uap-members-list.pdf",
+       "as_of": "2026-05-14"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Town of Davie Procurement Policies and Procedures Manual",
+     "url": "https://www.davie-fl.gov/DocumentCenter/View/19226/Town-of-Davie-Procurement-Policies-and-Procedures-Manual",
+     "dated": "December 5, 2022",
+     "saved_as": null,
+     "read": "once"
+    },
+    {
+     "label": "City code and charter on purchasing",
+     "url": "https://www.davie-fl.gov/DocumentCenter/View/19093/Davie-Procurement-Code-of-Ordinances",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    },
+    {
+     "label": "Another page to save by hand",
+     "url": "https://www.davie-fl.gov/DocumentCenter/View/12248/Purchasing-Manual-Revised-May-9th-2020",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    },
+    {
+     "label": "Another page to save by hand",
+     "url": "https://www.davie-fl.gov/DocumentCenter/View/9367/Purchasing-Manual-Final-Version-8-28-19",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    },
+    {
+     "label": "Another page to save by hand",
+     "url": "https://davie-fl.gov/DocumentCenter/View/5302/How-To-Do-Business-With-The-Town-of-Davie?bidId=",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    }
+   ],
+   "waiting": {
+    "passages": 4,
+    "file": "seed/rules/found/gov_fl_davie.json"
+   },
+   "notes": [],
+   "missing": [
+    "The exact words for $5,000 to $35,000. The research reads an informal bid, or another government's or a co-op's contract.",
+    "A newer manual than this one, from 2022.",
+    "City code and charter on purchasing. Save by hand. Found by search, not read. The site limits automated reading in places",
+    "Another page to save by hand. Save by hand. Found by search, not read. The site limits automated reading in places",
+    "Another page to save by hand. Save by hand. Found by search, not read. The site limits automated reading in places",
+    "Another page to save by hand. Save by hand. Found by search, not read. The site limits automated reading in places"
+   ],
+   "law": {
+    "as": "FL municipality",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_fl_boca-raton",
+   "name": "City of Boca Raton",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "FL",
+    "kind": "municipality",
+    "county": "Out of State",
+    "metro": "Miami",
+    "people": 102238
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Under $65,000",
+     "from": 0,
+     "needs": "Quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "$65,000 or more",
+     "from": 65000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": "City manager or city council"
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:bca-quotes",
+     "topic": "amount",
+     "text": "Under $65,000, a purchase follows the city's procurement code. The guide gives no number of quotes.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "PURCHASES under $65,000 (non-construction) and $150,000 (construction): These purchases shall be procured in accordance with the City of Boca Raton Procurement Code.",
+     "cite": null,
+     "url": "https://myboca.us/DocumentCenter/View/23732/How-to-do-Business-with-the-City-Guide---Updated-June-2026-PDF?bidId=",
+     "read": "checked"
+    },
+    {
+     "id": "policy:bca-formal",
+     "topic": "amount",
+     "text": "At $65,000 or more, Boca Raton uses formal solicitations. For construction the line is $150,000.",
+     "from": 65000,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "PURCHASES $65,000 and greater (non-construction): Under Formal Solicitation procedures",
+     "cite": null,
+     "url": "https://myboca.us/DocumentCenter/View/23732/How-to-do-Business-with-the-City-Guide---Updated-June-2026-PDF?bidId=",
+     "read": "checked"
+    },
+    {
+     "id": "policy:bca-council",
+     "topic": "approve",
+     "text": "The city manager or the city council approves the award, depending on its amount. The guide doesn't give that amount.",
+     "from": 65000,
+     "above": false,
+     "quotes": null,
+     "approver": "City manager or city council",
+     "quote": "the procurement award requires City Manager or Council approval based on the award amount.",
+     "cite": null,
+     "url": "https://myboca.us/DocumentCenter/View/23732/How-to-do-Business-with-the-City-Guide---Updated-June-2026-PDF?bidId=",
+     "read": "checked"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 20750",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "BuyBoard National",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the BuyBoard National member list",
+       "url": "https://app.buyboard.com/Reports/CurrentCustomers_National.pdf",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "HGACBuy",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the HGACBuy member list",
+       "url": "https://www.hgacbuy.org",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "Southeast Florida Governmental Purchasing Cooperative Group",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "On the group's own list of 56 agencies in good standing, based on taking part in 2024",
+       "url": "https://www.nigpsefl.org/content.aspx?page_id=22&club_id=510383&module_id=567509",
+       "as_of": "2024"
+      }
+     }
+    },
+    {
+     "name": "Miami-Dade County User Access Program",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Miami-Dade County User Access Program member list as \"City of Boca Raton\"",
+       "url": "https://www.miamidade.gov/resources/strategic-procurement/documents/uap-members-list.pdf",
+       "as_of": "2026-05-14"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "City of Boca Raton, How to Do Business with the City",
+     "url": "https://myboca.us/DocumentCenter/View/23732/How-to-do-Business-with-the-City-Guide---Updated-June-2026-PDF?bidId=",
+     "dated": "June 2026",
+     "saved_as": "research/documents/miami/city-of-boca-raton-how-to-do-business-with-the-city-guide.pdf",
+     "read": "checked"
+    },
+    {
+     "label": "Another page to save by hand",
+     "url": "https://www.myboca.us/1706/Purchase-Order-Terms-Conditions",
+     "dated": null,
+     "saved_as": "research/documents/miami/city-of-boca-raton-purchase-order-terms-and-conditions.html",
+     "read": "not_opened"
+    },
+    {
+     "label": "Another page to save by hand",
+     "url": "https://myboca.us/faq.aspx?TID=19",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    }
+   ],
+   "waiting": {
+    "passages": 2,
+    "file": "seed/rules/found/gov_fl_boca-raton.json"
+   },
+   "notes": [],
+   "missing": [
+    "The amount above which the city council approves.",
+    "Whether the city can use co-ops.",
+    "Another page to save by hand. Save by hand. Found by search, not read. The site limits automated reading in places",
+    "Another page to save by hand. Save by hand. The FAQ path is barred to AI readers"
+   ],
+   "law": {
+    "as": "FL municipality",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_fl_sunrise",
+   "name": "City of Sunrise",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "FL",
+    "kind": "municipality",
+    "county": "Broward",
+    "metro": "Miami",
+    "people": 100128
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-25",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Any amount",
+     "from": 0,
+     "needs": "Not on file: ask purchasing",
+     "set_by": [],
+     "approver": "Purchasing director"
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:snr-director",
+     "topic": "approve",
+     "text": "For quotes, the purchasing director picks the best offer.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "Purchasing director",
+     "quote": "The best offer is determined and authorized by the Purchasing Director.",
+     "cite": null,
+     "url": "https://www.sunrisefl.gov/departments-services/purchasing/the-procurement-process",
+     "read": "once"
+    },
+    {
+     "id": "policy:snr-commission",
+     "topic": "approve",
+     "text": "For formal bids and proposals, the city commission picks the best offer.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "City commission",
+     "quote": "The best offer is determined and authorized by the City Commission.",
+     "cite": null,
+     "url": "https://www.sunrisefl.gov/departments-services/purchasing/the-procurement-process",
+     "read": "once"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 18225",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "BuyBoard National",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the BuyBoard National member list",
+       "url": "https://app.buyboard.com/Reports/CurrentCustomers_National.pdf",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "HGACBuy",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the HGACBuy member list",
+       "url": "https://www.hgacbuy.org",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "Choice Partners",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Choice Partners member table",
+       "url": "https://www.choicepartners.org/view-members/",
+       "as_of": "2026-11-14"
+      }
+     }
+    },
+    {
+     "name": "Southeast Florida Governmental Purchasing Cooperative Group",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "On the group's own list of 56 agencies in good standing, based on taking part in 2024",
+       "url": "https://www.nigpsefl.org/content.aspx?page_id=22&club_id=510383&module_id=567509",
+       "as_of": "2024"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "City of Sunrise, The Procurement Process",
+     "url": "https://www.sunrisefl.gov/departments-services/purchasing/the-procurement-process",
+     "dated": null,
+     "saved_as": "research/documents/miami/city-of-sunrise-the-procurement-process.html",
+     "read": "once"
+    }
+   ],
+   "waiting": {
+    "passages": 2,
+    "file": "seed/rules/found/gov_fl_sunrise.json"
+   },
+   "notes": [],
+   "missing": [
+    "The exact words with the amounts. The research reads written quotes up to $24,999.99 and sealed bids above that.",
+    "Whether the city can use co-ops."
+   ],
+   "law": {
+    "as": "FL municipality",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_fl_doral",
+   "name": "City of Doral",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "FL",
+    "kind": "municipality",
+    "county": "Out of State",
+    "metro": "Miami",
+    "people": 83625
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-25",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Under $30,000",
+     "from": 0,
+     "needs": "One quote",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "From $30,000, up to $50,000",
+     "from": 30000,
+     "needs": "Three quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $50,000",
+     "from": 50000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:dor-one",
+     "topic": "amount",
+     "text": "Up to $30,000, Doral looks for at least one quote.",
+     "from": null,
+     "above": false,
+     "quotes": 1,
+     "approver": null,
+     "quote": "we will seek to obtain at least one quotation for goods or services up to $30,000.00.",
+     "cite": null,
+     "url": "https://www.cityofdoral.com/Departments/Procurement-and-Asset-Management-Department/How-to-do-Business-with-City-of-Doral",
+     "read": "once"
+    },
+    {
+     "id": "policy:dor-three",
+     "topic": "amount",
+     "text": "From $30,000 to $50,000, Doral gets three written quotes.",
+     "from": 30000,
+     "above": false,
+     "quotes": 3,
+     "approver": null,
+     "quote": "we will obtain three written quotations for goods or services priced from $30,000.00-$50,000.00.",
+     "cite": null,
+     "url": "https://www.cityofdoral.com/Departments/Procurement-and-Asset-Management-Department/How-to-do-Business-with-City-of-Doral",
+     "read": "once"
+    },
+    {
+     "id": "policy:dor-formal",
+     "topic": "amount",
+     "text": "Over $50,000, Doral takes sealed formal bids.",
+     "from": 50000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "Anything in excess of $50,000 must be through the sealed formal bid process.",
+     "cite": null,
+     "url": "https://www.cityofdoral.com/Departments/Procurement-and-Asset-Management-Department/How-to-do-Business-with-City-of-Doral",
+     "read": "once"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 76010",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "HGACBuy",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the HGACBuy member list",
+       "url": "https://www.hgacbuy.org",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "Miami-Dade County User Access Program",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Miami-Dade County User Access Program member list as \"City of Doral\"",
+       "url": "https://www.miamidade.gov/resources/strategic-procurement/documents/uap-members-list.pdf",
+       "as_of": "2026-05-14"
+      }
+     }
+    },
+    {
+     "name": "TIPS",
+     "facts": {
+      "bought": {
+       "status": "lead",
+       "proof": "Contract adoption proposed: ",
+       "url": "https://doral.legistar.com/LegislationDetail.aspx?GUID=E8E44986-E233-4D19-9569-F78CC035FEA0&ID=8195921&Options=&Search=",
+       "as_of": "2026-09-09"
+      }
+     }
+    },
+    {
+     "name": "OMNIA Partners",
+     "facts": {
+      "bought": {
+       "status": "lead",
+       "proof": "Contract adoption proposed: ",
+       "url": "https://doral.legistar.com/LegislationDetail.aspx?GUID=E8E44986-E233-4D19-9569-F78CC035FEA0&ID=8195921&Options=&Search=",
+       "as_of": "2026-09-09"
+      }
+     }
+    },
+    {
+     "name": "NASPO ValuePoint",
+     "facts": {
+      "bought": {
+       "status": "lead",
+       "proof": "Contract adoption proposed: ",
+       "url": "https://doral.legistar.com/LegislationDetail.aspx?GUID=E8E44986-E233-4D19-9569-F78CC035FEA0&ID=8195921&Options=&Search=",
+       "as_of": "2026-09-09"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "How to do Business with City of Doral",
+     "url": "https://www.cityofdoral.com/Departments/Procurement-and-Asset-Management-Department/How-to-do-Business-with-City-of-Doral",
+     "dated": null,
+     "saved_as": "research/documents/miami/city-of-doral-how-to-do-business-with-city-of-doral.html",
+     "read": "once"
+    }
+   ],
+   "waiting": {
+    "passages": 3,
+    "file": "seed/rules/found/gov_fl_doral.json"
+   },
+   "notes": [],
+   "missing": [
+    "The city council's approval line, and whether the city can use co-ops."
+   ],
+   "law": {
+    "as": "FL municipality",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_fl_miami-beach",
+   "name": "City of Miami Beach",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "FL",
+    "kind": "municipality",
+    "county": "Out of State",
+    "metro": "Miami",
+    "people": 83251
+   },
+   "local": {
+    "status": "not_found",
+    "read_on": null,
+    "looked_on": "2026-12-25",
+    "found": "The city's site bars its PDF files to every automated reader, and the rules are published there as PDFs."
+   },
+   "limits": [
+    {
+     "amount": "Any amount",
+     "from": 0,
+     "needs": "Not on file: ask purchasing",
+     "set_by": [],
+     "approver": null
+    }
+   ],
+   "local_rules": [],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 18167",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "BuyBoard National",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the BuyBoard National member list",
+       "url": "https://app.buyboard.com/Reports/CurrentCustomers_National.pdf",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "HGACBuy",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the HGACBuy member list",
+       "url": "https://www.hgacbuy.org",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "Choice Partners",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Choice Partners member table",
+       "url": "https://www.choicepartners.org/view-members/",
+       "as_of": "2026-11-14"
+      }
+     }
+    },
+    {
+     "name": "Southeast Florida Governmental Purchasing Cooperative Group",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "On the group's own list of 56 agencies in good standing, based on taking part in 2024",
+       "url": "https://www.nigpsefl.org/content.aspx?page_id=22&club_id=510383&module_id=567509",
+       "as_of": "2024"
+      }
+     }
+    },
+    {
+     "name": "Miami-Dade County User Access Program",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Miami-Dade County User Access Program member list as \"City of Miami Beach\"",
+       "url": "https://www.miamidade.gov/resources/strategic-procurement/documents/uap-members-list.pdf",
+       "as_of": "2026-05-14"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Its purchasing page",
+     "url": "https://www.miamibeachfl.gov",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    },
+    {
+     "label": "City code and charter on purchasing",
+     "url": "https://www.miamibeachfl.gov/wp-content/uploads/2022/03/2022-32047-2.pdf",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    },
+    {
+     "label": "Another page to save by hand",
+     "url": "https://miamibeachfl.gov/wp-content/uploads/2024/12/Procurement.pdf",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    },
+    {
+     "label": "Another page to save by hand",
+     "url": "https://www.miamibeachfl.gov/wp-content/uploads/2022/07/Formal-Solicitations-Terms-Conditions-Goods-and-Services-General-7.7.2022.pdf",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    },
+    {
+     "label": "Another page to save by hand",
+     "url": "https://www.miamibeachfl.gov/wp-content/uploads/2017/08/07-Procurement.pdf",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    },
+    {
+     "label": "Another page to save by hand",
+     "url": "https://www.miamibeachfl.gov/wp-content/uploads/2017/08/Procurement-Division-Operational-12-20-12.pdf",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    }
+   ],
+   "waiting": null,
+   "notes": [],
+   "missing": [
+    "City of Miami Beach's purchasing page. The city's site bars its PDF files to every automated reader, and the rules are published there as PDFs.",
+    "City code and charter on purchasing. Save by hand. PDFs on this site are barred to readers",
+    "Who can sign and approve, by amount. Nothing turned up on the agency's own site or in its published code.",
+    "The vote or agreement to use each co-op. Nothing turned up on the agency's own site or in its published code.",
+    "Rules for spending federal grants. Nothing turned up on the agency's own site or in its published code.",
+    "Purchasing card policy. Nothing turned up on the agency's own site or in its published code.",
+    "Another page to save by hand. Save by hand. PDFs on this site are barred to readers",
+    "Another page to save by hand. Save by hand. PDFs on this site are barred to readers",
+    "Another page to save by hand. Save by hand. PDFs on this site are barred to readers",
+    "Another page to save by hand. Save by hand. PDFs on this site are barred to readers"
+   ],
+   "law": {
+    "as": "FL municipality",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_fl_delray-beach",
+   "name": "City of Delray Beach",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "FL",
+    "kind": "municipality",
+    "county": "Palm Beach",
+    "metro": "Miami",
+    "people": 70140
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-25",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Under $5,000",
+     "from": 0,
+     "needs": "No quotes needed",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "From $5,000, up to $65,000",
+     "from": 5000,
+     "needs": "Three quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $65,000",
+     "from": 65000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:dlr-small",
+     "topic": "amount",
+     "text": "Under $5,000, a department can buy by any reasonable means.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Goods and services costing less than $5,000 may be handled by requesting agencies by any reasonable means.",
+     "cite": null,
+     "url": "https://www.delraybeachfl.gov/government/city-departments/purchasing/faqs",
+     "read": "once"
+    },
+    {
+     "id": "policy:dlr-quotes",
+     "topic": "amount",
+     "text": "From $5,000 to just under $65,000, Delray Beach gets at least three written quotes.",
+     "from": 5000,
+     "above": false,
+     "quotes": 3,
+     "approver": null,
+     "quote": "with a minimum of three written quotes",
+     "cite": null,
+     "url": "https://www.delraybeachfl.gov/government/city-departments/purchasing/faqs",
+     "read": "once"
+    },
+    {
+     "id": "policy:dlr-formal",
+     "topic": "amount",
+     "text": "Over $65,000, Delray Beach takes formal sealed offers.",
+     "from": 65000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "Goods and services with estimated costs of more than $65,000 require a formal sealed solicitation process.",
+     "cite": null,
+     "url": "https://www.delraybeachfl.gov/government/city-departments/purchasing/faqs",
+     "read": "once"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 7360",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "BuyBoard National",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the BuyBoard National member list",
+       "url": "https://app.buyboard.com/Reports/CurrentCustomers_National.pdf",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "Southeast Florida Governmental Purchasing Cooperative Group",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "On the group's own list of 56 agencies in good standing, based on taking part in 2024",
+       "url": "https://www.nigpsefl.org/content.aspx?page_id=22&club_id=510383&module_id=567509",
+       "as_of": "2024"
+      }
+     }
+    },
+    {
+     "name": "NASPO ValuePoint",
+     "facts": {
+      "bought": {
+       "status": "lead",
+       "proof": "Prior use described; new spending recommended: Motorola Solutions, $315,000",
+       "url": "https://delraybeach.legistar.com/LegislationDetail.aspx?GUID=70F5DB3E-C8FB-4290-833B-5CC7E8EEF8E8&ID=8213860&Options=&Search=",
+       "as_of": "2026-09-22"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "City of Delray Beach Purchasing FAQs",
+     "url": "https://www.delraybeachfl.gov/government/city-departments/purchasing/faqs",
+     "dated": null,
+     "saved_as": "research/documents/miami/city-of-delray-beach-purchasing-faqs.html",
+     "read": "once"
+    }
+   ],
+   "waiting": {
+    "passages": 4,
+    "file": "seed/rules/found/gov_fl_delray-beach.json"
+   },
+   "notes": [],
+   "missing": [
+    "The city commission's approval line, and whether the city can use co-ops."
+   ],
+   "law": {
+    "as": "FL municipality",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_fl_palm-beach-gardens",
+   "name": "City of Palm Beach Gardens",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "FL",
+    "kind": "municipality",
+    "county": "Palm Beach",
+    "metro": "Miami",
+    "people": 63284
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Up to $65,000",
+     "from": 0,
+     "needs": "Not on file: ask purchasing",
+     "set_by": [],
+     "approver": null
+    },
+    {
+     "amount": "Over $65,000",
+     "from": 65000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:pbg-coop",
+     "topic": "contract",
+     "text": "The city can use a contract from the state, another government or a purchasing group, unless its own contract has a lower price.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "provided the goods or services are not available through an existing City contract at a lower price.",
+     "cite": null,
+     "url": "https://www.pbgfl.gov/DocumentCenter/View/22084/Procurement-Policy-and-Procedures-Manual--082025",
+     "read": "checked"
+    },
+    {
+     "id": "policy:pbg-formal",
+     "topic": "amount",
+     "text": "Over $65,000, Palm Beach Gardens takes formal bids or proposals.",
+     "from": 65000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "For all purchases greater than $65,000, formal bids or proposals shall be obtained",
+     "cite": null,
+     "url": "https://www.pbgfl.gov/DocumentCenter/View/22084/Procurement-Policy-and-Procedures-Manual--082025",
+     "read": "checked"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 73828",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "Miami-Dade County User Access Program",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Miami-Dade County User Access Program member list as \"City of Palm Beach Gardens\"",
+       "url": "https://www.miamidade.gov/resources/strategic-procurement/documents/uap-members-list.pdf",
+       "as_of": "2026-05-14"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "City of Palm Beach Gardens Procurement Policy and Procedures Manual",
+     "url": "https://www.pbgfl.gov/DocumentCenter/View/22084/Procurement-Policy-and-Procedures-Manual--082025",
+     "dated": "August 2025",
+     "saved_as": "research/documents/miami/city-of-palm-beach-gardens-procurement-policy-and-procedures-manual.pdf",
+     "read": "checked"
+    }
+   ],
+   "waiting": {
+    "passages": 4,
+    "file": "seed/rules/found/gov_fl_palm-beach-gardens.json"
+   },
+   "notes": [],
+   "missing": [
+    "The exact words for smaller purchases. The research reads a purchasing card up to $25,000, then three written quotes from at least four suppliers asked.",
+    "The dollar line for the city council, which is in Ordinance 13 of 2022."
+   ],
+   "law": {
+    "as": "FL municipality",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_fl_coral-gables",
+   "name": "City of Coral Gables",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "FL",
+    "kind": "municipality",
+    "county": "Out of State",
+    "metro": "Miami",
+    "people": 50379
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Under $1,000",
+     "from": 0,
+     "needs": "No quotes needed",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "From $1,000, under $10,000",
+     "from": 1000,
+     "needs": "Three quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "From $10,000, under $25,000",
+     "from": 10000,
+     "needs": "Three quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "$25,000 or more",
+     "from": 25000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:cgb-small",
+     "topic": "amount",
+     "text": "Under $1,000, the department can buy without competition.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Purchases that can be secured by the user department without competition for under $1,000",
+     "cite": null,
+     "url": "https://www.coralgables.com/department/procurement/vendor-information-guide",
+     "read": "checked"
+    },
+    {
+     "id": "policy:cgb-verbal",
+     "topic": "amount",
+     "text": "From $1,000 to just under $10,000, the department gets three quotes by phone.",
+     "from": 1000,
+     "above": false,
+     "quotes": 3,
+     "approver": null,
+     "quote": "over $1,000 and under $10,000 with three verbal quotes",
+     "cite": null,
+     "url": "https://www.coralgables.com/department/procurement/vendor-information-guide",
+     "read": "checked"
+    },
+    {
+     "id": "policy:cgb-quotes",
+     "topic": "amount",
+     "text": "From $10,000 to just under $25,000, the city gets at least three written quotes.",
+     "from": 10000,
+     "above": false,
+     "quotes": 3,
+     "approver": null,
+     "quote": "over $10,000 with three quotes in writing. Informal Bids: Over $10,000 and under $25,000, these bids require at least three quotes.",
+     "cite": null,
+     "url": "https://www.coralgables.com/department/procurement/vendor-information-guide",
+     "read": "checked"
+    },
+    {
+     "id": "policy:cgb-formal",
+     "topic": "amount",
+     "text": "At $25,000 or more, Coral Gables takes formal bids or proposals.",
+     "from": 25000,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Invitations to Bid (ITBs) and Request for Proposals (RFPs) valued at $25,000 or more are prepared by the Procurement Department and posted on our website.",
+     "cite": null,
+     "url": "https://www.coralgables.com/department/procurement/vendor-information-guide",
+     "read": "checked"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 26646",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "HGACBuy",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the HGACBuy member list",
+       "url": "https://www.hgacbuy.org",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "Southeast Florida Governmental Purchasing Cooperative Group",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "On the group's own list of 56 agencies in good standing, based on taking part in 2024",
+       "url": "https://www.nigpsefl.org/content.aspx?page_id=22&club_id=510383&module_id=567509",
+       "as_of": "2024"
+      }
+     }
+    },
+    {
+     "name": "Miami-Dade County User Access Program",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Miami-Dade County User Access Program member list as \"City of Coral Gables\"",
+       "url": "https://www.miamidade.gov/resources/strategic-procurement/documents/uap-members-list.pdf",
+       "as_of": "2026-05-14"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "City of Coral Gables Vendor Information Guide",
+     "url": "https://www.coralgables.com/department/procurement/vendor-information-guide",
+     "dated": null,
+     "saved_as": "research/documents/miami/city-of-coral-gables-vendor-information-guide.html",
+     "read": "checked"
+    }
+   ],
+   "waiting": {
+    "passages": 3,
+    "file": "seed/rules/found/gov_fl_coral-gables.json"
+   },
+   "notes": [],
+   "missing": [
+    "The city commission's approval line, and whether the city can use co-ops."
+   ],
+   "law": {
+    "as": "FL municipality",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_fl_miami-dade-college",
+   "name": "Miami Dade College",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "FL",
+    "kind": "higher_education",
+    "county": "Miami-Dade",
+    "metro": "Miami",
+    "people": 39139
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Any amount",
+     "from": 0,
+     "needs": "Not on file: ask purchasing",
+     "set_by": [],
+     "approver": "College president"
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:mdcl-president",
+     "topic": "approve",
+     "text": "The college president or a deputy approves purchases over the state's Category Three.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "College president",
+     "quote": "The College President or designee must approve all purchases which exceed Category Three.",
+     "cite": null,
+     "url": "https://www.mdc.edu/procedures/Chapter6/6000.pdf",
+     "read": "once"
+    },
+    {
+     "id": "policy:mdcl-coop",
+     "topic": "contract",
+     "text": "The college can use state contracts, and those of other Florida colleges, universities, school boards and counties, without its own bid.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "the Purchasing Department is authorized to use State contracts, other Florida Community College or University contracts, School Board contracts, and County contracts. This procedure allows the College to waive competitive bidding as these contracts have already been bid.",
+     "cite": null,
+     "url": "https://mdc.edu/purchasing/procurement-process/",
+     "read": "checked"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 30815",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "Choice Partners",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Choice Partners member table",
+       "url": "https://www.choicepartners.org/view-members/",
+       "as_of": "2026-11-14"
+      }
+     }
+    },
+    {
+     "name": "E&I Cooperative Services",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the E&I member directory",
+       "url": "https://www.eandi.org/member-center/member-locator/",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "Florida state term contracts",
+     "facts": {
+      "agreed": {
+       "status": "lead",
+       "proof": "The research says the agency's own documents name this program. The link goes to another document, so ask the agency",
+       "url": "https://resources.finalsite.net/images/v1726077901/palmbeachschoolsorg/uyhbuwpz9ssrsttnzpu9/chapter-cooperativepurchasing.pdf",
+       "as_of": "2013-06"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Miami Dade College Procedure 6000, Procurement of Goods and Services",
+     "url": "https://www.mdc.edu/procedures/Chapter6/6000.pdf",
+     "dated": "January 18, 2023",
+     "saved_as": "research/documents/miami/miami-dade-college-procedure-6000-procurement-of-goods-and-services.pdf",
+     "read": "once"
+    },
+    {
+     "label": "Miami Dade College Procurement Process page",
+     "url": "https://mdc.edu/purchasing/procurement-process/",
+     "dated": null,
+     "saved_as": "research/documents/miami/miami-dade-college-procurement-process-page.html",
+     "read": "checked"
+    }
+   ],
+   "waiting": {
+    "passages": 5,
+    "file": "seed/rules/found/gov_fl_miami-dade-college.json"
+   },
+   "notes": [],
+   "missing": [
+    "Dollar amounts in the college's own words. Its procedure uses the state's purchasing categories: one quote up to Category One, three up to Category Three, and competitive offers above that."
+   ],
+   "law": {
+    "as": "FL higher_education",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_fl_broward-county-housing-authority",
+   "name": "Broward County Housing Authority",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "FL",
+    "kind": "special_district",
+    "county": "Out of State",
+    "metro": "Miami",
+    "people": null
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Up to $10,000",
+     "from": 0,
+     "needs": "One quote",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $10,000, up to $100,000",
+     "from": 10000,
+     "needs": "Three quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $100,000",
+     "from": 100000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": "Board of commissioners"
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:bch-one",
+     "topic": "amount",
+     "text": "Up to $10,000, one reasonable quote is enough.",
+     "from": null,
+     "above": false,
+     "quotes": 1,
+     "approver": null,
+     "quote": "For any purchase not exceeding $10,000, BCHA will use the micro purchase procedure. Under Micro Purchase procedures, only one quote is required provided the quote is considered fair and reasonable.",
+     "cite": null,
+     "url": "https://bchafl.org/wp-content/uploads/2024/06/BCHA-Procurement-Policy-rev-2-21-23-Final.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:bch-coop",
+     "topic": "contract",
+     "text": "The authority can use state and local co-ops and other governments' agreements.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "BCHA may enter into State and/or local cooperative or intergovernmental agreements to purchase or use common supplies",
+     "cite": null,
+     "url": "https://bchafl.org/wp-content/uploads/2024/06/BCHA-Procurement-Policy-rev-2-21-23-Final.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:bch-three",
+     "topic": "amount",
+     "text": "Over $10,000 and up to $100,000, the authority gets at least three quotes.",
+     "from": 10000,
+     "above": true,
+     "quotes": 3,
+     "approver": null,
+     "quote": "For any amounts above the Micro Purchase ceiling, but not exceeding $100,000, the BCHA may use small purchase procedures. Under small purchase procedures, BCHA shall obtain a minimum of three (3) quotes.",
+     "cite": null,
+     "url": "https://bchafl.org/wp-content/uploads/2024/06/BCHA-Procurement-Policy-rev-2-21-23-Final.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:bch-formal",
+     "topic": "amount",
+     "text": "Over $100,000, its small purchase limit, the authority takes sealed bids.",
+     "from": 100000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "Sealed bidding shall be used for all contracts that exceed the small purchase threshold",
+     "cite": null,
+     "url": "https://bchafl.org/wp-content/uploads/2024/06/BCHA-Procurement-Policy-rev-2-21-23-Final.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:bch-board",
+     "topic": "approve",
+     "text": "The board of commissioners approves contracts over $100,000.",
+     "from": 100000,
+     "above": true,
+     "quotes": null,
+     "approver": "Board of commissioners",
+     "quote": "All contracts where the base contract amount or any option exceeds One Hundred Thousand Dollars ($100,000) are required to be approved by the Board of Commissioners.",
+     "cite": null,
+     "url": "https://bchafl.org/wp-content/uploads/2024/06/BCHA-Procurement-Policy-rev-2-21-23-Final.pdf",
+     "read": "checked"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 46406",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "HGACBuy",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the HGACBuy member list",
+       "url": "https://www.hgacbuy.org",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "Southeast Florida Governmental Purchasing Cooperative Group",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "On the group's own list of 56 agencies in good standing, based on taking part in 2024",
+       "url": "https://www.nigpsefl.org/content.aspx?page_id=22&club_id=510383&module_id=567509",
+       "as_of": "2024"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Broward County Housing Authority Procurement Policy",
+     "url": "https://bchafl.org/wp-content/uploads/2024/06/BCHA-Procurement-Policy-rev-2-21-23-Final.pdf",
+     "dated": "February 21, 2023",
+     "saved_as": "research/documents/miami/broward-county-housing-authority-procurement-policy.pdf",
+     "read": "checked"
+    }
+   ],
+   "waiting": {
+    "passages": 5,
+    "file": "seed/rules/found/gov_fl_broward-county-housing-authority.json"
+   },
+   "notes": [],
+   "missing": [],
+   "law": {
+    "as": "FL special_district",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_fl_broward-metro-planning-organization",
+   "name": "Broward Metropolitan Planning Organization",
+   "also_called": [
+    "Broward MPO",
+    "Broward Metro Planning Organization"
+   ],
+   "jurisdiction": {
+    "state": "FL",
+    "kind": "special_district",
+    "county": "Broward",
+    "metro": "Miami",
+    "people": null
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-25",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Up to $5,000",
+     "from": 0,
+     "needs": "No quotes needed",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $5,000, up to $35,000",
+     "from": 5000,
+     "needs": "Two quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $35,000, up to $250,000",
+     "from": 35000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": "Executive committee"
+    },
+    {
+     "amount": "Over $250,000",
+     "from": 250000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": "MPO board"
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:bmp-small",
+     "topic": "amount",
+     "text": "For a micro-purchase, up to $5,000, the executive director can buy without several quotes.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Micro Purchases may be authorized by the Executive Director for Supplies and Services",
+     "cite": null,
+     "url": "https://www.browardmpo.org/images/WorkingWithMPO/BMPO_Board_Approved_Procurement_Rules_3.14.24.pdf",
+     "read": "once"
+    },
+    {
+     "id": "policy:bmp-coop",
+     "topic": "contract",
+     "text": "The organization can use another government's contract if it came from an open and free competitive bid.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "an open and free competitive Bid system",
+     "cite": null,
+     "url": "https://www.browardmpo.org/images/WorkingWithMPO/BMPO_Board_Approved_Procurement_Rules_3.14.24.pdf",
+     "read": "once"
+    },
+    {
+     "id": "policy:bmp-two",
+     "topic": "amount",
+     "text": "Over $5,000 and up to $35,000, the organization gets at least two written quotes.",
+     "from": 5000,
+     "above": true,
+     "quotes": 2,
+     "approver": null,
+     "quote": "Small Purchases shall require, at a minimum, two written quotations from prospective vendors.",
+     "cite": null,
+     "url": "https://www.browardmpo.org/images/WorkingWithMPO/BMPO_Board_Approved_Procurement_Rules_3.14.24.pdf",
+     "read": "once"
+    },
+    {
+     "id": "policy:bmp-formal",
+     "topic": "amount",
+     "text": "Over $35,000, the organization takes formal competitive offers.",
+     "from": 35000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "Formal competitive Procurement procedures are used for the Procurement of Supplies or Services",
+     "cite": null,
+     "url": "https://www.browardmpo.org/images/WorkingWithMPO/BMPO_Board_Approved_Procurement_Rules_3.14.24.pdf",
+     "read": "once"
+    },
+    {
+     "id": "policy:bmp-committee",
+     "topic": "approve",
+     "text": "The executive committee approves contracts over $35,000.",
+     "from": 35000,
+     "above": true,
+     "quotes": null,
+     "approver": "Executive committee",
+     "quote": "The MPO Executive Committee shall approve Contracts exceeding $35,000.",
+     "cite": null,
+     "url": "https://www.browardmpo.org/images/WorkingWithMPO/BMPO_Board_Approved_Procurement_Rules_3.14.24.pdf",
+     "read": "once"
+    },
+    {
+     "id": "policy:bmp-board",
+     "topic": "approve",
+     "text": "The board approves contracts over $250,000.",
+     "from": 250000,
+     "above": true,
+     "quotes": null,
+     "approver": "MPO board",
+     "quote": "The MPO Board shall approve Contracts exceeding $250,000.",
+     "cite": null,
+     "url": "https://www.browardmpo.org/images/WorkingWithMPO/BMPO_Board_Approved_Procurement_Rules_3.14.24.pdf",
+     "read": "once"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 48037",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "Southeast Florida Governmental Purchasing Cooperative Group",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "On the group's own list of 56 agencies in good standing, based on taking part in 2024",
+       "url": "https://www.nigpsefl.org/content.aspx?page_id=22&club_id=510383&module_id=567509",
+       "as_of": "2024"
+      }
+     }
+    },
+    {
+     "name": "Florida state term contracts",
+     "facts": {
+      "agreed": {
+       "status": "lead",
+       "proof": "The research says the agency's own documents name this program. The link goes to another document, so ask the agency",
+       "url": "https://resources.finalsite.net/images/v1726077901/palmbeachschoolsorg/uyhbuwpz9ssrsttnzpu9/chapter-cooperativepurchasing.pdf",
+       "as_of": "2013-06"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Broward MPO Procurement Rules",
+     "url": "https://www.browardmpo.org/images/WorkingWithMPO/BMPO_Board_Approved_Procurement_Rules_3.14.24.pdf",
+     "dated": "March 14, 2024",
+     "saved_as": null,
+     "read": "once"
+    }
+   ],
+   "waiting": {
+    "passages": 6,
+    "file": "seed/rules/found/gov_fl_broward-metropolitan-planning-organization.json"
+   },
+   "notes": [],
+   "missing": [],
+   "law": {
+    "as": "FL special_district",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "fl.jackson-health-system",
+   "name": "Jackson Health System",
+   "also_called": [
+    "Public Health Trust of Miami-Dade County"
+   ],
+   "jurisdiction": {
+    "state": "FL",
+    "kind": "special_district",
+    "county": null,
+    "metro": "Miami",
+    "people": null
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-25",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Up to $250,000",
+     "from": 0,
+     "needs": "Quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $250,000",
+     "from": 250000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:jhs-small",
+     "topic": "amount",
+     "text": "Up to $250,000, the system uses its small purchase process.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Any procurement of goods and services, including professional services, not exceeding an aggregate total of $250,000",
+     "cite": null,
+     "url": "https://storage.googleapis.com/jackson-library/procurement/procurement-regulation.pdf",
+     "read": "once"
+    },
+    {
+     "id": "policy:jhs-coop",
+     "topic": "contract",
+     "text": "The trust that runs the system can join or run a co-op.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "The Trust may participate in, sponsor, conduct, or administer a cooperative purchasing agreement",
+     "cite": null,
+     "url": "https://storage.googleapis.com/jackson-library/procurement/procurement-regulation.pdf",
+     "read": "once"
+    },
+    {
+     "id": "policy:jhs-formal",
+     "topic": "amount",
+     "text": "Over $250,000, the system takes competitive bids.",
+     "from": 250000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "the estimated amount of the procurement exceeds $250,000",
+     "cite": null,
+     "url": "https://storage.googleapis.com/jackson-library/procurement/procurement-regulation.pdf",
+     "read": "once"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Miami-Dade County User Access Program",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "On the county's own list of members, as \"PHT/JMH\"",
+       "url": "https://www.miamidade.gov/resources/strategic-procurement/documents/uap-members-list.pdf",
+       "as_of": "2026-05-14"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Jackson Health System Procurement Regulation, Policy 248",
+     "url": "https://storage.googleapis.com/jackson-library/procurement/procurement-regulation.pdf",
+     "dated": "February 19, 2026",
+     "saved_as": "research/documents/miami/jackson-health-system-public-health-trust-of-miami-procurement-regulation-policy-no-248.pdf",
+     "read": "once"
+    },
+    {
+     "label": "Another page to save by hand",
+     "url": "https://storage.googleapis.com/jackson-library/procurement/JHS-Standard-Terms-Conditions.pdf",
+     "dated": null,
+     "saved_as": "research/documents/miami/jackson-health-system-public-health-trust-of-miami-standard-terms-and-conditions.pdf",
+     "read": "not_opened"
+    },
+    {
+     "label": "Another page to save by hand",
+     "url": "https://storage.googleapis.com/jackson-library/procurement/Sourcing-for-Resiliency-and-Lower-Total-Cost-of-Ownership.pdf",
+     "dated": null,
+     "saved_as": "research/documents/miami/jackson-health-system-public-health-trust-of-miami-sourcing-for-resiliency-and-lower-total-cost-of-ownership.pdf",
+     "read": "not_opened"
+    }
+   ],
+   "waiting": {
+    "passages": 7,
+    "file": "seed/rules/found/gov_fl_jackson-health-system.json"
+   },
+   "notes": [],
+   "missing": [
+    "The exact words on quotes. The research reads the officer deciding under $10,000, and at least three suppliers asked from $10,000 to $250,000.",
+    "The exact words on the board. The research reads its approval starting at $5,000,000.",
+    "Another page to save by hand. Save by hand. Found by search, not read. The site's reader rules were not checked",
+    "Another page to save by hand. Save by hand. Found by search, not read. The site's reader rules were not checked"
+   ],
+   "law": {
+    "as": "FL special_district",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_fl_palm-beach-county-housing-authority",
+   "name": "Palm Beach County Housing Authority",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "FL",
+    "kind": "special_district",
+    "county": "Palm Beach",
+    "metro": "Miami",
+    "people": null
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-25",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Up to $10,000",
+     "from": 0,
+     "needs": "No quotes needed",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $10,000, up to $100,000",
+     "from": 10000,
+     "needs": "Three quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $100,000, up to $250,000",
+     "from": 100000,
+     "needs": "Three quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": "Board of commissioners"
+    },
+    {
+     "amount": "Over $250,000",
+     "from": 250000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": "Board of commissioners"
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:pbh-small",
+     "topic": "amount",
+     "text": "Up to $10,000, the authority uses its micro-purchase process. For construction the line is $2,000.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "$10,000 or less for all other contracts, goods, and services.",
+     "cite": null,
+     "url": "https://www.pbchafl.org/wp-content/uploads/PBCHA-Procurement-Policy-1.16.24.pdf",
+     "read": "once"
+    },
+    {
+     "id": "policy:pbh-quotes",
+     "topic": "amount",
+     "text": "Over $10,000, the authority gets quotes from enough sources, normally at least three.",
+     "from": 10000,
+     "above": true,
+     "quotes": 3,
+     "approver": null,
+     "quote": "obtain price or rate quotes from an adequate number (normally at least 3) of qualified sources",
+     "cite": null,
+     "url": "https://www.pbchafl.org/wp-content/uploads/PBCHA-Procurement-Policy-1.16.24.pdf",
+     "read": "once"
+    },
+    {
+     "id": "policy:pbh-board",
+     "topic": "approve",
+     "text": "The board of commissioners approves contracts over $100,000.",
+     "from": 100000,
+     "above": true,
+     "quotes": null,
+     "approver": "Board of commissioners",
+     "quote": "approval by the Board of Commissioners is needed for contracts in excess of $100,000",
+     "cite": null,
+     "url": "https://www.pbchafl.org/wp-content/uploads/PBCHA-Procurement-Policy-1.16.24.pdf",
+     "read": "once"
+    },
+    {
+     "id": "policy:pbh-formal",
+     "topic": "amount",
+     "text": "Over its small purchase limit, $250,000 in the research's reading, the authority takes sealed bids.",
+     "from": 250000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "Sealed bidding shall be used for all contracts that exceed the Small Purchase Threshold",
+     "cite": null,
+     "url": "https://www.pbchafl.org/wp-content/uploads/PBCHA-Procurement-Policy-1.16.24.pdf",
+     "read": "once"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "E&I Cooperative Services",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the E&I member directory",
+       "url": "https://www.eandi.org/member-center/member-locator/",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Palm Beach County Housing Authority Procurement Policy, Resolution 1015",
+     "url": "https://www.pbchafl.org/wp-content/uploads/PBCHA-Procurement-Policy-1.16.24.pdf",
+     "dated": "January 14, 2021",
+     "saved_as": null,
+     "read": "once"
+    }
+   ],
+   "waiting": {
+    "passages": 5,
+    "file": "seed/rules/found/gov_fl_palm-beach-county-housing-authority.json"
+   },
+   "notes": [],
+   "missing": [
+    "The exact words that set the small purchase limit at $250,000."
+   ],
+   "law": {
+    "as": "FL special_district",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_fl_palm-beach-metropolitan-planning-organization-dba-palm-beach",
+   "name": "Palm Beach Transportation Planning Agency",
+   "also_called": [
+    "Palm Beach TPA",
+    "Palm Beach MPO",
+    "Palm Beach Metropolitan Planning Organization dba Palm Beach Transporation Planning Agency"
+   ],
+   "jurisdiction": {
+    "state": "FL",
+    "kind": "special_district",
+    "county": "Palm Beach",
+    "metro": "Miami",
+    "people": null
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-25",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Up to $1,000",
+     "from": 0,
+     "needs": "Two quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $1,000, up to $35,000",
+     "from": 1000,
+     "needs": "Three quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $35,000",
+     "from": 35000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": "Governing board"
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:pbt-two",
+     "topic": "amount",
+     "text": "Up to $1,000, two quotes are needed, posted or asked for.",
+     "from": null,
+     "above": false,
+     "quotes": 2,
+     "approver": null,
+     "quote": "Purchases not exceeding one thousand dollars ($1,000) require two (2) published or solicited quotes.",
+     "cite": null,
+     "url": "https://palmbeachtpa.org/wp-content/uploads/2024/04/2024.03.21-TPA-Procurement-Policy.pdf",
+     "read": "once"
+    },
+    {
+     "id": "policy:pbt-coop",
+     "topic": "contract",
+     "text": "The agency can use another government's existing contract.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Goods and/or services that may be piggybacked or purchased using an existing contract.",
+     "cite": null,
+     "url": "https://palmbeachtpa.org/wp-content/uploads/2024/04/2024.03.21-TPA-Procurement-Policy.pdf",
+     "read": "once"
+    },
+    {
+     "id": "policy:pbt-three",
+     "topic": "amount",
+     "text": "Over $1,000 and up to $10,000, the agency asks for three quotes.",
+     "from": 1000,
+     "above": true,
+     "quotes": 3,
+     "approver": null,
+     "quote": "require three (3) solicited quotes",
+     "cite": null,
+     "url": "https://palmbeachtpa.org/wp-content/uploads/2024/04/2024.03.21-TPA-Procurement-Policy.pdf",
+     "read": "once"
+    },
+    {
+     "id": "policy:pbt-formal",
+     "topic": "amount",
+     "text": "Over $35,000, the agency takes competitive offers.",
+     "from": 35000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "with an estimated price exceeding thirty-five thousand dollars ($35,000)",
+     "cite": null,
+     "url": "https://palmbeachtpa.org/wp-content/uploads/2024/04/2024.03.21-TPA-Procurement-Policy.pdf",
+     "read": "once"
+    },
+    {
+     "id": "policy:pbt-board",
+     "topic": "approve",
+     "text": "The agency's board approves purchases over $35,000.",
+     "from": 35000,
+     "above": true,
+     "quotes": null,
+     "approver": "Governing board",
+     "quote": "Greater than $35,000 TPA Governing Board.",
+     "cite": null,
+     "url": "https://palmbeachtpa.org/wp-content/uploads/2024/04/2024.03.21-TPA-Procurement-Policy.pdf",
+     "read": "once"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 147819",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Palm Beach Transportation Planning Agency Procurement Policy",
+     "url": "https://palmbeachtpa.org/wp-content/uploads/2024/04/2024.03.21-TPA-Procurement-Policy.pdf",
+     "dated": "March 21, 2024",
+     "saved_as": null,
+     "read": "once"
+    },
+    {
+     "label": "Another page to save by hand",
+     "url": "https://palmbeachtpa.org/wp-content/uploads/2022/08/TPA_Procurement_Policy.pdf",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    }
+   ],
+   "waiting": {
+    "passages": 6,
+    "file": "seed/rules/found/gov_fl_palm-beach-transportation-planning-agency.json"
+   },
+   "notes": [],
+   "missing": [
+    "What a purchase from $10,000 to $35,000 needs.",
+    "Another page to save by hand. Save by hand. Found by search, not read. The site's reader rules were not checked"
+   ],
+   "law": {
+    "as": "FL special_district",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_fl_south-broward-hospital-district",
+   "name": "Memorial Healthcare System",
+   "also_called": [
+    "South Broward Hospital District"
+   ],
+   "jurisdiction": {
+    "state": "FL",
+    "kind": "special_district",
+    "county": "Broward",
+    "metro": "Miami",
+    "people": null
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Any amount",
+     "from": 0,
+     "needs": "Not on file: ask purchasing",
+     "set_by": [],
+     "approver": null
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:mhs-formal",
+     "topic": "amount",
+     "text": "The system takes competitive offers at or above a limit its board sets each year, 0.1% of the last year's net patient revenue.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Board-established threshold amount, equal to 0.1% of the previous fiscal year’s net patient revenue",
+     "cite": null,
+     "url": "https://www.mhs.net/-/media/mhs/files/about-us/rfps/vendor/memorial-business-and-procurement-code.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:mhs-coop",
+     "topic": "contract",
+     "text": "The system can use another government's contract that was competitively awarded, at the same price or lower.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "utilizing an existing and competitively awarded Contract of a Government Entity to acquire the same Commodities or Contractual Services as the Government Entity at the same or lower price.",
+     "cite": null,
+     "url": "https://www.mhs.net/-/media/mhs/files/about-us/rfps/vendor/memorial-business-and-procurement-code.pdf",
+     "read": "checked"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Florida state term contracts",
+     "facts": {
+      "agreed": {
+       "status": "lead",
+       "proof": "The research says the agency's own documents name this program. The link goes to another document, so ask the agency",
+       "url": "https://resources.finalsite.net/images/v1726077901/palmbeachschoolsorg/uyhbuwpz9ssrsttnzpu9/chapter-cooperativepurchasing.pdf",
+       "as_of": "2013-06"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Memorial Healthcare System Business and Procurement Code",
+     "url": "https://www.mhs.net/-/media/mhs/files/about-us/rfps/vendor/memorial-business-and-procurement-code.pdf",
+     "dated": null,
+     "saved_as": "research/documents/miami/memorial-healthcare-system-south-broward-hospital-business-and-procurement-code.pdf",
+     "read": "checked"
+    }
+   ],
+   "waiting": {
+    "passages": 6,
+    "file": "seed/rules/found/gov_fl_south-broward-hospital-district.json"
+   },
+   "notes": [],
+   "missing": [
+    "The limit in dollars, which changes each year and isn't in the code.",
+    "Whether a purchase below it needs quotes."
+   ],
+   "law": {
+    "as": "FL special_district",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_fl_south-florida-water-management-district",
+   "name": "South Florida Water Management District",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "FL",
+    "kind": "special_district",
+    "county": "Palm Beach",
+    "metro": "Miami",
+    "people": null
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Up to $50,000",
+     "from": 0,
+     "needs": "No quotes needed",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $50,000, up to $150,000",
+     "from": 50000,
+     "needs": "Three quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $150,000",
+     "from": 150000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:sfw-small",
+     "topic": "amount",
+     "text": "Up to $50,000, no competition is needed. The table asks for quotes above that. For construction the line is $100,000.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Greater than $50,000 to $150,000",
+     "cite": null,
+     "url": "https://www.sfwmd.gov/sites/default/files/documents/doing_business_with_the_district.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:sfw-three",
+     "topic": "amount",
+     "text": "Over $50,000 and up to $150,000, the district gets three written quotes.",
+     "from": 50000,
+     "above": true,
+     "quotes": 3,
+     "approver": null,
+     "quote": "Three written quotes required",
+     "cite": null,
+     "url": "https://www.sfwmd.gov/sites/default/files/documents/doing_business_with_the_district.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:sfw-formal",
+     "topic": "amount",
+     "text": "Over $150,000, the district uses a formal solicitation.",
+     "from": 150000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "All standard procurements greater than $150,000 require formal solicitation.",
+     "cite": null,
+     "url": "https://www.sfwmd.gov/sites/default/files/documents/doing_business_with_the_district.pdf",
+     "read": "once"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 30416",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "Southeast Florida Governmental Purchasing Cooperative Group",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "On the group's own list of 56 agencies in good standing, based on taking part in 2024",
+       "url": "https://www.nigpsefl.org/content.aspx?page_id=22&club_id=510383&module_id=567509",
+       "as_of": "2024"
+      }
+     }
+    },
+    {
+     "name": "Miami-Dade County User Access Program",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Miami-Dade County User Access Program member list as \"South Florida Water Management District\"",
+       "url": "https://www.miamidade.gov/resources/strategic-procurement/documents/uap-members-list.pdf",
+       "as_of": "2026-05-14"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "South Florida Water Management District, Doing Business with the District",
+     "url": "https://www.sfwmd.gov/sites/default/files/documents/doing_business_with_the_district.pdf",
+     "dated": "June 2024",
+     "saved_as": "research/documents/miami/south-florida-water-management-district-doing-business-with-the-district.pdf",
+     "read": "checked"
+    }
+   ],
+   "waiting": {
+    "passages": 3,
+    "file": "seed/rules/found/gov_fl_south-florida-water-management-district.json"
+   },
+   "notes": [],
+   "missing": [
+    "The exact words on the governing board. The research reads its approval starting above $250,000, and above $1,000,000 for construction.",
+    "Whether the district can use other governments' contracts."
+   ],
+   "law": {
+    "as": "FL special_district",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_fl_broward-college",
+   "name": "Broward College",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "FL",
+    "kind": "higher_education",
+    "county": "Broward",
+    "metro": "Miami",
+    "people": 29140
+   },
+   "local": {
+    "status": "not_found",
+    "read_on": null,
+    "looked_on": "2026-12-25",
+    "found": "The college's site couldn't be read."
+   },
+   "limits": null,
+   "local_rules": [],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 40611",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "BuyBoard National",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the BuyBoard National member list",
+       "url": "https://app.buyboard.com/Reports/CurrentCustomers_National.pdf",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "Choice Partners",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Choice Partners member table",
+       "url": "https://www.choicepartners.org/view-members/",
+       "as_of": "2026-11-14"
+      }
+     }
+    },
+    {
+     "name": "E&I Cooperative Services",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the E&I member directory",
+       "url": "https://www.eandi.org/member-center/member-locator/",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "Southeast Florida Governmental Purchasing Cooperative Group",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "On the group's own list of 56 agencies in good standing, based on taking part in 2024",
+       "url": "https://www.nigpsefl.org/content.aspx?page_id=22&club_id=510383&module_id=567509",
+       "as_of": "2024"
+      }
+     }
+    },
+    {
+     "name": "Miami-Dade County User Access Program",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Miami-Dade County User Access Program member list as \"Broward College\"",
+       "url": "https://www.miamidade.gov/resources/strategic-procurement/documents/uap-members-list.pdf",
+       "as_of": "2026-05-14"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Its purchasing page",
+     "url": "https://www.broward.edu",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    },
+    {
+     "label": "Another page to save by hand",
+     "url": "https://www.broward.edu/legal/policies-and-procedures/_docs/procedure/a6hx2-6.34.pdf",
+     "dated": null,
+     "saved_as": "research/documents/miami/broward-college-procedure-a6hx2-6-34-purchasing.pdf",
+     "read": "not_opened"
+    },
+    {
+     "label": "Another page to save by hand",
+     "url": "https://www.broward.edu/legal/policies-and-procedures/_docs/policy/6hx2-6.34.pdf",
+     "dated": null,
+     "saved_as": "research/documents/miami/broward-college-policy-6hx2-6-34.pdf",
+     "read": "not_opened"
+    },
+    {
+     "label": "Another page to save by hand",
+     "url": "https://broward.edu/about/community/facilities/_docs/purchasing-bid-limits-12-2024.pdf",
+     "dated": null,
+     "saved_as": "research/documents/miami/broward-college-purchasing-bid-limits-december-2024.pdf",
+     "read": "not_opened"
+    },
+    {
+     "label": "Another page to save by hand",
+     "url": "https://www.broward.edu/about/community/facilities/_docs/purchasing-bid-limits-2020-11-18.pdf",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    },
+    {
+     "label": "Another page to save by hand",
+     "url": "https://www.broward.edu/legal/policies-and-procedures/_docs/procedure/a6hx2-6.36.pdf",
+     "dated": null,
+     "saved_as": "research/documents/miami/broward-college-procedure-a6hx2-6-36.pdf",
+     "read": "not_opened"
+    },
+    {
+     "label": "Another page to save by hand",
+     "url": "https://www.broward.edu/legal/policies-and-procedures/_docs/policy/6hx2-6.40.pdf",
+     "dated": null,
+     "saved_as": "research/documents/miami/broward-college-policy-6hx2-6-40.pdf",
+     "read": "not_opened"
+    },
+    {
+     "label": "Another page to save by hand",
+     "url": "https://www.broward.edu/legal/policies-and-procedures/_docs/policy/6hx2-6.41.pdf",
+     "dated": null,
+     "saved_as": "research/documents/miami/broward-college-policy-6hx2-6-41.pdf",
+     "read": "not_opened"
+    }
+   ],
+   "waiting": null,
+   "notes": [],
+   "missing": [
+    "Broward College's purchasing page. The college's site couldn't be read.",
+    "The law that set it up, and its board's rules. Nothing turned up on the agency's own site or in its published code.",
+    "Who can sign and approve, by amount. Nothing turned up on the agency's own site or in its published code.",
+    "The vote or agreement to use each co-op. Nothing turned up on the agency's own site or in its published code.",
+    "Rules for spending federal grants. Nothing turned up on the agency's own site or in its published code.",
+    "Purchasing card policy. Nothing turned up on the agency's own site or in its published code.",
+    "Another page to save by hand. Save by hand. The site could not be reached by the reader",
+    "Another page to save by hand. Save by hand. The site could not be reached by the reader",
+    "Another page to save by hand. Save by hand. The site could not be reached by the reader",
+    "Another page to save by hand. Save by hand. The site could not be reached by the reader",
+    "Another page to save by hand. Save by hand. The site could not be reached by the reader",
+    "Another page to save by hand. Save by hand. The site could not be reached by the reader",
+    "Another page to save by hand. Save by hand. The site could not be reached by the reader"
+   ],
+   "law": {
+    "as": "FL higher_education",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_fl_palm-beach-state-college",
+   "name": "Palm Beach State College",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "FL",
+    "kind": "higher_education",
+    "county": "Out of State",
+    "metro": "Miami",
+    "people": 24369
+   },
+   "local": {
+    "status": "not_found",
+    "read_on": null,
+    "looked_on": "2026-12-25",
+    "found": "The policy site refuses automated reading, and the purchasing page needs a college sign-in."
+   },
+   "limits": null,
+   "local_rules": [],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 509",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "BuyBoard National",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the BuyBoard National member list",
+       "url": "https://app.buyboard.com/Reports/CurrentCustomers_National.pdf",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "HGACBuy",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the HGACBuy member list",
+       "url": "https://www.hgacbuy.org",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "Choice Partners",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Choice Partners member table",
+       "url": "https://www.choicepartners.org/view-members/",
+       "as_of": "2026-11-14"
+      }
+     }
+    },
+    {
+     "name": "E&I Cooperative Services",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the E&I member directory",
+       "url": "https://www.eandi.org/member-center/member-locator/",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Its purchasing page",
+     "url": "https://employees.pbsc.edu/procurement/purchasing/index.php",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    },
+    {
+     "label": "The law that set it up, and its board's rules",
+     "url": "https://www.pbsc.edu/about/district-board-of-trustees/policies/section-4/4.11.php",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    },
+    {
+     "label": "Another page to save by hand",
+     "url": "https://www.pbsc.edu",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    },
+    {
+     "label": "Another page to save by hand",
+     "url": "https://www.pbsc.edu/about/district-board-of-trustees/policies/section-4/4.75.php",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    },
+    {
+     "label": "Another page to save by hand",
+     "url": "https://www.palmbeachstate.edu/purchasing/documents/purchasing-101-requisition-buying-guide.pdf",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    },
+    {
+     "label": "Another page to save by hand",
+     "url": "https://www.palmbeachstate.edu/purchasing/documents/corporate-card-manual.pdf",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    }
+   ],
+   "waiting": null,
+   "notes": [],
+   "missing": [
+    "Palm Beach State College's purchasing page. The policy site refuses automated reading, and the purchasing page needs a college sign-in.",
+    "The law that set it up, and its board's rules. Save by hand. The site refuses automated reading",
+    "Who can sign and approve, by amount. Nothing turned up on the agency's own site or in its published code.",
+    "The vote or agreement to use each co-op. Nothing turned up on the agency's own site or in its published code.",
+    "Rules for spending federal grants. Nothing turned up on the agency's own site or in its published code.",
+    "Purchasing card policy. Nothing turned up on the agency's own site or in its published code.",
+    "Another page to save by hand. site rules refuse automated reading",
+    "Another page to save by hand. Save by hand. The site refuses automated reading",
+    "Another page to save by hand. Save by hand. The documents folder is barred to readers",
+    "Another page to save by hand. Save by hand. The documents folder is barred to readers"
+   ],
+   "law": {
+    "as": "FL higher_education",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "fl.miami-dade-transit-department-of-transportation-and-public-works",
+   "name": "Miami-Dade Transit (Department of Transportation and Public Works)",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "FL",
+    "kind": "special_district",
+    "county": null,
+    "metro": "Miami",
+    "people": null
+   },
+   "local": {
+    "status": "not_found",
+    "read_on": null,
+    "looked_on": "2026-12-25",
+    "found": "It is a department of Miami-Dade County, so the county's rules apply. Its own transit procedure, from 2011, has old dollar limits."
+   },
+   "limits": null,
+   "local_rules": [],
+   "disagreements": [],
+   "coops": [],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Its purchasing page",
+     "url": "https://documents.miamidade.gov/ao-io/IO/IO-03-38.pdf",
+     "dated": null,
+     "saved_as": "seed/rules/source/fl-miami-dade-county-implementing-order-3-38-procurement-procedures.pdf",
+     "read": "not_opened"
+    }
+   ],
+   "waiting": null,
+   "notes": [],
+   "missing": [
+    "Miami-Dade Transit (Department of Transportation and Public Works)'s purchasing page. It is a department of Miami-Dade County, so the county's rules apply. Its own transit procedure, from 2011, has old dollar limits.",
+    "Purchasing policy or manual",
+    "The law that set it up, and its board's rules",
+    "Who can sign and approve, by amount",
+    "The vote or agreement to use each co-op",
+    "Rules for spending federal grants",
+    "Purchasing card policy"
+   ],
+   "law": {
+    "as": "FL special_district",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "fl.miami-international-airport-miami-dade-aviation-department",
+   "name": "Miami International Airport (Miami-Dade Aviation Department)",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "FL",
+    "kind": "special_district",
+    "county": null,
+    "metro": "Miami",
+    "people": null
+   },
+   "local": {
+    "status": "not_found",
+    "read_on": null,
+    "looked_on": "2026-12-25",
+    "found": "It is a department of Miami-Dade County, so the county's rules apply. Its March 2026 guide sends suppliers to the county."
+   },
+   "limits": null,
+   "local_rules": [],
+   "disagreements": [],
+   "coops": [],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Its purchasing page",
+     "url": "https://documents.miamidade.gov/ao-io/IO/IO-03-38.pdf",
+     "dated": null,
+     "saved_as": "seed/rules/source/fl-miami-dade-county-implementing-order-3-38-procurement-procedures.pdf",
+     "read": "not_opened"
+    }
+   ],
+   "waiting": null,
+   "notes": [],
+   "missing": [
+    "Miami International Airport (Miami-Dade Aviation Department)'s purchasing page. It is a department of Miami-Dade County, so the county's rules apply. Its March 2026 guide sends suppliers to the county.",
+    "Purchasing policy or manual",
+    "The law that set it up, and its board's rules",
+    "Who can sign and approve, by amount",
+    "The vote or agreement to use each co-op",
+    "Rules for spending federal grants",
+    "Purchasing card policy"
+   ],
+   "law": {
+    "as": "FL special_district",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "fl.fort-lauderdale-hollywood-international-airport",
+   "name": "Fort Lauderdale-Hollywood International Airport",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "FL",
+    "kind": "special_district",
+    "county": null,
+    "metro": "Miami",
+    "people": null
+   },
+   "local": {
+    "status": "not_found",
+    "read_on": null,
+    "looked_on": "2026-12-25",
+    "found": "It is a department of Broward County. The county's rules are on a site that bars automated readers."
+   },
+   "limits": null,
+   "local_rules": [],
+   "disagreements": [],
+   "coops": [],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Its purchasing page",
+     "url": "https://www.broward.org",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    }
+   ],
+   "waiting": null,
+   "notes": [],
+   "missing": [
+    "Fort Lauderdale-Hollywood International Airport's purchasing page. It is a department of Broward County. The county's rules are on a site that bars automated readers.",
+    "Purchasing policy or manual",
+    "The law that set it up, and its board's rules",
+    "Who can sign and approve, by amount",
+    "The vote or agreement to use each co-op",
+    "Rules for spending federal grants",
+    "Purchasing card policy"
+   ],
+   "law": {
+    "as": "FL special_district",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_fl_port-everglades-authority",
+   "name": "Port Everglades Authority",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "FL",
+    "kind": "special_district",
+    "county": "Broward",
+    "metro": "Miami",
+    "people": null
+   },
+   "local": {
+    "status": "not_found",
+    "read_on": null,
+    "looked_on": "2026-12-25",
+    "found": "It is a department of Broward County. The county's rules are on a site that bars automated readers."
+   },
+   "limits": null,
+   "local_rules": [],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 147587",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Its purchasing page",
+     "url": "https://www.broward.org",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    }
+   ],
+   "waiting": null,
+   "notes": [],
+   "missing": [
+    "Port Everglades Authority's purchasing page. It is a department of Broward County. The county's rules are on a site that bars automated readers.",
+    "Purchasing policy or manual",
+    "The law that set it up, and its board's rules",
+    "Who can sign and approve, by amount",
+    "The vote or agreement to use each co-op",
+    "Rules for spending federal grants",
+    "Purchasing card policy"
+   ],
+   "law": {
+    "as": "FL special_district",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_fl_health-care-district-of-palm-beach-county",
+   "name": "Health Care District of Palm Beach County",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "FL",
+    "kind": "special_district",
+    "county": "Palm Beach",
+    "metro": "Miami",
+    "people": null
+   },
+   "local": {
+    "status": "not_found",
+    "read_on": null,
+    "looked_on": "2026-12-25",
+    "found": "Two searches found a 2025 request for proposals, and no purchasing policy."
+   },
+   "limits": null,
+   "local_rules": [],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 62192",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Its purchasing page",
+     "url": "https://www.hcdpbc.org/",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    },
+    {
+     "label": "Purchasing policy or manual",
+     "url": "https://www.hcdpbc.org/ArticleDocuments/129/RFP%202025PM01.pdf.aspx",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    }
+   ],
+   "waiting": null,
+   "notes": [],
+   "missing": [
+    "Health Care District of Palm Beach County's purchasing page. Two searches found a 2025 request for proposals, and no purchasing policy.",
+    "Purchasing policy or manual. Save by hand. Found by search, not read. The site's reader rules were not checked",
+    "The law that set it up, and its board's rules. Nothing turned up on the agency's own site or in its published code.",
+    "Who can sign and approve, by amount. Nothing turned up on the agency's own site or in its published code.",
+    "The vote or agreement to use each co-op. Nothing turned up on the agency's own site or in its published code.",
+    "Rules for spending federal grants. Nothing turned up on the agency's own site or in its published code.",
+    "Purchasing card policy. Nothing turned up on the agency's own site or in its published code."
+   ],
+   "law": {
+    "as": "FL special_district",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_fl_solid-waste-authority-of-palm-beach-county",
+   "name": "Solid Waste Authority of Palm Beach County",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "FL",
+    "kind": "special_district",
+    "county": "Out of State",
+    "metro": "Miami",
+    "people": null
+   },
+   "local": {
+    "status": "not_found",
+    "read_on": null,
+    "looked_on": "2026-12-25",
+    "found": "A search of its site found bid packages, and no purchasing policy."
+   },
+   "limits": null,
+   "local_rules": [],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "HGACBuy",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the HGACBuy member list",
+       "url": "https://www.hgacbuy.org",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "Southeast Florida Governmental Purchasing Cooperative Group",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "On the group's own list of 56 agencies in good standing, based on taking part in 2024",
+       "url": "https://www.nigpsefl.org/content.aspx?page_id=22&club_id=510383&module_id=567509",
+       "as_of": "2024"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Its purchasing page",
+     "url": "https://www.swa.org/",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    },
+    {
+     "label": "Purchasing policy or manual",
+     "url": "https://www.swa.org/DocumentCenter/View/1660/16-08-BID",
+     "dated": null,
+     "saved_as": "research/documents/miami/solid-waste-authority-of-palm-beach-county-bid-16-08-package.pdf",
+     "read": "not_opened"
+    }
+   ],
+   "waiting": null,
+   "notes": [],
+   "missing": [
+    "Solid Waste Authority of Palm Beach County's purchasing page. A search of its site found bid packages, and no purchasing policy.",
+    "Purchasing policy or manual. Save by hand. Found by search, not read. The site's reader rules were not checked",
+    "The law that set it up, and its board's rules. Nothing turned up on the agency's own site or in its published code.",
+    "Who can sign and approve, by amount. Nothing turned up on the agency's own site or in its published code.",
+    "The vote or agreement to use each co-op. Nothing turned up on the agency's own site or in its published code.",
+    "Rules for spending federal grants. Nothing turned up on the agency's own site or in its published code.",
+    "Purchasing card policy. Nothing turned up on the agency's own site or in its published code."
+   ],
+   "law": {
+    "as": "FL special_district",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_fl_miami-parking-authority",
+   "name": "Miami Parking Authority",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "FL",
+    "kind": "special_district",
+    "county": "Miami-Dade",
+    "metro": "Miami",
+    "people": null
+   },
+   "local": {
+    "status": "not_found",
+    "read_on": null,
+    "looked_on": "2026-12-25",
+    "found": "A search found board agendas and financial reports, and no purchasing policy."
+   },
+   "limits": null,
+   "local_rules": [],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 129987",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "Miami-Dade County User Access Program",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Miami-Dade County User Access Program member list as \"Miami Parking Authority\"",
+       "url": "https://www.miamidade.gov/resources/strategic-procurement/documents/uap-members-list.pdf",
+       "as_of": "2026-05-14"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Its purchasing page",
+     "url": "https://www.miamiparking.com/",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    },
+    {
+     "label": "Purchasing policy or manual",
+     "url": "https://www.miamiparking.com/wp-content/uploads/2024/07/Agenda-MPA-BOD-7-10-2024.pdf",
+     "dated": null,
+     "saved_as": "research/documents/miami/miami-parking-authority-board-agenda-july-10-2024.pdf",
+     "read": "not_opened"
+    }
+   ],
+   "waiting": null,
+   "notes": [],
+   "missing": [
+    "Miami Parking Authority's purchasing page. A search found board agendas and financial reports, and no purchasing policy.",
+    "Purchasing policy or manual. Save by hand. Found by search, not read. The site's reader rules were not checked",
+    "The law that set it up, and its board's rules. Nothing turned up on the agency's own site or in its published code.",
+    "Who can sign and approve, by amount. Nothing turned up on the agency's own site or in its published code.",
+    "The vote or agreement to use each co-op. Nothing turned up on the agency's own site or in its published code.",
+    "Rules for spending federal grants. Nothing turned up on the agency's own site or in its published code.",
+    "Purchasing card policy. Nothing turned up on the agency's own site or in its published code."
+   ],
+   "law": {
+    "as": "FL special_district",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "fl.treasure-coast-regional-planning-council",
+   "name": "Treasure Coast Regional Planning Council",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "FL",
+    "kind": "special_district",
+    "county": null,
+    "metro": "Miami",
+    "people": null
+   },
+   "local": {
+    "status": "not_found",
+    "read_on": null,
+    "looked_on": "2026-12-25",
+    "found": "Its file site refuses automated reading, and no policy was found by search."
+   },
+   "limits": null,
+   "local_rules": [],
+   "disagreements": [],
+   "coops": [],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Its purchasing page",
+     "url": "https://files.tcrpc.org/",
+     "dated": null,
+     "saved_as": null,
+     "read": "not_opened"
+    }
+   ],
+   "waiting": null,
+   "notes": [],
+   "missing": [
+    "Treasure Coast Regional Planning Council's purchasing page. Its file site refuses automated reading, and no policy was found by search.",
+    "Purchasing policy or manual",
+    "The law that set it up, and its board's rules",
+    "Who can sign and approve, by amount",
+    "The vote or agreement to use each co-op",
+    "Rules for spending federal grants",
+    "Purchasing card policy"
+   ],
+   "law": {
+    "as": "FL special_district",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  }
+ ]
+}

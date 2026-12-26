@@ -1,0 +1,783 @@
+{
+ "metro": "New Orleans",
+ "agencies": [
+  {
+   "id": "gov_la_jefferson-parish",
+   "name": "Jefferson Parish",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "LA",
+    "kind": "county",
+    "county": "Jefferson",
+    "metro": "New Orleans",
+    "people": 427253
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-25",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Under $30,000",
+     "from": 0,
+     "needs": "Quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "From $30,000, under $60,000",
+     "from": 30000,
+     "needs": "Quotes",
+     "set_by": [
+      "state",
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Exactly $60,000",
+     "from": 60000,
+     "needs": "Quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $60,000",
+     "from": 60000,
+     "needs": "A formal bid",
+     "set_by": [
+      "state",
+      "local"
+     ],
+     "approver": "Parish Council"
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:jfp-quotes",
+     "topic": "amount",
+     "text": "Under $60,000, the parish gets price quotes from an adequate number of qualified sources.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "must be obtained from an adequate number of qualified sources",
+     "cite": null,
+     "url": "https://www.jeffparish.gov/DocumentCenter/View/4379/Vendor-Manual---842026-Final",
+     "read": "once"
+    },
+    {
+     "id": "policy:jfp-formal",
+     "topic": "amount",
+     "text": "Over $60,000, the parish takes sealed bids.",
+     "from": 60000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "Sealed bids are used over $60,000.",
+     "cite": null,
+     "url": "https://www.jeffparish.gov/DocumentCenter/View/4379/Vendor-Manual---842026-Final",
+     "read": "once"
+    },
+    {
+     "id": "policy:jfp-council",
+     "topic": "approve",
+     "text": "The Parish Council awards sealed bids by resolution.",
+     "from": 60000,
+     "above": true,
+     "quotes": null,
+     "approver": "Parish Council",
+     "quote": "are made via Council Resolution",
+     "cite": null,
+     "url": "https://www.jeffparish.gov/DocumentCenter/View/4379/Vendor-Manual---842026-Final",
+     "read": "once"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 35341",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "HGACBuy",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the HGACBuy member list",
+       "url": "https://www.hgacbuy.org",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Jefferson Parish Vendor Manual",
+     "url": "https://www.jeffparish.gov/DocumentCenter/View/4379/Vendor-Manual---842026-Final",
+     "dated": "August 4, 2026",
+     "saved_as": null,
+     "read": "once"
+    }
+   ],
+   "waiting": null,
+   "notes": [
+    "Requests for proposals are only for services or nonstandard items over $30,000."
+   ],
+   "missing": [
+    "Whether the parish can use co-ops. The parish code hasn't been read."
+   ],
+   "law": {
+    "as": "LA county",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_la_new-orleans",
+   "name": "City of New Orleans",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "LA",
+    "kind": "municipality",
+    "county": "Orleans",
+    "metro": "New Orleans",
+    "people": 362701
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Up to $10,000",
+     "from": 0,
+     "needs": "Three quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $10,000, under $30,000",
+     "from": 10000,
+     "needs": "Three quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "From $30,000, under $60,000",
+     "from": 30000,
+     "needs": "Three quotes",
+     "set_by": [
+      "state",
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Exactly $60,000",
+     "from": 60000,
+     "needs": "Three quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $60,000",
+     "from": 60000,
+     "needs": "A formal bid",
+     "set_by": [
+      "state",
+      "local"
+     ],
+     "approver": null
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:nola-small",
+     "topic": "amount",
+     "text": "Up to $10,000, the department asks for quotes on goods and ordinary services, and should seek three or more.",
+     "from": null,
+     "above": false,
+     "quotes": 3,
+     "approver": null,
+     "quote": "Departments should seek to obtain three (3) or more quotes to demonstrate that the purchase is fair and reasonable.",
+     "cite": null,
+     "url": "https://www.nola.gov/getattachment/NEXT/Purchasing/Topics/Policies,-Procedures,-Forms-and-Templates/CNO-Federal-Purchasing-Procedures_v-10-3-26-24-FINAL.pdf/?lang=en-US",
+     "read": "checked"
+    },
+    {
+     "id": "policy:nola-works",
+     "topic": "paper",
+     "text": "Building work gets at least three quotes up to $50,000, and is advertised above that.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "reach out to vendors and obtain at least 3 quotes",
+     "cite": null,
+     "url": "https://www.nola.gov/getattachment/NEXT/Purchasing/Topics/Policies,-Procedures,-Forms-and-Templates/CNO-Federal-Purchasing-Procedures_v-10-3-26-24-FINAL.pdf/?lang=en-US",
+     "read": "checked"
+    },
+    {
+     "id": "policy:nola-itq",
+     "topic": "amount",
+     "text": "Over $10,000 and under $60,000, Purchasing posts an invitation to quote. The city needs at least three answers.",
+     "from": 10000,
+     "above": true,
+     "quotes": 3,
+     "approver": null,
+     "quote": "the City must receive no less than three quotes in response to an ITQ",
+     "cite": null,
+     "url": "https://www.nola.gov/getattachment/NEXT/Purchasing/Topics/Policies,-Procedures,-Forms-and-Templates/CNO-Federal-Purchasing-Procedures_v-10-3-26-24-FINAL.pdf/?lang=en-US",
+     "read": "checked"
+    },
+    {
+     "id": "policy:nola-pro",
+     "topic": "paper",
+     "text": "Professional services over $15,000 go through competitive proposals. Up to $15,000, the city wants three written proposals and accepts two.",
+     "from": 15000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "Professional Services valued over $15,000 are procured through a competitive proposal process",
+     "cite": null,
+     "url": "https://www.nola.gov/getattachment/NEXT/Purchasing/Topics/Policies,-Procedures,-Forms-and-Templates/CNO-Federal-Purchasing-Procedures_v-10-3-26-24-FINAL.pdf/?lang=en-US",
+     "read": "checked"
+    },
+    {
+     "id": "policy:nola-dbe",
+     "topic": "paper",
+     "text": "Bids over $15,000 require disadvantaged businesses to take part.",
+     "from": 15000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "goods and non-professional services over $15,000 require DBE participation",
+     "cite": null,
+     "url": "https://www.nola.gov/getattachment/NEXT/Purchasing/Topics/Policies,-Procedures,-Forms-and-Templates/CNO-Federal-Purchasing-Procedures_v-10-3-26-24-FINAL.pdf/?lang=en-US",
+     "read": "checked"
+    },
+    {
+     "id": "policy:nola-formal",
+     "topic": "amount",
+     "text": "Over $60,000, goods and ordinary services go out to competitive bids.",
+     "from": 60000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "For all bids for goods and non-professional services valued at $60,000.01 and above, the City utilizes a competitive bidding procurement process.",
+     "cite": null,
+     "url": "https://www.nola.gov/getattachment/NEXT/Purchasing/Topics/Policies,-Procedures,-Forms-and-Templates/CNO-Federal-Purchasing-Procedures_v-10-3-26-24-FINAL.pdf/?lang=en-US",
+     "read": "checked"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 125841",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "Choice Partners",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Choice Partners member table",
+       "url": "https://www.choicepartners.org/view-members/",
+       "as_of": "2026-11-14"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "City of New Orleans Federal Grant Procurement Procedures, version 10",
+     "url": "https://www.nola.gov/getattachment/NEXT/Purchasing/Topics/Policies,-Procedures,-Forms-and-Templates/CNO-Federal-Purchasing-Procedures_v-10-3-26-24-FINAL.pdf/?lang=en-US",
+     "dated": "March 26, 2024",
+     "saved_as": "seed/rules/source/la-new-orleans-federal-grant-purchasing-procedures-2024.pdf",
+     "read": "checked"
+    }
+   ],
+   "waiting": null,
+   "notes": [
+    "Something bought again and again over 12 months goes to sealed bids rather than an invitation to quote (section 1.2)."
+   ],
+   "missing": [
+    "The city’s rules for purchases with its own money. These are its procedures for federal grants, which call themselves the methods the city uses.",
+    "Who approves each purchase, and which co-ops the city can use."
+   ],
+   "law": {
+    "as": "LA municipality",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_la_new-orleans-public-schools",
+   "name": "Orleans Parish School Board",
+   "also_called": [
+    "NOLA Public Schools",
+    "Orleans Parish School Board (NOLA Public Schools)",
+    "New Orleans Public Schools"
+   ],
+   "jurisdiction": {
+    "state": "LA",
+    "kind": "school_district",
+    "county": "Orleans",
+    "metro": "New Orleans",
+    "people": null
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Under $10,000",
+     "from": 0,
+     "needs": "No quotes needed",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "From $10,000, under $30,000",
+     "from": 10000,
+     "needs": "Three quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Exactly $30,000",
+     "from": 30000,
+     "needs": "Three quotes",
+     "set_by": [
+      "state",
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $30,000, under $60,000",
+     "from": 30000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "$60,000 or more",
+     "from": 60000,
+     "needs": "A formal bid",
+     "set_by": [
+      "state",
+      "local"
+     ],
+     "approver": null
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:nps-quotes",
+     "topic": "amount",
+     "text": "From $10,000 to $30,000, materials and supplies need at least three documented quotes.",
+     "from": 10000,
+     "above": false,
+     "quotes": 3,
+     "approver": null,
+     "quote": "purchases of materials or supplies of at least $10,000, but not more than $30,000, shall be made by obtaining not less than three (3) documented quotations.",
+     "cite": null,
+     "url": "https://www.nolapublicschools.com/CAPS/Policies/DJED_-_Bids_and_Quotations_(Amended_12_17_20).htm",
+     "read": "checked"
+    },
+    {
+     "id": "policy:nps-formal",
+     "topic": "amount",
+     "text": "Over $30,000, materials and supplies are advertised and bid. Public works are bid over $250,000, and professional services of $50,000 or more need proposals.",
+     "from": 30000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "Materials and supplies over $30,000 must be advertised and let by contract.",
+     "cite": null,
+     "url": "https://www.nolapublicschools.com/CAPS/Policies/DJED_-_Bids_and_Quotations_(Amended_12_17_20).htm",
+     "read": "once"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 5886",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Orleans Parish School Board Policy DJED, Bids and Quotations",
+     "url": "https://www.nolapublicschools.com/CAPS/Policies/DJED_-_Bids_and_Quotations_(Amended_12_17_20).htm",
+     "dated": "December 17, 2020",
+     "saved_as": "research/documents/new-orleans/orleans-parish-school-board-nola-public-schools-policy-djed-bids-and-quotations.html",
+     "read": "checked"
+    }
+   ],
+   "waiting": null,
+   "notes": [
+    "Staff report bids to the School Board with a recommendation, unless the Board lets staff award."
+   ],
+   "missing": [
+    "What a purchase under $10,000 needs.",
+    "Whether the current policy allows co-ops. The 2017 text allowed other governments' contracts, and the 2020 text doesn't mention them."
+   ],
+   "law": {
+    "as": "LA school_district",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_la_sewerage-and-water-board-of-new-orleans",
+   "name": "Sewerage and Water Board of New Orleans",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "LA",
+    "kind": "special_district",
+    "county": "Orleans",
+    "metro": "New Orleans",
+    "people": null
+   },
+   "local": {
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
+   },
+   "limits": [
+    {
+     "amount": "Under $10,000",
+     "from": 0,
+     "needs": "No quotes needed",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "From $10,000, under $30,000",
+     "from": 10000,
+     "needs": "Three quotes",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Exactly $30,000",
+     "from": 30000,
+     "needs": "Three quotes",
+     "set_by": [
+      "state",
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $30,000, under $60,000",
+     "from": 30000,
+     "needs": "A formal bid",
+     "set_by": [
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "From $60,000, up to $1,000,000",
+     "from": 60000,
+     "needs": "A formal bid",
+     "set_by": [
+      "state",
+      "local"
+     ],
+     "approver": null
+    },
+    {
+     "amount": "Over $1,000,000",
+     "from": 1000000,
+     "needs": "A formal bid",
+     "set_by": [
+      "state",
+      "local"
+     ],
+     "approver": "Board of Directors"
+    }
+   ],
+   "local_rules": [
+    {
+     "id": "policy:swb-small",
+     "topic": "amount",
+     "text": "Under $10,000 in total, one-time supplies or services need no competitive quotes.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Nonrecurring supplies or services, aggregate dollar amount that does not exceed $9,999.00",
+     "cite": null,
+     "url": "https://council.nola.gov/getattachment/Committees/Public-Works-Sanitation-and-Environment-Committee/Procurement-Procedures-Manual.pdf/?lang=en-US",
+     "read": "checked"
+    },
+    {
+     "id": "policy:swb-coop",
+     "topic": "contract",
+     "text": "The board can buy jointly with other governments, or use another Louisiana public entity's contract when the vendor agrees.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Allows joint buying with other political subdivisions, or using another Louisiana public entity's contract when the vendor agrees.",
+     "cite": null,
+     "url": "https://council.nola.gov/getattachment/Committees/Public-Works-Sanitation-and-Environment-Committee/Procurement-Procedures-Manual.pdf/?lang=en-US",
+     "read": "once"
+    },
+    {
+     "id": "policy:swb-quotes",
+     "topic": "amount",
+     "text": "From $10,000, the board gets at least three quotes: up to $30,000 for goods, $50,000 for nonprofessional services and $250,000 for construction.",
+     "from": 10000,
+     "above": false,
+     "quotes": 3,
+     "approver": null,
+     "quote": "solicit at least three (3) quotes.",
+     "cite": null,
+     "url": "https://council.nola.gov/getattachment/Committees/Public-Works-Sanitation-and-Environment-Committee/Procurement-Procedures-Manual.pdf/?lang=en-US",
+     "read": "checked"
+    },
+    {
+     "id": "policy:swb-formal",
+     "topic": "amount",
+     "text": "Over $30,000, goods need sealed bids. The line is $50,000 for nonprofessional services and $250,000 for construction.",
+     "from": 30000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "Sealed bids are required for goods over $30,000, non-professional services over $50,000 and construction over $250,000.",
+     "cite": null,
+     "url": "https://council.nola.gov/getattachment/Committees/Public-Works-Sanitation-and-Environment-Committee/Procurement-Procedures-Manual.pdf/?lang=en-US",
+     "read": "once"
+    },
+    {
+     "id": "policy:swb-board",
+     "topic": "approve",
+     "text": "The Board votes on awards over $1 million.",
+     "from": 1000000,
+     "above": true,
+     "quotes": null,
+     "approver": "Board of Directors",
+     "quote": "the SWBNO Board will vote on whether to approve the award via ratification of the Superintendent’s Report.",
+     "cite": null,
+     "url": "https://council.nola.gov/getattachment/Committees/Public-Works-Sanitation-and-Environment-Committee/Procurement-Procedures-Manual.pdf/?lang=en-US",
+     "read": "checked"
+    }
+   ],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 131347",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Sewerage and Water Board of New Orleans Procurement Procedures Manual",
+     "url": "https://council.nola.gov/getattachment/Committees/Public-Works-Sanitation-and-Environment-Committee/Procurement-Procedures-Manual.pdf/?lang=en-US",
+     "dated": null,
+     "saved_as": "research/documents/new-orleans/sewerage-and-water-board-of-new-orleans-procurement-procedures-manual.pdf",
+     "read": "checked"
+    }
+   ],
+   "waiting": null,
+   "notes": [
+    "The copy on the City Council's site has no dates, so it may be a draft."
+   ],
+   "missing": [
+    "The manual's chapter on joint buying."
+   ],
+   "law": {
+    "as": "LA special_district",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  },
+  {
+   "id": "gov_la_new-orleans-regional-transit-authority",
+   "name": "New Orleans Regional Transit Authority",
+   "also_called": [],
+   "jurisdiction": {
+    "state": "LA",
+    "kind": "special_district",
+    "county": "Orleans",
+    "metro": "New Orleans",
+    "people": null
+   },
+   "local": {
+    "status": "not_found",
+    "read_on": null,
+    "looked_on": "2026-12-25",
+    "found": "No purchasing rules with dollar limits were found for the authority."
+   },
+   "limits": null,
+   "local_rules": [],
+   "disagreements": [],
+   "coops": [
+    {
+     "name": "Sourcewell",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the Sourcewell participating agency list, member 229856",
+       "url": "https://www.sourcewell-mn.gov/become-member/search",
+       "as_of": "2026-11-13"
+      }
+     }
+    },
+    {
+     "name": "HGACBuy",
+     "facts": {
+      "listed": {
+       "status": "yes",
+       "proof": "Named on the HGACBuy member list",
+       "url": "https://www.hgacbuy.org",
+       "as_of": "2026-11-13"
+      }
+     }
+    }
+   ],
+   "contracts": {
+    "on_file": [],
+    "past_end_date": 0,
+    "caution": "The agency's contracts haven't been looked for, so an empty list doesn't mean it has none."
+   },
+   "documents": [
+    {
+     "label": "Its purchasing page",
+     "url": "https://www.norta.com/getattachment/41c19a02-e181-42a4-8c63-e34efde7586e/RFP-2026-003-Community-Outreach-Engagement.pdf",
+     "dated": null,
+     "saved_as": "research/documents/new-orleans/new-orleans-regional-transit-authority-rfp-2026-003-community-outreach.pdf",
+     "read": "not_opened"
+    }
+   ],
+   "waiting": null,
+   "notes": [],
+   "missing": [
+    "New Orleans Regional Transit Authority's purchasing page. No purchasing rules with dollar limits were found for the authority.",
+    "Purchasing policy or manual",
+    "The law that set it up, and its board's rules",
+    "Who can sign and approve, by amount",
+    "The vote or agreement to use each co-op",
+    "Rules for spending federal grants",
+    "Purchasing card policy"
+   ],
+   "law": {
+    "as": "LA special_district",
+    "state": {
+     "more": [],
+     "not": []
+    },
+    "federal": {
+     "more": [],
+     "not": []
+    }
+   }
+  }
+ ]
+}

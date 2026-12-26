@@ -23511,6 +23511,332 @@
    "asks": "County law asks for sealed proposals above the council's amounts and doesn't mention the council's quotes step itself, so Agora takes the careful reading. The county's own ordinances can be stricter; none has been read. Work on the Sussex County courthouse has its own $5,000 limit (9 Del. C. 6109)."
   },
   {
+   "id": "des-small",
+   "state": "DE",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "small",
+   "name": "State agency purchases under $50,000",
+   "covers": "A Delaware state agency can buy goods and ordinary services on the open market under $50,000.",
+   "things": [],
+   "min": null,
+   "max": 49999.99,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Only where no state contract covers the item.",
+     "quote": "open market purchases are only permitted for goods and services not already under contract",
+     "cite": "Chapter 5, section 5.3"
+    }
+   ],
+   "limits": [
+    {
+     "text": "The amount counts everything of the kind the agency buys in a year.",
+     "quote": "the threshold is a yearly cumulative limit",
+     "cite": "Section 5.3.1"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "Less than $50,000 Open Market Purchase",
+   "cite": "Section 5.3.1",
+   "source": {
+    "label": "Delaware Budget and Accounting Manual, chapter 5, version 6.6",
+    "url": "https://budget.delaware.gov/accounting-manual/documents/chapter05.pdf?ver=1105",
+    "dated": "Version 6.6"
+   },
+   "asks": null
+  },
+  {
+   "id": "des-quotes",
+   "state": "DE",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "small",
+   "name": "State agency purchases from $50,000 to $100,000, on three quotes",
+   "covers": "From $50,000 and under $100,000, a Delaware state agency gets three written quotes.",
+   "things": [],
+   "min": 49999.99,
+   "max": 99999.99,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Only where no state contract covers the item.",
+     "quote": "open market purchases are only permitted for goods and services not already under contract",
+     "cite": "Chapter 5, section 5.3"
+    }
+   ],
+   "limits": [
+    {
+     "text": "The amount counts everything of the kind the agency buys in a year.",
+     "quote": "the threshold is a yearly cumulative limit",
+     "cite": "Section 5.3.1"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "$50,000 - $99,999.99 3 Written Quotes",
+   "cite": "Section 5.3.1",
+   "source": {
+    "label": "Delaware Budget and Accounting Manual, chapter 5, version 6.6",
+    "url": "https://budget.delaware.gov/accounting-manual/documents/chapter05.pdf?ver=1105",
+    "dated": "Version 6.6"
+   },
+   "asks": null
+  },
+  {
+   "id": "des-works",
+   "state": "DE",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "small",
+   "name": "State agency building work under $150,000",
+   "covers": "A Delaware state agency can have public works done without bids under $150,000.",
+   "things": [
+    "construction",
+    "building repairs",
+    "renovation",
+    "roof replacement",
+    "paving",
+    "remodeling"
+   ],
+   "min": null,
+   "max": 149999.99,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "The amount is for each contract.",
+     "quote": "on a contract by contract basis",
+     "cite": "Section 5.3.2"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "Less than $150,000 Open Market Purchase",
+   "cite": "Section 5.3.2",
+   "source": {
+    "label": "Delaware Budget and Accounting Manual, chapter 5, version 6.6",
+    "url": "https://budget.delaware.gov/accounting-manual/documents/chapter05.pdf?ver=1105",
+    "dated": "Version 6.6"
+   },
+   "asks": null
+  },
+  {
+   "id": "des-works-quotes",
+   "state": "DE",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "small",
+   "name": "State agency building work from $150,000 to $250,000, on three letter bids",
+   "covers": "From $150,000 and under $250,000, a Delaware state agency gets three letter bids for public works.",
+   "things": [
+    "construction",
+    "building repairs",
+    "renovation",
+    "roof replacement",
+    "paving",
+    "remodeling"
+   ],
+   "min": 149999.99,
+   "max": 249999.99,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "The amount is for each contract.",
+     "quote": "on a contract by contract basis",
+     "cite": "Section 5.3.2"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "$150,000 - $249,999.99 3 Letter Bids",
+   "cite": "Section 5.3.2",
+   "source": {
+    "label": "Delaware Budget and Accounting Manual, chapter 5, version 6.6",
+    "url": "https://budget.delaware.gov/accounting-manual/documents/chapter05.pdf?ver=1105",
+    "dated": "Version 6.6"
+   },
+   "asks": null
+  },
+  {
+   "id": "des-professional",
+   "state": "DE",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "professional",
+   "name": "State agency professional services under $100,000",
+   "covers": "A Delaware state agency can hire engineers, lawyers and other professionals without a competition under $100,000.",
+   "things": [
+    "engineers",
+    "engineering",
+    "architects",
+    "lawyers",
+    "attorneys",
+    "legal services",
+    "consulting"
+   ],
+   "min": null,
+   "max": 99999.99,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Less than $100,000 Open Market",
+   "cite": "Section 5.3.3",
+   "source": {
+    "label": "Delaware Budget and Accounting Manual, chapter 5, version 6.6",
+    "url": "https://budget.delaware.gov/accounting-manual/documents/chapter05.pdf?ver=1105",
+    "dated": "Version 6.6"
+   },
+   "asks": null
+  },
+  {
+   "id": "des-professional-quotes",
+   "state": "DE",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "professional",
+   "name": "State agency professional services from $100,000 to $150,000, on three quotes",
+   "covers": "From $100,000 and under $150,000, a Delaware state agency gets three letter bids for professional services.",
+   "things": [
+    "engineers",
+    "engineering",
+    "architects",
+    "lawyers",
+    "attorneys",
+    "legal services",
+    "consulting"
+   ],
+   "min": 99999.99,
+   "max": 149999.99,
+   "only": null,
+   "conditions": [
+    {
+     "text": "One of the three has to be sought from a certified diverse vendor.",
+     "quote": "Not less than one quote must be sought from a Certified Diverse vendor",
+     "cite": "Three-Quote Guidance, 1"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "$100,000 - $149,999.99 – 3 Letter Bids",
+   "cite": "New Thresholds for Professional Services Procurement",
+   "source": {
+    "label": "Delaware Office of Management and Budget, three-quote process for professional services",
+    "url": "https://mymarketplace.delaware.gov/documents/pro-services-three-quote-guidance.pdf",
+    "dated": "July 1, 2024"
+   },
+   "asks": null
+  },
+  {
+   "id": "des-used",
+   "state": "DE",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "exempt",
+   "name": "Used equipment for a state agency",
+   "covers": "A Delaware state agency can ask the budget director to approve used equipment by letter from $5,000.",
+   "things": [
+    "used equipment"
+   ],
+   "min": 4999.99,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "At $10,000 or more, the item is presented to the budget director.",
+     "quote": "All items costing $10,000 or more must be presented to the OMB Director for approval.",
+     "cite": "Section 5.7"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "must be requested by letter to the OMB Director",
+   "cite": "Section 5.7",
+   "source": {
+    "label": "Delaware Budget and Accounting Manual, chapter 5, version 6.6",
+    "url": "https://budget.delaware.gov/accounting-manual/documents/chapter05.pdf?ver=1105",
+    "dated": "Version 6.6"
+   },
+   "asks": null
+  },
+  {
+   "id": "des-sole",
+   "state": "DE",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "sole_source",
+   "name": "Only one supplier for a state agency",
+   "covers": "A Delaware state agency can skip the competition when its head finds in writing that only one source exists.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The agency looks at cost or prices before it signs.",
+     "quote": "The agency shall examine cost or pricing data prior to an award under this subsection.",
+     "cite": "Section 5.4(2)"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "determines in writing there is only one source for the required contract",
+   "cite": "Section 5.4(2), on 29 Del. C. § 6904(i)",
+   "source": {
+    "label": "Delaware Budget and Accounting Manual, chapter 5, version 6.6",
+    "url": "https://budget.delaware.gov/accounting-manual/documents/chapter05.pdf?ver=1105",
+    "dated": "Version 6.6"
+   },
+   "asks": null
+  },
+  {
+   "id": "des-emergency",
+   "state": "DE",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "emergency",
+   "name": "State agency emergencies",
+   "covers": "A Delaware agency head can declare an emergency and buy without the normal steps.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [
+    {
+     "text": "It ends when the emergency does.",
+     "quote": "may not extend beyond the expiration of the emergency itself",
+     "cite": "Section 5.4(1)"
+    }
+   ],
+   "approver": null,
+   "papers": [],
+   "quote": "The agency head may determine an emergency condition exists",
+   "cite": "Section 5.4(1), on 29 Del. C. § 6907",
+   "source": {
+    "label": "Delaware Budget and Accounting Manual, chapter 5, version 6.6",
+    "url": "https://budget.delaware.gov/accounting-manual/documents/chapter05.pdf?ver=1105",
+    "dated": "Version 6.6"
+   },
+   "asks": null
+  },
+  {
    "id": "fl-small-works",
    "state": "FL",
    "gov": null,
@@ -37484,6 +37810,84 @@
    "asks": null
   },
   {
+   "id": "mas-incidental",
+   "state": "MA",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "exempt",
+   "name": "Small one-time purchases by a state department",
+   "covers": "A Massachusetts state department can buy without a competition when the total stays under the state’s incidental amount. The regulation doesn’t print the amount.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": "Only below an amount this regulation doesn’t give",
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "does not exceed the minimum amount established by law, ANF or OSD",
+   "cite": "801 CMR 21.05(1)",
+   "source": {
+    "label": "Massachusetts procurement regulation, 801 CMR 21.00",
+    "url": "https://www.mass.gov/doc/801-cmr-21-procurement-of-commodities-or-services-including-human-and-social-services/download",
+    "dated": "As held, read December 26, 2026"
+   },
+   "asks": "Ask the state’s Operational Services Division for the incidental purchase amount."
+  },
+  {
+   "id": "mas-emergency",
+   "state": "MA",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "emergency",
+   "name": "State department emergencies",
+   "covers": "A Massachusetts state department can sign an emergency contract without a competition.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "only for the period necessary to cure the emergency",
+   "cite": "801 CMR 21.05(3)",
+   "source": {
+    "label": "Massachusetts procurement regulation, 801 CMR 21.00",
+    "url": "https://www.mass.gov/doc/801-cmr-21-procurement-of-commodities-or-services-including-human-and-social-services/download",
+    "dated": "As held, read December 26, 2026"
+   },
+   "asks": null
+  },
+  {
+   "id": "mas-coop",
+   "state": "MA",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "coop",
+   "name": "Buying together with other governments",
+   "covers": "A Massachusetts state department can buy goods or services together with others under a contract the state’s procurement office confirms.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "OSD shall confirm or identify which Contracts may be used by Departments",
+   "cite": "801 CMR 21.05(4)",
+   "source": {
+    "label": "Massachusetts procurement regulation, 801 CMR 21.00",
+    "url": "https://www.mass.gov/doc/801-cmr-21-procurement-of-commodities-or-services-including-human-and-social-services/download",
+    "dated": "As held, read December 26, 2026"
+   },
+   "asks": null
+  },
+  {
    "id": "mdk-small",
    "state": "MD",
    "gov": null,
@@ -38023,6 +38427,48 @@
     "label": "Maryland State Finance and Procurement Article, section 13-109",
     "url": "https://mgaleg.maryland.gov/2026RS/Statute_Web/gsf/13-109.pdf",
     "dated": "2026 session"
+   },
+   "asks": null
+  },
+  {
+   "id": "mds-coop",
+   "state": "MD",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "coop",
+   "name": "Co-op contracts and other governments’ contracts for a state agency",
+   "covers": "A Maryland state agency can use a co-op’s or another government’s contract when the state’s procurement office sponsors it.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "A contract used this way was awarded by competition.",
+     "quote": "For a Maryland State entity to piggyback on a contract, that contract must have been competitively awarded.",
+     "cite": "Agency ICPA process, definitions, C"
+    }
+   ],
+   "limits": [],
+   "approver": {
+    "text": "The state’s procurement office, which asks for at least three weeks",
+    "quote": "Allow a minimum of three weeks for DGS OSP to conduct its review and determination.",
+    "cite": "Agency ICPA process, A(3)"
+   },
+   "papers": [
+    {
+     "text": "A written determination, signed by the procurement officer and the agency’s head",
+     "quote": "signed by the Procurement Officer and the Agency Head or designee",
+     "cite": "Agency ICPA process, A(1)"
+    }
+   ],
+   "quote": "A State entity that received approval by the Sponsor to participate in an ICPA.",
+   "cite": "Agency ICPA process, definitions, F",
+   "source": {
+    "label": "Maryland Department of General Services, agency requests for shared purchasing agreements",
+    "url": "https://procurement.maryland.gov/wp-content/uploads/sites/12/2023/05/PP-Individual-Agency-Requests-for-ICPAs.v2-08.04.2023.pdf",
+    "dated": "August 4, 2023"
    },
    "asks": null
   },
@@ -50785,6 +51231,32 @@
    "asks": "The state adjusts the amounts every five years, next on July 1, 2030. The government's own resolution can set a lower one."
   },
   {
+   "id": "njs-coop",
+   "state": "NJ",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "coop",
+   "name": "Co-op contracts for a state agency",
+   "covers": "New Jersey’s purchasing division can use contracts with other states, or with a nationally recognized co-op, for state agencies.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "with a nationally recognized and accepted cooperative procurement entity in which other states participate, pursuant to the provisions of N.J.A.C. 17:12-1A.3",
+   "cite": "N.J.A.C. 17:12-1A.2(a)4",
+   "source": {
+    "label": "New Jersey state purchasing rules, N.J.A.C. 17:12",
+    "url": "https://nj.gov/treasury/purchase/pdf/NJAC1712.pdf",
+    "dated": "As held, read December 26, 2026"
+   },
+   "asks": null
+  },
+  {
    "id": "nm-small-direct",
    "state": "NM",
    "gov": null,
@@ -53481,6 +53953,102 @@
    },
    "how": "official",
    "asks": "The limits for goods and services in chapter 332 can still apply."
+  },
+  {
+   "id": "nvs-goods",
+   "state": "NV",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "small",
+   "name": "State agency goods under $5,000",
+   "covers": "A Nevada state agency buys goods under $5,000 by its own procedures.",
+   "things": [],
+   "min": null,
+   "max": 4999.99,
+   "only": null,
+   "conditions": [
+    {
+     "text": "A statewide contract comes first.",
+     "quote": "Is what you need on a Statewide Contract?",
+     "cite": "Solicitation flow chart"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Under$5k",
+   "cite": "Solicitation flow chart, goods",
+   "source": {
+    "label": "Nevada State Purchasing Division, solicitation flow chart",
+    "url": "https://www.purchasing.nv.gov/siteassets/content/toolbox/Solicitation-flow-chart.pdf",
+    "dated": "No date on it"
+   },
+   "asks": "The chart has no date. Confirm its amounts with the state’s Purchasing Division."
+  },
+  {
+   "id": "nvs-goods-quote",
+   "state": "NV",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "small",
+   "name": "State agency goods from $5,000 to $50,000, by informal quote",
+   "covers": "From $5,000 and under $50,000, a Nevada state agency sends a request and the state’s Purchasing Division gets informal quotes.",
+   "things": [],
+   "min": 4999.99,
+   "max": 49999.99,
+   "only": null,
+   "conditions": [
+    {
+     "text": "A statewide contract comes first.",
+     "quote": "Is what you need on a Statewide Contract?",
+     "cite": "Solicitation flow chart"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Under$50k",
+   "cite": "Solicitation flow chart, goods",
+   "source": {
+    "label": "Nevada State Purchasing Division, solicitation flow chart",
+    "url": "https://www.purchasing.nv.gov/siteassets/content/toolbox/Solicitation-flow-chart.pdf",
+    "dated": "No date on it"
+   },
+   "asks": "The chart has no date. Confirm its amounts with the state’s Purchasing Division."
+  },
+  {
+   "id": "nvs-services",
+   "state": "NV",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "small",
+   "name": "State agency services under $25,000 a year, informally",
+   "covers": "A Nevada state agency can ask for services informally under $25,000 in a fiscal year.",
+   "things": [],
+   "min": null,
+   "max": 24999.99,
+   "only": null,
+   "conditions": [
+    {
+     "text": "A statewide contract comes first.",
+     "quote": "Is what you need on a Statewide Contract?",
+     "cite": "Solicitation flow chart"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Under$25k",
+   "cite": "Solicitation flow chart, services",
+   "source": {
+    "label": "Nevada State Purchasing Division, solicitation flow chart",
+    "url": "https://www.purchasing.nv.gov/siteassets/content/toolbox/Solicitation-flow-chart.pdf",
+    "dated": "No date on it"
+   },
+   "asks": "The chart has no date. Confirm its amounts with the state’s Purchasing Division."
   },
   {
    "id": "ny-small-goods",
@@ -58344,6 +58912,64 @@
    "asks": "The law names the federal statutes, not GSA. Federal rules decide which schedules are open to local governments."
   },
   {
+   "id": "ors-small",
+   "state": "OR",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "small",
+   "name": "State agency purchases up to $25,000",
+   "covers": "An Oregon state agency can award a small contract directly up to $25,000.",
+   "things": [],
+   "min": null,
+   "max": 25000,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "an Authorized Agency may Award a Contract as a Small Procurement pursuant to ORS 279B.065",
+   "cite": "OAR 125-247-0265(1)",
+   "source": {
+    "label": "Oregon Department of Administrative Services, public contracting rules, OAR chapter 125",
+    "url": "https://www.oregon.gov/das/Financial/Documents/125-055_thru_249_Public-Contracting-Perm-Rules-Effect-010124.pdf",
+    "dated": "January 1, 2024"
+   },
+   "asks": "The rule on file is a marked-up copy that shows the old $10,000 figure beside the new one. The law, ORS 279B.065, says $25,000."
+  },
+  {
+   "id": "ors-quotes",
+   "state": "OR",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "small",
+   "name": "State agency purchases from $25,000 to $250,000, on three offers",
+   "covers": "Over $25,000 and up to $250,000, an Oregon state agency looks for at least three offers instead of taking sealed bids.",
+   "things": [],
+   "min": 25000,
+   "max": 250000,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The notice goes on OregonBuys.",
+     "quote": "The Agency must post on OregonBuys",
+     "cite": "OAR 125-247-0270(2)(e)"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "a notice that it is seeking at least three Offers",
+   "cite": "OAR 125-247-0270(2)(e)",
+   "source": {
+    "label": "Oregon Department of Administrative Services, public contracting rules, OAR chapter 125",
+    "url": "https://www.oregon.gov/das/Financial/Documents/125-055_thru_249_Public-Contracting-Perm-Rules-Effect-010124.pdf",
+    "dated": "January 1, 2024"
+   },
+   "asks": null
+  },
+  {
    "id": "pa-coop",
    "state": "PA",
    "gov": null,
@@ -60001,6 +60627,58 @@
     "label": "Pennsylvania Procurement Handbook, part I, chapter 7",
     "url": "https://www.pa.gov/content/dam/copapwp-pagov/en/dgs/documents/documents/procurement-forms/handbook/pt1/pt%20i%20ch%2007%20thresholds%20and%20delegations.pdf",
     "dated": "July 2024"
+   },
+   "asks": null
+  },
+  {
+   "id": "pas-coop",
+   "state": "PA",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "coop",
+   "name": "Co-op contracts for a state agency",
+   "covers": "A Pennsylvania state agency can use a contract set up by another state, a local government or the federal government.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "The contract lets agencies from other states use it.",
+     "quote": "The cooperative purchasing agreement allows states or state agencies from another state to utilize the contract.",
+     "cite": "Chapter 28, A(1)"
+    },
+    {
+     "text": "The government that awarded it followed its own rules.",
+     "quote": "complied with its statutory and regulatory requirements in awarding the agreement to the contractor",
+     "cite": "Chapter 28, A(2)"
+    },
+    {
+     "text": "No state contract covers the item, or the agency can justify why it doesn’t fit.",
+     "quote": "There is no existing requirements contract for the materials or services",
+     "cite": "Chapter 28, A(3)"
+    }
+   ],
+   "limits": [],
+   "approver": {
+    "text": "The Department of General Services",
+    "quote": "must be presented to and approved by the DGS, Bureau of Procurement (BOP)",
+    "cite": "Chapter 28, B(3)(a)"
+   },
+   "papers": [
+    {
+     "text": "Form BOP-005, at any price",
+     "quote": "Form BOP-005 must be completed for all purchases via a cooperative purchasing agreement, regardless of dollar value",
+     "cite": "Chapter 28, B(3)(a)"
+    }
+   ],
+   "quote": "Commonwealth agencies are authorized to procure from cooperative purchasing agreements, through a cooperative purchasing program",
+   "cite": "Procurement Handbook, part I, chapter 28, A",
+   "source": {
+    "label": "Pennsylvania Procurement Handbook, part I, chapter 28",
+    "url": "https://www.pa.gov/content/dam/copapwp-pagov/en/dgs/documents/documents/procurement-forms/handbook/pt1/pt%20i%20ch%2028%20cooperative%20purchasing%20including%20purchasing%20from%20gsa%20schedule%20contract.pdf",
+    "dated": "March 15, 2024"
    },
    "asks": null
   },
@@ -79533,6 +80211,96 @@
     "dated": "Read December 26, 2026"
    },
    "how": "official",
+   "asks": null
+  },
+  {
+   "id": "wys-small",
+   "state": "WY",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "small",
+   "name": "State agency supplies up to $2,500",
+   "covers": "A Wyoming state agency can buy supplies up to $2,500 by its small purchase rules, with no bids and no approval from the state’s administration department.",
+   "things": [],
+   "min": null,
+   "max": 2500,
+   "only": null,
+   "conditions": [],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "which authorize agencies to procure supplies not exceeding two thousand five hundred dollars ($2,500.00)",
+   "cite": "W.S. 9-2-3204(b)(iv)(E)",
+   "source": {
+    "label": "Wyoming Statutes, title 9",
+    "url": "https://wyoleg.gov/statutes/compress/title09.pdf",
+    "dated": "Read December 26, 2026"
+   },
+   "asks": "The department can set a higher amount, up to $15,000. Ask the state’s Procurement Section what it is now."
+  },
+  {
+   "id": "wys-informal",
+   "state": "WY",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "small",
+   "name": "State agency purchases up to $15,000, without sealed bids",
+   "covers": "The law asks a Wyoming state agency for sealed bids only over $15,000. Under that, the state’s own rules say how many quotes it takes.",
+   "things": [],
+   "min": 2500,
+   "max": 15000,
+   "only": null,
+   "conditions": [
+    {
+     "text": "A service contract over $1,500 is approved by the agency’s head or someone they name.",
+     "quote": "exceeding one thousand five hundred dollars ($1,500.00), but not to exceed fifteen thousand dollars ($15,000.00), require the approval of the principal representative",
+     "cite": "W.S. 9-2-3204(b)(iv)(D)(I)"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "in excess of fifteen thousand dollars ($15,000.00) shall be made by competitive sealed bidding",
+   "cite": "W.S. 9-2-3204(b)(iv)(A)",
+   "source": {
+    "label": "Wyoming Statutes, title 9",
+    "url": "https://wyoleg.gov/statutes/compress/title09.pdf",
+    "dated": "Read December 26, 2026"
+   },
+   "asks": "A 2019 state paper describes three quotes for products from $2,500 to $7,500. The law’s line has moved to $15,000 since, so ask the Procurement Section for the steps in force."
+  },
+  {
+   "id": "wys-elected",
+   "state": "WY",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "special",
+   "name": "An elected state official’s own office, up to $25,000",
+   "covers": "A Wyoming elected state official can negotiate a contract for their office up to $25,000 without the department’s approval.",
+   "things": [],
+   "min": null,
+   "max": 25000,
+   "only": "Only an elected state official’s own office",
+   "conditions": [
+    {
+     "text": "The official decides that sealed bids aren’t feasible or practical.",
+     "quote": "determines that the use of competitive sealed bidding is not feasible or practical",
+     "cite": "W.S. 9-2-3204(b)(iv)(B)"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "An elected state official may contract for supplies or services for his office by competitive negotiation without department approval",
+   "cite": "W.S. 9-2-3204(b)(iv)(B)",
+   "source": {
+    "label": "Wyoming Statutes, title 9",
+    "url": "https://wyoleg.gov/statutes/compress/title09.pdf",
+    "dated": "Read December 26, 2026"
+   },
    "asks": null
   }
  ],

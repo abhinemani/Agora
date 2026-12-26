@@ -98,6 +98,8 @@
   },
     {"state": "WI", "gov": null, "entity": "state_agency", "rules": ["extra:wix-cba", "extra:wix-cba-code"], "says": "The state's 2026 desk guide has an agency compare costs for a service over $50,000 a year. The administrative code, last changed in 2006, says $25,000.", "uses": "Agora shows both and settles neither."},
     {"state": "MD", "gov": null, "entity": "state_agency", "rules": ["route:mds-small"], "says": "Maryland's 2026 law sets the small procurement limit at $100,000. The state's procurement manual of December 2022 says $50,000.", "uses": "Agora uses the law, which is newer."},
-    {"state": "AK", "gov": null, "entity": "state_agency", "rules": ["route:aks-small"], "says": "Alaska's 2024 matrix and its manual let a state agency buy without quotes up to $25,000. The copy of the state's regulations on file, from 2014, says $10,000.", "uses": "Agora uses the newer figure and says to check it."}
+    {"state": "AK", "gov": null, "entity": "state_agency", "rules": ["route:aks-small"], "says": "Alaska's 2024 matrix and its manual let a state agency buy without quotes up to $25,000. The copy of the state's regulations on file, from 2014, says $10,000.", "uses": "Agora uses the newer figure and says to check it."},
+    {"state": "WY", "gov": null, "entity": "state_agency", "rules": ["route:wys-informal"], "says": "Wyoming's law asks a state agency for sealed bids over $15,000. A 2019 state paper describes the older line of $7,500, with three quotes for products above $2,500.", "uses": "Agora uses the law, which is newer, and says to ask how many quotes the state wants now."},
+    {"state": "OK", "gov": null, "entity": "state_agency", "rules": ["route:oks-certified", "extra:okx-paused"], "says": "Oklahoma's law lets the state raise an agency's own limit to $250,000. Its purchasing manual says that has stopped for now, under Executive Order 2023-04.", "uses": "Agora shows both and settles neither."}
  ]
 }

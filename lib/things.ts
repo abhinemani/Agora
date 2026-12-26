@@ -8,3 +8,5 @@ export const thingOf = (item: string) => item.trim().split(/\s+(?:for|from|with|
 
 export type ThingKind = "building" | "service" | "goods";
 export const kindOfThing = (item: string): ThingKind => (BUILDING.test(item) ? "building" : WORK.test(thingOf(item)) ? "service" : "goods");
+/** A general rule that says it reaches building work too. */
+export const COVERS_WORK = /construct|repair|public work|improvement/i;

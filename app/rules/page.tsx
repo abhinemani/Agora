@@ -6,6 +6,7 @@ import { redirect } from "next/navigation";
 import { AskRules } from "@/components/AskRules";
 import { deepStates, localGovs, routesOf } from "@/lib/buy-routes";
 import { allStateRules } from "@/lib/state-rules";
+import { asKind } from "@/lib/route-words";
 import { coopWord } from "@/lib/state-words";
 
 export const metadata: Metadata = {
@@ -21,16 +22,16 @@ export default async function RulesPage({ searchParams }: { searchParams: Search
   const q = await searchParams;
   const states = allStateRules().sort((a, b) => a.state.localeCompare(b.state));
   const to = states.find((s) => s.code.toLowerCase() === one(q.state).toLowerCase());
-  if (to) redirect(`/rules/${to.code.toLowerCase()}?${new URLSearchParams({ item: one(q.item), cost: one(q.cost) })}`);
+  if (to) redirect(`/rules/${to.code.toLowerCase()}?${new URLSearchParams({ item: one(q.item), cost: one(q.cost), as: asKind(one(q.as)) })}`);
   const read = deepStates();
   const deep = read.filter((s) => localGovs(s).some((g) => routesOf(s, g.agency).length));
   return (
     <div className="mx-auto max-w-5xl space-y-9 pb-12">
       <header>
         <h1 className="font-heading text-heading-xl font-bold leading-tight text-ink">Can we buy it?</h1>
-        <p className="mt-2 max-w-[62ch] text-body-md text-base-darker">Most things a government needs can be bought without running a bid. The rules say which, and how. Pick a state, then the city or county.</p>
+        <p className="mt-2 max-w-[62ch] text-body-md text-base-darker">Most things a government needs can be bought without running a bid. The rules say which, and how. Pick a state, then who is buying: school districts often have a law of their own.</p>
       </header>
-      <AskRules action="/rules" who="we" item="" cost="" states={states} />
+      <AskRules action="/rules" who="we" item="" cost="" kind="city" states={states} />
       {deep.length > 0 && (
         <section>
           <h2 className="font-heading text-heading-lg font-bold text-ink">Read down to the city and county</h2>

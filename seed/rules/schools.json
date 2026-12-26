@@ -1,0 +1,506 @@
+{
+ "about": "State laws whose own words reach school districts. Each entry covers the statewide records whose citation begins with one of cites; drops are `only` texts that say nothing against a school district, and nots are records left out. Written by scripts/import-routes.ts, read by lib/school-reach.ts.",
+ "laws": [
+  {
+   "state": "AL",
+   "cites": [
+    "Ala. Code § 39-2-2"
+   ],
+   "text": "School law sends public works to the same title other governments follow.",
+   "quote": "With the exception of contracts for public works whose competitive bidding requirements are governed exclusively by Title 39",
+   "cite": "Ala. Code § 16-13B-1(a)(1)",
+   "source": {
+    "label": "Code of Alabama, title 16, chapter 13B, as published by the legislature",
+    "url": "https://alaleg.gov/code-of-alabama?section=16-13B-1",
+    "dated": "Read December 26, 2026"
+   },
+   "drops": [],
+   "nots": []
+  },
+  {
+   "state": "AZ",
+   "cites": [
+    "A.R.S. 41-2632"
+   ],
+   "text": "The law counts school districts among those that can sign these agreements.",
+   "quote": "school districts, or both, may enter into an agreement with a public procurement unit pursuant to this section",
+   "cite": "A.R.S. 41-2632(B)",
+   "source": {
+    "label": "Arizona Revised Statutes 41-2632, as published by the legislature",
+    "url": "https://www.azleg.gov/ars/41/02632.htm",
+    "dated": "Read December 26, 2026"
+   },
+   "drops": [],
+   "nots": []
+  },
+  {
+   "state": "CA",
+   "cites": [
+    "Gov. Code 4526"
+   ],
+   "text": "School law leaves out professional services, and this section says how they are chosen.",
+   "quote": "This section shall not apply to professional services or advice, insurance services",
+   "cite": "Pub. Contract Code 20111(d)",
+   "source": {
+    "label": "California Public Contract Code 20111, from the legislature’s published database",
+    "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=PCC&sectionNum=20111.",
+    "dated": "Text in force January 1, 2027, read December 26, 2026"
+   },
+   "drops": [],
+   "nots": []
+  },
+  {
+   "state": "DE",
+   "cites": [
+    "29 Del. C. 69"
+   ],
+   "text": "The law counts school districts as agencies, though not among those that must use the state’s central contracts.",
+   "quote": "“Covered agency” means any agency except school districts",
+   "cite": "29 Del. C. 6902(6)",
+   "source": {
+    "label": "Delaware Code, title 29, chapter 69, subchapter I, as published by the state",
+    "url": "https://delcode.delaware.gov/title29/c069/sc01/index.html",
+    "dated": "Read December 26, 2026"
+   },
+   "drops": [],
+   "nots": []
+  },
+  {
+   "state": "HI",
+   "cites": [
+    "Haw. Rev. Stat. 103D-"
+   ],
+   "text": "The law counts the Department of Education, which runs the public schools, among the agencies it covers.",
+   "quote": "other goods purchased by the department of education",
+   "cite": "Haw. Rev. Stat. 103D-102(b)(4)(L)",
+   "source": {
+    "label": "Hawaii Revised Statutes 103D-102, as published by the legislature",
+    "url": "https://data.capitol.hawaii.gov/hrscurrent/Vol02_Ch0046-0115/HRS0103D/HRS_0103D-0102.htm",
+    "dated": "Read December 26, 2026"
+   },
+   "drops": [],
+   "nots": []
+  },
+  {
+   "state": "IA",
+   "cites": [
+    "Iowa Code 26."
+   ],
+   "text": "The law counts public school corporations as governments it covers.",
+   "quote": "political subdivisions of the state, public school corporations, and all officers",
+   "cite": "Iowa Code 26.2(2)",
+   "source": {
+    "label": "Iowa Code 2027, chapter 26, as published by the state",
+    "url": "https://www.legis.iowa.gov/docs/code/26.pdf",
+    "dated": "Iowa Code 2027 edition, read December 26, 2026"
+   },
+   "drops": [],
+   "nots": []
+  },
+  {
+   "state": "ID",
+   "cites": [
+    "Idaho Code 67-28"
+   ],
+   "text": "School law sends district contracts to the same chapter other governments follow.",
+   "quote": "such contract shall be executed in accordance with the provisions of chapter 28, title 67, Idaho Code",
+   "cite": "Idaho Code 33-601(2)",
+   "source": {
+    "label": "Idaho Code 33-601, as published by the legislature",
+    "url": "https://legislature.idaho.gov/statutesrules/idstat/Title33/T33CH6/SECT33-601/",
+    "dated": "Read December 26, 2026"
+   },
+   "drops": [],
+   "nots": []
+  },
+  {
+   "state": "IN",
+   "cites": [
+    "IC 5-22-"
+   ],
+   "text": "The law counts a school corporation as a purchasing agency under it.",
+   "quote": "a purchasing agency that is a public school (as defined in IC 20-18-2-15) or school corporation",
+   "cite": "IC 5-22-8-1.5(a)",
+   "source": {
+    "label": "Indiana Code 2026, title 5, article 22, as published by the state",
+    "url": "https://iga.in.gov/ic/2026/Title_5.pdf",
+    "dated": "2026"
+   },
+   "drops": [],
+   "nots": []
+  },
+  {
+   "state": "KY",
+   "cites": [
+    "KRS 424.260"
+   ],
+   "text": "The law counts a local school district as bound by it.",
+   "quote": "Nothing in this statute shall limit or restrict the ability of a local school district to acquire supplies and equipment outside of the bidding procedure if",
+   "cite": "KRS 424.260(3)(a)",
+   "source": {
+    "label": "Kentucky Revised Statutes 424.260, as published by the legislature",
+    "url": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=57560",
+    "dated": "Read December 26, 2026"
+   },
+   "drops": [],
+   "nots": []
+  },
+  {
+   "state": "LA",
+   "cites": [
+    "La. R.S. 38:2211",
+    "La. R.S. 38:2212"
+   ],
+   "text": "The law counts a public school board as a public entity it covers.",
+   "quote": "any public housing authority, public school board, or any public officer",
+   "cite": "La. R.S. 38:2211(A)(12)",
+   "source": {
+    "label": "Louisiana Revised Statutes 38:2211, as published by the legislature",
+    "url": "https://legis.la.gov/legis/Law.aspx?d=94915",
+    "dated": "Read December 26, 2026"
+   },
+   "drops": [],
+   "nots": []
+  },
+  {
+   "state": "MA",
+   "cites": [
+    "G.L. c. 30B"
+   ],
+   "text": "The law counts a regional school district as a governmental body, and gives school districts limits of their own.",
+   "quote": "a city, town, district, regional school district, county",
+   "cite": "G.L. c. 30B, s. 2",
+   "source": {
+    "label": "Massachusetts General Laws, chapter 30B, section 2, as published by the legislature",
+    "url": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleIII/Chapter30B/Section2",
+    "dated": "Read December 26, 2026"
+   },
+   "drops": [],
+   "nots": [
+    "ma-small-1",
+    "ma-small-2",
+    "ma-building-1",
+    "ma-building-2",
+    "ma-works-1",
+    "ma-works-2"
+   ]
+  },
+  {
+   "state": "MN",
+   "cites": [
+    "Minn. Stat. 471.345"
+   ],
+   "text": "The law counts a school district as a municipality.",
+   "quote": "\"municipality\" means a county, town, city, school district or other municipal corporation",
+   "cite": "Minn. Stat. 471.345, subd. 1",
+   "source": {
+    "label": "Minnesota Statutes 471.345, as published by the Revisor of Statutes",
+    "url": "https://www.revisor.mn.gov/statutes/cite/471.345",
+    "dated": "Read December 26, 2026"
+   },
+   "drops": [],
+   "nots": []
+  },
+  {
+   "state": "MS",
+   "cites": [
+    "Miss. Code § 31-7-"
+   ],
+   "text": "The law counts the governing board of every school district as a governing authority.",
+   "quote": "governing boards of all school districts",
+   "cite": "Miss. Code § 31-7-1(b)",
+   "source": {
+    "label": "Mississippi Code, title 31, chapter 7, as reprinted in House Bill 579 of 2026",
+    "url": "https://billstatus.ls.state.ms.us/documents/2026/pdf/HB/0500-0599/HB0579IN.pdf",
+    "dated": "January 2026. The bill, which only reprinted current law, died"
+   },
+   "drops": [],
+   "nots": []
+  },
+  {
+   "state": "NC",
+   "cites": [
+    "N.C. Gen. Stat. § 143-129",
+    "N.C. Gen. Stat. § 143-131",
+    "N.C. Gen. Stat. § 143-135"
+   ],
+   "text": "School law sends these purchases to the same article cities and counties follow.",
+   "quote": "these purchases shall be made in accordance with Article 8 of Chapter 143 of the General Statutes",
+   "cite": "N.C. Gen. Stat. § 115C-522(a)",
+   "source": {
+    "label": "North Carolina General Statutes 115C-522, as published by the General Assembly",
+    "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_115C/GS_115C-522.html",
+    "dated": "Read December 26, 2026"
+   },
+   "drops": [],
+   "nots": []
+  },
+  {
+   "state": "ND",
+   "cites": [
+    "N.D.C.C. 48-01.2"
+   ],
+   "text": "The law counts a school district as a political subdivision.",
+   "quote": "\"Political subdivision\" means a county, township, park district, school district, city",
+   "cite": "N.D.C.C. 48-01.2-01(20)",
+   "source": {
+    "label": "North Dakota Century Code, chapter 48-01.2, as published by the legislature",
+    "url": "https://ndlegis.gov/cencode/t48c01-2.pdf",
+    "dated": "Read December 26, 2026"
+   },
+   "drops": [],
+   "nots": []
+  },
+  {
+   "state": "NM",
+   "cites": [
+    "NMSA 1978, § 13-1-"
+   ],
+   "text": "The law counts school districts and local school boards as local public bodies.",
+   "quote": "school districts and local school boards and municipalities, except as exempted pursuant to the Procurement Code",
+   "cite": "NMSA 1978, § 13-1-67",
+   "source": {
+    "label": "New Mexico Statutes, chapter 13, article 1, as published by the state",
+    "url": "https://nmonesource.com/nmos/nmsa-unanno/en/item/18513/index.do",
+    "dated": "Read December 26, 2026"
+   },
+   "drops": [],
+   "nots": []
+  },
+  {
+   "state": "NV",
+   "cites": [
+    "NRS 332."
+   ],
+   "text": "The law counts school districts as local governments.",
+   "quote": "including counties, cities, towns, school districts and other districts",
+   "cite": "NRS 332.015(1)(a)",
+   "source": {
+    "label": "Nevada Revised Statutes, chapter 332, as published by the legislature",
+    "url": "https://www.leg.state.nv.us/nrs/nrs-332.html",
+    "dated": "Read December 26, 2026"
+   },
+   "drops": [],
+   "nots": []
+  },
+  {
+   "state": "NV",
+   "cites": [
+    "NRS 338."
+   ],
+   "text": "The law counts a school district as a public body.",
+   "quote": "“Public body” means the State, county, city, town, school district or any public agency",
+   "cite": "NRS 338.010",
+   "source": {
+    "label": "Nevada Revised Statutes, chapter 338, as published by the legislature",
+    "url": "https://www.leg.state.nv.us/nrs/nrs-338.html",
+    "dated": "Read December 26, 2026"
+   },
+   "drops": [],
+   "nots": []
+  },
+  {
+   "state": "NY",
+   "cites": [
+    "N.Y. General Municipal Law 10"
+   ],
+   "text": "The law counts a school district as a political subdivision.",
+   "quote": "\"Political subdivision\" means a municipal corporation, school district, district corporation and board of cooperative educational services",
+   "cite": "N.Y. General Municipal Law 100(1)",
+   "source": {
+    "label": "New York General Municipal Law 100, as published by the State Senate",
+    "url": "https://www.nysenate.gov/legislation/laws/GMU/100",
+    "dated": "Read December 26, 2026"
+   },
+   "drops": [],
+   "nots": []
+  },
+  {
+   "state": "OH",
+   "cites": [
+    "R.C. 125.04"
+   ],
+   "text": "The law counts a school district as a political subdivision.",
+   "quote": "\"Political subdivision\" means any county, township, municipal corporation, school district",
+   "cite": "R.C. 125.04(B)(1)(d)",
+   "source": {
+    "label": "Ohio Revised Code 125.04, as published by the state",
+    "url": "https://codes.ohio.gov/ohio-revised-code/section-125.04",
+    "dated": "Read December 26, 2026"
+   },
+   "drops": [],
+   "nots": []
+  },
+  {
+   "state": "OK",
+   "cites": [
+    "61 O.S. 102",
+    "61 O.S. 119",
+    "61 O.S. 121",
+    "61 O.S. 130"
+   ],
+   "text": "The law counts a school district as a public agency.",
+   "quote": "\"Public agency\" means the State of Oklahoma, and any county, city, town, school district or other political subdivision of the state",
+   "cite": "61 O.S. 102(5)",
+   "source": {
+    "label": "Oklahoma Statutes, title 61, as published by the legislature",
+    "url": "https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os61.pdf",
+    "dated": "Read December 26, 2026"
+   },
+   "drops": [],
+   "nots": []
+  },
+  {
+   "state": "OR",
+   "cites": [
+    "ORS 279A",
+    "ORS 279B",
+    "ORS 279C"
+   ],
+   "text": "The law counts school districts as local governments, through the state’s general definition.",
+   "quote": "“local government” means all cities, counties and local service districts located in this state",
+   "cite": "ORS 174.116(1)(a), with (2)(b)",
+   "source": {
+    "label": "Oregon Revised Statutes, chapter 174, as published by the legislature",
+    "url": "https://www.oregonlegislature.gov/bills_laws/ors/ors174.html",
+    "dated": "Read December 26, 2026"
+   },
+   "drops": [],
+   "nots": []
+  },
+  {
+   "state": "SC",
+   "cites": [
+    "S.C. Code § 11-35-48",
+    "S.C. Code § 11-35-53"
+   ],
+   "text": "The law counts school districts as political subdivisions.",
+   "quote": "\"Political subdivision\" means all counties, municipalities, school districts",
+   "cite": "S.C. Code § 11-35-310(24)",
+   "source": {
+    "label": "South Carolina Code, title 11, chapter 35, as published by the legislature",
+    "url": "https://www.scstatehouse.gov/code/t11c035.php",
+    "dated": "Read December 26, 2026"
+   },
+   "drops": [],
+   "nots": []
+  },
+  {
+   "state": "SD",
+   "cites": [
+    "SDCL 5-18A",
+    "SDCL 5-18B",
+    "SDCL 5-18C"
+   ],
+   "text": "School law sends these contracts to the same chapters other governments follow.",
+   "quote": "the school board shall let contracts in accordance with chapters 5-18A and 5-18B",
+   "cite": "SDCL 13-20-3",
+   "source": {
+    "label": "South Dakota Codified Laws, chapter 13-20, as published by the legislature",
+    "url": "https://sdlegislature.gov/api/Statutes/13-20.html?all=true",
+    "dated": "Read December 26, 2026"
+   },
+   "drops": [],
+   "nots": []
+  },
+  {
+   "state": "TX",
+   "cites": [
+    "Local Government Code 271.08",
+    "Local Government Code 271.10"
+   ],
+   "text": "The law counts a school district as a local government.",
+   "quote": "\"Local government\" means a county, municipality, special district, school district, junior college district",
+   "cite": "Local Government Code 271.101(2)",
+   "source": {
+    "label": "Texas Local Government Code, chapter 271, as published by the legislature",
+    "url": "https://tcss.legis.texas.gov/resources/LG/htm/LG.271.htm",
+    "dated": "Read December 26, 2026"
+   },
+   "drops": [],
+   "nots": []
+  },
+  {
+   "state": "UT",
+   "cites": [
+    "Utah Code 63G-6a-"
+   ],
+   "text": "The law counts a school district as a procurement unit, so the state code applies to it directly.",
+   "quote": "\"Educational procurement unit\" means: (a) a school district",
+   "cite": "Utah Code 63G-6a-103(30)",
+   "source": {
+    "label": "Utah Code 63G-6a-103, as published by the legislature",
+    "url": "https://le.utah.gov/xcode/Title63G/Chapter6A/63G-6a-S103.html",
+    "dated": "Read December 26, 2026"
+   },
+   "drops": [
+    "Only cities and counties that adopted this code"
+   ],
+   "nots": []
+  },
+  {
+   "state": "VA",
+   "cites": [
+    "Va. Code § 2.2-43"
+   ],
+   "text": "The law counts school divisions as bound by it, unless the school board has adopted its own competitive policies.",
+   "quote": "Any school division whose school board has adopted, by policy or regulation, alternative policies and procedures that are (i) based on competitive principles",
+   "cite": "Va. Code § 2.2-4343(A)(11)",
+   "source": {
+    "label": "Virginia Code, title 2.2, chapter 43, as published by the state",
+    "url": "https://law.lis.virginia.gov/vacodefull/title2.2/chapter43/",
+    "dated": "Read December 26, 2026"
+   },
+   "drops": [],
+   "nots": []
+  },
+  {
+   "state": "WA",
+   "cites": [
+    "RCW 39.04.152"
+   ],
+   "text": "The law counts a school district as a local government that can use the small works roster.",
+   "quote": "\"Authorized local government\" means a political subdivision of the state, school district",
+   "cite": "RCW 39.04.010(1)",
+   "source": {
+    "label": "Washington RCW, chapter 39.04, as published by the state",
+    "url": "https://app.leg.wa.gov/rcw/default.aspx?cite=39.04&full=true",
+    "dated": "Read December 26, 2026"
+   },
+   "drops": [],
+   "nots": []
+  },
+  {
+   "state": "WA",
+   "cites": [
+    "RCW 39.34."
+   ],
+   "text": "The law counts school districts among those that can use interlocal agreements.",
+   "quote": "school districts may use interlocal agreements under chapter 39.34 RCW",
+   "cite": "RCW 28A.335.190(15)",
+   "source": {
+    "label": "Washington RCW 28A.335.190, as published by the state",
+    "url": "https://app.leg.wa.gov/rcw/default.aspx?cite=28A.335.190",
+    "dated": "Read December 26, 2026"
+   },
+   "drops": [],
+   "nots": []
+  },
+  {
+   "state": "WV",
+   "cites": [
+    "W. Va. Code § 5-22-1"
+   ],
+   "text": "The law counts county boards of education among the state’s subdivisions.",
+   "quote": "all municipalities, and all county boards of education",
+   "cite": "W. Va. Code § 5-22-1(b)(4)",
+   "source": {
+    "label": "West Virginia Code 5-22-1, as published by the legislature",
+    "url": "https://code.wvlegislature.gov/5-22-1/",
+    "dated": "Read December 26, 2026"
+   },
+   "drops": [],
+   "nots": []
+  }
+ ]
+}

@@ -5,6 +5,8 @@
 // A run adds to what is on file and never clears it (lib/route-merge.ts). A record takes the place of the one with the
 // same id, and every other record and "not read" note stays as it was. To take something out, list it in the research
 // folder's remove.json with the reason: { "routes": { "<id>": "<why>" }, "missing": [{ "state", "text", "why" }] }.
+// A record for "<State> schools" is a rule written for school districts. <code>.schools.json lists the statewide laws that
+// also bind them, by how their records' citations begin, each with the words that say so (seed/rules/schools.json).
 // Run: npx tsx scripts/import-routes.ts <research folder> <documents folder>… [--dry]
 
 import { execFileSync } from "node:child_process";
@@ -43,7 +45,17 @@ interface Raw {
   how: "official" | "excerpt";
   asks: string | null;
 }
+/** Words in a state's law that bring school districts under it, and the records they reach. */
+interface Reach extends Line {
+  cites: string[];
+  source: Raw["source"];
+  /** `only` texts of those records that say nothing against a school district. */
+  drops: string[];
+  /** Records under those citations that aren't for school districts. */
+  nots: string[];
+}
 const STATES: Record<string, string> = Object.fromEntries(allStateRules().map((s) => [s.state, s.code]));
+const ENTITY: Record<string, string> = { cities: "municipality", counties: "county", schools: "school_district" };
 /** Research files for one metro area; the others are named for their state's code. */
 const METROS: Record<string, string> = { dallas: "TX", denver: "CO", phoenix: "AZ" };
 const NAMES: Record<string, string> = { Phoenix: "City of Phoenix", Denver: "City and County of Denver", Dallas: "City of Dallas", Aurora: "City of Aurora" };
@@ -79,6 +91,7 @@ const bad: string[] = [];
 const seen = new Set<string>();
 const routes: { id: string; state: string; gov: string | null; use: string; [k: string]: unknown }[] = [];
 const missing: Note[] = [];
+const reach: ({ state: string } & Omit<Reach, "file">)[] = [];
 let quotes = 0;
 for (const f of readdirSync(folder).filter((x) => x.endsWith(".json") && x !== "remove.json").sort()) {
   const region = f.split(".")[0];
@@ -86,6 +99,15 @@ for (const f of readdirSync(folder).filter((x) => x.endsWith(".json") && x !== "
     for (const text of JSON.parse(readFileSync(join(folder, f), "utf8")) as string[]) {
       const gov = LOCAL_POLICIES.filter(() => METROS[region]).find((p) => text.includes(p.agency) || (/^City/.test(p.agency) && new RegExp(`\\b${p.agency.replace(/^.* of /, "")}\\b(?! County)`).test(text)));
       missing.push({ state: gov?.state ?? METROS[region] ?? region.toUpperCase(), gov: gov?.agency ?? null, text });
+    }
+    continue;
+  }
+  if (f.endsWith(".schools.json")) {
+    for (const { cites, text, quote, cite, source, drops, nots } of JSON.parse(readFileSync(join(folder, f), "utf8")) as Reach[]) {
+      quotes++;
+      if (!source.file || !textOf(source.file)?.includes(flat(quote))) bad.push(`${cite} (schools): not in ${source.file}: ${quote.slice(0, 90)}`);
+      const { label, url, dated } = source;
+      reach.push({ state: region.toUpperCase(), cites, text, quote, cite, source: { label, url, dated }, drops, nots });
     }
     continue;
   }
@@ -98,7 +120,7 @@ for (const f of readdirSync(folder).filter((x) => x.endsWith(".json") && x !== "
     const r = { ...raw, ...edit };
     if (seen.has(r.id)) bad.push(`${r.id}: used twice`);
     seen.add(r.id);
-    const at = r.gov.match(/^(.+?)(?: (cities|counties))?$/)!;
+    const at = r.gov.match(/^(.+?)(?: (cities|counties|schools))?$/)!;
     const wide = STATES[at[1]] ? at : null;
     const agency = NAMES[r.gov] ?? r.gov;
     const local = LOCAL_POLICIES.find((p) => p.agency === agency);
@@ -115,7 +137,7 @@ for (const f of readdirSync(folder).filter((x) => x.endsWith(".json") && x !== "
     const wideOpen = (r.things ?? []).length > things.length && !["exempt", "professional", "preference"].includes(r.path) && !edit.things;
     const { file: _file, ...source } = r.source;
     routes.push({
-      id: r.id, state: (wide ? STATES[wide[1]] : local?.state) ?? "", gov: wide ? null : agency, entity: wide?.[2] === "cities" ? "municipality" : wide?.[2] === "counties" ? "county" : null,
+      id: r.id, state: (wide ? STATES[wide[1]] : local?.state) ?? "", gov: wide ? null : agency, entity: wide?.[2] ? ENTITY[wide[2]] : null,
       use: use ?? raw.use ?? useOf(r), path: r.path, name: r.name, covers: r.covers, things: wideOpen ? [] : things, min: r.min, max: r.max, only: r.only ?? null, conditions: r.conditions.map(line), limits: r.limits.map(line), approver: r.approver && line(r.approver), papers: r.papers.map(line), quote: r.quote, cite: r.cite, source, how: r.how, asks: r.asks,
     });
   }
@@ -136,14 +158,25 @@ const had = JSON.parse(readFileSync(FILE, "utf8")) as { routes: typeof routes; m
 const gone = existsSync(join(folder, "remove.json")) ? (JSON.parse(readFileSync(join(folder, "remove.json"), "utf8")) as Removals) : {};
 const merged = mergeRoutes(had, { routes, missing }, gone);
 bad.push(...merged.problems);
+// A law named again takes the place of the one on file; a law whose citations match no record is a mistake.
+const ABOUT_SCHOOLS =
+  "State laws whose own words reach school districts. Each entry covers the statewide records whose citation begins with one of cites; drops are `only` texts that say nothing against a school district, and nots are records left out. Written by scripts/import-routes.ts, read by lib/school-reach.ts.";
+const SCHOOLS = "seed/rules/schools.json";
+const heldReach = existsSync(SCHOOLS) ? (JSON.parse(readFileSync(SCHOOLS, "utf8")) as { about: string; laws: typeof reach }) : { about: "", laws: [] };
+const lawKey = (l: { state: string; cites: string[] }) => `${l.state} ${l.cites.join("|")}`;
+const renewed = new Set(reach.map(lawKey));
+const laws = [...heldReach.laws.filter((l) => !renewed.has(lawKey(l))), ...reach].sort((a, b) => a.state.localeCompare(b.state) || lawKey(a).localeCompare(lawKey(b)));
+for (const l of laws) for (const c of l.cites) if (!merged.routes.some((r) => r.state === l.state && String(r.cite).startsWith(c))) bad.push(`${l.state}: no record's citation begins with ${c}`);
 if (bad.length) {
   console.error(bad.join("\n"));
   throw new Error(`${bad.length} problems. Nothing was written.`);
 }
-if (!dry) writeFileSync(FILE, `${JSON.stringify({ read_on: "2026-12-25", routes: merged.routes, missing: merged.missing }, null, 1)}\n`);
+if (!dry && reach.length) writeFileSync(SCHOOLS, `${JSON.stringify({ about: ABOUT_SCHOOLS, laws }, null, 1)}\n`);
+if (!dry) writeFileSync(FILE, `${JSON.stringify({ read_on: "2026-12-26", routes: merged.routes, missing: merged.missing }, null, 1)}\n`);
 console.log(`${quotes} quotations found in their documents.${dry ? " Nothing was written (--dry)." : ""}`);
 console.log(`Added ${merged.added.length}: ${merged.added.join(", ") || "none"}`);
 console.log(`Replaced ${merged.replaced.length}: ${merged.replaced.join(", ") || "none"}`);
 console.log(`Removed ${merged.removed.length}: ${merged.removed.map((id) => `${id} (${gone.routes![id]})`).join("; ") || "none"}`);
 console.log(`Notes on what wasn't read: ${merged.notes.added} added, ${merged.notes.removed} removed.`);
+console.log(`${reach.length} laws that reach school districts read; ${laws.length} on file.`);
 console.log(`${merged.routes.length} records on file; ${had.routes.length - merged.replaced.length - merged.removed.length} left as they were.`);

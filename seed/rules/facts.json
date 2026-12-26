@@ -1203,6 +1203,15 @@
   },
   "mas-small": {
    "quotes": 0
+  },
+  "cas-small-1": {
+   "quotes": 0
+  },
+  "cas-small-2": {
+   "quotes": 3
+  },
+  "cas-small-business": {
+   "quotes": 2
   }
  },
  "only": {
@@ -1577,6 +1586,10 @@
    "more": true
   },
   "Only from a certified minority, women or service-disabled veteran owned business": {
+   "purpose": true,
+   "more": true
+  },
+  "Only from a California certified small business or disabled veteran business enterprise": {
    "purpose": true,
    "more": true
   }

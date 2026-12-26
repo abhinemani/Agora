@@ -12503,6 +12503,172 @@
    "asks": "This is a county education office’s notice, not the state chancellor’s. The 2027 figure for community colleges hadn’t been announced on December 11, 2026."
   },
   {
+   "id": "cas-small-1",
+   "state": "CA",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "small",
+   "name": "State purchases under $20,000",
+   "covers": "A California state department with purchasing authority can buy goods or technology from one supplier when it shows the price is fair and reasonable.",
+   "things": [],
+   "min": null,
+   "max": 19999.99,
+   "only": null,
+   "conditions": [
+    {
+     "text": "What your department may buy itself, and up to how much, is set in its own approval letter from the Department of General Services.",
+     "quote": "State departments are each issued a Purchasing Authority Approval Letter (PAAL) that explains the specific authority granted dollar thresholds vary by state department",
+     "cite": "SCM Vol. 2, 100.2",
+     "url": "https://www.dgs.ca.gov/PD/Resources/SCM/TOC/1/Chapter-View"
+    },
+    {
+     "text": "Without approved purchasing authority, a department can’t buy goods over $100, or any technology, itself.",
+     "quote": "state departments that are subject to DGS oversight and functioning without approved purchasing authority are prohibited from the following",
+     "cite": "SCM Vol. 2, 100.1",
+     "url": "https://www.dgs.ca.gov/PD/Resources/SCM/TOC/1/Chapter-View"
+    },
+    {
+     "text": "Show the price is fair by one of the manual’s methods, such as an earlier quote or a catalog price, and keep it in the file.",
+     "quote": "it is required that the pricing be evaluated and determined fair and reasonable by following one of the techniques",
+     "cite": "SCM Vol. 2, 1510"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "State agencies may conduct acquisitions and execute contracts using the Fair and Reasonable (F&R) Acquisition Method for transactions valued less than $20,000.00",
+   "cite": "SCM Vol. 2, 1510",
+   "source": {
+    "label": "California State Contracting Manual, Volume 2, chapter 1500, Acquisition Method, Non-Competitive",
+    "url": "https://www.dgs.ca.gov/PD/Resources/SCM/TOC/15/Chapter-View",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": "What does your department’s Purchasing Authority Approval Letter allow? Services other than technology follow Volume 1 of the manual."
+  },
+  {
+   "id": "cas-small-2",
+   "state": "CA",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "small",
+   "name": "State purchases of goods from $20,000 to $100,000",
+   "covers": "A California state department with the authority to do so asks for quotes. Technology can be bought this way up to $1,000,000.",
+   "things": [],
+   "min": 20000,
+   "max": 100000,
+   "only": null,
+   "conditions": [
+    {
+     "text": "What your department may buy itself, and up to how much, is set in its own approval letter from the Department of General Services.",
+     "quote": "State departments are each issued a Purchasing Authority Approval Letter (PAAL) that explains the specific authority granted dollar thresholds vary by state department",
+     "cite": "SCM Vol. 2, 100.2",
+     "url": "https://www.dgs.ca.gov/PD/Resources/SCM/TOC/1/Chapter-View"
+    },
+    {
+     "text": "Up to $50,000, get bids from at least three bidders unless you advertise.",
+     "quote": "Achieving competition within this dollar range is defined as receiving responsive bids from at least three (3) responsible bidders, if the solicitation is not advertised",
+     "cite": "SCM Vol. 2, 1405.4"
+    },
+    {
+     "text": "Goods over $50,000 need a written request, advertised in the state’s contracts register.",
+     "quote": "Any goods transaction that exceeds $50,000.00",
+     "cite": "SCM Vol. 2, 1405.1"
+    },
+    {
+     "text": "Goods over $100,000 need a formal invitation for bids.",
+     "quote": "For non-IT goods procurements exceeding $100,000.00, the use of the IFB for non-IT goods format is required",
+     "cite": "SCM Vol. 2, 1400"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "The following table provides the dollar thresholds for identifying the informal dollar thresholds when using the competitive acquisition method",
+   "cite": "SCM Vol. 2, 1405.1",
+   "source": {
+    "label": "California State Contracting Manual, Volume 2, chapter 1400, Acquisition Method, Competitive",
+    "url": "https://www.dgs.ca.gov/PD/Resources/SCM/TOC/14/Chapter-View",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": "What does your department’s Purchasing Authority Approval Letter allow? Services other than technology follow Volume 1 of the manual."
+  },
+  {
+   "id": "cas-small-business",
+   "state": "CA",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "small",
+   "name": "State purchases from certified small or disabled veteran businesses, under $250,000",
+   "covers": "A California state department with the authority to do so can buy without advertising by getting quotes from two certified small businesses, or two certified disabled veteran businesses.",
+   "things": [],
+   "min": 5000.01,
+   "max": 249999.99,
+   "only": "Only from a California certified small business or disabled veteran business enterprise",
+   "conditions": [
+    {
+     "text": "What your department may buy itself, and up to how much, is set in its own approval letter from the Department of General Services.",
+     "quote": "State departments are each issued a Purchasing Authority Approval Letter (PAAL) that explains the specific authority granted dollar thresholds vary by state department",
+     "cite": "SCM Vol. 2, 100.2",
+     "url": "https://www.dgs.ca.gov/PD/Resources/SCM/TOC/1/Chapter-View"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "without advertising as long as price quotations are obtained from two or more certified SB/Micros or two or more DVBEs",
+   "cite": "SCM Vol. 2, 1405.3",
+   "source": {
+    "label": "California State Contracting Manual, Volume 2, chapter 1400, Acquisition Method, Competitive",
+    "url": "https://www.dgs.ca.gov/PD/Resources/SCM/TOC/14/Chapter-View",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": "What does your department’s Purchasing Authority Approval Letter allow? Services other than technology follow Volume 1 of the manual."
+  },
+  {
+   "id": "cas-emergency",
+   "state": "CA",
+   "gov": null,
+   "entity": "state_agency",
+   "use": "rule",
+   "path": "emergency",
+   "name": "Emergency",
+   "covers": "A California state department can buy without competition when buying at once is necessary to protect public health, welfare or safety.",
+   "things": [],
+   "min": null,
+   "max": null,
+   "only": null,
+   "conditions": [
+    {
+     "text": "Your department’s director, or someone they name, approves it.",
+     "quote": "Approval of the Department Director or designee",
+     "cite": "SCM Vol. 2, 800"
+    },
+    {
+     "text": "Write down the emergency, why it couldn’t wait, the price and the suppliers contacted.",
+     "quote": "The names and quotations of suppliers contacted",
+     "cite": "SCM Vol. 2, 800"
+    }
+   ],
+   "limits": [],
+   "approver": null,
+   "papers": [],
+   "quote": "Departments are not required to conduct competitive solicitations when the determination has been made that acquisitions are needed on an emergency basis",
+   "cite": "SCM Vol. 2, 800",
+   "source": {
+    "label": "California State Contracting Manual, Volume 2, chapter 800, Emergency Purchases",
+    "url": "https://www.dgs.ca.gov/PD/Resources/SCM/TOC/8/Chapter-View",
+    "dated": "Read December 26, 2026"
+   },
+   "how": "official",
+   "asks": "What does your department’s Purchasing Authority Approval Letter allow? Services other than technology follow Volume 1 of the manual."
+  },
+  {
    "id": "den-g-pcard",
    "state": "CO",
    "gov": "City and County of Denver",

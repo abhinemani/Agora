@@ -113,7 +113,7 @@ These sites bar automated reading, ask for a sign-in or show a person check, so 
 - [ ] [Deer Valley Unified School District: portal.dvusd.org](https://portal.dvusd.org/cms/browser/file/secure/44279), Phoenix. Finance and Accounting Handbook; the site's robots file bars Claude, so it was skipped
 - [ ] [Town of Gilbert: gilbert.granicus.com](https://gilbert.granicus.com/GeneratedAgendaViewer.php?view_id=6&clip_id=559), Phoenix. The agenda host bars automated readers; on this host save the December 15, 2026 council item amending the purchasing code, with its ordinance and staff report
 
-## The other 541, most useful first
+## The other 576, most useful first
 
 - [ ] [City of Sandy Springs: Procurement portal](https://sandysprings.bonfirehub.com/portal), Atlanta. The site's robots.txt bars this page
 - [ ] [Cobb County: Procurement Services page](https://cobbcounty.org/procurement-services), Atlanta. County robots file names ClaudeBot, Claude-Web and anthropic-ai as barred
@@ -343,7 +343,11 @@ These sites bar automated reading, ask for a sign-in or show a person check, so 
 - [ ] [Cuyahoga County: County Code Chapter 501: Contracts and Purchasing Procedures](https://cuyahogacounty.gov/code/titles/title-5-contracts-and-purchasing/chapter-501-contracts-and-purchasing-procedures), Cleveland. Site refused the automated request
 - [ ] [City of Columbus: Columbus City Code, Chapter 329 (procurement)](https://library.municode.com/oh/columbus/codes/code_of_ordinances), Columbus. Code site not opened here
 - [ ] [Parker County: Earlier source: Comptroller Model Purchasing Manual, 2010, as posted by the county (located, not read)](https://parkercountytx.gov/DocumentCenter/View/21/Comptroller-96-449_Model_Purchasing_Manual_11_10?bidId=), Dallas-Fort Worth. The site shows a person check
+- [ ] [City of Clovis: Purchasing Manual and Procedures, not read](https://www.clovisca.gov/Images/Services/Purchasing/Purchasing-Manual-January-1-2025.pdf?t=202507181313040), Fresno. The file sits on a host whose robots.txt bars all automated readers; open it in your own browser
+- [ ] [City of Clovis: Purchasing Ordinance, City Code Chapter 2.7](https://www.codepublishing.com/CA/Clovis/#!/Clovis02/Clovis0207.html), Fresno. Code site is not opened by our tools
+- [ ] [Greenville County Schools: Greenville County Schools Procurement Code, proposed September 17, 2024, not read](https://go.boarddocs.com/sc/greenville/Board.nsf/files/D93PT6661D58/$file/2024.09.17%20Proposed%20GCS%202021%20Model%20SD%20Code.pdf), Greenville. Site refused the file here; open it in a browser
 - [ ] [Greenville County: Article VIII on the code site](https://codelibrary.amlegal.com/codes/greenvillecounty/latest/greenvilleco_sc/0-0-0-2734), Greenville. Code site, not opened by automated tools
+- [ ] [Town of West Hartford: Town Code](https://www.ecode360.com/WE0900), Hartford. Code site we do not open automatically
 - [ ] [JEA: JEA Procurement Code 2025 with Resolution](https://www.jea.com/About/Procurement/Procurement_Code_2025_w_Resolution_5_27_25), Jacksonville. Site showed a human check
 - [ ] [JEA: JEA Procurement Code page](https://jea.com/JEA_Procurement_Code), Jacksonville. Site showed a human check
 - [ ] [Johnson County, Kansas: Supplier Manual for Equipment, Supplies and Services](https://www.jocogov.org/sites/default/files/files/2021-11/Supplier-Manual-05-20-21.pdf), Kansas City. The site bars automated reading of this file
@@ -373,6 +377,7 @@ These sites bar automated reading, ask for a sign-in or show a person check, so 
 - [ ] [Minneapolis Public Schools: Minneapolis Public Schools procurement site (policy not found)](https://procurement.mpls.k12.mn.us/Home), Minneapolis-St. Paul. The site refused (403)
 - [ ] [City of New York: Rules in the online code](https://codelibrary.amlegal.com/codes/newyorkcity/latest/NYCrules/0-0-0-21971), New York. This code site is not read by our tools
 - [ ] [Oklahoma City Public Schools: Purchasing page (Policy C-11 and Regulation C-11-R1)](https://www.okcps.org/Page/320), Oklahoma City. The site refused (403)
+- [ ] [City of Omaha: Ordinance 44551 (subject not known)](https://clerk.omaha.gov/wp-content/uploads/images/ORD-44551.pdf), Omaha. Site refused the file here; open it in a browser
 - [ ] [City of Philadelphia: Philadelphia Code or Charter section](https://codelibrary.amlegal.com/codes/philadelphia/latest/philadelphia_pa/0-0-0-265716), Philadelphia. Code site we do not open; save by hand
 - [ ] [City of Philadelphia: Philadelphia Code or Charter section](https://codelibrary.amlegal.com/codes/philadelphia/latest/philadelphia_pa/0-0-0-296268), Philadelphia. Code site we do not open; save by hand
 - [ ] [City of Philadelphia: Philadelphia Code or Charter section](https://codelibrary.amlegal.com/codes/philadelphia/latest/philadelphia_pa/0-0-0-295349), Philadelphia. Code site we do not open; save by hand
@@ -389,6 +394,7 @@ These sites bar automated reading, ask for a sign-in or show a person check, so 
 - [ ] [City of Providence: Home Rule Charter, section 1206](https://library.municode.com/ri/providence/codes/code_of_ordinances?nodeId=PTIHORUCH_ARTXIIGEPR_1206PRACCOIN), Providence. Municode is a code site we do not open
 - [ ] [Wake County Public School System: Purchasing Policy page (Policy 6430, purchasing requirements for equipment, materials and supplies)](https://www.wcpss.net/Page/269), Raleigh. The site refused (403)
 - [ ] [City of Richmond: City Code Chapter 21, Public Procurement](https://library.municode.com/va/richmond/codes/code_of_ordinances?nodeId=PTIICICO_CH21PUPR_ARTVIIIETPUCO), Richmond. Code site is not opened by our tools
+- [ ] [Richmond Public Schools: School Board policy site](https://go.boarddocs.com/vsba/richmond/Board.nsf/Public), Richmond. Returned an error
 - [ ] [San Bernardino County: County Code](https://codelibrary.amlegal.com/codes/sanbernardino/latest/sanberncty_ca/0-0-0-150658), Riverside-San Bernardino. Code host, not opened
 - [ ] [Rochester City School District: Purchasing guidelines and policies](https://www.rcsdk12.org/Page/58188), Rochester. The site refused (403)
 - [ ] [Rochester City School District: Purchasing Manual 2017-18](https://www.rcsdk12.org/cms/lib/NY01001156/Centricity/Domain/32/2017-18%20Purchasing%20Manual.pdf), Rochester. The site refused (429)
@@ -398,6 +404,9 @@ These sites bar automated reading, ask for a sign-in or show a person check, so 
 - [ ] [City of Salt Lake City: City Code page found in procurement searches](https://codelibrary.amlegal.com/codes/saltlakecityut/latest/saltlakecity_ut/0-0-0-44731), Salt Lake City. Code host bars Claude; open it in your own browser
 - [ ] [City of Salt Lake City: City policy manual 53-1A-6: Solicitation process](https://codelibrary.amlegal.com/codes/saltlakecityut/latest/saltlakecity_manual_ut/0-0-0-3428), Salt Lake City. Code host bars Claude; open it in your own browser
 - [ ] [City of Salt Lake City: City policy manual page found in procurement searches](https://codelibrary.amlegal.com/codes/saltlakecityut/latest/saltlakecity_manual_ut/0-0-0-3320), Salt Lake City. Code host bars Claude; open it in your own browser
+- [ ] [West Valley City: City Code 5-1-103, Definitions](https://westvalleycity.municipal.codes/Code/5-1-103), Salt Lake City. Code site is not opened by our tools
+- [ ] [West Valley City: City Code 5-3-101, Competitive Sealed Bidding, not read](https://westvalleycity.municipal.codes/Code/5-3-101), Salt Lake City. Code site is not opened by our tools
+- [ ] [West Valley City: City Code 5-3-102, Competitive Sealed Proposals](https://westvalleycity.municipal.codes/Code/5-3-102), Salt Lake City. Code site is not opened by our tools
 - [ ] [Bexar County: Bexar County SLOVBE Policy 80](https://www.bexar.org/DocumentCenter/View/13174/Bexar-County-SLOVBE-Policy-80), San Antonio. The site refused (429)
 - [ ] [Bexar County: SMWBE Policy PDF page](https://www.bexar.org/585/SMWBE-Policy-PDF), San Antonio. The site refused (429)
 - [ ] [County of San Diego: Administrative Code](https://codelibrary.amlegal.com/codes/san_diego/latest/sandiego_admin/0-0-0-32514), San Diego. Code host, not opened
@@ -405,6 +414,8 @@ These sites bar automated reading, ask for a sign-in or show a person check, so 
 - [ ] [County of San Diego: Board Policy B-53, Small Business Policy](https://codelibrary.amlegal.com/codes/san_diego/latest/sandiego_board/b_53____small__business__policy_%28_s_b_p%29), San Diego. Code host, not opened
 - [ ] [City of Santa Clara: City Code Chapter 2.105](https://codepublishing.com/CA/SantaClara/html/SantaClara02/SantaClara02105.html), San Jose. Code site not opened here
 - [ ] [Bi-State Development Agency (Metro Transit): Board Policies 50, online code](https://ecode360.com/45012828), St. Louis. Code host bars automatic reading
+- [ ] [City of St. Louis: Vendor Manual, City of Saint Louis Supply Division](https://www.stlouis-mo.gov/government/departments/supply/loader.cfm?csModule=security%2Fgetfile&pageid=84945), St. Louis. The site's robots file bars automatic readers from this link
+- [ ] [City of St. Louis: Vendor Manual, City of Saint Louis Supply Division (second copy)](https://www.stlouis-mo.gov/government/departments/supply/loader.cfm?csModule=security%2Fgetfile&pageid=84934), St. Louis. The site's robots file bars automatic readers from this link
 - [ ] [St. Charles County: Code section, Ord. No. 16-030](https://ecode360.com/27751442), St. Louis. Code host bars automatic reading
 - [ ] [St. Charles County: Code section, Ord. No. 16-030](https://ecode360.com/27751449), St. Louis. Code host bars automatic reading
 - [ ] [St. Charles County: Code section, Ord. No. 16-030](https://ecode360.com/27751458), St. Louis. Code host bars automatic reading
@@ -424,6 +435,27 @@ These sites bar automated reading, ask for a sign-in or show a person check, so 
 - [ ] [St. Louis Public Schools: Purchasing Manual FY25](https://www.slps.org/cms/lib/MO01001157/Centricity/Domain/101/SLPS%20Purchasing%20Manual%20FY25%20Final-%20PDF-%20conflict%20of%20interest%2009.01.2024.pdf), St. Louis. Site refused the automatic reader
 - [ ] [St. Louis Public Schools: SLPS Procurement Manual](https://www.slps.org/cms/lib/MO01001157/Centricity/Domain/101/Procurement%20Manual_10_20_2025_2.pdf), St. Louis. Site refused the automatic reader
 - [ ] [Pinellas County: Purchasing Ordinance (county code)](https://library.municode.com/fl/pinellas_county/codes/code_of_ordinances?nodeId=PTIIPICOCO_CH2AD_ARTVFI_DIV2PU), Tampa. Code site does not allow automated reading
+- [ ] [City of Tucson: Tucson City Code page found by a procurement search (20798)](https://codelibrary.amlegal.com/codes/tucson/latest/tucson_az/0-0-0-20798), Tucson. Code site we do not open automatically
+- [ ] [City of Tucson: Tucson City Code page found by a procurement search (20967)](https://codelibrary.amlegal.com/codes/tucson/latest/tucson_az/0-0-0-20967), Tucson. Code site we do not open automatically
+- [ ] [City of Tucson: Tucson City Code page found by a procurement search (21022)](https://codelibrary.amlegal.com/codes/tucson/latest/tucson_az/0-0-0-21022), Tucson. Code site we do not open automatically
+- [ ] [City of Tucson: Tucson City Code page found by a procurement search (21041)](https://codelibrary.amlegal.com/codes/tucson/latest/tucson_az/0-0-0-21041), Tucson. Code site we do not open automatically
+- [ ] [City of Tucson: Tucson City Code page found by a procurement search (21044)](https://codelibrary.amlegal.com/codes/tucson/latest/tucson_az/0-0-0-21044), Tucson. Code site we do not open automatically
+- [ ] [City of Tucson: Tucson City Code page found by a procurement search (21045)](https://codelibrary.amlegal.com/codes/tucson/latest/tucson_az/0-0-0-21045), Tucson. Code site we do not open automatically
+- [ ] [City of Tucson: Tucson City Code page found by a procurement search (21049)](https://codelibrary.amlegal.com/codes/tucson/latest/tucson_az/0-0-0-21049), Tucson. Code site we do not open automatically
+- [ ] [City of Tucson: Tucson City Code page found by a procurement search (21069)](https://codelibrary.amlegal.com/codes/tucson/latest/tucson_az/0-0-0-21069), Tucson. Code site we do not open automatically
+- [ ] [City of Tucson: Tucson City Code page found by a procurement search (21370)](https://codelibrary.amlegal.com/codes/tucson/latest/tucson_az/0-0-0-21370), Tucson. Code site we do not open automatically
+- [ ] [City of Tucson: Tucson City Code page found by a procurement search (21636)](https://codelibrary.amlegal.com/codes/tucson/latest/tucson_az/0-0-0-21636), Tucson. Code site we do not open automatically
+- [ ] [City of Tucson: Tucson City Code page found by a procurement search (21661)](https://codelibrary.amlegal.com/codes/tucson/latest/tucson_az/0-0-0-21661), Tucson. Code site we do not open automatically
+- [ ] [City of Tucson: Tucson City Code page found by a procurement search (24801)](https://codelibrary.amlegal.com/codes/tucson/latest/tucson_az/0-0-0-24801), Tucson. Code site we do not open automatically
+- [ ] [Pima County: Pima County Code page found by a procurement search (25876)](https://codelibrary.amlegal.com/codes/pimacounty/latest/pimacounty_az/0-0-0-25876), Tucson. Code site we do not open automatically
+- [ ] [Pima County: Pima County Code page found by a procurement search (7073)](https://codelibrary.amlegal.com/codes/pimacounty/latest/pimacounty_az/0-0-0-7073), Tucson. Code site we do not open automatically
+- [ ] [Pima County: Pima County Code page found by a procurement search (7091)](https://codelibrary.amlegal.com/codes/pimacounty/latest/pimacounty_az/0-0-0-7091), Tucson. Code site we do not open automatically
+- [ ] [Pima County: Pima County Code page found by a procurement search (7107)](https://codelibrary.amlegal.com/codes/pimacounty/latest/pimacounty_az/0-0-0-7107), Tucson. Code site we do not open automatically
+- [ ] [Pima County: Pima County Code page found by a procurement search (7139)](https://codelibrary.amlegal.com/codes/pimacounty/latest/pimacounty_az/0-0-0-7139), Tucson. Code site we do not open automatically
+- [ ] [Pima County: Pima County Code page found by a procurement search (7218)](https://codelibrary.amlegal.com/codes/pimacounty/latest/pimacounty_az/0-0-0-7218), Tucson. Code site we do not open automatically
+- [ ] [Pima County: Pima County Code page found by a procurement search (7228)](https://codelibrary.amlegal.com/codes/pimacounty/latest/pimacounty_az/0-0-0-7228), Tucson. Code site we do not open automatically
+- [ ] [Pima County: Pima County Code page found by a procurement search (7257)](https://codelibrary.amlegal.com/codes/pimacounty/latest/pimacounty_az/0-0-0-7257), Tucson. Code site we do not open automatically
+- [ ] [Pima County: Pima County Code page found by a procurement search (7310)](https://codelibrary.amlegal.com/codes/pimacounty/latest/pimacounty_az/0-0-0-7310), Tucson. Code site we do not open automatically
 - [ ] [City of Tulsa: Purchasing Ordinance, Title 6 Chapter 4](https://library.municode.com/ok/tulsa/codes/code_of_ordinances?nodeId=CD_ORD_TIT6FIDE_CH4PU_S400DE), Tulsa. Code site, not opened by automated tools
 - [ ] [Virginia Beach City Public Schools: Policy 3-30, Purchasing and Procurement of Goods and Services](https://schoolboard.vbschools.com/policies/section-3/3-30), Virginia Beach-Norfolk. The site refused (403)
 - [ ] [Virginia Beach City Public Schools: Policy 3-31, Cooperative Procurement](https://www.vbschools.com/fs/pages/19413), Virginia Beach-Norfolk. The site refused (403)
@@ -519,6 +551,7 @@ These sites bar automated reading, ask for a sign-in or show a person check, so 
 - [ ] [Nassau County: Procurement Compliance](https://www.nassaucountyny.gov/4276/Procurement-Compliance), New York. The site bars automated reading (robots rules)
 - [ ] [Nassau County: Purchasing page](https://nassaucountyny.gov/1884/Purchasing), New York. The site bars automated reading (robots rules)
 - [ ] [NYS Procurement Council: Discretionary Purchasing Guidelines, 2024, revised August 2025](https://ogs.ny.gov/system/files/documents/2025/08/2024-nys-discretionary-purchasing-guidelines-revised-august-2025-for-posting.pdf), New York. The site refused (403)
+- [ ] [City of Omaha: Douglas County Purchasing home](https://www.douglascountypurchasing.org/), Omaha. Site refused the file here; open it in a browser
 - [ ] [Douglas County: Purchasing process page, Douglas County Purchasing Department](https://www.douglascountypurchasing.org/frequently-asked-questions/70-q-what-is-the-purchasing-process-for-the-douglas-county-purchasing-department), Omaha. Site refused the page here; open it in a browser
 - [ ] [Douglas County: What information do I need to submit a bid](https://www.douglascountypurchasing.org/frequently-asked-questions/74-what-information-do-i-need-to-submit-a-bid), Omaha. Site refused the page here; open it in a browser
 - [ ] [Montgomery County: Office of Procurement page](https://www.montgomerycountypa.gov/495/Procurement), Philadelphia. Site bars Claude's reader; save by hand
@@ -545,6 +578,8 @@ These sites bar automated reading, ask for a sign-in or show a person check, so 
 - [ ] [King County: Federal Procurement Requirements](https://kingcounty.gov:443/depts/finance-business-operations/procurement/for-government/federal.aspx), Seattle. The site bars automated reading
 - [ ] [King County: How to do 3 quotes](https://kingcounty.gov/depts/finance-business-operations/procurement/for-government/GAS/how-to-3-quotes.aspx), Seattle. The site bars automated reading
 - [ ] [City of St. Louis: SLATE Purchasing and Procurement Procedures (PDF)](https://www.stlouis-mo.gov/government/departments/slate/documents/upload/1-Procurement-Policy-24.pdf), St. Louis. The site's robots file bars automatic reading of this folder
+- [ ] [St. Louis County: Contract Disparity Study Report](https://stlouiscountymo.gov/st-louis-county-departments/administration/minority-women-owned-business/saint-louis-county-disparity-study/st-louis-county-contract-disparity-study-report/), St. Louis. Site refused the automatic reader
+- [ ] [St. Louis County: Substitute Bill No. 1 for Bill No. 182, 2025 (check if it covers procurement and passed)](https://stlouisco.civicweb.net/document/425652/Substitute%20Bill%20No.%201%20for%20Bill%20No.%20182.docx?handle=EABF901CF0AE494998EAD097EBB762F7), St. Louis. The site's robots file bars automatic readers
 - [ ] [St. Louis Public Schools: Purchase grid, June 2025](https://www.slps.org/cms/lib/MO01001157/Centricity/Domain/101/Purchase%20grid%206_2025.pdf), St. Louis. Site refused the automatic reader
 - [ ] [St. Louis Public Schools: Purchase grid, October 3, 2025](https://www.slps.org/cms/lib/MO01001157/Centricity/Domain/101/Purchase%20grid%2010_3_2025.pdf), St. Louis. Site refused the automatic reader
 - [ ] [City of St. Petersburg: Procurement home](https://www.stpete.org/procurement), Tampa. Site bars automated reading

@@ -50,7 +50,8 @@ None of this is legal advice, and nothing on the site reads these files. A findi
 | `2026-12-25-batch-2`, `2026-12-25-batch-3`, `2026-12-25-batch-4` | The core agencies of 12 more metros each, with their document links |
 | `2026-12-25-coops-limits-contracts-v2` | The second version of the Dallas-Fort Worth handoff, with Denver and Phoenix added: memberships, dollar limits, contracts and sharing |
 | `2026-12-25-chatgpt-texas-colorado-arizona` | Answers from another assistant on 24 local agencies: facts and documents. Leads until each quotation is found in its document |
-| `2026-12-25-batch-5-part-done` | 12 more metros, unfinished. Finished versions replace it for loading; this one is kept as it came |
+| `2026-12-25-batch-5-part-done` | 12 more metros, unfinished. All but Rochester are finished in `2026-12-26-25-metros-final`; this one is kept as it came |
+| `2026-12-26-25-metros-final` | Tucson, 11 of the 12 unfinished metros now finished, and newer versions of 13 metros sent before. Load these; the earlier versions are kept as they came. Rochester has not changed, so its file is in batch 5 |
 | `2026-12-26-gemini-six-states` | Another assistant's answer on six states' own agencies, read from search results. Leads only: the rules Agora took came from the official sources |
 | `metro-research-loose-files` | The first three metros, as first sent, and a summary of six states' own agencies with no links, which is only leads |
 

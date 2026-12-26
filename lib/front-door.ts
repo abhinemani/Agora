@@ -48,10 +48,11 @@ export interface OffRamp {
 const usd = (n: number) => `$${Math.round(n).toLocaleString("en-US")}`;
 
 /** Which way out to recommend. A quote under a contract the buyer can already use is the least work; without one,
- * a small order is quoted informally and a large one is solicited. */
-export function offRamp(state: Pick<DiveState, "matched" | "pay_range" | "by_quote" | "items">, quantity: number, rules: RuleSet): OffRamp {
+ * a small order is quoted informally and a large one is solicited. `stated` is the purchase's own figure where the request
+ * gives one: it decides, never the price of one piece on the shortlist. */
+export function offRamp(state: Pick<DiveState, "matched" | "pay_range" | "by_quote" | "items">, quantity: number, rules: RuleSet, stated: number | null = null): OffRamp {
   const q = Math.max(1, quantity);
-  const total = state.pay_range ? { min: state.pay_range.min * q, max: state.pay_range.max * q } : null;
+  const total = stated != null ? { min: stated, max: stated } : state.pay_range ? { min: state.pay_range.min * q, max: state.pay_range.max * q } : null;
   const usableQuote = state.by_quote.filter((c) => c.usable);
   const priced = state.items.some((i) => i.price != null);
   const loud = state.matched <= 1 || !priced;

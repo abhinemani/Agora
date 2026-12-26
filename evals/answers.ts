@@ -11,6 +11,8 @@ import { plainFlags, ruleOf } from "../lib/route-words";
 import { allStateRules } from "../lib/state-rules";
 import { statedAmount } from "../lib/stated-amount";
 import type { Buyer } from "../lib/types";
+import { rulesFor } from "../lib/buying-rules";
+import { decide } from "../lib/verdict";
 import type { Case, Check } from "./cases";
 
 const is = <T>(what: string, test: (v: T) => boolean): Check => (r) => (test(r.result as T) ? null : `expected ${what}`);
@@ -62,6 +64,17 @@ export const ANSWER_CASES: Case[] = [
       is<P>("with no price, the step is to give one", (v) => v.unsaid.verdict.answer === "Yes, if it costs under $25,000" && legwork(v.unsaid.verdict, FOUND).step.to === "price"),
       is<P>("the memo names the figure as the requester's, and never a contract the purchase doesn't need", (v) => memoOf(v.truck).facts.some((f) => f.label === "Price basis" && f.value === "The requester's own figure") && /^The requester's own figure/.test(memoOf(v.chair).cost_note ?? "") && !memoOf(v.chair).facts.some((f) => f.label === "Contract")),
     ],
+  },
+  {
+    id: "answers.guard.one-of-many",
+    task: "rules_read",
+    title: "One chair's price on file never stands in for $45,000 of furniture, and still decides when it is close or the figure is a ceiling",
+    canned: {},
+    run: async () => {
+      const at = (total: number, stated: number, ceiling = false) => decide({ rules: rulesFor({ agency_settings: [] }, null), buyer: null, item: "chairs", state: null, total, cover: "open", contract: "a contract", supplier: "A supplier", coop: null, stated: { total: stated, ceiling, whole: false } }).amount;
+      return [at(300, 45_000), at(11_200, 12_000), at(300, 45_000, true)];
+    },
+    expect: [is<number[]>("the request's figure, then the price on file twice", (v) => v.join() === "45000,11200,300")],
   },
   {
     id: "answers.guard.state-condition",

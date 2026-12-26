@@ -107,8 +107,9 @@ const BASIS: Record<RuleSet["basis"], string> = {
 
 export function decide(f: VerdictFacts): Verdict {
   // The requester's figure stands in wherever there is no price the agency would pay, and where they gave it for the whole
-  // purchase ("$45,000 of office furniture"), since one piece's price says nothing about that.
-  const said = f.stated && !f.quotes?.chosen && (f.total === null || f.cover === "join" || f.cover === "none" || f.stated.whole) ? f.stated : null;
+  // purchase ("$45,000 of office furniture"), since one piece's price says nothing about that. A price on file under half of
+  // what they said is for a piece of it, or for something else: "office furniture, about $45,000" isn't one $300 chair.
+  const said = f.stated && !f.quotes?.chosen && (f.total === null || f.cover === "join" || f.cover === "none" || f.stated.whole || (!f.stated.ceiling && f.total < f.stated.total / 2)) ? f.stated : null;
   const total = said ? said.total : f.total;
   const rules = rulesAt(f.rules, total);
   const who = f.buyer?.name ?? "the agency";

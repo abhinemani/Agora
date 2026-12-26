@@ -187,7 +187,11 @@ export function FrontDoor({ initial, onNewSearch }: { initial: FrontDoorUrl; onN
         setJudging(true);
         void post<DiveResponse>("/api/act", { action: "dive", query: res.state.query, filters: res.state.filters, judge: true })
           .then((j) => {
-            if (latest.current === asked) setState(j.state);
+            if (latest.current !== asked) return;
+            // None of them is what was asked for: the results page answers from contracts and solicitations, as it does when
+            // the catalog has nothing at all.
+            if (!j.state.items.length && !j.state.filters.length) return void openRequest({ to: (rid) => `/request/${rid}` });
+            setState(j.state);
           })
           .catch(() => undefined)
           .finally(() => latest.current === asked && setJudging(false));
@@ -237,17 +241,16 @@ export function FrontDoor({ initial, onNewSearch }: { initial: FrontDoorUrl; onN
     if (state) remember(state, qty, f);
   };
 
-  // The current question: how many, then the product dive's own questions. The agency is a chip above the list, not a question.
-  type Ask = { kind: "quantity" } | { kind: "dive"; q: DiveQuestion };
-  const diveQ = state?.questions.find((q) => !skipped.includes(q.id));
-  const ask: Ask | null = !state || picked ? null : qty == null ? { kind: "quantity" } : diveQ ? { kind: "dive", q: diveQ } : null;
-
   const n = qty ?? 1;
   // The price typed in, or the one in the request's own words. It decides the answer until a product with a price does.
   const stated = price != null ? { total: price, ceiling: false, whole: false } : statedAmount(need, n);
+  // The current question: how many, then the product dive's own questions. The agency is a chip above the list, not a question.
+  type Ask = { kind: "quantity" } | { kind: "dive"; q: DiveQuestion };
+  const diveQ = state?.questions.find((q) => !skipped.includes(q.id));
+  const ask: Ask | null = !state || picked ? null : qty == null && !stated ? { kind: "quantity" } : diveQ ? { kind: "dive", q: diveQ } : null;
+
   const rules = ctx?.rules ?? rulesFor(db ?? { agency_settings: [] }, buyer);
   const limit = rules.quick_buy_limit;
-  const ramp = state ? offRamp(state, n, rules) : null;
   const topFit = Math.max(0, ...(state?.items ?? []).map((i) => i.fit));
   // The answer first, chosen as the results page chooses it (leadItem in lib/verdict.ts).
   const rec = leadItem(state?.items ?? [], Boolean(buyer));
@@ -261,9 +264,12 @@ export function FrontDoor({ initial, onNewSearch }: { initial: FrontDoorUrl; onN
   // a match by quote. The same rules answer on the results page and in the packet.
   const open = ctx?.open ?? state?.by_quote.find((c) => c.usable) ?? null;
   const lead = picked ?? shown;
-  const facts = state && itemFacts(lead, { rules, buyer, query: state.query, quantity: n, funding, stated: picked ? null : stated, state: ctx?.rule ?? null, open: lead && lead === picked ? null : open });
+  const facts = state && itemFacts(lead, { rules, buyer, query: state.query, quantity: n, funding, stated: picked && qty != null ? null : stated, state: ctx?.rule ?? null, open: lead && lead === picked ? null : open });
   const verdict = facts && decide(facts);
   const small = verdict?.small ?? null;
+  // The purchase's own figure, wherever the answer went by it.
+  const own = verdict?.amount_stated ? verdict.amount : null;
+  const ramp = state ? offRamp(state, n, rules, own) : null;
   // A product on a contract the agency can't use yet is there to compare, never what to buy.
   const recommend = Boolean(rec && (!buyer || shown?.usable) && !small);
   // The ways out open by themselves only when there is no product to recommend.
@@ -474,7 +480,7 @@ export function FrontDoor({ initial, onNewSearch }: { initial: FrontDoorUrl; onN
 
           {/* The agency picker needs the wide column: it lists the agencies as cards. */}
           {state && picked && verdictCard}
-          {state && picked && <RouteStage item={picked} quantity={n} rules={rules} busy={working} onBack={() => setPicked(null)} onPlan={openRequest} />}
+          {state && picked && <RouteStage item={picked} own={own} quantity={n} rules={rules} busy={working} onBack={() => setPicked(null)} onPlan={openRequest} />}
 
           {state && !picked && (
             <>
@@ -537,6 +543,7 @@ export function FrontDoor({ initial, onNewSearch }: { initial: FrontDoorUrl; onN
               {rec && recommend && (
                 <Recommended
                   item={shown!}
+                  own={own}
                   onSize={(i) => setSizeId(i.id)}
                   group={recGroup}
                   quantity={n}
@@ -548,7 +555,7 @@ export function FrontDoor({ initial, onNewSearch }: { initial: FrontDoorUrl; onN
                   onSetAgency={() => setPicking(true)}
                 />
               )}
-              {rampLoud && ramp && <OffRampPanel id="none-fit" ramp={ramp} state={state} quantity={n} limit={limit} ctx={ctx} busy={working} onOpen={openRequest} isRec={ref} />}
+              {rampLoud && ramp && <OffRampPanel id="none-fit" ramp={ramp} state={state} quantity={n} limit={limit} own={own} ctx={ctx} busy={working} onOpen={openRequest} isRec={ref} />}
               {ask && !busy && <div className="border border-base-light bg-white p-4 lg:hidden">{question("sheet")}</div>}
               {state.reading?.read_as && (
                 <div className="flex flex-wrap items-center gap-x-3 gap-y-1 border-l-4 border-primary bg-white px-3 py-2 text-ui-2xs text-base-darker">
@@ -565,7 +572,7 @@ export function FrontDoor({ initial, onNewSearch }: { initial: FrontDoorUrl; onN
               {groups
                 .filter((g) => !recommend || g !== recGroup)
                 .map((g) => (
-                  <OptionCard key={g.items.map((i) => i.id).join(" ")} group={g} quantity={n} rules={rules} busy={working} onChoose={setPicked} />
+                  <OptionCard key={g.items.map((i) => i.id).join(" ")} group={g} own={own} quantity={n} rules={rules} busy={working} onChoose={setPicked} />
                 ))}
               {state.matched > state.items.length && <p className="text-ui-2xs text-base-dark">Showing the top {state.items.length}. Answer another question to narrow the other {state.matched - state.items.length}.</p>}
               <SetAside items={state.set_aside ?? []} />
@@ -581,12 +588,14 @@ export function FrontDoor({ initial, onNewSearch }: { initial: FrontDoorUrl; onN
 
               {ramp && !rampLoud &&
                 (rampOpen ? (
-                  <OffRampPanel id="none-fit" ramp={ramp} state={state} quantity={n} limit={limit} ctx={ctx} busy={working} onOpen={openRequest} isRec={ref} />
+                  <OffRampPanel id="none-fit" ramp={ramp} state={state} quantity={n} limit={limit} own={own} ctx={ctx} busy={working} onOpen={openRequest} isRec={ref} />
                 ) : (
                   <div id="none-fit" className="flex flex-wrap items-center justify-between gap-3 border border-dashed border-primary-darker bg-white px-4 py-3 text-sm text-ink">
                     <span>
                       <strong>Not seeing the right one?</strong>{" "}
-                      {ramp.total
+                      {own != null
+                        ? ""
+                        : ramp.total
                         ? `At ${n.toLocaleString()} ${n === 1 ? "unit" : "units"} this is a ${usd(ramp.total.min)}${ramp.total.max > ramp.total.min ? ` to ${usd(ramp.total.max)}` : ""} purchase.`
                         : "Nothing here has a price on file."}{" "}
                       Agora can start a quote request or a solicitation.
@@ -632,7 +641,7 @@ function SizeSwitch({ group, at, onPick }: { group: VariantGroup<DiveItem>; at: 
 }
 
 /** One product on the shortlist, or one product in several sizes. */
-function OptionCard({ group, quantity, rules, busy, onChoose }: { group: VariantGroup<DiveItem>; quantity: number; rules: RuleSet; busy: boolean; onChoose: (i: DiveItem) => void }) {
+function OptionCard({ group, own, quantity, rules, busy, onChoose }: { group: VariantGroup<DiveItem>; own: number | null; quantity: number; rules: RuleSet; busy: boolean; onChoose: (i: DiveItem) => void }) {
   const [at, setAt] = useState(0);
   const i = group.items[at];
   const sized = group.items.length > 1;
@@ -666,9 +675,11 @@ function OptionCard({ group, quantity, rules, busy, onChoose }: { group: Variant
         <div>{i.price_note}</div>
       </div>
       <div className="flex flex-wrap items-center gap-x-3 gap-y-1 border-t border-dashed sm:col-span-2 border-base-lighter pt-2 text-ui-2xs text-base-darker">
-        <RoutePill route={route} />
+        {own == null && <RoutePill route={route} />}
         <span>
-          {total != null ? (
+          {own != null ? (
+            `The request is for about ${usd(own)}, so that decides how it's bought.`
+          ) : total != null ? (
             <>
               {quantity > 1 && `${quantity.toLocaleString()} × ${usd(i.price!)} = `}
               <strong className="tabular-nums text-ink">{usd(total)}</strong>
@@ -689,6 +700,7 @@ function OptionCard({ group, quantity, rules, busy, onChoose }: { group: Variant
 /** The answer, before any question: one product, its total, and how it would be bought, in a sentence. */
 function Recommended({
   item,
+  own,
   onSize,
   group,
   quantity,
@@ -700,6 +712,8 @@ function Recommended({
   onSetAgency,
 }: {
   item: DiveItem;
+  /** The request's own figure, when it decides how this is bought. */
+  own: number | null;
   onSize: (i: DiveItem) => void;
   group?: VariantGroup<DiveItem>;
   quantity: number;
@@ -713,7 +727,7 @@ function Recommended({
   const sized = Boolean(group && group.items.length > 1);
   const price = item.price;
   const total = price != null ? price * quantity : null;
-  const { route } = routeFor(total, rules, { onContract: Boolean(item.contract_id) });
+  const { route } = routeFor(own ?? total, rules, { onContract: Boolean(item.contract_id) });
   return (
     <article aria-label="Recommended" className="border-2 border-primary-darker bg-white">
       <div className="flex flex-wrap items-center justify-between gap-2 bg-brand-deep px-4 py-2">
@@ -749,7 +763,7 @@ function Recommended({
               .
             </>
           ) : (
-            `${usd(price)} ${item.unit ? `per ${item.unit}` : "each"}. Say how many to see how it's bought.`
+            `${usd(price)} ${item.unit ? `per ${item.unit}` : "each"}. ${own != null ? `The request is for about ${usd(own)}, so that decides how it's bought.` : "Say how many to see how it's bought."}`
           )}{" "}
           <span className={item.usable ? "text-success-darker" : "text-base-darker"}>{item.access}</span>
         </p>
@@ -775,6 +789,7 @@ function OffRampPanel({
   state,
   quantity,
   limit,
+  own,
   ctx,
   busy,
   onOpen,
@@ -785,6 +800,8 @@ function OffRampPanel({
   state: DiveState;
   quantity: number;
   limit: number;
+  /** The purchase's own figure, when the request gives one. */
+  own: number | null;
   ctx: Context | null;
   busy: boolean;
   onOpen: (o?: { hash?: string; to?: (id: string) => string }) => void;
@@ -802,12 +819,12 @@ function OffRampPanel({
           {state.matched === 0 ? "Nothing fits? Three ways to buy it anyway" : "None of these fit? Three ways to buy it anyway"}
         </h2>
         <span className={`${label} text-base-dark`}>
-          {quantity.toLocaleString()} × {state.query}
+          {own == null && `${quantity.toLocaleString()} × `}{state.query}
         </span>
       </div>
       {ramp.total && (
         <div className="px-4 pb-2 pt-3">
-          <div className={`${label} text-base-dark`}>Estimated total, from the typical prices on the shortlist</div>
+          <div className={`${label} text-base-dark`}>{own != null ? "The request's own figure" : "Estimated total, from the typical prices on the shortlist"}</div>
           <div className="relative mt-7 h-2.5 bg-base-lightest" role="img" aria-label={`Estimated total ${usd(ramp.total.min)} to ${usd(ramp.total.max)}; quick-buy limit ${usd(limit)}`}>
             <span className="absolute inset-y-0 left-0 bg-success-lighter" style={{ width: at(limit) }} />
             <span className="absolute -top-6 -translate-x-1/2 whitespace-nowrap font-mono text-ui-4xs text-base-dark" style={{ left: at(limit) }}>
@@ -818,7 +835,7 @@ function OffRampPanel({
           </div>
           <p className="mt-2 text-ui-2xs tabular-nums text-base-darker">
             {usd(ramp.total.min)}
-            {ramp.total.max > ramp.total.min && ` to ${usd(ramp.total.max)}`} for {quantity.toLocaleString()}. {ramp.because}
+            {ramp.total.max > ramp.total.min && ` to ${usd(ramp.total.max)}`}{own == null && ` for ${quantity.toLocaleString()}`}. {ramp.because}
           </p>
         </div>
       )}
@@ -886,6 +903,7 @@ function OffRampPanel({
 /** One product chosen: the order's total, how it would be bought, and where to go next. */
 function RouteStage({
   item,
+  own,
   quantity,
   rules,
   busy,
@@ -893,6 +911,7 @@ function RouteStage({
   onPlan,
 }: {
   item: DiveItem;
+  own: number | null;
   quantity: number;
   rules: RuleSet;
   busy: boolean;
@@ -914,7 +933,7 @@ function RouteStage({
     }
   };
   const total = item.price != null ? item.price * quantity : null;
-  const { route } = routeFor(total, rules, { onContract: Boolean(item.contract_id) });
+  const { route } = routeFor(own ?? total, rules, { onContract: Boolean(item.contract_id) });
   // A co-op or state contract product with a contract price this agency can use goes in the cart like any other.
   const cartable = canCart(item);
   const cartButton =
@@ -956,8 +975,9 @@ function RouteStage({
         </div>
         <div className="bg-white px-5 py-3.5">
           <dt className={`${label} !text-ui-4xs text-base-dark`}>Total</dt>
-          <dd className="text-heading-lg font-bold tabular-nums text-ink">{total != null ? usd(total) : "By quote"}</dd>
-          {item.vintage && <dd className="text-ui-3xs text-base-dark">{item.vintage}</dd>}
+          <dd className="text-heading-lg font-bold tabular-nums text-ink">{own != null ? `About ${usd(own)}` : total != null ? usd(total) : "By quote"}</dd>
+          {own != null && <dd className="text-ui-3xs text-base-dark">From the request</dd>}
+          {own == null && item.vintage && <dd className="text-ui-3xs text-base-dark">{item.vintage}</dd>}
         </div>
         <div className="bg-white px-5 py-3.5">
           <dt className={`${label} !text-ui-4xs text-base-dark`}>How it's bought</dt>

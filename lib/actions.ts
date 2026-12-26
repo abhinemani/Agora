@@ -1076,7 +1076,7 @@ function resultCandidates(db: Db, request: Request, n: number): { hits: CatalogP
 const fitInputOf = (h: CatalogProductHit): FitInput => ({ id: `c:${h.product_id}`, name: h.name, kind: h.kind, maker: h.maker, unit: h.routes[0]?.unit ?? null, specs: h.specs });
 
 /** The results page's products, with the model's reading and fit verdicts applied where it has made them: products
- * judged to fit first, those judged not to fit set aside with their reasons (unless nothing else is left). */
+ * judged to fit first, those judged not to fit set aside with their reasons. When none fits there are no products to show. */
 function resultProducts(db: Db, request: Request): { products: Results["catalog_products"]; pending: boolean } {
   const item = request.parsed.item;
   const reading = readingNow(item);
@@ -1091,7 +1091,7 @@ function resultProducts(db: Db, request: Request): { products: Results["catalog_
   const rank = (h: CatalogProductHit) => (h.fit_verdict === "fits" ? 2 : h.fit_verdict === "no" ? 0 : 1);
   const ordered = judged.map((h, i) => ({ h, i })).sort((a, b) => rank(b.h) - rank(a.h) || a.i - b.i).map((x) => x.h);
   const fitting = ordered.filter((h) => h.fit_verdict !== "no");
-  const shown = (fitting.length ? fitting : ordered).slice(0, 8);
+  const shown = fitting.slice(0, 8);
   const pending = modelOn() && (!reading || hits.some((h) => !fitNow(item, fitInputOf(h))));
   if (!shown.length) return { products: undefined, pending };
   return {
@@ -1101,7 +1101,7 @@ function resultProducts(db: Db, request: Request): { products: Results["catalog_
       retrieved: catalogRetrieved(),
       reading: reading ? { read_as: reading.read_as, log_id: reading.log_id } : null,
       fit_log: fitLog,
-      set_aside: fitting.length ? ordered.filter((h) => h.fit_verdict === "no") : [],
+      set_aside: ordered.filter((h) => h.fit_verdict === "no"),
     },
     pending,
   };

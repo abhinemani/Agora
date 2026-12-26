@@ -154,6 +154,18 @@ export const METRO_MORE_POLICIES: LocalPolicy[] = [
     notes: [],
   },
   {
+    agency: "Hennepin County", state: "MN", entity: "county", metro: "Minneapolis-St. Paul", read_on: "2026-12-26", main: read("Minnesota Statutes § 383B.145, competitive bidding in Hennepin County", "https://www.revisor.mn.gov/statutes/2025/2025-10-19%2013:31:46+00:00/cite/383B.145/pdf", "2025"),
+    rules: [
+      { id: "hen-formal", kind: "formal", from: 10_000, above: false, text: "At $10,000 or more, a state law written for Hennepin County asks for public notice and sealed bids.", quote: "All bids estimated to cost $10,000 or more shall be sealed, in writing", source: read("Minnesota Statutes § 383B.145, competitive bidding in Hennepin County", "https://www.revisor.mn.gov/statutes/2025/2025-10-19%2013:31:46+00:00/cite/383B.145/pdf", "2025") },
+      { id: "hen-admin", kind: "approval", from: 0, above: false, who: "County administrator", text: "The county administrator awards to the lowest bid that meets the specifications. Any other choice goes to the county board.", quote: "The administrator shall award the contract to the lowest bid meeting", source: read("Minnesota Statutes § 383B.145, competitive bidding in Hennepin County", "https://www.revisor.mn.gov/statutes/2025/2025-10-19%2013:31:46+00:00/cite/383B.145/pdf", "2025") },
+    ],
+    missing: ["The county's own purchasing rules under this law, and its steps below $10,000.", "Whether the county can use co-ops under its own rules."],
+    notes: [
+      "The law also ties the county to the state's general bidding law, which starts sealed bids at a much higher amount. It doesn't say how the two fit together for a purchase between them, so Agora uses the stricter one. Ask the county's purchasing office.",
+      "Bidders must submit a statement that they didn't collude.",
+    ],
+  },
+  {
     agency: "Metropolitan Council", aka: ["Metropolitan Council (Metro Transit)", "Metro Transit"], state: "MN", entity: "special_district", metro: "Minneapolis-St. Paul", read_on: "2026-12-26", main: read("Metropolitan Council Procurement Matrix", "https://content.govdelivery.com/attachments/MNORGMETC/2024/01/09/file_attachments/2740417/How_to_Purchase_Matrix_2024.pdf", "January 2024"),
     rules: [
       { id: "mcn-small", kind: "discretion", from: 0, above: false, text: "At $10,000 or less, staff pick a vendor using good business judgment. The line is $25,000 for vendors in the council's small business program.", quote: "Requests at $10,000 or below, the Requestor or Procurement selects a vendor using good business judgment", source: read("Metropolitan Council Procurement Matrix", "https://content.govdelivery.com/attachments/MNORGMETC/2024/01/09/file_attachments/2740417/How_to_Purchase_Matrix_2024.pdf", "January 2024") },
@@ -472,6 +484,7 @@ export const METRO_MORE_POLICIES: LocalPolicy[] = [
       "The city manager approves putting out any request over $50,000.",
       "At $5,000 or less, the purchase goes to a certified small business unless the chief procurement officer finds that impractical or too costly.",
       "A service contract of $20,000 or more pays the city's living wage, except for professional work.",
+      "The city's sewer district (MSDGC) has a manual of its own, also from 2016. For what only the sewer district buys, it follows Ohio's county bidding law: an emergency needs a unanimous vote of the county commissioners, and three estimates from $50,000 to $100,000.",
       "The manual is from 2016. The city code's chapter 321 may have newer amounts."],
   },
   {
@@ -1010,7 +1023,6 @@ export const METRO_MORE_GAPS: LocalGap[] = [
   // Detroit
   { agency: "Oakland County", state: "MI", looked_on: "2026-12-25", found: "The county posts its purchasing manual in 11 files, listed on this page. The site that holds them couldn't be checked for its rules on programs, so a person has to save them. Section 2300 covers bids and proposals.", url: "https://oakgov.com/government/purchasing/about-us/policies-procedures" },
   // Minneapolis-St. Paul
-  { agency: "Hennepin County", state: "MN", looked_on: "2026-12-25", found: "The county follows a state law written for it (Minnesota Statutes 383B.145), which says bids estimated at $10,000 or more are sealed, along with the state's general contracting law. The county's own purchasing limits didn't turn up.", url: "https://www.revisor.mn.gov/statutes/2025/2025-10-19%2013:31:46+00:00/cite/383B.145/pdf" },
   { agency: "Minneapolis Public Schools", state: "MN", looked_on: "2026-12-25", found: "No purchasing policy with dollar limits turned up. The district's procurement site is here.", url: "https://procurement.mpls.k12.mn.us/Home" },
   // New York
   { agency: "Hudson County", state: "NJ", looked_on: "2026-12-25", found: "No purchasing document turned up for the county.", url: null },

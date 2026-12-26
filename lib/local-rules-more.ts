@@ -292,7 +292,15 @@ export const MORE_POLICIES: LocalPolicy[] = [
       { id: "mdc-coop", kind: "coop", from: null, above: false, text: "The purchasing director may use another government's bid contract when the county has none at the same price or lower.", quote: "may award a contract by accessing the competitively solicited contract of any other governmental or quasi-governmental entity or not-for-profit organization", source: MIAMI_DADE },
     ],
     missing: ["How many quotes staff get from $25,000 to $250,000."],
-    notes: ["The county's guidance manual has the purchasing director award up to $500,000, and the mayor from there to $5,000,000."],
+    notes: [
+      "The county's guidance manual has the purchasing director award up to $500,000, and the mayor from there to $5,000,000.",
+      "A single source, a bid waiver or keeping an existing system has lower lines: the department up to $25,000, the purchasing director up to $250,000 and the board above that (manual, § 3.1).",
+      "Staff must always consider another government's contract before starting a bid (Resolution R-252-25).",
+      "From $25,000 to $250,000, a purchase is set aside for certified small firms when at least two can do it.",
+      "A county purchasing card stops at $1,000 a transaction.",
+      "A firm needs a county tax receipt at least a year old to count as local (Ordinance 26-62).",
+      "With federal money, the local and small business preferences don't apply, and a price over $250,000 needs a cost or price analysis.",
+    ],
   },
   {
     agency: "Fulton County", aka: ["Fulton County Government"], state: "GA", entity: "county", metro: "Atlanta", read_on: "2026-12-26", main: FULTON,

@@ -487,6 +487,32 @@
      "read": "checked"
     },
     {
+     "id": "route:hhfpr-small",
+     "topic": "exempt",
+     "text": "Under $100,000, a Houston business within 5% of the lowest bid wins.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "If contract value is under $100,000, then contract is awarded to city business that is within 5%",
+     "cite": "Hire Houston First, Program Criteria for Awards",
+     "url": "https://houstontx.gov/obo/hirehoustonfirst",
+     "read": "checked"
+    },
+    {
+     "id": "route:housh-petty",
+     "topic": "special",
+     "text": "Houston can pay for a purchase of $100 or less from petty cash.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Petty cash purchases are valued at $100 or less",
+     "cite": "Procurement Standard Operating Procedures, Petty Cash Purchase",
+     "url": "https://houstontx.gov/hcdrecovery/policies/05-08_Procurement_Standard_Operating_Procedures-032426.pdf",
+     "read": "checked"
+    },
+    {
      "id": "policy:hou-quotes",
      "topic": "amount",
      "text": "Over $3,000, Houston posts the purchase for informal bids. Where the chief procurement officer lets a department ask for quotes instead, it needs at least three in writing.",
@@ -523,6 +549,19 @@
      "quote": "Per COH A.P. 5-8, the City’s simplified acquisition threshold is $100,000.",
      "cite": null,
      "url": "https://houstontx.gov/hcdrecovery/policies/05-08_Procurement_Standard_Operating_Procedures-032426.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:hhfpr-large",
+     "topic": "exempt",
+     "text": "At $100,000 or more, a Houston business within 3% of the lowest bid wins.",
+     "from": 100000,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "If contract value is $100,000 or greater, then contract is awarded to city business that is within",
+     "cite": "Hire Houston First, Program Criteria for Awards",
+     "url": "https://houstontx.gov/obo/hirehoustonfirst",
      "read": "checked"
     }
    ],
@@ -634,10 +673,10 @@
      "read": "checked"
     },
     {
-     "label": "City of Houston Administrative Procedure 5-9, Formal Procurement",
-     "url": "https://houstontx.gov/policies/adminpolicies/5-9.pdf",
-     "dated": "August 8, 2022",
-     "saved_as": "research/documents/houston/city-of-houston-ap-5-9-competitive-sealed-bids.pdf",
+     "label": "City of Houston, Hire Houston First program rules",
+     "url": "https://houstontx.gov/obo/hirehoustonfirst",
+     "dated": null,
+     "saved_as": "research/documents/houston/city-of-houston-hire-houston-first-program-rules.html",
      "read": "checked"
     },
     {
@@ -648,17 +687,17 @@
      "read": "checked"
     },
     {
+     "label": "City of Houston Administrative Procedure 5-9, Formal Procurement",
+     "url": "https://houstontx.gov/policies/adminpolicies/5-9.pdf",
+     "dated": "August 8, 2022",
+     "saved_as": "research/documents/houston/city-of-houston-ap-5-9-competitive-sealed-bids.pdf",
+     "read": "checked"
+    },
+    {
      "label": "AP 5-7 Procurement Standards",
      "url": "https://houstontx.gov/policies/adminpolicies/5-7.pdf",
      "dated": "08/08/2022",
      "saved_as": "research/documents/houston/city-of-houston-ap-5-7-procurement-standards.pdf",
-     "read": "once"
-    },
-    {
-     "label": "Hire Houston First program rules",
-     "url": "https://houstontx.gov/obo/hirehoustonfirst",
-     "dated": "",
-     "saved_as": "research/documents/houston/city-of-houston-hire-houston-first-program-rules.html",
      "read": "once"
     },
     {
@@ -681,6 +720,10 @@
     "file": "seed/rules/found/gov_tx_houston.json"
    },
    "notes": [
+    "A city purchasing card stops at $3,000 a transaction and $10,000 a month.",
+    "A firm paid more than $50,000 by the city in a year needs the council's authorization.",
+    "A Houston business within 5% of the lowest bid wins under $100,000, and within 3% from $100,000 (Hire Houston First).",
+    "Quotes go stale after 90 days.",
     "Two city documents disagree on where formal bidding starts. The housing department's procedures, approved January 21, 2026, say the city's line is $100,000. The citywide procedure posted online, approved November 6, 2023, says it is the amount the law sets, then $50,000. Agora uses the newer one.",
     "The council's $50,000 line comes from the older procedures and may have moved too. Ask the Strategic Procurement Division."
    ],
@@ -3216,6 +3259,110 @@
      "read": "checked"
     },
     {
+     "id": "policy:sgl-coop",
+     "topic": "contract",
+     "text": "Sugar Land can use another government's contract or a co-op's, under state law. These words are in its guide for federal transit money.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "When using interlocal or cooperative purchasing, the Purchasing Agent is required to effect as much",
+     "cite": null,
+     "url": "https://www.sugarlandtx.gov/DocumentCenter/View/40842/COSL-Guidelines-for-FTA-Procurement---FINAL",
+     "read": "checked"
+    },
+    {
+     "id": "route:sugfx-sole",
+     "topic": "special",
+     "text": "Sugar Land can buy without competition when one source has the item and no other method works.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The Purchasing Department makes the final decision.",
+     "quote": "The item is available only from a single source",
+     "cite": "Guidelines for FTA Procurement, § 10.2.2.1",
+     "url": "https://www.sugarlandtx.gov/DocumentCenter/View/40842/COSL-Guidelines-for-FTA-Procurement---FINAL",
+     "read": "checked"
+    },
+    {
+     "id": "route:sugfx-emergency",
+     "topic": "special",
+     "text": "Sugar Land can buy without competition when a threat to health, safety or property can’t wait.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The Purchasing Department makes the final decision.",
+     "quote": "The public exigency or emergency",
+     "cite": "Guidelines for FTA Procurement, § 10.2.2.2",
+     "url": "https://www.sugarlandtx.gov/DocumentCenter/View/40842/COSL-Guidelines-for-FTA-Procurement---FINAL",
+     "read": "checked"
+    },
+    {
+     "id": "route:sugfx-inadequate",
+     "topic": "special",
+     "text": "Sugar Land can buy without competition after asking several sources and finding too little competition.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The Purchasing Department makes the final decision.",
+     "quote": "After solicitation of a number of sources, competition is determined inadequate",
+     "cite": "Guidelines for FTA Procurement, § 10.2.2.4",
+     "url": "https://www.sugarlandtx.gov/DocumentCenter/View/40842/COSL-Guidelines-for-FTA-Procurement---FINAL",
+     "read": "checked"
+    },
+    {
+     "id": "route:sugfx-parts",
+     "topic": "special",
+     "text": "Sugar Land can buy a replacement part straight from the original maker.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The Purchasing Department makes the final decision.",
+     "quote": "directly from the original manufacturer or supplier",
+     "cite": "Guidelines for FTA Procurement, § 10.2.2.5",
+     "url": "https://www.sugarlandtx.gov/DocumentCenter/View/40842/COSL-Guidelines-for-FTA-Procurement---FINAL",
+     "read": "checked"
+    },
+    {
+     "id": "route:sugfx-interlocal",
+     "topic": "contract",
+     "text": "Sugar Land can buy common goods and services through a state or local agreement.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "the City may opt to enter into state and local interlocal agreements or",
+     "cite": "Guidelines for FTA Procurement, § 9.12",
+     "url": "https://www.sugarlandtx.gov/DocumentCenter/View/40842/COSL-Guidelines-for-FTA-Procurement---FINAL",
+     "read": "checked"
+    },
+    {
+     "id": "route:sugfx-piggyback",
+     "topic": "contract",
+     "text": "Sugar Land can take over buying rights from another agency’s contract.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Piggybacking is permissible when the solicitation document and",
+     "cite": "Guidelines for FTA Procurement, § 16.0",
+     "url": "https://www.sugarlandtx.gov/DocumentCenter/View/40842/COSL-Guidelines-for-FTA-Procurement---FINAL",
+     "read": "checked"
+    },
+    {
+     "id": "route:sugpx-small",
+     "topic": "exempt",
+     "text": "Sugar Land can pick a professional up to $50,000 from an informal request for qualifications.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "initiating department will select a firm using an",
+     "cite": "Policy PU-109, C(5)(a)",
+     "url": "https://www.sugarlandtx.gov/DocumentCenter/View/30894/Procurement-of-Professional-Services-and-Consulting",
+     "read": "checked"
+    },
+    {
      "id": "policy:sgl-quotes",
      "topic": "amount",
      "text": "From $3,000 to $50,000 a year, Sugar Land gets formal quotes. The guide gives no number, and asks two historically underutilized businesses in Fort Bend County.",
@@ -3252,6 +3399,32 @@
      "quote": "Council makes the final decision requesting the award of the contract.",
      "cite": null,
      "url": "https://sugarlandtx.gov/DocumentCenter/View/38133/Vendor-Guide",
+     "read": "checked"
+    },
+    {
+     "id": "route:sugpx-mid",
+     "topic": "exempt",
+     "text": "Sugar Land can choose from its list of firms already approved, up to $250,000.",
+     "from": 50000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "a minimum of three (3) firms from the list of pre-qualified providers",
+     "cite": "Policy PU-109, C(5)(b)",
+     "url": "https://www.sugarlandtx.gov/DocumentCenter/View/30894/Procurement-of-Professional-Services-and-Consulting",
+     "read": "checked"
+    },
+    {
+     "id": "route:sugpx-waive",
+     "topic": "exempt",
+     "text": "Above $250,000, Sugar Land can hire a professional without a formal request when one isn’t in its best interest.",
+     "from": 250000,
+     "above": true,
+     "quotes": null,
+     "approver": "Purchasing approves before any talks start. A department can appeal to its executive.",
+     "quote": "proceed with a formal solicitation process",
+     "cite": "Policy PU-109, C(7)(b)",
+     "url": "https://www.sugarlandtx.gov/DocumentCenter/View/30894/Procurement-of-Professional-Services-and-Consulting",
      "read": "checked"
     }
    ],
@@ -3360,28 +3533,32 @@
      "read": "checked"
     },
     {
-     "label": "Another page to save by hand",
+     "label": "City of Sugar Land Guidelines for FTA Procurement",
      "url": "https://www.sugarlandtx.gov/DocumentCenter/View/40842/COSL-Guidelines-for-FTA-Procurement---FINAL",
-     "dated": null,
+     "dated": "February 1, 2025",
      "saved_as": "research/documents/houston/city-of-sugar-land-guidelines-for-fta-procurement.pdf",
-     "read": "not_opened"
+     "read": "checked"
     },
     {
-     "label": "Another page to save by hand",
+     "label": "City of Sugar Land Policy PU-109, professional services",
      "url": "https://www.sugarlandtx.gov/DocumentCenter/View/30894/Procurement-of-Professional-Services-and-Consulting",
-     "dated": null,
+     "dated": "March 25, 2022",
      "saved_as": "research/documents/houston/city-of-sugar-land-procurement-of-professional-services-and-consulting.pdf",
-     "read": "not_opened"
+     "read": "checked"
     }
    ],
    "waiting": {
     "passages": 4,
     "file": "seed/rules/found/gov_tx_sugar-land.json"
    },
-   "notes": [],
+   "notes": [
+    "With federal transit money, Sugar Land gets three quotes from $3,000 to $50,000 and tries two historically underutilized businesses in Fort Bend County. Local firms get no preference.",
+    "With federal transit money, adding goods that weren't in another agency's contract is barred, and an option nobody priced in the bid counts as a single source.",
+    "The city's rules for hiring professionals (PU-109) end on March 25, 2027, unless they are renewed."
+   ],
    "missing": [
     "The city's own purchasing policy. This is an undated guide for suppliers.",
-    "Whether the city can use co-ops, and the city manager's limit.",
+    "The city manager's limit.",
     "Another page to save by hand. Save by hand. Found by search, not read. The site limits automated reading in places",
     "Another page to save by hand. Save by hand. Found by search, not read. The site limits automated reading in places"
    ],
@@ -6499,6 +6676,45 @@
      "read": "checked"
     },
     {
+     "id": "route:sjcpp-sole",
+     "topic": "special",
+     "text": "San Jacinto College can skip competition when only one known source can supply the item.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The Purchasing Department has the last word.",
+     "quote": "Sole source may exist when there is only one known source of supply available",
+     "cite": "Procedure III.3007.A.a, Sole Source Purchases",
+     "url": "https://accessibilityapp.sanjac.edu/about/policies-procedures/III-3007-A-a-Purchasing.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:sjcpp-professional",
+     "topic": "exempt",
+     "text": "San Jacinto College picks these professionals on competence and never by competitive bids.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Contracts for these professional services shall be made on the basis of demonstrated competence",
+     "cite": "Procedure III.3007.A.a, Professional Services",
+     "url": "https://accessibilityapp.sanjac.edu/about/policies-procedures/III-3007-A-a-Purchasing.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:sjcpp-books",
+     "topic": "special",
+     "text": "San Jacinto College buys its books and textbooks through its own bookstore.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "bookstore. All purchases of books and textbooks utilized by the College should be done through",
+     "cite": "Procedure III.3007.A.a, Campus Bookstore Purchases",
+     "url": "https://accessibilityapp.sanjac.edu/about/policies-procedures/III-3007-A-a-Purchasing.pdf",
+     "read": "checked"
+    },
+    {
      "id": "policy:sjc-three",
      "topic": "amount",
      "text": "From $15,000 to $99,999.99, the college gets three written quotes.",
@@ -6650,7 +6866,10 @@
     "passages": 7,
     "file": "seed/rules/found/gov_tx_san-jacinto-college-district.json"
    },
-   "notes": [],
+   "notes": [
+    "A college purchasing card stops at $1,500 an item.",
+    "A standing order over $15,000 needs a quote, a contract or a bid behind it."
+   ],
    "missing": [
     "Another page to save by hand. Save by hand. The site's rules bar automated reading of this folder"
    ],
@@ -9540,6 +9759,97 @@
      "read": "checked"
     },
     {
+     "id": "route:sjrm-support",
+     "topic": "exempt",
+     "text": "The authority needs no quotes to keep paying for support on software or hardware it already uses.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "software/hardware already in use and requiring continuous support",
+     "cite": "Procurement Manual, chapter 4, 7.1",
+     "url": "https://www.sjra.net/wp-content/uploads/2022/05/Procurement-and-Contract-Policy-and-Procedure-Manual.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:sjrm-emergency",
+     "topic": "special",
+     "text": "The authority can skip competition to protect public health or safety, or after unforeseen damage to public property.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The general manager decides. The full board gets a report at its next meeting.",
+     "quote": "protect the public health or safety of Authority facilities or residents, or",
+     "cite": "Procurement Manual, chapter 7, III.A.1.1",
+     "url": "https://www.sjra.net/wp-content/uploads/2022/05/Procurement-and-Contract-Policy-and-Procedure-Manual.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:sjrm-auction",
+     "topic": "special",
+     "text": "The authority can buy materials, supplies or equipment at a public auction without its own competition.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "open to the public are not subject to competitive procurement",
+     "cite": "Procurement Manual, chapter 7, III.A.6",
+     "url": "https://www.sjra.net/wp-content/uploads/2022/05/Procurement-and-Contract-Policy-and-Procedure-Manual.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:sjrm-land",
+     "topic": "exempt",
+     "text": "The authority doesn’t have to compete the purchase of land or right-of-way.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Land or Right-of-Way. The purchase or sale of land or right-of-way is not subject to",
+     "cite": "Procurement Manual, chapter 7, III.A.5",
+     "url": "https://www.sjra.net/wp-content/uploads/2022/05/Procurement-and-Contract-Policy-and-Procedure-Manual.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:sjrm-design",
+     "topic": "exempt",
+     "text": "The authority can pick a design firm on judgment when the whole project is $25,000 or less.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "will recommend the most highly qualified provider using their professional judgment",
+     "cite": "Procurement Manual, chapter 5, C.3",
+     "url": "https://www.sjra.net/wp-content/uploads/2022/05/Procurement-and-Contract-Policy-and-Procedure-Manual.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:sjrm-design-more",
+     "topic": "exempt",
+     "text": "The authority needs no new request when design work extends an earlier project.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "The proposed Project is the extension or expansion of a previous project",
+     "cite": "Procurement Manual, chapter 5, C.4.1",
+     "url": "https://www.sjra.net/wp-content/uploads/2022/05/Procurement-and-Contract-Policy-and-Procedure-Manual.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:sjrm-legal",
+     "topic": "exempt",
+     "text": "The general manager can choose an outside lawyer on experience and agree a fair price.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "For any new engagement the GM will select a well-qualified attorney or law firm on the",
+     "cite": "Procurement Manual, chapter 5, D",
+     "url": "https://www.sjra.net/wp-content/uploads/2022/05/Procurement-and-Contract-Policy-and-Procedure-Manual.pdf",
+     "read": "checked"
+    },
+    {
      "id": "policy:sjr-quotes",
      "topic": "amount",
      "text": "Over $25,000, the authority asks at least three suppliers for written quotes on materials and equipment.",
@@ -9549,6 +9859,19 @@
      "approver": null,
      "quote": "must be solicited from at least three Vendors",
      "cite": null,
+     "url": "https://www.sjra.net/wp-content/uploads/2022/05/Procurement-and-Contract-Policy-and-Procedure-Manual.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:sjrm-design-mid",
+     "topic": "exempt",
+     "text": "The authority can send an informal request to the design firms already on its list.",
+     "from": 25000,
+     "above": true,
+     "quotes": null,
+     "approver": null,
+     "quote": "An informal RFQ may be used in lieu of a formal RFQ when the estimated total",
+     "cite": "Procurement Manual, chapter 5, C.2.1",
      "url": "https://www.sjra.net/wp-content/uploads/2022/05/Procurement-and-Contract-Policy-and-Procedure-Manual.pdf",
      "read": "checked"
     },
@@ -9669,6 +9992,8 @@
     "file": "seed/rules/found/gov_tx_san-jacinto-river-authority.json"
    },
    "notes": [
+    "Technology and other purchases up to $25,000 need one written quote. Construction from $25,000 to $75,000 needs three, and above $75,000 it is advertised.",
+    "A purchase over $75,000 that isn't in the budget goes to the board.",
     "The quote steps come from the 2022 manual, and the approval limit from the 2026 policy."
    ],
    "missing": [

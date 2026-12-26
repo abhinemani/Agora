@@ -197,16 +197,25 @@
      "from": 0,
      "needs": "Not on file: ask purchasing",
      "set_by": [],
-     "approver": null
+     "approver": "Superintendent"
     },
     {
-     "amount": "$31,321 or more",
+     "amount": "Exactly $31,321",
      "from": 31321,
      "needs": "A formal bid",
      "set_by": [
       "state"
      ],
-     "approver": null
+     "approver": "Superintendent"
+    },
+    {
+     "amount": "Over $31,321",
+     "from": 31321,
+     "needs": "A formal bid",
+     "set_by": [
+      "state"
+     ],
+     "approver": "Board of education"
     }
    ],
    "local_rules": [
@@ -222,6 +231,45 @@
      "cite": null,
      "url": "https://grps-cdn.fxbrt.com/downloads/boe/section_3000_fiscal_management/policy_3660-_bidsquotations_and_local_preference_6-2018_ada.pdf",
      "read": "once"
+    },
+    {
+     "id": "policy:grs-super",
+     "topic": "approve",
+     "text": "The superintendent or a designee approves a purchase up to the state's yearly bid limit for schools.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "Superintendent",
+     "quote": "Superintendent or designee shall authorize the purchase, lease, or agreement that is equal",
+     "cite": null,
+     "url": "https://grps-cdn.fxbrt.com/downloads/transparency/other_information/procurement_policy.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:grpsp-emergency",
+     "topic": "special",
+     "text": "Grand Rapids Public Schools can set its bid and quote rules aside in an emergency that could affect students’ or staff’s safety.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Requirements, may be suspended if an emergency is declared by the Superintendent or",
+     "cite": "Policy 3610, Emergency Purchases",
+     "url": "https://grps-cdn.fxbrt.com/downloads/transparency/other_information/procurement_policy.pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:grs-board",
+     "topic": "approve",
+     "text": "The board approves a purchase over the state's yearly bid limit for schools, $31,321 in the state's latest memo.",
+     "from": 31321,
+     "above": true,
+     "quotes": null,
+     "approver": "Board of education",
+     "quote": "inter-agency agreements when the initial order, contract, or agreement exceeds the base",
+     "cite": null,
+     "url": "https://grps-cdn.fxbrt.com/downloads/transparency/other_information/procurement_policy.pdf",
+     "read": "checked"
     }
    ],
    "disagreements": [
@@ -285,14 +333,23 @@
      "dated": "June 18, 2018",
      "saved_as": null,
      "read": "once"
+    },
+    {
+     "label": "Grand Rapids Public Schools Policy 3610, Purchasing Goods and Services",
+     "url": "https://grps-cdn.fxbrt.com/downloads/transparency/other_information/procurement_policy.pdf",
+     "dated": "April 10, 2017",
+     "saved_as": "research/documents/grand-rapids/grand-rapids-public-schools-policy-3610-purchasing-goods-and-services.pdf",
+     "read": "checked"
     }
    ],
    "waiting": null,
    "notes": [
-    "Local vendors get a 5% bid discount, except where federal money pays."
+    "Local vendors get a 5% bid discount, except where federal money pays.",
+    "On construction, the discount for local firms stops at 5% or $25,000 a bid, whichever is lower (Policy 3670).",
+    "The $31,321 figure is the state's, and it changes each year. The policy names no amount."
    ],
    "missing": [
-    "The amounts. The policy points to the federal micro-purchase limit for quotes, from at least three vendors, and to the yearly figure from the Michigan Department of Education for bids and the board's approval."
+    "The amount where quotes start. The policy points to the federal micro-purchase limit, with quotes from at least three vendors."
    ],
    "law": {
     "as": "MI school_district",

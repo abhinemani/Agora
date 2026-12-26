@@ -23,7 +23,12 @@ export const METRO_POLICIES: LocalPolicy[] = [
       { id: "hou-coop", kind: "coop", from: null, above: false, text: "The city can buy through a co-op or another government. Over $3,000 it tries to get three quotes from the co-op's own suppliers.", quote: "Whenever feasible and when there is more than one vendor available that offers the good or service valued over $3,000, the City shall attempt to obtain at least three quotes from contractors/vendors on the cooperative program that may be utilized before making the purchase.", source: read("City of Houston Administrative Procedure 5-11, Cooperative and Interlocal Purchasing", "https://houstontx.gov/policies/adminpolicies/5-11.pdf", "December 12, 2022") },
     ],
     missing: [],
-    notes: ["Two city documents disagree on where formal bidding starts. The housing department's procedures, approved January 21, 2026, say the city's line is $100,000. The citywide procedure posted online, approved November 6, 2023, says it is the amount the law sets, then $50,000. Agora uses the newer one.", "The council's $50,000 line comes from the older procedures and may have moved too. Ask the Strategic Procurement Division."],
+    notes: [
+      "A city purchasing card stops at $3,000 a transaction and $10,000 a month.",
+      "A firm paid more than $50,000 by the city in a year needs the council's authorization.",
+      "A Houston business within 5% of the lowest bid wins under $100,000, and within 3% from $100,000 (Hire Houston First).",
+      "Quotes go stale after 90 days.",
+      "Two city documents disagree on where formal bidding starts. The housing department's procedures, approved January 21, 2026, say the city's line is $100,000. The citywide procedure posted online, approved November 6, 2023, says it is the amount the law sets, then $50,000. Agora uses the newer one.", "The council's $50,000 line comes from the older procedures and may have moved too. Ask the Strategic Procurement Division."],
   },
   {
     agency: "City of Pearland", state: "TX", entity: "municipality", metro: "Houston", read_on: "2026-12-25", main: read("City of Pearland Procurement Policy", "https://pearlandtx.gov/home/showpublisheddocument/33773/638251818501400000", "2023"),
@@ -63,9 +68,14 @@ export const METRO_POLICIES: LocalPolicy[] = [
       { id: "sgl-quotes", kind: "quotes", from: 3_000, above: false, quotes: null, text: "From $3,000 to $50,000 a year, Sugar Land gets formal quotes. The guide gives no number, and asks two historically underutilized businesses in Fort Bend County.", quote: "Formal quotes are sought for commodities and services that cost between $3,000 and $50,000 annually.", source: read("Doing Business with the City of Sugar Land", "https://sugarlandtx.gov/DocumentCenter/View/38133/Vendor-Guide", null) },
       { id: "sgl-formal", kind: "formal", from: 50_000, above: true, text: "Over $50,000 a year for one thing, Sugar Land takes formal bids.", quote: "The City’s formal bid process is required when annual purchases of a commodity or service exceed $50,000.", source: read("Doing Business with the City of Sugar Land", "https://sugarlandtx.gov/DocumentCenter/View/38133/Vendor-Guide", null) },
       { id: "sgl-council", kind: "approval", from: 50_000, above: true, who: "City council", elected: true, text: "The city council makes the final award on a formal bid.", quote: "Council makes the final decision requesting the award of the contract.", source: read("Doing Business with the City of Sugar Land", "https://sugarlandtx.gov/DocumentCenter/View/38133/Vendor-Guide", null) },
+      { id: "sgl-coop", kind: "coop", from: null, above: false, text: "Sugar Land can use another government's contract or a co-op's, under state law. These words are in its guide for federal transit money.", quote: "When using interlocal or cooperative purchasing, the Purchasing Agent is required to effect as much", source: read("City of Sugar Land Guidelines for FTA Procurement", "https://www.sugarlandtx.gov/DocumentCenter/View/40842/COSL-Guidelines-for-FTA-Procurement---FINAL", "February 1, 2025") },
     ],
-    missing: ["The city's own purchasing policy. This is an undated guide for suppliers.", "Whether the city can use co-ops, and the city manager's limit."],
-    notes: [],
+    missing: ["The city's own purchasing policy. This is an undated guide for suppliers.", "The city manager's limit."],
+    notes: [
+      "With federal transit money, Sugar Land gets three quotes from $3,000 to $50,000 and tries two historically underutilized businesses in Fort Bend County. Local firms get no preference.",
+      "With federal transit money, adding goods that weren't in another agency's contract is barred, and an option nobody priced in the bid counts as a single source.",
+      "The city's rules for hiring professionals (PU-109) end on March 25, 2027, unless they are renewed.",
+    ],
   },
   {
     agency: "City of Missouri City", state: "TX", entity: "municipality", metro: "Houston", read_on: "2026-12-26", main: read("City of Missouri City Procurement Policy", "https://missouricitytx.gov/DocumentCenter/View/6808/Purchasing-Policy-30117?bidId=", "March 1, 2017"),
@@ -292,7 +302,10 @@ export const METRO_POLICIES: LocalPolicy[] = [
       { id: "sjc-coop", kind: "coop", from: null, above: false, text: "The college can buy through another government or a co-op by agreement.", quote: "The College may participate in an inter-local agreement with another local government agency, educational institution or a purchasing cooperative organization.", source: read("San Jacinto College Procedure III.3007.A.a, Purchasing", "https://accessibilityapp.sanjac.edu/about/policies-procedures/III-3007-A-a-Purchasing.pdf", "November 12, 2025") },
     ],
     missing: [],
-    notes: [],
+    notes: [
+      "A college purchasing card stops at $1,500 an item.",
+      "A standing order over $15,000 needs a quote, a contract or a bid behind it.",
+    ],
   },
   {
     agency: "Metropolitan Transit Authority of Harris County", aka: ["METRO (Houston)"], state: "TX", entity: "special_district", metro: "Houston", read_on: "2026-12-25", main: read("METRO Procurement Opportunities page", "https://www.ridemetro.org/about/business-to-business/procurement-opportunities", null),
@@ -326,7 +339,10 @@ export const METRO_POLICIES: LocalPolicy[] = [
       { id: "sjr-coop", kind: "coop", from: null, above: false, text: "The authority can buy under an agreement with another government or through a co-op, and must still meet its own bidding requirement.", quote: "Purchases of goods or services under an approved interlocal agreement or cooperative purchasing program shall be conducted in accordance with Texas Government Code Chapters 791 & 792 and shall satisfy the Authority's 2 Procurement Policy February 26, 2026 requirement to seek competitive bids or proposals.", source: read("San Jacinto River Authority Procurement Policy, Resolution 2026-R-02", "https://www.sjra.net/wp-content/uploads/2026/06/Procurement-Policy-Resolution-2026-R-02.pdf", "February 26, 2026") },
     ],
     missing: ["A dollar figure for formal bids on materials and equipment. The 2026 policy points to Texas Water Code chapter 49."],
-    notes: ["The quote steps come from the 2022 manual, and the approval limit from the 2026 policy."],
+    notes: [
+      "Technology and other purchases up to $25,000 need one written quote. Construction from $25,000 to $75,000 needs three, and above $75,000 it is advertised.",
+      "A purchase over $75,000 that isn't in the budget goes to the board.",
+      "The quote steps come from the 2022 manual, and the approval limit from the 2026 policy."],
   },
   {
     agency: "Harris County Hospital District", aka: ["Harris Health", "Harris Health System"], state: "TX", entity: "special_district", metro: "Houston", read_on: "2026-12-25", main: read("Harris Health Board of Trustees packet", "https://www.harrishealth.org/about-us-hh/board/Documents/2026/Board%20Documents/Packets/12.14.26_non-confidential_board_packet_v2.pdf", "December 14, 2026"),
@@ -484,6 +500,7 @@ export const METRO_POLICIES: LocalPolicy[] = [
     ],
     missing: [],
     notes: [
+      "The county's information technology department approves computer purchases first.",
       "Professional services follow the same amounts: three quotes from $10,000 and an open request for proposals at $30,000.",
       "The county board approves change orders that add $30,000 or more.",
       "A contract longer than two years needs the purchasing and finance directors' approval first.",
@@ -874,7 +891,7 @@ export const METRO_POLICIES: LocalPolicy[] = [
       { id: "hdc-coop", kind: "coop", from: null, above: false, text: "The authority can use state and local co-ops and other governments' agreements.", quote: "The HADC may enter into State and/or local cooperative or intergovernmental agreements", source: read("Housing Authority of DeKalb County Procurement Policy, Resolution 4646", "http://www.dekalbhousing.org/pdfs/hadc_procurement_policy.pdf", "November 17, 2010") },
     ],
     missing: ["A newer policy than this one, from 2010. It rests on federal limits that have since changed."],
-    notes: [],
+    notes: ["A second policy, from September 27, 2013 (Resolution 4774), covers purchases without federal money. Over $100,000 it takes competitive proposals, and it asks for bonds on construction over $100,000."],
   },
   {
     agency: "Atlanta Regional Commission", state: "GA", entity: "special_district", metro: "Atlanta", read_on: "2026-12-26", main: read("Atlanta Regional Commission Purchasing and Procurement Policy", "https://procurement.atlantaregional.org/wp-content/uploads/2026/01/Purchasing-Procurement-Policy.pdf", "July 1, 2021"),
@@ -898,7 +915,12 @@ export const METRO_POLICIES: LocalPolicy[] = [
       { id: "brc-coop", kind: "coop", from: null, above: false, text: "The college can buy at prices set by competition by any government or nonprofit co-op.", quote: "established through competitive solicitations by any unit of government established by law or a non-profit buying cooperative.", source: read("Broward College Procurement Procedures, A6Hx2-6.34", "https://www.broward.edu/legal/policies-and-procedures/_docs/procedure/a6hx2-6.34.pdf", "June 27, 2023") },
     ],
     missing: [],
-    notes: ["The $35,000, $65,000 and $325,000 lines follow amounts in Florida law, so they move when the law does."],
+    notes: [
+      "The $35,000, $65,000 and $325,000 lines follow amounts in Florida law, so they move when the law does.",
+      "The policy on architects and engineers (6Hx2-6.40) prints $250,000 for the board's approval of design work. It ties that to the same state amount, which is now $325,000.",
+      "On a three-quote purchase over $10,000 and up to $35,000, two of the quotes come from the college's small business list where that is practical (A6Hx2-6.36).",
+      "Small businesses can get a 10% price preference, and a bid can be set aside for them where three or more can do the work (A6Hx2-6.36).",
+    ],
   },
   {
     agency: "City of Miami", state: "FL", entity: "municipality", metro: "Miami", read_on: "2026-12-25", main: read("Guide to Doing Business With the City of Miami", "https://www.miami.gov/Business-Licenses/Doing-Business-with-the-City/Guide-to-Doing-Business-With-the-City-of-Miami", null),
@@ -1039,7 +1061,9 @@ export const METRO_POLICIES: LocalPolicy[] = [
       { id: "pbc-coop", kind: "coop", from: null, above: false, text: "The county can use another government's contract. The 2024 changes made the conditions simpler.", quote: "simplified the requirements for Piggyback Contracts", source: read("Palm Beach County, Revisions to the County's Purchasing Code", "https://discover.pbc.gov/onecountyonepenny/PDF/FDO_Purchasing_Ordinance_Revisions-February_2024.pdf", "February 15, 2024") },
     ],
     missing: ["The text of the code as adopted, on a site closed to automated readers.", "How many quotes a purchase from $10,000 to $150,000 needs."],
-    notes: ["These figures come from a presentation of the changes. A September 2024 agenda says they took effect on November 16, 2024, and an April 2026 agenda uses the same ones."],
+    notes: [
+      "The county can hire a special lawyer without competition, but over $50,000 the board approves.",
+      "These figures come from a presentation of the changes. A September 2024 agenda says they took effect on November 16, 2024, and an April 2026 agenda uses the same ones."],
   },
   {
     agency: "School District of Palm Beach County", state: "FL", entity: "school_district", metro: "Miami", read_on: "2026-12-26", main: read("School District of Palm Beach County Purchasing Manual, chapter 3", "https://resources.finalsite.net/images/v1782902760/palmbeachschoolsorg/ur5iuclqusjvxnzsyeph/Chapter3requirementsthresholds.pdf", "June 29, 2026"),
@@ -1063,7 +1087,9 @@ export const METRO_POLICIES: LocalPolicy[] = [
       { id: "mdcl-coop", kind: "coop", from: null, above: false, text: "The college can use state contracts, and those of other Florida colleges, universities, school boards and counties, without its own bid.", quote: "the Purchasing Department is authorized to use State contracts, other Florida Community College or University contracts, School Board contracts, and County contracts. This procedure allows the College to waive competitive bidding as these contracts have already been bid.", source: read("Miami Dade College Procurement Process page", "https://mdc.edu/purchasing/procurement-process/", null) },
     ],
     missing: [],
-    notes: ["The college's procedure names the state's purchasing categories, not dollars. The amounts are the ones in section 287.017 of the Florida Statutes: $20,000, $65,000 and $325,000.", "With federal money, two or more quotes are needed above the federal micro-purchase amount."],
+    notes: [
+      "Under $1,000, a department can pay with a college purchasing card.",
+      "The college's procedure names the state's purchasing categories, not dollars. The amounts are the ones in section 287.017 of the Florida Statutes: $20,000, $65,000 and $325,000.", "With federal money, two or more quotes are needed above the federal micro-purchase amount."],
   },
   {
     agency: "South Florida Water Management District", state: "FL", entity: "special_district", metro: "Miami", read_on: "2026-12-26", main: read("South Florida Water Management District, Doing Business with the District", "https://www.sfwmd.gov/sites/default/files/documents/doing_business_with_the_district.pdf", "June 2024"),
@@ -1245,9 +1271,16 @@ export const METRO_POLICIES: LocalPolicy[] = [
       { id: "wcv-three", kind: "quotes", from: 5_000, above: true, quotes: 3, text: "Over $5,000, West Covina gets at least three written quotes.", quote: "a minimum of three written quotes are solicited for items that exceed $5,000.", source: read("City of West Covina, Let's Do Business", "https://www.westcovina.gov/262/Lets-Do-Business", null) },
       { id: "wcv-formal", kind: "formal", from: 150_000, above: true, text: "Over $150,000, West Covina takes formal bids.", quote: "Formal bid procedures are used when the procurement is estimated to exceed $150,000.", source: read("City of West Covina, Let's Do Business", "https://www.westcovina.gov/262/Lets-Do-Business", null) },
       { id: "wcv-council", kind: "approval", from: 150_000, above: true, who: "City council", elected: true, text: "The city council makes every award on a formal bid.", quote: "Awards on formal bids are made by the City Council and implemented by the Purchasing Manager through a purchase order.", source: read("City of West Covina, Let's Do Business", "https://www.westcovina.gov/262/Lets-Do-Business", null) },
+      { id: "wcv-head", kind: "approval", from: 0, above: false, who: "Department head", text: "A department head approves up to $5,000.", quote: "Department Head", source: read("City of West Covina, Purchasing at a Glance", "https://www.westcovina.gov/DocumentCenter/View/3452", null) },
+      { id: "wcv-finance", kind: "approval", from: 5_000, above: true, who: "Finance director", text: "The finance director approves from $5,000 to $30,000.", quote: "Approved by Finance", source: read("City of West Covina, Purchasing at a Glance", "https://www.westcovina.gov/DocumentCenter/View/3452", null) },
+      { id: "wcv-manager", kind: "approval", from: 30_000, above: true, who: "City manager", text: "The city manager approves from $30,000 to $150,000, and is the only employee who can sign a contract.", quote: "The City Manager is the only", source: read("City of West Covina, Purchasing at a Glance", "https://www.westcovina.gov/DocumentCenter/View/3452", null) },
+      { id: "wcv-coop", kind: "coop", step: "Get approval on the city's form before ordering.", from: null, above: false, text: "The city lists using another agency's contract as exempt from its own bidding. It still needs approval first.", quote: "Piggybacking", source: read("City of West Covina, Purchasing at a Glance", "https://www.westcovina.gov/DocumentCenter/View/3452", null) },
     ],
-    missing: ["Whether the city can use co-ops."],
-    notes: ["The page describes quotes by email only up to $30,000, and says nothing more about $30,000 to $150,000."],
+    missing: ["Which co-ops the city uses."],
+    notes: [
+      "From $30,000 to $150,000, the city runs an informal bid or request for proposals.",
+      "Public projects have their own steps: the city manager approves up to $220,000, with informal bids over $75,000. Above $220,000 the city takes formal bids and the council approves.",
+    ],
   },
   {
     agency: "Orange County", aka: ["County of Orange"], state: "CA", entity: "county", metro: "Los Angeles", read_on: "2026-12-26", main: read("Orange County 2026 Contract Policy Manual", "https://cpo.oc.gov/sites/cpo/files/2026-07/2026-Contract-Policy-Manual_July.pdf", "July 24, 2026"),
@@ -1258,13 +1291,17 @@ export const METRO_POLICIES: LocalPolicy[] = [
       { id: "oco-board", kind: "approval", from: 200_000, above: true, who: "Board of supervisors", elected: true, text: "The board of supervisors approves a service contract worth more than $200,000 in any year, and a single-source one over $75,000 a year or three years.", quote: "service contracts and/or revenue generating contracts where for any year of the contract, the annual value to any one contractor exceeds $200,000", source: read("Orange County 2026 Contract Policy Manual", "https://cpo.oc.gov/sites/cpo/files/2026-07/2026-Contract-Policy-Manual_July.pdf", "July 24, 2026") },
       { id: "oco-coop", kind: "coop", from: null, above: false, text: "The county can order under a co-op its procurement officer has approved.", quote: "subordinate contracts issued against CPO approved cooperative programs", source: read("Orange County 2026 Contract Policy Manual", "https://cpo.oc.gov/sites/cpo/files/2026-07/2026-Contract-Policy-Manual_July.pdf", "July 24, 2026") },
     ],
-    missing: ["The 2026 manual's section on federal money, which wasn't read."],
+    missing: [],
     notes: [
       "The board also approves a capital asset from a single source over $75,000, any unbudgeted capital asset over $50,000, and every unbudgeted vehicle (§ 3.2-103).",
       "A design contract over $200,000 a year goes to the board, and so does a single-source one over $75,000 a year (§ 3.4-105).",
       "With federal money, the supplier must have an active SAM.gov registration, and where county and grant rules differ the stricter one applies (§ 3.3-125).",
       "A supplier can’t win on quotes again and again: the last three years of similar contracts count together (§ 3.3-109).",
-      "Services have their own steps: one written quote up to $75,000 over the contract, and a written solicitation above it.", "The board also approves a goods contract with a single source over $250,000 a year or longer than three years."],
+      "Services have their own steps: one written quote up to $75,000 over the contract, and a written solicitation above it.", "The board also approves a goods contract with a single source over $250,000 a year or longer than three years.",
+      "A public works job from $75,000 to $220,000 can go out on informal bids, with notice to the contractors on the county's list ten days ahead (§ 3.5-107).",
+      "A design task order contract over $200,000 goes to the board and stops at $3,000,000 (§ 3.4-108).",
+      "The county's workforce board has its own policy for federal job training money (April 29, 2026): no competition up to $15,000, three quotes to $350,000 and sealed bids above that. Equipment over $10,000 a unit needs the state's approval first.",
+    ],
   },
   {
     agency: "Los Angeles Unified School District", state: "CA", entity: "school_district", metro: "Los Angeles", read_on: "2026-12-25", main: once("LAUSD Procurement Services Division FAQ", "https://procurement.lausd.org/apps/pages/FAQs", null),
@@ -1295,6 +1332,22 @@ export const METRO_POLICIES: LocalPolicy[] = [
     ],
     missing: ["Quotes, the bid limit and co-ops. The board's policies are on a site that wasn't opened."],
     notes: [],
+  },
+  {
+    agency: "Garden Grove Unified School District", state: "CA", entity: "school_district", metro: "Los Angeles", read_on: "2026-12-26", main: read("Garden Grove Unified School District Board Policy 2115", "https://policy.ggusd.us/2115", "September 19, 2000"),
+    rules: [
+      { id: "ggu-formal", kind: "formal", from: 119_100, above: true, text: "Over the state's bid limit, $119,100 for 2026, the district advertises for formal bids.", quote: "the inflation adjusted bid threshold will increase by $4,300, from $114,800 to $119,100.", source: read("Los Angeles County Office of Education bulletin 7088", "https://www.lacoe.edu/content/dam/lacoeedu/bulletin/7088.pdf", "2026") },
+      { id: "ggu-super", kind: "approval", from: 0, above: false, who: "Superintendent", text: "The superintendent can contract without formal bids, up to the state's bid limit.", quote: "without benefit of a formal bid, to the limits specified in the California Education and Public Contract Codes.", source: read("Garden Grove Unified School District Board Policy 2115", "https://policy.ggusd.us/2115", "September 19, 2000") },
+      { id: "ggu-board", kind: "approval", from: 119_100, above: true, who: "Board of education", elected: true, text: "Over the state's bid limit, the board of education approves beforehand.", quote: "be offered on a formal advertised bid basis; have prior Board approval", source: read("Garden Grove Unified School District Board Policy 2115", "https://policy.ggusd.us/2115", "September 19, 2000") },
+      { id: "ggu-coop", kind: "coop", from: null, above: false, text: "The district can buy through county, state and federal agencies and their contracts.", quote: "Authorization to obtain materials, equipment and supplies, through county, state, and federal procurement agencies and contracts is granted.", source: read("Garden Grove Unified School District Board Policy 2115", "https://policy.ggusd.us/2115", "September 19, 2000") },
+    ],
+    missing: ["How many quotes a purchase under the bid limit needs."],
+    notes: [
+      "Perishable food and seasonal items for school meals can be bought on negotiated bids in place of formal ones.",
+      "When bids are equal, a vendor in the district wins if its delivery and service compare.",
+      "The policy was last revised in 2000 and points to the state's limit. The figure for 2026 comes from the Los Angeles County Office of Education.",
+      "A school can pay up to about $175 from petty cash for a few items it needs at once.",
+    ],
   },
   {
     agency: "Anaheim Union High School District", state: "CA", entity: "school_district", metro: "Los Angeles", read_on: "2026-12-25", main: read("Anaheim Union High School District Purchasing Procedures", "https://do.auhsd.us/41006_Purchasing_Procedures.pdf", "February 1993"),
@@ -1546,8 +1599,7 @@ export const METRO_GAPS: LocalGap[] = [
   { agency: "Solid Waste Authority of Palm Beach County", state: "FL", looked_on: "2026-12-25", found: "A search of its site found bid packages, and no purchasing policy.", url: "https://www.swa.org/" },
   { agency: "Miami Parking Authority", state: "FL", looked_on: "2026-12-25", found: "A search found board agendas and financial reports, and no purchasing policy.", url: "https://www.miamiparking.com/" },
   { agency: "Treasure Coast Regional Planning Council", state: "FL", looked_on: "2026-12-25", found: "Its file site refuses automated reading, and no policy was found by search.", url: "https://files.tcrpc.org/" },
-  { agency: "Capistrano Unified School District", state: "CA", looked_on: "2026-12-25", found: "Its page covers purchases with federal money only. The district's own limits weren't found.", url: "https://www.capousd.org/subsites/Purchasing/documents/Home/Federal-Purchases-policy%20manual%20link.pdf" },
-  { agency: "Garden Grove Unified School District", state: "CA", looked_on: "2026-12-25", found: "No written purchasing limits were found. A petty cash rule lets a school buy a few items it needs at once, usually up to $175.", url: "https://policy.ggusd.us/2115" },
+  { agency: "Capistrano Unified School District", state: "CA", looked_on: "2026-12-25", found: "Its page covers purchases with federal money only: a micro-purchase stops at $10,000, and the state's bid limit still applies. The district's own limits weren't found.", url: "https://www.capousd.org/subsites/Purchasing/documents/Home/Federal-Purchases-policy%20manual%20link.pdf" },
   { agency: "Coast Community College District", state: "CA", looked_on: "2026-12-25", found: "The page says formal bids are used over the bid limits and doesn't give them.", url: "https://www.cccd.edu/purchasing" },
   { agency: "Rancho Santiago Community College District", state: "CA", looked_on: "2026-12-25", found: "A one-page sheet of limits dated January 5, 2026 is posted for a person to save. It couldn't be opened.", url: "https://rsccd.edu/employee/uploads/business-services/purchasing-services/documents/Dollar_Amount_Limitations_For_Procurement_1-05-2026.pdf" },
   { agency: "Long Beach Transit", state: "CA", looked_on: "2026-12-25", found: "Board packets were found, and no purchasing policy.", url: "https://ridelbt.com/wp-content/uploads/2026/04/03-26-26-Board-Packet.pdf" },

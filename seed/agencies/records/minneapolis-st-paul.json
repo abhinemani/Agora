@@ -13,41 +13,145 @@
     "people": 1273334
    },
    "local": {
-    "status": "not_found",
-    "read_on": null,
-    "looked_on": "2026-12-25",
-    "found": "The county follows a state law written for it (Minnesota Statutes 383B.145), which says bids estimated at $10,000 or more are sealed, along with the state's general contracting law. The county's own purchasing limits didn't turn up."
+    "status": "read",
+    "read_on": "2026-12-26",
+    "looked_on": null,
+    "found": null
    },
    "limits": [
     {
-     "amount": "Up to $25,000",
+     "amount": "Under $10,000",
      "from": 0,
-     "needs": "No state bid",
-     "set_by": [
-      "state"
-     ],
-     "approver": null
+     "needs": "Not on file: ask purchasing",
+     "set_by": [],
+     "approver": "County administrator"
     },
     {
-     "amount": "Over $25,000, up to $175,000",
-     "from": 25000,
-     "needs": "2 quotes",
+     "amount": "From $10,000, up to $175,000",
+     "from": 10000,
+     "needs": "A formal bid",
      "set_by": [
-      "state"
+      "local"
      ],
-     "approver": null
+     "approver": "County administrator"
     },
     {
      "amount": "Over $175,000",
      "from": 175000,
      "needs": "A formal bid",
      "set_by": [
-      "state"
+      "state",
+      "local"
      ],
-     "approver": null
+     "approver": "County administrator"
     }
    ],
-   "local_rules": [],
+   "local_rules": [
+    {
+     "id": "policy:hen-admin",
+     "topic": "approve",
+     "text": "The county administrator awards to the lowest bid that meets the specifications. Any other choice goes to the county board.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "County administrator",
+     "quote": "The administrator shall award the contract to the lowest bid meeting",
+     "cite": null,
+     "url": "https://www.revisor.mn.gov/statutes/2025/2025-10-19%2013:31:46+00:00/cite/383B.145/pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:henst-emergency",
+     "topic": "special",
+     "text": "Hennepin County can buy without bids after breakage, damage or decay, or when delay would hurt the public.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The county board, or the administrator if the board has given that power. The board then ratifies it at its next meeting.",
+     "quote": "In the case of an emergency arising from breakage, damage or decay",
+     "cite": "Minnesota Statutes § 383B.145, subd. 2",
+     "url": "https://www.revisor.mn.gov/statutes/2025/2025-10-19%2013:31:46+00:00/cite/383B.145/pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:henst-sole",
+     "topic": "special",
+     "text": "Hennepin County can skip bids when a copyright, patent or exclusive franchise fixes the price.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "When, by reason of a copyright, patent or exclusive franchise, purchases",
+     "cite": "Minnesota Statutes § 383B.145, subd. 3",
+     "url": "https://www.revisor.mn.gov/statutes/2025/2025-10-19%2013:31:46+00:00/cite/383B.145/pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:henst-medical",
+     "topic": "exempt",
+     "text": "Hennepin County can contract for professional or shared medical services for its hospital without bids.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "Contracts for professional, noncompetitive, unique, or shared",
+     "cite": "Minnesota Statutes § 383B.145, subd. 4",
+     "url": "https://www.revisor.mn.gov/statutes/2025/2025-10-19%2013:31:46+00:00/cite/383B.145/pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:henst-setaside",
+     "topic": "special",
+     "text": "Hennepin County can agree a price with a business or social service group that employs people who would otherwise need public assistance.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "The board may elect to use a negotiated price or bid contract procedure in the awarding of a",
+     "cite": "Minnesota Statutes § 383B.145, subd. 5(b)",
+     "url": "https://www.revisor.mn.gov/statutes/2025/2025-10-19%2013:31:46+00:00/cite/383B.145/pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:henst-small-firm",
+     "topic": "special",
+     "text": "Up to $500,000, Hennepin County can use quotes or direct negotiation when it asks a certified small or veteran-owned firm.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "estimated not to exceed $500,000 may be made pursuant to the provisions",
+     "cite": "Minnesota Statutes § 383B.145, subd. 11",
+     "url": "https://www.revisor.mn.gov/statutes/2025/2025-10-19%2013:31:46+00:00/cite/383B.145/pdf",
+     "read": "checked"
+    },
+    {
+     "id": "route:henst-transfer",
+     "topic": "contract",
+     "text": "Hennepin County can take personal property from another government, free or at an agreed price, without bids.",
+     "from": null,
+     "above": false,
+     "quotes": null,
+     "approver": "The county board approves.",
+     "quote": "to transfer to or to accept personal property from any unit of government for no consideration or consideration",
+     "cite": "Minnesota Statutes § 383B.145, subd. 9",
+     "url": "https://www.revisor.mn.gov/statutes/2025/2025-10-19%2013:31:46+00:00/cite/383B.145/pdf",
+     "read": "checked"
+    },
+    {
+     "id": "policy:hen-formal",
+     "topic": "amount",
+     "text": "At $10,000 or more, a state law written for Hennepin County asks for public notice and sealed bids.",
+     "from": 10000,
+     "above": false,
+     "quotes": null,
+     "approver": null,
+     "quote": "All bids estimated to cost $10,000 or more shall be sealed, in writing",
+     "cite": null,
+     "url": "https://www.revisor.mn.gov/statutes/2025/2025-10-19%2013:31:46+00:00/cite/383B.145/pdf",
+     "read": "checked"
+    }
+   ],
    "disagreements": [],
    "coops": [
     {
@@ -113,23 +217,21 @@
    },
    "documents": [
     {
-     "label": "Its purchasing page",
+     "label": "Minnesota Statutes § 383B.145, competitive bidding in Hennepin County",
      "url": "https://www.revisor.mn.gov/statutes/2025/2025-10-19%2013:31:46+00:00/cite/383B.145/pdf",
-     "dated": null,
+     "dated": "2025",
      "saved_as": "research/documents/minneapolis-st-paul/hennepin-county-minnesota-statutes-383b-145-competitive-bidding-hennepin-county-s-own.pdf",
-     "read": "not_opened"
+     "read": "checked"
     }
    ],
    "waiting": null,
-   "notes": [],
+   "notes": [
+    "The law also ties the county to the state's general bidding law, which starts sealed bids at a much higher amount. It doesn't say how the two fit together for a purchase between them, so Agora uses the stricter one. Ask the county's purchasing office.",
+    "Bidders must submit a statement that they didn't collude."
+   ],
    "missing": [
-    "Hennepin County's purchasing page. The county follows a state law written for it (Minnesota Statutes 383B.145), which says bids estimated at $10,000 or more are sealed, along with the state's general contracting law. The county's own purchasing limits didn't turn up.",
-    "Purchasing policy or manual",
-    "Court or board orders on purchasing",
-    "Who can sign and approve, by amount",
-    "The vote or agreement to use each co-op",
-    "Rules for spending federal grants",
-    "Purchasing card policy"
+    "The county's own purchasing rules under this law, and its steps below $10,000.",
+    "Whether the county can use co-ops under its own rules."
    ],
    "law": {
     "as": "MN county",

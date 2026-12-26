@@ -1449,4 +1449,26 @@ export const RULE_LIMIT_CASES: Case[] = [
       is<S>("Port Houston asks three suppliers over $25,000", (v) => /three suppliers/.test(v.port!)),
     ],
   },
+  {
+    id: "limits.guard.own-exceptions-last-check",
+    task: "rules_read",
+    title: "Hennepin County and Garden Grove's schools answer by their own rules, and the last policies read apply only to their own agency",
+    canned: {},
+    run: async () => {
+      const at = (name: string, st: string, item: string, total: number, id: string, entity: Who["entity"] = "municipality") => fitOf(gov(name, st, entity), item, total, id)?.fit ?? "none";
+      const texts = (name: string, st: string, entity: Who["entity"], total: number) => ruleMap({ rules: rulesFor({ agency_settings: [] }, { name, state: st }), state: st, entity, row: null, total, route: "open_market", funding: "no" }).lines.map((l) => l.text).join(" ");
+      return {
+        medical: [at("Hennepin County", "MN", "medical services", 40_000, "henst-medical", "county"), at("Hennepin County", "MN", "office chairs", 40_000, "henst-medical", "county"), at("Ramsey County", "MN", "medical services", 40_000, "henst-medical", "county")].join(),
+        books: [at("School District of Palm Beach County", "FL", "textbooks", 60_000, "pbsex-books", "school_district"), at("School District of Palm Beach County", "FL", "office chairs", 60_000, "pbsex-books", "school_district")].join(),
+        hennepin: [9_000, 12_000].map((n) => /sealed bids/.test(texts("Hennepin County", "MN", "county", n))).join(),
+        garden: [100_000, 120_000].map((n) => /advertises for formal bids/.test(texts("Garden Grove Unified School District", "CA", "school_district", n))).join(),
+      };
+    },
+    expect: [
+      is<S>("medical services for Hennepin County's hospital, never chairs, and never in the next county", (v) => /^(if|open),none,none$/.test(v.medical!)),
+      is<S>("textbooks in Palm Beach County's schools, and never chairs", (v) => /^(if|open),none$/.test(v.books!)),
+      is<S>("Hennepin County takes sealed bids from $10,000", (v) => v.hennepin === "false,true"),
+      is<S>("Garden Grove's schools advertise above $119,100", (v) => v.garden === "false,true"),
+    ],
+  },
 ];
